@@ -129,7 +129,7 @@ QDB[19] = {
         "Une planète tellurique est plus grande et moins dense, tandis qu'une géante est petite et rocheuse",
         "Une planète tellurique se trouve toujours au-delà de l'orbite de Jupiter, contrairement aux planètes géantes",
         "Une planète tellurique ne possède jamais de satellite naturel, contrairement aux planètes géantes",
-        "Une planète tellurique possède une surface solide rocheuse ou métallique, alors qu'une planète géante est principalement composée de gaz et de glaces"
+        "Une planète principalement rocheuse avec une surface solide."
       ],
       "c": 3,
       "e": "Les planètes telluriques (Mercure, Vénus, Terre, Mars) ont une surface solide rocheuse et un noyau métallique, alors que les géantes (Jupiter, Saturne, Uranus, Neptune) sont dominées par des enveloppes de gaz et de glaces."
@@ -258,7 +258,7 @@ QDB[19] = {
       "uid": "fr-19-022",
       "q": "Les missions de retour d'échantillons (Hayabusa 2, OSIRIS-REx) ont pour objectif principal de :",
       "opts": [
-        "Analyser des matériaux primitifs non contaminés de la nébuleuse solaire pour contraindre la composition initiale et les processus d'accrétion",
+        "Rapporter des matériaux pour des analyses de laboratoire.",
         "Identifier des ressources minières extraterrestres exploitables, notamment en métaux du groupe du platine",
         "Rechercher directement des formes de vie actuelles ou fossiles à la surface des astéroïdes visités",
         "Cartographier uniquement la topographie et la forme des astéroïdes visités, sans prélèvement d'échantillon"
@@ -286,7 +286,7 @@ QDB[19] = {
       "opts": [
         "L'accumulation de sédiments lacustres déposés par d'anciens cours d'eau lunaires",
         "La condensation directe de vapeur métallique issue du noyau lunaire en fusion",
-        "L'épanchement de laves basaltiques ayant rempli de grands bassins d'impact, il y a environ 3 à 3,5 milliards d'années",
+        "Le remplissage de bassins par des laves basaltiques.",
         "L'érosion éolienne ayant creusé de vastes dépressions circulaires dans la croûte"
       ],
       "c": 2,
@@ -296,7 +296,7 @@ QDB[19] = {
       "uid": "fr-19-025",
       "q": "La différenciation d'un corps planétaire (formation d'un noyau, d'un manteau et d'une croûte) résulte principalement de :",
       "opts": [
-        "Une fusion partielle à totale permettant aux éléments denses (fer, nickel) de migrer vers le centre sous l'effet de la gravité",
+        "La séparation gravitaire des métaux et des silicates lorsque les matériaux sont mobiles.",
         "Un tri granulométrique purement mécanique sans aucune fusion de matière",
         "Le dépôt sédimentaire successif de couches à la surface au fil du temps",
         "Une contraction thermique homogène qui n'affecte jamais la répartition des éléments chimiques"
@@ -332,7 +332,7 @@ QDB[19] = {
       "uid": "fr-19-028",
       "q": "Au-delà d'un certain diamètre, les cratères d'impact passent d'une forme simple (en bol) à une forme complexe, caractérisée par :",
       "opts": [
-        "Un pic central et des parois en terrasses, résultant du rebond élastique du fond du cratère après l'excavation",
+        "Un soulèvement central et des parois effondrées.",
         "Une disparition totale du relief, le cratère devenant parfaitement plat",
         "Un double anneau de matière éjectée sans aucune dépression centrale visible",
         "Une coloration systématiquement plus sombre que les cratères simples"
@@ -416,7 +416,7 @@ QDB[19] = {
       "uid": "fr-19-035",
       "q": "La croûte de la Lune présente une asymétrie entre :",
       "opts": [
-        "Une face visible à croûte plus fine (~40 km) et une face cachée à croûte plus épaisse (~70 km), asymétrie encore débattue (impact tardif ou effets thermiques)",
+        "Une croûte généralement plus épaisse sur la face cachée.",
         "Une face composée uniquement de basalte et une face composée uniquement de granite pur, sans aucun mélange minéralogique",
         "Une face riche en éléments radioactifs (KREEP) et une face totalement dépourvue de tout élément chimique lourd détectable",
         "Une face criblée de cratères récents et une face totalement vierge de tout impact météoritique depuis l'origine"
@@ -428,7 +428,7 @@ QDB[19] = {
       "uid": "fr-19-036",
       "q": "La classification des astéroïdes par type spectral C, S, M reflète :",
       "opts": [
-        "Leur composition chimique (carbonée, silicatée ou métallique) liée à leur position de formation dans la nébuleuse solaire — types C externes, types S internes",
+        "Des différences de propriétés spectrales liées à la minéralogie et à l’état de surface.",
         "Leur taille absolue, les types C désignant systématiquement les plus gros corps et M les plus petits observés",
         "Leur vitesse orbitale autour du Soleil, classée selon trois catégories de période croissante mesurée par Kepler",
         "Leur origine présumée, les types C étant d'anciennes comètes capturées et les types S des débris planétaires récents"
@@ -465,7 +465,7 @@ QDB[19] = {
       "q": "La magnétosfère de Ganymède est unique parmi les lunes car :",
       "opts": [
         "Sa surface glacée réfléchit et amplifie le champ magnétique jovien environnant sans produire de champ propre",
-        "Son noyau métallique partiellement liquide génère un champ magnétique propre, détecté par la sonde Galileo, que JUICE étudiera dès son arrivée",
+        "Elle possède un champ magnétique intrinsèque.",
         "Son atmosphère ténue d'oxygène ionise les particules solaires, créant une magnétosphère purement induite",
         "Sa rotation synchrone avec Jupiter génère un effet dynamo transitoire, actif uniquement lors des éclipses"
       ],
@@ -478,18 +478,18 @@ QDB[19] = {
       "opts": [
         "Mars posséderait une tectonique des plaques active comparable à celle de la Terre, avec des séismes de subduction",
         "Le manteau martien serait totalement solide et rigide jusqu'au noyau, sans aucune zone partiellement fondue",
-        "La croûte martienne est plus épaisse (~24–72 km) et le manteau moins actif que la Terre, avec une lithosphère froide et rigide sans activité tectonique actuelle mesurable",
+        "Une activité sismique interne et une structure de croûte et de manteau différentes de celles de la Terre.",
         "La croûte martienne présenterait une épaisseur et une composition identiques à celles de la croûte lunaire"
       ],
       "c": 2,
-      "e": "InSight (2018–2022) a détecté ~1300 marsséismes dont plusieurs M3+ — la structure interne (croûte, manteau, noyau liquide partiel) a été contrainte pour la première fois."
+      "e": "InSight a enregistré des séismes martiens. Leur analyse contraint la structure interne et montre que Mars demeure sismiquement active, sans tectonique des plaques comparable à celle de la Terre."
     },
     {
       "uid": "fr-19-041",
       "q": "La présence d'hématite à graisse grise (grey hematite) dans la région de Meridiani Planum sur Mars indique :",
       "opts": [
         "Une altération purement thermique des basaltes lors d'anciennes coulées de lave, sans intervention d'eau",
-        "Une précipitation en milieu aqueux acide et oxydant — preuve directe d'un passé avec de l'eau liquide ayant interagi avec les roches basaltiques",
+        "Une histoire d’interaction entre l’eau et les roches.",
         "Un apport direct par des météorites ferreuses fragmentées à la surface de Meridiani Planum",
         "Un processus de sublimation de glace carbonique ayant concentré les oxydes de fer en surface"
       ],
@@ -527,7 +527,7 @@ QDB[19] = {
       "q": "Dans la mécanique de formation d'un cratère d'impact complexe, le stade de modification se caractérise par :",
       "opts": [
         "L'expansion continue de l'onde de choc bien après la fin de l'excavation, sur plusieurs heures",
-        "Le rebond élastique et gravitaire du plancher du cratère transitoire, provoquant un soulèvement central et l'effondrement des parois en terrasses",
+        "Le soulèvement du centre et l’effondrement gravitaire des parois.",
         "La fusion complète de tout le volume rocheux affecté, sans aucune fracturation résiduelle",
         "L'arrêt immédiat de toute déformation dès l'excavation, sans évolution ultérieure de la morphologie"
       ],
@@ -540,7 +540,7 @@ QDB[19] = {
       "opts": [
         "D'un champ magnétique rémanent exceptionnellement intense, unique sur Mars",
         "D'un gisement de glace d'eau pure suffisant pour une future base habitée",
-        "D'un delta sédimentaire ancien, indice d'un lac alimenté par une rivière pérenne, propice à la préservation de biosignatures",
+        "D’un ancien système de lac et de delta favorable à la conservation de traces du passé.",
         "D'un volcan encore actif permettant d'étudier le volcanisme martien contemporain"
       ],
       "c": 2,
@@ -550,7 +550,7 @@ QDB[19] = {
       "uid": "fr-19-046",
       "q": "La « maturité spatiale » (space weathering) du régolithe lunaire, observable par la présence d'agglutinats et la réduction du fer, résulte principalement de :",
       "opts": [
-        "L'exposition cumulée au vent solaire et aux micrométéorites, qui fond et vitrifie localement les grains en surface",
+        "Le bombardement par les micrométéorites et les particules du vent solaire.",
         "L'altération chimique par une atmosphère résiduelle riche en oxygène",
         "La percolation d'eau liquide à travers les couches supérieures du régolithe",
         "Le refroidissement rapide de coulées basaltiques encore chaudes en profondeur"
@@ -574,7 +574,7 @@ QDB[19] = {
       "uid": "fr-19-048",
       "q": "Les motifs de terrain chaotique observés sur Europe pourraient s'expliquer par :",
       "opts": [
-        "Une convection thermique au sein de la croûte de glace, ou la remontée de poches d'eau liquide proches de la surface",
+        "Des mouvements de la glace ou des interactions avec de l’eau sous-jacente.",
         "Une sédimentation éolienne identique à celle observée sur les dunes martiennes",
         "Un volcanisme silicaté de surface comparable à celui observé sur Io",
         "Une érosion fluviatile par ruissellement d'eau liquide en surface"
@@ -588,7 +588,7 @@ QDB[19] = {
       "opts": [
         "S'est produit en un unique épisode instantané il y a exactement 4,5 milliards d'années",
         "N'a jamais pu être daté faute d'isotopes radioactifs présents dans les basaltes lunaires",
-        "S'est étalé sur une longue période, principalement entre environ 3,9 et 3,1 milliards d'années selon les sites échantillonnés",
+        "A persisté pendant une longue durée, variable selon les régions.",
         "Se poursuit activement encore aujourd'hui à un rythme comparable au volcanisme terrestre"
       ],
       "c": 2,
@@ -599,7 +599,7 @@ QDB[19] = {
       "q": "La spectroscopie de réflectance, utilisée pour caractériser à distance la composition des astéroïdes, repose sur :",
       "opts": [
         "La mesure de la masse de l'astéroïde par perturbation gravitationnelle de sondes proches",
-        "L'analyse des bandes d'absorption caractéristiques de minéraux comme l'olivine ou le pyroxène dans le spectre de lumière solaire réfléchie",
+        "Les bandes d’absorption des minéraux dans la lumière réfléchie.",
         "La détection directe de rayons gamma émis par la désintégration radioactive de l'astéroïde",
         "Le comptage du nombre de cratères visibles pour en déduire la composition de surface"
       ],
@@ -661,7 +661,7 @@ QDB[19] = {
         "Une datation radiométrique donnant systématiquement un âge de 4,5 Ga, identique à celui des chondrites les plus anciennes",
         "Une composition minéralogique et isotopique strictement identique aux météorites lunaires rapportées par les missions Apollo",
         "Des traces fossiles microbiennes confirmées par plusieurs équipes indépendantes de microscopie électronique à haute résolution",
-        "Des âges de cristallisation jeunes (0,15 à 1,3 Ga) et des gaz piégés dont la composition isotopique est identique à l'atmosphère martienne mesurée par les sondes Viking"
+        "Des gaz piégés dont les signatures correspondent à l’atmosphère martienne."
       ],
       "c": 3,
       "e": "Les météorites martiennes ont des âges de 0,15 à 1,3 Ga (jeunes, origine volcanique récente) et des gaz piégés identiques à l'atmosphère martienne — preuve directe de leur origine."
@@ -706,7 +706,7 @@ QDB[19] = {
       "uid": "fr-19-059",
       "q": "La grande dichotomie topographique de Mars est attribuée à :",
       "opts": [
-        "Un impact géant précoce (bassin de Borealis) ou un processus endogène de convection mantellique asymétrique — l'origine exacte de la dichotomie nord-sud reste débattue",
+        "Un impact ancien ou des processus internes, encore débattus.",
         "Une érosion fluviatile intense ayant progressivement aplani tout l'hémisphère nord de la planète au fil du temps",
         "Un dépôt sédimentaire éolien massif ayant recouvert uniformément les basses terres du nord durant plusieurs ères géologiques",
         "Une fonte glaciaire ancienne ayant créé un océan qui aurait sculpté durablement le relief nord observé aujourd'hui"
@@ -718,7 +718,7 @@ QDB[19] = {
       "uid": "fr-19-060",
       "q": "La géologie comparative de Vénus et de la Terre met en évidence que :",
       "opts": [
-        "Vénus aurait pu subir un resurfaçage volcanique catastrophique global il y a environ 500 Ma, effaçant les surfaces anciennes — hypothèse non réfutée mais difficile à prouver",
+        "Des scénarios de resurfaçage volcanique restent discutés pour expliquer son histoire.",
         "Vénus posséderait une tectonique des plaques active identique à celle de la Terre, avec dorsales et subduction bien identifiées",
         "La surface de Vénus serait strictement identique en âge à celle de la Terre, datée à 4,5 milliards d'années par cratérisation",
         "Vénus serait géologiquement morte depuis son origine, sans le moindre épisode volcanique jamais enregistré à sa surface"
@@ -731,7 +731,7 @@ QDB[19] = {
       "q": "Le test de l'hypothèse de la panspermie (transfert de vie entre planètes) repose sur :",
       "opts": [
         "La présence supposée de fossiles microbiens dans les météorites martiennes comme ALH84001, interprétation aujourd'hui largement contestée",
-        "La résistance des endospores bactériennes aux rayons cosmiques et UV durant le transit spatial, et leur survie aux chocs d'impact et d'entrée atmosphérique — non réfutée mais non prouvée",
+        "La survie des organismes aux étapes d’éjection, de transfert et d’arrivée.",
         "La découverte préalable et confirmée de vie sur Mars elle-même, condition jugée nécessaire par certains auteurs pour valider l'hypothèse",
         "Des expériences de survie microbienne réalisées uniquement en laboratoire terrestre, sans aucune exposition réelle aux conditions spatiales"
       ],
@@ -771,7 +771,7 @@ QDB[19] = {
         "L'impossibilité totale de transmettre des données depuis Mars vers la Terre à cause de la distance",
         "L'absence de tout site scientifiquement intéressant identifié pour la collecte d'échantillons",
         "Le fait que Perseverance ne puisse collecter aucun échantillon solide, uniquement des mesures atmosphériques",
-        "La nécessité d'un protocole de protection planétaire strict pour éviter toute contamination croisée Terre-Mars lors du retour des échantillons"
+        "La protection planétaire et la maîtrise des contaminations."
       ],
       "c": 3,
       "e": "Le retour d'échantillons martiens pose un enjeu de protection planétaire majeur (confinement, procédures de quarantaine) afin d'éviter une contamination biologique croisée entre Mars et la Terre — un défi scientifique et réglementaire central du programme."
@@ -840,7 +840,7 @@ QDB[19] = {
       "uid": "fr-19-070",
       "q": "L'origine des satellites martiens Phobos et Deimos fait encore débat entre deux hypothèses principales, à savoir :",
       "opts": [
-        "Une capture d'astéroïdes proches par la gravité martienne, ou une accrétion in situ à partir d'un disque de débris issu d'un impact géant sur Mars",
+        "Une capture d’astéroïdes ou une accrétion à partir de débris d’impact.",
         "Une fission directe du noyau martien encore en fusion, aujourd'hui totalement écartée par tous les modèles",
         "Une origine cométaire certaine, confirmée par la composition riche en glaces observée en 2015",
         "Une formation strictement identique à celle de la Lune terrestre, par impact géant unique et bien contraint"
@@ -962,7 +962,7 @@ QDB[19] = {
       "opts": [
         "Les signatures spectrales d'O₂ sont toujours d'origine biologique, sans processus abiotique connu pour en produire",
         "Le méthane (CH₄) ne peut être produit que par des organismes vivants, jamais par des processus géologiques",
-        "Les biosignatures des abiosignatures — O₂ peut se former abiotiquement (photolyse de H₂O sur planètes sèches), rendant sa seule détection non conclusive",
+        "Une production biologique d’une production abiotique du même gaz.",
         "Seul l'ozone (O₃) constituerait une biosignature fiable, tous les autres gaz étant ambigus par nature"
       ],
       "c": 2,
@@ -1115,7 +1115,7 @@ QDB_EN[19] = {
       "uid": "en-19-010",
       "q": "Classifying asteroids by spectral type (C, S, M) reflects:",
       "opts": [
-        "Their chemical composition (carbonaceous, silicate, or metallic), tied to their formation location in the solar nebula — C types outward, S types inward",
+        "Spectral differences related to mineralogy and surface properties.",
         "Their absolute size, with C types systematically denoting the largest bodies and M types the smallest observed",
         "Their orbital velocity around the Sun, classified into three categories of increasing period as measured by Kepler",
         "Their presumed origin, with C types being former captured comets and S types being recent planetary debris"
@@ -1130,7 +1130,7 @@ QDB_EN[19] = {
       "uid": "en-19-011",
       "q": "The geology of Titan (moon of Saturn) is unique because:",
       "opts": [
-        "It has polar lakes and seas of liquid hydrocarbons (methane, ethane) — the only other body in the Solar System with stable surface liquids",
+        "Lakes and seas of liquid methane and ethane in polar regions.",
         "It has surface oceans of liquid water protected by a dense atmosphere of pure, abundant oxygen",
         "It is covered by a desert of red silicates identical to those seen on Mars and Mercury",
         "It has an entirely frozen, inert surface with no measurable geological activity since Cassini"
@@ -1163,7 +1163,7 @@ QDB_EN[19] = {
         "Radiometric dating systematically gives an age of 4.5 Ga, identical to the oldest chondrites",
         "Their mineralogical and isotopic composition is strictly identical to lunar meteorites returned by the Apollo missions",
         "Microbial fossil traces have been confirmed by several independent teams using high-resolution electron microscopy",
-        "They have young crystallization ages (0.15 to 1.3 Ga) and trapped gases whose isotopic composition matches the Martian atmosphere as measured by the Viking probes"
+        "Trapped gases with signatures matching the Martian atmosphere."
       ],
       "c": 3,
       "e": "Martian meteorites have crystallization ages of 0.15 to 1.3 Ga (young, recent volcanic origin) and trapped gases identical to the Martian atmosphere — direct proof of their origin."
@@ -1313,7 +1313,7 @@ QDB_EN[19] = {
         "A uniformly basaltic surface similar to the Moon's, with no particular salt deposits",
         "A total absence of geological change over 4.56 billion years, a surface frozen since formation",
         "Direct evidence of past microbial life in the sedimentary deposits of the Occator crater",
-        "Salt deposits (chlorides, sodium carbonates) in craters, interpreted as remnants of an ancient liquid ocean and recent cryovolcanic activity"
+        "Salts indicate brine activity and geologically recent processes."
       ],
       "c": 3,
       "e": "Occator crater's bright spots show sodium/ammonium salts deposited recently (<2 Ma) by brines — Ceres has been geologically active much more recently than expected."
@@ -1340,7 +1340,7 @@ QDB_EN[19] = {
       "uid": "en-19-025",
       "q": "Comparative geology of Venus and Earth reveals that:",
       "opts": [
-        "Venus may have undergone catastrophic global volcanic resurfacing about 500 Ma ago, erasing older surfaces — a hypothesis not disproven but hard to confirm",
+        "Volcanic resurfacing scenarios remain debated in interpreting its history.",
         "Venus would have active plate tectonics identical to Earth's, with clearly identified ridges and subduction zones",
         "Venus's surface would be strictly the same age as Earth's, dated to 4.5 billion years by cratering",
         "Venus would have been geologically dead since its origin, with not a single volcanic episode ever recorded at its surface"
@@ -1431,7 +1431,7 @@ QDB_EN[19] = {
       "q": "Testing the panspermia hypothesis (transfer of life between planets) rests on:",
       "opts": [
         "The supposed presence of microbial fossils in Martian meteorites such as ALH84001, an interpretation now widely disputed",
-        "The resistance of bacterial endospores to cosmic rays and UV during space transit, and their survival of impact and atmospheric-entry shock — not disproven but not proven",
+        "Testing survival during ejection, transit and arrival.",
         "The prior, confirmed discovery of life on Mars itself, a condition some authors consider necessary to validate the hypothesis",
         "Microbial survival experiments conducted only in terrestrial laboratories, with no real exposure to space conditions"
       ],
@@ -1522,11 +1522,11 @@ QDB_EN[19] = {
       "opts": [
         "Mars would have active plate tectonics comparable to Earth's, including subduction earthquakes",
         "The Martian mantle would be entirely solid and rigid down to the core, with no partially molten zone",
-        "The Martian crust is thicker (~24–72 km) and the mantle less active than Earth's, with a cold, rigid lithosphere showing no measurable current tectonic activity",
+        "Seismic activity and a crust and mantle structure distinct from Earth’s.",
         "The Martian crust would have a thickness and composition identical to the lunar crust"
       ],
       "c": 2,
-      "e": "InSight (2018–2022) detected about 1,300 marsquakes, several above M3 — Mars's internal structure (crust, mantle, partially liquid core) was constrained for the first time."
+      "e": "InSight recorded marsquakes. Their analysis constrains internal structure and demonstrates ongoing seismic activity, without Earth-like plate tectonics."
     },
     {
       "tid": 19,
@@ -1551,7 +1551,7 @@ QDB_EN[19] = {
       "q": "The geology of Mercury revealed by MESSENGER shows that:",
       "opts": [
         "Mercury would be made entirely of metallic iron, with no silicate mantle or distinct crust",
-        "Mercury is richer in volatiles (S, Na, K, Cl) than expected for a planet so close to the Sun, challenging inner-solar-system accretion models",
+        "A greater abundance of volatile elements than expected.",
         "Mercury would never have experienced any volcanic episode, its surface resulting solely from impacts",
         "Mercury's surface would be mineralogically identical to the Moon's, with the same basalts"
       ],

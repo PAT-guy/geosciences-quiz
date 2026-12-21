@@ -1195,7 +1195,7 @@ QDB_EN[1] = {
       "opts": [
         "Granite always contains more modal biotite",
         "Granodiorite is always richer in quartz",
-        "Granite has A/(A+P) > 0.35; granodiorite has P/(A+P) > 0.65, with P dominant",
+        "The relative abundance of alkali feldspar and plagioclase in the QAPF classification.",
         "Granite always forms at greater depth"
       ],
       "c": 2,
@@ -1268,7 +1268,7 @@ QDB_EN[1] = {
       "uid": "en-01-017",
       "q": "Peridotite is mainly composed of:",
       "opts": [
-        "Olivine (>40%) and pyroxenes (ortho- and/or clinopyroxene), with or without garnet/spinel",
+        "Olivine and pyroxenes, with possible accessory phases.",
         "Plagioclase and pyroxene in roughly equal proportions",
         "Quartz, feldspar, and mica in roughly equal proportions",
         "Amphibole and garnet as the exclusive main minerals"
@@ -1785,7 +1785,7 @@ QDB_EN[1] = {
         "Only the late cooling age of the entire host rock",
         "The late hydrothermal alteration that locally affected the zircon",
         "The ductile deformation that affected the zircon crystal",
-        "The magmatic crystallization of the zircon, precise to ±0.1–1% thanks to its high closure temperature"
+        "Zircon crystallization or growth, interpreted in its geological context."
       ],
       "c": 3,
       "e": "Zircon (ZrSiO₄) incorporates U and excludes Pb at crystallization — its high Tc preserves the U-Pb system even through granulite-facies metamorphism."

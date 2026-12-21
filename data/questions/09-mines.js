@@ -747,7 +747,7 @@ QDB[9] = {
         "L'eau n'est pas nécessaire au traitement des minerais de cuivre, la flottation étant un procédé sec",
         "L'eau utilisée en usine est entièrement recyclée sans aucune perte, quelle que soit la zone climatique",
         "La consommation d'eau par tonne de minerai traité est strictement identique dans toutes les zones climatiques",
-        "L'extraction et le traitement consomment 0,5-5 m³/t de minerai — en zone aride (Atacama), la concurrence avec l'eau potable crée des conflits"
+        "La demande en eau concurrence d’autres usages dans une région peu arrosée."
       ],
       "c": 3,
       "e": "La désalinisation (Antofagasta Minerals) et le recyclage des eaux de procédé sont maintenant obligatoires dans les nouvelles mines en zones arides — l'eau est souvent plus précieuse que l'énergie pour ces projets."
@@ -1125,7 +1125,7 @@ QDB_EN[9] = {
       "opts": [
         "Only calculate slope stability, without reference to grade distribution",
         "Represent only structural geology, without per-block grade estimation",
-        "Represent the 3D distribution of grades in regular blocks, to calculate reserves, optimize the pit and plan production",
+        "Estimate three-dimensional grades and tonnages for mine planning.",
         "Simulate mine water flow in underground drifts and stopes"
       ],
       "c": 2,
@@ -1156,7 +1156,7 @@ QDB_EN[9] = {
         "Very high selectivity, allowing each high-grade vein to be isolated",
         "Heavy, continuous use of explosives throughout extraction",
         "Easy and safe access to the stopes, without any risk of collapse",
-        "The controlled gravitational collapse of an ore mass toward drawpoints — economical for large tonnages at low grade"
+        "Controlled gravity-driven collapse of ore toward drawpoints."
       ],
       "c": 3,
       "e": "Block caving (e.g., Chuquicamata underground, El Teniente) exploits natural fracturing — fragmentation depends on the caveability index (MRMR, RMR)."
@@ -1186,7 +1186,7 @@ QDB_EN[9] = {
         "Only worker safety measures, without a mine closure plan",
         "A detailed list of equipment used, without an environmental monitoring plan",
         "Only the ore extraction plan, without impact compensation measures",
-        "Avoidance, reduction and compensation measures for impacts, and the monitoring and closure plan with financial assurance"
+        "Impact management, monitoring, closure planning and financial assurance."
       ],
       "c": 3,
       "e": "Financial assurance for rehabilitation is mandatory in France (mining code) and in most countries — it covers post-closure remediation and rehabilitation costs."
@@ -1215,7 +1215,7 @@ QDB_EN[9] = {
       "opts": [
         "Simple progressive dilution into nearby watercourses after use in the processing plant",
         "Permanent storage in a retention pond, without any prior detoxification treatment",
-        "Strict containment procedures, lined ponds, detoxification systems (SO₂/air) and the International Cyanide Management Code",
+        "Containment, monitoring and detoxification under cyanide-management rules.",
         "Systematic neutralization at acidic pH only, without any particular containment required"
       ],
       "c": 2,
@@ -1337,7 +1337,7 @@ QDB_EN[9] = {
       "opts": [
         "Progressive heating of rocks during rotary drilling operations",
         "Thermal expansion of mining equipment subjected to large temperature variations",
-        "The dynamic impact of blasts on the stability of nearby excavations, which can reactivate faults or weaken pillars",
+        "Dynamic loads and their effects on excavations and support.",
         "The pore fluid pressure in the pores of host rocks"
       ],
       "c": 2,
@@ -1612,7 +1612,7 @@ QDB_EN[9] = {
         "Gently dipping tabular deposits, better mined by the room and pillar method",
         "Of very low mechanical strength, requiring systematic cemented backfill",
         "Of large lateral extent, preferentially mined by block caving",
-        "Steeply dipping, high-grade and mechanically strong — the broken ore serves as a working platform before being drawn"
+        "Steep deposits in strong rock, with broken ore temporarily supporting operations."
       ],
       "c": 3,
       "e": "Shrinkage stoping has the drawback of tying up the ore for the entire mining duration of the stope — it has been replaced by retreating longitudinal methods in most modern mines."
@@ -1626,7 +1626,7 @@ QDB_EN[9] = {
       "opts": [
         "Only the variation in metal price, without considering operating costs",
         "Only labor costs, unrelated to metal price or grade",
-        "The variation in metal price, operating costs (OPEX), CAPEX and cutoff grade — the first two being the most sensitive",
+        "Changes in prices, operating costs, investment and resource assumptions.",
         "Only the variation in deposit grades, independent of costs and metal price"
       ],
       "c": 2,

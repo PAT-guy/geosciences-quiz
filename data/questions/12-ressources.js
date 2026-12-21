@@ -393,7 +393,7 @@ QDB[12] = {
       "q": "Le procédé de flottation utilisé en traitement des minerais sulfurés repose sur :",
       "opts": [
         "La différence de densité entre les particules, séparées par un courant d'eau ascendant calibré",
-        "L'utilisation de réactifs (collecteurs, moussants) rendant hydrophobes les particules du minéral utile pour les fixer aux bulles d'air",
+        "La fixation sélective de particules hydrophobes aux bulles.",
         "Une dissolution chimique sélective du minéral utile dans un bain acide, suivie d'une précipitation",
         "Un tri magnétique des particules selon leur susceptibilité magnétique dans un champ intense"
       ],
@@ -1663,7 +1663,7 @@ QDB_EN[12] = {
       "uid": "en-12-048",
       "q": "Evaporites such as rock salt and gypsum form by:",
       "opts": [
-        "Progressive concentration of dissolved salts during the evaporation of marine or lacustrine water under an arid climate",
+        "Concentration of dissolved salts as water evaporates.",
         "Direct hydrothermal precipitation of sulfates and chlorides in deep volcanic fractures",
         "Meteoric weathering of calcium-rich silicate rocks under a humid tropical climate",
         "Biogenic accumulation of carbonate shells in shallow, well-oxygenated lagoons"
@@ -1738,7 +1738,7 @@ QDB_EN[12] = {
       "q": "The flotation process used in the processing of sulfide ores relies on:",
       "opts": [
         "The density difference between particles, separated by a calibrated upward water current",
-        "The use of reagents (collectors, frothers) that render the particles of the valuable mineral hydrophobic so they attach to air bubbles",
+        "Selective attachment of hydrophobic particles to air bubbles.",
         "Selective chemical dissolution of the valuable mineral in an acid bath, followed by precipitation",
         "Magnetic sorting of particles according to their magnetic susceptibility in an intense field"
       ],

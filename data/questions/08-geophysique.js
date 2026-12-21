@@ -1391,7 +1391,7 @@ QDB_EN[8] = {
       "q": "Magnetostratigraphy uses the remanent magnetization of rocks to:",
       "opts": [
         "Measure the current intensity of the Earth's magnetic field at a given point on the globe",
-        "Correlate the geomagnetic polarity reversals recorded in the rocks with the GPTS, a dating tool independent of biostratigraphy",
+        "Compare recorded polarities with the geomagnetic reversal timescale.",
         "Identify the ferromagnetic minerals carrying the magnetization in a sample",
         "Map surface magnetic anomalies related to deep intrusive bodies"
       ],
@@ -1500,7 +1500,7 @@ QDB_EN[8] = {
         "Subtracting only the theoretical value of g (WGS84 reference ellipsoid) from the measured value",
         "Subtracting the IGRF magnetic anomaly from the measured value of g to remove coupling effects",
         "Adding the isostatic correction (Airy or Pratt model) to the measured free-air anomaly",
-        "Correcting the measured value for elevation effects (free-air correction), the slab effect (Bouguer correction), and terrain effects"
+        "Accounting for latitude, elevation, terrain and topographic mass effects."
       ],
       "c": 3,
       "e": "Bouguer anomaly = g_measured - g_theoretical + free-air correction - Bouguer correction - terrain correction."

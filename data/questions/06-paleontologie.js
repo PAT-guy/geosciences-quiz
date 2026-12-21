@@ -1494,7 +1494,7 @@ QDB_EN[6] = {
       "opts": [
         "Redundantly confirm the same biozone using several fossil groups",
         "Entirely replace radiochronology with biostratigraphic correlations",
-        "Achieve a finer resolution than any single group alone, by correlating the FADs/LADs of several taxa",
+        "Improve correlation by combining independent fossil groups.",
         "Identify paleoenvironments only, with no relative dating objective"
       ],
       "c": 2,
@@ -1887,7 +1887,7 @@ QDB_EN[6] = {
       "q": "Total Evidence Dating (Ronquist et al., 2012) combines:",
       "opts": [
         "Only fossil morphology, with no present-day molecular data whatsoever",
-        "Fossil morphological characters, present-day molecular sequences, and the ages of the calibration fossils",
+        "Morphology, molecular data and fossil ages within one dating framework.",
         "Only molecular data from living taxa, with no calibration fossil",
         "Classical stratigraphy and traditional morphological phylogenetics alone"
       ],

@@ -891,7 +891,7 @@ QDB_EN[10] = {
       "q": "A normal fault results from a tectonic regime:",
       "opts": [
         "In compression, where blocks converge and the crust thickens locally",
-        "In extension, where the upper block (hanging wall) moves down relative to the footwall, with σ1 vertical",
+        "Extension, with the hanging wall moving down relative to the footwall.",
         "In strike-slip, where blocks slide horizontally along a vertical plane",
         "In continental collision, where blocks shorten and thicken"
       ],
@@ -1330,7 +1330,7 @@ QDB_EN[10] = {
       "q": "The reactivation of pre-existing faults during tectonic inversion depends on:",
       "opts": [
         "Only the intrinsic mechanical strength of the surrounding host rock",
-        "The orientation of the fault relative to the new stress field — well-oriented (30-60° to σ1), it reactivates more easily",
+        "Its orientation and strength within the new stress field.",
         "Only the presence of pressurized fluids, independent of fault orientation",
         "The age of the pre-existing fault only, unrelated to its current orientation"
       ],
@@ -1621,7 +1621,7 @@ QDB_EN[10] = {
         "Each segment systematically produces earthquakes of identical, predictable magnitude",
         "Fault segmentation has no effect whatsoever on the assessment of regional seismic hazard",
         "Segments of the same active fault are always strictly identical in length",
-        "It determines the maximum rupture length, which controls the maximum magnitude — segments can link up during a large earthquake"
+        "Rupture size depends on which segments break together."
       ],
       "c": 3,
       "e": "Multi-segment rupture (e.g., Turkey 2023, Karamanlı sequence, M7.8+7.5) is one of the most difficult phenomena to anticipate in seismology — it can exceed the reference magnitudes of hazard studies."

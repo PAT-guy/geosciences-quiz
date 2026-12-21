@@ -112,7 +112,7 @@ QDB[18] = {
       "uid": "fr-18-010",
       "q": "La reconstruction de la concentration de CO₂ sur 800 ka par les carottes EPICA montre :",
       "opts": [
-        "Des oscillations entre environ 180 ppm en période glaciaire et 280 ppm en interglaciaire, jamais dépassées avant l'ère industrielle",
+        "Des variations glaciaires–interglaciaires d’environ 180 à 280 ppm.",
         "Des valeurs toujours restées stables autour de 280 ppm sur l'ensemble de la période étudiée",
         "Un CO₂ croissant de façon régulière et continue depuis 800 000 ans sans oscillation",
         "Des valeurs supérieures à 400 ppm observées lors des interglaciaires les plus chauds"
@@ -282,7 +282,7 @@ QDB[18] = {
       "uid": "fr-18-024",
       "q": "Le paradoxe de Faint Young Sun en paléoclimatologie pose que :",
       "opts": [
-        "Malgré un Soleil ~30% moins lumineux il y a 4 Ga, l'eau liquide est attestée, impliquant un effet de serre puissant (CO₂, CH₄, N₂)",
+        "Des traces d’eau liquide malgré un rayonnement solaire plus faible.",
         "La Terre aurait été entièrement englacée en permanence pendant tout le Précambrien, sans exception",
         "Le Soleil aurait en réalité été plus chaud qu'aujourd'hui durant tout le Précambrien",
         "Aucun sédiment datant du Précambrien n'a jamais été retrouvé ni préservé jusqu'à nous"
@@ -419,7 +419,7 @@ QDB[18] = {
         "La mesure de la salinité ancienne des eaux océaniques de fond",
         "La datation directe des sédiments par décroissance radioactive",
         "L'estimation de la productivité primaire de la colonne d'eau",
-        "La reconstitution des paléotempératures océaniques, car le Mg se substitue au Ca selon la température"
+        "La température de calcification des foraminifères."
       ],
       "c": 3,
       "e": "Le rapport Mg/Ca dans les coquilles de foraminifères est un thermomètre chimique des eaux de fond et de surface."
@@ -452,7 +452,7 @@ QDB[18] = {
       "uid": "fr-18-038",
       "q": "La compensation de lysocline CaCO₃ dans l'océan signifie que :",
       "opts": [
-        "En dessous d'une profondeur critique (la lysocline), les coquilles carbonatées commencent à se dissoudre",
+        "La dissolution du carbonate s’intensifie sous une certaine profondeur.",
         "La salinité de l'eau de mer augmente continûment avec la profondeur",
         "Le CO₂ dissous est produit en continu au niveau des dorsales océaniques",
         "Les foraminifères planctoniques vivent exclusivement à grande profondeur"
@@ -501,7 +501,7 @@ QDB[18] = {
       "q": "Le cycle du silicium (Si) est couplé au paléoclimat via :",
       "opts": [
         "Uniquement par la production biologique de diatomées dans l'océan",
-        "Par l'altération des silicates, qui consomme du CO₂ et régule le climat sur les temps géologiques (cycle de Urey)",
+        "L’altération des silicates consomme du CO₂ sur de longues durées.",
         "Par le dégazage mantellique direct de silice sous forme gazeuse",
         "Par la précipitation de cherts dans les bassins sédimentaires profonds"
       ],
@@ -562,7 +562,7 @@ QDB[18] = {
       "uid": "fr-18-047",
       "q": "Les terrasses coralliennes fossiles de la Barbade ont notamment permis à Fairbanks (1989) de reconstituer :",
       "opts": [
-        "La courbe de remontée du niveau marin depuis le Dernier Maximum Glaciaire, datée par U-Th",
+        "La remontée du niveau marin depuis la dernière glaciation.",
         "La composition chimique de l'atmosphère au Crétacé",
         "La température des eaux profondes océaniques actuelles",
         "L'âge des premiers récifs coralliens apparus sur Terre"
@@ -637,7 +637,7 @@ QDB[18] = {
         "Le début des toutes premières glaciations de l'hémisphère nord",
         "La disparition complète et définitive de la calotte antarctique",
         "L'apparition évolutive des premiers foraminifères benthiques",
-        "Le passage d'une périodicité des cycles glaciaires de 41 000 ans (obliquité) à 100 000 ans (excentricité)"
+        "Le passage de cycles dominants de 41 000 ans à environ 100 000 ans."
       ],
       "c": 3,
       "e": "Avant ~1 Ma, les cycles étaient dominés par l'obliquité (41 ka) ; après, par l'excentricité (100 ka)."
@@ -683,12 +683,12 @@ QDB[18] = {
       "q": "L'Oligocène glaciation (Oi-1, ~34 Ma) a été déclenchée par :",
       "opts": [
         "La seule chute rapide et relativement isolée de la concentration atmosphérique en CO₂",
-        "L'ouverture du passage de Drake, qui a permis le courant circumpolaire antarctique et isolé thermiquement le continent",
+        "Une combinaison de baisse du CO₂ et de changements de circulation.",
         "Une série prolongée d'éruptions volcaniques particulièrement majeures et globales",
         "Le maximum orbital de l'obliquité terrestre atteint précisément à cette époque"
       ],
       "c": 1,
-      "e": "La formation du courant circumpolaire (~34 Ma) a thermiquement isolé l'Antarctique. Le rôle relatif de la tectonique et du CO₂ reste débattu."
+      "e": "L’installation de la glaciation antarctique vers 34 Ma est liée à une baisse du CO₂ et à des changements de circulation. L’ouverture des passages océaniques intervient dans cette évolution, sans constituer une cause unique."
     },
     {
       "uid": "fr-18-058",
@@ -697,7 +697,7 @@ QDB[18] = {
         "Des variations simultanées et synchrones de l'insolation dans les deux hémisphères",
         "Des éruptions volcaniques survenant de façon synchrone aux deux pôles",
         "Des variations du champ géomagnétique affectant les deux hémisphères",
-        "Le ralentissement de l'AMOC refroidit l'Atlantique Nord tandis que la chaleur s'accumule et réchauffe l'Atlantique Sud"
+        "Une redistribution interhémisphérique de chaleur liée à la circulation atlantique."
       ],
       "c": 3,
       "e": "Quand l'AMOC ralentit (événements de Heinrich), moins de chaleur est exportée vers le nord, s'accumulant dans le sud (Antarctique se réchauffe)."
@@ -780,7 +780,7 @@ QDB[18] = {
       "uid": "fr-18-065",
       "q": "La paléothermométrie aux gaz rares dissous dans les eaux souterraines anciennes repose sur le principe que :",
       "opts": [
-        "La solubilité des gaz rares (Ne, Ar, Kr, Xe) dans l'eau dépend de la température au moment de la recharge de la nappe",
+        "La solubilité des gaz dépend de la température de recharge.",
         "Les gaz rares se désintègrent radioactivement à une vitesse connue",
         "Les gaz rares réagissent chimiquement avec les carbonates dissous",
         "La concentration en gaz rares ne dépend que de la profondeur de l'aquifère"
@@ -925,12 +925,12 @@ QDB[18] = {
       "q": "La controverse sur la sensibilité climatique équilibrée (ECS) porte sur :",
       "opts": [
         "La définition exacte et universelle du forçage radiatif induit par le CO₂",
-        "Sa valeur réelle, comprise entre 1,5 et 4,5°C par doublement de CO₂, et le rôle des nuages dans les rétroactions",
+        "Les rétroactions, notamment nuageuses, qui déterminent l’ampleur du réchauffement.",
         "La mesure précise du δ¹⁸O dans les archives glaciaires polaires anciennes",
         "La datation exacte et précise des événements de Heinrich dans l'Atlantique Nord"
       ],
       "c": 1,
-      "e": "L'ECS reste incertaine à cause des nuages (rétroaction positive ou négative ?). L'IPCC AR6 donne une plage de 2,5–4°C (valeur centrale 3°C)."
+      "e": "L’ECS est le réchauffement d’équilibre après doublement du CO₂. Les rétroactions, notamment nuageuses, contribuent aux incertitudes. Le GIEC AR6 estime sa plage probable à 2,5–4 °C et sa meilleure estimation à 3 °C."
     },
     {
       "uid": "fr-18-078",
@@ -938,7 +938,7 @@ QDB[18] = {
       "opts": [
         "Un refroidissement global soudain de plusieurs degrés en quelques siècles",
         "Une extinction majeure et rapide des foraminifères calcifiants",
-        "Une injection massive de carbone isotopiquement léger, d'origine volcanique ou par des clathrates de méthane",
+        "L’ajout de grandes quantités de carbone pauvre en ¹³C.",
         "Une augmentation généralisée de la productivité océanique globale"
       ],
       "c": 2,
@@ -961,7 +961,7 @@ QDB[18] = {
       "q": "La variabilité du champ géomagnétique influence le paléoclimat via :",
       "opts": [
         "Un effet thermique direct et mesurable du champ magnétique sur l'atmosphère",
-        "La modulation du flux de rayons cosmiques galactiques, pouvant affecter la nucléation des nuages (hypothèse Svensmark)",
+        "Une modulation du flux cosmique, dont l’effet climatique reste discuté.",
         "Le déplacement direct et rapide des zones climatiques vers les pôles terrestres",
         "Une modification mesurable et durable de l'axe de rotation propre de la Terre"
       ],
@@ -983,7 +983,7 @@ QDB_EN[18] = {
         "Measurement of the past salinity of bottom ocean waters",
         "Direct dating of sediments by radioactive decay",
         "Estimation of the primary productivity of the water column",
-        "Reconstruction of past ocean temperatures, since Mg substitutes for Ca as a function of temperature"
+        "Foraminiferal calcification temperatures."
       ],
       "c": 3,
       "e": "The Mg/Ca ratio in foraminiferal shells is a chemical thermometer for bottom and surface waters."
@@ -1311,7 +1311,7 @@ QDB_EN[18] = {
       "q": "The Snowball Earth hypothesis (Hoffman et al. 1998) proposes that:",
       "opts": [
         "Earth was entirely ice-covered as early as the Early Cambrian",
-        "Earth was entirely covered in ice during the Neoproterozoic, around 710 Ma and again around 635 Ma",
+        "Extensive glaciation reaching low latitudes during the Neoproterozoic.",
         "All continents were covered in ice during the Ordovician",
         "The Antarctic ice sheet entirely disappeared during the Jurassic"
       ],
@@ -1401,12 +1401,12 @@ QDB_EN[18] = {
       "q": "The Oligocene glaciation (Oi-1, ~34 Ma) was triggered by:",
       "opts": [
         "A rapid, relatively isolated drop in atmospheric CO₂ concentration alone",
-        "The opening of the Drake Passage, which enabled the Antarctic Circumpolar Current and thermally isolated the continent",
+        "A combination of declining CO₂ and changes in ocean circulation.",
         "A prolonged series of particularly major, global volcanic eruptions",
         "The orbital maximum of Earth's obliquity reached precisely at that time"
       ],
       "c": 1,
-      "e": "The formation of the circumpolar current (~34 Ma) thermally isolated Antarctica. The relative roles of tectonics and CO₂ remain debated."
+      "e": "Antarctic glaciation near 34 Ma involved declining atmospheric CO₂ and changes in circulation. Ocean gateway evolution contributed, but is not a single sufficient cause."
     },
     {
       "tid": 18,
@@ -1431,12 +1431,12 @@ QDB_EN[18] = {
       "q": "The controversy over equilibrium climate sensitivity (ECS) concerns:",
       "opts": [
         "The exact, universal definition of CO₂-induced radiative forcing",
-        "Its actual value, estimated between 1.5 and 4.5°C per doubling of CO₂, and the role of clouds in feedbacks",
+        "The feedbacks, particularly clouds, governing warming magnitude.",
         "The precise measurement of δ¹⁸O in ancient ice archives",
         "The exact, precise dating of Heinrich events in the North Atlantic"
       ],
       "c": 1,
-      "e": "ECS remains uncertain because of clouds (positive or negative feedback?). IPCC AR6 gives a range of 2.5–4°C (central value 3°C)."
+      "e": "ECS is equilibrium warming after a doubling of CO₂. Feedbacks, particularly clouds, contribute to uncertainty. IPCC AR6 assesses a likely range of 2.5–4 °C and a best estimate of 3 °C."
     },
     {
       "tid": 18,
@@ -1490,7 +1490,7 @@ QDB_EN[18] = {
       "uid": "en-18-035",
       "q": "The 800-ka CO₂ reconstruction from the EPICA ice cores shows:",
       "opts": [
-        "Oscillations between roughly 180 ppm during glacials and 280 ppm during interglacials, never exceeded before the industrial era",
+        "Glacial–interglacial variations of roughly 180–280 ppm.",
         "Values that remained stable around 280 ppm throughout the entire period studied",
         "CO₂ rising steadily and continuously over the last 800,000 years, with no oscillation",
         "Values above 400 ppm observed during the warmest interglacials"

@@ -90,7 +90,7 @@ QDB[13] = {
       "uid": "fr-13-008",
       "q": "Qu'étudie la géologie de l'ingénieur (géotechnique) ?",
       "opts": [
-        "Les propriétés mécaniques des sols et des roches en vue de la conception des ouvrages (fondations, tunnels, talus)",
+        "Le comportement des terrains en relation avec les ouvrages.",
         "La composition chimique et cristalline des minéraux constitutifs des roches",
         "La formation des chaînes de montagnes à l'échelle des temps géologiques",
         "La classification des fossiles présents dans les couches sédimentaires"
@@ -248,7 +248,7 @@ QDB[13] = {
       "opts": [
         "Uniquement le débit à pomper, calculé à partir de la perméabilité moyenne de l'aquifère",
         "Uniquement la stabilité de la fouille, sans considérer les effets sur les bâtiments voisins",
-        "Les tassements différentiels des structures voisines causés par l'augmentation des contraintes effectives lors du rabattement",
+        "Les déformations induites chez les voisins par le changement de pression d’eau.",
         "La seule perméabilité des sables, mesurée par un essai de pompage d'essai préalable"
       ],
       "c": 2,
@@ -260,7 +260,7 @@ QDB[13] = {
       "opts": [
         "Uniquement la résistance à la poussée active exercée par le remblai sur l'écran",
         "Uniquement les propriétés du sol de fondation, sans considérer la poussée des terres",
-        "La stabilité globale (rotation/translation), la résistance structurelle et les déformations admissibles pour les structures voisines",
+        "Les stabilités, la résistance du mur et les déplacements admissibles.",
         "La conformité aux normes d'accessibilité, sans vérification de la stabilité géotechnique"
       ],
       "c": 2,
@@ -295,7 +295,7 @@ QDB[13] = {
       "q": "L'interaction sol-structure (ISS) est particulièrement importante pour :",
       "opts": [
         "Les fondations sur roche uniquement, où le sol est considéré comme indéformable",
-        "Les ouvrages fondés sur sols mous où la déformation du sol modifie les efforts dans la structure (redistribution de moments)",
+        "Les ouvrages où les déformations du sol influencent celles de la structure.",
         "Les seules structures légères, peu sensibles aux tassements différentiels du sol",
         "Les ponts uniquement, en raison de leurs charges concentrées sur les piles"
       ],
@@ -512,7 +512,7 @@ QDB[13] = {
       "uid": "fr-13-043",
       "q": "Le coefficient de réactivité alcalis-granulats peut être évalué par :",
       "opts": [
-        "L'essai accéléré de mortier (ASTM C1260, 16 jours à 80°C) et l'essai de performance sur béton (ASTM C1293, 1 an à 38°C)",
+        "Des essais d’expansion accélérés sur mortier et de performance sur béton.",
         "Uniquement par observation visuelle des fissures, sans essai en laboratoire",
         "L'essai d'expansion libre, réalisé sans confinement ni contrôle de température",
         "La mesure de la teneur en alcalins du ciment seul, sans tenir compte des granulats"
@@ -528,7 +528,7 @@ QDB[13] = {
       "opts": [
         "Uniquement la résistance à la compression simple de la roche intacte",
         "La seule orientation des discontinuités par rapport à l'ouvrage projeté",
-        "La résistance de la roche intacte, le RQD, l'espacement et l'état des discontinuités, et les conditions hydrauliques",
+        "La résistance, la fracturation, les discontinuités et l’eau.",
         "La seule profondeur de l'ouvrage sous la surface du terrain naturel"
       ],
       "c": 2,
@@ -613,7 +613,7 @@ QDB[13] = {
         "La nature du matériau de fondation, béton armé ou non armé",
         "Le type d'essai en place utilisé, pressiomètre ou pénétromètre",
         "La profondeur d'ancrage minimale imposée à toute fondation",
-        "La manière et le moment d'application des coefficients partiels sur actions, propriétés et résistances"
+        "L’application des facteurs partiels aux actions, paramètres et résistances."
       ],
       "c": 3,
       "e": "Les Design Approaches DA1, DA2 et DA3 de l'EC7 se distinguent par la façon dont les coefficients partiels sont appliqués — sur les actions, sur les propriétés des matériaux ou sur les résistances — et à quel stade du calcul."
@@ -622,7 +622,7 @@ QDB[13] = {
       "uid": "fr-13-052",
       "q": "En contexte karstique, la reconnaissance géotechnique doit particulièrement rechercher :",
       "opts": [
-        "La présence de cavités de dissolution et de zones décomprimées pouvant provoquer des effondrements localisés",
+        "Des cavités et des zones fragilisées par dissolution.",
         "La seule présence de nappes phréatiques profondes dans le massif calcaire",
         "La teneur en matière organique des sols superficiels du site",
         "La résistance au gel des matériaux de surface du terrain naturel"
@@ -709,7 +709,7 @@ QDB[13] = {
         "En négligeant toutes les forces inter-tranches, comme dans la méthode de Fellenius",
         "En analysant uniquement la tranche la plus critique, sans équilibre global de la pente",
         "Par simulation numérique uniquement, sans découpage en tranches ni calcul analytique",
-        "En équilibrant les forces de résistance et motrices sur des tranches avec correction des forces intertranche verticales"
+        "Par une méthode de tranches satisfaisant l’équilibre des moments avec des hypothèses intertranches."
       ],
       "c": 3,
       "e": "Bishop simplifié (1955) suppose des forces inter-tranches horizontales nulles — très utilisé car il donne des FS précis pour les ruptures circulaires."
@@ -925,7 +925,7 @@ QDB[13] = {
       "q": "La rhéologie des argiles sous chargement cyclique (fatigue géotechnique) est critique pour :",
       "opts": [
         "Les seuls barrages en terre, soumis à des cycles répétés de vidange et de remplissage saisonniers",
-        "Les fondations des éoliennes offshore, sollicitées par des millions de cycles pouvant causer un tassement progressif non classique",
+        "Les ouvrages soumis à des chargements répétés, notamment offshore.",
         "Les tunnels sans charge dynamique, où seule s'applique la charge statique permanente du terrain",
         "Les remblais autoroutiers statiques, soumis uniquement aux charges du trafic routier journalier"
       ],
@@ -963,7 +963,7 @@ QDB[13] = {
         "L'abandon du calcul aux états limites au profit d'une approche purement déterministe",
         "La suppression des coefficients partiels, remplacés par un coefficient global unique",
         "Une classification plus simple des sols, réduite à deux catégories principales",
-        "Une approche par niveaux de fiabilité (reliability-based design) et une meilleure harmonisation avec EC0/EC1 pour les actions géologiques"
+        "Une prise en compte plus explicite de la fiabilité et de la connaissance du terrain."
       ],
       "c": 3,
       "e": "EC7 rev. 2024-2025 renforce l'approche probabiliste, simplifie les approches de calcul (de 3 à 2) et améliore la gestion des incertitudes géologiques."
@@ -1252,7 +1252,7 @@ QDB_EN[13] = {
       "opts": [
         "Only the resistance to active earth pressure exerted by the backfill on the wall",
         "Only the properties of the foundation soil, without considering earth pressure",
-        "Overall stability (rotation/translation), structural strength, and allowable deformations for neighboring structures",
+        "Stability, structural resistance and acceptable movements.",
         "Compliance with accessibility standards, without any geotechnical stability check"
       ],
       "c": 2,
@@ -1552,7 +1552,7 @@ QDB_EN[13] = {
       "opts": [
         "The pile has no influence on the soil beyond its tip, regardless of its length",
         "The zone of influence is identical for all soil types, sandy or clayey",
-        "Stresses transmitted by the pile affect the soil up to 2–3 diameters around it — crucial for pile group interactions",
+        "The pile changes stresses in surrounding soil, affecting neighboring piles.",
         "The influence is purely vertical, with no lateral effect on neighboring piles"
       ],
       "c": 2,
@@ -1565,7 +1565,7 @@ QDB_EN[13] = {
       "uid": "en-13-040",
       "q": "The alkali-aggregate reactivity coefficient can be evaluated by:",
       "opts": [
-        "The accelerated mortar bar test (ASTM C1260, 16 days at 80°C) and the concrete performance test (ASTM C1293, 1 year at 38°C)",
+        "Expansion tests on mortar and concrete.",
         "Only visual observation of cracking, without any laboratory test",
         "The free expansion test, carried out without confinement or temperature control",
         "Measurement of the cement's alkali content alone, without regard to the aggregates"
@@ -1836,7 +1836,7 @@ QDB_EN[13] = {
       "q": "The Lugeon test, carried out in a borehole in a rock mass, measures:",
       "opts": [
         "The uniaxial compressive strength of the rock in place",
-        "The permeability of the fractured rock mass by injecting water under pressure between packers",
+        "The rock mass’s water uptake during pressure injection between packers.",
         "The deformation modulus of the rock by expanding a probe",
         "The propagation velocity of seismic waves in the rock mass"
       ],

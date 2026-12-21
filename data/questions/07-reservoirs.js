@@ -1501,7 +1501,7 @@ QDB_EN[7] = {
       "uid": "en-07-034",
       "q": "The formation volume factor (FVF, Bo) of a crude oil measures:",
       "opts": [
-        "The ratio of volume at reservoir conditions to volume at standard conditions, which is greater than 1",
+        "Reservoir-condition volume divided by standard-condition volume.",
         "The dynamic viscosity of the oil measured at reservoir conditions",
         "The density of the oil measured at standard surface conditions",
         "The gas-oil ratio (GOR) measured at surface conditions"
@@ -1791,7 +1791,7 @@ QDB_EN[7] = {
         "Only calculate surface subsidence, without accounting for stresses at depth",
         "Entirely replace well tests with a purely analytical model",
         "Calculate reserves in place from material balance alone, without an associated mechanical model",
-        "Predict reservoir compaction, fault reactivation, and wellbore integrity, by coupling a flow simulator with a mechanical simulator"
+        "Predict deformation and its effects on faults and wells."
       ],
       "c": 3,
       "e": "Geomechanical coupling is critical for overpressured (HPHT) reservoirs, compacting reservoirs (North Sea chalk), CO2 storage, and waste injection."
@@ -1806,7 +1806,7 @@ QDB_EN[7] = {
         "The spatial variation of total porosity, independent of the permeability distribution",
         "The lateral distribution of fluids in the reservoir, measured by resistivity logs",
         "The tortuosity of the pore throats, derived from the capillary pressure curve (MICP)",
-        "The heterogeneity of vertical permeability: Vdp = (k50-k84)/k50, ranging from 0 (homogeneous) to 1 (highly heterogeneous)"
+        "The spread of the permeability distribution."
       ],
       "c": 3,
       "e": "Vdp quantifies the permeability variation of a layered reservoir — a Vdp > 0.7 indicates strong heterogeneity requiring an adapted production strategy (WAG, polymer flooding)."
@@ -1895,7 +1895,7 @@ QDB_EN[7] = {
       "opts": [
         "The complete replacement of physical laboratory testing, making core analysis unnecessary",
         "The measurement of only the total porosity of the sample, without access to dynamic flow properties",
-        "Numerical simulation of flow within 3D micro-CT images of cores, to compute porosity and permeabilities as a complement to physical measurements",
+        "Simulating flow through three-dimensional images of pore space.",
         "The imaging of only large natural fractures at the scale of the entire oil field"
       ],
       "c": 2,
@@ -1986,7 +1986,7 @@ QDB_EN[7] = {
       "q": "4D (time-lapse) seismic reservoir monitoring detects changes by:",
       "opts": [
         "Directly and continuously measuring pore pressure with permanent downhole sensors",
-        "Comparing seismic attributes between two surveys acquired several years of production apart, which reveals changes in saturation and pressure",
+        "Comparing repeated surveys for pressure- and saturation-related changes.",
         "Entirely replacing the usual surveillance well logs with a surface-based seismic monitoring program",
         "Mapping only the initial reservoir lithology, prior to any production"
       ],

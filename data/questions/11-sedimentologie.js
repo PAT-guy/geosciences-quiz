@@ -500,7 +500,7 @@ QDB[11] = {
       "uid": "fr-11-042",
       "q": "La diagenèse éogénétique se distingue de la mésogénèse par :",
       "opts": [
-        "L'éogénèse opère près de la surface sous l'influence des eaux météoriques ; la mésogénèse en profondeur avec les eaux de formation",
+        "Une diagenèse superficielle précoce, distincte de celle d’enfouissement.",
         "La mésogénèse est systématiquement plus récente dans le temps géologique que l'éogénèse",
         "L'éogénèse implique uniquement la compaction mécanique, sans aucune dissolution ni cimentation",
         "La mésogénèse opère précisément à l'interface eau-sédiment, dès les tout premiers centimètres"
@@ -927,7 +927,7 @@ QDB[11] = {
         "Le Soleil primitif était en réalité plus chaud qu'aujourd'hui, expliquant la présence d'eau liquide",
         "Les archives sédimentaires précambriennes n'existent tout simplement pas avant 2,5 milliards d'années",
         "La Terre était entièrement recouverte de glace au Précambrien, empêchant toute eau liquide stable",
-        "Malgré un soleil ~30% moins lumineux il y a 4 Ga, les archives sédimentaires indiquent de l'eau liquide, imposant un fort effet de serre"
+        "De l’eau liquide sous un Soleil moins lumineux."
       ],
       "c": 3,
       "e": "Des teneurs élevées de CO₂, CH₄ et N₂ (pression ~2× actuelle) auraient maintenu les températures au-dessus de 0°C malgré le faible ensoleillement."
@@ -1567,7 +1567,7 @@ QDB_EN[11] = {
       "opts": [
         "Dolomite only forms at depth, under high pressure and elevated temperature",
         "Dolomite is more soluble than calcite, which would prevent its long-term preservation",
-        "Dolomite is abundant in ancient geological archives but nearly absent from modern marine precipitates despite supersaturated seawater",
+        "Dolomite is common in old rocks but rarely precipitates in modern seawater.",
         "Dolomite does not exist in metamorphic rocks, unlike recrystallized calcite"
       ],
       "c": 2,

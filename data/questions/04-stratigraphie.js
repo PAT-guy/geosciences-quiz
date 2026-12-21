@@ -1685,7 +1685,7 @@ QDB_EN[4] = {
       "q": "Cyclostratigraphy uses Milankovitch cycles to:",
       "opts": [
         "Directly measure the present-day erosion rates of continental relief",
-        "Calibrate time scales by counting orbital cycles recorded in sediments (eccentricity, obliquity, precession)",
+        "Build a chronology from orbital variations recorded in sediments.",
         "Correlate volcanic series only, which by nature lack any orbital signal",
         "Specifically identify ignimbrite eruptions within the sedimentary column"
       ],

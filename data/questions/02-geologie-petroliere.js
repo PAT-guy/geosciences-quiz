@@ -707,7 +707,7 @@ QDB[2] = {
         "Uniquement de la profondeur d'enfouissement atteinte",
         "La seule présence d'hydrocarbures déjà en place",
         "L'absence totale de couverture imperméable efficace",
-        "Une compaction non drainée, la génération de fluides ou des contraintes tectoniques."
+        "Une production de pression plus rapide que sa dissipation."
       ],
       "c": 3,
       "e": "Les surpressions (pression pore > hydrostatique) sont des risques majeurs en forage (kick, blowout). Elles se détectent par sismique (D-exponent, vitesse Vp anormalement basse)."
@@ -829,7 +829,7 @@ QDB[2] = {
         "La densité de forage observée dans la région étudiée",
         "La température mesurée de l'aquifère profond ciblé",
         "La viscosité dynamique µ du fluide injecté en profondeur",
-        "La hausse de pression interstitielle réduit la contrainte normale effective sur les failles."
+        "La réduction de la contrainte effective par la pression des fluides."
       ],
       "c": 3,
       "e": "ΔPp réduit (σn-Pp) → glissement si τ >= C + σn_eff×tan(φ). Risque évalué par volume/débit injectés."
@@ -2429,7 +2429,7 @@ QDB_EN[2] = {
       "q": "The SAGD (Steam Assisted Gravity Drainage) process uses:",
       "opts": [
         "The injection of supercritical CO₂ into the reservoir",
-        "Two stacked horizontal wells, steam injected in the upper one, drainage from the lower one",
+        "Steam injection above a producing horizontal well.",
         "Hydraulic fracturing of the bitumen reservoir",
         "Gravity alone, with no steam injection whatsoever"
       ],

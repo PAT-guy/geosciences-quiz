@@ -1402,7 +1402,7 @@ QDB_EN[21] = {
       "opts": [
         "He discovered the first workable coal mines in Yorkshire, before becoming a canal engineer",
         "He invented the petrographic microscope used to observe rock thin sections in polarized light",
-        "He produced the first geological map of England (1815) and established the principle of identifying sedimentary layers by their characteristic fossils",
+        "He mapped England’s geology and correlated strata using fossils.",
         "He proposed the first systematic classification of igneous rocks by composition, later adopted in petrology"
       ],
       "c": 2,
@@ -1446,7 +1446,7 @@ QDB_EN[21] = {
       "q": "How did the IODP (International Ocean Discovery Program) and its predecessors (DSDP, ODP) transform geology?",
       "opts": [
         "They only mapped the topography of mid-ocean ridges, without ever drilling or coring",
-        "They made it possible to drill and analyze seafloor cores confirming ridge spreading, reconstructing paleoclimates, and sampling the deep biosphere",
+        "Ocean cores document spreading, past climate and deep life.",
         "They only concerned shallow passive continental margins, leaving the deep abyssal seafloor completely unexplored",
         "Their results were kept confidential for the program's first twenty years, before being released academically"
       ],
@@ -1462,7 +1462,7 @@ QDB_EN[21] = {
       "uid": "en-21-021",
       "q": "What was Theophrastus's essential contribution (~315 BCE) to geology?",
       "opts": [
-        "The earliest known mineralogical treatise (Περὶ λίθων, On Stones), classifying stones and minerals by their properties",
+        "A treatise describing stones and minerals through their properties.",
         "The earliest known geological map, made to locate Egyptian gold mines",
         "The principle of superposition of layers, stated well before Sténon",
         "The discovery of the natural radioactivity of radioactive minerals"
@@ -1718,7 +1718,7 @@ QDB_EN[21] = {
       "q": "What does the 'plate tectonics revolution' in the geosciences (1965–1975) refer to?",
       "opts": [
         "An environmentalist movement to preserve notable geosites that emerged in reaction to intensive mining",
-        "The rapid, near-universal acceptance of plate tectonics by the geoscience community, transforming geology into a science unified by a single global paradigm",
+        "Adoption of plate tectonics as a shared explanatory framework.",
         "The revolution in rock chemical analysis made possible by the widespread adoption of X-ray fluorescence in the laboratory",
         "The introduction of the first computers into geology laboratories, making field data processing easier"
       ],
@@ -1945,7 +1945,7 @@ QDB_EN[21] = {
       "q": "Global digital geological mapping (OneGeology, GeoMapApp) has transformed practice by enabling:",
       "opts": [
         "The total replacement of field geologists with online-accessible digital databases",
-        "Immediate access to harmonized worldwide geological data, multi-layer overlay, and real-time integration of field data into collaborative 3D models",
+        "Access to harmonized maps and overlays with other datasets.",
         "Automatic and reliable dating of all geological formations by artificial intelligence without human validation",
         "Reliable prediction of mineral deposits without any exploration campaign or supplementary field verification"
       ],
@@ -2035,7 +2035,7 @@ QDB_EN[21] = {
       "q": "The rise of geoinformatics (1990s-2000s) transformed geology by:",
       "opts": [
         "The near-total elimination of fieldwork campaigns, entirely replaced by remote data processing",
-        "The integration of GIS, 3D numerical modeling, satellite image processing, and simulation of geological processes — making quantitative what was qualitative",
+        "The joint use of GIS, numerical models and satellite imagery.",
         "Merely improving the graphics of already existing topographic maps, with no new spatial analysis capability",
         "The complete, unsupervised automation of geological mapping, rendering the geologist's judgment obsolete"
       ],
@@ -2246,7 +2246,7 @@ QDB_EN[21] = {
       "uid": "en-21-073",
       "q": "The history of the discovery of the deep biosphere illustrates how:",
       "opts": [
-        "A heterodox idea (microbial life in rocks several km deep, without light) became a major paradigm within 20 years thanks to IODP drilling and DNA analysis",
+        "Drilling and molecular analyses revealed microbial life deep underground.",
         "The deep biosphere was in fact well documented and widely accepted by the community since the 19th century",
         "All known forms of life would absolutely require direct access to sunlight to survive over the long term",
         "Microorganisms could under no circumstances survive beyond 100 m depth in the continental crust"
@@ -2384,7 +2384,7 @@ QDB_EN[21] = {
       "q": "How did the discovery of the K-Pg iridium layer (Alvarez, 1980) transform the paleontology of mass extinctions?",
       "opts": [
         "It would have definitively proven that all mass extinctions result from an impact",
-        "It introduced astronomical catastrophes (impacts) as valid extinction agents, revolutionizing a debate dominated by Darwinian gradualism",
+        "It established a testable link between an impact and a mass extinction.",
         "It would have allowed all mass extinctions to be dated thanks to their own iridium layer",
         "It would have confirmed that Deccan volcanism is the sole cause of the K-Pg extinction"
       ],
@@ -2400,7 +2400,7 @@ QDB_EN[21] = {
       "opts": [
         "Direct dating of minerals via a mass spectrometry method built into the portable analyzer",
         "The complete and definitive replacement of optical microscope petrography, now deemed obsolete for identification",
-        "Automatic identification of minerals at scale from massive databases — enabling planetary mineralogical mapping and the predictive discovery of new minerals",
+        "Automated classification of spectra associated with rocks and minerals.",
         "Complete thermodynamic modeling of mineral assemblages stable at high pressure and high temperature"
       ],
       "c": 2,
@@ -2413,7 +2413,7 @@ QDB_EN[21] = {
       "uid": "en-21-084",
       "q": "Why is the confirmation of the Chicxulub crater (1991) by offshore drilling a decisive step beyond Alvarez's iridium layer?",
       "opts": [
-        "It identifies the physical source of the impact (a circular structure 180 km in diameter in Yucatan, age 66 Ma) — turning a geochemical hypothesis into a verifiable geological reality",
+        "It identifies a physical impact structure of the appropriate age.",
         "It simply reveals that the impact occurred at sea rather than on an emerged continent, contrary to expectations",
         "It definitively proves that the impactor was an icy comet rather than a classic dense rocky asteroid, an interpretation now largely outdated",
         "It only allows the event to be dated to within about a thousand years, without precise location, a hypothesis since largely revised by later data"
@@ -2533,7 +2533,7 @@ QDB_EN[21] = {
       "uid": "en-21-092",
       "q": "The question of open access to global geoscience data raises the problem of:",
       "opts": [
-        "Balancing the sharing of knowledge (open science, FAIR data) against the commercial interests of the mining and oil industries that fund much of geological data acquisition",
+        "Balancing knowledge sharing with legitimate restrictions on data.",
         "The persistent technical impossibility, even today, of effectively sharing very large volumes of digital geological data",
         "The total lack of scientific interest that industrial subsurface data would supposedly hold for academic research, according to this view",
         "The systematic and supposedly indisputable superiority of industrial data over data produced in an open, collaborative academic setting"

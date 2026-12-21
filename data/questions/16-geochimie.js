@@ -310,7 +310,7 @@ QDB[16] = {
       "opts": [
         "Elle ne dépend que de la roche directement sous le point de prélèvement",
         "Elle mesure exclusivement les éléments majeurs, jamais les éléments traces",
-        "Elle intègre la signature géochimique de tout le bassin versant amont, y compris des minéralisations cachées",
+        "Les sédiments intègrent des apports du bassin versant amont.",
         "Elle nécessite un forage profond pour chaque échantillon prélevé"
       ],
       "c": 2,
@@ -417,7 +417,7 @@ QDB[16] = {
       "q": "La géochimie des éléments en trace distingue les MORB des OIB par :",
       "opts": [
         "Les OIB sont systématiquement plus riches en SiO₂ que les MORB, quelle que soit la localisation géographique",
-        "Les OIB ont des rapports Nb/Y et Zr/Y plus élevés et des spectres de terres rares plus enrichis — signature d'une source mantellique moins appauvrie (plume)",
+        "Des signatures en éléments traces reflétant des sources et des processus différents.",
         "Les MORB possèdent davantage d'éléments incompatibles que les OIB, contrairement à l'observation habituelle des données",
         "MORB et OIB sont géochimiquement identiques en tous points, la distinction n'étant que d'ordre purement tectonique"
       ],
@@ -514,7 +514,7 @@ QDB[16] = {
       "uid": "fr-16-043",
       "q": "En hydrogéochimie, l'estimation du temps de résidence moyen d'un aquifère par traceurs environnementaux (³H/³He, CFC, SF6) est limitée par :",
       "opts": [
-        "L'hypothèse d'un flux piston uniforme, alors que les aquifères réels mélangent souvent des eaux d'âges différents",
+        "Le mélange d’eaux de plusieurs âges et les hypothèses du modèle.",
         "L'impossibilité totale de mesurer le tritium dans les eaux souterraines modernes",
         "L'absence de toute production atmosphérique connue pour ces traceurs",
         "La stabilité chimique infinie de ces composés en tout contexte redox"
@@ -562,7 +562,7 @@ QDB[16] = {
       "uid": "fr-16-047",
       "q": "Dans les sols latéritiques, le fractionnement du rapport terres rares légères/lourdes (ETRL/ETRH) reflète principalement :",
       "opts": [
-        "Une mobilité différentielle des ETR légères et lourdes selon le pH et les complexants lors de l'altération tropicale",
+        "La mobilité relative des éléments pendant l’altération.",
         "Une homogénéisation totale de toutes les terres rares en contexte supergène",
         "L'âge absolu de la latérite, déterminé directement par ce rapport",
         "La seule composition de la roche mère, sans influence de l'altération"
@@ -624,7 +624,7 @@ QDB[16] = {
       "opts": [
         "εNd mesure directement la température de dépôt des sédiments au moment de leur formation",
         "εNd ne varie pas de façon significative d'une source géologique à l'autre, quelle qu'elle soit",
-        "εNd reflète l'âge moyen des matériaux source — croûtes anciennes (très négatif) vs matériaux mantelliques jeunes (≈0 ou positif)",
+        "La signature des sources crustales ou mantelliques.",
         "εNd indique uniquement la provenance des métaux lourds dissous dans les sédiments analysés"
       ],
       "c": 2,
@@ -670,7 +670,7 @@ QDB[16] = {
       "uid": "fr-16-056",
       "q": "Le modèle de spéciation chimique PHREEQC permet de calculer :",
       "opts": [
-        "Les indices de saturation, la spéciation des ions et la mobilité des métaux en fonction des conditions redox, pH, T et composition de l'eau",
+        "La spéciation et les équilibres eau–minéraux selon la composition et les conditions.",
         "Uniquement les concentrations totales mesurées directement par le laboratoire d'analyse chimique",
         "La perméabilité des aquifères, déterminée à partir d'essais de pompage réalisés sur le terrain",
         "Les isotopes stables présents dans les eaux, sans considération de leur spéciation chimique associée"
@@ -864,13 +864,13 @@ QDB[16] = {
       "uid": "fr-16-072",
       "q": "L'anomalie positive de Ce dans les sédiments marins néoprotérozoïques indique :",
       "opts": [
-        "Un appauvrissement en oxygène des eaux de fond (Ce³⁺ stable en milieu réducteur, contrairement à Ce⁴⁺ précipité en conditions oxiques)",
+        "Des processus redox affectant le cérium, à interpréter selon la phase analysée.",
         "Un enrichissement en terres rares légères par rapport aux terres rares lourdes du spectre analysé",
         "Une source volcanique directe, sans aucune influence du potentiel redox de la colonne d'eau",
         "Un paléoclimat chaud, totalement indépendant des conditions d'oxygénation de la colonne d'eau"
       ],
       "c": 0,
-      "e": "En conditions oxiques modernes, Ce⁴⁺ est précipité (anomalie Ce négative dans l'eau de mer oxique). Des anomalies Ce positives indiquent des océans anoxiques anciens."
+      "e": "Le cérium change de comportement avec les conditions redox. Une anomalie dans l’eau, un carbonate ou un oxyde de fer-manganèse n’a pas la même signification. L’interprétation doit préciser le support analysé et contrôler les apports détritiques."
     },
     {
       "uid": "fr-16-073",
@@ -878,7 +878,7 @@ QDB[16] = {
       "opts": [
         "Si la Terre a totalement perdu ses éléments volatils dès sa formation initiale, avant même l'accrétion planétaire",
         "Si les PGE sont exclusivement d'origine mantellique primordiale, sans aucun apport tardif d'origine externe",
-        "Si les PGE et l'eau terrestre proviennent d'une accrétion tardive de chondrites carbonées, ou d'une répartition inefficace lors de la ségrégation noyau-manteau",
+        "L’origine et la quantité des éléments sidérophiles apportés après la formation du noyau.",
         "Si la composition de la late veneer est strictement identique à celle du manteau lunaire échantillonné par Apollo"
       ],
       "c": 2,
@@ -961,7 +961,7 @@ QDB[16] = {
       "q": "Le paradoxe de la composition des MORB versus la composition du manteau primitif indique :",
       "opts": [
         "Que le manteau est parfaitement homogène sur l'ensemble de son volume, sans domaine géochimique distinct",
-        "Que le manteau est chimiquement hétérogène avec des domaines appauvris (source MORB), enrichis (source OIB) et des restes de croûte recyclée",
+        "Une hétérogénéité chimique et des réservoirs mantelliques distincts.",
         "Que les MORB sont systématiquement contaminés par assimilation de la croûte continentale qu'ils traversent",
         "Que les OIB et les MORB partagent tous deux une seule et même source mantellique parfaitement commune"
       ],
@@ -1071,7 +1071,7 @@ QDB_EN[16] = {
       "q": "The saturation index (SI) in water geochemistry is calculated as:",
       "opts": [
         "Electrical conductivity alone, measured directly in the water sample collected on site",
-        "SI = log(IAP/Ksp) — SI > 0 indicates supersaturation and precipitation; SI < 0 indicates undersaturation and dissolution",
+        "The logarithm of ion activity product divided by the solubility constant.",
         "Temperature alone, without any consideration of the water's chemical composition",
         "pH alone, measured with a glass electrode directly in the field during sampling"
       ],
@@ -1192,7 +1192,7 @@ QDB_EN[16] = {
       "opts": [
         "εNd directly measures the depositional temperature of the sediments at the time of formation",
         "εNd does not vary significantly from one geological source to another",
-        "εNd reflects the average age of source materials — old crust (very negative) versus young mantle-derived material (≈0 or positive)",
+        "Contrasting isotope signatures of crustal and mantle-derived sources.",
         "εNd indicates only the provenance of dissolved heavy metals in the sediments analyzed"
       ],
       "c": 2,
@@ -1237,7 +1237,7 @@ QDB_EN[16] = {
       "opts": [
         "Only metamorphic temperature, with no information on the origin of circulating fluids",
         "Only the age of the rock, determined independently of any prior fluid-rock interaction",
-        "Water-rock interactions (low δ¹⁸O = meteoric water, high δ¹⁸O = marine water), formation temperature, and mixing between sources",
+        "Fluid–rock interaction, temperature and source mixing.",
         "Only formation pressure, with no indication of the nature or origin of the fluids"
       ],
       "c": 2,
@@ -1310,7 +1310,7 @@ QDB_EN[16] = {
       "uid": "en-16-023",
       "q": "The PHREEQC chemical speciation model can calculate:",
       "opts": [
-        "Saturation indices, ion speciation, and metal mobility as a function of redox conditions, pH, T, and water composition",
+        "Speciation and water–mineral equilibria under given conditions.",
         "Only total concentrations measured directly by the analytical laboratory",
         "Aquifer permeability, determined from pumping tests carried out in the field",
         "Stable isotopes present in water, without considering their chemical speciation"
@@ -1328,7 +1328,7 @@ QDB_EN[16] = {
         "Only sediment color, observed with the naked eye directly on the recovered core",
         "CaCO₃ content alone, without considering any redox-sensitive trace elements",
         "Benthic foraminiferal assemblages alone, without any associated geochemical data",
-        "Redox-sensitive metal contents (Mo, V, U) enriched under anoxic conditions, and the S/C (pyrite/organic carbon) ratio"
+        "Redox-sensitive elements and sedimentary geochemical indicators."
       ],
       "c": 3,
       "e": "Mo and V become enriched 10–1000× relative to oxic waters under euxinic (H₂S + anoxic) conditions — powerful tracers of paleo-oceanic redox state."
@@ -1432,7 +1432,7 @@ QDB_EN[16] = {
       "opts": [
         "Whether Earth totally lost its volatile elements from the very start, before planetary accretion even began",
         "Whether PGE are exclusively of primordial mantle origin, with no late external addition whatsoever",
-        "Whether PGE and terrestrial water derive from late accretion of carbonaceous chondrites, or from inefficient partitioning during core-mantle segregation",
+        "The origin and amount of siderophile material added after core formation.",
         "Whether the composition of the late veneer is strictly identical to that of the lunar mantle sampled by Apollo"
       ],
       "c": 2,
@@ -1566,7 +1566,7 @@ QDB_EN[16] = {
       "q": "The paradox between MORB composition and primitive mantle composition indicates:",
       "opts": [
         "That the mantle is perfectly homogeneous throughout its entire volume, with no distinct geochemical domains",
-        "That the mantle is chemically heterogeneous, with depleted domains (MORB source), enriched domains (OIB source), and remnants of recycled crust",
+        "Mantle heterogeneity and chemically distinct source regions.",
         "That MORB is systematically contaminated by assimilation of the continental crust it passes through",
         "That OIB and MORB both share one single, perfectly common mantle source"
       ],
@@ -1824,7 +1824,7 @@ QDB_EN[16] = {
       "q": "A conservative two-end-member mixing model, applied to a hydrogeological system, assumes that:",
       "opts": [
         "The tracer elements behave non-conservatively and systematically precipitate",
-        "The tracer used does not react chemically, and its mixing follows a linear relationship between two end members",
+        "Nonreactive tracer mixing between two end members.",
         "The temperature of the two mixing end members is necessarily identical",
         "The flow rate of the two mixed components is always strictly equal"
       ],
@@ -1895,7 +1895,7 @@ QDB_EN[16] = {
       "uid": "en-16-067",
       "q": "In lateritic soils, the fractionation of the light/heavy rare earth element ratio (LREE/HREE) mainly reflects:",
       "opts": [
-        "Differential mobility of light and heavy REE depending on pH and complexing agents during tropical weathering",
+        "Differential mobility during weathering.",
         "A total homogenization of all rare earth elements in a supergene context",
         "The absolute age of the laterite, directly determined by this ratio",
         "The composition of the parent rock alone, with no influence from weathering"

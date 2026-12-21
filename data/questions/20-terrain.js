@@ -1682,7 +1682,7 @@ QDB_EN[20] = {
       "q": "Field identification of igneous rocks relies on:",
       "opts": [
         "Only the rock's hardness, tested by striking it with a hammer in the field, without considering its texture or mineralogy",
-        "Texture (coarse-grained/microlitic/glassy), color (color index M), recognizable minerals (quartz, feldspar, pyroxene, olivine) and structure (massive, pillowed, sheeted)",
+        "Texture, visible minerals, colour index and rock structures.",
         "Only the rock's overall color as observed with the naked eye, independent of its texture, structure or the exact nature of its minerals",
         "The possible presence of fossils embedded in the matrix, a criterion relevant for sedimentary rocks but unsuited to igneous rocks"
       ],
@@ -1742,7 +1742,7 @@ QDB_EN[20] = {
       "q": "What does the hydrochloric acid test (10% HCl) in the field allow you to identify?",
       "opts": [
         "The complete identification of every mineral making up a rock, regardless of its chemical nature",
-        "Carbonates: calcite effervesces vigorously (CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂), while dolomite reacts weakly when cold but vigorously when powdered",
+        "Carbonates, with calcite usually reacting more readily than cold dolomite.",
         "Sulfides, recognizable by a characteristic foul-smelling release of hydrogen sulfide gas (H₂S) on contact",
         "Silicates, through a rapid, effervescent partial dissolution reaction on contact with the acid"
       ],
@@ -1757,7 +1757,7 @@ QDB_EN[20] = {
       "q": "What does geological mapping in vegetated terrain (jungle, dense forest) use?",
       "opts": [
         "Only the interpretation of available optical satellite images, without any hammer-based field verification",
-        "A combination of systematic hammer-based transects, road and stream-bank sections, LiDAR data and radar imagery to compensate for the lack of outcrops",
+        "Combine available outcrops with transects and remote-sensing data.",
         "Systematic boreholes drilled every 100 meters along transects, given the absence of natural outcrops",
         "Airborne geophysics used alone, without ground verification or reliance on road or stream-bank sections"
       ],
@@ -2227,7 +2227,7 @@ QDB_EN[20] = {
       "opts": [
         "Direct, absolute dating of rock surfaces via a spectral analysis method built into the scanner, without any sample collection",
         "Remote measurement of the precise elemental chemical composition of the scanned rocks, without any sample collection or laboratory analysis",
-        "Automatic measurement of the orientation of discontinuity planes (the FACETS method), 3D reconstruction of outcrops, and quantification of unstable rock volumes at millimeter precision",
+        "Reconstruct outcrops and measure discontinuities and unstable volumes.",
         "Direct detection of aquifers located beneath the scanned outcrops, without resorting to conventional electrical geophysics or boreholes"
       ],
       "c": 2,
@@ -2315,7 +2315,7 @@ QDB_EN[20] = {
       "uid": "en-20-076",
       "q": "What are lightweight field geophysical methods (portable ERT, surface seismics) used for?",
       "opts": [
-        "Characterizing the shallow geology between outcrops without drilling — mapping alluvial fill, weathered material, faults and cavities within the first 30–50 m",
+        "Infer shallow subsurface conditions between outcrops.",
         "Entirely replacing deep boreholes drilled for petroleum reservoir exploration, without ever needing calibration",
         "Directly measuring the elemental chemical composition of surface-outcropping rocks, without sampling or laboratory analysis",
         "Precisely dating the geological formations crossed, using a geophysical method dedicated to surface geochronology"
@@ -2348,7 +2348,7 @@ QDB_EN[20] = {
         "Measure only the depth of the bedrock beneath the sediments, with no information on wave velocity",
         "Entirely replace ERT surveys, regardless of the geological context or the nature of the sediments",
         "Directly identify deep aquifers without resorting to any borehole or electrical resistivity measurement",
-        "Map the variation of Vs30 over large areas at low cost by analyzing ambient seismic noise recorded by lightweight sensors deployed across the field"
+        "Infer shear-wave velocity structure from ambient seismic noise."
       ],
       "c": 3,
       "e": "Array ambient-noise analysis (SPAC, array microtremor, or H/V at a single station) is used for city-scale seismic micro-zoning — it produces Vs30 maps (an EC8 parameter) within days over areas of several km²."
@@ -2469,7 +2469,7 @@ QDB_EN[20] = {
       "opts": [
         "An automatic flight at a fixed altitude, using the camera's default photo resolution",
         "The camera resolution alone would be enough to determine the model's final accuracy",
-        "≥80% overlap, a multi-directional flight, RTK ground control points (<5 cm), and SfM processing with vegetation masking",
+        "Flight height, image overlap, geometry and accurate survey control.",
         "Ten ground control points would be enough, provided the drone carries an RTK GPS"
       ],
       "c": 2,
@@ -2527,7 +2527,7 @@ QDB_EN[20] = {
       "uid": "en-20-090",
       "q": "What does artificial intelligence applied to the automatic description of drill cores allow?",
       "opts": [
-        "Lithological classification, fracture detection and dip measurement on core images (CoreScan, Terracore AI), with a consistency exceeding that of human description over large volumes",
+        "Identify lithologies, fractures and their orientations in core images.",
         "Entirely replacing, with no human supervision at all, the geologist responsible for daily core description, with no geological validation",
         "Achieving a precision strictly identical to that of an expert human eye, for every lithology encountered, with no exception or supervision",
         "Directly and precisely dating geological formations through simple automated image analysis of the core, with no radiometric dating"
@@ -2545,7 +2545,7 @@ QDB_EN[20] = {
         "The outright replacement of professional field geologists by volunteers untrained in the discipline of geology",
         "The final validation of complex structural interpretations, a task normally reserved for qualified, established experts in the field",
         "The direct performance of laboratory analyses usually entrusted only to certified, trained and properly equipped professionals",
-        "Collecting geological observations through mobile apps (an adapted eBird, iNaturalist geology, QuakeCatcher), enriching databases at a scale professionals alone could not achieve"
+        "Collecting and sharing geological observations with public participation."
       ],
       "c": 3,
       "e": "Thousands of citizen observations have contributed to mapping landslide deposits, exposed minerals and felt earthquakes — their critical integration into professional databases remains an active methodological challenge."
@@ -2559,7 +2559,7 @@ QDB_EN[20] = {
       "opts": [
         "Entirely replacing fieldwork, while still requiring highly costly, specialized professional equipment that is not very portable",
         "Achieving exactly the same precision as professional TLS, at lower cost and without any specialized software or calibration at all",
-        "Producing a precise 3D model (1–5 cm resolution) of the outcrop within a few hours, on which structural measurements and descriptions are then made digitally back in the lab",
+        "Build an outcrop model for digital measurements.",
         "Producing only a flat orthophoto of the rock massif, with no usable three-dimensional relief information"
       ],
       "c": 2,

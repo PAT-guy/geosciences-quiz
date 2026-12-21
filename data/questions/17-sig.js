@@ -125,7 +125,7 @@ QDB[17] = {
       "q": "La cartographie géologique par télédétection en zone aride est facilitée par :",
       "opts": [
         "La présence d'une végétation dense servant d'indicateur lithologique",
-        "L'absence de végétation, qui expose directement les affleurements et permet la discrimination minéralogique en SWIR",
+        "Une faible couverture végétale expose directement les roches.",
         "La faible couverture nuageuse, seule condition réellement favorable",
         "La proximité systématique des zones côtières et de leurs sédiments"
       ],
@@ -138,7 +138,7 @@ QDB[17] = {
       "opts": [
         "Elle est la seule constellation satellitaire entièrement commerciale",
         "Elle n'est accessible qu'aux institutions de recherche européennes",
-        "Elle fournit des données ouvertes et gratuites, avec une couverture mondiale systématique en optique et en radar",
+        "Des observations optiques et radar largement accessibles gratuitement.",
         "Elle remplace intégralement l'ensemble des satellites de la série Landsat"
       ],
       "c": 2,
@@ -164,7 +164,7 @@ QDB[17] = {
       "opts": [
         "Un capteur actif ne peut fonctionner que de jour, contrairement au capteur passif",
         "Un capteur passif est toujours embarqué sur un satellite, un capteur actif uniquement sur avion",
-        "Un capteur actif émet son propre signal puis mesure le retour, un capteur passif mesure un rayonnement existant (solaire ou thermique)",
+        "L’actif émet un signal, le passif reçoit un rayonnement préexistant.",
         "Un capteur actif mesure uniquement la température, un capteur passif uniquement la couleur"
       ],
       "c": 2,
@@ -354,7 +354,7 @@ QDB[17] = {
       "uid": "fr-17-030",
       "q": "Le concept FAIR appliqué aux données de télédétection implique :",
       "opts": [
-        "La mise à disposition de données géospatiales ouvertes, avec des métadonnées standardisées, pour faciliter leur réutilisation",
+        "Des données trouvables, accessibles, interopérables et réutilisables.",
         "La restriction volontaire et systématique de l'accès aux seules données commerciales payantes",
         "La compression maximale des données raster afin de réduire leur volume de stockage",
         "L'utilisation exclusive et systématique de formats de fichiers propriétaires fermés"
@@ -428,7 +428,7 @@ QDB[17] = {
       "uid": "fr-17-036",
       "q": "L'interpolation spatiale par krigeage, utilisée par exemple pour générer un MNT à partir de points cotés, se distingue de l'IDW (inverse distance weighting) car elle :",
       "opts": [
-        "S'appuie sur un modèle statistique de la variance spatiale (variogramme) pour pondérer les points voisins",
+        "Utilise un modèle de covariance spatiale pour déterminer les poids.",
         "Ignore totalement l'autocorrélation spatiale des données mesurées",
         "Ne peut être appliquée qu'à des données ponctuelles acquises par LiDAR",
         "Fonctionne uniquement sur des grilles raster déjà existantes"
@@ -503,7 +503,7 @@ QDB[17] = {
         "Uniquement le déplacement de parallaxe mesuré entre deux prises de vue successives",
         "La seule correction atmosphérique appliquée directement à l'image brute acquise",
         "L'augmentation artificielle du temps d'intégration radiométrique du capteur embarqué",
-        "Un MNT et des points de contrôle au sol pour corriger les distorsions dues au relief et à la géométrie d'acquisition"
+        "Un modèle du relief et un modèle géométrique de l’acquisition."
       ],
       "c": 3,
       "e": "L'orthorectification corrige les distorsions dues au relief et à la géométrie d'acquisition pour obtenir une image orthorectifiée."
@@ -537,7 +537,7 @@ QDB[17] = {
       "q": "L'index SAVI est introduit car :",
       "opts": [
         "Le NDVI ne fonctionne pas correctement sur les surfaces enneigées",
-        "Le NDVI surestime la végétation sur sols peu couverts — le SAVI ajoute un facteur de correction du sol L",
+        "Une correction de l’influence du sol sur l’indice de végétation.",
         "Le NDVI est invalide dans le domaine de l'infrarouge thermique",
         "Le NDVI confond systématiquement la végétation et les surfaces d'eau"
       ],
@@ -673,7 +673,7 @@ QDB[17] = {
         "La texture granulométrique du sol de façon directe et unique",
         "La température de surface du sol au moment de l'acquisition",
         "La composition minéralogique précise des argiles présentes",
-        "L'humidité volumique du sol, l'eau ayant une constante diélectrique très supérieure à celle du sol sec"
+        "L’humidité du sol, qui modifie fortement ses propriétés diélectriques."
       ],
       "c": 3,
       "e": "L'eau liquide a une constante diélectrique élevée (~80) comparée aux minéraux secs (~3-5) ; la rétrodiffusion radar augmente donc avec l'humidité du sol, principe exploité par les algorithmes d'humidité des sols dérivés du SAR (ex. Sentinel-1)."
@@ -694,7 +694,7 @@ QDB[17] = {
       "uid": "fr-17-058",
       "q": "L'intégration de données de télédétection dans un modèle géologique 3D implicite consiste principalement à :",
       "opts": [
-        "Fournir des contraintes de surface (contacts, failles cartographiés) pour guider l'interpolation implicite des surfaces en profondeur",
+        "Contraindre les surfaces profondes avec les contacts observés en surface.",
         "Remplacer entièrement les données de forage disponibles pour contraindre la géométrie du modèle",
         "Se limiter aux seules données gravimétriques, à l'exclusion de toute donnée optique ou LiDAR",
         "Habiller uniquement l'aspect visuel du modèle 3D final, sans rôle dans le calcul d'interpolation"
@@ -790,7 +790,7 @@ QDB[17] = {
       "uid": "fr-17-066",
       "q": "L'estimation de la biomasse forestière par télédétection utilise principalement :",
       "opts": [
-        "Le SAR en bande L (ALOS-PALSAR) pour pénétrer la canopée, le LiDAR pour la hauteur et le multispectral pour l'indice foliaire",
+        "Des mesures radar, LiDAR et optiques complémentaires.",
         "Uniquement les images optiques classiques acquises dans le seul domaine du visible",
         "Uniquement les données thermiques de température de surface, sans autre capteur",
         "Le SWIR seul, utilisé pour estimer la teneur en eau contenue dans les feuilles de la canopée"
@@ -1208,7 +1208,7 @@ QDB_EN[17] = {
         "Automatically classify images without training data",
         "Correct topographic effects related to rugged relief",
         "Fuse LiDAR data with multispectral optical imagery",
-        "Reduce redundancy among correlated spectral bands and extract the axes of maximum variance"
+        "Reduce correlated information and identify directions of maximum variance."
       ],
       "c": 3,
       "e": "PCA compresses multispectral information: the first components concentrate the useful variance and reveal the major spectral variations."
@@ -1236,7 +1236,7 @@ QDB_EN[17] = {
       "q": "Change detection in a GIS compares:",
       "opts": [
         "Images acquired by two entirely different satellites",
-        "Two images of the same area taken at different dates, to identify changes on the ground",
+        "Images or maps from different dates to detect surface changes.",
         "Current vegetation with historically mapped land use",
         "Raster and vector data acquired on the same date"
       ],
@@ -1328,7 +1328,7 @@ QDB_EN[17] = {
         "The DSM is always more accurate in elevation than the DTM",
         "The DTM is produced exclusively from LiDAR data",
         "The DSM uses radar data, the DTM uses optical data only",
-        "The DSM includes buildings and vegetation; the DTM represents only the bare ground beneath these features"
+        "A DSM includes surface objects, whereas a DTM represents bare ground."
       ],
       "c": 3,
       "e": "The DSM (LiDAR first return) includes everything above ground level; the DTM (last return + filtering) retains only the ground topography."
@@ -1341,7 +1341,7 @@ QDB_EN[17] = {
       "q": "The SAVI index was introduced because:",
       "opts": [
         "NDVI does not work correctly over snow-covered surfaces",
-        "NDVI overestimates vegetation on sparsely covered soil — SAVI adds a soil-brightness correction factor L",
+        "It reduces the influence of soil brightness on vegetation estimates.",
         "NDVI is invalid in the thermal infrared domain",
         "NDVI systematically confuses vegetation with water surfaces"
       ],
@@ -1386,7 +1386,7 @@ QDB_EN[17] = {
       "q": "Geological mapping by remote sensing in arid areas is facilitated by:",
       "opts": [
         "The presence of dense vegetation serving as a lithological indicator",
-        "The absence of vegetation, which directly exposes outcrops and allows mineralogical discrimination via SWIR",
+        "Limited vegetation exposes the rocks to direct observation.",
         "Low cloud cover, the only truly favorable condition",
         "The systematic proximity of coastal areas and their sediments"
       ],
@@ -1507,7 +1507,7 @@ QDB_EN[17] = {
       "opts": [
         "It is the only fully commercial satellite constellation",
         "It is accessible only to European research institutions",
-        "It provides open and free data, with systematic global coverage in both optical and radar",
+        "Widely accessible optical and radar observations.",
         "It entirely replaces the whole Landsat satellite series"
       ],
       "c": 2,
@@ -1520,7 +1520,7 @@ QDB_EN[17] = {
       "uid": "en-17-037",
       "q": "Estimating forest biomass by remote sensing mainly uses:",
       "opts": [
-        "L-band SAR (ALOS-PALSAR) to penetrate the canopy, LiDAR for height, and multispectral imagery for the leaf area index",
+        "Complementary radar, LiDAR and optical measurements.",
         "Only conventional optical images acquired solely in the visible domain",
         "Only thermal surface-temperature data, with no other sensor",
         "SWIR alone, used to estimate the water content held in the canopy's leaves"
@@ -1537,7 +1537,7 @@ QDB_EN[17] = {
       "opts": [
         "SAR entirely replaces optical imagery in all remote sensing applications",
         "Fusion is truly useful only for mapping strictly urban environments",
-        "It combines the structural information of SAR (roughness, moisture) with the spectral information of optical imagery",
+        "It combines spectral information with sensitivity to structure and moisture.",
         "Fusion can never be performed without complementary LiDAR data"
       ],
       "c": 2,
