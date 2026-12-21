@@ -225,6 +225,33 @@ function renderAtlas(kind) {
   let deck = [];
   let previous;
   const attempts = [];
+  const sessionKey = "atlas-practice-" + kind + "-" + state.lang;
+  const entryKey = entry => JSON.stringify([entry.name, ...clues(entry)]);
+  const byKey = new Map(entries.map(entry => [entryKey(entry), entry]));
+  let storageAvailable = true;
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(sessionKey) || "[]");
+    if (Array.isArray(saved)) {
+      for (const record of saved) {
+        const target = byKey.get(record?.target);
+        const chosen = byKey.get(record?.chosen);
+        if (target && chosen) attempts.push({target, chosen, correct: target === chosen});
+      }
+    }
+  } catch {
+    // Une sauvegarde illisible laisse la nouvelle séance disponible.
+  }
+  function saveSession() {
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify(attempts.map(({target, chosen}) => ({
+        target: entryKey(target), chosen: entryKey(chosen)
+      }))));
+      storageAvailable = true;
+    } catch {
+      storageAvailable = false;
+    }
+  }
+
   function round() {
     if (!deck.length) deck = shuf(pool);
     if (deck.length > 1 && deck.at(-1) === previous) deck.unshift(deck.pop());
@@ -262,6 +289,7 @@ function renderAtlas(kind) {
       button.onclick = () => {
         if (button.disabled) return;
         attempts.push({target, chosen: entry, correct: entry === target});
+        saveSession();
         score.textContent = tr("Séance en cours", "Current session") + " · " +
           attempts.filter(attempt => attempt.correct).length + "/" + attempts.length;
         for (const option of choices.children) option.disabled = true;
@@ -286,6 +314,11 @@ function renderAtlas(kind) {
     const note = document.createElement("p");
     note.textContent = attempts.length ? tr("Ouvre une fiche pour revoir ses critères.", "Open an entry to review its features.") :
       tr("Réponds à un premier spécimen pour commencer.", "Answer a first specimen to get started.");
+    const storageNote = document.createElement("p");
+    storageNote.className = "atlas-info";
+    storageNote.textContent = storageAvailable
+      ? tr("Bilan conservé dans cet onglet pour cette collection et cette langue.", "Summary saved in this tab for this collection and language.")
+      : tr("La sauvegarde du navigateur est indisponible. Garde cette séance ouverte.", "Browser storage is unavailable. Keep this session open.");
     const list = document.createElement("div");
     list.className = "drill-review";
     attempts.forEach(attempt => {
@@ -302,16 +335,20 @@ function renderAtlas(kind) {
     restart.textContent = tr("Nouvelle séance", "New session");
     restart.onclick = () => {
       attempts.length = 0;
+      saveSession();
       deck = [];
       round();
       choicesFocus();
     };
-    board.append(title, note, list, resume, restart);
+    board.append(title, note, storageNote, list, resume, restart);
     title.tabIndex = -1;
     title.focus();
   }
   function choicesFocus() { board.querySelector(".drill-choices button")?.focus(); }
-  drill.ontoggle = () => { if (drill.open && !board.childElementCount) round(); };
+  drill.ontoggle = () => { if (drill.open && !board.childElementCount) {
+    if (attempts.length) summary();
+    else round();
+  } };
   function updateSelection() {
     tray.hidden = !selected.size;
     tray.innerHTML = [...selected].map(e=>`<button data-remove="${e.id}">${e.name} ×</button>`).join("")+
