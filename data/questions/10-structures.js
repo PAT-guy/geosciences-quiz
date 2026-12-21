@@ -477,7 +477,7 @@ QDB[10] = {
       "q": "La réactivation de failles préexistantes lors d'une inversion tectonique dépend de :",
       "opts": [
         "Uniquement de la résistance mécanique intrinsèque de la roche encaissante environnante",
-        "L'orientation de la faille par rapport au nouveau champ de contraintes — bien orientée (30-60° de σ₁), elle se réactive plus facilement",
+        "De son orientation et de sa résistance sous le nouveau champ de contraintes.",
         "La seule présence de fluides pressurisés, indépendamment de l'orientation de la faille",
         "L'âge de la faille préexistante uniquement, sans lien avec son orientation actuelle"
       ],

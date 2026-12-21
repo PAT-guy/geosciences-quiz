@@ -306,7 +306,7 @@ QDB[14] = {
       "uid": "fr-14-026",
       "q": "Le cycle du carbone océanique implique une pompe biologique qui :",
       "opts": [
-        "Transfère le carbone de la surface vers les profondeurs via la photosynthèse, la mort et la reminéralisation de la matière organique",
+        "Exporte une partie du carbone fixé en surface vers l’océan profond.",
         "Produit uniquement du CO₂ dans les fonds marins, sans échange avec la colonne d'eau",
         "Régule la salinité de surface par évaporation et précipitation des sels dissous",
         "N'interagit pas avec l'atmosphère, le carbone restant confiné à la zone euphotique"
@@ -599,7 +599,7 @@ QDB[14] = {
       "q": "La zonation métallogénique observée dans les amas sulfurés hydrothermaux montre typiquement :",
       "opts": [
         "Une distribution aléatoire des métaux, sans aucune relation avec la distance à l'évent",
-        "Des minéraux riches en cuivre (chalcopyrite) près de l'évent chaud et des minéraux riches en zinc (sphalérite) plus en périphérie, plus froide",
+        "Du cuivre près des évents chauds et davantage de zinc dans les zones périphériques plus froides.",
         "Une absence totale de zinc dans l'ensemble du gisement, quelle que soit la distance à l'évent",
         "Une concentration uniforme de tous les métaux, indépendamment du gradient thermique"
       ],
@@ -646,7 +646,7 @@ QDB[14] = {
       "uid": "fr-14-054",
       "q": "La théorie de Darwin sur la subsidence des atolls et guyots, confirmée par les forages du XXe siècle, propose que :",
       "opts": [
-        "Un volcan océanique s'enfonce progressivement tandis que les coraux poursuivent leur croissance vers la surface, jusqu'à ce que la subsidence l'emporte",
+        "La croissance des récifs accompagne l’enfoncement progressif d’un édifice volcanique.",
         "Les atolls se forment uniquement par dépôt éolien de sable corallien sur un socle stable",
         "Les guyots et atolls résultent exclusivement de l'érosion glaciaire des îles volcaniques",
         "La croissance corallienne est toujours plus rapide que la subsidence, empêchant toute submersion"
@@ -828,7 +828,7 @@ QDB[14] = {
       "uid": "fr-14-069",
       "q": "Le programme de forage NanTroSEIZE (IODP), mené dans la fosse de Nankai, vise principalement à :",
       "opts": [
-        "Étudier la structure du prisme d'accrétion et les processus de la zone sismogénique à l'origine des grands séismes de subduction",
+        "Comprendre la zone sismogène et les processus responsables des séismes de subduction.",
         "Exploiter commercialement les nodules polymétalliques présents dans la fosse",
         "Cartographier uniquement la bathymétrie de surface sans aucun forage réalisé",
         "Étudier exclusivement le volcanisme de point chaud sans lien avec la subduction"

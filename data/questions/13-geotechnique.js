@@ -78,7 +78,7 @@ QDB[13] = {
       "opts": [
         "Le pieu n'influence pas le sol au-delà de sa pointe, quelle que soit sa longueur",
         "La zone d'influence est identique pour tous les types de sol, sableux ou argileux",
-        "Les contraintes transmises par le pieu affectent le sol jusqu'à 2–3 diamètres autour — crucial pour les interactions de groupe de pieux",
+        "Le pieu modifie les contraintes dans le sol voisin, créant des interactions entre pieux proches.",
         "L'influence est uniquement verticale, sans effet latéral sur les pieux voisins"
       ],
       "c": 2,

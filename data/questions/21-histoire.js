@@ -198,7 +198,7 @@ QDB[21] = {
       "opts": [
         "Il découvrit les premières mines de charbon exploitables du Yorkshire, avant de devenir ingénieur des canaux",
         "Il inventa le microscope pétrographique utilisé pour observer les lames minces de roches en lumière polarisée",
-        "Il réalisa la première carte géologique de l'Angleterre (1815) et établit le principe d'identification des couches sédimentaires par leurs fossiles caractéristiques",
+        "Il publia une carte géologique de l’Angleterre et corréla les couches à partir de leurs fossiles.",
         "Il proposa la première classification systématique des roches ignées par composition, reprise ensuite en pétrologie"
       ],
       "c": 2,
@@ -233,7 +233,7 @@ QDB[21] = {
       "q": "L'expedition IODP (International Ocean Discovery Program) et ses prédécesseurs (DSDP, ODP) ont transformé la géologie car :",
       "opts": [
         "Ils ont uniquement cartographié la topographie des dorsales médio-océaniques, sans jamais réaliser de forage ni de carottage",
-        "Ils ont permis de forer et d'analyser des carottes du fond océanique confirmant l'expansion des dorsales, reconstruisant les paléoclimats et échantillonnant la biosphère profonde",
+        "Les carottes océaniques documentent l’expansion des fonds, les paléoclimats et la biosphère profonde.",
         "Ils n'ont concerné que les marges continentales passives peu profondes, laissant les grands fonds abyssaux totalement inexplorés",
         "Leurs résultats furent tenus confidentiels pendant les vingt premières années du programme, avant leur diffusion académique"
       ],
@@ -475,7 +475,7 @@ QDB[21] = {
       "q": "La cartographie géologique de Mars par les missions Viking, MRO et Curiosity a montré que :",
       "opts": [
         "Mars est géologiquement morte depuis sa formation, sans histoire notable ni évolution de sa surface au cours du temps",
-        "Mars possède une histoire géologique complexe incluant du volcanisme, de l'eau liquide ancienne, une ancienne activité tectonique et des dépôts sédimentaires stratifiés",
+        "Des traces de volcanisme, d’écoulements anciens et de dépôts sédimentaires stratifiés.",
         "La surface martienne est en tout point identique à celle de la Lune, uniquement façonnée par les impacts météoritiques",
         "Il n'existe aucune roche sédimentaire identifiée sur la surface de Mars, malgré des décennies d'observation orbitale"
       ],
@@ -1433,7 +1433,7 @@ QDB_EN[21] = {
         "The discovery of the natural radioactivity of rocks, regarded as the direct origin of all isotopic dating methods",
         "The detailed classification of sedimentary rocks by grain size and depositional mode observed in the field",
         "The systematic mapping of the great Alpine mountain chains, carried out during his numerous field missions",
-        "The first reliable radiometric datings establishing the age of the Earth at ~4.5 Ga, and the proposal of a mantle convection mechanism as the driver of continental drift"
+        "Radiometric dating and mantle convection as a mechanism for continental drift."
       ],
       "c": 3,
       "e": "In 1944, Holmes published in Principles of Physical Geology a mantle convection model that foreshadowed plate tectonics — he was one of the few geologists to defend Wegener in the 1930s."
@@ -2443,7 +2443,7 @@ QDB_EN[21] = {
       "uid": "en-21-086",
       "q": "The question of anthropogeology (Anthropocene geology) raises the philosophical problem of:",
       "opts": [
-        "Whether geology can/should study a period too short for its traditional methods (stratigraphy, radiochronology) yet whose impact on the Earth is comparable to major geological events",
+        "Whether geology should study short periods whose effects are recorded in the geological archive.",
         "Simply whether the human species is really capable of durably and globally modifying the geology of the entire planet and its cycles",
         "Only whether the Anthropocene should be formally recognized as a new epoch on the official ICS-recognized stratigraphic time scale",
         "Whether the geosciences themselves bear direct responsibility for current environmental damage observed on a global scale"

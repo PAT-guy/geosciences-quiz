@@ -645,7 +645,7 @@ QDB[20] = {
       "q": "La préparation d'une mission de terrain en zone isolée ou hostile doit inclure :",
       "opts": [
         "Uniquement la vérification qu'un téléphone portable chargé est disponible sur place, sans plan de sécurité écrit ni équipement de survie",
-        "Un plan de sécurité écrit (contacts, itinéraires, horaires de check-in), des communications de secours (satellite, radio), des équipements de survie et une formation aux premiers secours",
+        "Un plan de sécurité, des communications de secours, du matériel adapté et une préparation aux urgences.",
         "La seule vérification des prévisions météorologiques du jour du départ, sans plan de communication ni équipement de survie",
         "Un simple accord verbal donné par le responsable de laboratoire, sans document écrit ni équipement de communication de secours"
       ],
@@ -910,7 +910,7 @@ QDB[20] = {
       "uid": "fr-20-076",
       "q": "Les méthodes géophysiques de terrain légères (ERT portative, sismique surface) sont utilisées pour :",
       "opts": [
-        "Caractériser la géologie superficielle entre affleurements sans forage — cartographier les remplissages alluviaux, les altérites, les failles et les cavités dans les premiers 30–50 m",
+        "Caractériser les terrains superficiels entre affleurements par des mesures indirectes.",
         "Remplacer entièrement les forages profonds destinés à l'exploration des réservoirs pétroliers, sans jamais nécessiter de calage",
         "Mesurer directement la composition chimique élémentaire des roches affleurant en surface, sans prélèvement ni analyse au laboratoire",
         "Dater précisément les formations géologiques traversées grâce à une méthode géophysique dédiée à la géochronologie de surface"
@@ -1440,7 +1440,7 @@ QDB_EN[20] = {
       "q": "What does photogeology (the interpretation of aerial or satellite photographs) allow geologists to do?",
       "opts": [
         "Entirely replace fieldwork, since ground-truthing is considered unnecessary once the image interpretation is done",
-        "Identify geological contacts, structures (lineaments, faults, folds) and sedimentary facies before going into the field — it guides and optimizes the field survey",
+        "Map contacts, structures and possible rock units to guide subsequent field observations.",
         "Precisely date the geological formations observed, with image color and texture alone being sufficient",
         "Directly and precisely measure the dip of layers from aerial images alone, with no field verification"
       ],
@@ -1666,7 +1666,7 @@ QDB_EN[20] = {
       "uid": "en-20-033",
       "q": "Why must the measurement of an apparent dip on a section oblique to the layers be corrected?",
       "opts": [
-        "The apparent dip α is always less than or equal to the true dip β: tan α = tan β × sin θ, where θ is the angle between the section and the strike of the layers",
+        "Apparent dip is at most the true dip and depends on the angle between section and strike.",
         "The apparent dip would, in every case, be greater than the true dip β, regardless of the section's orientation",
         "Correction would only be necessary if the section is strictly parallel to the strike of the observed layers",
         "The apparent dip would always be identical to the true dip β, regardless of how oblique the chosen section is"

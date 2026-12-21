@@ -88,7 +88,7 @@ QDB[19] = {
       "uid": "fr-19-008",
       "q": "La géologie de Titan (lune de Saturne) est unique car :",
       "opts": [
-        "Elle présente des lacs et mers polaires d'hydrocarbures liquides (méthane, éthane) — le seul autre corps du Système Solaire avec des liquides stables en surface",
+        "Des lacs et des mers de méthane et d’éthane liquides occupent ses régions polaires.",
         "Elle possède des océans d'eau liquide en surface protégés par une atmosphère dense d'oxygène pur et abondant",
         "Elle est recouverte d'un désert de silicates rouges identiques à ceux observés sur Mars et sur Mercure",
         "Elle présente une surface entièrement gelée et inerte, sans aucune activité géologique mesurable depuis Cassini"
@@ -501,7 +501,7 @@ QDB[19] = {
       "q": "La géologie de Mercure révélée par MESSENGER montre que :",
       "opts": [
         "Mercure serait entièrement constitué de fer métallique, sans manteau silicaté ni croûte distincte",
-        "Mercure est plus riche en volatils (S, Na, K, Cl) que prévu pour une planète si proche du Soleil, challengeant les modèles d'accrétion solaire interne",
+        "Une abondance en éléments volatils supérieure à celle attendue pour une planète si proche du Soleil.",
         "Mercure n'aurait jamais connu d'épisode volcanique, sa surface résultant uniquement d'impacts",
         "La surface de Mercure serait minéralogiquement identique à celle de la Lune, avec les mêmes basaltes"
       ],
@@ -1295,7 +1295,7 @@ QDB_EN[19] = {
       "uid": "en-19-022",
       "q": "Mars's great topographic dichotomy is attributed to:",
       "opts": [
-        "An early giant impact (the Borealis basin) or an endogenous process of asymmetric mantle convection — the exact origin of the north-south dichotomy remains debated",
+        "An early impact or internal processes, with the origin still debated.",
         "Intense fluvial erosion that gradually flattened the entire northern hemisphere of the planet over time",
         "A massive aeolian sedimentary deposit that uniformly blanketed the northern lowlands over several geological eras",
         "Ancient glacial melting that created an ocean which durably sculpted the northern relief observed today"
@@ -1536,7 +1536,7 @@ QDB_EN[19] = {
       "q": "The presence of gray hematite in the Meridiani Planum region of Mars indicates:",
       "opts": [
         "Purely thermal alteration of basalts during ancient lava flows, with no involvement of water",
-        "Precipitation in an acidic, oxidizing aqueous environment — direct evidence of a past liquid-water environment interacting with basaltic rock",
+        "Past interaction of water with rocks, producing hematite-bearing deposits.",
         "A direct contribution from fragmented iron meteorites at the surface of Meridiani Planum",
         "A process of carbon-dioxide ice sublimation that concentrated iron oxides at the surface"
       ],

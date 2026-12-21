@@ -635,7 +635,7 @@ QDB[7] = {
         "Uniquement calculer la subsidence de surface, sans tenir compte des contraintes en profondeur",
         "Remplacer entièrement les essais de puits (well tests) par un modèle purement analytique",
         "Calculer les réserves en place à partir du seul bilan matière, sans modèle mécanique associé",
-        "Prédire la compaction du réservoir, la réactivation de failles et l'intégrité du puits, en couplant simulateur de flux et simulateur mécanique"
+        "Prédire les déformations du réservoir et leurs effets sur les failles et les puits."
       ],
       "c": 3,
       "e": "Le couplage géomécanique est critique pour les réservoirs overpressurés (HPHT), les réservoirs compactants (chalk de la mer du Nord), le stockage CO₂ et l'injection de déchets."

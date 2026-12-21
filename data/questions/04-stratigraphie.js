@@ -415,7 +415,7 @@ QDB[4] = {
       "q": "La cyclostratigraphie utilise les cycles de Milankovitch pour :",
       "opts": [
         "Mesurer directement les vitesses d'érosion actuelles des reliefs continentaux",
-        "Calibrer les échelles de temps par comptage des cycles orbitaux enregistrés dans les sédiments (excentricité, obliquité, précession)",
+        "Construire une chronologie à partir des variations orbitales enregistrées dans les sédiments.",
         "Corréler uniquement les séries volcaniques, dépourvues par nature de signal orbital",
         "Identifier spécifiquement les éruptions ignimbritiques dans la colonne sédimentaire"
       ],

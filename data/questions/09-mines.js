@@ -958,7 +958,7 @@ QDB_EN[9] = {
       "opts": [
         "Only a geological grade estimate, with no associated economic analysis",
         "A government mining agreement, obtained prior to any geological estimate",
-        "A feasibility study demonstrating the economic viability of the operation — otherwise the material is classified only as a resource",
+        "Demonstrated economic mineability after applying the relevant technical and economic modifying factors.",
         "An approved environmental study, independent of any economic analysis"
       ],
       "c": 2,
