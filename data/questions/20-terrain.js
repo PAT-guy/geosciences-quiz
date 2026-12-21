@@ -125,7 +125,7 @@ QDB[20] = {
       "q": "La carte géologique à 1/50 000 (BRGM en France) représente :",
       "opts": [
         "Uniquement les failles et fractures affectant le substratum rocheux profond",
-        "La distribution des formations géologiques en surface avec leur lithologie, âge et structure, accompagnée d'une notice explicative",
+        "Les formations affleurantes, leur âge, leur lithologie et leurs structures.",
         "La topographie détaillée du terrain, courbes de niveau et points cotés inclus",
         "Les seules ressources minérales et hydrauliques exploitables identifiées dans la région"
       ],
@@ -160,7 +160,7 @@ QDB[20] = {
       "uid": "fr-20-014",
       "q": "La sécurité en zone de falaise ou de talus instable impose de :",
       "opts": [
-        "Porter le casque et les lunettes de protection, identifier les zones de départ de blocs, ne jamais travailler seul sous un surplomb et utiliser un harnais si nécessaire",
+        "Évaluer les chutes de blocs, limiter l’exposition et utiliser les protections adaptées.",
         "Attendre uniquement une journée sans vent ni pluie, la stabilité de la pente étant jugée secondaire face aux conditions météo",
         "Traverser rapidement la zone à découvert pour réduire le temps d'exposition au risque, sans casque ni équipement de protection",
         "Se limiter à une cartographie de la zone instable à distance, aux jumelles, sans jamais y accéder physiquement pour vérification"
@@ -209,7 +209,7 @@ QDB[20] = {
       "q": "La photogéologie (interprétation de photographies aériennes ou satellitaires) permet de :",
       "opts": [
         "Remplacer entièrement les missions de terrain, la vérification au sol étant jugée superflue une fois l'interprétation d'image réalisée",
-        "Identifier les contacts géologiques, les structures (linéaments, failles, plis) et les faciès sédimentaires avant le terrain — elle guide et optimise le levé de terrain",
+        "Repérer les contacts, structures et unités avant de guider les observations de terrain.",
         "Dater précisément les formations géologiques observées, la couleur et la texture des images suffisant à elles seules",
         "Mesurer directement et précisément les pendages des couches à partir des seules images aériennes, sans vérification terrain"
       ],
@@ -223,7 +223,7 @@ QDB[20] = {
         "Uniquement la vérification des analyses par un second laboratoire indépendant, sans insertion de standards ni de blancs",
         "La seule répétition d'une double mesure sur chaque échantillon, sans insertion de standards certifiés ni de blancs de contamination",
         "La vérification visuelle des échantillons en carothèque, sans analyse complémentaire ni insertion de duplicats dans la série",
-        "L'insertion de blancs (contamination), de standards certifiés (exactitude) et de duplicats (répétabilité) dans les séries analytiques pour contrôler la qualité des analyses"
+        "Des blancs, des matériaux de référence certifiés et des duplicatas."
       ],
       "c": 3,
       "e": "Le QAQC est obligatoire pour tout rapport conforme aux codes JORC/NI43-101/PERC — sans lui, les résultats analytiques ne peuvent pas être utilisés pour une estimation de ressources."
@@ -234,7 +234,7 @@ QDB[20] = {
       "opts": [
         "L'entrée rapide dans l'espace confiné pour limiter le temps d'exposition, sans test préalable de l'atmosphère",
         "La seule mise en place d'un éclairage jugé suffisant, sans test d'atmosphère ni surveillance extérieure permanente",
-        "Un test d'atmosphère (O₂, CO, H₂S, CH₄) avant entrée, un permis de travail, une surveillance extérieure permanente et un plan d'urgence d'évacuation",
+        "Contrôler l’atmosphère et prévoir autorisation, surveillance et secours avant l’entrée.",
         "Le seul port d'un masque de protection respiratoire filtrant, sans permis de travail ni surveillance extérieure"
       ],
       "c": 2,
@@ -378,7 +378,7 @@ QDB[20] = {
       "uid": "fr-20-032",
       "q": "L'utilisation du SIG (QGIS, ArcGIS) en cartographie géologique permet de :",
       "opts": [
-        "Intégrer les données terrain (GPS, photos, mesures), les fonds cartographiques et les données géophysiques pour produire des cartes numériques géoréférencées éditables",
+        "Intégrer les observations géoréférencées et les fonds de carte dans un document modifiable.",
         "Remplacer entièrement le travail de terrain par un traitement automatisé des images satellites disponibles",
         "Dater automatiquement les formations géologiques cartographiées, sans prélèvement ni analyse en laboratoire",
         "Mesurer directement les propriétés mécaniques et la résistance des roches depuis le logiciel, sans essai physique associé"
@@ -390,7 +390,7 @@ QDB[20] = {
       "uid": "fr-20-033",
       "q": "La mesure d'un pendage apparent sur une coupe oblique aux couches doit être corrigée car :",
       "opts": [
-        "Le pendage apparent α est toujours inférieur ou égal au pendage réel β : tan α = tan β × sin θ, où θ est l'angle entre la coupe et la direction des couches",
+        "Le pendage apparent dépend de l’orientation de la coupe et reste inférieur ou égal au pendage vrai.",
         "Le pendage apparent serait, dans tous les cas, supérieur au pendage réel β, quelle que soit l'orientation de la coupe",
         "La correction ne serait nécessaire que si la coupe est strictement parallèle à la direction des couches observées",
         "Le pendage apparent serait toujours identique au pendage réel β, quelle que soit l'obliquité de la coupe choisie"
@@ -415,12 +415,12 @@ QDB[20] = {
       "q": "Les règles de sécurité lors d'une traversée en rivière sur le terrain exigent :",
       "opts": [
         "Traverser le plus rapidement possible en ligne directe, sans évaluer au préalable la profondeur ni la vitesse du courant",
-        "Reconnaître le courant (vitesse, profondeur), choisir un point de passage adapté, ne jamais traverser seul si le niveau dépasse le genou et enlever le sac à dos pour maintenir l'équilibre",
+        "Évaluer courant et profondeur, choisir un passage sûr et renoncer si les conditions sont dangereuses.",
         "Traverser systématiquement en groupe compact, sans reconnaissance préalable du point de passage ni évaluation du courant",
         "Attendre systématiquement l'arrivée d'une embarcation de secours, quelle que soit la rivière, sa largeur ou la saison"
       ],
       "c": 1,
-      "e": "Les noyades représentent la première cause de mort accidentelle lors des travaux de terrain géologiques — la formation aux techniques de traversée et la connaissance de la météo amont sont indispensables."
+      "e": "Avant une traversée, évaluer la météo et le bassin versant, le courant, la profondeur et les possibilités de sortie. Un passage jugé dangereux doit être contourné ou abandonné. La préparation et la formation aux techniques adaptées font partie de la gestion des risques."
     },
     {
       "uid": "fr-20-036",
@@ -429,7 +429,7 @@ QDB[20] = {
         "Uniquement les épaisseurs successives des couches, sans indication de granulométrie ni de structures sédimentaires",
         "La composition chimique précise des roches, déterminée directement sur le terrain sans analyse de laboratoire",
         "Les seules discontinuités structurales repérées le long de la coupe, à l'exclusion des faciès sédimentaires",
-        "La succession verticale des faciès à l'échelle (lithologie, granulométrie, structures sédimentaires, contacts, fossiles) sur une colonne normalisée"
+        "Les faciès et leurs caractéristiques sur une colonne verticale à l’échelle."
       ],
       "c": 3,
       "e": "Le log sédimentaire (Graphic Log) est l'outil standard de la sédimentologie de terrain — sa codification (BRGM, Selley) permet la comparaison entre affleurements et la corrélation entre coupes."
@@ -440,7 +440,7 @@ QDB[20] = {
       "opts": [
         "Un remplacement total du géologue de terrain par un pilote de drone, l'interprétation restant automatisée",
         "La mesure directe et fiable des pendages, obtenue uniquement à partir des images brutes sans traitement photogrammétrique",
-        "Des modèles 3D photogrammétriques (nuage de points, orthophoto, MNT) des affleurements inaccessibles à pied, avec une résolution centimétrique et une couverture rapide",
+        "Des images et modèles 3D d’affleurements, notamment ceux difficiles d’accès.",
         "La datation absolue des formations géologiques survolées, par une analyse spectrale embarquée directement sur le drone"
       ],
       "c": 2,
@@ -620,13 +620,13 @@ QDB[20] = {
       "uid": "fr-20-052",
       "q": "Le protocole d'urgence lors d'un orage en altitude sur le terrain impose :",
       "opts": [
-        "De descendre immédiatement sous le niveau des crêtes, d'éviter les grands arbres isolés et les points culminants, de s'accroupir sur les pieds joints (position isolée) si l'orage éclate",
+        "Rejoindre un abri sûr, quitter les crêtes et éviter les points hauts et arbres isolés.",
         "De continuer normalement le levé de terrain, la foudre étant jugée statistiquement rare en montagne, quelle que soit l'altitude atteinte",
         "De se réfugier systématiquement sous un surplomb rocheux ou une grotte jusqu'à la fin de l'orage, même en cas de ruissellement important",
         "De s'allonger complètement au sol, pieds joints, pour réduire au maximum la surface de contact exposée à un éventuel impact direct"
       ],
       "c": 0,
-      "e": "La foudre est la première cause de mort par phénomène météorologique lors des travaux de terrain en montagne — la position isolée (talons joints, mains sur les oreilles, sans contact au sol) minimise le courant de pas."
+      "e": "Anticiper l’orage et rejoindre un bâtiment fermé ou un véhicule à toit rigide avant son arrivée. Les crêtes et arbres isolés exposent à la foudre. À découvert, aucune posture ne garantit la sécurité."
     },
     {
       "uid": "fr-20-053",
@@ -659,7 +659,7 @@ QDB[20] = {
         "Uniquement la composition chimique globale de la roche, estimée visuellement sur la lame mince sans analyse géochimique complémentaire en laboratoire",
         "L'âge absolu de la roche, que l'on pourrait déterminer par simple observation directe au microscope optique polarisant, sans recourir à la géochronologie isotopique",
         "La perméabilité de la roche, que l'on mesurerait directement sous le microscope optique sans essai de laboratoire dédié ni carottage préalable",
-        "La texture, les relations texturales entre minéraux (inclusion, remplacement, bord de réaction), les déformations intra-cristallines et la composition minéralogique détaillée inaccessible macroscopiquement"
+        "Les minéraux, leurs relations texturales et les indices de déformation à petite échelle."
       ],
       "c": 3,
       "e": "La pétrographie en lame mince (microscope à lumière polarisée transmise) est l'outil fondamental de la pétrologie — elle révèle les paragenèses, les textures de déformation et les altérations impossibles à voir à l'œil nu."
@@ -671,7 +671,7 @@ QDB[20] = {
         "Remplacer entièrement la boussole géologique traditionnelle, la mesure structurale restant fiable sans aucune calibration",
         "Mesurer directement la composition chimique élémentaire des roches observées, sans passage par un laboratoire",
         "Effectuer des analyses spectrales complètes directement sur le terrain, sans équipement de laboratoire associé",
-        "Mesurer les pendages par accéléromètre (FieldMove, GeoID), géoréférencer les photos, annoter les observations et synchroniser les données avec le SIG de projet"
+        "Enregistrer des observations géoréférencées, des images et des mesures d’orientation."
       ],
       "c": 3,
       "e": "Les applications géologiques mobiles (FieldMove Clino, Stereonet Mobile, StraboSpot) intègrent mesures structurales, base de données terrain et synchronisation cloud — elles réduisent les erreurs de retranscription et accélèrent le levé."
@@ -681,7 +681,7 @@ QDB[20] = {
       "q": "La cartographie géologique sous-marine (deep sea geological mapping) utilise :",
       "opts": [
         "Uniquement le sonar de surface embarqué sur le navire océanographique, sans intervention d'aucun engin ou véhicule sous-marin",
-        "Le ROV (Remotely Operated Vehicle), le sonar multifaisceaux (MBES), le carottier à vibration (vibrocorer) et la caméra plongeante pour décrire la géologie du fond océanique",
+        "Des sonars, véhicules téléopérés, caméras et prélèvements du fond.",
         "Des plongeurs en bouteille, limités par la physiologie humaine à environ 200 m de profondeur maximum sans caisson",
         "La sismique réflexion employée seule, sans imagerie sonar ni carottage géologique complémentaire du fond marin exploré et cartographié"
       ],
@@ -706,7 +706,7 @@ QDB[20] = {
       "opts": [
         "Une précision de description et une densité d'observations strictement identiques quelle que soit l'échelle choisie",
         "Le levé de reconnaissance serait, par nature, toujours plus récent chronologiquement que le levé de détail réalisé ultérieurement",
-        "Une densité d'observations bien inférieure, des contacts géologiques généralisés et une interprétation régionale — adapté à la phase d'exploration régionale avant le détail",
+        "Des observations plus espacées et une représentation régionale plus généralisée.",
         "Le levé de détail ne nécessiterait, contrairement au levé de reconnaissance régionale, aucune campagne de terrain"
       ],
       "c": 2,
@@ -716,7 +716,7 @@ QDB[20] = {
       "uid": "fr-20-060",
       "q": "La virtualisation des sorties terrain (sorties virtuelles, virtual fieldwork) suite aux contraintes COVID a montré :",
       "opts": [
-        "Que les modèles 3D photogrammétriques et les géosites virtuels permettent certains apprentissages pédagogiques mais ne remplacent pas l'expérience sensorielle et décisionnelle du terrain réel",
+        "Les modèles virtuels soutiennent certains apprentissages, avec des limites face à la pratique sur site.",
         "Que le terrain virtuel serait équivalent en tout point au terrain réel, y compris pour la prise de décision, sans aucune limite pédagogique identifiée",
         "Que la géologie pourrait désormais être intégralement enseignée à distance, sans aucune sortie sur le terrain réel ni développement des compétences pratiques",
         "Que les étudiants préféreraient systématiquement le terrain virtuel au terrain réel, pour des raisons de confort et de sécurité"
@@ -876,7 +876,7 @@ QDB[20] = {
       "opts": [
         "Uniquement des systèmes de repères manuels posés physiquement dans les galeries, relevés par un topographe",
         "Des signaux GPS classiques simplement amplifiés par des répéteurs souterrains installés dans les galeries",
-        "Des systèmes UWB (Ultra Wide Band), RFID, WiFi géolocalisé ou des systèmes inertiels pour positionner les géologues et équipements avec une précision de 0,1–1 m",
+        "Des balises radio locales et des dispositifs inertiels adaptés au milieu souterrain.",
         "La seule observation visuelle des positions relatives entre les membres de l'équipe, sans dispositif électronique"
       ],
       "c": 2,
@@ -924,7 +924,7 @@ QDB[20] = {
       "opts": [
         "Uniquement l'emport d'un kit de premiers secours standard sur le terrain, sans préparation médicale préalable ni vaccination spécifique",
         "Le simple port d'un chapeau à large bord et de vêtements légers, sans vaccination ni prophylaxie antipaludéenne préalable",
-        "Une vaccination adaptée (fièvre jaune, hépatite A/B, typhöide), une prophylaxie antipaludéenne, l'utilisation de répulsifs et une connaissance des premiers signes des maladies vectorielles",
+        "Préparer avec un professionnel de santé les vaccinations et la prévention adaptées aux risques de la mission.",
         "L'évitement systématique de toute boisson d'origine locale pendant la mission, sans autre précaution sanitaire particulière"
       ],
       "c": 2,
@@ -987,7 +987,7 @@ QDB[20] = {
         "La composition élémentaire précise de chaque grain analysé",
         "La datation absolue directe des cristaux observés dans l'échantillon",
         "La porosité à l'échelle nanométrique de la matrice minérale",
-        "Orientation cristallographique grain par grain (fabric cristallographique, mécanismes de déformation)"
+        "L’orientation cristallographique de chaque grain et les distributions d’orientation."
       ],
       "c": 3,
       "e": "L'EBSD révèle l'orientation 3D de chaque cristal et les sous-joints de grains. Distingue les mécanismes de recristallisation (BLG/SGR/GBM)."
@@ -1070,7 +1070,7 @@ QDB[20] = {
       "opts": [
         "Uniquement le respect strict de la réglementation minière locale, sans considération pour les communautés ni pour les géosites voisins",
         "La seule obligation formelle de publier l'ensemble des résultats scientifiques obtenus, sans considération éthique ou sociale associée à la mission",
-        "La responsabilité envers les communautés locales, le respect du patrimoine géologique et des géosites, l'honnêteté scientifique dans le rapport des données et la durabilité des pratiques de terrain",
+        "Le respect des communautés et du patrimoine, l’intégrité des données et la responsabilité des pratiques.",
         "Le seul respect de l'environnement physique immédiat du site étudié, sans considération pour les communautés voisines ni le patrimoine géologique local"
       ],
       "c": 2,
@@ -1335,7 +1335,7 @@ QDB_EN[20] = {
       "q": "What does the 1:50,000 geological map (BRGM, in France) show?",
       "opts": [
         "Only the faults and fractures affecting the deep rock substratum",
-        "The surface distribution of geological formations with their lithology, age and structure, together with an explanatory booklet",
+        "Outcropping formations, their ages, lithologies and structural relationships.",
         "The detailed topography of the terrain, including contour lines and spot heights",
         "Only the exploitable mineral and water resources identified in the region"
       ],
@@ -1379,7 +1379,7 @@ QDB_EN[20] = {
       "uid": "en-20-014",
       "q": "Safety in a cliff area or on an unstable slope requires:",
       "opts": [
-        "Wearing a helmet and safety goggles, identifying rockfall source zones, never working alone under an overhang, and using a harness if necessary",
+        "Assess rockfall hazards, limit exposure and use appropriate protective equipment.",
         "Simply waiting for a day without wind or rain, treating slope stability as secondary to weather conditions",
         "Quickly crossing the exposed area to reduce exposure time, without a helmet or protective equipment",
         "Restricting the work to mapping the unstable zone from a distance with binoculars, never physically accessing it to check"
@@ -1440,7 +1440,7 @@ QDB_EN[20] = {
       "q": "What does photogeology (the interpretation of aerial or satellite photographs) allow geologists to do?",
       "opts": [
         "Entirely replace fieldwork, since ground-truthing is considered unnecessary once the image interpretation is done",
-        "Map contacts, structures and possible rock units to guide subsequent field observations.",
+        "Identify contacts, structures and units to guide subsequent field observations.",
         "Precisely date the geological formations observed, with image color and texture alone being sufficient",
         "Directly and precisely measure the dip of layers from aerial images alone, with no field verification"
       ],
@@ -1457,7 +1457,7 @@ QDB_EN[20] = {
         "Only checking the analyses through a second independent laboratory, without inserting standards or blanks",
         "Only repeating a duplicate measurement on each sample, without inserting certified standards or contamination blanks",
         "Visual inspection of samples in the core library, without any further analysis or duplicates inserted into the batch",
-        "Inserting blanks (contamination), certified standards (accuracy) and duplicates (repeatability) into the analytical batches to control the quality of the analyses"
+        "Blanks, certified reference materials and duplicate samples within analytical batches."
       ],
       "c": 3,
       "e": "QAQC is mandatory for any report compliant with the JORC/NI43-101/PERC codes — without it, analytical results cannot be used for a resource estimate."
@@ -1471,7 +1471,7 @@ QDB_EN[20] = {
       "opts": [
         "Entering the confined space quickly to limit exposure time, without testing the atmosphere beforehand",
         "Only setting up lighting deemed sufficient, without testing the atmosphere or maintaining permanent outside supervision",
-        "An atmosphere test (O₂, CO, H₂S, CH₄) before entry, a work permit, permanent outside supervision and an emergency evacuation plan",
+        "Check the atmosphere and arrange authorization, supervision and rescue before entry.",
         "Only wearing a filtering respiratory protection mask, without a work permit or outside supervision"
       ],
       "c": 2,
@@ -1651,7 +1651,7 @@ QDB_EN[20] = {
       "uid": "en-20-032",
       "q": "What does using GIS (QGIS, ArcGIS) in geological mapping allow?",
       "opts": [
-        "Integrating field data (GPS, photos, measurements), base maps and geophysical data to produce editable, geo-referenced digital maps",
+        "Integrating georeferenced observations and base maps into an editable mapping project.",
         "Entirely replacing fieldwork with automated processing of available satellite images",
         "Automatically dating the mapped geological formations, without sampling or laboratory analysis",
         "Directly measuring the mechanical properties and strength of rocks from within the software, without any physical test"
@@ -1666,7 +1666,7 @@ QDB_EN[20] = {
       "uid": "en-20-033",
       "q": "Why must the measurement of an apparent dip on a section oblique to the layers be corrected?",
       "opts": [
-        "Apparent dip is at most the true dip and depends on the angle between section and strike.",
+        "Apparent dip depends on section orientation and does not exceed true dip.",
         "The apparent dip would, in every case, be greater than the true dip β, regardless of the section's orientation",
         "Correction would only be necessary if the section is strictly parallel to the strike of the observed layers",
         "The apparent dip would always be identical to the true dip β, regardless of how oblique the chosen section is"
@@ -1697,12 +1697,12 @@ QDB_EN[20] = {
       "q": "Safety rules for crossing a river in the field require:",
       "opts": [
         "Crossing as quickly as possible in a straight line, without first assessing the depth or speed of the current",
-        "Assessing the current (speed, depth), choosing a suitable crossing point, never crossing alone if the water is above knee height, and removing the backpack to maintain balance",
+        "Assess current and depth, select a safe crossing and turn back if conditions are unsafe.",
         "Always crossing in a tight group, without first scouting the crossing point or assessing the current",
         "Always waiting for a rescue boat to arrive, regardless of the river, its width or the season"
       ],
       "c": 1,
-      "e": "Drowning is the leading cause of accidental death during geological fieldwork — training in crossing techniques and awareness of upstream weather conditions are essential."
+      "e": "Before crossing, assess upstream weather, the catchment, current, depth and exit routes. Bypass or abandon an unsafe crossing. Preparation and appropriate training are part of field risk management."
     },
     {
       "tid": 20,
@@ -1714,7 +1714,7 @@ QDB_EN[20] = {
         "Only the successive thicknesses of layers, without any indication of grain size or sedimentary structures",
         "The precise chemical composition of the rocks, determined directly in the field without laboratory analysis",
         "Only the structural discontinuities identified along the section, excluding sedimentary facies",
-        "The vertical succession of facies to scale (lithology, grain size, sedimentary structures, contacts, fossils) on a standardized column"
+        "Facies and their characteristics on a vertical column drawn to scale."
       ],
       "c": 3,
       "e": "The sedimentary log (graphic log) is the standard tool of field sedimentology — its notation system (BRGM, Selley) allows comparison between outcrops and correlation between sections."
@@ -1728,7 +1728,7 @@ QDB_EN[20] = {
       "opts": [
         "A complete replacement of the field geologist by a drone pilot, with interpretation remaining automated",
         "Direct and reliable dip measurement, obtained solely from raw images without any photogrammetric processing",
-        "3D photogrammetric models (point cloud, orthophoto, DEM) of outcrops inaccessible on foot, with centimeter-scale resolution and rapid coverage",
+        "Images and three-dimensional models of outcrops, including hard-to-reach sites.",
         "Absolute dating of the overflown geological formations, via a spectral analysis carried directly on the drone"
       ],
       "c": 2,
@@ -1953,13 +1953,13 @@ QDB_EN[20] = {
       "uid": "en-20-052",
       "q": "The emergency protocol during a thunderstorm at altitude in the field requires:",
       "opts": [
-        "Descending immediately below ridge level, avoiding tall isolated trees and high points, and crouching with feet together (the lightning-safe position) if the storm breaks",
+        "Seek a safe shelter, leave ridges and avoid high points and isolated trees.",
         "Continuing the field survey as normal, since lightning is considered statistically rare in the mountains, regardless of the altitude reached",
         "Always taking shelter under a rock overhang or in a cave until the storm passes, even if there is heavy runoff",
         "Lying flat on the ground, feet together, to minimize the contact surface exposed to a possible direct strike"
       ],
       "c": 0,
-      "e": "Lightning is the leading weather-related cause of death during mountain fieldwork — the lightning-safe crouch (heels together, hands over ears, minimal ground contact) minimizes step voltage."
+      "e": "Anticipate thunderstorms and reach an enclosed building or hard-topped vehicle before they arrive. Ridges and isolated trees expose people to lightning. No posture guarantees safety in the open."
     },
     {
       "tid": 20,
@@ -2001,7 +2001,7 @@ QDB_EN[20] = {
         "Only the rock's overall chemical composition, estimated visually on the thin section without any additional laboratory geochemical analysis",
         "The rock's absolute age, supposedly determinable by simple direct observation under a polarizing optical microscope, without resorting to isotopic geochronology",
         "The rock's permeability, supposedly measurable directly under the optical microscope without a dedicated laboratory test or prior coring",
-        "The texture, textural relationships between minerals (inclusion, replacement, reaction rim), intracrystalline deformation, and detailed mineralogical composition inaccessible at the macroscopic scale"
+        "Mineral identification, textural relationships and small-scale deformation features."
       ],
       "c": 3,
       "e": "Thin-section petrography (transmitted polarized-light microscopy) is the fundamental tool of petrology — it reveals mineral parageneses, deformation textures and alteration features impossible to see with the naked eye."
@@ -2016,7 +2016,7 @@ QDB_EN[20] = {
         "Entirely replace the traditional geological compass, with structural measurements remaining reliable without any calibration",
         "Directly measure the elemental chemical composition of the observed rocks, without going through a laboratory",
         "Perform complete spectral analyses directly in the field, without any associated laboratory equipment",
-        "Measure dips using the accelerometer (FieldMove, GeoID), geo-reference photos, annotate observations and sync data with the project's GIS"
+        "Record georeferenced observations, images and orientation measurements."
       ],
       "c": 3,
       "e": "Mobile geology apps (FieldMove Clino, Stereonet Mobile, StraboSpot) combine structural measurements, a field database and cloud syncing — they reduce transcription errors and speed up surveying."
@@ -2029,7 +2029,7 @@ QDB_EN[20] = {
       "q": "What does deep-sea geological mapping use?",
       "opts": [
         "Only the surface sonar carried on the oceanographic vessel, without any underwater vehicle or equipment involved",
-        "ROVs (Remotely Operated Vehicles), multibeam echo sounders (MBES), vibrocorers and drop cameras to describe the geology of the ocean floor",
+        "Sonar surveys, remotely operated vehicles, cameras and seafloor sampling.",
         "Scuba divers, limited by human physiology to a maximum depth of about 200 m without a decompression chamber",
         "Reflection seismics used alone, without sonar imaging or supplementary coring of the explored and mapped seafloor"
       ],
@@ -2060,7 +2060,7 @@ QDB_EN[20] = {
       "opts": [
         "By a description precision and observation density that are strictly identical regardless of the chosen scale",
         "The reconnaissance survey would, by nature, always be chronologically more recent than the detailed survey carried out later",
-        "Reconnaissance mapping uses fewer observations and shows more generalized contacts.",
+        "More widely spaced observations and a more generalized regional representation.",
         "The detailed survey would, unlike the regional reconnaissance survey, require no fieldwork campaign at all"
       ],
       "c": 2,
@@ -2073,7 +2073,7 @@ QDB_EN[20] = {
       "uid": "en-20-060",
       "q": "What did the virtualization of field trips (virtual fieldwork) prompted by COVID constraints show?",
       "opts": [
-        "That photogrammetric 3D models and virtual geosites support certain kinds of pedagogical learning but do not replace the sensory and decision-making experience of real fieldwork",
+        "Virtual models support some learning goals, with limits relative to on-site practice.",
         "That virtual fieldwork would be equivalent in every respect to real fieldwork, including for decision-making, with no pedagogical limitation identified",
         "That geology could henceforth be taught entirely remotely, with no real field trips and no development of practical skills",
         "That students would always prefer virtual fieldwork to real fieldwork, for reasons of comfort and safety"
@@ -2272,7 +2272,7 @@ QDB_EN[20] = {
       "opts": [
         "Only manual reference markers physically placed in the galleries and surveyed by a topographer",
         "Ordinary GPS signals simply amplified by underground repeaters installed in the galleries",
-        "UWB (Ultra Wide Band) systems, RFID, geolocated WiFi, or inertial systems to position geologists and equipment with an accuracy of 0.1–1 m",
+        "Local radio beacons and inertial positioning systems suited to underground conditions.",
         "Only visual observation of the relative positions of team members, with no electronic device"
       ],
       "c": 2,
@@ -2332,7 +2332,7 @@ QDB_EN[20] = {
       "opts": [
         "Only carrying a standard first-aid kit in the field, with no prior medical preparation or specific vaccination",
         "Simply wearing a wide-brimmed hat and light clothing, with no vaccination or prior antimalarial prophylaxis",
-        "Appropriate vaccination (yellow fever, hepatitis A/B, typhoid), antimalarial prophylaxis, the use of repellents, and knowledge of the early signs of vector-borne diseases",
+        "Plan vaccinations and preventive measures with a health professional according to the mission’s risks.",
         "Systematically avoiding all locally sourced drinks during the mission, with no other special health precaution"
       ],
       "c": 2,
@@ -2410,7 +2410,7 @@ QDB_EN[20] = {
         "The precise elemental composition of each grain analyzed",
         "Direct absolute dating of the crystals observed in the sample",
         "The nanometer-scale porosity of the mineral matrix",
-        "Grain-by-grain crystallographic orientation (crystallographic fabric, deformation mechanisms)"
+        "Individual grain crystallographic orientations and their statistical distribution."
       ],
       "c": 3,
       "e": "EBSD reveals the 3D orientation of each crystal and sub-grain boundaries. It distinguishes recrystallization mechanisms (BLG/SGR/GBM)."
@@ -2514,7 +2514,7 @@ QDB_EN[20] = {
       "opts": [
         "Only strict compliance with local mining regulations, with no regard for communities or nearby geosites",
         "Only the formal obligation to publish all the scientific results obtained, with no ethical or social consideration linked to the mission",
-        "Responsibility toward local communities, respect for geological heritage and geosites, scientific honesty in reporting data, and the sustainability of field practices",
+        "Respect for communities and heritage, integrity of data and responsible field practices.",
         "Only respecting the immediate physical environment of the studied site, with no regard for neighboring communities or local geological heritage"
       ],
       "c": 2,

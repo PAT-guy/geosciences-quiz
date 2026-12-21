@@ -369,7 +369,7 @@ QDB[7] = {
         "Uniquement la porosité totale φ (%), indépendamment de la texture et de la cimentation des grains du réservoir",
         "Uniquement la composition minéralogique des grains, sans considérer la texture ni la granulométrie du sédiment",
         "Uniquement la profondeur d'enfouissement, à travers la seule compaction mécanique subie par le sédiment",
-        "La taille des grains, le tri granulométrique, la tortuosité des pores et la cimentation diagénétique — une corrélation positive mais non unique"
+        "La géométrie des pores et des grains, le tri et les transformations diagénétiques."
       ],
       "c": 3,
       "e": "La relation k-φ de Kozeny-Carman (k ∝ φ³/(1-φ)²/S²) dépend de la surface spécifique S — les argiles augmentent S et réduisent k dramatiquement même à forte porosité."
@@ -608,7 +608,7 @@ QDB[7] = {
       "uid": "fr-07-051",
       "q": "La perméabilité relative kr d'une phase fluide est définie par :",
       "opts": [
-        "Le rapport de la perméabilité effective à la perméabilité absolue en fonction de la saturation, avec krw+kro≤1 selon Corey ou Brooks-Corey",
+        "La perméabilité effective de la phase divisée par la perméabilité absolue de la roche.",
         "Le rapport de la perméabilité absolue à la viscosité du fluide, exprimé en darcy par centipoise",
         "La perméabilité mesurée à saturation totale en hydrocarbures, sans tenir compte des autres phases",
         "La mobilité d'un fluide unique en écoulement monophasique, sans compétition entre phases"
@@ -622,7 +622,7 @@ QDB[7] = {
       "opts": [
         "Uniquement la porosité et la perméabilité absolue, mesurées en routine sur plug de carotte",
         "La composition chimique détaillée des fluides du réservoir par chromatographie en phase gazeuse",
-        "Les propriétés pétrophysiques spéciales (perméabilité relative, pression capillaire, mouillabilité), non accessibles par les logs de puits",
+        "La perméabilité relative, la pression capillaire et la mouillabilité sur carottes.",
         "L'âge de la diagenèse du réservoir, estimé par datation radiométrique des ciments authigènes"
       ],
       "c": 2,
@@ -681,7 +681,7 @@ QDB[7] = {
       "q": "La caractérisation des réservoirs fracturés naturellement (NFR) utilise :",
       "opts": [
         "Uniquement les logs de gamma-ray, qui ne renseignent pas sur l'orientation des fractures naturelles",
-        "L'imagerie de puits (FMI), la sismique de curvature et les tests d'interférence entre puits, pour caractériser orientation et connectivité des fractures",
+        "L’imagerie de puits, la sismique et les essais hydrauliques pour décrire les fractures.",
         "La seule analyse de carottes non orientées, sans repère azimutal pour les fractures observées",
         "La sismique 2D basse résolution, incapable de résoudre les fractures individuelles à l'échelle du réservoir"
       ],
@@ -705,7 +705,7 @@ QDB[7] = {
       "q": "La mécanique de la fracturation hydraulique dans les réservoirs non conventionnels implique que :",
       "opts": [
         "Les fractures se propagent toujours horizontalement, quel que soit le régime de contraintes en place",
-        "Les fractures se propagent perpendiculairement à Shmin : en régime normal (Sv>SHmax>Shmin), elles sont verticales et orientées selon SHmax",
+        "Les fractures en traction s’ouvrent perpendiculairement à la contrainte principale minimale.",
         "La direction des fractures dépend uniquement de la pression d'injection appliquée en tête de puits",
         "Les fractures se propagent systématiquement selon les plans de stratification sédimentaire"
       ],
@@ -852,7 +852,7 @@ QDB[7] = {
       "opts": [
         "Le rapport entre la production cumulée et les réserves prouvées au moment du calcul",
         "La quantité d'eau coproduite avec l'huile, exprimée en pourcentage du débit liquide total",
-        "La fraction des hydrocarbures en place (OOIP/GIIP) récupérée sur la vie du champ : 20-50% pour l'huile, 60-90% pour le gaz",
+        "La proportion d’hydrocarbures initialement en place récupérée pendant l’exploitation.",
         "Le rapport entre le débit initial de production et le débit moyen sur la vie du champ"
       ],
       "c": 2,
@@ -1459,7 +1459,7 @@ QDB_EN[7] = {
         "Only the total porosity φ (%), independent of the texture and cementation of the reservoir grains",
         "Only the mineralogical composition of the grains, without regard to sediment texture or grain size",
         "Only the burial depth, acting solely through the mechanical compaction undergone by the sediment",
-        "Grain size, sorting, pore tortuosity, and diagenetic cementation — a positive but non-unique correlation"
+        "Pore and grain geometry, sorting and diagenetic alteration."
       ],
       "c": 3,
       "e": "The Kozeny-Carman k-φ relation (k ∝ φ³/[(1-φ)²S²]) depends on the specific surface area S — clays increase S and dramatically reduce k even at high porosity."
@@ -1758,7 +1758,7 @@ QDB_EN[7] = {
       "uid": "en-07-051",
       "q": "The relative permeability kr of a fluid phase is defined as:",
       "opts": [
-        "The phase’s effective permeability divided by the rock’s absolute permeability.",
+        "Effective permeability for that phase divided by absolute rock permeability.",
         "The ratio of absolute permeability to fluid viscosity, expressed in darcys per centipoise",
         "The permeability measured at 100% hydrocarbon saturation, disregarding the other phases",
         "The mobility of a single fluid in single-phase flow, with no competition between phases"
@@ -1775,7 +1775,7 @@ QDB_EN[7] = {
       "opts": [
         "Only porosity and absolute permeability, measured routinely on a core plug",
         "The detailed chemical composition of the reservoir fluids by gas chromatography",
-        "Special petrophysical properties (relative permeability, capillary pressure, wettability), which are not accessible from well logs",
+        "Relative permeability, capillary pressure and wettability measured on core samples.",
         "The age of reservoir diagenesis, estimated by radiometric dating of authigenic cements"
       ],
       "c": 2,
@@ -1849,7 +1849,7 @@ QDB_EN[7] = {
       "q": "Characterization of naturally fractured reservoirs (NFR) uses:",
       "opts": [
         "Only gamma-ray logs, which provide no information on natural fracture orientation",
-        "Borehole imaging (FMI), curvature seismic attributes, and interwell interference tests, to characterize fracture orientation and connectivity",
+        "Borehole imaging, seismic data and hydraulic tests to characterize fractures.",
         "Only the analysis of unoriented cores, with no azimuthal reference for the observed fractures",
         "Low-resolution 2D seismic, incapable of resolving individual fractures at the reservoir scale"
       ],
@@ -1879,7 +1879,7 @@ QDB_EN[7] = {
       "q": "The mechanics of hydraulic fracturing in unconventional reservoirs implies that:",
       "opts": [
         "Fractures always propagate horizontally, regardless of the in-situ stress regime",
-        "Fractures propagate perpendicular to Shmin: in a normal stress regime (Sv>SHmax>Shmin), they are vertical and oriented along SHmax",
+        "Tensile fractures open perpendicular to the least principal stress.",
         "Fracture direction depends solely on the injection pressure applied at the wellhead",
         "Fractures systematically propagate along sedimentary bedding planes"
       ],
@@ -2060,7 +2060,7 @@ QDB_EN[7] = {
       "uid": "en-07-071",
       "q": "The relative permeability to oil kro at irreducible water saturation Swi equals:",
       "opts": [
-        "kro(Swi) = kro_max = kro(Sw=Swi): the maximum value of the oil relative permeability, at the end-point",
+        "The oil relative permeability endpoint at irreducible water saturation.",
         "kro(Swi) = 0: the oil phase does not flow once water saturation exceeds Swi",
         "kro(Swi) = kro_max × (1-Swi): water saturation proportionally reduces the oil phase",
         "kro(Swi) = exactly 1: relative permeability is normalized to 1 at that end-point by definition"

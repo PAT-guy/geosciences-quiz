@@ -163,7 +163,7 @@ QDB[9] = {
       "q": "La conception d'un puits d'extraction souterrain (shaft sinking) doit prendre en compte :",
       "opts": [
         "Uniquement la profondeur maximale prévue, sans tenir compte de la géologie traversée",
-        "La profondeur, le débit visé, la géologie (venues d'eau, zones fracturées), la ventilation et le cuvelage des terrains instables",
+        "La profondeur, le débit d’extraction, les terrains, l’eau et la ventilation.",
         "La seule nature du minerai extrait, indépendamment de la géologie encaissante",
         "Le coût des explosifs uniquement, sans considérer le cuvelage ni la ventilation"
       ],
@@ -188,7 +188,7 @@ QDB[9] = {
       "opts": [
         "Uniquement calculer la stabilité des talus, sans référence à la distribution des teneurs",
         "Représenter uniquement la géologie structurale, sans estimation des teneurs par bloc",
-        "Représenter la distribution 3D des teneurs en blocs réguliers, pour calculer réserves, optimiser la fosse et planifier la production",
+        "Estimer en trois dimensions les teneurs et tonnages pour planifier l’exploitation.",
         "Simuler l'écoulement des eaux de mine dans les galeries et chantiers souterrains"
       ],
       "c": 2,
@@ -199,7 +199,7 @@ QDB[9] = {
       "q": "L'optimisation de la fosse ultime (pit optimisation) par l'algorithme de Lerchs-Grossmann (1965) calcule :",
       "opts": [
         "La forme géométrique idéale de la fosse, uniquement déterminée par l'angle de talus",
-        "La limite économique maximale de la fosse, en maximisant la VAN compte tenu du coût du stérile et de la valeur du minerai",
+        "La limite de fosse maximisant la valeur économique dans les contraintes du modèle.",
         "Uniquement la profondeur maximale de la fosse, sans optimisation de sa valeur économique",
         "La localisation optimale des rampes d'accès, indépendamment de la valeur du minerai"
       ],
@@ -224,7 +224,7 @@ QDB[9] = {
       "opts": [
         "Uniquement des observations visuelles quotidiennes, sans instrumentation permanente",
         "Des capteurs acoustiques uniquement, sans mesure directe du déplacement des talus",
-        "Des extensomètres, des inclinomètres, des GPS différentiels et un radar (SSR) pour détecter les précurseurs de rupture",
+        "Des capteurs de déplacement et un radar pour suivre l’évolution des instabilités.",
         "Des mesures de vibrations uniquement, sans suivi des déformations lentes du talus"
       ],
       "c": 2,
@@ -237,7 +237,7 @@ QDB[9] = {
         "Uniquement les mesures de sécurité des travailleurs, sans plan de fermeture de mine",
         "La liste détaillée des équipements utilisés, sans plan de surveillance environnementale",
         "Le seul plan d'extraction du minerai, sans mesures de compensation des impacts",
-        "Les mesures d'évitement, réduction et compensation des impacts, le plan de surveillance et de fermeture avec garantie financière"
+        "La gestion des impacts, la surveillance, la fermeture et son financement."
       ],
       "c": 3,
       "e": "La garantie financière pour la réhabilitation est obligatoire en France (code minier) et dans la plupart des pays — elle couvre les coûts de dépollution et de réhabilitation post-fermeture."
@@ -248,7 +248,7 @@ QDB[9] = {
       "opts": [
         "Uniquement une réduction des coûts de main-d'œuvre, sans aucun gain de sécurité opérationnelle",
         "Une complexité opérationnelle nettement accrue, sans aucun bénéfice réel pour la sécurité",
-        "Une réduction des accidents véhicules-personnes, une optimisation des cycles de production et une collecte de données en temps réel",
+        "Automatisation du transport, suivi des opérations et réduction de certaines expositions humaines.",
         "Une dépendance technologique croissante, sans avantage économique mesurable sur le long terme"
       ],
       "c": 2,
@@ -260,7 +260,7 @@ QDB[9] = {
       "opts": [
         "Une simple dilution progressive dans les cours d'eau avoisinants après usage en usine de traitement",
         "Un stockage permanent en bassin de rétention, sans aucun traitement de détoxification préalable",
-        "Des procédures strictes de confinement, des bassins étanches, des systèmes de détoxification (SO₂/air) et le Code International de Gestion du Cyanure",
+        "Le confinement, la surveillance et la détoxification, selon les règles de gestion du cyanure.",
         "Une neutralisation systématique au pH acide uniquement, sans confinement particulier requis"
       ],
       "c": 2,
@@ -394,7 +394,7 @@ QDB[9] = {
       "opts": [
         "L'échauffement progressif des roches lors des opérations de forage rotatif",
         "L'expansion thermique des équipements miniers soumis à de fortes variations de température",
-        "L'impact dynamique des explosions sur la stabilité des excavations voisines, pouvant réactiver des failles ou fragiliser les piliers",
+        "Les sollicitations dynamiques et leur effet sur les excavations et les piliers.",
         "La pression interstitielle des fluides dans les pores des roches encaissantes"
       ],
       "c": 2,
@@ -479,7 +479,7 @@ QDB[9] = {
         "Leur densité uniquement, comme dans les méthodes classiques de séparation gravimétrique sur table",
         "Leur couleur et leur éclat de surface, critères utilisés en tri optique automatisé des minerais",
         "Leur seule taille granulométrique, après un tamisage préalable et calibré du minerai broyé",
-        "Leur mouillabilité différentielle : les sulfures hydrophobes (avec collecteurs) flottent avec les bulles d'air, la gangue hydrophile coule"
+        "Les différences de mouillabilité qui favorisent l’attachement sélectif aux bulles d’air."
       ],
       "c": 3,
       "e": "La flottation (2/3 du traitement mondial des métaux de base) utilise des collecteurs (xanthates) qui rendent les sulfures hydrophobes et des moussants (MIBC) qui stabilisent les bulles."
@@ -491,7 +491,7 @@ QDB[9] = {
         "Uniquement la quantité totale d'explosif, sans tenir compte du maillage de tir",
         "La seule profondeur des trous de mine, indépendamment du burden et de l'espacement",
         "Le volume de minerai brut uniquement, sans considérer la séquence des retards",
-        "Le maillage de tir (burden, espacement), la charge d'explosif et le séquençage des retards, pour optimiser fragmentation et vibrations"
+        "Le maillage, la charge et la chronologie des tirs pour maîtriser fragmentation et vibrations."
       ],
       "c": 3,
       "e": "Le bureau de tir (blast design) optimise la granulométrie du minerai abattu (coût broyage) et minimise les nuisances (vibrations, projections, bruit) selon les contraintes environnementales."
@@ -577,7 +577,7 @@ QDB[9] = {
         "Augmenter artificiellement la teneur résiduelle du gisement restant en place",
         "Améliorer la ventilation naturelle des chantiers souterrains en cours d'exploitation",
         "Stocker en surface les résidus de flottation, évitant tout remblai souterrain",
-        "Stabiliser les vides créés par l'exploitation, permettre la récupération des piliers et réduire la subsidence de surface"
+        "Combler les vides et améliorer la stabilité après extraction du minerai."
       ],
       "c": 3,
       "e": "Le Paste Fill (remblai pâteux cimenté, 3–7% de ciment) est la technique standard dans les mines souterraines modernes — il permet de récupérer 90–95% du minerai en incluant les piliers."
@@ -586,7 +586,7 @@ QDB[9] = {
       "uid": "fr-09-049",
       "q": "L'optimisation du circuit de broyage en mine utilise :",
       "opts": [
-        "La modélisation des bilans matières (comminution circuit modeling) et le Bond Work Index, pour dimensionner les broyeurs",
+        "Les bilans du circuit et la broyabilité du minerai pour dimensionner les équipements.",
         "Uniquement l'expérience empirique de l'opérateur, sans aucune modélisation quantitative",
         "Les seules données de production historiques, sans test de laboratoire complémentaire",
         "La composition chimique du minerai uniquement, sans mesure de dureté mécanique"
@@ -601,7 +601,7 @@ QDB[9] = {
         "Les forages sont espacés uniformément à 50 m, sans analyse géostatistique préalable",
         "Un seul forage central suffit pour caractériser fiablement l'ensemble du gisement",
         "Les forages sont uniquement verticaux, quelle que soit l'orientation du gisement",
-        "Les forages sont espacés selon la variabilité géostatistique (variogramme) : une maille de 2× la portée assure une estimation fiable"
+        "L’espacement tient compte de la variabilité spatiale et de la précision recherchée."
       ],
       "c": 3,
       "e": "La maille de forage optimale (Kriging efficiency) dépend de la structure spatiale du gisement — trop large → incertitude élevée, trop serrée → coût d'exploration excessif sans gain d'information."
@@ -613,7 +613,7 @@ QDB[9] = {
         "Uniquement la valeur marchande actuelle du métal découvert, sans horizon temporel",
         "Le rendement financier futur de la mine, une fois celle-ci mise en exploitation",
         "La valeur de revente estimée du permis minier sur le marché de l'exploration",
-        "Si le coût d'un programme de forages supplémentaires est justifié par la réduction d'incertitude sur la décision d'exploitation"
+        "La valeur attendue d’une meilleure décision grâce à des informations supplémentaires."
       ],
       "c": 3,
       "e": "Le VOI (Value of Information) est un outil d'aide à la décision basé sur la théorie bayésienne — il compare le coût marginal de l'information à la réduction d'incertitude sur la valeur du projet."
@@ -636,7 +636,7 @@ QDB[9] = {
       "opts": [
         "Uniquement une estimation géologique des teneurs, sans analyse économique associée",
         "Un accord gouvernemental d'exploitation, préalable à toute estimation géologique",
-        "Une étude de faisabilité démontrant la rentabilité économique de l'exploitation — sinon on ne parle que de ressources",
+        "La démonstration de l’exploitabilité économique après prise en compte des facteurs modificateurs.",
         "Une étude environnementale approuvée, indépendamment de toute analyse économique"
       ],
       "c": 2,
@@ -711,7 +711,7 @@ QDB[9] = {
         "Tabulaires peu pendants, mieux exploités par la méthode chambres et piliers",
         "À très faible résistance mécanique, nécessitant un remblai cimenté systématique",
         "De grandes dimensions latérales, exploités préférentiellement par block caving",
-        "Pendants, à haute teneur et bonne résistance mécanique — le minerai abattu sert de plateforme avant d'être soutiré"
+        "À fort pendage, avec des terrains et un minerai suffisamment résistants."
       ],
       "c": 3,
       "e": "Le shrinkage stoping présente l'inconvénient d'immobiliser le minerai pendant toute la durée d'exploitation du chantier — il est remplacé par les méthodes longitudinales en retraite dans la plupart des mines modernes."
@@ -974,7 +974,7 @@ QDB_EN[9] = {
         "Only the slope angle, without considering the structural geology",
         "The nature of the ore being mined, independent of the mechanical properties of the rock",
         "The depth of the pit alone, without accounting for the presence of water",
-        "A factor of safety that compares resistance and driving forces, accounting for rock and water conditions."
+        "The balance between resisting and driving forces, including the effect of water."
       ],
       "c": 3,
       "e": "Slope stability analyses (Bishop, Morgenstern-Price, FEM) are a regulatory requirement — an FS below 1.2 under saturated conditions is dangerous."
@@ -1002,7 +1002,7 @@ QDB_EN[9] = {
       "q": "Acid mine drainage (AMD) forms when:",
       "opts": [
         "Mine water remains permanently alkaline, buffered by carbonates",
-        "Sulfides (pyrite, pyrrhotite) in the waste rock oxidize on contact with water and O2: FeS2+O2+H2O → Fe2++SO4(2-)+H+",
+        "Sulfide minerals oxidize in contact with water and oxygen, generating acidity.",
         "Carbonate minerals are present in excess, neutralizing all the acidity generated",
         "The operation is entirely underground, with no surface tailings storage at all"
       ],
@@ -1019,7 +1019,7 @@ QDB_EN[9] = {
         "Only the total quantity of explosive, without regard to the blast pattern",
         "Only the depth of the blast holes, independent of burden and spacing",
         "Only the volume of run-of-mine ore, without considering the delay sequencing",
-        "The blast pattern (burden, spacing), the explosive charge, and the delay sequencing, to optimize fragmentation and vibration"
+        "Blast pattern, charge and timing to control fragmentation and vibration."
       ],
       "c": 3,
       "e": "Blast design optimizes the fragmentation size of the broken ore (crushing/grinding cost) and minimizes nuisances (vibrations, flyrock, noise) within environmental constraints."
@@ -1048,7 +1048,7 @@ QDB_EN[9] = {
       "opts": [
         "Only surface dust, with no associated geotechnical or chemical risk",
         "Only visual contamination of the landscape, with no impact on water or soil",
-        "Dam failure (mudflow), acid mine drainage, dust, and groundwater contamination",
+        "Containment failure, contaminated drainage, dust and groundwater pollution.",
         "Induced seismic vibrations, comparable to those from open-pit mine blasting"
       ],
       "c": 2,
@@ -1061,7 +1061,7 @@ QDB_EN[9] = {
       "uid": "en-09-020",
       "q": "The mining title (exploration permit or mining concession) is granted by:",
       "opts": [
-        "The State, which remains the owner of the subsurface in most countries, through a limited right to mine",
+        "The competent public authority under the applicable national mining legislation.",
         "Directly by the owner of the surface land, independent of any state right",
         "An international mining organization tasked with regulating resource extraction",
         "The municipality or administrative region where the deposit is geographically located"
@@ -1079,7 +1079,7 @@ QDB_EN[9] = {
       "q": "The room and pillar mining method is used for:",
       "opts": [
         "Steeply dipping deposits, mined at great depth by gravity caving",
-        "Mining of gently dipping tabular deposits (coal, potash) where natural pillars support the roof",
+        "Mining gently dipping deposits while leaving pillars to support the roof.",
         "Stockwork-type deposits, with disseminated mineralization in a network of veinlets",
         "Mining of mechanically very resistant ores, regardless of their dip"
       ],
@@ -1094,7 +1094,7 @@ QDB_EN[9] = {
       "q": "The design of an underground extraction shaft (shaft sinking) must take into account:",
       "opts": [
         "Only the planned maximum depth, without regard to the geology traversed",
-        "Depth, throughput, ground conditions, water inflows, ventilation and lining requirements.",
+        "Depth, production capacity, water inflows, ground stability and ventilation.",
         "Only the nature of the extracted ore, independent of the host geology",
         "The cost of explosives only, without considering lining or ventilation"
       ],
@@ -1261,7 +1261,7 @@ QDB_EN[9] = {
       "q": "The critical support pressure p_cr in rock mechanics is:",
       "opts": [
         "The fluid pressure in fractures that induces hydraulic reactivation of natural faults",
-        "The minimum internal pressure required to stabilize a circular underground opening in an elasto-plastic rock mass",
+        "The minimum support pressure needed to maintain the stability of an opening.",
         "The maximum shear stress (τ_max) exerted by the rock mass on the shotcrete lining",
         "The lithostatic pressure at the depth of the excavation, equivalent to a geostatic gradient of 25 kPa/m"
       ],
@@ -1365,7 +1365,7 @@ QDB_EN[9] = {
       "uid": "en-09-040",
       "q": "The mine closure plan must mandatorily provide for:",
       "opts": [
-        "Physical, chemical (AMD) and biological (revegetation) rehabilitation of the site over 50-100 years post-closure",
+        "Physical and chemical stabilization, ecological rehabilitation and post-closure monitoring.",
         "Only the dismantling of equipment, without chemical treatment or revegetation",
         "The sale of residual infrastructure, without any obligation to rehabilitate the site",
         "Simple physical fencing of the mine perimeter, without treatment of contaminated soils"
@@ -1384,7 +1384,7 @@ QDB_EN[9] = {
       "opts": [
         "The comparison between total sulfur content (%S) and Fe³⁺ content in leachate eluates",
         "The pH of mine effluents divided by the pyrite oxidation rate under wet conditions",
-        "The ratio (NP - AP)/AP: NP (Neutralization Potential, CaCO₃ equivalent) vs AP (Acid Potential = %S × 31.25)",
+        "Comparing acid generation potential with the rock’s neutralization potential.",
         "The Cu/S ratio (copper over sulfur) of sulfide minerals, an indicator of residual acid capacity"
       ],
       "c": 2,
@@ -1487,7 +1487,7 @@ QDB_EN[9] = {
       "uid": "en-09-048",
       "q": "Grinding circuit optimization in mining uses:",
       "opts": [
-        "Mass balance modeling (comminution circuit modeling) and the Bond Work Index, to size the mills",
+        "Mass-balance modelling and grindability measurements to size the grinding circuit.",
         "Only the operator's empirical experience, without any quantitative modeling",
         "Only historical production data, without supplementary laboratory testing",
         "Only the chemical composition of the ore, without measurement of mechanical hardness"
@@ -1505,7 +1505,7 @@ QDB_EN[9] = {
         "Drill holes are uniformly spaced at 50 m, without prior geostatistical analysis",
         "A single central drill hole is sufficient to reliably characterize the entire deposit",
         "Drill holes are always vertical, regardless of the deposit's orientation",
-        "Drill holes are spaced according to geostatistical variability (variogram): a grid of 2× the range ensures reliable estimation"
+        "Spacing based on spatial variability and the required confidence of estimation."
       ],
       "c": 3,
       "e": "The optimal drill grid (kriging efficiency) depends on the spatial structure of the deposit — too wide → high uncertainty, too tight → excessive exploration cost with no gain in information."
@@ -1520,7 +1520,7 @@ QDB_EN[9] = {
         "Only the current market value of the discovered metal, without a time horizon",
         "The future financial return of the mine, once it is brought into production",
         "The estimated resale value of the mining permit on the exploration market",
-        "Whether the cost of an additional drilling program is justified by the reduction in uncertainty on the mining decision"
+        "Whether additional information can improve the decision enough to justify its cost."
       ],
       "c": 3,
       "e": "VOI (Value of Information) is a decision-support tool based on Bayesian theory — it compares the marginal cost of information to the reduction in uncertainty about project value."
@@ -1535,7 +1535,7 @@ QDB_EN[9] = {
       "q": "The optimization of open pits by the Lerchs-Grossman algorithm (1965):",
       "opts": [
         "Minimizes the total volume of excavated rock using simplex linear programming",
-        "Maximizes the net present value of the pit by finding the ultimate pit via the maximum-weight closure graph algorithm",
+        "The economically optimal ultimate pit within the model’s geological and slope constraints.",
         "Optimizes mine sequencing (pushbacks) using metaheuristics (simulated annealing, genetic algorithm)",
         "Calculates the optimal economic cutoff grade using Lane's method without geometric constraints"
       ],
@@ -1567,7 +1567,7 @@ QDB_EN[9] = {
         "Ore breakage by mechanized longwall (shearer) in thick sub-horizontal seams",
         "Rising cut stopes (raises) feeding the open pit through transport chimneys",
         "The exclusive use of hydraulic fracturing to create a fracture network before breakage",
-        "Long, large-diameter blastholes (89-165 mm) drilled from sublevel drifts"
+        "Extraction through long holes drilled from sublevel workings."
       ],
       "c": 3,
       "e": "Sublevel stoping (SLS): stope spans > 15 m, long holes drilled from intermediate sublevels (15-30 m) → blasting and drawing."
@@ -1657,7 +1657,7 @@ QDB_EN[9] = {
         "Water is not needed to process copper ore, flotation being a dry process",
         "The water used in the plant is entirely recycled with no losses, regardless of the climate zone",
         "Water consumption per tonne of ore processed is strictly identical across all climate zones",
-        "Extraction and processing consume 0.5-5 m³/t of ore — in an arid zone (Atacama), competition with drinking water creates conflicts"
+        "Water demand in a dry region creates competition among mining, communities and ecosystems."
       ],
       "c": 3,
       "e": "Desalination (Antofagasta Minerals) and process water recycling are now mandatory in new mines in arid zones — water is often more precious than energy for these projects."

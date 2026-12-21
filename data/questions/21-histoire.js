@@ -173,7 +173,7 @@ QDB[21] = {
       "q": "Marie Curie (1867–1934) et la radioactivité ont transformé la géologie car :",
       "opts": [
         "Elle découvrit les propriétés magnétiques rémanentes conservées dans les roches volcaniques, exploitées ensuite en paléomagnétisme",
-        "La découverte de la radioactivité (1896–1903) permit la datation absolue des roches par les méthodes radiométriques, révolutionnant l'échelle des temps géologiques",
+        "La radioactivité fournit des horloges isotopiques pour dater les roches.",
         "Elle inventa la sismographie moderne utilisée pour localiser les séismes, à l'origine de la sismologie globale",
         "Elle classa systématiquement les minéraux selon leur structure cristallographique, prolongeant les travaux de Haüy"
       ],
@@ -211,7 +211,7 @@ QDB[21] = {
         "L'absence quasi totale de sédimentation observée dans les grands fonds océaniques, contredisant les attentes des naturalistes de l'époque",
         "Que les océans sont globalement superficiels et de relief uniforme, sans variation notable de profondeur d'un bassin à l'autre",
         "L'existence d'hydrates de méthane sous-marins abondants le long des marges continentales, découverts sur les échosondages",
-        "L'existence d'un relief sous-marin complexe (dorsales, fosses, plaines abyssales) totalement inconnu jusqu'alors et la présence de nodules de manganèse sur les fonds océaniques"
+        "La diversité des reliefs océaniques et la présence de nodules de manganèse."
       ],
       "c": 3,
       "e": "L'expédition Challenger (Murray, Wyville Thomson) fonda l'océanographie moderne — ses 50 volumes de résultats décrivirent pour la première fois la géologie des grands fonds et la distribution de la faune abyssale."
@@ -223,7 +223,7 @@ QDB[21] = {
         "La découverte de la radioactivité naturelle des roches, considérée comme à l'origine directe de toutes les méthodes de datation isotopique",
         "La classification détaillée des roches sédimentaires selon leur granulométrie et leur mode de dépôt observé sur le terrain",
         "La cartographie systématique des grandes chaînes de montagnes alpines réalisée au cours de ses nombreuses missions de terrain",
-        "Les premières datations radiométriques fiables établissant l'âge de la Terre à ~4,5 Ga, et la proposition d'un mécanisme de convection mantellique comme moteur de la dérive des continents"
+        "Le développement de la datation radiométrique et l’hypothèse de convection mantellique."
       ],
       "c": 3,
       "e": "Holmes publia en 1944 dans Principles of Physical Geology un modèle de convection mantellique qui préfigure la tectonique des plaques — il fut l'un des rares géologues à défendre Wegener dans les années 1930."
@@ -367,7 +367,7 @@ QDB[21] = {
       "q": "Georges Cuvier (1769–1832) fonda la paléontologie comparative et proposa :",
       "opts": [
         "L'évolution des espèces par sélection naturelle, théorie qu'il aurait en réalité défendue avant même Darwin",
-        "Le catastrophisme — des révolutions périodiques extinctaient la faune, remplacée par de nouvelles créations — en opposition à l'uniformitarisme de Hutton et Lyell",
+        "Le catastrophisme, selon lequel des crises successives bouleversent les faunes.",
         "La classification des roches sédimentaires selon leur mode de dépôt, reprise ensuite par la sédimentologie moderne",
         "La théorie des glaciations quaternaires, qu'il aurait développée bien avant les travaux d'Agassiz au siècle suivant"
       ],
@@ -441,7 +441,7 @@ QDB[21] = {
         "Marie Curie uniquement, pour ses travaux fondateurs sur la radioactivité naturelle des roches et minéraux",
         "Arthur Holmes uniquement, pour sa méthode de datation Pb-Pb appliquée aux plus vieilles roches connues",
         "Ernest Rutherford uniquement, pour sa description princeps de la désintégration radioactive naturelle",
-        "Harold Urey (D et ¹⁸O, Nobel 1934) et ses étudiants dont Cesare Emiliani (paléotempératures marines par δ¹⁸O des foraminifères, 1955) et Samuel Epstein"
+        "Les travaux d’Urey, puis d’Emiliani et d’Epstein sur les isotopes."
       ],
       "c": 3,
       "e": "L'isotope laboratory d'Urey à Chicago (après-guerre) forma toute une génération de géochimistes isotopiques — Emiliani révolutionna la paléoclimatologie marine, Epstein développa la thermométrie isotopique des carbonates."
@@ -465,7 +465,7 @@ QDB[21] = {
         "La discontinuité de Mohorovičić, séparant la croûte du manteau supérieur, découverte par un autre sismologue quelques décennies plus tôt",
         "La dérive des pôles magnétiques, mesurée par paléomagnétisme sur plusieurs continents à partir des années 1950 par d'autres équipes",
         "Les variations de la vitesse des ondes S dans le manteau inférieur, révélées par des campagnes sismologiques ultérieures",
-        "Le noyau interne solide de la Terre (inner core, 1936) en analysant les ondes sismiques PKP détectées à des distances inattendues — avec les moyens de calcul limités de l'époque"
+        "L’existence du noyau interne, déduite des trajets d’ondes sismiques en 1936."
       ],
       "c": 3,
       "e": "Lehmann déduisit l'existence d'une graine solide entourée d'un noyau liquide en comparant les temps d'arrivée des ondes PKP — une découverte remarquable réalisée avec des règles à calcul et des tables de logarithmes."
@@ -513,7 +513,7 @@ QDB[21] = {
       "q": "En quoi la formulation de Vine-Matthews-Morley (1963) est-elle décisive pour la tectonique des plaques ?",
       "opts": [
         "Elle calcule les vitesses de déplacement des plaques par triangulation satellite, méthode indisponible à l'époque",
-        "Elle fournit la preuve quantitative de l'expansion : les anomalies magnétiques sont un enregistrement de l'expansion et des inversions du champ magnétique",
+        "Les bandes magnétiques associent expansion océanique et inversions du champ.",
         "Elle date directement l'âge des dorsales par une méthode radiochronologique appliquée aux basaltes du plancher",
         "Elle prouve l'existence d'un noyau interne solide au centre de la Terre, confirmée par ailleurs par Lehmann"
       ],
@@ -548,7 +548,7 @@ QDB[21] = {
       "uid": "fr-21-046",
       "q": "En quoi Cuvier & Brongniart (1811) fondent-ils la paléontologie stratigraphique ?",
       "opts": [
-        "En montrant que les fossiles changent systématiquement avec les couches et permettent de les corréler — fondation de la biostratigraphie",
+        "Les assemblages fossiles successifs permettent de reconnaître et corréler les couches.",
         "En découvrant les toutes premières espèces fossiles jamais décrites scientifiquement en Europe",
         "En cartographiant précisément les grandes extinctions de masse observées dans le Phanérozoïque",
         "En établissant d'un seul coup l'échelle complète et définitive des temps géologiques actuels"
@@ -766,7 +766,7 @@ QDB[21] = {
       "uid": "fr-21-064",
       "q": "Quelle contrainte la découverte de la couche d'iridium (Alvarez, 1980) impose-t-elle sur le scénario d'extinction K-Pg ?",
       "opts": [
-        "Le flux d'iridium mesuré implique un impacteur de ~10 km de diamètre en ~1 an de dépôt — impossible sans événement catastrophique discret",
+        "Un apport extraterrestre important et concentré dans l’horizon de la limite.",
         "L'iridium mesuré proviendrait uniquement du volcanisme prolongé des Trapps du Deccan",
         "L'iridium serait un simple traceur de l'activité bactérienne en milieu anoxique",
         "La concentration d'iridium confirmerait au contraire un scénario d'extinction graduelle"
@@ -779,7 +779,7 @@ QDB[21] = {
       "q": "En quoi la formulation de Morgan-McKenzie-Parker (1967-68) dépasse-t-elle les travaux de Wegener et Hess ?",
       "opts": [
         "Elle serait, contrairement aux faits historiques, la première à proposer que les continents se déplacent, avant même Wegener",
-        "Elle fournit un cadre mathématique rigoureux (géométrie sphérique, pôles d'Euler, tenseur de contrainte) permettant de prédire et quantifier tous les mouvements de plaques",
+        "Un cadre géométrique qui quantifie les mouvements de plaques sur une sphère.",
         "Elle découvre pour la première fois l'existence même des dorsales médio-océaniques sur l'ensemble du plancher marin",
         "Elle permet de mesurer directement les vitesses de déplacement des plaques par GPS, technologie inexistante à l'époque"
       ],
@@ -804,7 +804,7 @@ QDB[21] = {
       "opts": [
         "Il découvre le premier les anomalies magnétiques symétriques observées de part et d'autre des dorsales",
         "Il formule le premier de façon mathématique les rotations rigides de plaques sur une sphère terrestre",
-        "Il est le premier à proposer la convection mantellique comme moteur physique de la dérive des continents — 30 ans avant la confirmation sismique",
+        "Il proposa la convection du manteau comme mécanisme de déplacement des continents.",
         "Il propose le premier le concept moderne de zone de subduction active, trente ans avant sa confirmation"
       ],
       "c": 2,
@@ -1371,7 +1371,7 @@ QDB_EN[21] = {
       "q": "How did Marie Curie (1867–1934) and radioactivity transform geology?",
       "opts": [
         "She discovered the remanent magnetic properties preserved in volcanic rocks, later exploited in paleomagnetism",
-        "The discovery of radioactivity (1896–1903) enabled the absolute dating of rocks through radiometric methods, revolutionizing the geological time scale",
+        "Radioactive decay supplies isotope clocks for dating rocks.",
         "She invented modern seismography, used to locate earthquakes, giving rise to global seismology",
         "She systematically classified minerals by their crystallographic structure, extending Haüy's work"
       ],
@@ -1418,7 +1418,7 @@ QDB_EN[21] = {
         "The near-total absence of sedimentation observed in the deep ocean, contradicting the expectations of naturalists of the time",
         "That the oceans are generally shallow and of uniform relief, with no notable depth variation from one basin to another",
         "The existence of abundant submarine methane hydrates along continental margins, discovered from echo soundings",
-        "The existence of a complex submarine relief (ridges, trenches, abyssal plains) completely unknown until then, and the presence of manganese nodules on the ocean floor"
+        "The diversity of seafloor relief and the occurrence of manganese nodules."
       ],
       "c": 3,
       "e": "The Challenger expedition (Murray, Wyville Thomson) founded modern oceanography — its 50 volumes of results described, for the first time, the geology of the deep sea and the distribution of abyssal fauna."
@@ -1433,7 +1433,7 @@ QDB_EN[21] = {
         "The discovery of the natural radioactivity of rocks, regarded as the direct origin of all isotopic dating methods",
         "The detailed classification of sedimentary rocks by grain size and depositional mode observed in the field",
         "The systematic mapping of the great Alpine mountain chains, carried out during his numerous field missions",
-        "Radiometric dating and mantle convection as a mechanism for continental drift."
+        "The development of radiometric dating and the mantle-convection hypothesis."
       ],
       "c": 3,
       "e": "In 1944, Holmes published in Principles of Physical Geology a mantle convection model that foreshadowed plate tectonics — he was one of the few geologists to defend Wegener in the 1930s."
@@ -1613,7 +1613,7 @@ QDB_EN[21] = {
       "q": "Georges Cuvier (1769–1832) founded comparative paleontology and proposed:",
       "opts": [
         "The evolution of species by natural selection, a theory he supposedly championed even before Darwin",
-        "Catastrophism — periodic revolutions wiped out the fauna, which was then replaced by new creations — in opposition to the uniformitarianism of Hutton and Lyell",
+        "Catastrophism, in which successive crises disrupt faunal assemblages.",
         "The classification of sedimentary rocks by their mode of deposition, later adopted by modern sedimentology",
         "The theory of Quaternary glaciations, which he supposedly developed well before Agassiz's work the following century"
       ],
@@ -1705,7 +1705,7 @@ QDB_EN[21] = {
         "Marie Curie alone, for her foundational work on the natural radioactivity of rocks and minerals",
         "Arthur Holmes alone, for his Pb-Pb dating method applied to the oldest known rocks",
         "Ernest Rutherford alone, for his original description of natural radioactive decay",
-        "Harold Urey and researchers such as Cesare Emiliani and Samuel Epstein."
+        "The isotope research of Urey, Emiliani and Epstein."
       ],
       "c": 3,
       "e": "Urey's isotope laboratory at Chicago (in the postwar years) trained an entire generation of isotope geochemists — Emiliani revolutionized marine paleoclimatology, and Epstein developed carbonate isotopic thermometry."
@@ -1735,7 +1735,7 @@ QDB_EN[21] = {
         "The Mohorovičić discontinuity, separating the crust from the upper mantle, discovered by another seismologist a few decades earlier",
         "The drift of the magnetic poles, measured through paleomagnetism on several continents from the 1950s onward by other teams",
         "Variations in S-wave velocity in the lower mantle, revealed by later seismological surveys",
-        "The Earth's solid inner core (1936), by analyzing PKP seismic waves detected at unexpected distances — using the limited computational means of the time"
+        "The existence of the inner core, inferred from seismic-wave paths in 1936."
       ],
       "c": 3,
       "e": "Lehmann inferred the existence of a solid inner core surrounded by a liquid outer core by comparing PKP wave arrival times — a remarkable discovery made with slide rules and logarithm tables."
@@ -1795,7 +1795,7 @@ QDB_EN[21] = {
       "q": "Why was the Vine-Matthews-Morley formulation (1963) decisive for plate tectonics?",
       "opts": [
         "It calculates plate velocities by satellite triangulation, a method unavailable at the time",
-        "It provides quantitative proof of seafloor spreading: magnetic anomalies are a record of spreading and of magnetic field reversals",
+        "Magnetic stripes link seafloor spreading to reversals of Earth’s magnetic field.",
         "It directly dates the age of ridges using a radiochronological method applied to seafloor basalts",
         "It proves the existence of a solid inner core at Earth's center, otherwise confirmed by Lehmann"
       ],
@@ -1839,7 +1839,7 @@ QDB_EN[21] = {
       "uid": "en-21-046",
       "q": "How do Cuvier & Brongniart (1811) found stratigraphic paleontology?",
       "opts": [
-        "By showing that fossils change systematically across layers and allow their correlation — the foundation of biostratigraphy",
+        "Successive fossil assemblages allow strata to be recognized and correlated.",
         "By discovering the very first fossil species ever scientifically described in Europe",
         "By precisely mapping the great mass extinctions observed throughout the Phanerozoic",
         "By establishing in one stroke the complete and definitive current geological time scale"
@@ -2111,7 +2111,7 @@ QDB_EN[21] = {
       "uid": "en-21-064",
       "q": "What constraint does the discovery of the iridium layer (Alvarez, 1980) impose on the K-Pg extinction scenario?",
       "opts": [
-        "The measured iridium flux implies an impactor ~10 km in diameter deposited in ~1 year — impossible without a discrete catastrophic event",
+        "A substantial extraterrestrial contribution concentrated at the boundary horizon.",
         "The measured iridium would come solely from the prolonged volcanism of the Deccan Traps",
         "Iridium would be a simple tracer of bacterial activity in an anoxic environment",
         "The iridium concentration would, on the contrary, confirm a gradual extinction scenario"
@@ -2127,7 +2127,7 @@ QDB_EN[21] = {
       "q": "How does the Morgan-McKenzie-Parker formulation (1967-68) go beyond the work of Wegener and Hess?",
       "opts": [
         "It would, contrary to historical fact, be the first to propose that continents move, even before Wegener",
-        "It provides a rigorous mathematical framework (spherical geometry, Euler poles, stress tensor) allowing all plate motions to be predicted and quantified",
+        "A geometric framework that quantifies plate motion on a sphere.",
         "It discovers for the first time the very existence of mid-ocean ridges across the entire ocean floor",
         "It allows direct measurement of plate velocities by GPS, a technology nonexistent at the time"
       ],
@@ -2158,7 +2158,7 @@ QDB_EN[21] = {
       "opts": [
         "He was the first to discover the symmetric magnetic anomalies observed on either side of ridges",
         "He was the first to mathematically formulate rigid plate rotations on a terrestrial sphere",
-        "He was the first to propose mantle convection as the physical driving force for continental drift — 30 years before seismic confirmation",
+        "He proposed mantle convection as a mechanism for moving continents.",
         "He was the first to propose the modern concept of an active subduction zone, thirty years before its confirmation"
       ],
       "c": 2,

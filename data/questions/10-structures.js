@@ -185,7 +185,7 @@ QDB[10] = {
       "q": "La cinématique d'une faille décrochante sénestre (senestral) se caractérise par :",
       "opts": [
         "Le bloc supérieur (toit) monte par rapport au mur, comme dans une faille inverse",
-        "En regardant la faille depuis un côté, le bloc opposé se déplace vers la gauche — faille verticale, σ₁ et σ₃ horizontales",
+        "Le compartiment opposé se déplace vers la gauche quand on regarde la faille.",
         "Un mouvement vertical uniquement, sans aucune composante horizontale de glissement",
         "Un mouvement oblique à dominante verticale, combinant faille normale et décrochement"
       ],
@@ -208,7 +208,7 @@ QDB[10] = {
       "uid": "fr-10-018",
       "q": "Le RQD (Rock Quality Designation) mesure :",
       "opts": [
-        "La qualité de la masse rocheuse : % de carottes > 10 cm sur la longueur forée — RQD > 90% excellente, < 25% très mauvaise",
+        "La proportion de longueur de carotte constituée de morceaux sains de plus de 10 cm.",
         "La résistance à la compression uniaxiale, mesurée en laboratoire sur cylindre de roche",
         "La perméabilité de la roche, mesurée par un essai de pompage ou de perméamètre",
         "La composition minéralogique de la roche, déterminée par analyse pétrographique"
@@ -232,7 +232,7 @@ QDB[10] = {
       "uid": "fr-10-020",
       "q": "Le mécanisme au foyer d'un séisme est représenté par :",
       "opts": [
-        "Un diagramme en boule de plage (beach ball) montrant les quadrants compressifs et extensifs et les plans nodaux",
+        "Un diagramme montrant les plans nodaux et les domaines de compression et de dilatation.",
         "Un histogramme statistique des magnitudes enregistrées sur une période donnée",
         "Une carte de l'intensité sismique ressentie, établie à partir de témoignages",
         "Un profil de vitesse des ondes sismiques P et S en fonction de la profondeur"
@@ -283,7 +283,7 @@ QDB[10] = {
       "q": "La tectonique salifère (halocinèse) produit des structures diapiriques quand :",
       "opts": [
         "Le sel est nettement plus dense que les sédiments encaissants, ce qui le fait couler",
-        "Le sel (~2,2 g/cm³) est moins dense que les sédiments sus-jacents (>2,4 g/cm³) et remonte par instabilité de Rayleigh-Taylor",
+        "Le sel déformable remonte sous l’effet des contrastes de densité et de chargement.",
         "Les sédiments sus-jacents se compactent uniformément, sans surpression interstitielle",
         "La température locale dépasse le point de fusion du sel, provoquant sa liquéfaction"
       ],
@@ -344,7 +344,7 @@ QDB[10] = {
       "opts": [
         "La déformation ductile lente en profondeur, sans aucune fusion de la roche",
         "L'injection hydrothermale de fluides chauds dans le plan de faille actif",
-        "La fusion localisée lors d'un glissement sismique très rapide (>1 m/s) : la chaleur fond instantanément les bordures de la faille",
+        "La fusion frictionnelle localisée pendant un glissement sismique rapide.",
         "La recristallisation dynamique du quartz sous contrainte, sans fusion de la roche"
       ],
       "c": 2,
@@ -455,7 +455,7 @@ QDB[10] = {
         "La seule observation des failles visibles à la surface, sans données sismologiques",
         "La composition minéralogique des roches, sans lien avec les mécanismes au foyer",
         "Les seules vitesses GPS de surface, sans inversion des mécanismes au foyer",
-        "L'inversion des mécanismes au foyer de nombreux séismes (méthode Carey-Gailhardis, Angelier) ou des mesures in situ (HTPF)"
+        "Des inversions de données sismologiques et des mesures de contrainte in situ."
       ],
       "c": 3,
       "e": "L'inversion des mécanismes au foyer (stress tensor inversion) réconcilie la direction et le type de contraintes régionales avec les plans nodaux de plusieurs séismes — méthode standard en sismotectonique."
@@ -563,7 +563,7 @@ QDB[10] = {
       "q": "La transpression et la transtension définissent des régimes tectoniques obliques où :",
       "opts": [
         "Le cisaillement est purement horizontal, sans aucune composante verticale associée",
-        "La composante compressive ou extensive s'ajoute au cisaillement pur d'une faille décrochante, en structures de fleur",
+        "Un décrochement associé à du raccourcissement ou à de l’extension.",
         "La déformation est uniquement verticale, sans aucune composante de cisaillement",
         "La compression et l'extension y sont toujours mutuellement exclusives dans l'espace"
       ],
@@ -577,7 +577,7 @@ QDB[10] = {
         "Le prisme s'accumule sans limite, sans jamais atteindre un angle d'équilibre stable",
         "La friction basale est toujours nulle, quelle que soit la nature du décollement",
         "L'angle d'affleurement critique du prisme est toujours fixé à 45°, quel que soit le contexte",
-        "Un prisme d'accrétion maintient un angle critique contrôlé par la friction basale : sous-critique il s'épaissit, sur-critique il s'étend"
+        "Une pente critique dépendant de la résistance interne, du frottement basal et des fluides."
       ],
       "c": 3,
       "e": "Le modèle de Davis-Dahlen-Suppe (1983) prédit géométrie et comportement des prismes — il explique les variations de structure entre chaînes à décollement argileux (pente faible) et à décollement rocheux (pente forte)."
@@ -723,7 +723,7 @@ QDB[10] = {
         "Que la déformation instantanée observée reflète toujours fidèlement la déformation finie totale",
         "L'absence totale de rotation des marqueurs géologiques pendant toute la déformation",
         "Une déformation uniquement coaxiale, sans aucune composante de rotation associée",
-        "L'accumulation de déformation finie à partir de petits incréments — l'ellipsoïde de Flinn intègre tout l'historique de déformation"
+        "Une déformation finie résultant de l’accumulation d’incréments successifs."
       ],
       "c": 3,
       "e": "La distinction entre déformation coaxiale (pure shear) et non-coaxiale (simple shear) est fondamentale — la vorticité cinématique Wk (0=pure shear, 1=simple shear) quantifie le degré de rotation pendant la déformation."
@@ -966,7 +966,7 @@ QDB_EN[10] = {
       "q": "The kinematics of a sinistral strike-slip fault is characterized by:",
       "opts": [
         "The hanging wall moves up relative to the footwall, as in a reverse fault",
-        "Looking at the fault from one side, the opposite block moves to the left — vertical fault, σ1 and σ3 horizontal",
+        "The block across the fault moves left when viewed from the other side.",
         "Purely vertical movement, without any horizontal component of slip",
         "Oblique movement with a dominant vertical component, combining normal faulting and strike-slip"
       ],
@@ -995,7 +995,7 @@ QDB_EN[10] = {
       "uid": "en-10-018",
       "q": "RQD (Rock Quality Designation) measures:",
       "opts": [
-        "The quality of the rock mass: % of core pieces >10 cm over the drilled length — RQD >90% excellent, <25% very poor",
+        "The proportion of a core run made up of sound core pieces longer than 10 cm.",
         "The uniaxial compressive strength, measured in the laboratory on a rock cylinder",
         "The permeability of the rock, measured by a pumping test or permeameter",
         "The mineralogical composition of the rock, determined by petrographic analysis"
@@ -1025,7 +1025,7 @@ QDB_EN[10] = {
       "uid": "en-10-020",
       "q": "The focal mechanism of an earthquake is represented by:",
       "opts": [
-        "A beach-ball diagram showing the compressive and dilatational quadrants and the nodal planes",
+        "A diagram showing nodal planes and compressional and dilatational quadrants.",
         "A statistical histogram of magnitudes recorded over a given period",
         "A map of felt seismic intensity, established from eyewitness testimony",
         "A profile of P- and S-wave velocity as a function of depth"
@@ -1088,7 +1088,7 @@ QDB_EN[10] = {
       "q": "Salt tectonics (halokinesis) produces diapiric structures when:",
       "opts": [
         "Salt is markedly denser than the surrounding sediments, causing it to sink",
-        "Salt (~2.2 g/cm³) is less dense than the overlying sediments (>2.4 g/cm³) and rises by Rayleigh-Taylor instability",
+        "Deformable salt rises in response to density and loading contrasts.",
         "The overlying sediments compact uniformly, without interstitial overpressure",
         "The local temperature exceeds the melting point of salt, causing it to liquefy"
       ],
@@ -1164,7 +1164,7 @@ QDB_EN[10] = {
       "opts": [
         "Slow ductile deformation at depth, without any melting of the rock",
         "Hydrothermal injection of hot fluids into the active fault plane",
-        "Localized melting during very rapid seismic slip (>1 m/s): the heat instantaneously melts the fault margins",
+        "Local frictional melting during rapid earthquake slip.",
         "Dynamic recrystallization of quartz under stress, without melting of the rock"
       ],
       "c": 2,
@@ -1302,7 +1302,7 @@ QDB_EN[10] = {
         "Only the observation of faults visible at the surface, without seismological data",
         "The mineralogical composition of the rocks, unrelated to focal mechanisms",
         "Only surface GPS velocities, without inversion of focal mechanisms",
-        "The inversion of focal mechanisms from numerous earthquakes (Carey-Gailhardis, Angelier methods) or in situ measurements (HTPF)"
+        "Inversions of seismological data and direct in situ stress measurements."
       ],
       "c": 3,
       "e": "Focal mechanism (stress tensor) inversion reconciles the direction and type of regional stresses with the nodal planes of multiple earthquakes — a standard method in seismotectonics."
@@ -1437,7 +1437,7 @@ QDB_EN[10] = {
       "q": "Transpression and transtension define oblique tectonic regimes in which:",
       "opts": [
         "Shear is purely horizontal, with no associated vertical component",
-        "Strike-slip motion is combined with shortening in transpression or extension in transtension.",
+        "Strike-slip displacement combined with shortening or extension.",
         "Deformation is purely vertical, with no shear component",
         "Compression and extension are always mutually exclusive in space"
       ],
@@ -1454,7 +1454,7 @@ QDB_EN[10] = {
         "The wedge accumulates without limit, never reaching a stable equilibrium angle",
         "Basal friction is always zero, regardless of the nature of the decollement",
         "The critical surface slope of the wedge is always fixed at 45°, regardless of context",
-        "An accretionary wedge maintains a critical angle controlled by basal friction: sub-critical, it thickens; super-critical, it spreads"
+        "A critical taper controlled by internal strength, basal friction and fluid pressure."
       ],
       "c": 3,
       "e": "The Davis-Dahlen-Suppe model (1983) predicts the geometry and behavior of wedges — it explains structural variations between belts with a weak clay decollement (low slope) and a strong rock decollement (high slope)."
@@ -1636,7 +1636,7 @@ QDB_EN[10] = {
         "That the instantaneous deformation observed always faithfully reflects the total finite strain",
         "The total absence of rotation of geological markers throughout the deformation",
         "Purely coaxial deformation, with no associated rotational component",
-        "The accumulation of finite strain from small increments — the Flinn ellipsoid integrates the entire strain history"
+        "Finite strain resulting from the accumulation of successive strain increments."
       ],
       "c": 3,
       "e": "The distinction between coaxial deformation (pure shear) and non-coaxial deformation (simple shear) is fundamental — the kinematic vorticity number Wk (0=pure shear, 1=simple shear) quantifies the degree of rotation during deformation."

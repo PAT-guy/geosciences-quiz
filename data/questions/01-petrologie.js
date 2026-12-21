@@ -937,7 +937,7 @@ QDB[1] = {
       "q": "Les mylonites ultramylonites témoignent de :",
       "opts": [
         "Un métamorphisme de choc d'origine météoritique violente",
-        "Une déformation ductile intense réduisant la taille des grains par recristallisation dynamique",
+        "D’une déformation ductile intense accompagnée d’une réduction de la taille des grains.",
         "Un refroidissement rapide et brutal d'un magma intrusif",
         "Une brecciation hydraulique liée à la surpression de fluides"
       ],
@@ -2192,7 +2192,7 @@ QDB_EN[1] = {
       "q": "Ultramylonites bear witness to:",
       "opts": [
         "Shock metamorphism of violent meteoritic origin",
-        "Intense ductile deformation that reduces grain size by dynamic recrystallization",
+        "Intense ductile deformation accompanied by grain-size reduction.",
         "Rapid, abrupt cooling of an intrusive magma",
         "Hydraulic brecciation linked to fluid overpressure"
       ],

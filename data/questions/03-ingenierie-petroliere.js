@@ -323,7 +323,7 @@ QDB[3] = {
         "Mesure directement la perméabilité de la formation le long du puits, en continu",
         "Mesure la résistivité électrique de la formation traversée par le puits horizontal",
         "Donne une image des fractures naturelles ouvertes recoupées par le drain horizontal",
-        "Suit en temps réel la température le long du puits pour localiser les entrées de fluides et les zones productrices actives"
+        "Mesure la température répartie le long du puits pour suivre les entrées de fluide."
       ],
       "c": 3,
       "e": "DTS (diffusion Raman/Brillouin) : T° tous les 1-2m en temps réel. Identifie les entrées de fluides et zones productrices actives."
@@ -481,7 +481,7 @@ QDB[3] = {
         "La faille préexiste toujours entièrement au pli, sans lien de propagation progressive entre les deux structures",
         "Le pli se forme totalement indépendamment de toute faille inverse sous-jacente, par simple flexure",
         "La faille recoupe systématiquement le pli déjà formé au préalable, sans relation de propagation synchrone",
-        "Le pli se forme à la terminaison de la faille inverse lors de sa propagation vers la surface, sa crête se situant au-dessus du tip point de la faille"
+        "Le pli se développe au voisinage de la terminaison d’une faille inverse en propagation."
       ],
       "c": 3,
       "e": "Les fault-propagation folds (Suppe & Medwedeff 1990) montrent une asymétrie caractéristique — le flanc raide du pli coïncide avec la trace de faille. Modèle dominant dans les chaînes plissées du Jura, des Appalaches et du Zagros."
@@ -518,7 +518,7 @@ QDB[3] = {
       "opts": [
         "Produisant systématiquement à débit maximal, sans tenir compte des contraintes économiques",
         "En ne forant que des puits verticaux, quelle que soit la géométrie du réservoir",
-        "En optimisant position, nombre et type de puits, calendrier et stratégie de récupération sous contraintes techniques et économiques",
+        "Adaptant les puits et le calendrier aux contraintes techniques et économiques.",
         "En minimisant volontairement l'estimation du STOIIP pour réduire les investissements engagés"
       ],
       "c": 2,
@@ -1017,7 +1017,7 @@ QDB_EN[3] = {
         "Directly measures formation permeability along the wellbore, continuously",
         "Measures the electrical resistivity of the formation penetrated by the horizontal well",
         "Provides an image of the open natural fractures intersected by the horizontal drain",
-        "Tracks temperature along the wellbore in real time to locate fluid entries and active producing zones"
+        "Measures temperature along the well to track fluid entry zones."
       ],
       "c": 3,
       "e": "DTS (Raman/Brillouin scattering): temperature every 1-2 m in real time. Identifies fluid entries and active producing zones."
@@ -1214,7 +1214,7 @@ QDB_EN[3] = {
         "The fault always pre-exists the fold entirely, with no progressive propagation link between the two structures",
         "The fold forms totally independently of any underlying reverse fault, through simple flexure",
         "The fault systematically cuts across the already-formed fold, with no synchronous propagation relationship",
-        "The fold forms at the tip of the reverse fault as it propagates toward the surface, with its crest located above the fault's tip point"
+        "The fold develops near the tip of a propagating reverse fault."
       ],
       "c": 3,
       "e": "Fault-propagation folds (Suppe & Medwedeff 1990) show a characteristic asymmetry — the fold's steep limb coincides with the fault trace. This model dominates in the fold belts of the Jura, the Appalachians, and the Zagros."
@@ -1260,7 +1260,7 @@ QDB_EN[3] = {
       "opts": [
         "Systematically producing at maximum rate, regardless of economic constraints",
         "Drilling only vertical wells, regardless of reservoir geometry",
-        "Optimizing well position, number and type, schedule, and recovery strategy under technical and economic constraints",
+        "Adapting wells and production schedules to technical and economic constraints.",
         "Deliberately underestimating STOIIP in order to reduce committed investment"
       ],
       "c": 2,

@@ -186,7 +186,7 @@ QDB[8] = {
       "opts": [
         "La perméabilité directement, sans passer par une mesure indirecte de lithologie",
         "La porosité directement, sans nécessiter de corrélation avec la teneur en argile",
-        "L'émission gamma naturelle des formations riches en K, U, Th : les argiles sont radioactives, sables et carbonates peu",
+        "Le rayonnement gamma naturel associé notamment au potassium, à l’uranium et au thorium.",
         "La densité de la roche, mesurée par rétrodiffusion d'un rayonnement gamma émis"
       ],
       "c": 2,
@@ -233,7 +233,7 @@ QDB[8] = {
       "q": "La polarisation provoquée (IP) en prospection électrique détecte :",
       "opts": [
         "Uniquement les aquifères salins, sans réponse pour les minéraux métalliques disséminés",
-        "L'effet de charge des minéraux sulfurés et des argiles lors d'un courant électrique : la chargeabilité M révèle les sulfures disséminés",
+        "La polarisation électrique retardée, notamment liée aux sulfures disséminés et aux argiles.",
         "La radioactivité naturelle des minéraux, émise par les isotopes potassium, uranium et thorium",
         "Les variations de densité des formations, révélées par des mesures gravimétriques de détail"
       ],
@@ -381,7 +381,7 @@ QDB[8] = {
         "La composition chimique exacte des minéraux magnétiques, par analyse géochimique des échantillons",
         "La température actuelle du socle cristallin, déduite du gradient géothermique régional",
         "L'âge de mise en place des formations magnétiques, par datation radiométrique K-Ar",
-        "La profondeur des sources magnétiques : les courtes longueurs d'onde trahissent les sources superficielles, les longues les sources profondes"
+        "La profondeur des sources à partir des longueurs d’onde des anomalies."
       ],
       "c": 3,
       "e": "La profondeur à la source magnétique peut être estimée par la méthode de la demi-largeur (rule of thumb : demi-largeur ≈ profondeur pour un corps sphérique)."
@@ -403,7 +403,7 @@ QDB[8] = {
       "q": "Le log de neutron-densité croisé permet de :",
       "opts": [
         "Mesurer la résistivité électrique des formations, indépendamment de leur porosité",
-        "Calculer la porosité (neutron et densité indépendants) et identifier fluide et lithologie par leur séparation caractéristique",
+        "Estimer la porosité et interpréter les écarts entre les réponses neutron et densité.",
         "Identifier les failles traversant le réservoir, par rupture nette du log de gamma-ray",
         "Dater les formations traversées, par comptage des isotopes radioactifs en présence"
       ],
@@ -429,7 +429,7 @@ QDB[8] = {
         "La variation de la fréquence dominante du signal avec l'offset source-récepteur",
         "La variation de la phase du signal réfléchi avec la profondeur de l'interface",
         "L'atténuation de l'amplitude des ondes avec la distance parcourue dans le sous-sol",
-        "La dépendance angulaire du coefficient de réflexion (Zoeppritz), pour discriminer fluides (gaz/huile/eau) et lithologie"
+        "La variation des amplitudes réfléchies avec l’angle, sensible aux roches et aux fluides."
       ],
       "c": 3,
       "e": "Les classes AVO (I à IV) caractérisent le comportement sable/argile — une anomalie de classe III (bright spot croissant avec l'offset) est typique des sables à gaz non consolidés."
@@ -1075,7 +1075,7 @@ QDB_EN[8] = {
       "opts": [
         "Permeability directly, without going through an indirect measurement of lithology",
         "Porosity directly, without requiring any correlation with clay content",
-        "The natural gamma emission of formations rich in K, U, Th: clays are radioactive, whereas sands and carbonates are only weakly so",
+        "Natural gamma radiation associated notably with potassium, uranium and thorium.",
         "The density of the rock, measured by backscatter of an emitted gamma radiation"
       ],
       "c": 2,
@@ -1134,7 +1134,7 @@ QDB_EN[8] = {
       "q": "Induced Polarization (IP) in electrical prospecting detects:",
       "opts": [
         "Only saline aquifers, with no response for disseminated metallic minerals",
-        "The charging effect of sulfide minerals and clays under an applied electric current: the chargeability M reveals disseminated sulfides",
+        "Delayed electrical polarization, notably associated with disseminated sulfides and clays.",
         "The natural radioactivity of the minerals, emitted by the potassium, uranium, and thorium isotopes",
         "Density variations within the formations, revealed by detailed gravimetric surveys"
       ],
@@ -1318,7 +1318,7 @@ QDB_EN[8] = {
         "The exact chemical composition of the magnetic minerals, by geochemical analysis of samples",
         "The current temperature of the crystalline basement, derived from the regional geothermal gradient",
         "The emplacement age of the magnetic formations, by K-Ar radiometric dating",
-        "The depth of the magnetic sources: short wavelengths reveal shallow sources, long wavelengths reveal deep sources"
+        "Source depth from the wavelength content of magnetic anomalies."
       ],
       "c": 3,
       "e": "The depth to a magnetic source can be estimated by the half-width method (rule of thumb: half-width ≈ depth for a spherical body)."
@@ -1346,7 +1346,7 @@ QDB_EN[8] = {
       "q": "The crossed neutron-density log is used to:",
       "opts": [
         "Measure the electrical resistivity of the formations, independent of their porosity",
-        "Estimate porosity and use the separation of the logs to help identify fluids and lithology.",
+        "Estimate porosity and interpret differences between neutron and density responses.",
         "Identify faults crossing the reservoir, from a sharp break in the gamma-ray log",
         "Date the formations penetrated, by counting the radioactive isotopes present"
       ],
@@ -1378,7 +1378,7 @@ QDB_EN[8] = {
         "The variation of the dominant signal frequency with source-receiver offset",
         "The variation of the reflected signal's phase with the depth of the interface",
         "The attenuation of wave amplitude with the distance traveled through the subsurface",
-        "The angular dependence of the reflection coefficient (Zoeppritz equations), to discriminate fluids (gas/oil/water) and lithology"
+        "Changes in reflection amplitude with angle, sensitive to rock and fluid properties."
       ],
       "c": 3,
       "e": "The AVO classes (I to IV) characterize sand/shale behavior — a class III anomaly (bright spot increasing with offset) is typical of unconsolidated gas sands."
