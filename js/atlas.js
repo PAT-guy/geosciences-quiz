@@ -155,6 +155,42 @@ function renderAtlas(kind) {
     };
     resetObservations = () => controls.forEach(({box}) => { box.checked = false; });
   }
+  if (kind === "fossils") {
+    const key = document.createElement("details");
+    key.className = "mineral-key rock-key";
+    key.innerHTML = `<summary>${tr("Identifier un fossile", "Identify a fossil")}</summary>
+      <fieldset><legend>${tr("Caractères observés", "Observed features")}</legend>
+      <p>${tr("Coche les caractères visibles. Chaque fiche retenue décrit un groupe pouvant présenter tous ces caractères. Compare ensuite la période et la description.", "Select visible features. Each matching group can display all selected features. Then compare its time range and description.")}</p>
+      <div class="rock-observations"></div></fieldset>`;
+    root.querySelector(".atlas-controls").after(key);
+    const features = [
+      ["coil", tr("Enroulement en spirale", "Spiral coiling")],
+      ["chambers", tr("Loges successives", "Successive chambers")],
+      ["valves", tr("Deux valves", "Two valves")],
+      ["cone", tr("Forme conique", "Conical form")],
+      ["segments", tr("Segments ou articles répétés", "Repeated segments or joints")],
+      ["radial", tr("Motif rayonnant", "Radial pattern")],
+      ["plant", tr("Feuille, fronde ou cicatrices foliaires", "Leaf, frond or leaf scars")],
+      ["trace", tr("Piste, empreinte de pas ou terrier", "Trail, footprint or burrow")],
+      ["layers", tr("Lames superposées", "Stacked layers")],
+      ["skeleton", tr("Os ou dents", "Bones or teeth")],
+      ["micro", tr("Détails visibles au microscope", "Features visible under a microscope")],
+      ["colony", tr("Réseau ou colonie", "Network or colony")],
+    ];
+    const controls = features.map(([value, name]) => {
+      const label = document.createElement("label");
+      const box = document.createElement("input");
+      box.type = "checkbox";
+      box.value = value;
+      box.onchange = draw;
+      label.append(box, name);
+      key.querySelector(".rock-observations").append(label);
+      return box;
+    });
+    matchesObservation = fossil => controls.every(box =>
+      !box.checked || fossil.traits.includes(box.value));
+    resetObservations = () => controls.forEach(box => { box.checked = false; });
+  }
   const grid = root.querySelector(".atlas-grid");
   const tray = root.querySelector(".atlas-selection");
   const dialog = root.querySelector("dialog");

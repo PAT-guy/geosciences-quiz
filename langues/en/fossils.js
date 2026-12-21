@@ -1,6 +1,7 @@
 window.FOSSILS_EN = [
   {
     "n": "Trilobite",
+    "traits": ["segments"],
     "cat": "invertebrates",
     "peri": "Cambrian–Permian (538–252 Ma)",
     "zone": "Global Paleozoic",
@@ -9,6 +10,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Ammonite",
+    "traits": ["coil", "chambers"],
     "cat": "cephalopods",
     "peri": "Devonian–Cretaceous (419–66 Ma)",
     "zone": "Global Mesozoic",
@@ -17,6 +19,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Belemnite",
+    "traits": ["cone"],
     "cat": "cephalopods",
     "peri": "Triassic–Cretaceous (252–66 Ma)",
     "zone": "Marine Mesozoic",
@@ -25,6 +28,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Nautilus",
+    "traits": ["coil", "chambers"],
     "cat": "cephalopods",
     "peri": "Triassic–present (~240 Ma–today)",
     "zone": "Worldwide",
@@ -33,6 +37,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Graptolite",
+    "traits": ["colony"],
     "cat": "invertebrates",
     "peri": "Ordovician–Carboniferous (485–323 Ma)",
     "zone": "Pelagic Paleozoic",
@@ -41,6 +46,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Crinoid",
+    "traits": ["segments", "radial"],
     "cat": "echinoderms",
     "peri": "Ordovician–present (485 Ma–today)",
     "zone": "Worldwide marine",
@@ -49,6 +55,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Brachiopod",
+    "traits": ["valves"],
     "cat": "invertebrates",
     "peri": "Cambrian–present (538 Ma–today)",
     "zone": "Worldwide",
@@ -57,6 +64,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Bivalve",
+    "traits": ["valves"],
     "cat": "invertebrates",
     "peri": "Cambrian–present (538 Ma–today)",
     "zone": "Worldwide marine/lacustrine",
@@ -65,6 +73,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Gastropod",
+    "traits": ["coil"],
     "cat": "invertebrates",
     "peri": "Cambrian–present (538 Ma–today)",
     "zone": "Worldwide",
@@ -73,6 +82,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Irregular echinoid",
+    "traits": ["radial"],
     "cat": "echinoderms",
     "peri": "Jurassic–present (175 Ma–today)",
     "zone": "Worldwide marine",
@@ -81,6 +91,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Rugose coral",
+    "traits": ["cone", "radial", "colony"],
     "cat": "invertebrates",
     "peri": "Ordovician–Permian (485–252 Ma)",
     "zone": "Marine Paleozoic",
@@ -89,6 +100,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Scleractinian coral",
+    "traits": ["radial", "colony"],
     "cat": "invertebrates",
     "peri": "Middle Triassic–present (~240 Ma–today)",
     "zone": "Worldwide",
@@ -97,6 +109,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Fusulinid",
+    "traits": ["chambers", "micro"],
     "cat": "foraminifera",
     "peri": "Carboniferous–Permian (323–252 Ma)",
     "zone": "Warm Paleozoic seas",
@@ -105,6 +118,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Nummulite",
+    "traits": ["coil", "chambers", "micro"],
     "cat": "foraminifera",
     "peri": "Paleocene–Oligocene (65–28 Ma)",
     "zone": "Tethys, warm waters",
@@ -113,6 +127,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Planktonic foraminifer",
+    "traits": ["chambers", "micro"],
     "cat": "foraminifera",
     "peri": "Jurassic–present",
     "zone": "Worldwide pelagic",
@@ -121,6 +136,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Ichthyosaur",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Triassic–Cretaceous (252–90 Ma)",
     "zone": "Mesozoic seas",
@@ -129,6 +145,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Plesiosaur",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Triassic–Cretaceous (252–66 Ma)",
     "zone": "Mesozoic seas",
@@ -137,6 +154,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Mosasaur",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Late Cretaceous (~98–66 Ma)",
     "zone": "Worldwide Cretaceous seas",
@@ -145,6 +163,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Dinosaur (Iguanodon)",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Early Cretaceous (140–100 Ma)",
     "zone": "Europe, North America",
@@ -153,6 +172,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Armored fish (Devonian)",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Devonian (419–359 Ma)",
     "zone": "Worldwide",
@@ -161,6 +181,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Coelacanth",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Devonian–present (400 Ma–today)",
     "zone": "Worldwide",
@@ -169,6 +190,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Lepidodendron",
+    "traits": ["plant"],
     "cat": "plants",
     "peri": "Carboniferous (350–300 Ma)",
     "zone": "Worldwide coal forests",
@@ -177,6 +199,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Glossopteris",
+    "traits": ["plant"],
     "cat": "plants",
     "peri": "Permian (298–252 Ma)",
     "zone": "Gondwana",
@@ -185,6 +208,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Sigillaria",
+    "traits": ["plant"],
     "cat": "plants",
     "peri": "Carboniferous (350–299 Ma)",
     "zone": "Coal forests",
@@ -193,6 +217,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Skolithos",
+    "traits": ["trace"],
     "cat": "trace fossils",
     "peri": "Cambrian–present",
     "zone": "Littoral environments",
@@ -201,6 +226,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Zoophycos",
+    "traits": ["trace"],
     "cat": "trace fossils",
     "peri": "Ordovician–present",
     "zone": "Continental shelves",
@@ -209,6 +235,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Nereites",
+    "traits": ["trace"],
     "cat": "trace fossils",
     "peri": "Cambrian–present",
     "zone": "Abyssal floors",
@@ -217,6 +244,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Stromatolite",
+    "traits": ["layers"],
     "cat": "precambrian",
     "peri": "Archean–present (3.7 Ga–today)",
     "zone": "Worldwide",
@@ -225,6 +253,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Dickinsonia",
+    "traits": ["segments"],
     "cat": "precambrian",
     "peri": "Ediacaran (571–541 Ma)",
     "zone": "Ediacara fauna",
@@ -233,6 +262,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Charnia",
+    "traits": ["plant"],
     "cat": "precambrian",
     "peri": "Ediacaran (571–541 Ma)",
     "zone": "Ediacara fauna",
@@ -241,6 +271,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Chitinozoan",
+    "traits": ["micro"],
     "cat": "invertebrates",
     "peri": "Ordovician–Devonian (485–359 Ma)",
     "zone": "Marine Paleozoic",
@@ -249,6 +280,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Acritarch",
+    "traits": ["micro"],
     "cat": "algae",
     "peri": "Precambrian–present (1.8 Ga–today)",
     "zone": "Worldwide",
@@ -257,6 +289,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Coccolith",
+    "traits": ["micro"],
     "cat": "algae",
     "peri": "Jurassic–present (~200 Ma–today)",
     "zone": "World oceans",
@@ -265,6 +298,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Pollen / Spore",
+    "traits": ["micro"],
     "cat": "plants",
     "peri": "Devonian–present",
     "zone": "Continental and marine",
@@ -273,6 +307,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Ostracods",
+    "traits": ["valves", "micro"],
     "cat": "invertebrates",
     "peri": "Cambrian–present (538 Ma–today)",
     "zone": "Marine and continental",
@@ -281,6 +316,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Conodont",
+    "traits": ["micro"],
     "cat": "vertebrates",
     "peri": "Cambrian–Triassic (538–201 Ma)",
     "zone": "Worldwide marine",
@@ -289,6 +325,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Radiolarian",
+    "traits": ["micro"],
     "cat": "invertebrates",
     "peri": "Cambrian–present (538 Ma–today)",
     "zone": "Open ocean",
@@ -297,6 +334,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Diatom",
+    "traits": ["micro"],
     "cat": "algae",
     "peri": "Jurassic–present (200 Ma–today)",
     "zone": "Oceans and lakes",
@@ -305,6 +343,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Tetrapods (footprints)",
+    "traits": ["trace"],
     "cat": "vertebrates",
     "peri": "Middle Devonian–present (395 Ma–today)",
     "zone": "Continental",
@@ -313,6 +352,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Mammal (tooth)",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Late Triassic–present (225 Ma–today)",
     "zone": "Worldwide continental",
@@ -321,6 +361,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Pterosaur",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Triassic–Cretaceous (228–66 Ma)",
     "zone": "Continental/coastal",
@@ -329,6 +370,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Archaeocyathid",
+    "traits": ["cone"],
     "cat": "invertebrates",
     "peri": "Cambrian 538-508 Ma",
     "zone": "Tethys Gondwana",
@@ -337,6 +379,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Bryozoan",
+    "traits": ["colony"],
     "cat": "invertebrates",
     "peri": "Ordovician-Present",
     "zone": "World seas",
@@ -345,6 +388,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Regular sea urchin",
+    "traits": ["radial"],
     "cat": "echinoderms",
     "peri": "Ordovician-Present",
     "zone": "Tropical seas",
@@ -353,6 +397,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Goniatite",
+    "traits": ["coil", "chambers"],
     "cat": "cephalopods",
     "peri": "Devonian-Permian 419-252 Ma",
     "zone": "Worldwide Paleozoic",
@@ -361,6 +406,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Ceratite",
+    "traits": ["coil", "chambers"],
     "cat": "cephalopods",
     "peri": "Triassic 252-201 Ma",
     "zone": "Tethys Panthalassa",
@@ -369,6 +415,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Orthoceratite",
+    "traits": ["chambers", "cone"],
     "cat": "cephalopods",
     "peri": "Ordovician-Triassic 485-252 Ma",
     "zone": "Paleozoic seas",
@@ -377,6 +424,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Rudist",
+    "traits": ["valves", "cone"],
     "cat": "invertebrates",
     "peri": "Jurassic-Cretaceous 165-66 Ma",
     "zone": "Mesozoic Tethys",
@@ -385,6 +433,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Stromatoporoid",
+    "traits": ["layers"],
     "cat": "invertebrates",
     "peri": "Ordovician-Devonian",
     "zone": "Epicontinental seas",
@@ -393,6 +442,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Rhynchonellid",
+    "traits": ["valves", "radial"],
     "cat": "invertebrates",
     "peri": "Ordovician-Present",
     "zone": "World seas",
@@ -401,6 +451,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Terebratulid",
+    "traits": ["valves"],
     "cat": "invertebrates",
     "peri": "Triassic-Present",
     "zone": "World seas",
@@ -409,6 +460,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Fossil cetacean",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Eocene-Present 55 Ma",
     "zone": "World seas",
@@ -417,6 +469,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Fossil hominid",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Late Miocene–Pleistocene (7–0.01 Ma)",
     "zone": "Africa Eurasia",
@@ -425,6 +478,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Fossil proboscidean",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Eocene–Present (55–0 Ma)",
     "zone": "Americas Eurasia Africa",
@@ -433,6 +487,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Thalassinoides",
+    "traits": ["trace", "colony"],
     "cat": "trace fossils",
     "peri": "Triassic–Present",
     "zone": "World seas",
@@ -441,6 +496,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Palynomorph",
+    "traits": ["micro"],
     "cat": "plants",
     "peri": "Silurian-Present",
     "zone": "Continental settings",
@@ -449,6 +505,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Fossil ginkgo",
+    "traits": ["plant"],
     "cat": "plants",
     "peri": "Permian-Present 290 Ma",
     "zone": "Temperate zones",
@@ -457,6 +514,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Calcareous nannofossil",
+    "traits": ["micro"],
     "cat": "algae",
     "peri": "Late Triassic-Present 220 Ma",
     "zone": "Pelagic oceans",
@@ -465,6 +523,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Ediacaran fauna (Spriggina)",
+    "traits": ["segments"],
     "cat": "precambrian",
     "peri": "Ediacaran 635-538 Ma",
     "zone": "Australia Russia Namibia",
@@ -473,6 +532,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Vendobionts",
+    "traits": ["plant"],
     "cat": "precambrian",
     "peri": "Ediacaran 580-538 Ma",
     "zone": "Worldwide",
@@ -481,6 +541,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Precambrian microfossil",
+    "traits": ["micro"],
     "cat": "precambrian",
     "peri": "Archean-Proterozoic 3500-538 Ma",
     "zone": "Worldwide",
@@ -489,6 +550,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Globotruncana",
+    "traits": ["micro", "chambers"],
     "cat": "foraminifera",
     "peri": "Late Cretaceous 90-66 Ma",
     "zone": "Tropical Tethyan oceans",
@@ -497,6 +559,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Elphidium",
+    "traits": ["coil", "chambers", "micro"],
     "cat": "foraminifera",
     "peri": "Oligocene-Present",
     "zone": "Continental shelves epipelagic seas",
@@ -505,6 +568,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Spiroplectammina",
+    "traits": ["chambers", "micro"],
     "cat": "foraminifera",
     "peri": "Jurassic-Present",
     "zone": "Bathyal environments",
@@ -513,6 +577,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Fossil shark (tooth)",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Devonian-Present 400 Ma",
     "zone": "World seas",
@@ -521,6 +586,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Fossil crocodilian",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Triassic-Present 230 Ma",
     "zone": "World seas and continents",
@@ -529,6 +595,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Fossil sirenian",
+    "traits": ["skeleton"],
     "cat": "vertebrates",
     "peri": "Eocene-Present 50 Ma",
     "zone": "Tropical seas",
@@ -537,6 +604,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Tentaculitid",
+    "traits": ["cone", "segments"],
     "cat": "invertebrates",
     "peri": "Silurian–Devonian (443–359 Ma)",
     "zone": "Epicontinental seas",
@@ -545,6 +613,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Hexactinellid sponge",
+    "traits": ["micro"],
     "cat": "invertebrates",
     "peri": "Cambrian-Present",
     "zone": "Cold deep seas",
@@ -553,6 +622,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Hyolith",
+    "traits": ["cone"],
     "cat": "invertebrates",
     "peri": "Cambrian-Permian 538-252 Ma",
     "zone": "Worldwide Paleozoic seas",
@@ -561,6 +631,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Acritarch",
+    "traits": ["micro"],
     "cat": "algae",
     "peri": "Precambrian-Present 1700 Ma",
     "zone": "Pelagic marine settings",
@@ -569,6 +640,7 @@ window.FOSSILS_EN = [
   },
   {
     "n": "Fossil dinoflagellate",
+    "traits": ["micro"],
     "cat": "algae",
     "peri": "Triassic-Present 230 Ma",
     "zone": "Open and closed oceans",

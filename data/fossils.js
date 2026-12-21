@@ -1,6 +1,7 @@
 var FOSSILS = [
   {
     "n": "Trilobite",
+    "traits": ["segments"],
     "cat": "invertebres",
     "peri": "Cambrien–Permien (538–252 Ma)",
     "zone": "Paléozoïque mondial",
@@ -9,6 +10,7 @@ var FOSSILS = [
   },
   {
     "n": "Ammonite",
+    "traits": ["coil", "chambers"],
     "cat": "cephalopodes",
     "peri": "Dévonien–Crétacé (419–66 Ma)",
     "zone": "Mésozoïque mondial",
@@ -17,6 +19,7 @@ var FOSSILS = [
   },
   {
     "n": "Bélemnite",
+    "traits": ["cone"],
     "cat": "cephalopodes",
     "peri": "Trias–Crétacé (252–66 Ma)",
     "zone": "Mésozoïque marin",
@@ -25,6 +28,7 @@ var FOSSILS = [
   },
   {
     "n": "Nautile",
+    "traits": ["coil", "chambers"],
     "cat": "cephalopodes",
     "peri": "Trias–présent (~240 Ma–actuel)",
     "zone": "Mondial",
@@ -33,6 +37,7 @@ var FOSSILS = [
   },
   {
     "n": "Graptolite",
+    "traits": ["colony"],
     "cat": "invertebres",
     "peri": "Ordovicien–Carbonifère (485–323 Ma)",
     "zone": "Paléozoïque pélagique",
@@ -41,6 +46,7 @@ var FOSSILS = [
   },
   {
     "n": "Crinoïde",
+    "traits": ["segments", "radial"],
     "cat": "echinodermes",
     "peri": "Ordovicien–présent (485 Ma–actuel)",
     "zone": "Mondial marin",
@@ -49,6 +55,7 @@ var FOSSILS = [
   },
   {
     "n": "Brachiopode",
+    "traits": ["valves"],
     "cat": "invertebres",
     "peri": "Cambrien–présent (538 Ma–actuel)",
     "zone": "Mondial",
@@ -57,6 +64,7 @@ var FOSSILS = [
   },
   {
     "n": "Bivalve",
+    "traits": ["valves"],
     "cat": "invertebres",
     "peri": "Cambrien–présent (538 Ma–actuel)",
     "zone": "Mondial marin/lacustre",
@@ -65,6 +73,7 @@ var FOSSILS = [
   },
   {
     "n": "Gastéropode",
+    "traits": ["coil"],
     "cat": "invertebres",
     "peri": "Cambrien–présent (538 Ma–actuel)",
     "zone": "Mondial",
@@ -73,6 +82,7 @@ var FOSSILS = [
   },
   {
     "n": "Échinide irrégulier",
+    "traits": ["radial"],
     "cat": "echinodermes",
     "peri": "Jurassique–présent (175 Ma–actuel)",
     "zone": "Marin mondial",
@@ -81,6 +91,7 @@ var FOSSILS = [
   },
   {
     "n": "Corail rugueux",
+    "traits": ["cone", "radial", "colony"],
     "cat": "invertebres",
     "peri": "Ordovicien–Permien (485–252 Ma)",
     "zone": "Paléozoïque marin",
@@ -89,6 +100,7 @@ var FOSSILS = [
   },
   {
     "n": "Corail scléractiniaire",
+    "traits": ["radial", "colony"],
     "cat": "invertebres",
     "peri": "Trias moyen–Actuel (~240 Ma–actuel)",
     "zone": "Mondial",
@@ -97,6 +109,7 @@ var FOSSILS = [
   },
   {
     "n": "Fusuline",
+    "traits": ["chambers", "micro"],
     "cat": "foraminiferes",
     "peri": "Carbonifère–Permien (323–252 Ma)",
     "zone": "Paléozoïque marin chaud",
@@ -105,6 +118,7 @@ var FOSSILS = [
   },
   {
     "n": "Nummulite",
+    "traits": ["coil", "chambers", "micro"],
     "cat": "foraminiferes",
     "peri": "Paléocène–Oligocène (65–28 Ma)",
     "zone": "Téthys, eaux chaudes",
@@ -113,6 +127,7 @@ var FOSSILS = [
   },
   {
     "n": "Foraminifère planctonique",
+    "traits": ["chambers", "micro"],
     "cat": "foraminiferes",
     "peri": "Jurassique–présent",
     "zone": "Mondial pélagique",
@@ -121,6 +136,7 @@ var FOSSILS = [
   },
   {
     "n": "Ichthyosaure",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Trias–Crétacé (252–90 Ma)",
     "zone": "Mers du Mésozoïque",
@@ -129,6 +145,7 @@ var FOSSILS = [
   },
   {
     "n": "Plésiosaure",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Trias–Crétacé (252–66 Ma)",
     "zone": "Mers du Mésozoïque",
@@ -137,6 +154,7 @@ var FOSSILS = [
   },
   {
     "n": "Mosasaure",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Crétacé sup. (~98–66 Ma)",
     "zone": "Mers du Crétacé mondiales",
@@ -145,6 +163,7 @@ var FOSSILS = [
   },
   {
     "n": "Dinosaure (Iguanodon)",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Crétacé inf. (140–100 Ma)",
     "zone": "Europe, Amérique du Nord",
@@ -153,6 +172,7 @@ var FOSSILS = [
   },
   {
     "n": "Poisson cuirassé (Dévonien)",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Dévonien (419–359 Ma)",
     "zone": "Mondial",
@@ -161,6 +181,7 @@ var FOSSILS = [
   },
   {
     "n": "Cœlacanthe",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Dévonien–présent (400 Ma–actuel)",
     "zone": "Mondial",
@@ -169,6 +190,7 @@ var FOSSILS = [
   },
   {
     "n": "Lépidodendrion",
+    "traits": ["plant"],
     "cat": "vegetaux",
     "peri": "Carbonifère (350–300 Ma)",
     "zone": "Forêts houillères mondiales",
@@ -177,6 +199,7 @@ var FOSSILS = [
   },
   {
     "n": "Glossopteris",
+    "traits": ["plant"],
     "cat": "vegetaux",
     "peri": "Permien (298–252 Ma)",
     "zone": "Gondwana",
@@ -185,6 +208,7 @@ var FOSSILS = [
   },
   {
     "n": "Sigillaire",
+    "traits": ["plant"],
     "cat": "vegetaux",
     "peri": "Carbonifère (350–299 Ma)",
     "zone": "Forêts houillères",
@@ -193,6 +217,7 @@ var FOSSILS = [
   },
   {
     "n": "Skolithos",
+    "traits": ["trace"],
     "cat": "ichnofossiles",
     "peri": "Cambrien–présent",
     "zone": "Environnements littoraux",
@@ -201,6 +226,7 @@ var FOSSILS = [
   },
   {
     "n": "Zoophycos",
+    "traits": ["trace"],
     "cat": "ichnofossiles",
     "peri": "Ordovicien–présent",
     "zone": "Plateaux continentaux",
@@ -209,6 +235,7 @@ var FOSSILS = [
   },
   {
     "n": "Nereites",
+    "traits": ["trace"],
     "cat": "ichnofossiles",
     "peri": "Cambrien–présent",
     "zone": "Fonds abyssaux",
@@ -217,6 +244,7 @@ var FOSSILS = [
   },
   {
     "n": "Stromatolite",
+    "traits": ["layers"],
     "cat": "precambrien",
     "peri": "Archéen–présent (3,7 Ga–actuel)",
     "zone": "Mondial",
@@ -225,6 +253,7 @@ var FOSSILS = [
   },
   {
     "n": "Dickinsonia",
+    "traits": ["segments"],
     "cat": "precambrien",
     "peri": "Édiacarien (571–541 Ma)",
     "zone": "Faune d'Édiacara",
@@ -233,6 +262,7 @@ var FOSSILS = [
   },
   {
     "n": "Charnia",
+    "traits": ["plant"],
     "cat": "precambrien",
     "peri": "Édiacarien (571–541 Ma)",
     "zone": "Faune d'Édiacara",
@@ -241,6 +271,7 @@ var FOSSILS = [
   },
   {
     "n": "Chitinozoaire",
+    "traits": ["micro"],
     "cat": "invertebres",
     "peri": "Ordovicien–Dévonien (485–359 Ma)",
     "zone": "Paléozoïque marin",
@@ -249,6 +280,7 @@ var FOSSILS = [
   },
   {
     "n": "Acritarche",
+    "traits": ["micro"],
     "cat": "algues",
     "peri": "Précambrien–présent (1,8 Ga–actuel)",
     "zone": "Mondial",
@@ -257,6 +289,7 @@ var FOSSILS = [
   },
   {
     "n": "Cocolithe",
+    "traits": ["micro"],
     "cat": "algues",
     "peri": "Jurassique–Actuel (~200 Ma–actuel)",
     "zone": "Océans mondiaux",
@@ -265,6 +298,7 @@ var FOSSILS = [
   },
   {
     "n": "Pollen / Spore",
+    "traits": ["micro"],
     "cat": "vegetaux",
     "peri": "Dévonien–présent",
     "zone": "Continental et marin",
@@ -273,6 +307,7 @@ var FOSSILS = [
   },
   {
     "n": "Ostracodes",
+    "traits": ["valves", "micro"],
     "cat": "invertebres",
     "peri": "Cambrien–présent (538 Ma–actuel)",
     "zone": "Marin et continental",
@@ -281,6 +316,7 @@ var FOSSILS = [
   },
   {
     "n": "Conodonte",
+    "traits": ["micro"],
     "cat": "vertebres",
     "peri": "Cambrien–Trias (538–201 Ma)",
     "zone": "Marin mondial",
@@ -289,6 +325,7 @@ var FOSSILS = [
   },
   {
     "n": "Radiolaire",
+    "traits": ["micro"],
     "cat": "invertebres",
     "peri": "Cambrien–présent (538 Ma–actuel)",
     "zone": "Océan ouvert",
@@ -297,6 +334,7 @@ var FOSSILS = [
   },
   {
     "n": "Diatomée",
+    "traits": ["micro"],
     "cat": "algues",
     "peri": "Jurassique–présent (200 Ma–actuel)",
     "zone": "Océans et lacs",
@@ -305,6 +343,7 @@ var FOSSILS = [
   },
   {
     "n": "Tétrapodes (empreintes)",
+    "traits": ["trace"],
     "cat": "vertebres",
     "peri": "Dévonien moy.–présent (395 Ma–actuel)",
     "zone": "Continental",
@@ -313,6 +352,7 @@ var FOSSILS = [
   },
   {
     "n": "Mammifère (dent)",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Trias sup.–présent (225 Ma–actuel)",
     "zone": "Continental mondial",
@@ -321,6 +361,7 @@ var FOSSILS = [
   },
   {
     "n": "Ptérosaure",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Trias–Crétacé (228–66 Ma)",
     "zone": "Continental/côtier",
@@ -329,6 +370,7 @@ var FOSSILS = [
   },
   {
     "n": "Corail tabulé",
+    "traits": ["colony"],
     "cat": "invertebres",
     "peri": "Ordovicien–Permien (485–252 Ma)",
     "zone": "Paléozoïque marin, récifs peu profonds",
@@ -337,6 +379,7 @@ var FOSSILS = [
   },
   {
     "n": "Bryozoaire",
+    "traits": ["colony"],
     "cat": "invertebres",
     "peri": "Ordovicien-Actuel",
     "zone": "Mers mondiales",
@@ -345,6 +388,7 @@ var FOSSILS = [
   },
   {
     "n": "Oursin regulier",
+    "traits": ["radial"],
     "cat": "echinodermes",
     "peri": "Ordovicien-Actuel",
     "zone": "Mers tropicales",
@@ -353,6 +397,7 @@ var FOSSILS = [
   },
   {
     "n": "Goniatite",
+    "traits": ["coil", "chambers"],
     "cat": "cephalopodes",
     "peri": "Devonien-Permien 419-252 Ma",
     "zone": "Paleozoique mondial",
@@ -361,6 +406,7 @@ var FOSSILS = [
   },
   {
     "n": "Ceratite",
+    "traits": ["coil", "chambers"],
     "cat": "cephalopodes",
     "peri": "Trias 252-201 Ma",
     "zone": "Tethys Panthalassa",
@@ -369,6 +415,7 @@ var FOSSILS = [
   },
   {
     "n": "Orthoceratite",
+    "traits": ["chambers", "cone"],
     "cat": "cephalopodes",
     "peri": "Ordovicien-Trias 485-252 Ma",
     "zone": "Mers paleozoiques",
@@ -377,6 +424,7 @@ var FOSSILS = [
   },
   {
     "n": "Rudiste",
+    "traits": ["valves", "cone"],
     "cat": "invertebres",
     "peri": "Jurassique-Cretace 165-66 Ma",
     "zone": "Tethys mesozoique",
@@ -385,6 +433,7 @@ var FOSSILS = [
   },
   {
     "n": "Stromatoporoide",
+    "traits": ["layers"],
     "cat": "invertebres",
     "peri": "Ordovicien-Devonien",
     "zone": "Mers epicontinentales",
@@ -393,6 +442,7 @@ var FOSSILS = [
   },
   {
     "n": "Rhynchonelle",
+    "traits": ["valves", "radial"],
     "cat": "invertebres",
     "peri": "Ordovicien-Actuel",
     "zone": "Mers mondiales",
@@ -401,6 +451,7 @@ var FOSSILS = [
   },
   {
     "n": "Terebratule",
+    "traits": ["valves"],
     "cat": "invertebres",
     "peri": "Trias-Actuel",
     "zone": "Mers mondiales",
@@ -409,6 +460,7 @@ var FOSSILS = [
   },
   {
     "n": "Cetace fossile",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Eocene-Actuel 55 Ma",
     "zone": "Mers mondiales",
@@ -417,6 +469,7 @@ var FOSSILS = [
   },
   {
     "n": "Hominide fossile",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Pliocene-Pleistocene 7-0.01 Ma",
     "zone": "Afrique Eurasie",
@@ -425,6 +478,7 @@ var FOSSILS = [
   },
   {
     "n": "Hominide fossile",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Miocène sup.–Pléistocène (7–0,01 Ma)",
     "zone": "Afrique Eurasie",
@@ -433,6 +487,7 @@ var FOSSILS = [
   },
   {
     "n": "Proboscidien fossile",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Éocène–Actuel (55–0 Ma)",
     "zone": "Ameriques Eurasie Afrique",
@@ -441,6 +496,7 @@ var FOSSILS = [
   },
   {
     "n": "Thalassinoides",
+    "traits": ["trace", "colony"],
     "cat": "ichnofossiles",
     "peri": "Trias–Actuel",
     "zone": "Mers mondiales",
@@ -449,6 +505,7 @@ var FOSSILS = [
   },
   {
     "n": "Ginkgo fossile",
+    "traits": ["plant"],
     "cat": "vegetaux",
     "peri": "Permien-Actuel 290 Ma",
     "zone": "Zones temperees",
@@ -457,6 +514,7 @@ var FOSSILS = [
   },
   {
     "n": "Nanofossile calcaire",
+    "traits": ["micro"],
     "cat": "algues",
     "peri": "Trias sup.-Actuel 220 Ma",
     "zone": "Oceans pelagiques",
@@ -465,6 +523,7 @@ var FOSSILS = [
   },
   {
     "n": "Ediacara (Spriggina)",
+    "traits": ["segments"],
     "cat": "precambrien",
     "peri": "Ediacarien 635-538 Ma",
     "zone": "Australie Russie Namibie",
@@ -473,6 +532,7 @@ var FOSSILS = [
   },
   {
     "n": "Vendobiontes",
+    "traits": ["plant"],
     "cat": "precambrien",
     "peri": "Ediacarien 580-538 Ma",
     "zone": "Mondial",
@@ -481,6 +541,7 @@ var FOSSILS = [
   },
   {
     "n": "Microfossile precambrien",
+    "traits": ["micro"],
     "cat": "precambrien",
     "peri": "Archeen-Proterozoique 3500-538 Ma",
     "zone": "Mondial",
@@ -489,6 +550,7 @@ var FOSSILS = [
   },
   {
     "n": "Microfossile precambrien",
+    "traits": ["micro"],
     "cat": "precambrien",
     "peri": "Archeen-Proterozoique 3500-538 Ma",
     "zone": "Mondial",
@@ -497,6 +559,7 @@ var FOSSILS = [
   },
   {
     "n": "Elphidium",
+    "traits": ["coil", "chambers", "micro"],
     "cat": "foraminiferes",
     "peri": "Oligocene-Actuel",
     "zone": "Plateaux continentaux mers epipelagiques",
@@ -505,6 +568,7 @@ var FOSSILS = [
   },
   {
     "n": "Spiroplectammina",
+    "traits": ["chambers", "micro"],
     "cat": "foraminiferes",
     "peri": "Jurassique-Actuel",
     "zone": "Environnements bathyaux",
@@ -513,6 +577,7 @@ var FOSSILS = [
   },
   {
     "n": "Requin fossile (dent)",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Devonien-Actuel 400 Ma",
     "zone": "Mers mondiales",
@@ -521,6 +586,7 @@ var FOSSILS = [
   },
   {
     "n": "Crocodilien fossile",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Trias-Actuel 230 Ma",
     "zone": "Mers et continents mondiales",
@@ -529,6 +595,7 @@ var FOSSILS = [
   },
   {
     "n": "Sirénien fossile",
+    "traits": ["skeleton"],
     "cat": "vertebres",
     "peri": "Eocene-Actuel 50 Ma",
     "zone": "Mers tropicales",
@@ -537,6 +604,7 @@ var FOSSILS = [
   },
   {
     "n": "Tentaculite",
+    "traits": ["cone", "segments"],
     "cat": "invertebres",
     "peri": "Ordovicien-Devonien 485-359 Ma",
     "zone": "Mers epicontinentales",
@@ -545,6 +613,7 @@ var FOSSILS = [
   },
   {
     "n": "Tentaculite",
+    "traits": ["cone", "segments"],
     "cat": "invertebres",
     "peri": "Silurien–Dévonien (443–359 Ma)",
     "zone": "Mers epicontinentales",
@@ -553,6 +622,7 @@ var FOSSILS = [
   },
   {
     "n": "Hyolithe",
+    "traits": ["cone"],
     "cat": "invertebres",
     "peri": "Cambrien-Permien 538-252 Ma",
     "zone": "Mers paleozoiques mondiales",
@@ -561,6 +631,7 @@ var FOSSILS = [
   },
   {
     "n": "Acritarche",
+    "traits": ["micro"],
     "cat": "algues",
     "peri": "Precambrien-Actuel 1700 Ma",
     "zone": "Milieux marins pelagiques",
@@ -569,6 +640,7 @@ var FOSSILS = [
   },
   {
     "n": "Dinoflagelle fossile",
+    "traits": ["micro"],
     "cat": "algues",
     "peri": "Trias-Actuel 230 Ma",
     "zone": "Oceans ouverts et fermes",
