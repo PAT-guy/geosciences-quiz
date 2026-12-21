@@ -1,3 +1,92 @@
+function renderSkills() {
+  const panel = document.getElementById("dash-priorite");
+  const tr = (fr, en) => state.lang === "en" ? en : fr;
+  const categories = [...new Set(THEMES.map(t => t.cat))];
+  panel.innerHTML = `
+    <div class="skills-head"><h3>${tr("Radar des compétences","Skills radar")}</h3>
+      <select aria-label="${tr("Niveau du radar","Radar level")}">
+        <option value="-1">${tr("Tous les niveaux","All levels")}</option>
+        ${LEVELS.map((l,i) => `<option value="${i}">${l.name}</option>`).join("")}
+      </select>
+    </div>
+    <div class="skills-grid">
+      <div class="radar"></div>
+      <div class="skills-bars"></div>
+    </div>
+    <p class="skills-note">${tr(
+      "Meilleurs scores des quiz thématiques, pondérés par le nombre de questions. Les fractions indiquent les thèmes évalués. Un tiret indique une famille sans résultat. Sélectionne une famille pour cibler tes révisions.",
+      "Best theme quiz scores weighted by question count. Fractions show themes assessed. A dash means no results. Select a family to focus your practice."
+    )}</p>
+    <div class="skills-plan" aria-live="polite"></div>`;
+  const select = panel.querySelector("select");
+  const bars = panel.querySelector(".skills-bars");
+  const plan = panel.querySelector(".skills-plan");
+
+  function draw() {
+    const level = Number(select.value);
+    const groups = categories.map(cat => {
+      const themes = THEMES.filter(t => t.cat === cat);
+      const entries = themes.flatMap(t => LEVELS.flatMap((l,i) => {
+        if (level !== -1 && level !== i) return [];
+        const record = state.progress[t.id + "_" + i];
+        return [{ t, i, record }];
+      }));
+      const played = entries.filter(e => e.record);
+      const total = played.reduce((sum,e) => sum + (e.record.total || 10),0);
+      const score = played.reduce((sum,e) => sum + e.record.score,0);
+      const count = new Set(played.map(e => e.t.id)).size;
+      return {cat, entries, count, size: themes.length, pct: total ? Math.round(100 * score / total) : null};
+    });
+    const point = (i,r) => {
+      const angle = 2*Math.PI*i/groups.length;
+      return [150+r*Math.sin(angle),136-r*Math.cos(angle)];
+    };
+    const ring = radii => radii.map((r,i) => point(i,r).join(",")).join(" ");
+    const axes = groups.map((g,i) => {
+      const [x,y] = point(i,100);
+      const [u,v] = point(i,119);
+      const [a,b] = point(i,g.pct);
+      return `<line x1="150" y1="136" x2="${x}" y2="${y}"/>
+        <text x="${u}" y="${v+5}">${i+1}</text>
+        ${g.pct === null ? "" : `<circle cx="${a}" cy="${b}" r="5"/>`}`;
+    }).join("");
+    const complete = groups.every(g => g.pct !== null);
+    panel.querySelector(".radar").innerHTML = `<svg viewBox="0 0 300 272" aria-hidden="true">
+      ${[25,50,75,100].map(r => `<polygon points="${ring(groups.map(()=>r))}"/>`).join("")}
+      ${complete ? `<polygon class="profile" points="${ring(groups.map(g=>g.pct))}"/>` : ""}
+      ${axes}</svg>`;
+    bars.innerHTML = groups.map((g,i) => `<button type="button" aria-pressed="false">
+      <b>${i+1}</b><span>${g.cat} <small>${g.count}/${g.size}</small>
+      <span class="skills-track"><span style="width:${g.pct ?? 0}%"></span></span></span>
+      <strong>${g.pct === null ? "—" : g.pct+"%"}</strong></button>`).join("");
+    const buttons = [...bars.children];
+    function recommend(index) {
+      buttons.forEach((b,i) => b.setAttribute("aria-pressed",String(index===i)));
+      const candidates = (index === null ? groups : [groups[index]]).flatMap(g => g.entries);
+      // Un seul niveau par thème, en privilégiant les scores sous le seuil de validation.
+      const priority = e => !e.record ? 1 + e.i/10 :
+        (e.record.done ? 2 : 0) + e.record.score/(e.record.total || 10);
+      const chosen = [];
+      for (const e of candidates.sort((a,b) => priority(a)-priority(b))) {
+        if (!chosen.some(other => other.t.id === e.t.id)) chosen.push(e);
+        if (chosen.length === 3) break;
+      }
+      plan.innerHTML = `<h3>${index === null ? tr("Révisions conseillées","Suggested practice") : groups[index].cat}</h3>` +
+        chosen.map(({t,i,record}) => {
+          const action = !record ? tr("Découvrir","Explore") : record.done ? tr("Consolider","Practise") : tr("Renforcer","Review");
+          return `<button type="button" onclick="startTheme(${t.id},${i})">
+            <span>${t.icon} ${t.name}<small>${LEVELS[i].name}${record ? " · "+record.score+"/"+(record.total || 10) : ""}</small></span>
+            <strong>${action} →</strong></button>`;
+        }).join("");
+    }
+    buttons.forEach((button,i) => button.onclick = () =>
+      recommend(button.getAttribute("aria-pressed")==="true" ? null : i));
+    recommend(null);
+  }
+  select.onchange = draw;
+  draw();
+}
+
 function buildDashboard() {
   const { correct, total, streak, bestStreak } = state.stats;
   // Panneau prioritaire : thèmes jamais ouverts + thèmes faibles
@@ -20,66 +109,21 @@ function buildDashboard() {
       never: keys.length === 0,
     };
   });
-  const jamaisOuverts = allThemeScores.filter((t) => t.never).slice(0, 3);
-  const faibles = allThemeScores
-    .filter((t) => !t.never && t.pct !== null && t.pct < 70)
-    .sort((a, b) => a.pct - b.pct)
-    .slice(0, 3);
-  const prioriteEl = document.getElementById("dash-priorite");
-  if (prioriteEl) {
-    let html = "";
-    if (jamaisOuverts.length === 0 && faibles.length === 0) {
-      html =
-        '<p style="font-size:.78rem;color:var(--muted);font-style:italic">Excellent ! Tous les thèmes ont été explorés. Continuez à pratiquer pour consolider.</p>';
-    } else {
-      if (jamaisOuverts.length) {
-        html +=
-          '<div style="font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px">Jamais ouverts</div>';
-        html += jamaisOuverts
-          .map(
-            (
-              t,
-            ) => `<div style="display:flex;align-items:center;gap:10px;padding:9px 12px;background:var(--cream);border:1px solid var(--lt-border);margin-bottom:6px">
-<div style="flex:1;font-size:.8rem;color:var(--ink)">${t.name}</div>
-<button onclick="startTheme(${t.tid})" style="padding:5px 12px;border:none;background:var(--surface-dark);color:var(--gold);font-size:.72rem;cursor:pointer;font-family:inherit;white-space:nowrap">Commencer →</button>
-</div>`,
-          )
-          .join("");
-      }
-      if (faibles.length) {
-        html +=
-          '<div style="font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin:10px 0 8px">À renforcer</div>';
-        html += faibles
-          .map(
-            (
-              t,
-            ) => `<div style="display:flex;align-items:center;gap:10px;padding:9px 12px;background:#fff8f5;border:1px solid var(--lt-border);border-left:3px solid var(--rust);margin-bottom:6px">
-<div style="flex:1">
-<div style="font-size:.8rem;color:var(--ink)">${t.name}</div>
-<div style="height:4px;background:var(--lt-border);margin-top:5px;border-radius:2px;overflow:hidden"><div style="height:100%;width:${t.pct}%;background:var(--rust)"></div></div>
-</div>
-<div style="font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--rust);min-width:30px;text-align:right">${t.pct}%</div>
-<button onclick="startTheme(${t.tid})" style="padding:5px 12px;border:none;background:var(--rust);color:white;font-size:.72rem;cursor:pointer;font-family:inherit;white-space:nowrap">Réviser →</button>
-</div>`,
-          )
-          .join("");
-      }
-    }
-    prioriteEl.innerHTML = html;
-  }
+  renderSkills();
+  const en = state.lang === "en";
   document.getElementById("dash-stats").innerHTML = [
     { v: total || 0, l: "Questions" },
-    { v: correct || 0, l: "Correctes" },
+    { v: correct || 0, l: en ? "Correct" : "Correctes" },
     {
       v: total ? Math.round(((correct || 0) / total) * 100) + "%" : "0%",
-      l: "Réussite",
+      l: en ? "Accuracy" : "Réussite",
     },
-    { v: streak || 0, l: "Série actuelle" },
-    { v: bestStreak || 0, l: "Meilleure série" },
+    { v: streak || 0, l: en ? "Current streak" : "Série actuelle" },
+    { v: bestStreak || 0, l: en ? "Best streak" : "Meilleure série" },
     {
       v: Object.keys(state.progress).filter((k) => state.progress[k].done)
         .length,
-      l: "Niveaux finis",
+      l: en ? "Levels passed" : "Niveaux finis",
     },
   ]
     .map(
@@ -110,7 +154,7 @@ function buildDashboard() {
   const tgEl = document.getElementById("dash-themes-grid");
   if (tgEl) {
     var lvlC = ["#7a9e7e", "#5b8c5a", "#3d7a45", "#2c6032", "#1a4a22"];
-    var lvlN = ["Initié", "Apprenti", "Confirmé", "Expert", "Maître"];
+    var lvlN = LEVELS.map(level => level.name);
     var gridHtml =
       '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:8px">';
     THEMES.forEach(function (t) {

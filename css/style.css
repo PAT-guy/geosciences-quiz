@@ -2331,3 +2331,39 @@ header, .hero { background: #112f36; }
   #s-fiches select { width: 100%; }
 }
 #content-area-top, #s-fiches .sec-hdr { scroll-margin-top: 76px; }
+
+/* Tableau de progression */
+#s-dashboard .dash-card, #dash-stats .rs { border-radius: 14px; min-width: 0; }
+#dash-stats .rs { background: #12363c; padding: 14px 5px; }
+#dash-stats .rs-v { color: #ffda92; }
+#dash-stats .rs-l { color: #e1efec; font: .74rem system-ui,sans-serif; }
+#s-dashboard h3 { font-size: 1.15rem; }
+.skills-head, .skills-plan button { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+.skills-head h3 { margin:0; }
+.skills-head select { border-radius: 8px; min-height: 40px; }
+.skills-grid { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap:16px; }
+#dash-priorite .skills-grid { margin:16px 0; align-items:center; }
+.radar { background:#12363c; border-radius:12px; }
+.radar svg { display:block; margin:auto; width:100%; max-width:320px; stroke:#719194; fill:none; }
+.radar text { text-anchor:middle; font:bold 15px system-ui; fill:#ffe4ad; stroke:none; }
+.radar circle { fill:#ffcf80; stroke:#12363c; }
+.radar .profile { fill:#65cebb55; stroke:#75daca; stroke-width:2; }
+#dash-priorite button {
+  width:100%; border:1px solid transparent; border-radius:9px; background:transparent;
+  color:var(--ink); text-align:left; font: .9rem system-ui,sans-serif; cursor:pointer; padding:8px;
+}
+.skills-bars button { display:grid; grid-template-columns:26px 1fr 48px; align-items:center; gap:8px; }
+.skills-bars b { background:#12363c; color:#ffda92; text-align:center; border-radius:50%; line-height:26px; }
+.skills-bars strong { text-align:right; }
+.skills-track, .skills-track span { display:block; height:6px; border-radius:5px; background:var(--lt-border); margin-top:5px; }
+.skills-track span { background:#34867e; }
+.skills-note, #dash-priorite small { color:var(--muted); font: .8rem/1.5 system-ui,sans-serif; }
+.skills-plan { margin-top:16px; padding-top:16px; border-top:1px solid var(--lt-border); }
+#dash-priorite .skills-plan button { background:var(--paper); margin-top:6px; padding:12px; }
+.skills-plan small { display:block; margin-top:4px; }
+#dash-priorite button:is(:hover,[aria-pressed=true]) { border-color:#488f88; background:var(--cream); }
+@media(max-width:740px) {
+  .skills-grid { grid-template-columns:minmax(0,1fr); }
+  #dash-stats { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .radar svg { max-width:220px; }
+}

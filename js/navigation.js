@@ -204,7 +204,7 @@ ${title ? `<div class="theme-title-badge">${title} en ${t.name}</div>` : ""}
 </div>`;
   }).join("");
 }
-function startTheme(tid) {
+function startTheme(tid, level = 0) {
   state.cur = {
     tid,
     lvl: 0,
@@ -223,7 +223,7 @@ function startTheme(tid) {
     '<div class="mode-badge">Quiz thématique</div>';
   document.getElementById("quiz-back-btn").onclick = () => go("themes");
   buildLvlTabs(tid);
-  startLevel(tid, 0);
+  startLevel(tid, level);
 }
 function buildLvlTabs(tid) {
   const el = document.getElementById("lvl-tabs");

@@ -444,15 +444,10 @@
 <div id="s-dashboard" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
   <p class="sec-hdr">📈 Mon tableau de bord</p>
-  <div class="dash-card" style="border-left:4px solid var(--rust);margin-bottom:14px">
-    <h3 style="color:var(--rust)">🎯 Priorités du jour</h3>
-    <div id="dash-priorite"><p style="font-size:.78rem;color:var(--muted);font-style:italic">Chargement…</p></div>
-  </div>
-  <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">📊 Ma Progression</p>
-  <div class="dash-card"><h3>Statistiques globales</h3><div class="res-grid" id="dash-stats"></div></div>
+  <div class="res-grid" id="dash-stats"></div>
+  <div class="dash-card" id="dash-priorite"></div>
   <div class="dash-card" style="margin-bottom:12px"><h3>Progression par thème</h3><div id="dash-themes-grid"></div></div>
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px">
+  <div class="skills-grid">
     <div class="dash-card"><h3>🏆 Points forts</h3><div id="dash-strong"></div></div>
     <div class="dash-card"><h3>⚠️ Points faibles</h3><div id="dash-weak"></div></div>
   </div>
