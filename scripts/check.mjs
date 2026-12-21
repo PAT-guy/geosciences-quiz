@@ -74,6 +74,17 @@ export function checkProject() {
   vm.runInContext(read('data/themes.js'), themes, { timeout: 1000 });
   const themeIds = Array.from(themes.THEMES, (t) => t.id);
   if (!themeIds.length || new Set(themeIds).size !== themeIds.length) throw Error('Identifiants de thèmes invalides');
+  const guideFile = 'data/pratique.js';
+  if (!scripts.includes(guideFile)) throw Error('Guide pratique non chargé');
+  const guides = vm.runInNewContext(read(guideFile) + '\nPRACTICAL_GUIDES', {}, { timeout: 1000 });
+  for (const id of themeIds) {
+    for (const lang of ['fr', 'en']) {
+      const fields = guides[id]?.[lang];
+      if (!Array.isArray(fields) || fields.length !== 5 || !Array.from(fields).every(nonempty)) {
+        throw Error(`Guide pratique incomplet pour le thème ${id} en ${lang}`);
+      }
+    }
+  }
   const levelIds = Array.from(themes.LEVELS, (_, i) => i);
   const files = readdirSync(path.join(root, 'data/questions')).filter((f) => f.endsWith('.js')).sort();
   if (!files.length) throw Error('Aucun fichier de questions');

@@ -2118,3 +2118,23 @@ body {
 #exam-review summary {
   cursor: pointer;
 }
+
+.guide-heading { margin: 1.4rem 0 .8rem; font-size: 1.1rem; color: var(--ink); }
+.guide {
+  margin-bottom: .5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.guide summary { cursor: pointer; font-weight: 600; padding: .8rem 1rem; font-size: .9rem; }
+.guide[open] summary { border-bottom: 1px solid var(--border); }
+.guide h3 { margin: 1rem; font-size: 1rem; }
+.guide dl {
+  margin: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem;
+}
+.guide dt { font-weight: 700; font-size: .85rem; }
+.guide dd { margin: .25rem 0 0; font-size: .87rem; line-height: 1.55; }

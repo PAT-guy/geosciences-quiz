@@ -24,7 +24,9 @@ function showFiche() {
 <span class="fiche-hdr-title">${t.icon} ${t.name} — ${LEVELS[+lvl].name}</span>
 <span class="fiche-hdr-badge">▼ HORS LIGNE <span class="fiche-offline-badge">✓ local</span></span>
 </div>
-<div class="fiche-body open">${content}</div>
+<div class="fiche-body open">
+<details class="guide"><summary>${guideTitle()}</summary>${guideBody(tid)}</details>
+${content}</div>
 </div>`;
   setTimeout(function () {
     linkifyGlossary(container);
@@ -33,7 +35,7 @@ function showFiche() {
 function exportAllCours() {
   let txt = "GéoSciences Quiz — Fiches de cours\n" + "=".repeat(40) + "\n\n";
   THEMES.forEach((t) => {
-    txt += `\n## ${t.icon} ${t.name}\n${getFicheContent(t.id)
+    txt += `\n## ${t.icon} ${t.name}\n${(getFicheContent(t.id) + " " + guideBody(t.id))
       .replace(/<[^>]+>/g, " ")
       .replace(/\s+/g, " ")
       .trim()}\n`;
@@ -43,4 +45,19 @@ function exportAllCours() {
   a.href = URL.createObjectURL(blob);
   a.download = "fiches_cours_geo.txt";
   a.click();
+}
+
+function guideTitle() {
+  return state.lang === "en" ? "Techniques and equipment" : "Techniques et matériel";
+}
+
+function guideBody(tid) {
+  const en = state.lang === "en";
+  const [goal, ...fields] = PRACTICAL_GUIDES[tid][en ? "en" : "fr"];
+  const labels = en
+    ? ["Equipment", "Method", "Worked example", "What to check"]
+    : ["Matériel", "Méthode", "Exemple", "Point de vigilance"];
+  return `<h3>${goal}</h3><dl>${fields.map((field, i) =>
+    `<div><dt>${labels[i]}</dt><dd>${field}</dd></div>`
+  ).join("")}</dl>`;
 }

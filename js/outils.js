@@ -3,6 +3,13 @@ function renderTools() {
   if (!el) return;
   const _EN = state.lang === "en";
 
+  const guide = document.getElementById("practical-tools");
+  guide.innerHTML = `<h2 class="guide-heading">${guideTitle()}</h2>
+    ${THEMES.map(t => `<details class="guide">
+      <summary>${t.icon} ${t.name}</summary>${guideBody(t.id)}
+    </details>`).join("")}
+    <h2 class="guide-heading">${_EN ? "Software" : "Logiciels"}</h2>`;
+
   const TOOLS_FR = [
     {
       cat: "SIG & Cartographie",
