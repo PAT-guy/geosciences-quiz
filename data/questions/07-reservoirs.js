@@ -1972,7 +1972,7 @@ QDB_EN[7] = {
       "opts": [
         "The ratio between cumulative production and proved reserves at the time of calculation",
         "The amount of water co-produced with the oil, expressed as a percentage of the total liquid rate",
-        "The fraction of hydrocarbons in place (OOIP/GIIP) recovered over the life of the field: 20-50% for oil, 60-90% for gas",
+        "The recovered proportion of initially present hydrocarbons.",
         "The ratio between the initial production rate and the average rate over the life of the field"
       ],
       "c": 2,

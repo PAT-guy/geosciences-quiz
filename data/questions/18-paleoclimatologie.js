@@ -17,7 +17,7 @@ QDB[18] = {
       "q": "Les pollens fossiles (palynologie) permettent de reconstituer :",
       "opts": [
         "La composition chimique précise de l'atmosphère ancienne",
-        "Les associations végétales passées et donc les paléoclimats continentaux correspondants",
+        "Les végétations anciennes et leurs conditions environnementales.",
         "La température des fonds marins mesurée par les foraminifères",
         "La salinité des océans anciens déduite des isotopes de l'oxygène"
       ],
@@ -102,7 +102,7 @@ QDB[18] = {
       "opts": [
         "Une glaciation majeure et durable de l'ensemble de l'Antarctique",
         "Une concentration atmosphérique de CO₂ faible, inférieure à 300 ppm",
-        "L'absence de glaces polaires permanentes et des températures polaires supérieures à 10°C",
+        "Un climat globalement chaud avec de faibles glaces continentales.",
         "Un niveau marin global inférieur à celui d'aujourd'hui"
       ],
       "c": 2,
@@ -127,7 +127,7 @@ QDB[18] = {
       "q": "En paléoclimatologie, qu'appelle-t-on un « proxy » climatique ?",
       "opts": [
         "Un instrument de mesure météorologique installé sur le terrain",
-        "Un indicateur indirect (naturel) qui enregistre une information liée au climat passé",
+        "Une mesure indirecte du climat ancien.",
         "Un modèle numérique de simulation du climat futur",
         "Une méthode de datation absolue des roches sédimentaires"
       ],
@@ -356,7 +356,7 @@ QDB[18] = {
       "uid": "fr-18-030",
       "q": "La datation au radiocarbone (¹⁴C), couramment utilisée en paléoclimatologie récente, repose sur :",
       "opts": [
-        "La décroissance radioactive du ¹⁴C, de demi-vie d'environ 5 730 ans, applicable jusqu'à ~50 000 ans",
+        "La décroissance du radiocarbone.",
         "La mesure du rapport isotopique de l'oxygène dans les carbonates",
         "Le comptage direct des couches annuelles de glace polaire",
         "La décroissance de l'uranium 238 en plomb 206, sur plusieurs milliards d'années"
@@ -488,7 +488,7 @@ QDB[18] = {
       "uid": "fr-18-041",
       "q": "Le CO₂ atmosphérique pendant le Carbonifère était particulièrement bas (~300 ppm) car :",
       "opts": [
-        "La colonisation terrestre par les grandes forêts a enfoui massivement du carbone organique",
+        "L’enfouissement accru de carbone organique.",
         "Les volcans du Carbonifère étaient globalement peu actifs",
         "L'océan absorbait alors la totalité du CO₂ d'origine volcanique",
         "Les continents étaient tous regroupés en zone polaire à cette époque"
@@ -514,7 +514,7 @@ QDB[18] = {
       "uid": "fr-18-043",
       "q": "La pile (stack) LR04, publiée par Lisiecki et Raymo en 2005, est constituée à partir de :",
       "opts": [
-        "La compilation de 57 enregistrements de δ¹⁸O benthique répartis à l'échelle globale",
+        "Des séries mondiales de δ¹⁸O benthique.",
         "Un unique forage antarctique couvrant 800 000 ans",
         "Des mesures de δ¹³C atmosphérique issues des carottes de glace",
         "Des relevés instrumentaux de température depuis le 19e siècle"
@@ -550,7 +550,7 @@ QDB[18] = {
       "uid": "fr-18-046",
       "q": "Les cycles de Bond, identifiés dans les sédiments de l'Atlantique Nord durant l'Holocène, désignent :",
       "opts": [
-        "Une variabilité millénaire (~1500 ans) des débris glaciaires (IRD) déposés par les icebergs",
+        "Des variations millénaires des débris transportés par les glaces.",
         "Les cycles glaciaires-interglaciaires classiques de 100 000 ans",
         "Les variations saisonnières régulières de la banquise arctique",
         "Un cycle orbital régulier de 41 000 ans lié à l'obliquité terrestre"
@@ -660,11 +660,11 @@ QDB[18] = {
       "opts": [
         "La température des eaux profondes océaniques mesurée directement",
         "La salinité des eaux de fond au moment de la calcification",
-        "La concentration en CO₂ dissous et le pH océanique ancien, via l'incorporation du bore",
+        "La saturation des eaux profondes en ions carbonate.",
         "La productivité primaire des eaux de surface avoisinantes"
       ],
       "c": 2,
-      "e": "Le bore est incorporé différemment selon le pH ; B/Ca permet donc de reconstituer le pH et l'alcalinité anciens."
+      "e": "Le B/Ca des foraminifères benthiques est souvent calibré à la saturation en carbonate des eaux profondes. Les effets d’espèce et de conservation doivent être vérifiés. Il ne faut pas le confondre avec le δ¹¹B utilisé pour contraindre le pH."
     },
     {
       "uid": "fr-18-056",
@@ -889,7 +889,7 @@ QDB[18] = {
       "q": "L'hypothèse Snowball Earth (Hoffman et al. 1998) propose que :",
       "opts": [
         "La Terre aurait été entièrement englacée dès le Cambrien inférieur",
-        "La Terre a été entièrement recouverte de glace au Néoprotérozoïque, vers 710 Ma puis 635 Ma",
+        "Des glaciations néoprotérozoïques atteignant les basses latitudes.",
         "Les continents auraient tous été recouverts de glace à l'Ordovicien",
         "La calotte antarctique aurait disparu entièrement au Jurassique"
       ],
@@ -1418,7 +1418,7 @@ QDB_EN[18] = {
         "Simultaneous, synchronous insolation changes in both hemispheres",
         "Volcanic eruptions occurring synchronously at both poles",
         "Geomagnetic field variations affecting both hemispheres",
-        "AMOC slowdown cools the North Atlantic while heat accumulates and warms the South Atlantic"
+        "Redistribution of heat through Atlantic circulation."
       ],
       "c": 3,
       "e": "When AMOC slows (Heinrich events), less heat is exported northward and instead accumulates in the south (Antarctica warms)."
@@ -1463,7 +1463,7 @@ QDB_EN[18] = {
         "Sedimentary data available for the Cretaceous are too scarce",
         "The Cretaceous magnetic field, permanently reversed, disturbs the simulations",
         "Cretaceous continental paleogeography remains largely unknown",
-        "Models struggle to reproduce the shallow equator-pole thermal gradient without invoking very high CO₂"
+        "Reproducing warm poles and small thermal gradients."
       ],
       "c": 3,
       "e": "The Cretaceous pole-equator gradient (~15°C versus ~45°C today) requires additional feedbacks not captured by current models."
@@ -1773,7 +1773,7 @@ QDB_EN[18] = {
       "uid": "en-18-057",
       "q": "Uranium-series (U-Th) dating, used to date speleothems and corals, is based on:",
       "opts": [
-        "The decay of uranium-234 to thorium-230, applicable up to about 500,000 years",
+        "Radioactive disequilibrium between uranium and thorium.",
         "Counting growth laminae visible to the naked eye",
         "Measurement of the Mg/Ca ratio of precipitated calcite",
         "The decay of carbon-14 incorporated into the carbonate"
@@ -1969,7 +1969,7 @@ QDB_EN[18] = {
       "uid": "en-18-073",
       "q": "The \"100,000-year problem\" in Milankovitch theory refers to the fact that:",
       "opts": [
-        "The ~100 ka glacial cycle responds to an eccentricity forcing that is nonetheless very weak in amplitude",
+        "Strong glacial cycles accompany weak eccentricity forcing.",
         "No 100,000-year cycle has ever been detected in the available climate archives",
         "Orbital eccentricity would in reality only vary over periods close to 41,000 years",
         "Polar ice cores would never cover more than 100,000 years of archive"

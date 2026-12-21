@@ -889,7 +889,7 @@ QDB[12] = {
       "q": "La cartographie de prospectivité minérale assistée par apprentissage automatique (machine learning) consiste à :",
       "opts": [
         "Remplacer entièrement le forage d'exploration par une simulation numérique jugée définitive",
-        "Intégrer des données géologiques, géophysiques et géochimiques multi-sources pour prédire la probabilité de minéralisation",
+        "Croiser les observations pour estimer un potentiel de minéralisation.",
         "Calculer uniquement la valeur boursière future des projets miniers à partir de données financières",
         "Automatiser la seule interprétation des images satellites, sans autre type de donnée géoscientifique"
       ],
@@ -1085,7 +1085,7 @@ QDB_EN[12] = {
       "uid": "en-12-008",
       "q": "Nickel is extracted from two main types of deposits:",
       "opts": [
-        "Magmatic sulfides (e.g., Sudbury, Norilsk) and nickeliferous laterites (oxidized silicates in tropical zones)",
+        "Magmatic sulfides and lateritic deposits.",
         "Exclusively porphyry deposits and skarns, related to differentiated granitic intrusions",
         "Banded iron formations (BIF) and evaporites, deposited in ancient sedimentary basins",
         "Granitic pegmatites and alluvial placers, concentrating nickel by gravity sorting"
@@ -1418,7 +1418,7 @@ QDB_EN[12] = {
         "Uniform, with no perceptible metal zonation from the center of the system to its periphery",
         "Vertical only, with copper systematically at depth and molybdenum near the surface",
         "Peripheral copper-dominant and central gold-dominant, unrelated to distance from the source pluton",
-        "Central (Mo, Au) → intermediate (Cu-Au) → peripheral (Cu-Ag) → distal (Pb-Zn-Ag), according to distance from the pluton"
+        "A spatial distribution of metals and alteration around intrusions."
       ],
       "c": 3,
       "e": "The metallogenic zonation of porphyries reflects gradients in temperature, pressure, and fluid chemistry from the source pluton outward."
@@ -1508,7 +1508,7 @@ QDB_EN[12] = {
         "Its absolute geochemical scarcity in the Earth's crust, cobalt being one of the least abundant metals despite growing industrial demand",
         "The near-total absence of viable technical substitutes for NMC and NCA cathodes, no alternative yet matching its electrochemical properties",
         "Its currently very low recyclability, as most spent batteries are not yet collected or processed through dedicated recycling channels",
-        "Its production concentrated at over 70% in the DRC, exposing it to geopolitical risk, coupled with rising demand from EV batteries despite cobalt-free chemistries"
+        "Concentrated supply and rising demand."
       ],
       "c": 3,
       "e": "LFP chemistry (cobalt-free) is gaining ground, reducing dependence, but NMC batteries remain dependent on Co for aviation and high-end automotive applications."
@@ -1970,7 +1970,7 @@ QDB_EN[12] = {
       "q": "Re-Os dating applied to molybdenite (MoS₂) is particularly useful in porphyry metallogeny because:",
       "opts": [
         "It measures the age of the sedimentary host rock, independent of any hydrothermal event",
-        "It directly dates the mineralization event itself, molybdenite being little affected by subsequent thermal resetting",
+        "It constrains molybdenite crystallization age.",
         "It requires a calibration standard common to the K-Ar method, making the two methods redundant",
         "It applies only to deposits older than 2 billion years, such as Precambrian BIFs"
       ],

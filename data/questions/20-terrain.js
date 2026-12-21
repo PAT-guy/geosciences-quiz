@@ -187,7 +187,7 @@ QDB[20] = {
         "Uniquement la couleur de la roche et sa dureté estimée au canif, sans considération de la granulométrie ni du tri des grains",
         "La composition chimique précise de la roche, estimée visuellement à l'œil nu sans recourir à une analyse de laboratoire",
         "L'âge approximatif de la formation, déduit directement de son aspect macroscopique sans référence biostratigraphique",
-        "La granulométrie (argile/limon/sable/gravier), le tri, l'arrondi des grains, la cimentation, la couleur et les structures sédimentaires visibles"
+        "Granulométrie, tri, grains, ciment et structures."
       ],
       "c": 3,
       "e": "La description systématique permet la classification (grès arkosique, conglomérat, wacke) et l'interprétation de l'environnement de dépôt — elle suit un protocole standardisé (Folk, 1954 pour les grès)."
@@ -1579,7 +1579,7 @@ QDB_EN[20] = {
         "Wear only safety goggles, with no other special precaution",
         "Work quickly to minimize the time spent below the rock face",
         "Always approach from the base of the cliff for a better view",
-        "Never work alone, wear a helmet at all times, and assess the risk before approaching"
+        "Assess rockfall risk and limit exposure with appropriate protection."
       ],
       "c": 3,
       "e": "A cliff means an ongoing rockfall hazard. Triple rule: not alone + helmet + prior risk assessment."
@@ -2213,10 +2213,10 @@ QDB_EN[20] = {
         "A thrust fault would, by definition, always be vertically oriented",
         "The slickenlines observed would always be horizontal on this type of structure",
         "It could only be identified at the scale of a complete regional map",
-        "Older layers on top of younger ones (stratigraphic inversion), a shallow dip (<30°), and fine breccia"
+        "Stratigraphic repetition, fault contacts and kinematic indicators."
       ],
       "c": 3,
-      "e": "Stratigraphic inversion + shallow dip + breccia or mylonite = the field signature of a thrust fault."
+      "e": "Older rocks over younger rocks, repeated strata, a low-angle fault and kinematic indicators can support a thrust interpretation. None of these alone replaces a structural and stratigraphic assessment."
     },
     {
       "tid": 20,
@@ -2303,7 +2303,7 @@ QDB_EN[20] = {
         "Only to calculate straight-line distances between two points in the field, unrelated to the geology observed on the relief",
         "Only to measure the precise elevations of visited outcrops, without drawing any structural information or optimal route from them",
         "To directly determine the absolute age of geological formations from the shape of the observed relief alone, with no biostratigraphic data",
-        "To anticipate the apparent dip of layers on a slope, identify high points and passes from which to observe, and plot optimal routes that avoid cliffs and wetlands"
+        "Relate structures to relief and plan observations and routes."
       ],
       "c": 3,
       "e": "The IGN 1:25,000 topographic map is the standard navigation tool for French field geologists — reading contour lines makes it possible to anticipate the geology (the river V-rule, cuesta relief)."

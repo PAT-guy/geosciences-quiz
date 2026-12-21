@@ -222,7 +222,7 @@ QDB[13] = {
       "uid": "fr-13-019",
       "q": "La classification GTR classe les matériaux selon :",
       "opts": [
-        "Leur nature (sols fins, sols grenus, roches) et leur état hydrique pour déterminer leur aptitude au réemploi en remblai",
+        "La nature et l’état des matériaux.",
         "Uniquement leur résistance à la compression simple mesurée en laboratoire sur éprouvette intacte",
         "Leur teneur en carbonate uniquement, déterminée par attaque à l'acide chlorhydrique dilué",
         "Leur perméabilité seule, mesurée par un essai de charge variable en laboratoire"
@@ -370,7 +370,7 @@ QDB[13] = {
       "opts": [
         "Uniquement le terme de cohésion, sans le poids du sol ni la surcharge",
         "Le seul module pressiométrique et la pression limite mesurés in situ",
-        "Les contributions de la cohésion (cNc), de la surcharge (qNq) et du poids du sol (0,5γBNγ)",
+        "Cohésion, surcharge et poids du terrain.",
         "Le seul frottement latéral mobilisé le long du fût de la fondation"
       ],
       "c": 2,
@@ -539,7 +539,7 @@ QDB[13] = {
       "q": "L'essai Lugeon, réalisé en forage dans un massif rocheux, mesure :",
       "opts": [
         "La résistance en compression simple de la roche en place",
-        "La perméabilité du massif fracturé par injection d'eau sous pression entre obturateurs",
+        "L’absorption d’eau sous pression entre obturateurs.",
         "Le module de déformation de la roche par expansion d'une sonde",
         "La vitesse de propagation des ondes sismiques dans le massif"
       ],
@@ -636,7 +636,7 @@ QDB[13] = {
       "opts": [
         "Les variations de pression interstitielle dans le sol au cours du temps",
         "Le tassement vertical absolu d'une fondation profonde",
-        "Les déplacements horizontaux du sol en profondeur, révélant une surface de glissement active",
+        "Les déplacements latéraux à différentes profondeurs.",
         "La température du massif rocheux traversé par le forage"
       ],
       "c": 2,
@@ -685,7 +685,7 @@ QDB[13] = {
         "Uniquement calculer la stabilité des pentes par la méthode des tranches simplifiée",
         "Remplacer les essais en laboratoire par une simulation purement théorique du comportement du sol",
         "Calculer la perméabilité des argiles à partir de leur seule granulométrie",
-        "Calculer les déformations et contraintes dans des milieux complexes en 2D/3D avec des lois de comportement non-linéaires"
+        "Les contraintes et déformations d’un milieu discrétisé."
       ],
       "c": 3,
       "e": "La MEF (logiciels Plaxis, Abaqus, Phase2) est incontournable pour les problèmes couplés (déformation-consolidation) et les géométries complexes."
@@ -755,7 +755,7 @@ QDB[13] = {
       "q": "La surveillance géotechnique en temps réel par fibre optique (BOTDR) permet de :",
       "opts": [
         "Uniquement mesurer la température, sans information sur les déformations de l'ouvrage",
-        "Mesurer en continu les déformations distribuées sur toute la longueur d'un ouvrage (pieu, paroi, remblai)",
+        "Les déformations le long de la fibre.",
         "Remplacer les inclinomètres uniquement, sans mesure continue sur toute la longueur",
         "Calculer les réserves de stabilité directement à partir des mesures de déformation"
       ],
@@ -781,7 +781,7 @@ QDB[13] = {
       "q": "Le modèle Cam-Clay (Roscoe, Schofield & Wroth) décrit le comportement des argiles normalement consolidées à partir :",
       "opts": [
         "D'un critère de rupture purement frottant, sans notion d'état critique",
-        "D'une surface de charge évolutive liée à l'état critique, couplant écrouissage et cisaillement",
+        "D’un modèle élastoplastique à écrouissage lié à l’état critique.",
         "D'une loi élastique linéaire, sans aucune composante plastique",
         "Du seul indice de plasticité IP, mesuré par l'essai Atterberg"
       ],
@@ -840,7 +840,7 @@ QDB[13] = {
       "uid": "fr-13-070",
       "q": "L'analyse de la réponse sismique de site en régime non-linéaire prend en compte :",
       "opts": [
-        "La dégradation du module de cisaillement G et l'augmentation de l'amortissement avec la déformation",
+        "La variation de rigidité et d’amortissement avec la déformation.",
         "Uniquement l'amplification linéaire élastique, sans dégradation de rigidité",
         "La seule vitesse Vs30 du site, sans propagation d'onde dans les couches",
         "Exclusivement les effets de site en champ lointain, sans stratigraphie locale"
@@ -1070,7 +1070,7 @@ QDB_EN[13] = {
       "uid": "en-13-007",
       "q": "The GTR classification classifies materials according to:",
       "opts": [
-        "Their nature (fine soils, coarse soils, rock) and moisture state, to determine their suitability for reuse as fill",
+        "Material type and moisture state.",
         "Only their unconfined compressive strength measured in the laboratory on an intact specimen",
         "Only their carbonate content, determined by reaction with dilute hydrochloric acid",
         "Only their permeability, measured by a variable-head laboratory test"
@@ -1521,7 +1521,7 @@ QDB_EN[13] = {
       "q": "Soil-structure interaction (SSI) is particularly important for:",
       "opts": [
         "Foundations on rock only, where the soil is considered rigid",
-        "Structures founded on soft soils where soil deformation modifies internal forces in the structure (moment redistribution)",
+        "Structures whose response depends on ground deformation.",
         "Lightweight structures only, which are not very sensitive to differential settlement of the soil",
         "Bridges only, because of their concentrated loads on piers"
       ],
@@ -1702,7 +1702,7 @@ QDB_EN[13] = {
       "q": "The Atterberg limits (liquid limit wL and plastic limit wP) make it possible to determine:",
       "opts": [
         "The permeability of a clayey soil as a function of its water content",
-        "The plasticity index IP = wL − wP, which characterizes the plasticity of a fine-grained soil",
+        "The plasticity index from the two limits.",
         "The uniaxial compressive strength of an indurated clay-rich rock",
         "The permeability coefficient k via a falling-head test"
       ],
@@ -1859,7 +1859,7 @@ QDB_EN[13] = {
       "uid": "en-13-064",
       "q": "The evaluation of liquefaction risk using the Seed & Idriss simplified method compares:",
       "opts": [
-        "The induced cyclic stress ratio (CSR) to the cyclic resistance ratio of the soil (CRR), via SPT/CPT",
+        "Cyclic demand with cyclic soil resistance.",
         "Only the depth of the water table to the planned foundation depth",
         "The particle size distribution of the sand to its calcium carbonate content",
         "The pressuremeter modulus EM to the limit pressure pL measured with the PMT"
@@ -1873,7 +1873,7 @@ QDB_EN[13] = {
       "opts": [
         "The permeability of the clay core becomes zero as a result of compaction",
         "The settlement of the fill exceeds the structure's safety freeboard",
-        "The exit hydraulic gradient exceeds the critical gradient, causing progressive internal erosion",
+        "Flow removes particles and develops internal erosion channels.",
         "The shear strength drops as a result of freeze-thaw cycles"
       ],
       "c": 2,
@@ -1933,7 +1933,7 @@ QDB_EN[13] = {
       "opts": [
         "Variations in pore water pressure in the soil over time",
         "The absolute vertical settlement of a deep foundation",
-        "The horizontal displacements of the soil at depth, revealing an active slip surface",
+        "Lateral displacement at different depths.",
         "The temperature of the rock mass penetrated by the borehole"
       ],
       "c": 2,
@@ -1958,7 +1958,7 @@ QDB_EN[13] = {
       "q": "The Cam-Clay model (Roscoe, Schofield & Wroth) describes the behavior of normally consolidated clays based on:",
       "opts": [
         "A purely frictional failure criterion, with no notion of critical state",
-        "An evolving yield surface linked to the critical state, coupling hardening and shear behavior",
+        "A hardening elastoplastic model linked to critical state.",
         "A linear elastic law, with no plastic component whatsoever",
         "Only the plasticity index IP, measured with the Atterberg test"
       ],

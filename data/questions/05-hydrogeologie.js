@@ -1221,7 +1221,7 @@ QDB_EN[5] = {
       "q": "The piezometry of a water table is represented by:",
       "opts": [
         "A map of the aquifer's saturated thickness, obtained by interpolating borehole data",
-        "A map of piezometric levels (contours of equal head) indicating the direction and sense of groundwater flow",
+        "Contours of equal hydraulic head.",
         "A map of hydraulic conductivity K, obtained by interpreting pumping tests",
         "A map of the chemical quality of the water, established from physicochemical analyses"
       ],
@@ -1734,7 +1734,7 @@ QDB_EN[5] = {
       "uid": "en-05-051",
       "q": "Reactive transport in porous media couples:",
       "opts": [
-        "Advection-dispersion with geochemical reactions (dissolution, sorption, redox, biodegradation)",
+        "Fluid transport and chemical transformations.",
         "Only advection and molecular diffusion, without mechanical dispersion",
         "Only chemical reactions, independent of any transport by flow",
         "Only cation exchange, without considering other redox reactions"
@@ -1767,7 +1767,7 @@ QDB_EN[5] = {
         "Only advection and molecular diffusion, neglecting any chemical reaction of the solute",
         "Only chemical reactions (sorption, biodegradation), independent of any transport mechanism",
         "Longitudinal dispersion alone, excluding transverse dispersion and the advection term",
-        "Advection, hydrodynamic dispersion (mechanical and diffusive), and chemical reactions (sorption, biodegradation)"
+        "Advection, dispersion and reactions."
       ],
       "c": 3,
       "e": "The ADE (Advection-Dispersion Equation) is the basis of every contaminant transport code (MT3D, FEFLOW) — dispersion is characterized by the dispersivity α (m) and the coefficient D (m²/s)."
@@ -1994,7 +1994,7 @@ QDB_EN[5] = {
         "Only the depth to the piezometric level and the hydraulic conductivity K measured by pumping test",
         "The thickness of the clay cover alone, taken as the main criterion for aquifer protection",
         "The electrical resistivity ρ (Ω·m) of the unsaturated zone, measured by a surface ERT profile",
-        "Depth to water, Recharge, Aquifer media, Soil, Topography, Impact of the vadose zone, Conductivity (7 weighted parameters)"
+        "Seven weighted hydrogeological criteria."
       ],
       "c": 3,
       "e": "DRASTIC (Aller et al., 1987): index I = Σ(Dᵢ×Rᵢ×Wᵢ) over 7 factors. Widely used in vulnerability mapping."

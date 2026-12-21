@@ -531,7 +531,7 @@ QDB[3] = {
         "Un seul modèle déterministe unique, sans variabilité entre plusieurs réalisations possibles",
         "La perméabilité de la formation, calculée directement par la loi d'Archie à partir des logs",
         "Uniquement les réserves P50 médianes, sans quantifier l'incertitude entre P10 et P90",
-        "De multiples réalisations équiprobables permettant de quantifier l'incertitude sur les prévisions de production"
+        "Des réalisations conditionnelles pour explorer l’incertitude spatiale."
       ],
       "c": 3,
       "e": "SGS : N réalisations équiprobables reproduisant données de puits et variogramme. Dispersion des réponses → quantification de l'incertitude."
@@ -894,11 +894,11 @@ QDB_EN[3] = {
       "opts": [
         "Always equal to 1: this would be the case for dead oil degassed at surface (not in situ)",
         "Always < 1: this would be the case for oil degassed at surface with FVF < 1 (water expansion)",
-        "Always > 1 in situ, because the oil contains dissolved gas under pressure and expands relative to surface conditions",
+        "Reservoir oil volume divided by stock-tank oil volume.",
         "Variable but generally < 0.9: this is the FVF of formation water (Bw ≈ 1.00-1.05, rarely < 1)"
       ],
       "c": 2,
-      "e": "Bo > 1 because in situ the oil contains dissolved gas (under pressure) and is at elevated temperature."
+      "e": "Bo is oil volume at reservoir conditions divided by its stock-tank volume. Its value depends on pressure, temperature and dissolved gas. It should not be defined by an unconditional claim that it is always above one."
     },
     {
       "tid": 3,
@@ -1079,7 +1079,7 @@ QDB_EN[3] = {
         "Is a Darcy equation relating flow rate to pressure drop around the well",
         "Is Hooke's law applied to the elastic deformation of the reservoir rock",
         "Is the ideal gas equation of state applied without a compressibility factor Z",
-        "Is the relation P/Z = Pi/Zi×(1-Gp/G), whose extrapolated straight line gives the reserves G (GIIP)"
+        "Relates pressure decline to cumulative gas production."
       ],
       "c": 3,
       "e": "Gas MBE: P/Z = Pi/Zi×(1-Gp/G). Extrapolation to P/Z = 0 → G (GIIP)."

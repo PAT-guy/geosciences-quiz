@@ -149,7 +149,7 @@ QDB[10] = {
       "q": "La foliation dans les roches métamorphiques est une structure planaire définie par :",
       "opts": [
         "L'orientation des cristaux perpendiculaire au flux magmatique lors de la cristallisation",
-        "L'orientation préférentielle des minéraux (micas, amphiboles), perpendiculaire à la contrainte principale σ₁",
+        "L’organisation planaire des minéraux ou des domaines de composition.",
         "Des plans de fractures ouverts, ultérieurement remplis de minéraux hydrothermaux",
         "L'orientation initiale des couches sédimentaires, préservée malgré le métamorphisme"
       ],
@@ -199,7 +199,7 @@ QDB[10] = {
         "Une surface de rupture nette et plane, typique des failles fragiles superficielles",
         "La présence de cataclasite, une roche broyée caractéristique de la déformation fragile",
         "L'absence totale de déformation visible dans les roches encaissantes environnantes",
-        "Une bande de déformation ductile progressive (mylonites), sans discontinuité nette, formée à T > 300-400°C"
+        "Une déformation répartie dans une bande."
       ],
       "c": 3,
       "e": "Les zones de cisaillement ductile (ex. zones de cisaillement de Rennes, de la Cévennes) accommodent des kilomètres de déplacement horizontal ou oblique dans la croûte inférieure."
@@ -382,7 +382,7 @@ QDB[10] = {
       "opts": [
         "Uniquement les stries sur les miroirs de faille (slickensides) sans prise en compte de la texture de la roche",
         "La foliation principale (S) seule, dont l'orientation suffit à indiquer directement le sens du cisaillement",
-        "Les sigma-clasts, le fabric S-C, l'extinction oblique des micas et les bandes de cisaillement (C') indiquant le sens du mouvement",
+        "Les porphyroclastes asymétriques et les fabriques de cisaillement.",
         "Les quartz rubanés (ribbon quartz) dont la forme allongée indique l'axe de raccourcissement du cisaillement"
       ],
       "c": 2,
@@ -465,7 +465,7 @@ QDB[10] = {
       "q": "La cinématique des chevauchements dans les chaînes de fold-and-thrust belt suit :",
       "opts": [
         "Un empilement aléatoire des écailles, sans aucune séquence chronologique reconnaissable",
-        "Le modèle de propagation en séquence (Dahlstrom : de l'interne vers l'externe) avec duplexation progressive",
+        "Une propagation souvent vers l’avant-pays, avec des exceptions.",
         "Un chevauchement unique se propageant depuis la seule zone interne de la chaîne",
         "Une déformation simultanée de tout le prisme, sans propagation progressive"
       ],

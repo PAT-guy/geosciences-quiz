@@ -474,7 +474,7 @@ QDB[8] = {
       "uid": "fr-08-040",
       "q": "Le log FMI (Formation Micro Imager) dans un puits produit :",
       "opts": [
-        "Une image de résistivité haute résolution de la paroi du forage, révélant fractures, laminages et failles",
+        "Une image électrique de la paroi.",
         "Une image acoustique de la paroi du forage, obtenue par un outil ultrasonique rotatif",
         "Un log de vitesse des ondes P et S enregistré en continu le long du forage",
         "Une mesure directe de la perméabilité de fracture, exprimée en millidarcys"
@@ -622,7 +622,7 @@ QDB[8] = {
       "uid": "fr-08-052",
       "q": "Le récepteur-fantôme (receiver ghost) en sismique marine est causé par :",
       "opts": [
-        "La réflexion de l'onde montante sur la surface libre (mer), créant une interférence avec la réflexion primaire",
+        "La réflexion du signal à la surface de la mer.",
         "L'interférence entre l'onde directe et la réflexion sur le fond marin (multiple de fond)",
         "L'atténuation de l'onde par la colonne d'eau saturée en gaz biogénique (BSR, gaz hydrates)",
         "La diffraction des ondes par les irrégularités du fond marin (rugosité bathymétrique)"
@@ -768,7 +768,7 @@ QDB[8] = {
       "uid": "fr-08-064",
       "q": "L'inversion conjointe sismo-électromagnétique (JI) améliore la résolution car :",
       "opts": [
-        "La sismique contrainte la structure (géométrie) et l'EM la résistivité (fluides) : complémentarité structurale-pétrophysique",
+        "Les deux données contraignent des propriétés différentes.",
         "Les deux méthodes sont totalement redondantes (même sensibilité) et la JI réduit le bruit uniquement",
         "La JI impose une même paramétrisation (Vs=ρ) unifiée réduisant le nombre d'inconnues du problème inverse",
         "Les réseaux de neurones combinant les deux jeux de données convergent plus vite vers la solution globale"
@@ -1152,7 +1152,7 @@ QDB_EN[8] = {
       "opts": [
         "Uniformly amplify all seismic reflections without regard to offset",
         "Measure depth directly by time-to-depth conversion without any velocity model",
-        "Correct the offset-induced time delay so as to bring reflections back to the vertical travel time (t0)",
+        "Correct offset-dependent reflection travel times.",
         "Apply post-stack seismic migration to reposition dipping reflectors"
       ],
       "c": 2,
@@ -1272,7 +1272,7 @@ QDB_EN[8] = {
       "opts": [
         "Open vertical fractures, aligned with the maximum horizontal stress",
         "Progressive temperature variations with burial depth",
-        "The preferred orientation of clay minerals and the fine horizontal laminations of the shale",
+        "Aligned minerals and fine layering.",
         "Chemical composition variations between the different shale intervals"
       ],
       "c": 2,
@@ -1420,7 +1420,7 @@ QDB_EN[8] = {
       "uid": "en-08-039",
       "q": "Seismic interferometry (noise correlation) reconstructs:",
       "opts": [
-        "Green's functions between two stations by correlating the ambient seismic noise, without an active source",
+        "Wave propagation between stations from noise correlations.",
         "The direct seismic waves recorded from a controlled explosive source at the surface",
         "The crustal deformation field, measured directly by a permanent GPS network",
         "Crustal density variations, derived from a complementary gravimetric survey"
@@ -1435,7 +1435,7 @@ QDB_EN[8] = {
       "uid": "en-08-040",
       "q": "The FMI (Formation Micro Imager) log in a well produces:",
       "opts": [
-        "A high-resolution resistivity image of the borehole wall, revealing fractures, laminations, and faults",
+        "An electrical image of the borehole wall.",
         "An acoustic image of the borehole wall, obtained with a rotating ultrasonic tool",
         "A continuous log of P- and S-wave velocity recorded along the borehole",
         "A direct measurement of fracture permeability, expressed in millidarcys"
@@ -1513,7 +1513,7 @@ QDB_EN[8] = {
       "q": "Seismic tomography by full-waveform inversion (FWI) differs from conventional tomography because:",
       "opts": [
         "It does not use first-arrival travel times but only the amplitudes of post-stack reflections",
-        "It minimizes the difference between observed and synthetic seismograms via the gradient of the residual wavefield",
+        "It fits observed waveforms with modeled wavefields.",
         "It is reserved for well data (VSP), with no possibility of application to surface data",
         "It uses a homogeneous 1D velocity model as a starting point, rather than a velocity gradient"
       ],
@@ -1757,7 +1757,7 @@ QDB_EN[8] = {
       "q": "The RTM (Reverse Time Migration) method solves the wave equation:",
       "opts": [
         "Forward only, propagating from the sources to the receivers, in the frequency-wavenumber domain",
-        "Backward in time for the receiver wavefield, cross-correlated with the forward source wavefield → yielding a reflectivity image",
+        "Propagate receiver data backward and correlate with the source field.",
         "By finite differences in the τ-p domain, using a reference slowness derived from the velocity gradient",
         "By the spectral element method (SEM) only, which requires a high-quality unstructured mesh"
       ],
@@ -1833,7 +1833,7 @@ QDB_EN[8] = {
       "opts": [
         "A slow layer (argillaceous carbonate) overlying a reservoir, shifting the reflectors downward",
         "Differential compaction of the reservoir during production, causing a real downward sag of the reflectors",
-        "A high-velocity body (salt, carbonates) above, speeding up the waves → the underlying reflectors are artificially pulled upward",
+        "Fast overburden reduces travel time and creates apparent uplift.",
         "Interference between primary reflections and low-order multiples within the preprocessed data"
       ],
       "c": 2,

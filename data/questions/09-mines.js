@@ -732,7 +732,7 @@ QDB[9] = {
       "uid": "fr-09-061",
       "q": "Le concept de mine intelligente (smart mine) intègre :",
       "opts": [
-        "L'IoT, le big data, l'IA et l'automatisation, pour optimiser production, maintenance prédictive, sécurité et énergie",
+        "Des capteurs, données et automatismes coordonnés.",
         "Uniquement l'automatisation des équipements lourds, sans intégration des données en temps réel",
         "La seule surveillance géotechnique automatique, sans lien avec la maintenance ou la production",
         "L'intelligence artificielle appliquée au seul contrôle de teneur (grade control) du minerai"
@@ -759,7 +759,7 @@ QDB[9] = {
         "Uniquement le respect des normes environnementales, sans engagement envers les communautés",
         "La seule formation professionnelle des travailleurs locaux recrutés sur le site minier",
         "L'absence de toute obligation légale envers les communautés riveraines de la mine",
-        "L'engagement avec les communautés locales (FPIC), le partage des bénéfices et la transparence des paiements (EITI)"
+        "Le dialogue avec les communautés et la transparence des pratiques."
       ],
       "c": 3,
       "e": "L'Initiative pour la Transparence dans les Industries Extractives (EITI) et le FPIC (standard ILO 169 pour les peuples autochtones) sont devenus des exigences minimales pour accéder aux financements internationaux."
@@ -1200,7 +1200,7 @@ QDB_EN[9] = {
       "opts": [
         "Only a reduction in labor costs, with no gain in operational safety",
         "A markedly increased operational complexity, with no real safety benefit",
-        "A reduction in vehicle-person accidents, optimization of production cycles and real-time data collection",
+        "Coordinated monitoring and automated haulage.",
         "A growing technological dependence, with no measurable long-term economic benefit"
       ],
       "c": 2,
@@ -1639,7 +1639,7 @@ QDB_EN[9] = {
       "uid": "en-09-058",
       "q": "The smart mine concept integrates:",
       "opts": [
-        "IoT, big data, AI and automation, to optimize production, predictive maintenance, safety and energy",
+        "Coordinated sensors, data and automation.",
         "Only automation of heavy equipment, without real-time data integration",
         "Only automatic geotechnical monitoring, unrelated to maintenance or production",
         "Artificial intelligence applied solely to ore grade control"

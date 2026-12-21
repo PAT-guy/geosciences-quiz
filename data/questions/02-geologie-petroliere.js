@@ -234,7 +234,7 @@ QDB[2] = {
       "opts": [
         "Roches fracturées, présentant une très haute perméabilité",
         "Roches calcaires poreuses, bien perméables aux fluides",
-        "Roches très peu perméables (argiles, évaporites), à forte pression capillaire",
+        "De terrains à faible perméabilité et forte pression d’entrée capillaire.",
         "Grès à haute porosité, offrant une forte perméabilité"
       ],
       "c": 2,
@@ -357,7 +357,7 @@ QDB[2] = {
         "Le CO₂ augmente directement la perméabilité du réservoir",
         "Le CO₂ génère de nouveaux hydrocarbures in situ, chimiquement",
         "Le CO₂ refroidit notablement le fluide de réservoir en place",
-        "Le CO₂ dissous abaisse la viscosité de l'huile et réduit la tension interfaciale"
+        "Le CO₂ modifie viscosité et tensions interfaciales."
       ],
       "c": 3,
       "e": "CO₂ miscible : viscosité huile ↓, FVF ↑, IFT → 0 → déplacement piston. Récupération jusqu'à 70-90%."
@@ -368,7 +368,7 @@ QDB[2] = {
       "opts": [
         "La pression d'entrée capillaire de la couverture",
         "La pression hydrostatique à la profondeur du réservoir",
-        "La pression où le gaz commence à exsolver de l'huile lors de la déplétion",
+        "La pression d’apparition de la première bulle de gaz.",
         "La pression de saturation en eau de formation associée"
       ],
       "c": 2,
@@ -1082,7 +1082,7 @@ QDB[2] = {
       "opts": [
         "Il ne stocke jamais le CO₂ de façon permanente",
         "Il ne fonctionne que dans les réservoirs carbonatés",
-        "Il améliore la récupération d'huile tout en stockant du CO₂ simultanément",
+        "Il peut accroître la récupération et retenir une partie du CO₂ injecté.",
         "Il est nettement moins efficace que l'injection d'eau"
       ],
       "c": 2,
@@ -1750,7 +1750,7 @@ QDB_EN[2] = {
         "Gas into oil, through a polymerization mechanism",
         "Carbonates into equivalent siliciclastic rocks",
         "Water into steam, directly within the reservoir",
-        "Oil (C₁₅+) into wet gas/condensate and dry gas (C₁-C₄) at T > 150-180°C"
+        "Oil into smaller hydrocarbon molecules."
       ],
       "c": 3,
       "e": "Beyond the oil window (>1.3 %Ro, T > 150°C), long carbon chains fragment thermally into lighter molecules — wet gas/condensate, then dry gas."
@@ -1797,7 +1797,7 @@ QDB_EN[2] = {
         "Gas accumulation directly at the surface of the field",
         "The progressive migration of gas toward the seal",
         "Fracturing induced by intensive production",
-        "A cone-shaped rise of gas toward the well, due to the pressure differential"
+        "Gas is drawn toward the producing interval."
       ],
       "c": 3,
       "e": "Gas coning: pressure gradient → deformation of the gas-oil interface → premature gas breakthrough."
@@ -2050,7 +2050,7 @@ QDB_EN[2] = {
       "q": "Full Waveform Inversion (FWI) seismic velocity tomography improves reservoir imaging because:",
       "opts": [
         "It entirely replaces all well logs",
-        "It inverts the waveform to produce a high-resolution velocity model",
+        "It uses waveforms to refine subsurface velocity.",
         "It directly measures hydrocarbon saturation",
         "It completely removes the need for 3D seismics"
       ],
@@ -2474,7 +2474,7 @@ QDB_EN[2] = {
       "q": "Characterizing field-scale reservoir heterogeneity uses:",
       "opts": [
         "Only simple linear interpolation between wells",
-        "Geostatistical modeling (variograms) propagating properties across the field",
+        "Spatial models conditioned by observations.",
         "Monte Carlo simulation, with no geological constraint",
         "Seismic data, without petrophysical calibration"
       ],
@@ -2491,7 +2491,7 @@ QDB_EN[2] = {
         "Only the burial depth reached",
         "Regional compressive tectonics, only",
         "The presence of a nearby active aquifer, only",
-        "Rapid sedimentation, pressure transfer, and hydrocarbon generation"
+        "Pressure generation faster than drainage."
       ],
       "c": 3,
       "e": "Deltaic basins with rapid sedimentation (Niger, Mississippi, Australian NW Shelf) are particularly prone to overpressure — mapped via seismics and the D-exponent."

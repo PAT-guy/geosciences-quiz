@@ -127,7 +127,7 @@ QDB[16] = {
       "q": "Un métal lourd comme le plomb (Pb) est considéré toxique pour les organismes vivants principalement car il :",
       "opts": [
         "Favorise la photosynthèse des organismes exposés",
-        "Se substitue à des éléments essentiels et perturbe des fonctions biologiques clés",
+        "Perturbe des mécanismes biologiques essentiels.",
         "Est totalement insoluble dans l'eau, donc chimiquement inerte",
         "Se dégrade rapidement en composés totalement non toxiques"
       ],
@@ -198,7 +198,7 @@ QDB[16] = {
       "uid": "fr-16-017",
       "q": "La spectrométrie de masse à plasma inductif (ICP-MS) permet de mesurer :",
       "opts": [
-        "Les éléments traces à des concentrations de l'ordre du ppb (µg/L) à ppt (ng/L) avec une haute résolution de masse",
+        "Des concentrations d’éléments traces.",
         "Uniquement les éléments majeurs, à des concentrations supérieures au pourcent en poids",
         "La radioactivité intrinsèque des minéraux, exprimée en coups par seconde au compteur",
         "Les spectres de diffraction X caractéristiques de la structure cristalline du minéral analysé"
@@ -224,7 +224,7 @@ QDB[16] = {
       "opts": [
         "Une propriété exclusive et unique aux plagioclases, sans équivalent dans les autres minéraux",
         "Un défaut cristallin anormal, résultant d'un déséquilibre thermodynamique lors de la cristallisation",
-        "Le mécanisme permettant d'incorporer des cations de valence différente tout en conservant l'électroneutralité cristalline",
+        "Le maintien de l’équilibre des charges.",
         "Un phénomène de diffusion post-cristallisation, indépendant de la structure cristalline initiale"
       ],
       "c": 2,
@@ -442,7 +442,7 @@ QDB[16] = {
       "opts": [
         "Uniquement la température de métamorphisme, sans aucune information sur l'origine des fluides circulants",
         "Uniquement l'âge de la roche, déterminé indépendamment de toute interaction fluide-roche antérieure",
-        "Les interactions eau-roche (δ¹⁸O bas = eau météorique, δ¹⁸O élevé = eau marine), la T de formation et les mélanges entre sources",
+        "Les échanges entre fluides et roches et leurs conditions.",
         "La pression de formation seulement, sans aucune indication sur la nature ou l'origine des fluides"
       ],
       "c": 2,
@@ -541,7 +541,7 @@ QDB[16] = {
         "Mesurer directement la perméabilité de l'aquifère concerné",
         "Dater précisément l'âge de recharge de l'eau souterraine étudiée",
         "Déterminer uniquement la température de l'eau au moment du prélèvement",
-        "Distinguer les sources de pollution azotée grâce à leurs signatures isotopiques distinctes"
+        "Contraindre les sources et transformations des nitrates."
       ],
       "c": 3,
       "e": "Le couplage δ15N-δ18O(NO3-) est un outil diagnostique majeur : les engrais synthétiques (δ15N proche de 0‰), les effluents organiques (δ15N élevé) et la dénitrification (enrichissement covariant des deux isotopes) ont des signatures distinctes."
@@ -551,7 +551,7 @@ QDB[16] = {
       "q": "Dans un modèle de transport réactif en milieu poreux, le facteur de retard (retardation factor, R) d'un contaminant métallique dépend principalement de :",
       "opts": [
         "La vitesse de Darcy de l'écoulement souterrain régional uniquement",
-        "Le coefficient de partition solide-liquide (Kd) et la porosité/densité apparente du milieu",
+        "De la sorption et du rapport solide/eau.",
         "La température de l'eau souterraine mesurée sur site exclusivement",
         "La conductivité électrique de l'eau interstitielle uniquement"
       ],
@@ -612,7 +612,7 @@ QDB[16] = {
       "opts": [
         "Le zircon est un minéral commun présent dans la quasi-totalité des types de roches magmatiques",
         "Le plomb est totalement immobile dans le zircon, quelle que soit la température atteinte lors du métamorphisme",
-        "Le zircon incorpore U mais exclut fortement Pb lors de la cristallisation, et résiste à la diffusion thermique (closure T > 900°C)",
+        "Le zircon incorpore l’uranium et peu de plomb initial.",
         "La demi-vie de ²³⁸U est extrêmement courte comparée à l'âge des plus anciennes roches terrestres connues"
       ],
       "c": 2,
@@ -709,7 +709,7 @@ QDB[16] = {
         "Les granites peralumineux riches en éléments incompatibles comme le lithium, le béryllium et l'étain",
         "Les basaltes MORB normaux, formés par fusion partielle d'un manteau appauvri en éléments incompatibles",
         "Les carbonatites, roches magmatiques riches en carbonates primaires issues directement du manteau",
-        "Les minéralisations de type reef dans les intrusions laminées (Bushveld, Great Dyke) et les anomalies K-Pg (météoritiques)"
+        "Certains gisements magmatiques et horizons enrichis d’origine météoritique."
       ],
       "c": 3,
       "e": "Les PGE sont fortement sidérophiles — enrichis dans le noyau terrestre. Leur concentration dans les intrusions laminées (Bushveld = 80% des réserves mondiales de Pt) est fondamentale."
@@ -841,7 +841,7 @@ QDB[16] = {
       "q": "Les \"clumped isotopes\" du carbonate (Δ47) présentent un avantage majeur en paléothermométrie car :",
       "opts": [
         "Ils dépendent uniquement de la composition isotopique de l'eau de précipitation",
-        "Ils donnent une température de formation indépendante de la composition isotopique de l'eau parente",
+        "Une température sans connaître le δ¹⁸O de l’eau.",
         "Ils ne peuvent être mesurés que sur des carbonates très récents",
         "Ils remplacent totalement la nécessité de connaître la minéralogie du carbonate"
       ],
@@ -852,7 +852,7 @@ QDB[16] = {
       "uid": "fr-16-071",
       "q": "L'hypothèse du \"thermostat d'altération\" à rétroaction négative sur le climat (Walker, Hays & Kasting, 1981) prédit que :",
       "opts": [
-        "Une hausse du CO2 et de la température accélère l'altération silicatée, ce qui consomme du CO2 et stabilise le climat",
+        "Un réchauffement peut stimuler une altération consommatrice de CO₂.",
         "L'altération silicatée est totalement indépendante de la température et du CO2 atmosphérique",
         "Une baisse du CO2 atmosphérique accélère systématiquement l'altération silicatée continentale",
         "Le thermostat géologique agit uniquement sur des échelles de temps inférieures au siècle"
@@ -890,7 +890,7 @@ QDB[16] = {
       "opts": [
         "L'âge de cristallisation des zircons présents dans les roches crustales les plus anciennes connues",
         "La composition chimique actuelle du manteau, déterminée à partir des basaltes de point chaud",
-        "La chronologie de la ségrégation noyau-manteau (formation du noyau) dans les 30–50 premiers Ma de l'histoire de la Terre",
+        "La séparation précoce des métaux et des silicates.",
         "L'âge d'épanchement des grands plateaux basaltiques continentaux et océaniques majeurs"
       ],
       "c": 2,
@@ -951,7 +951,7 @@ QDB[16] = {
         "L'absence totale de variation mesurable du rapport ¹⁴⁷Sm/¹⁴⁴Nd entre les échantillons analysés",
         "La demi-vie anormalement courte de l'isotope ¹⁴⁷Sm par rapport aux autres chronomètres isotopiques",
         "La trop grande similitude géochimique entre le samarium et le néodyme dans les minéraux silicatés",
-        "La mobilité possible du Sm et du Nd lors du métamorphisme, pouvant perturber les isochrones et donner des âges erronés"
+        "La réouverture possible du système."
       ],
       "c": 3,
       "e": "Les isochrones Sm-Nd peuvent être perturbées par l'altération, le métamorphisme et les biais d'échantillonnage — à interpréter avec précaution en contexte fortement métamorphisé."
@@ -1177,7 +1177,7 @@ QDB_EN[16] = {
       "opts": [
         "Zircon is a common mineral present in nearly all types of igneous rocks",
         "Lead is totally immobile in zircon, regardless of the temperature reached during metamorphism",
-        "Zircon incorporates U but strongly excludes Pb during crystallization, and resists thermal diffusion (closure T > 900°C)",
+        "Zircon takes up uranium with little initial lead.",
         "The half-life of ²³⁸U is extremely short compared to the age of the oldest known terrestrial rocks"
       ],
       "c": 2,
@@ -1223,7 +1223,7 @@ QDB_EN[16] = {
         "Adding Mg²⁺ to the oceans through direct, continuous leaching of altered oceanic crust",
         "Having only a marginal influence on the global magnesium cycle in modern oceans",
         "Precipitating Mg only as magnesium carbonates in coastal evaporitic settings",
-        "Extracting Mg²⁺ from seawater in hot hydrothermal systems (T > 200°C) — the emitted fluids are depleted in Mg²⁺"
+        "Removing magnesium during high-temperature water–rock reactions."
       ],
       "c": 3,
       "e": "Ridge hydrothermal systems consume ~2 Tmol Mg/year from seawater through mineral transformation (chlorite, smectite)."
@@ -1281,7 +1281,7 @@ QDB_EN[16] = {
       "q": "The thermodynamics of solid solutions in mineralogy is described by:",
       "opts": [
         "Henry's law alone, regarded as applicable to all silicate solid solutions",
-        "The Margules model (non-ideal interactions) or the ideal Raoult model, depending on the degree of substitution",
+        "Ideal mixing and nonideal interactions.",
         "Raoult's law for all solutions, whether perfectly ideal or non-ideal",
         "The Debye-Hückel model, originally developed for dilute aqueous electrolyte solutions"
       ],
@@ -1461,7 +1461,7 @@ QDB_EN[16] = {
       "q": "Modeling the long-term geochemical carbon cycle (GEOCARB III) is sensitive to:",
       "opts": [
         "Only global volcanic activity, with no consideration of any other geological parameter",
-        "Paleogeography (continental position influencing weathering), volcanic CO₂, and carbonate return via subduction",
+        "Degassing, weathering and reservoir exchanges.",
         "Only continental silicate weathering, independent of paleogeography and volcanism",
         "Only the evolution of terrestrial plant cover during the recent Phanerozoic"
       ],
@@ -1477,7 +1477,7 @@ QDB_EN[16] = {
       "opts": [
         "Only the depth of partial melting, independent of the composition of the mantle source",
         "The composition of the crust the magma passed through during its ascent to the surface",
-        "The composition of the mantle source (T, fO₂, composition) without the effects of fractional crystallization",
+        "Less evolved melts provide constraints on mantle sources.",
         "The precise emplacement age of the magma chamber associated with these primitive lavas"
       ],
       "c": 2,
@@ -1521,7 +1521,7 @@ QDB_EN[16] = {
       "q": "The geochemistry of glass inclusions in MORB olivine allows constraints on:",
       "opts": [
         "Only the formation temperature of the host crystal at the exact moment of trapping",
-        "The composition of primary magmas before degassing, capturing volatiles (H₂O, CO₂, S, Cl) absent from degassed lavas",
+        "Melt compositions and volatiles before part of the degassing.",
         "The composition of the mantle source without accounting for dissolved volatile elements",
         "The age of the trapped magma, determined from radiogenic isotopes present in the inclusion"
       ],
@@ -1552,7 +1552,7 @@ QDB_EN[16] = {
       "opts": [
         "A property exclusive and unique to plagioclase, with no equivalent in other minerals",
         "An abnormal crystal defect resulting from thermodynamic disequilibrium during crystallization",
-        "The mechanism that allows cations of different valence to be incorporated while preserving crystal electroneutrality",
+        "Preservation of electrical charge balance.",
         "A post-crystallization diffusion phenomenon, independent of the initial crystal structure"
       ],
       "c": 2,
@@ -1581,7 +1581,7 @@ QDB_EN[16] = {
       "opts": [
         "An atom with a different number of protons",
         "A molecule containing several different elements",
-        "An atom of the same chemical element with a different number of neutrons",
+        "An atom sharing the proton number but differing in neutron number.",
         "An ion that has lost or gained an electron"
       ],
       "c": 2,
@@ -2007,7 +2007,7 @@ QDB_EN[16] = {
       "opts": [
         "Only advective water transport, with no associated chemical reaction",
         "Exclusively subsurface geophysics, with no link to fluid chemistry",
-        "Mineral reaction kinetics, advective-dispersive transport and sometimes coupled biological processes",
+        "Solute transport and coupled reactions.",
         "Only instantaneous thermodynamic equilibrium, with no kinetic consideration"
       ],
       "c": 2,

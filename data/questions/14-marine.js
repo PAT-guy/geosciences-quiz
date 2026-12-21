@@ -5,7 +5,7 @@ QDB[14] = {
       "q": "La dorsale médio-océanique est le siège de :",
       "opts": [
         "La subduction de la croûte océanique sous une plaque continentale voisine",
-        "L'accrétion océanique par remontée de magma mantellique et formation de nouvelle croûte basaltique",
+        "La formation de lithosphère océanique.",
         "L'accumulation de sédiments pélagiques épais issus de l'érosion continentale",
         "La formation de chaînes de montagnes sous-marines par plissement compressif"
       ],
@@ -31,7 +31,7 @@ QDB[14] = {
         "Oxygène dissous, provenant de l'eau de mer froide infiltrée dans la croûte",
         "Carbonate de calcium, précipité directement à partir du magma basaltique",
         "Eau douce chaude, issue de la fusion partielle des glaces polaires",
-        "Métal (Fe, Cu, Zn, Mn) et soufre à 350–400°C, précipitant des sulfures au contact de l'eau froide"
+        "Métaux et soufre, précipitant au refroidissement."
       ],
       "c": 3,
       "e": "Les fluides hydrothermaux lessivés la croûte basaltique précipitent des amas sulfurés (VMS) riches en Cu-Zn-Fe à leur contact avec l'eau de mer froide."
@@ -102,7 +102,7 @@ QDB[14] = {
       "opts": [
         "Des vents violents en hiver, qui homogénéisent la colonne d'eau sur toute sa profondeur",
         "De la fonte des glaces polaires, qui dessale la couche superficielle de l'océan",
-        "Le réchauffement de la couche de surface en été créant une stratification qui bloque les échanges verticaux",
+        "Du réchauffement saisonnier de la surface.",
         "D'une diminution de la salinité en surface, sans variation notable de température"
       ],
       "c": 2,
@@ -330,7 +330,7 @@ QDB[14] = {
       "uid": "fr-14-028",
       "q": "Le niveau marin relatif résulte de la combinaison de :",
       "opts": [
-        "L'eustatisme (volume des océans), la tectonique régionale, l'isostasie et la compaction sédimentaire locale",
+        "La variation du niveau de l’eau par rapport au terrain.",
         "L'eustatisme uniquement, indépendamment de tout mouvement vertical de la croûte",
         "La fonte des glaces uniquement, sans effet de la tectonique locale ni de la compaction",
         "La dilatation thermique de l'eau uniquement, sans apport ni retrait de volume d'eau"
@@ -357,7 +357,7 @@ QDB[14] = {
       "q": "La zone de Wadati-Benioff, définie par l'alignement des foyers sismiques, permet de :",
       "opts": [
         "Localiser l'axe des dorsales médio-océaniques en expansion",
-        "Cartographier la trajectoire d'une plaque océanique plongeant sous une autre plaque",
+        "Suivre la géométrie de la plaque subduite.",
         "Mesurer directement la vitesse des courants de turbidité",
         "Estimer l'âge absolu du plancher océanique par radiochronologie"
       ],
@@ -380,7 +380,7 @@ QDB[14] = {
       "uid": "fr-14-032",
       "q": "Lors de la formation d'une marge passive par rifting, la subsidence initiale rapide (phase syn-rift) est suivie par :",
       "opts": [
-        "Une subsidence thermique plus lente, liée au refroidissement progressif de la lithosphère amincie",
+        "Une subsidence liée au refroidissement.",
         "Un soulèvement généralisé, dû au réchauffement continu du manteau sous-jacent",
         "Une stabilité totale du niveau du socle, sans mouvement vertical ultérieur",
         "Une nouvelle phase de rifting immédiat, sans transition post-rift"
@@ -537,7 +537,7 @@ QDB[14] = {
       "q": "L'interface sédiment-eau (SWI) contrôle les cycles biogéochimiques car :",
       "opts": [
         "La SWI ne serait pertinente qu'en zones côtières, sans aucun rôle en milieu océanique profond",
-        "Les réactions redox à l'interface (oxydation de la matière organique, réduction des sulfates) contrôlent les flux de nutriments",
+        "Les réactions contrôlent les échanges de solutés.",
         "La SWI n'affecterait que le cycle du fer, sans influence sur les autres nutriments dissous",
         "Les réactions à la SWI seraient uniquement biologiques, sans contribution des processus purement chimiques"
       ],
@@ -682,7 +682,7 @@ QDB[14] = {
       "uid": "fr-14-057",
       "q": "La magnétostratigraphie combinée à la biostratigraphie des carottes marines permet d'établir :",
       "opts": [
-        "Une échelle des temps géologiques calée par les inversions magnétiques et les biozones fossiles",
+        "Une chronologie fondée sur plusieurs repères indépendants.",
         "Uniquement la composition chimique exacte du sédiment à chaque niveau daté",
         "La seule profondeur d'eau au moment du dépôt, sans référence temporelle",
         "La vitesse des courants de fond ayant façonné le sédiment étudié"
@@ -805,7 +805,7 @@ QDB[14] = {
       "q": "Une subduction à faible pendage (flat-slab subduction) a pour conséquence caractéristique :",
       "opts": [
         "Une intensification du volcanisme d'arc, localisé exactement au-dessus de la fosse",
-        "Un éloignement, un affaiblissement voire un arrêt du volcanisme d'arc, le coin mantellique étant supprimé",
+        "Une modification ou une interruption de l’arc volcanique.",
         "Une accélération systématique de la vitesse d'expansion des dorsales associées",
         "Une disparition immédiate et totale de toute sismicité le long du plan de subduction"
       ],
@@ -840,7 +840,7 @@ QDB[14] = {
       "uid": "fr-14-070",
       "q": "Les ophiolites de Chypre (complexe du Troodos), riches en gisements de sulfures massifs, sont étudiées comme :",
       "opts": [
-        "Des analogues fossiles de croûte océanique, révélant des systèmes hydrothermaux anciens semblables aux fumeurs noirs",
+        "Des témoins d’hydrothermalisme sur une ancienne croûte océanique.",
         "Des exemples exclusifs de sédimentation pélagique continentale, sans lien avec le fond océanique",
         "Des marges passives typiques, dépourvues de toute activité hydrothermale associée",
         "Des dépôts glaciaires remaniés, sans rapport avec la croûte océanique ancienne"
@@ -960,7 +960,7 @@ QDB[14] = {
       "uid": "fr-14-080",
       "q": "La déstabilisation des hydrates de gaz sous-marins par le réchauffement climatique pourrait :",
       "opts": [
-        "Libérer progressivement du CH₄ en rétroaction positive, sans déstabilisation catastrophique immédiate selon les modèles actuels",
+        "Libérer du méthane, avec une ampleur et un devenir dépendant du contexte.",
         "Refroidir localement les fonds marins, en absorbant la chaleur nécessaire à la dissociation du clathrate",
         "N'avoir aucun impact sur le climat, le méthane libéré restant intégralement piégé dans les sédiments",
         "Générer uniquement des tsunamis sous-marins, sans aucun effet sur la composition de l'atmosphère"
@@ -1132,7 +1132,7 @@ QDB_EN[14] = {
       "opts": [
         "Wind alone, which drives only the surface circulation of the oceans",
         "Submarine geothermal energy, dissipated along the mid-ocean ridges",
-        "The formation of dense deep waters in polar regions (NADW, AABW) by cooling and salinization",
+        "Density differences related to temperature and salinity.",
         "Tides alone, with no contribution from water density differences"
       ],
       "c": 2,
@@ -1327,7 +1327,7 @@ QDB_EN[14] = {
       "opts": [
         "Earth's rotation only, via the standard latitude correction",
         "Water temperature, which does not directly affect the measured gravity field",
-        "Seafloor topography (bathymetric correction) and the attraction of seawater (water-layer correction)",
+        "Water masses, relief and elevation effects.",
         "Hydrostatic pressure, unrelated to topography or water density"
       ],
       "c": 2,
@@ -1432,7 +1432,7 @@ QDB_EN[14] = {
       "opts": [
         "Only the location of earthquakes, with no link to seafloor topography",
         "The composition of MORB only, independent of plate dynamics",
-        "The position of ridges, spreading rate, hot spots, and sea level variations (dynamic topography)",
+        "Ridge dynamics and ocean-basin topography.",
         "The volume of sedimentary basins, with no effect on the position of ridges"
       ],
       "c": 2,
@@ -1463,7 +1463,7 @@ QDB_EN[14] = {
         "Mapping only mid-ocean ridges by multibeam sonar",
         "Developing ocean circulation models without collecting any samples",
         "Installing seafloor observatories only, without any drilling operations",
-        "Drilling the ocean floor to access sedimentary and basaltic archives inaccessible at the surface"
+        "Recovering cores of the ocean subsurface."
       ],
       "c": 3,
       "e": "IODP (successor to ODP and DSDP) has drilled >4,000 sites since 1968, revolutionizing our understanding of climate history, plate tectonics, and the deep biosphere."
@@ -1538,7 +1538,7 @@ QDB_EN[14] = {
         "The thermal subsidence of a basin, calculated as a function of oceanic crust age",
         "The early diagenesis of carbonates, controlled by temperature and overburden pressure",
         "The maturity of organic matter, evaluated by the vitrinite reflectance index",
-        "The fluvial sediment flux (Qt) as a function of discharge (Q), relief (A), lithology (R), and temperature (T)"
+        "Fluvial sediment flux from catchment and climatic characteristics."
       ],
       "c": 3,
       "e": "BQART: Qs = ω B Q^0.31 A^0.5 R T, where B integrates anthropogenic and lithological factors. It allows global sediment supply to be predicted."
@@ -1550,7 +1550,7 @@ QDB_EN[14] = {
       "uid": "en-14-039",
       "q": "The destabilization of submarine gas hydrates by climate warming could:",
       "opts": [
-        "Progressively release CH₄ as a positive feedback, without immediate catastrophic destabilization according to current models",
+        "Release methane, with effects depending on context and transport.",
         "Locally cool the seafloor, by absorbing the heat needed for clathrate dissociation",
         "Have no impact on climate at all, with the released methane remaining fully trapped in the sediments",
         "Generate only submarine tsunamis, with no effect on atmospheric composition"
@@ -1908,7 +1908,7 @@ QDB_EN[14] = {
       "q": "The basal décollement of an accretionary wedge corresponds to:",
       "opts": [
         "A normal fault that accommodates only extension at the top of the wedge",
-        "A major thrust surface separating the accreted sediments from the basement of the descending plate",
+        "A basal slip horizon between accreted and underthrust material.",
         "A zone of partial melting localized beneath the associated volcanic arc",
         "A purely sedimentary discontinuity, with no associated tectonic reactivation"
       ],
@@ -2054,7 +2054,7 @@ QDB_EN[14] = {
       "q": "Comparing subsidence budgets between volcanic margins (rich in SDRs) and non-volcanic (amagmatic) margins shows that:",
       "opts": [
         "Both types of margins display identical subsidence and crustal structure",
-        "The volume of magma injected during rifting modifies crustal structure and subsequent subsidence",
+        "Magmatic additions alter crustal structure and subsidence.",
         "Only non-volcanic margins display thermal subsidence after rifting",
         "Syn-rift magmatism completely suppresses post-rift thermal subsidence"
       ],

@@ -64,7 +64,7 @@ QDB[19] = {
       "uid": "fr-19-006",
       "q": "Les anneaux de Saturne sont composés principalement de :",
       "opts": [
-        "De particules de glace d'eau (>90%) mêlées à une faible fraction de poussière rocheuse, de tailles allant du micromètre à quelques mètres",
+        "De glace d’eau.",
         "De roches silicatées denses similaires à celles composant les astéroïdes de la ceinture principale du Système Solaire",
         "De gaz méthane et ammoniac condensés en fines particules cristallines suspendues en permanence dans l'anneau",
         "De poussière carbonée sombre issue de la sublimation progressive des satellites internes de Saturne au fil du temps"
@@ -112,7 +112,7 @@ QDB[19] = {
       "uid": "fr-19-010",
       "q": "La géomorphologie comparée des volcans terrestres et martiens révèle que :",
       "opts": [
-        "Le déplacement des plaques sur un point chaud produit des chaînes d'îles sur Terre (Hawaï), alors que l'absence de tectonique sur Mars a permis à un même point chaud d'alimenter un seul volcan géant (Olympus Mons) en continu",
+        "Des édifices alimentés différemment selon la mobilité de la lithosphère.",
         "Les volcans terrestres et martiens partagent une taille maximale identique, limitée par la même contrainte physique universelle, en contradiction avec les observations directes rapportées par les sondes",
         "Les volcans martiens seraient systématiquement plus jeunes que tous les volcans terrestres actifs connus à ce jour sur Terre, position que la communauté planétologique ne retient plus aujourd'hui",
         "L'absence d'eau sur Mars empêcherait la formation de tout édifice volcanique de grande taille jamais observée, hypothèse contredite par les données de mission les plus récentes"
@@ -394,7 +394,7 @@ QDB[19] = {
       "opts": [
         "Il possède une atmosphère dense mesurée directement par les instruments de Dawn",
         "Il est entièrement composé de glace d'eau pure, comme une comète géante",
-        "Il est un corps différencié, avec un noyau, un manteau et une croûte basaltique, malgré sa petite taille",
+        "Il présente une différenciation interne et une croûte basaltique.",
         "Il orbite en dehors du plan de l'écliptique, contrairement aux autres astéroïdes"
       ],
       "c": 2,
@@ -647,7 +647,7 @@ QDB[19] = {
       "q": "Le bombardement primordial tardif (LHB, ~3,9–4,1 Ga) est attribué à :",
       "opts": [
         "Un ralentissement progressif de la rotation solaire modifiant l'équilibre gravitationnel du système interne",
-        "Une migration des planètes géantes (modèle de Nice) perturbant la ceinture d'astéroïdes et envoyant un flux de projectiles sur les planètes telluriques",
+        "Une réorganisation des orbites des petits corps.",
         "La formation tardive de la Lune par un impact géant qui aurait libéré un nuage de débris bombardant les planètes",
         "L'extinction progressive des derniers volcans lunaires, laissant des cicatrices interprétées à tort comme des cratères d'impact"
       ],
@@ -1070,7 +1070,7 @@ QDB_EN[19] = {
       "uid": "en-19-007",
       "q": "Saturn's rings are composed mainly of:",
       "opts": [
-        "Water-ice particles (>90%) mixed with a small fraction of rocky dust, ranging in size from micrometers to several meters",
+        "Water ice.",
         "Dense silicate rocks similar to those making up asteroids in the Solar System's main belt",
         "Condensed methane and ammonia gas in fine crystalline particles permanently suspended in the ring",
         "Dark carbonaceous dust from the gradual sublimation of Saturn's inner moons over time"
@@ -1175,7 +1175,7 @@ QDB_EN[19] = {
       "uid": "en-19-014",
       "q": "The density difference between terrestrial planets and giant planets is explained by:",
       "opts": [
-        "The frost line of the solar nebula: inside it, only dense refractory materials (metals, silicates) condensed; beyond it, low-density ices and gases could accrete",
+        "Differences in proportions of rock, metal, ice and gas.",
         "Distance from the Sun alone, with nearby planets always being denser with no other physical factor involved",
         "Total accreted mass, with the most massive bodies necessarily always being the least dense by known physical law",
         "The initial rotation speed of the protoplanetary disk, which is thought to have sorted materials by increasing density toward the center"
@@ -1326,7 +1326,7 @@ QDB_EN[19] = {
       "q": "Ganymede's magnetosphere is unique among moons because:",
       "opts": [
         "Its icy surface reflects and amplifies Jupiter's surrounding magnetic field without producing a field of its own",
-        "Its partially liquid metallic core generates its own magnetic field, detected by the Galileo probe, which JUICE will study upon arrival",
+        "It has an internally generated magnetic field.",
         "Its tenuous oxygen atmosphere ionizes solar particles, creating a purely induced magnetosphere",
         "Its synchronous rotation with Jupiter generates a transient dynamo effect, active only during eclipses"
       ],
@@ -1418,7 +1418,7 @@ QDB_EN[19] = {
         "Methane would be chemically unstable and decompose within hours under Martian UV radiation, making any detection impossible",
         "Detecting methane alone, without any isotopic or geological follow-up analysis, would constitute direct, indisputable proof of current microbial life",
         "No seasonal variability in methane has ever been measured, either by orbital instruments (TGO) or ground stations (Curiosity)",
-        "The possible sources (volcanism, serpentinization, methanogens) and sinks (UV oxidation) do not match the observed variability, and the measurements are not all reproducible"
+        "Measurements and proposed sources and sinks remain inconsistent."
       ],
       "c": 3,
       "e": "Webster et al. (2018) reported 0.7 ppb of CH₄ with seasonal variation — Korablev et al. (2019) detected nothing with TGO/ACS. The debate remains open."
@@ -1703,7 +1703,7 @@ QDB_EN[19] = {
       "opts": [
         "The accumulation of lacustrine sediments deposited by ancient lunar rivers",
         "The direct condensation of metallic vapor from the molten lunar core",
-        "The outpouring of basaltic lavas that filled large impact basins, about 3 to 3.5 billion years ago",
+        "Basaltic lava filling pre-existing basins.",
         "Wind erosion that carved out vast circular depressions in the crust"
       ],
       "c": 2,
@@ -1726,7 +1726,7 @@ QDB_EN[19] = {
       "q": "Lunar regolith, studied via the Apollo samples, forms mainly through:",
       "opts": [
         "Chemical weathering by a carbon dioxide-rich atmosphere",
-        "The continuous bombardment by micrometeorites, which fragments and stirs the surface rock over time",
+        "Repeated impact fragmentation and mixing.",
         "The action of underground rivers that slowly erode the lunar crust",
         "The direct crystallization of volcanic gases escaping from the lunar mantle"
       ],
@@ -1811,7 +1811,7 @@ QDB_EN[19] = {
       "opts": [
         "It has a dense atmosphere, measured directly by Dawn's instruments",
         "It is composed entirely of pure water ice, like a giant comet",
-        "It is a differentiated body, with a core, mantle, and basaltic crust, despite its small size",
+        "It is differentiated and has a basaltic crust.",
         "It orbits outside the plane of the ecliptic, unlike other asteroids"
       ],
       "c": 2,

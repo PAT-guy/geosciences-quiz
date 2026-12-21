@@ -161,7 +161,7 @@ QDB[1] = {
       "q": "Le métamorphisme de contact se développe :",
       "opts": [
         "Sur de vastes zones régionales, à haute pression et température",
-        "Au contact d'une intrusion, sur quelques centaines de mètres, à haute T° et basse P°",
+        "Autour d’une intrusion chaude.",
         "Exclusivement dans les zones de subduction, à grande profondeur",
         "Le long des failles transformantes, sans lien avec le magmatisme"
       ],
@@ -196,7 +196,7 @@ QDB[1] = {
       "uid": "fr-01-017",
       "q": "La péridotite est principalement composée de :",
       "opts": [
-        "Olivine (>40%) et pyroxènes (ortho et/ou clino), avec ou sans grenat/spinelle",
+        "Olivine et pyroxènes.",
         "Plagioclase et pyroxène en proportions à peu près égales",
         "Quartz, feldspath et mica en proportions à peu près égales",
         "Amphibole et grenat comme minéraux principaux exclusifs"
@@ -380,7 +380,7 @@ QDB[1] = {
       "opts": [
         "Biotite → Amphibole → Pyroxène → Olivine, en refroidissant",
         "Olivine → Biotite → Amphibole → Pyroxène, ordre inversé",
-        "Olivine → Pyroxène → Amphibole → Biotite, lors du refroidissement d'un basalte",
+        "Olivine, pyroxène, amphibole, biotite.",
         "Pyroxène → Olivine → Amphibole → Biotite, ordre inversé"
       ],
       "c": 2,
@@ -404,7 +404,7 @@ QDB[1] = {
       "opts": [
         "La pression dépasse 1 GPa, sans hausse de température associée",
         "La roche est saturée en eau, indépendamment de la température",
-        "La température dépasse ~30% de la T de fusion, activant le fluage par dislocation",
+        "Le fluage peut accommoder les contraintes.",
         "La vitesse de déformation appliquée est extrêmement élevée"
       ],
       "c": 2,
@@ -414,7 +414,7 @@ QDB[1] = {
       "uid": "fr-01-035",
       "q": "L'anatexie partielle d'une métagraywacke produit préférentiellement :",
       "opts": [
-        "Un magma granitique à deux micas (type S), par fusion de muscovite, quartz et plagioclase",
+        "Un liquide granitique issu de la croûte.",
         "Un magma basaltique produit par décompression mantellique adiabatique",
         "Un magma dacitique produit par fusion partielle des pyroxènes",
         "Un magma rhyolitique, uniquement en contexte de rift continental"
@@ -587,7 +587,7 @@ QDB[1] = {
         "En silice (SiO₂), nettement davantage que les basaltes MORB",
         "En éléments compatibles tels que le nickel, le chrome et le cobalt",
         "En éléments légers tels que le lithium, le béryllium et le bore",
-        "En éléments incompatibles (Nb, Ta, La, Ce), avec un ⁸⁷Sr/⁸⁶Sr variable selon la source"
+        "Éléments incompatibles, selon la source et la fusion."
       ],
       "c": 3,
       "e": "Les OIB (ex. Hawaï, Réunion, Îles Canaries) proviennent d'un manteau profond moins appauvri que la source MORB, d'où leur enrichissement en éléments incompatibles."
@@ -634,7 +634,7 @@ QDB[1] = {
       "opts": [
         "T° > 500°C et P° < 0,3 GPa, conditions de faciès de contact",
         "T° < 400°C et P° > 2 GPa, conditions de faciès éclogitique",
-        "T° > 750°C et P° 0,6–1,5 GPa, sans biotite ni muscovite, avec grenat et pyroxène",
+        "De hautes températures et des assemblages souvent à pyroxènes.",
         "T° > 900°C uniquement, quelle que soit la pression appliquée"
       ],
       "c": 2,
@@ -647,7 +647,7 @@ QDB[1] = {
         "Uniquement par une augmentation de la teneur en silice",
         "Par une diminution du rapport isotopique ⁸⁷Sr/⁸⁶Sr",
         "Par un enrichissement conjoint en nickel et en chrome",
-        "L'augmentation de ⁸⁷Sr/⁸⁶Sr, la baisse d'εNd, et l'anomalie négative Nb-Ta"
+        "Des signatures géochimiques se rapprochant de la croûte assimilée."
       ],
       "c": 3,
       "e": "La contamination crustale (AFC, DePaolo 1981) modifie les isotopes Sr-Nd-Pb et les ratios Nb/La, Th/Nb, Ce/Pb — signature identifiable dans les basaltes intra-continentaux."
@@ -742,7 +742,7 @@ QDB[1] = {
       "uid": "fr-01-062",
       "q": "Le paradoxe des éclogites UHP exhumées est que :",
       "opts": [
-        "Elles remontent depuis > 100 km sans rétrograder totalement, via une exhumation rapide",
+        "Elles conservent des indices de pressions très élevées après remontée.",
         "Elles ne peuvent jamais remonter sans subir une fusion partielle",
         "Leur remontée est due uniquement au phénomène d'isostasie crustale",
         "Elles rétrogradent systématiquement et entièrement en amphibolites"
@@ -853,7 +853,7 @@ QDB[1] = {
       "q": "Le modèle 'crystal mush' (TCMR) montre que :",
       "opts": [
         "Les chambres magmatiques sont toujours entièrement liquides",
-        "La plupart des réservoirs contiennent > 50% de cristaux, avec du liquide épisodique",
+        "Les cristaux forment une charpente contenant du liquide interstitiel.",
         "La viscosité y est toujours extrêmement et uniformément élevée",
         "Les chambres magmatiques sont toujours situées peu profondément"
       ],
@@ -1633,7 +1633,7 @@ QDB_EN[1] = {
       "q": "The MASH model describes:",
       "opts": [
         "The simple formation of early mafic cumulates",
-        "The interaction of basic magma with crust at the base of the crust, generating intermediate magmas",
+        "Melting, assimilation, storage and homogenization near the crustal base.",
         "Differentiation by simple fractional crystallization, without assimilation",
         "Partial melting of subducted oceanic sediments"
       ],
@@ -1949,7 +1949,7 @@ QDB_EN[1] = {
       "uid": "en-01-062",
       "q": "The paradox of exhumed UHP eclogites is that:",
       "opts": [
-        "They rise from depths > 100 km without fully retrograding, via rapid exhumation",
+        "They preserve high-pressure evidence after returning toward the surface.",
         "They can never rise without undergoing partial melting",
         "Their exhumation is due solely to crustal isostasy",
         "They always retrograde fully to amphibolites"
@@ -2057,7 +2057,7 @@ QDB_EN[1] = {
         "Only the apparent size of the quartz crystals observed",
         "Only the emplacement depth of the granitic pluton",
         "Only the total silica (SiO₂) content of the granite",
-        "I-type: igneous source, metaluminous; S-type: sedimentary source, peraluminous"
+        "The inferred igneous or sedimentary source."
       ],
       "c": 3,
       "e": "A-type (anorogenic) and M-type (mantle-derived) granites complete the classification. S-type is characterized by primary muscovite, high δ¹⁸O, and the absence of hornblende."
@@ -2177,7 +2177,7 @@ QDB_EN[1] = {
       "q": "Spinel is a reliable pressure marker in peridotites because:",
       "opts": [
         "It is present uniformly in all mantle rocks",
-        "It is stable at P < 2.5 GPa and is replaced by garnet beyond this threshold",
+        "Its stability depends on pressure, temperature and composition.",
         "Its chemical composition never varies with pressure",
         "It is always denser than the associated garnet"
       ],

@@ -1748,7 +1748,7 @@ QDB_EN[21] = {
       "q": "What has geological mapping of Mars by the Viking, MRO and Curiosity missions shown?",
       "opts": [
         "That Mars has been geologically dead since its formation, with no notable history or surface evolution over time",
-        "That Mars has a complex geological history including volcanism, ancient liquid water, past tectonic activity and layered sedimentary deposits",
+        "Volcanism, sedimentation and ancient aqueous environments.",
         "That the Martian surface is identical in every respect to the Moon's, shaped solely by meteorite impacts",
         "That no sedimentary rock has been identified anywhere on the Martian surface, despite decades of orbital observation"
       ],
@@ -1857,7 +1857,7 @@ QDB_EN[21] = {
         "Continental drift, measured by variation in ocean salinity",
         "Seafloor spreading from mid-ocean ridges",
         "The exact depth of subduction zones around the Pacific",
-        "The existence and quantitative mapping of the global thermohaline 'conveyor belt'"
+        "The structure and transport of global ocean circulation."
       ],
       "c": 3,
       "e": "WOCE (World Ocean Circulation Experiment) systematically maps thermohaline circulation, confirming that deep water/surface exchanges regulate global climate."
@@ -2189,7 +2189,7 @@ QDB_EN[21] = {
         "Geology would progress only cumulatively, through gradual accumulation of facts, with no major conceptual paradigm shift ever occurring — a claim the scientific record does not support",
         "Geologists would always immediately accept the most revolutionary ideas proposed, without resistance or a prolonged period of doubt, which remains debated among specialists in the field",
         "Plate tectonics would have been accepted from the outset by the entire scientific community, without debate or notable institutional resistance, an interpretation now largely outdated",
-        "Plate tectonics is a textbook example of a revolution in Kuhn's sense (1962) — a long regime of normal science (fixism), a crisis of anomalies (seafloor spreading, paleomagnetism), then a rapid paradigm shift"
+        "A shift from one explanatory framework to another."
       ],
       "c": 3,
       "e": "Plate tectonics illustrates the structure of scientific revolutions — fixism was the dominant paradigm, anomalies accumulated (paleomagnetism, fossils, oceanic ages), and the shift was rapid (1963-1970)."
@@ -2321,7 +2321,7 @@ QDB_EN[21] = {
       "uid": "en-21-078",
       "q": "The challenge of representativeness in the history of the geosciences concerns:",
       "opts": [
-        "The historical underrepresentation of women, geologists from the Global South, and Indigenous approaches to the Earth — whose progressive correction enriches the geosciences with perspectives and data long ignored",
+        "Inclusion of historically underrepresented people and perspectives.",
         "Only the question of the diversity of analytical methods used in modern geoscience laboratories worldwide, which most available historical sources contradict",
         "Merely the question of the uneven geographical coverage of world geological maps, with no social dimension attached to this inequality, a claim the history of science does not really confirm",
         "The near-total absence of locally trained geologists in intertropical countries, for lack of appropriate infrastructure, which does not match the generally accepted chronology"

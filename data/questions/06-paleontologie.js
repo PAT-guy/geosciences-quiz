@@ -707,7 +707,7 @@ QDB[6] = {
         "Uniquement les mollusques bivalves, dominants dès le début du Paléozoïque",
         "Les foraminifères géants uniquement, formant l'essentiel de la biomasse",
         "Les échinodermes uniquement, à l'exclusion de tout autre embranchement marin",
-        "Les trilobites, brachiopodes, graptolites et crinoïdes, réduits après l'extinction Permien-Trias"
+        "Trilobites, brachiopodes, graptolites et crinoïdes."
       ],
       "c": 3,
       "e": "La faune de Cambrien (trilobites, brachiopodes) est remplacée par la Grande Faune Paléozoïque (brachiopodes articulés, crinoïdes, bryozoaires) puis par la Faune Moderne (mollusques, crustacés, échinides)."
@@ -1314,7 +1314,7 @@ QDB_EN[6] = {
       "opts": [
         "Gradual, uniform morphological change throughout geological time",
         "Morphological change occurring only during major mass extinctions",
-        "Long periods of morphological stability (stasis) punctuated by rapid episodes of speciation",
+        "Long stasis interrupted by relatively rapid evolutionary change.",
         "Strictly linear evolution, with no divergence or branching whatsoever"
       ],
       "c": 2,
@@ -1722,10 +1722,10 @@ QDB_EN[6] = {
         "Only the overall magmatic age, without resolving either inherited cores or metamorphic overgrowths",
         "Hydrothermal alteration only, via alteration of zircon rims in contact with fluids",
         "The depositional age of the sediment by dating the youngest detrital zircons (Maximum Depositional Age)",
-        "The growth zones within a single crystal, distinguishing inherited cores, magmatic growth, and metamorphism with high precision"
+        "Very small age differences between selected zircon fractions."
       ],
       "c": 3,
-      "e": "CA-ID-TIMS: after chemical abrasion, reveals inherited cores, primary magmatic growth, and metamorphic overgrowths."
+      "e": "CA-ID-TIMS can resolve very small U–Pb age differences among selected zircon grains or fragments. Identifying growth domains also requires prior imaging and suitable sampling; the method does not itself map core-to-rim structure."
     },
     {
       "tid": 6,
@@ -1857,7 +1857,7 @@ QDB_EN[6] = {
         "Bivalve mollusks alone, dominant from the very beginning of the Paleozoic",
         "Giant foraminifera alone, forming the bulk of the biomass",
         "Echinoderms alone, to the exclusion of any other marine phylum",
-        "Trilobites, brachiopods, graptolites, and crinoids, reduced after the Permian-Triassic extinction"
+        "Trilobites, brachiopods, graptolites and crinoids."
       ],
       "c": 3,
       "e": "The Cambrian fauna (trilobites, brachiopods) was replaced by the Great Paleozoic Fauna (articulate brachiopods, crinoids, bryozoans) and then by the Modern Fauna (mollusks, crustaceans, echinoids)."

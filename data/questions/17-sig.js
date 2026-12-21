@@ -89,7 +89,7 @@ QDB[17] = {
       "q": "Le changement de détection (change detection) en SIG compare :",
       "opts": [
         "Des images acquises par deux satellites totalement différents",
-        "Deux images de la même zone à des dates différentes, pour identifier les évolutions du terrain",
+        "Des observations à des dates différentes.",
         "La végétation actuelle avec l'occupation du sol historique cartographiée",
         "Des données raster et vecteur acquises à la même date"
       ],
@@ -574,7 +574,7 @@ QDB[17] = {
       "opts": [
         "La calibration n'affecte que la résolution spatiale du capteur, jamais la radiométrie",
         "Les algorithmes de correction atmosphérique compensent automatiquement toute erreur radiométrique",
-        "Des erreurs radiométriques de quelques pourcents peuvent biaiser les comparaisons multi-temporelles et multi-capteurs",
+        "Elle rend les mesures comparables.",
         "La calibration n'est nécessaire que pour les capteurs thermiques, pas pour l'optique"
       ],
       "c": 2,
@@ -780,7 +780,7 @@ QDB[17] = {
       "opts": [
         "Le SAR remplace totalement l'optique dans toutes les applications de télédétection",
         "La fusion n'est réellement utile que pour cartographier les milieux strictement urbains",
-        "Elle combine l'information structurale du SAR (rugosité, humidité) avec l'information spectrale de l'optique",
+        "Des sensibilités complémentaires aux structures et aux signatures spectrales.",
         "La fusion ne peut jamais être réalisée sans données LiDAR complémentaires disponibles"
       ],
       "c": 2,
@@ -948,7 +948,7 @@ QDB[17] = {
       "uid": "fr-17-079",
       "q": "La théorie du transfert radiatif (RTM) est utilisée en télédétection pour :",
       "opts": [
-        "Modéliser l'interaction rayonnement-atmosphère-surface, pour développer des algorithmes de correction et de retrieval",
+        "Les échanges de rayonnement entre atmosphère et surface.",
         "Calculer avec précision les paramètres orbitaux et la géométrie de visée des satellites",
         "Définir a priori les bandes spectrales optimales à intégrer lors de la conception des capteurs",
         "Géoréférencer les images radar après leur acquisition et leur traitement initial"
@@ -1191,7 +1191,7 @@ QDB_EN[17] = {
       "q": "SWIR (1.5–2.5 µm) is particularly useful in geology for:",
       "opts": [
         "Measuring surface temperature from thermal radiation emitted by the ground",
-        "Discriminating clay, hydrothermal, and carbonate minerals through their characteristic absorption bands",
+        "Recognizing diagnostic mineral absorption bands.",
         "Detecting chlorophyllous vegetation through its strong near-infrared reflectance",
         "Mapping the extent of water bodies through their very low spectral reflectance"
       ],
@@ -1251,7 +1251,7 @@ QDB_EN[17] = {
       "q": "The radiometric resolution of a sensor (8-bit, 12-bit) determines:",
       "opts": [
         "The ground size of the pixels projected by the acquiring sensor",
-        "The number of distinguishable gray levels (256 or 4096) and sensitivity to fine contrasts",
+        "The number of digital signal levels.",
         "The total number of spectral bands recorded by the sensor",
         "The geometric precision of the final image's georeferencing"
       ],
@@ -1402,7 +1402,7 @@ QDB_EN[17] = {
       "opts": [
         "Measure only the ground deformation observed between two successive radar acquisitions",
         "Directly map surface temperature from the raw backscattered radar signal",
-        "Decompose the backscattered signal into scattering mechanisms: double-bounce, volume, and surface scattering",
+        "Scattering processes related to target properties.",
         "Automatically fuse optical and radar images that were acquired separately over time"
       ],
       "c": 2,
@@ -1475,7 +1475,7 @@ QDB_EN[17] = {
       "uid": "en-17-034",
       "q": "Radiative transfer theory (RTM) is used in remote sensing to:",
       "opts": [
-        "Model radiation-atmosphere-surface interaction, for developing correction and retrieval algorithms",
+        "Radiation interactions with atmosphere and surface.",
         "Precisely calculate satellite orbital parameters and viewing geometry",
         "Define the optimal spectral bands to include a priori when designing sensors",
         "Georeference radar images after their acquisition and initial processing"
@@ -1567,7 +1567,7 @@ QDB_EN[17] = {
       "opts": [
         "Only conventional multispectral optical images, with no other data source",
         "Simple univariate statistical models, applied without any machine learning",
-        "Neural networks trained on geophysical, geochemical, and satellite data to predict mineralization",
+        "Models trained to classify terrain and estimate mineral potential.",
         "Only data from geological boreholes drilled directly in the field"
       ],
       "c": 2,
@@ -1738,7 +1738,7 @@ QDB_EN[17] = {
       "q": "In vector GIS, topology describes:",
       "opts": [
         "The pixel size associated with each geometric feature digitized in the GIS software",
-        "The spatial relationships between features, such as adjacency and connectivity, beyond simple coordinates",
+        "Adjacency, connectivity and containment.",
         "The map projection system chosen for displaying the map on screen or in print",
         "The radiometric resolution of the sensors used to originally digitize the features"
       ],
@@ -1825,7 +1825,7 @@ QDB_EN[17] = {
       "opts": [
         "Directly measuring the round-trip travel time of a laser beam reflected off the surface",
         "Combining two radar images acquired on different dates over the same area",
-        "Matching corresponding points between overlapping photographs, to jointly reconstruct the scene and camera positions",
+        "Matching features across overlapping photographs.",
         "Applying a standard atmospheric correction to the optical images before their final assembly"
       ],
       "c": 2,

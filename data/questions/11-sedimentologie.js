@@ -440,7 +440,7 @@ QDB[11] = {
       "uid": "fr-11-037",
       "q": "Un debris flow se différencie d'un courant de turbidité par :",
       "opts": [
-        "Un écoulement cohésif et laminaire, où la matrice soutient les grains par cohésion et flottabilité",
+        "Un mélange où la matrice soutient les éléments.",
         "Une absence totale de sédiment transporté au sein de l'écoulement",
         "Un dépôt limité aux seuls contextes continentaux arides, jamais marins",
         "Une vitesse d'écoulement toujours supérieure à celle d'un courant de turbidité"
@@ -634,7 +634,7 @@ QDB[11] = {
       "uid": "fr-11-053",
       "q": "Un courant de turbidité en régime supercritique (nombre de Froude > 1) tend à produire :",
       "opts": [
-        "Des figures de dépôt à contre-courant (structures chevauchantes, cyclic steps) par ressauts hydrauliques successifs",
+        "Des formes de fond liées aux transitions hydrauliques.",
         "Uniquement des dépôts massifs et homogènes, sans aucune structure sédimentaire interne visible",
         "L'arrêt immédiat et total de l'écoulement turbide dès son initiation dans le chenal",
         "Des rides symétriques de vagues, typiques d'un milieu peu profond agité"
@@ -778,13 +778,13 @@ QDB[11] = {
       "uid": "fr-11-065",
       "q": "Les mass transport complexes (MTC) dans les marges passives représentent :",
       "opts": [
-        "Des dépôts de glissements gravitaires massifs, pouvant atteindre des millions de km³ et menacer les infrastructures",
+        "Des ensembles de dépôts de mouvements gravitaires.",
         "De simples turbidites en eau profonde, sans mécanisme de glissement en masse associé",
         "Des dépôts de tempêtes remaniés en eau peu profonde, proches du littoral et de faible extension",
         "Des évaporites précipitées dans des bassins fermés, sans lien avec un contexte de marge passive"
       ],
       "c": 0,
-      "e": "Les MTC (ex. glissement de Storegga, 3 500 km³) sont des risques majeurs pour les câbles sous-marins et peuvent générer des tsunamis."
+      "e": "Les complexes de transport en masse regroupent des dépôts de glissements, glissements rotationnels et coulées de débris. Leurs volumes varient fortement et leur présence peut menacer des infrastructures."
     }
   ],
   "4": [
@@ -853,7 +853,7 @@ QDB[11] = {
       "q": "L'étude des paléosols (sols fossiles) interstratifiés dans une série sédimentaire continentale permet notamment de :",
       "opts": [
         "Dater directement et précisément l'âge absolu du paléosol par comptage de ses horizons pédologiques",
-        "Reconstituer les conditions paléoclimatiques (précipitations, drainage) et les surfaces d'exposition subaérienne prolongée",
+        "Des conditions de formation des sols et des épisodes d’exposition.",
         "Mesurer directement la salinité de l'eau de mer au moment du dépôt du sédiment sous-jacent",
         "Identifier uniquement la présence d'un environnement marin profond, incompatible avec tout paléosol"
       ],
@@ -1714,7 +1714,7 @@ QDB_EN[11] = {
       "q": "The Dunham classification (1962) for carbonate rocks is based on:",
       "opts": [
         "The quartz, feldspar and lithoclast composition, as for sandstones",
-        "Depositional texture: presence of carbonate mud and grain contact (mudstone to boundstone)",
+        "Depositional fabric and mud versus grain support.",
         "Clay content alone, independent of carbonate grain texture",
         "The color of the rock as observed in the field, at outcrop"
       ],
@@ -1773,7 +1773,7 @@ QDB_EN[11] = {
       "uid": "en-11-057",
       "q": "A debris flow differs from a turbidity current by:",
       "opts": [
-        "A cohesive, laminar flow, in which the matrix supports the grains by cohesion and buoyancy",
+        "A mixture with matrix-supported clasts.",
         "A total absence of sediment transported within the flow",
         "Deposition limited to arid continental settings only, never marine",
         "A flow velocity always greater than that of a turbidity current"
@@ -1809,7 +1809,7 @@ QDB_EN[11] = {
       "uid": "en-11-060",
       "q": "Lacustrine varves, alternating light and dark layers, typically record:",
       "opts": [
-        "Annual seasonal cycles: a coarser light summer layer and a finer, more organic dark winter layer",
+        "Annual deposition where seasonality is established.",
         "Twice-daily tidal cycles, comparable to the flood-ebb alternation rhythm",
         "Repeated meteorite impacts regularly striking the lake floor",
         "A single depositional phase, with no cyclic repetition over time"
@@ -1884,7 +1884,7 @@ QDB_EN[11] = {
       "q": "On a well log, a strong deflection of the Gamma Ray toward low values (\"clean sand\") associated with high resistivity typically indicates:",
       "opts": [
         "A compact, low-porosity shale interval, with no significant reservoir interest",
-        "A clean sandstone interval, potentially porous and saturated with hydrocarbons rather than saline water",
+        "A relatively clean interval that may contain hydrocarbons.",
         "A massive salt interval, completely impermeable and devoid of porosity",
         "A coal-rich interval rich in organic matter, unconventional as a reservoir"
       ],
@@ -1908,7 +1908,7 @@ QDB_EN[11] = {
       "q": "The Dykstra-Parsons coefficient, used in reservoir characterization, quantifies:",
       "opts": [
         "The thermal maturity of the organic matter contained in the associated source rock",
-        "The vertical permeability heterogeneity of a stratified reservoir, via the statistical distribution of k values",
+        "The spread of permeability values.",
         "The average total porosity of the reservoir, without accounting for any spatial variation",
         "The volumetric water/oil ratio in place in the reservoir before any production"
       ],

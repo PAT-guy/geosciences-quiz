@@ -209,7 +209,7 @@ QDB[4] = {
       "q": "L'Hadéen, l'Archéen, le Protérozoïque et le Phanérozoïque sont des :",
       "opts": [
         "Des ères secondaires appartenant uniquement au Phanérozoïque récent",
-        "Éons, les quatre grandes subdivisions du temps géologique couvrant 4,56 Ga d'histoire terrestre",
+        "Éons.",
         "Des périodes stratigraphiques mineures internes au seul Précambrien",
         "Des épisodes climatiques majeurs sans valeur chronostratigraphique formelle"
       ],
@@ -1280,7 +1280,7 @@ QDB_EN[4] = {
         "A younger fault can never cut across rocks older than itself",
         "Faults observed in the field are always strictly vertical, with no dip",
         "Rocks located at depth are systematically the oldest in the sequence",
-        "A geologic body that cuts across another necessarily postdates it, and is therefore younger"
+        "A cross-cutting feature is younger than what it cuts."
       ],
       "c": 3,
       "e": "Any dike, fault, or intrusion that cuts across a layer necessarily postdates that layer."
@@ -2185,7 +2185,7 @@ QDB_EN[4] = {
       "opts": [
         "Measures the sedimentation rate",
         "Calculates ancient bathymetry",
-        "Characterizes the accommodation/sediment-supply balance",
+        "Reflects accommodation relative to sediment supply.",
         "Dates sequences by biozonation"
       ],
       "c": 2,
@@ -2216,10 +2216,10 @@ QDB_EN[4] = {
         "±1 Myr of uniform precision across the entire Phanerozoic, with no variation",
         "±100 kyr of precision, but applicable only to the recent Pleistocene",
         "±500 kyr of precision, limited to Mesozoic sedimentary series",
-        "±20 kyr over the last 65 Myr, by calibrating sedimentary cycles against Laskar's orbital solutions"
+        "Orbital-scale resolution in suitably preserved sequences."
       ],
       "c": 3,
-      "e": "The ATS (Pälike, Hilgen, Laskar) combines cyclostratigraphy and U-Pb radiochronology on tephra to build a floating time scale anchored to radiometric dates."
+      "e": "Precision depends on preservation, completeness, orbital solutions and age-model uncertainty. Astrochronology can resolve orbital-scale variations in suitable records; no uniform ±20 kyr precision is guaranteed over 65 Myr."
     },
     {
       "tid": 4,
