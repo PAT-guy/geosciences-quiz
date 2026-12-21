@@ -26,7 +26,7 @@ QDB[21] = {
     },
     {
       "uid": "fr-21-003",
-      "q": "William Smith (1799) est célèbre pour :",
+      "q": "William Smith (1815) est célèbre pour :",
       "opts": [
         "La découverte de la radioactivité naturelle des roches et son usage pour dater les terrains",
         "La formulation mathématique complète de la tectonique des plaques à partir de données de terrain",
@@ -62,15 +62,15 @@ QDB[21] = {
     },
     {
       "uid": "fr-21-006",
-      "q": "Clair Patterson (1953) a déterminé l'âge de la Terre à :",
+      "q": "Quelle estimation de l’âge de la Terre Patterson publie-t-il en 1956 ?",
       "opts": [
         "100 millions d'années, par la méthode du refroidissement thermique de Lord Kelvin",
         "1,6 Ga, par datation radiométrique des plus vieux granites connus à l'époque",
-        "4,55 ± 0,07 Ga, par datation U-Pb de météorites",
+        "4,55 ± 0,07 Ga, à partir des rapports isotopiques du plomb de météorites",
         "3,9 Ga, à partir de l'âge des premiers échantillons rapportés par les missions lunaires"
       ],
       "c": 2,
-      "e": "Patterson date la météorite Canyon Diablo (méthode Pb-Pb) à 4,55 Ga — valeur encore utilisée aujourd'hui."
+      "e": "Patterson publie en 1956 son estimation fondée sur les isotopes du plomb météoritique, notamment le plomb primordial de Canyon Diablo."
     },
     {
       "uid": "fr-21-007",
@@ -490,11 +490,11 @@ QDB[21] = {
       "opts": [
         "Il utilisait une méthode de datation isotopique encore mal calibrée à l'époque",
         "Il n'avait accès qu'à des roches trop jeunes pour dater correctement la Terre",
-        "Il ignorait la radioactivité, source de chaleur interne qui ralentit le refroidissement",
+        "Son modèle ignorait la convection interne et les sources de chaleur radiogéniques",
         "Son calcul mathématique du refroidissement contenait une erreur d'intégration non détectée"
       ],
       "c": 2,
-      "e": "Kelvin calcule le refroidissement d'une boule solide sans source de chaleur interne. La radioactivité (découverte 1896) prolonge la durée de vie thermique de la Terre au-delà de 4 Ga."
+      "e": "L’estimation reposait sur des hypothèses simplifiées de refroidissement conductif. La radioactivité n’est pas la seule raison de son désaccord avec l’âge réel."
     },
     {
       "uid": "fr-21-042",
@@ -524,25 +524,25 @@ QDB[21] = {
       "uid": "fr-21-044",
       "q": "Quelle méthode Patterson utilise-t-il pour dater la Terre à 4,55 Ga ?",
       "opts": [
-        "Méthode Pb-Pb isochrone sur des météorites (Canyon Diablo, représentant la Terre primitive)",
+        "L’étude des rapports isotopiques du plomb météoritique, avec Canyon Diablo comme référence de plomb primordial",
         "Méthode U-Pb classique appliquée à des zircons extraits de granites terrestres",
         "Méthode K-Ar appliquée à des basaltes prélevés sur le plancher océanique",
         "Méthode Rb-Sr appliquée à des météorites carbonées de type chondrite"
       ],
       "c": 0,
-      "e": "Patterson utilise les météorites chondritiques comme proxy de la composition initiale du Système Solaire — la méthode Pb-Pb isochrone est la plus robuste pour cet âge."
+      "e": "Le plomb de certaines phases de Canyon Diablo, pauvres en uranium, aide à contraindre le plomb initial. Il ne représente pas à lui seul la composition globale de la Terre."
     },
     {
       "uid": "fr-21-045",
       "q": "Comment la tomographie sismique (années 2000) change-t-elle notre vision du manteau ?",
       "opts": [
         "Elle confirme simplement l'existence déjà connue de la discontinuité du Moho",
-        "Elle image la convection mantellique 3D et révèle l'anisotropie du noyau interne",
+        "Elle reconstruit des variations tridimensionnelles de vitesse sismique qui contraignent la dynamique mantellique",
         "Elle permet de dater les ophiolites anciennes par géochronologie U-Pb",
         "Elle cartographie la distribution actuelle des plaques lithosphériques en surface"
       ],
       "c": 1,
-      "e": "La tomographie sismique (variations de vitesse des ondes) révèle des panaches mantelliques, des slabs subduits en profondeur, et la structure 3D interne de la Terre."
+      "e": "La tomographie n’observe pas directement un écoulement convectif. Les interprétations en température et composition dépendent des données, de la résolution et des modèles physiques."
     },
     {
       "uid": "fr-21-046",
@@ -670,11 +670,11 @@ QDB[21] = {
       "opts": [
         "La recherche fondamentale sur la structure profonde de la Terre menée en université, sans lien direct avec des applications industrielles ou pétrolières, en dépit des nombreuses preuves contraires accumulées depuis lors",
         "Les besoins militaires de localisation des positions d'artillerie ennemie par écoute sismique pendant la Première Guerre mondiale en Europe, une lecture aujourd'hui jugée trop simplificatrice par les historiens",
-        "Les besoins de l'industrie pétrolière américaine dans les années 1920–1930 (Karcher, DeGolyer) pour localiser les pièges pétroliers en profondeur — la sismique réflexion est née comme technologie industrielle avant d'être académique",
+        "Les besoins de l’industrie pétrolière ont fortement stimulé son développement au début du XXe siècle",
         "L'exploration minière du fer et du cuivre en Scandinavie, financée par les grandes compagnies sidérurgiques régionales de l'époque industrielle, ce que contredisent la plupart des sources historiques disponibles"
       ],
       "c": 2,
-      "e": "John C. Karcher réalisa le premier profil sismique réflexion en 1921 en Oklahoma — la technologie fut rapidement adoptée par les compagnies pétrolières et a conduit à la découverte de la plupart des grands gisements mondiaux."
+      "e": "La sismique réflexion s’est développée grâce à des recherches scientifiques, techniques et industrielles. Son histoire ne se réduit pas à une naissance exclusivement industrielle."
     },
     {
       "uid": "fr-21-057",
@@ -1188,7 +1188,7 @@ QDB_EN[21] = {
       "lvl": 0,
       "idx": 2,
       "uid": "en-21-003",
-      "q": "William Smith (1799) is famous for:",
+      "q": "William Smith (1815) is famous for:",
       "opts": [
         "The discovery of the natural radioactivity of rocks and its use for dating strata",
         "The complete mathematical formulation of plate tectonics from field data",
@@ -1233,15 +1233,15 @@ QDB_EN[21] = {
       "lvl": 0,
       "idx": 5,
       "uid": "en-21-006",
-      "q": "Clair Patterson (1953) determined the age of the Earth to be:",
+      "q": "What estimate of Earth’s age did Patterson publish in 1956?",
       "opts": [
         "100 million years, using Lord Kelvin's thermal-cooling method",
         "1.6 Ga, by radiometric dating of the oldest granites known at the time",
-        "4.55 ± 0.07 Ga, by U-Pb dating of meteorites",
+        "4.55 ± 0.07 Ga, from lead isotope ratios in meteorites",
         "3.9 Ga, based on the age of the first samples returned by lunar missions"
       ],
       "c": 2,
-      "e": "Patterson dated the Canyon Diablo meteorite (Pb-Pb method) at 4.55 Ga — a value still used today."
+      "e": "Patterson published his estimate in 1956 using meteoritic lead isotopes, including primordial lead from Canyon Diablo."
     },
     {
       "tid": 21,
@@ -1766,11 +1766,11 @@ QDB_EN[21] = {
       "opts": [
         "He used an isotopic dating method that was still poorly calibrated at the time",
         "He only had access to rocks too young to correctly date the Earth",
-        "He was unaware of radioactivity, an internal heat source that slows cooling",
+        "His model omitted internal convection and radiogenic heat sources",
         "His mathematical calculation of cooling contained an undetected integration error"
       ],
       "c": 2,
-      "e": "Kelvin calculates the cooling of a solid sphere with no internal heat source. Radioactivity (discovered 1896) extends the Earth's thermal lifespan well beyond 4 Ga."
+      "e": "The estimate relied on simplified conductive-cooling assumptions. Radioactivity is not the only reason for disagreement with Earth’s actual age."
     },
     {
       "tid": 21,
@@ -1809,13 +1809,13 @@ QDB_EN[21] = {
       "uid": "en-21-044",
       "q": "What method did Patterson use to date the Earth at 4.55 Ga?",
       "opts": [
-        "Pb-Pb isochron method on meteorites (Canyon Diablo, representing the primitive Earth)",
+        "Meteorite lead-isotope analysis, with Canyon Diablo as a primordial-lead reference",
         "Classical U-Pb method applied to zircons extracted from terrestrial granites",
         "K-Ar method applied to basalts sampled from the ocean floor",
         "Rb-Sr method applied to carbonaceous chondrite meteorites"
       ],
       "c": 0,
-      "e": "Patterson uses chondritic meteorites as a proxy for the initial composition of the Solar System — the Pb-Pb isochron method is the most robust for this age."
+      "e": "Lead from low-uranium phases of Canyon Diablo helps constrain initial lead. It does not by itself represent bulk Earth composition."
     },
     {
       "tid": 21,
@@ -1825,12 +1825,12 @@ QDB_EN[21] = {
       "q": "How does seismic tomography (2000s) change our view of the mantle?",
       "opts": [
         "It simply confirms the already known existence of the Moho discontinuity",
-        "It images 3D mantle convection and reveals the anisotropy of the inner core",
+        "It reconstructs three-dimensional seismic-velocity variations that constrain mantle dynamics",
         "It allows dating of ancient ophiolites by U-Pb geochronology",
         "It maps the present-day distribution of lithospheric plates at the surface"
       ],
       "c": 1,
-      "e": "Seismic tomography (seismic wave velocity variations) reveals mantle plumes, deep subducted slabs, and the Earth's 3D internal structure."
+      "e": "Tomography does not directly observe convective flow. Temperature and compositional interpretations depend on data, resolution and physical models."
     },
     {
       "tid": 21,
@@ -1991,11 +1991,11 @@ QDB_EN[21] = {
       "opts": [
         "Fundamental research on the Earth's deep structure conducted at universities, with no direct link to industrial or petroleum applications, despite much contrary evidence accumulated since then",
         "Military needs to locate enemy artillery positions by seismic listening during World War I in Europe, a reading now considered too simplistic by historians",
-        "The needs of the American petroleum industry in the 1920s-1930s (Karcher, DeGolyer) to locate deep oil traps — reflection seismics was born as an industrial technology before becoming academic",
+        "Petroleum-industry needs strongly stimulated its development in the early 20th century",
         "Iron and copper mining exploration in Scandinavia, financed by the major regional steel companies of the industrial era, which most available historical sources contradict"
       ],
       "c": 2,
-      "e": "John C. Karcher performed the first reflection seismic profile in 1921 in Oklahoma — the technology was rapidly adopted by oil companies and led to the discovery of most of the world's major fields."
+      "e": "Reflection seismology developed through scientific, technical and industrial research. Its history cannot be reduced to an exclusively industrial origin."
     },
     {
       "tid": 21,

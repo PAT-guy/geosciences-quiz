@@ -586,13 +586,13 @@ QDB[18] = {
       "uid": "fr-18-049",
       "q": "Les spéléothèmes des grottes de Hulu et Sanbao (Chine), datés par U-Th à haute résolution, sont surtout utilisés pour reconstruire :",
       "opts": [
-        "L'intensité de la mousson est-asiatique au cours des cycles glaciaires récents",
+        "Les variations de la circulation de mousson et du cycle hydrologique régional",
         "La température des eaux profondes du Pacifique équatorial occidental",
         "La concentration en CO₂ de l'atmosphère ancienne piégée dans la calcite",
         "Le niveau marin global reconstruit sur le dernier million d'années"
       ],
       "c": 0,
-      "e": "Le δ¹⁸O de ces spéléothèmes est interprété comme un traceur intégré de l'intensité de la mousson d'été est-asiatique, offrant des enregistrements continentaux très bien datés."
+      "e": "Le δ¹⁸O des spéléothèmes chinois intègre notamment les sources d’humidité, le transport et la pluie en amont. Il ne se réduit pas à une mesure directe de l’intensité locale des précipitations."
     },
     {
       "uid": "fr-18-050",
@@ -1895,13 +1895,13 @@ QDB_EN[18] = {
       "uid": "en-18-067",
       "q": "The speleothems from Hulu and Sanbao caves (China), dated by high-resolution U-Th, are mainly used to reconstruct:",
       "opts": [
-        "The intensity of the East Asian monsoon over recent glacial cycles",
+        "Changes in monsoon circulation and regional hydrological cycling",
         "The temperature of deep waters in the western equatorial Pacific",
         "The CO₂ concentration of the ancient atmosphere trapped in the calcite",
         "Global sea level reconstructed over the last million years"
       ],
       "c": 0,
-      "e": "The δ¹⁸O of these speleothems is interpreted as an integrated tracer of East Asian summer monsoon intensity, providing very well-dated continental records."
+      "e": "Chinese speleothem δ¹⁸O integrates moisture sources, transport and upstream rainout. It is not simply a direct measure of local rainfall intensity."
     },
     {
       "uid": "en-18-068",

@@ -549,12 +549,12 @@ QDB[8] = {
       "q": "Le facteur de qualité Q en sismologie mesure :",
       "opts": [
         "La qualité du signal (rapport S/B) exprimé en décibels (dB) sur les enregistrements sismographiques",
-        "L'atténuation anélastique : Q = π×f×t*/α, grand Q = faible atténuation (roche dure sèche)",
+        "Q = 2π × énergie stockée / énergie dissipée par cycle",
         "La dispersion de phase des ondes de surface (relation de dispersion) dans les structures de Rayleigh",
         "Le coefficient de réflexion du réflecteur sismique principal (couverture/réservoir) normalisé à 1"
       ],
       "c": 1,
-      "e": "Q (quality factor) : Q = 2πE/ΔE par cycle. Q_p roches sèches ≈ 50-200, saturées ≈ 20-50. Contrôle l'atténuation."
+      "e": "Dans l’approximation des faibles pertes, un grand facteur de qualité Q correspond à une faible atténuation."
     },
     {
       "uid": "fr-08-047",
@@ -668,15 +668,15 @@ QDB[8] = {
     },
     {
       "uid": "fr-08-056",
-      "q": "La gravimétrie absolute (Méthode Micro-g FG5) mesure g avec une précision de :",
+      "q": "Quel principe et quel ordre de précision caractérisent un gravimètre absolu de type FG5 ?",
       "opts": [
         "±1 mGal = ±10⁻⁵ m/s² : précision du gravimètre relatif LaCoste-Romberg G en terrain favorable",
-        "±1 µGal = ±10⁻⁸ m/s² : par chute libre d'un coin de coin de rétroréflecteur laser dans le vide",
+        "Une précision de l’ordre du µGal, par interférométrie d’un rétroréflecteur en chute libre",
         "±0,1 mGal = ±10⁻⁶ m/s² : précision du gravimètre cryogénique superconducteur en station",
         "±10 mGal = ±10⁻⁴ m/s² : précision standard des gravimètres satellitaires GRACE/GRACE-FO"
       ],
       "c": 1,
-      "e": "FG5 (Micro-g Solutions) : chute libre 20 cm dans vide, interférométrie laser → g avec σ ≈ 2 µGal. Standard absolu."
+      "e": "1 µGal = 10⁻⁸ m/s². La précision dépend de l’instrument, du protocole et de l’environnement ; ce n’est pas une garantie fixe de ±1 µGal."
     },
     {
       "uid": "fr-08-057",
@@ -721,12 +721,12 @@ QDB[8] = {
       "q": "La relation de dispersion des ondes de Rayleigh en milieu de Voigt (visco-élastique) est modifiée par :",
       "opts": [
         "L'ajout d'un terme de densité ρ² dans l'équation de dispersion, doublant les modes propres possibles",
-        "L'introduction d'une vitesse complexe Vc = Vr + i×Vr/2Q rendant les ondes dispersives en fréquence",
+        "Des modules élastiques complexes dépendant de la fréquence",
         "La suppression des modes supérieurs de Love au profit des modes fondamentaux de Rayleigh",
         "L'inversion de polarité du mode fondamental de Rayleigh pour les fréquences supérieures à 1 Hz"
       ],
       "c": 1,
-      "e": "Visco-élasticité : V*(ω) = Vr[1+i/(2Q)] (approx.). Atténuation α = πf/(V×Q). Rayleigh dispersif en milieu 1D."
+      "e": "Un modèle de Voigt combine des réponses élastique et visqueuse. La dispersion et l’atténuation découlent de sa loi constitutive ; une expression unique de vitesse complexe n’est pas universelle."
     },
     {
       "uid": "fr-08-061",
@@ -778,15 +778,15 @@ QDB[8] = {
     },
     {
       "uid": "fr-08-065",
-      "q": "La tomographie par ondes de corps (PKP, PcP) du noyau interne révèle :",
+      "q": "Que révèlent les ondes sismiques traversant le noyau interne ?",
       "opts": [
         "Un noyau interne totalement liquide similaire au noyau externe, sans onde S transmise",
-        "Une anisotropie cylindrique (axe de symétrie ~parallèle à l'axe de rotation) : Vp plus rapide vers les pôles",
+        "Une anisotropie des vitesses, souvent modélisée avec une direction rapide proche de l’axe de rotation",
         "Une composition homogène en fer ε (HCP) sans variations de vitesse latérales ni gradient vertical",
         "Une couche de transition 'F-layer' entre noyau interne et externe à résistivité nulle et viscosité maximale"
       ],
       "c": 1,
-      "e": "PKP_DF traverse le noyau interne : Vp fast ~N-S, slow ~équatorial. Anisotropie due aux cristaux Fe-ε alignés (Song & Helmberger)."
+      "e": "Les phases traversant le noyau interne, telles PKIKP, le sondent. PcP est réfléchie à la limite noyau–manteau et ne traverse pas le noyau interne. La structure détaillée reste étudiée."
     },
     {
       "uid": "fr-08-066",
@@ -814,15 +814,15 @@ QDB[8] = {
     },
     {
       "uid": "fr-08-068",
-      "q": "La rétrodiffusion de Brillouin dans les fibres optiques (DTS/DAS) est utilisée pour :",
+      "q": "À quoi sert la rétrodiffusion Brillouin dans les mesures distribuées par fibre optique ?",
       "opts": [
         "Mesurer la résistivité électrique de la fibre par le décalage de fréquence de Brillouin Δν_B",
-        "Mesurer la température T (via Δν_B = f(T)) en mode DTS ou la déformation ε (via Δν_B = f(ε)) en mode BOTDR",
+        "Contraindre température et déformation à partir du décalage de fréquence Brillouin, après étalonnage",
         "Transmettre les données sismiques DAS haute fréquence (>1 kHz) sans atténuation sur longue distance",
         "Mesurer le pH du fluide de puits en contact avec la fibre par variation de l'indice de réfraction n"
       ],
       "c": 1,
-      "e": "Brillouin : Δν_B = 2n×Va/λ ≈ 10 GHz. Sensible à T et ε. BOTDR = Brillouin Optical Time Domain Reflectometry. DTS: T précision ±1°C."
+      "e": "Le signal Brillouin dépend de la température et de la déformation. Le DTS Raman et le DAS Rayleigh reposent sur d’autres mécanismes de diffusion."
     },
     {
       "uid": "fr-08-069",
@@ -1528,12 +1528,12 @@ QDB_EN[8] = {
       "q": "The quality factor Q in seismology measures:",
       "opts": [
         "The signal quality (S/N ratio), expressed in decibels (dB) on seismographic recordings",
-        "The anelastic attenuation: Q = π×f×t*/α, with a large Q corresponding to weak attenuation (dry, hard rock)",
+        "Q = 2π × stored energy / energy dissipated per cycle",
         "The phase dispersion of surface waves (dispersion relation) in Rayleigh wave structures",
         "The reflection coefficient of the main seismic reflector (cap rock/reservoir), normalized to 1"
       ],
       "c": 1,
-      "e": "Q (quality factor): Q = 2πE/ΔE per cycle. Q_p for dry rocks ≈ 50-200, for saturated rocks ≈ 20-50. It controls attenuation."
+      "e": "Under the weak-loss approximation, a high quality factor Q corresponds to low attenuation."
     },
     {
       "tid": 8,
@@ -1677,15 +1677,15 @@ QDB_EN[8] = {
       "lvl": 3,
       "idx": 5,
       "uid": "en-08-056",
-      "q": "Absolute gravimetry (the Micro-g FG5 method) measures g with a precision of:",
+      "q": "What principle and approximate precision characterize an FG5-type absolute gravimeter?",
       "opts": [
         "±1 mGal = ±10⁻⁵ m/s²: the precision of a LaCoste-Romberg G relative gravimeter under favorable field conditions",
-        "±1 µGal = ±10⁻⁸ m/s²: obtained by the free fall of a laser retroreflector corner cube in a vacuum",
+        "Precision on the order of µGal, using interferometry of a free-falling retroreflector",
         "±0.1 mGal = ±10⁻⁶ m/s²: the precision of a stationary superconducting cryogenic gravimeter",
         "±10 mGal = ±10⁻⁴ m/s²: the standard precision of the GRACE/GRACE-FO satellite gravimeters"
       ],
       "c": 1,
-      "e": "FG5 (Micro-g Solutions): a 20 cm free fall in a vacuum, using laser interferometry → g measured with σ ≈ 2 µGal. The absolute standard."
+      "e": "1 µGal = 10⁻⁸ m/s². Precision depends on instrument, protocol and environment; it is not a fixed ±1 µGal guarantee."
     },
     {
       "tid": 8,
@@ -1742,12 +1742,12 @@ QDB_EN[8] = {
       "q": "The dispersion relation of Rayleigh waves in a Voigt (viscoelastic) medium is modified by:",
       "opts": [
         "The addition of a density-squared term ρ² in the dispersion equation, doubling the possible eigenmodes",
-        "The introduction of a complex velocity Vc = Vr + i×Vr/2Q, making the waves frequency-dispersive",
+        "Frequency-dependent complex elastic moduli",
         "The suppression of higher Love modes in favor of the fundamental Rayleigh mode",
         "A polarity reversal of the fundamental Rayleigh mode for frequencies above 1 Hz"
       ],
       "c": 1,
-      "e": "Viscoelasticity: V*(ω) = Vr[1+i/(2Q)] (approximation). Attenuation α = πf/(V×Q). Rayleigh waves become dispersive in a 1D medium."
+      "e": "A Voigt model combines elastic and viscous responses. Dispersion and attenuation follow from its constitutive law; a single complex-velocity expression is not universal."
     },
     {
       "tid": 8,
@@ -1814,15 +1814,15 @@ QDB_EN[8] = {
       "lvl": 4,
       "idx": 5,
       "uid": "en-08-065",
-      "q": "Body-wave tomography (PKP, PcP) of the inner core reveals:",
+      "q": "What do seismic waves traversing the inner core reveal?",
       "opts": [
         "An inner core that is entirely liquid, similar to the outer core, transmitting no S-waves",
-        "A cylindrical anisotropy (symmetry axis roughly parallel to the rotation axis): Vp is faster toward the poles",
+        "Velocity anisotropy, often modeled with a fast direction near the rotation axis",
         "A homogeneous ε-iron (HCP) composition, with no lateral velocity variations or vertical gradient",
         "A transitional 'F-layer' between the inner and outer core, with zero resistivity and maximum viscosity"
       ],
       "c": 1,
-      "e": "PKP_DF travels through the inner core: Vp is fast along the N-S direction and slow along the equatorial direction. This anisotropy results from aligned ε-Fe crystals (Song & Helmberger)."
+      "e": "Phases traversing the inner core, such as PKIKP, probe it. PcP reflects at the core–mantle boundary and does not traverse the inner core. Detailed structure remains under study."
     },
     {
       "tid": 8,
@@ -1859,15 +1859,15 @@ QDB_EN[8] = {
       "lvl": 4,
       "idx": 8,
       "uid": "en-08-068",
-      "q": "Brillouin backscattering in optical fibers (DTS/DAS) is used to:",
+      "q": "What is Brillouin backscattering used for in distributed fiber-optic sensing?",
       "opts": [
         "Measure the electrical resistivity of the fiber via the Brillouin frequency shift Δν_B",
-        "Measure the temperature T (via Δν_B = f(T)) in DTS mode, or the strain ε (via Δν_B = f(ε)) in BOTDR mode",
+        "Constrain temperature and strain from calibrated Brillouin frequency shifts",
         "Transmit high-frequency (>1 kHz) DAS seismic data without attenuation over long distances",
         "Measure the pH of the wellbore fluid in contact with the fiber via changes in the refractive index n"
       ],
       "c": 1,
-      "e": "Brillouin: Δν_B = 2n×Va/λ ≈ 10 GHz. Sensitive to both T and ε. BOTDR = Brillouin Optical Time Domain Reflectometry. DTS: T precision ±1°C."
+      "e": "The Brillouin signal depends on both temperature and strain. Raman DTS and Rayleigh DAS use different scattering mechanisms."
     },
     {
       "tid": 8,

@@ -52,13 +52,13 @@ QDB[19] = {
       "uid": "fr-19-005",
       "q": "L'eau sur Mars est aujourd'hui présente sous forme de :",
       "opts": [
-        "Glace dans les calottes polaires, permafrost à haute latitude et probablement des saumures saisonnières (RSL) controversées en surface",
+        "Des écoulements granulaires secs sont une explication importante ; une origine par saumures reste débattue",
         "Un vaste océan liquide permanent recouvrant l'essentiel de l'hémisphère nord de la planète, observé par MRO",
         "Une vapeur d'eau abondante formant des nuages denses et des précipitations régulières en toute saison sur tout le globe",
         "Des rivières actives à débit permanent creusant encore aujourd'hui les vallées visibles à la surface martienne actuelle"
       ],
       "c": 0,
-      "e": "Les observations MRO et InSight montrent de la glace dans les calottes, du permafrost à haute latitude et des RSL (saumures suspectes) controversées."
+      "e": "Les recurring slope lineae ne constituent pas une preuve d’eau liquide actuelle. Des mécanismes secs sont favorisés pour de nombreuses observations."
     },
     {
       "uid": "fr-19-006",
@@ -407,10 +407,10 @@ QDB[19] = {
         "Des fragments de roche arrachés lors d'impacts entre planétésimaux puis ressoudés par la chaleur du choc",
         "Des microfossiles d'organismes unicellulaires primitifs préservés depuis la formation du système solaire",
         "Des cristaux de glace d'eau piégés lors de la condensation à basse température dans les régions externes de la nébuleuse",
-        "Des sphérules silicatées solidifiées rapidement depuis un état liquide ou gazeux dans la nébuleuse solaire primitive (~4,56 Ga)"
+        "Des objets silicatés ayant cristallisé à partir de gouttelettes fondues dans le Système solaire primitif"
       ],
       "c": 3,
-      "e": "Les chondres sont les structures les plus anciennes du système solaire — leur texture préservée indique une solidification rapide dans la nébuleuse solaire primitive."
+      "e": "Les chondres témoignent d’épisodes de fusion puis de refroidissement. Ils ne sont pas simplement des condensats solides formés directement depuis un gaz."
     },
     {
       "uid": "fr-19-035",
@@ -683,12 +683,12 @@ QDB[19] = {
       "q": "La magnétostratigraphie lunaire des échantillons Apollo révèle que :",
       "opts": [
         "La Lune n'a jamais possédé de champ magnétique global, les roches Apollo étant dépourvues d'aimantation rémanente",
-        "La Lune avait un champ magnétique fort (~100 µT) entre 4,2 et 3,5 Ga (probablement dynamo de noyau liquide), puis a perdu ce champ",
+        "Des indices d’un champ magnétique ancien, dont l’intensité et la chronologie restent débattues",
         "Le champ magnétique lunaire actuel a une intensité comparable au champ terrestre, entretenu par une dynamo active",
         "Le champ magnétique lunaire est resté constamment faible tout au long de son histoire, sans période d'intensité notable"
       ],
       "c": 1,
-      "e": "Les paléomagnétismes des basaltes Apollo indiquent un champ paléo-magnétique lunaire fort entre 4,0 et 3,2 Ga — sa source (dynamo noyau, impacts, précession) est encore débattue."
+      "e": "Les interprétations paléomagnétiques lunaires doivent distinguer aimantation primaire, chocs et biais de mesure. Une valeur de 100 µT sur une longue période ne peut pas être présentée comme établie."
     },
     {
       "uid": "fr-19-058",
@@ -853,12 +853,12 @@ QDB[19] = {
       "q": "La dichotomie isotopique entre météorites « non carbonées » (NC) et « carbonées » (CC), mise en évidence notamment par les isotopes du chrome et du titane, est interprétée comme la preuve :",
       "opts": [
         "D'une homogénéité chimique totale de la nébuleuse solaire, aujourd'hui confirmée par toutes les données disponibles",
-        "De l'existence de deux réservoirs distincts dans le disque protoplanétaire, séparés par la formation précoce de Jupiter",
+        "De réservoirs isotopiques distincts dans le disque, dont la séparation pourrait être liée à Jupiter",
         "D'une origine extra-solaire de toutes les météorites carbonées, capturées après la formation du Système Solaire",
         "D'une erreur systématique de mesure affectant uniquement les météorites de type carboné, jamais les non carbonées"
       ],
       "c": 1,
-      "e": "La dichotomie NC/CC suggère que Jupiter, en se formant tôt, a créé une barrière dynamique séparant deux réservoirs de matière dans le disque protoplanétaire, empêchant leur mélange complet pendant plusieurs millions d'années."
+      "e": "La dichotomie NC–CC est observée dans plusieurs systèmes isotopiques. Le rôle d’une barrière associée à Jupiter est une interprétation, non une preuve unique de son calendrier de formation."
     },
     {
       "uid": "fr-19-072",
@@ -937,12 +937,12 @@ QDB[19] = {
       "q": "La formation planétaire dans le cadre du modèle de Nice 2 implique que :",
       "opts": [
         "Les planètes géantes n'ont jamais migré depuis leur position de formation initiale, contrairement au modèle de Nice classique",
-        "Les planètes géantes se sont formées dans un disque compact, puis ont migré (Grand Tack de Jupiter), restructurant la ceinture d'astéroïdes actuelle",
+        "Une configuration initiale compacte des planètes géantes, suivie d’une instabilité et d’une migration orbitale",
         "La Terre elle-même se serait formée bien plus proche du Soleil, à l'intérieur de l'orbite de Vénus, avant de migrer vers sa position actuelle",
         "Jupiter se serait formé directement à l'intérieur de la ceinture d'astéroïdes principale, avant de migrer ensuite vers l'extérieur du Système Solaire"
       ],
       "c": 1,
-      "e": "Le Grand Tack (Walsh et al. 2011) propose une migration de Jupiter jusqu'à ~1,5 UA avant recul vers ~5 UA — expliquant la faible masse de Mars et la composition de la ceinture d'astéroïdes."
+      "e": "Les variantes du modèle de Nice décrivent l’évolution dynamique des planètes géantes. Le Grand Tack est un modèle distinct de migration précoce de Jupiter et Saturne dans le disque gazeux."
     },
     {
       "uid": "fr-19-079",
@@ -1013,10 +1013,10 @@ QDB_EN[19] = {
         "Rock fragments torn loose during collisions between planetesimals and then fused back together by impact heat",
         "Microfossils of primitive unicellular organisms preserved since the formation of the solar system",
         "Water-ice crystals trapped during low-temperature condensation in the outer regions of the nebula",
-        "Silicate spherules that solidified rapidly from a liquid or gaseous state in the primitive solar nebula (~4.56 Ga)"
+        "Silicate objects crystallized from molten droplets in the early Solar System"
       ],
       "c": 3,
-      "e": "Chondrules are the oldest structures in the solar system — their preserved texture indicates rapid solidification in the primitive solar nebula."
+      "e": "Chondrules record melting and cooling episodes. They are not simply solid condensates formed directly from gas."
     },
     {
       "tid": 19,
@@ -1055,13 +1055,13 @@ QDB_EN[19] = {
       "uid": "en-19-006",
       "q": "Water on Mars today is present in the form of:",
       "opts": [
-        "Ice in the polar caps, permafrost at high latitude, and probably controversial seasonal brines (RSL) at the surface",
+        "Dry granular flows are an important explanation; a brine origin remains debated",
         "A vast, permanent liquid ocean covering most of the planet's northern hemisphere, observed by MRO",
         "Abundant water vapor forming dense clouds and regular precipitation in every season across the whole globe",
         "Active rivers with permanent flow still carving the valleys visible on the Martian surface today"
       ],
       "c": 0,
-      "e": "MRO and InSight observations show ice in the polar caps, permafrost at high latitude, and controversial RSL (suspected brines)."
+      "e": "Recurring slope lineae are not proof of present-day liquid water. Dry mechanisms are favored for many observations."
     },
     {
       "tid": 19,
@@ -1266,12 +1266,12 @@ QDB_EN[19] = {
       "q": "Lunar magnetostratigraphy from Apollo samples reveals that:",
       "opts": [
         "The Moon never had a global magnetic field, as Apollo rocks show no remanent magnetization",
-        "The Moon had a strong magnetic field (~100 µT) between 4.2 and 3.5 Ga (probably a liquid-core dynamo), then lost it",
+        "Evidence of an ancient magnetic field whose strength and chronology remain debated",
         "The current lunar magnetic field has an intensity comparable to Earth's, sustained by an active dynamo",
         "The lunar magnetic field remained consistently weak throughout its history, with no period of notable intensity"
       ],
       "c": 1,
-      "e": "Paleomagnetism of Apollo basalts indicates a strong lunar paleo-magnetic field between 4.0 and 3.2 Ga — its source (core dynamo, impacts, precession) is still debated."
+      "e": "Lunar paleomagnetic interpretations must distinguish primary magnetization, impacts and measurement biases. A 100 µT field over a long interval cannot be presented as settled."
     },
     {
       "tid": 19,
@@ -1446,12 +1446,12 @@ QDB_EN[19] = {
       "q": "Planetary formation under the Nice 2 model implies that:",
       "opts": [
         "The giant planets never migrated from their initial formation position, unlike the classical Nice model",
-        "The giant planets formed in a compact disk, then migrated (Jupiter's Grand Tack), restructuring today's asteroid belt",
+        "An initially compact configuration of giant planets, followed by instability and orbital migration",
         "Earth itself would have formed much closer to the Sun, inside Venus's orbit, before migrating to its current position",
         "Jupiter would have formed directly inside the main asteroid belt, before later migrating outward through the Solar System"
       ],
       "c": 1,
-      "e": "The Grand Tack (Walsh et al. 2011) proposes that Jupiter migrated inward to ~1.5 AU before retreating to ~5 AU — explaining Mars's low mass and the composition of the asteroid belt."
+      "e": "Variants of the Nice model describe the dynamical evolution of giant planets. The Grand Tack is a distinct model of early Jupiter–Saturn migration in the gaseous disk."
     },
     {
       "tid": 19,
@@ -2030,12 +2030,12 @@ QDB_EN[19] = {
       "q": "The isotopic dichotomy between \"non-carbonaceous\" (NC) and \"carbonaceous\" (CC) meteorites, highlighted notably by chromium and titanium isotopes, is interpreted as evidence:",
       "opts": [
         "Of total chemical homogeneity of the solar nebula, now confirmed by all available data",
-        "Of the existence of two distinct reservoirs in the protoplanetary disk, separated by the early formation of Jupiter",
+        "Of distinct isotopic reservoirs in the disk, whose separation may be linked to Jupiter",
         "Of an extra-solar origin for all carbonaceous meteorites, captured after the Solar System formed",
         "Of a systematic measurement error affecting only carbonaceous meteorites, never non-carbonaceous ones"
       ],
       "c": 1,
-      "e": "The NC/CC dichotomy suggests that Jupiter, by forming early, created a dynamical barrier separating two reservoirs of material in the protoplanetary disk, preventing their complete mixing for several million years."
+      "e": "The NC–CC dichotomy is observed in several isotope systems. A Jupiter-related barrier is an interpretation, not a unique proof of its formation timing."
     },
     {
       "uid": "en-19-079",

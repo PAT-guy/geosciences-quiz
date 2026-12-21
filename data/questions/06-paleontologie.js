@@ -79,10 +79,10 @@ QDB[6] = {
         "La calcite biogénique précipite préférentiellement depuis la colonne d'eau sursaturée",
         "La profondeur limite de vie des radiolaires à squelette siliceux, contrainte par la pression",
         "La profondeur à laquelle la silice biogène (SiO₂ amorphe) précipite depuis la colonne d'eau",
-        "La dissolution de la calcite dépasse son apport sédimentaire, empêchant toute préservation carbonatée"
+        "La dissolution de la calcite compense ou dépasse son apport sédimentaire à long terme"
       ],
       "c": 3,
-      "e": "Au-dessous de la CCD, il n'y a pas de préservation des coquilles calcaires. CCD (3000-5000 m) : en dessous → sédiments dépourvus de carbonate (argiles rouges, radiolarites)."
+      "e": "La CCD décrit un bilan d’accumulation de calcite et varie dans l’espace et le temps. Elle n’interdit pas toute préservation de tout carbonate dans toutes les circonstances."
     },
     {
       "uid": "fr-06-008",
@@ -101,12 +101,12 @@ QDB[6] = {
       "q": "Le δ¹³C des coquilles fossiles indique :",
       "opts": [
         "L'âge absolu du sédiment, déterminé par datation radiométrique indépendante",
-        "Le paléoenvironnement (productivité, oxygénation) et potentiellement la paléotempérature",
+        "Des variations du cycle du carbone, modulées par les effets biologiques et diagénétiques",
         "La dureté de l'eau au moment de la précipitation de la coquille carbonatée",
         "La profondeur uniquement de dépôt, sans information sur la chimie de l'eau"
       ],
       "c": 1,
-      "e": "δ¹³C des coquilles : reflète la composition du carbone dissous, l'oxygénation et la productivité du milieu. Une valeur négative traduit des eaux anoxiques riches en carbone organique dégradé."
+      "e": "Le δ¹³C des coquilles n’est pas un thermomètre direct universel. Son interprétation exige de tenir compte du milieu, de l’organisme et de la conservation."
     },
     {
       "uid": "fr-06-010",
@@ -170,15 +170,15 @@ QDB[6] = {
     },
     {
       "uid": "fr-06-015",
-      "q": "Le mode de fossilisation par minéralisation remplace :",
+      "q": "Que désigne la perminéralisation lors de la fossilisation ?",
       "opts": [
-        "Les tissus organiques par des minéraux (silice, calcite, pyrite) qui remplissent pores et cellules",
+        "Le remplissage des pores et cavités par des minéraux",
         "Uniquement les parties dures squelettiques, jamais les tissus mous environnants",
         "La matière organique uniquement par du carbone graphitique résiduel compacté",
         "Les coquilles calcaires uniquement par un remplacement progressif par de l'argile"
       ],
       "c": 0,
-      "e": "La perminéralisation (silicification, pyritisation, calcitisation) peut préserver des détails cellulaires microscopiques — ex. forêts silicifiées du Trias (Arizona), ammonites pyritisées du Jurassique."
+      "e": "La perminéralisation remplit les espaces poreux. Le remplacement minéral substitue un minéral au matériau initial : ce sont des processus distincts."
     },
     {
       "uid": "fr-06-016",
@@ -218,7 +218,7 @@ QDB[6] = {
     },
     {
       "uid": "fr-06-019",
-      "q": "Un fossile d'état (Lagerstätten) se caractérise par :",
+      "q": "Qu’est-ce qu’un Konservat-Lagerstätte ?",
       "opts": [
         "Une forte densité de fossiles accumulés, mais sans préservation exceptionnelle des tissus mous",
         "Une conservation exceptionnelle de tissus mous et d'organismes entiers (Burgess Shale, Solnhofen)",
@@ -249,10 +249,10 @@ QDB[6] = {
         "Un milieu fortement oxygéné favorisant la calcification et la sclérotisation des parties molles",
         "Une météorisation rapide à l'air libre favorisant la pyritisation instantanée des tissus mous",
         "Un milieu acide (pH < 5) dissolvant les parties dures et précipitant les parties molles en silice",
-        "Un milieu anoxique et un enfouissement rapide sans bioturbation ni charognards : conservation exceptionnelle"
+        "Un enfouissement rapide et des conditions limitant la dégradation et le remaniement"
       ],
       "c": 3,
-      "e": "Burgess Shale : enfouissement rapide dans des boues anoxiques dépourvues de charognards → minéralisation précoce des parties molles."
+      "e": "La conservation exceptionnelle résulte d’une combinaison de conditions sédimentaires et géochimiques. Une anoxie permanente et une absence absolue de charognards ne sont pas nécessaires pour tous les dépôts."
     },
     {
       "uid": "fr-06-022",
@@ -344,11 +344,11 @@ QDB[6] = {
       "opts": [
         "Mesurer directement la profondeur d'eau au moment du dépôt sédimentaire",
         "Identifier uniquement la position taxonomique de l'organisme producteur",
-        "Reconstituer la paléotempérature et les échanges biologiques du calcium",
+        "Étudier les fractionnements biologiques et minéraux ainsi que le cycle du calcium",
         "Mesurer la salinité de l'eau de mer au moment de la calcification"
       ],
       "c": 2,
-      "e": "δ⁴⁴Ca : fractionnement lors de la précipitation biologique (CaCO₃) sensible à la T° et au pH. Potentiel paléothermomètre complémentaire."
+      "e": "Le δ⁴⁴Ca dépend notamment de la minéralogie et des processus biologiques. Une interprétation thermométrique requiert une calibration spécifique et ne peut pas être généralisée."
     },
     {
       "uid": "fr-06-030",
@@ -366,13 +366,13 @@ QDB[6] = {
       "uid": "fr-06-031",
       "q": "Le concept d'espèce en paléontologie pose un problème spécifique car :",
       "opts": [
-        "On ne peut observer que la morphologie des parties dures préservées, sans accès à la génétique",
+        "La plupart des fossiles anciens ne conservent qu’une partie des caractères, avec rarement des données génétiques",
         "Les fossiles permettent d'appliquer directement le concept biologique d'espèce",
         "La morphologie seule est toujours suffisante pour définir précisément une espèce",
         "Le registre fossile est toujours suffisamment complet pour trancher la question"
       ],
       "c": 0,
-      "e": "L'espèce morphologique (morphospecies) est la seule option en paléontologie — elle peut regrouper plusieurs espèces biologiques (cryptic species) ou subdiviser une seule (variation intraspécifique)."
+      "e": "L’identification repose souvent sur la morphologie préservée. Des tissus mous ou de l’ADN peuvent exceptionnellement être conservés, surtout pour des restes récents ; l’interfécondité n’est généralement pas testable."
     },
     {
       "uid": "fr-06-032",
@@ -599,10 +599,10 @@ QDB[6] = {
         "Uniquement l'âge magmatique global, sans résoudre ni les héritages ni les surcroissances métamorphiques",
         "L'altération hydrothermale uniquement, via les altérations des bordures de zircons en contact avec des fluides",
         "L'âge de dépôt du sédiment par datation des zircons détritiques les plus jeunes (Maximum Depositional Age)",
-        "Les zones de croissance d'un même cristal, en distinguant héritages, magmatisme et métamorphisme avec grande précision"
+        "Des âges U–Pb très précis sur des grains ou fragments de zircon sélectionnés"
       ],
       "c": 3,
-      "e": "CA-ID-TIMS : après abrasion chimique, révèle noyaux hérités, croissance magmatique primaire et surcroissances métamorphiques."
+      "e": "CA-ID-TIMS est une analyse destructive. L’attribution à des domaines de croissance repose sur la sélection et la caractérisation préalable des grains ou fragments, pas sur une imagerie isotopique directe."
     },
     {
       "uid": "fr-06-051",
@@ -658,11 +658,11 @@ QDB[6] = {
       "opts": [
         "L'origine précise et unique des grandes extinctions de masse du Phanérozoïque",
         "La direction générale, progressive ou non, que suivrait l'évolution biologique",
-        "La vitesse de l'évolution : changements lents et continus, ou stase ponctuée de sauts rapides",
+        "La répartition temporelle du changement évolutif entre stases et épisodes relativement rapides",
         "La taille minimale des populations nécessaires à toute évolution significative"
       ],
       "c": 2,
-      "e": "L'équilibre ponctué (punctuated equilibria) s'appuie sur le registre fossile — la rareté des formes intermédiaires suggère des transitions rapides invisibles dans les archives géologiques."
+      "e": "L’équilibre ponctué décrit des stases prolongées et des changements géologiquement rapides, souvent associés à la spéciation ; il ne postule pas des sauts instantanés."
     },
     {
       "uid": "fr-06-056",
@@ -791,12 +791,12 @@ QDB[6] = {
       "q": "La conservation lagerstätten exceptionnelle du Burgess Shale (Cambrien moyen, ~508 Ma) est due à :",
       "opts": [
         "Un milieu hypersalin évaporitique inhibant toute activité bactérienne de décomposition",
-        "Un enfouissement rapide en milieu anoxique sous une falaise carbonatée, préservant les tissus mous",
+        "Un enfouissement rapide et des conditions favorisant la conservation des tissus mous",
         "La calcification rapide des tissus mous par précipitation directe de carbonate de calcium",
         "Un environnement glaciaire permanent inhibant totalement la décomposition organique"
       ],
       "c": 1,
-      "e": "Le Burgess Shale (Walcott 1909, Conway Morris, Briggs) a révélé que la faune cambrienne était aussi diverse que les récifs actuels — il a transformé notre vision de l'explosion du Cambrien."
+      "e": "Les mécanismes précis impliquent notamment le dépôt, la chimie des eaux interstitielles et la limitation de la dégradation. Un milieu uniformément anoxique ne suffit pas à résumer le processus."
     },
     {
       "uid": "fr-06-067",
@@ -874,15 +874,15 @@ QDB[6] = {
     },
     {
       "uid": "fr-06-073",
-      "q": "Les excursions négatives de δ¹³C dans les carbonates marins (black shales) indiquent :",
+      "q": "Que peut traduire une excursion négative de δ¹³C dans les carbonates marins ?",
       "opts": [
         "Un appauvrissement en ¹²C biogène par diminution de la productivité primaire dans les océans",
         "Un refroidissement climatique augmentant la solubilité du CO₂ et le δ¹³C des carbonates",
-        "Un enrichissement en ¹²C par anoxie et enfouissement de carbone organique ou dégazage de méthane",
+        "Un apport de carbone enrichi en ¹²C au réservoir marin, sous réserve des effets diagénétiques",
         "Une acidification océanique par CO₂ volcanique dissolvant les carbonates légers en ¹²C"
       ],
       "c": 2,
-      "e": "δ¹³C négatif : apport de ¹²C léger (MO organique, méthane clathrates) ou OAE (matière org. enfouie redistribuée)."
+      "e": "Une excursion négative peut refléter un apport de carbone léger ou une modification du cycle du carbone. L’enfouissement accru de carbone organique favorise au contraire une excursion positive. Une altération diagénétique doit aussi être envisagée."
     },
     {
       "uid": "fr-06-074",
@@ -1073,10 +1073,10 @@ QDB_EN[6] = {
         "Biogenic calcite preferentially precipitates from the supersaturated water column",
         "The lower depth limit of siliceous-skeleton radiolarians, constrained by pressure",
         "The depth at which biogenic silica (amorphous SiO₂) precipitates from the water column",
-        "The dissolution of calcite exceeds its sedimentary supply, preventing any carbonate preservation"
+        "Long-term calcite dissolution balances or exceeds its sedimentary supply"
       ],
       "c": 3,
-      "e": "Below the CCD, calcareous shells are not preserved. CCD (3000-5000 m): below it, sediments are carbonate-free (red clays, radiolarites)."
+      "e": "CCD describes a calcite accumulation balance and varies in space and time. It does not rule out preservation of every carbonate under every circumstance."
     },
     {
       "tid": 6,
@@ -1101,12 +1101,12 @@ QDB_EN[6] = {
       "q": "The δ¹³C of fossil shells indicates:",
       "opts": [
         "The absolute age of the sediment, determined by independent radiometric dating",
-        "The paleoenvironment (productivity, oxygenation) and potentially the paleotemperature",
+        "Variations in carbon cycling, modified by biological and diagenetic effects",
         "The water hardness at the time the carbonate shell precipitated",
         "Only the depositional water depth, with no information on water chemistry"
       ],
       "c": 1,
-      "e": "δ¹³C of shells: reflects the composition of dissolved carbon, oxygenation, and productivity of the environment. A negative value indicates anoxic waters rich in degraded organic carbon."
+      "e": "Shell δ¹³C is not a universal direct thermometer. Interpretation requires environmental, biological and preservation context."
     },
     {
       "tid": 6,
@@ -1188,15 +1188,15 @@ QDB_EN[6] = {
       "lvl": 0,
       "idx": 14,
       "uid": "en-06-015",
-      "q": "The fossilization mode by permineralization replaces:",
+      "q": "What does permineralization mean in fossilization?",
       "opts": [
-        "Organic tissues with minerals (silica, calcite, pyrite) that fill pores and cells",
+        "Filling pores and cavities with minerals",
         "Only the hard skeletal parts, never the surrounding soft tissues",
         "Organic matter only, with compacted residual graphitic carbon",
         "Calcareous shells only, through progressive replacement by clay"
       ],
       "c": 0,
-      "e": "Permineralization (silicification, pyritization, calcitization) can preserve microscopic cellular detail — e.g., silicified Triassic forests (Arizona), pyritized Jurassic ammonites."
+      "e": "Permineralization fills pore spaces. Mineral replacement substitutes a mineral for the original material: these are distinct processes."
     },
     {
       "tid": 6,
@@ -1285,10 +1285,10 @@ QDB_EN[6] = {
         "A strongly oxygenated environment favoring calcification and sclerotization of soft parts",
         "Rapid weathering in the open air favoring instantaneous pyritization of soft tissues",
         "An acidic environment (pH < 5) dissolving hard parts and precipitating soft parts as silica",
-        "An anoxic environment and rapid burial without bioturbation or scavengers: exceptional preservation"
+        "Rapid burial and conditions limiting decay and reworking"
       ],
       "c": 3,
-      "e": "Burgess Shale: rapid burial in anoxic muds devoid of scavengers → early mineralization of soft parts."
+      "e": "Exceptional preservation reflects combined sedimentary and geochemical conditions. Permanent anoxia and absolute scavenger absence are not required for every deposit."
     },
     {
       "tid": 6,
@@ -1404,11 +1404,11 @@ QDB_EN[6] = {
       "opts": [
         "Directly measure the water depth at the time of sediment deposition",
         "Identify only the taxonomic position of the producing organism",
-        "Reconstruct paleotemperature and the biological cycling of calcium",
+        "Study biological and mineral fractionation and calcium cycling",
         "Measure seawater salinity at the time of calcification"
       ],
       "c": 2,
-      "e": "δ⁴⁴Ca: fractionation during biological precipitation (CaCO₃), sensitive to temperature and pH. A potential complementary paleothermometer."
+      "e": "δ⁴⁴Ca depends notably on mineralogy and biological processes. Thermometry requires specific calibration and cannot be generalized."
     },
     {
       "tid": 6,
@@ -1432,13 +1432,13 @@ QDB_EN[6] = {
       "uid": "en-06-031",
       "q": "The species concept in paleontology poses a specific problem because:",
       "opts": [
-        "Only the morphology of preserved hard parts can be observed, with no access to genetics",
+        "Most ancient fossils retain only some characters, rarely with genetic data",
         "Fossils allow the biological species concept to be applied directly",
         "Morphology alone is always sufficient to precisely define a species",
         "The fossil record is always complete enough to settle the question"
       ],
       "c": 0,
-      "e": "The morphospecies is the only option in paleontology — it may lump several biological species (cryptic species) together or split a single one (intraspecific variation)."
+      "e": "Identification often relies on preserved morphology. Soft tissue or DNA can exceptionally survive, especially in recent remains; interbreeding generally cannot be tested."
     },
     {
       "tid": 6,
@@ -1796,11 +1796,11 @@ QDB_EN[6] = {
       "opts": [
         "The precise, singular origin of the great mass extinctions of the Phanerozoic",
         "The general direction, progressive or not, that biological evolution would follow",
-        "The tempo of evolution: slow, continuous change, or stasis punctuated by rapid jumps",
+        "The timing of evolutionary change between stasis and relatively rapid episodes",
         "The minimum population size required for any significant evolution"
       ],
       "c": 2,
-      "e": "Punctuated equilibria draws on the fossil record — the rarity of intermediate forms suggests rapid transitions that are invisible in the geological archive."
+      "e": "Punctuated equilibrium describes prolonged stasis and geologically rapid change, often associated with speciation; it does not require instantaneous jumps."
     },
     {
       "tid": 6,
@@ -1962,12 +1962,12 @@ QDB_EN[6] = {
       "q": "The exceptional Lagerstätte preservation of the Burgess Shale (Middle Cambrian, ~508 Ma) is due to:",
       "opts": [
         "A hypersaline evaporitic environment inhibiting all bacterial decay activity",
-        "Rapid burial in an anoxic environment beneath a carbonate cliff, preserving soft tissues",
+        "Rapid burial and conditions favoring soft-tissue preservation",
         "The rapid calcification of soft tissues by direct precipitation of calcium carbonate",
         "A permanent glacial environment entirely inhibiting organic decay"
       ],
       "c": 1,
-      "e": "The Burgess Shale (Walcott 1909; Conway Morris; Briggs) revealed that the Cambrian fauna was as diverse as modern reefs — it transformed our view of the Cambrian explosion."
+      "e": "Detailed mechanisms notably involve deposition, pore-water chemistry and limited decay. Uniformly anoxic conditions alone do not summarize the process."
     },
     {
       "tid": 6,
@@ -2066,15 +2066,15 @@ QDB_EN[6] = {
       "lvl": 4,
       "idx": 2,
       "uid": "en-06-073",
-      "q": "Negative δ¹³C excursions in marine carbonates (black shales) indicate:",
+      "q": "What can a negative δ¹³C excursion in marine carbonates reflect?",
       "opts": [
         "A depletion in biogenic ¹²C from a decrease in ocean primary productivity",
         "Climatic cooling increasing CO₂ solubility and the δ¹³C of carbonates",
-        "An enrichment in ¹²C from anoxia and organic carbon burial or methane release",
+        "An input of ¹²C-enriched carbon to the marine reservoir, subject to diagenetic effects",
         "Ocean acidification from volcanic CO₂ dissolving ¹²C-light carbonates"
       ],
       "c": 2,
-      "e": "Negative δ¹³C: input of light ¹²C (organic matter, methane clathrates) or an OAE (redistribution of buried organic matter)."
+      "e": "A negative excursion can reflect light-carbon input or a change in carbon cycling. Increased organic-carbon burial instead favors a positive excursion. Diagenetic alteration must also be considered."
     },
     {
       "tid": 6,

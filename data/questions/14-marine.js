@@ -404,13 +404,13 @@ QDB[14] = {
       "uid": "fr-14-034",
       "q": "La diagenèse précoce des sédiments marins correspond :",
       "opts": [
-        "Les transformations physico-chimiques du sédiment après son dépôt, avant tout métamorphisme",
+        "Les transformations dans les sédiments superficiels et lors des premiers stades d’enfouissement",
         "À la fusion partielle du sédiment sous l'effet du gradient géothermique profond",
         "Au transport initial des particules par les courants, avant leur dépôt final",
         "À la formation du sédiment directement par précipitation chimique en pleine eau"
       ],
       "c": 0,
-      "e": "La diagenèse précoce regroupe les processus de compaction, dissolution et cimentation qui transforment le sédiment meuble en roche, dès les premiers mètres sous l'interface eau-sédiment."
+      "e": "La diagenèse précoce est une partie de la diagenèse, et non l’ensemble des transformations entre dépôt et métamorphisme."
     },
     {
       "uid": "fr-14-035",
@@ -561,12 +561,12 @@ QDB[14] = {
       "q": "La biosphère profonde dans les sédiments et roches du fond océanique représente :",
       "opts": [
         "< 0,01% de la biomasse, un rôle jugé négligeable dans les cycles biogéochimiques",
-        "~10–15% de la biomasse totale de la Terre malgré des métabolismes extrêmement lents (temps de génération > 1000 ans)",
+        "Un réservoir microbien important dont la biomasse et les activités restent difficiles à estimer",
         "La majorité de la biomasse marine, dépassant largement celle du phytoplancton",
         "Une biomasse négligeable sans impact mesurable sur les cycles du carbone ou de l'azote sédimentaires"
       ],
       "c": 1,
-      "e": "La biosphère sub-littorale profonde (archées et bactéries) métabolise à des rythmes géologiques — elle influence le cycle du carbone, de l'azote et du soufre dans les sédiments."
+      "e": "La biomasse dépend du domaine considéré et des méthodes d’extrapolation. Un pourcentage unique de la biomasse terrestre et un temps de génération universel seraient trompeurs."
     }
   ],
   "3": [
@@ -1476,12 +1476,12 @@ QDB_EN[14] = {
       "q": "The deep biosphere in seafloor sediments and rocks represents:",
       "opts": [
         "<0.01% of biomass, a role considered negligible in biogeochemical cycles",
-        "~10–15% of Earth's total biomass despite extremely slow metabolisms (generation times >1,000 years)",
+        "An important microbial reservoir whose biomass and activity remain difficult to estimate",
         "The majority of marine biomass, far exceeding that of phytoplankton",
         "A negligible biomass with no measurable impact on sedimentary carbon or nitrogen cycles"
       ],
       "c": 1,
-      "e": "The deep subsurface biosphere (archaea and bacteria) metabolizes on geological timescales — it influences the carbon, nitrogen, and sulfur cycles in sediments."
+      "e": "Biomass depends on the domain considered and extrapolation methods. A single percentage of Earth’s biomass and a universal generation time would be misleading."
     },
     {
       "tid": 14,
@@ -1749,13 +1749,13 @@ QDB_EN[14] = {
       "uid": "en-14-055",
       "q": "Early diagenesis of marine sediments corresponds to:",
       "opts": [
-        "The physicochemical transformations of the sediment after its deposition, prior to any metamorphism",
+        "Transformations in surficial sediment and during the earliest stages of burial",
         "The partial melting of the sediment under the effect of the deep geothermal gradient",
         "The initial transport of particles by currents, before their final deposition",
         "The formation of the sediment directly by chemical precipitation in open water"
       ],
       "c": 0,
-      "e": "Early diagenesis encompasses the processes of compaction, dissolution, and cementation that transform loose sediment into rock, starting within the first few meters below the water-sediment interface."
+      "e": "Early diagenesis is a subset of diagenesis, not all transformations between deposition and metamorphism."
     },
     {
       "uid": "en-14-056",

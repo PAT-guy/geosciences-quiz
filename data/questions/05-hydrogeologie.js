@@ -146,15 +146,15 @@ QDB[5] = {
     },
     {
       "uid": "fr-05-013",
-      "q": "La porosité efficace (ou drainable) d'un aquifère est :",
+      "q": "Que représente la porosité drainable d’un aquifère ?",
       "opts": [
-        "La fraction de pores interconnectés qui libèrent de l'eau par gravité, soit la porosité totale moins l'eau retenue par capillarité",
+        "La fraction du volume total qui libère de l’eau par drainage gravitaire",
         "La porosité totale de la roche, incluant l'ensemble des pores connectés et non connectés, sans distinction de drainage",
         "La porosité de fracture uniquement, en excluant toute porosité matricielle présente dans la roche encaissante",
         "La porosité mesurée par diagraphie de puits (log neutron ou densité), sans correction de l'eau liée par capillarité"
       ],
       "c": 0,
-      "e": "La porosité efficace (Sy, specific yield) contrôle le volume d'eau réellement exploitable — elle est toujours inférieure à la porosité totale (rétention capillaire non libérée)."
+      "e": "La porosité drainable, ou rendement spécifique, distingue l’eau drainée de l’eau retenue. La porosité efficace de transport désigne les pores participant à l’écoulement et n’est pas nécessairement identique."
     },
     {
       "uid": "fr-05-014",
@@ -280,15 +280,15 @@ QDB[5] = {
     },
     {
       "uid": "fr-05-024",
-      "q": "Les isotopes stables ¹⁸O et D dans les eaux souterraines permettent de :",
+      "q": "Que permettent de contraindre les isotopes stables ¹⁸O et D des eaux souterraines ?",
       "opts": [
         "Mesurer la concentration en polluants organiques dissous dans l'eau souterraine échantillonnée",
         "Mesurer la dureté totale de l'eau, liée aux teneurs en calcium et magnésium dissous",
         "Calculer la perméabilité intrinsèque de la formation aquifère traversée par l'eau",
-        "Identifier l'origine (météorique, marine, magmatique) et estimer l'âge des eaux souterraines"
+        "Les conditions et l’origine de la recharge, notamment altitude, climat et évaporation"
       ],
       "c": 3,
-      "e": "Ligne météorique mondiale (Craig, 1961) : δD = 8×δ¹⁸O + 10. Les écarts à cette droite traduisent une évaporation, un mélange d'eaux ou une interaction eau-roche."
+      "e": "δ¹⁸O et δ²H contraignent l’origine et les conditions de recharge. Ils ne constituent pas, à eux seuls, une horloge permettant de dater une eau souterraine."
     },
     {
       "uid": "fr-05-025",
@@ -355,12 +355,12 @@ QDB[5] = {
       "q": "Les eaux profondes de type chloruré-sodique indiquent :",
       "opts": [
         "Une eau météorique récente, peu minéralisée, en contact rapide avec l'atmosphère",
-        "Une eau ancienne fortement minéralisée par des interactions eau-roche prolongées",
+        "Une eau salinisée, dont l’origine doit être précisée par d’autres traceurs",
         "Une contamination agricole récente par les nitrates et les résidus phytosanitaires",
         "Une source géothermale récente encore réchauffée par un gradient thermique local"
       ],
       "c": 1,
-      "e": "Eau Cl-Na profonde : eau ancienne (connate = eau marine piégée lors du dépôt) ou résultant d'une longue évolution hydrochimique (dissolution d'évaporites, échanges ioniques)."
+      "e": "Un faciès Na–Cl ne suffit pas à démontrer un âge élevé : intrusion saline, dissolution d’évaporites et mélanges peuvent aussi le produire."
     },
     {
       "uid": "fr-05-031",
@@ -412,15 +412,15 @@ QDB[5] = {
     },
     {
       "uid": "fr-05-035",
-      "q": "La datation des eaux souterraines par le tritium (³H) est limitée à :",
+      "q": "Que permet principalement le tritium dans l’étude des eaux souterraines ?",
       "opts": [
-        "Les eaux infiltrées depuis les années 1950 (essais nucléaires atmosphériques), demi-vie 12,3 ans",
+        "L’identification d’une composante de recharge récente, avec une demi-vie d’environ 12,3 ans",
         "Les eaux de plus de 10 000 ans, où le tritium initial est totalement désintégré",
         "Les eaux marines uniquement, en raison de leur forte teneur en tritium naturel",
         "Les eaux issues exclusivement de la fonte des neiges de montagne récentes"
       ],
       "c": 0,
-      "e": "Le tritium est produit dans l'atmosphère par activation neutronique de l'azote — son pic en 1963 (essais nucléaires) est un marqueur reconnaissable dans les eaux récentes."
+      "e": "Le tritium existe naturellement ; les essais nucléaires ont modifié son signal atmosphérique. Une concentration seule ne donne pas un âge unique, notamment en cas de mélange."
     },
     {
       "uid": "fr-05-036",
@@ -460,15 +460,15 @@ QDB[5] = {
     },
     {
       "uid": "fr-05-039",
-      "q": "Les zones humides (ZH) sont hydrologiquement importantes car :",
+      "q": "Quel rôle les zones humides peuvent-elles jouer dans les échanges avec les nappes ?",
       "opts": [
-        "Elles régulent les crues, soutiennent les étiages, rechargent les nappes et filtrent les polluants",
+        "Des échanges avec la nappe : alimentation ou drainage selon le contexte hydraulique",
         "Elles augmentent systématiquement le ruissellement de surface vers les cours d'eau",
         "Elles constituent uniquement des écosystèmes, sans aucun rôle hydrologique réel",
         "Elles réduisent systématiquement la recharge des aquifères sous-jacents en imperméabilisant les sols"
       ],
       "c": 0,
-      "e": "Les zones humides (prairies inondables, tourbières, marais) fournissent des services hydrologiques estimés à des centaines de milliards d'euros par an — leur destruction augmente les risques d'inondation et de sécheresse."
+      "e": "Une zone humide peut recevoir l’eau souterraine, alimenter la nappe ou alterner entre ces fonctions selon les gradients et la saison."
     },
     {
       "uid": "fr-05-040",
@@ -729,12 +729,12 @@ QDB[5] = {
       "q": "La gestion durable d'un aquifère (concept de safe yield) requiert de ne pas exploiter plus que :",
       "opts": [
         "La moitié des réserves totales stockées dans l'aquifère depuis sa formation géologique",
-        "La recharge annuelle naturelle sur le long terme, pour éviter le déstockage irréversible de l'aquifère",
+        "Un prélèvement compatible avec les impacts acceptables sur les niveaux, les cours d’eau et les écosystèmes",
         "Le débit naturel des puits artésiens jaillissant spontanément en surface du sol",
         "Le débit maximal techniquement possible par pompage continu en régime permanent"
       ],
       "c": 1,
-      "e": "Le concept de safe yield (débit exploitable durable) est débattu — certains auteurs incluent les prélèvements compensés par la réduction des sorties naturelles (évapotranspiration, débits de base)."
+      "e": "Un débit soutenable ne se réduit pas à la recharge : les prélèvements modifient aussi les débits naturels et le stockage. Les objectifs écologiques et les impacts à long terme doivent être pris en compte."
     }
   ],
   "3": [
@@ -836,15 +836,15 @@ QDB[5] = {
     },
     {
       "uid": "fr-05-070",
-      "q": "La porosité efficace (drainable) ne d'un aquifère diffère de la porosité totale φ car :",
+      "q": "Que représente la porosité drainable d’un aquifère ?",
       "opts": [
         "ne = φ × K : produit de la porosité par la conductivité hydraulique, donnant la mobilité",
-        "ne = φ - θr : l'eau retenue par capillarité (teneur résiduelle θr) n'est pas gravitairement drainable",
+        "La fraction du volume total qui libère de l’eau par drainage gravitaire",
         "ne = φ/Ss : porosité divisée par le coefficient d'emmagasinement spécifique Ss de la roche",
         "ne = φ × (1-Sr) : la saturation résiduelle Sr inclut uniquement l'eau structurale des argiles"
       ],
       "c": 1,
-      "e": "ne ≈ φ - θr : eau libre > eau retenue. Grès : ne ≈ 0,15-0,25 ; argile : φ ≈ 0,5 mais ne ≈ 0,01-0,05."
+      "e": "La porosité drainable, ou rendement spécifique, distingue l’eau drainée de l’eau retenue. La porosité efficace de transport désigne les pores participant à l’écoulement et n’est pas nécessairement identique."
     }
   ],
   "4": [
@@ -937,12 +937,12 @@ QDB[5] = {
       "q": "Le concept de 'capture zone' d'un puits de pompage désigne :",
       "opts": [
         "La zone de recharge de l'aquifère calculée par le bilan hydrologique annuel du bassin versant",
-        "La zone de captage (divortium aquarum) délimitant l'ensemble des trajectoires d'eau convergent vers le puits",
+        "L’ensemble des points d’où l’eau souterraine peut rejoindre le captage",
         "La zone de protection immédiate (ZPI, 10 m) autour du puits définie par la réglementation française",
         "La zone d'influence du pompage, délimitée par l'isopiézométrique de rabattement nul (zéro-rabattement)"
       ],
       "c": 1,
-      "e": "Zone de capture (whell head protection area, WHPA) : tracé des lignes de courant vers le puits, dépend de T, S, Q, gradient naturel."
+      "e": "L’aire d’alimentation correspond aux trajectoires contribuant au captage. Sa limite peut être une ligne de partage des eaux souterraines, mais les deux notions ne sont pas synonymes."
     },
     {
       "uid": "fr-05-079",
@@ -963,10 +963,10 @@ QDB[5] = {
         "Uniquement la perméabilité verticale Kz de la couche semi-perméable (aquitard) entre les deux nappes",
         "Le gradient hydraulique horizontal entre les deux aquifères, indépendamment des propriétés de l'aquitard",
         "La porosité totale φ de l'aquitard uniquement, sans lien avec sa perméabilité verticale Kz'",
-        "La résistance hydraulique c=b'/Kz' de l'aquitard et le coefficient de drainage α=Kz'/(b'S'), définissant les échanges"
+        "La résistance hydraulique de l’aquitard, notamment son épaisseur et sa conductivité verticale"
       ],
       "c": 3,
-      "e": "Modèle semi-confiné (leaky) : qz = Δh/c avec c = b'/Kz'. Jacob & Hantush (1954). α = Kz'/(S'b')."
+      "e": "Pour une couche homogène, c = b′/K′z. Le débit d’échange dépend aussi de la différence de charge et des conditions transitoires."
     }
   ]
 };
@@ -1158,15 +1158,15 @@ QDB_EN[5] = {
       "lvl": 0,
       "idx": 12,
       "uid": "en-05-013",
-      "q": "The effective (or drainable) porosity of an aquifer is:",
+      "q": "What does an aquifer’s drainable porosity represent?",
       "opts": [
-        "The fraction of interconnected pores that release water under gravity, i.e., total porosity minus the water retained by capillarity",
+        "The fraction of bulk volume that releases water by gravity drainage",
         "The total porosity of the rock, including all connected and unconnected pores, with no distinction for drainage",
         "Fracture porosity alone, excluding any matrix porosity present in the host rock",
         "The porosity measured by well logging (neutron or density log), without correction for water bound by capillarity"
       ],
       "c": 0,
-      "e": "Effective porosity (Sy, specific yield) controls the volume of water actually exploitable — it is always lower than total porosity (owing to unreleased capillary retention)."
+      "e": "Drainable porosity, or specific yield, distinguishes drained water from retained water. Effective transport porosity denotes pores participating in flow and is not necessarily identical."
     },
     {
       "tid": 5,
@@ -1325,15 +1325,15 @@ QDB_EN[5] = {
       "lvl": 1,
       "idx": 3,
       "uid": "en-05-024",
-      "q": "The stable isotopes ¹⁸O and D in groundwater make it possible to:",
+      "q": "What can groundwater stable isotopes ¹⁸O and D help constrain?",
       "opts": [
         "Measure the concentration of dissolved organic pollutants in the sampled groundwater",
         "Measure the total hardness of the water, linked to dissolved calcium and magnesium content",
         "Calculate the intrinsic permeability of the aquifer formation traversed by the water",
-        "Identify the origin (meteoric, marine, magmatic) and estimate the age of groundwater"
+        "Recharge conditions and origin, including altitude, climate and evaporation"
       ],
       "c": 3,
-      "e": "Global Meteoric Water Line (Craig, 1961): δD = 8×δ¹⁸O + 10. Deviations from this line reflect evaporation, water mixing, or water-rock interaction."
+      "e": "δ¹⁸O and δ²H constrain recharge origin and conditions. Alone, they are not a clock for groundwater age."
     },
     {
       "tid": 5,
@@ -1418,12 +1418,12 @@ QDB_EN[5] = {
       "q": "Deep waters of the sodium-chloride type indicate:",
       "opts": [
         "Recent meteoric water, weakly mineralized, in rapid contact with the atmosphere",
-        "Ancient water, strongly mineralized by prolonged water-rock interactions",
+        "Salinized water whose origin requires additional tracers",
         "Recent agricultural contamination by nitrates and pesticide residues",
         "A recent geothermal source still heated by a local thermal gradient"
       ],
       "c": 1,
-      "e": "Deep Cl-Na water: ancient water (connate = marine water trapped during deposition) or the result of long-term hydrochemical evolution (evaporite dissolution, ion exchange)."
+      "e": "A Na–Cl facies alone does not establish old age: saline intrusion, evaporite dissolution and mixing can also produce it."
     },
     {
       "tid": 5,
@@ -1490,15 +1490,15 @@ QDB_EN[5] = {
       "lvl": 1,
       "idx": 14,
       "uid": "en-05-035",
-      "q": "The dating of groundwater by tritium (³H) is limited to:",
+      "q": "What is tritium mainly used to identify in groundwater studies?",
       "opts": [
-        "Water infiltrated since the 1950s (atmospheric nuclear tests), with a half-life of 12.3 years",
+        "Identification of a recent recharge component, with a half-life of about 12.3 years",
         "Water more than 10,000 years old, where the initial tritium has fully decayed",
         "Marine waters only, owing to their high natural tritium content",
         "Water derived exclusively from the recent melting of mountain snow"
       ],
       "c": 0,
-      "e": "Tritium is produced in the atmosphere by neutron activation of nitrogen — its 1963 peak (nuclear tests) is a recognizable marker in recent waters."
+      "e": "Tritium occurs naturally; nuclear tests altered its atmospheric signal. A concentration alone does not yield a unique age, particularly for mixed waters."
     },
     {
       "tid": 5,
@@ -1550,15 +1550,15 @@ QDB_EN[5] = {
       "lvl": 1,
       "idx": 18,
       "uid": "en-05-039",
-      "q": "Wetlands are hydrologically important because:",
+      "q": "What role can wetlands play in groundwater exchange?",
       "opts": [
-        "They regulate floods, sustain low flows, recharge aquifers, and filter pollutants",
+        "Groundwater exchange: recharge or discharge depending on hydraulic conditions",
         "They systematically increase surface runoff toward streams",
         "They are merely ecosystems, with no real hydrological role",
         "They systematically reduce the recharge of underlying aquifers by sealing the soils"
       ],
       "c": 0,
-      "e": "Wetlands (floodplain meadows, peatlands, marshes) provide hydrological services estimated at hundreds of billions of euros per year — their destruction increases flood and drought risks."
+      "e": "A wetland may receive groundwater, recharge an aquifer, or alternate between these functions depending on gradients and season."
     },
     {
       "tid": 5,
@@ -1885,12 +1885,12 @@ QDB_EN[5] = {
       "q": "The sustainable management of an aquifer (the concept of safe yield) requires not exploiting more than:",
       "opts": [
         "Half of the total reserves stored in the aquifer since its geologic formation",
-        "The long-term natural annual recharge, in order to avoid irreversibly depleting the aquifer's storage",
+        "Abstraction compatible with acceptable impacts on groundwater levels, streams and ecosystems",
         "The natural flow of artesian wells discharging spontaneously at the ground surface",
         "The maximum discharge technically achievable by continuous pumping under steady-state conditions"
       ],
       "c": 1,
-      "e": "The concept of safe yield (sustainable exploitable discharge) is debated — some authors include withdrawals offset by a reduction in natural outflows (evapotranspiration, baseflow)."
+      "e": "Sustainable yield is not simply recharge: pumping also changes natural discharge and storage. Ecological objectives and long-term impacts must be considered."
     }
   ],
   "3": [
@@ -2019,15 +2019,15 @@ QDB_EN[5] = {
       "lvl": 3,
       "idx": 8,
       "uid": "en-05-070",
-      "q": "The effective (drainable) porosity ne of an aquifer differs from the total porosity φ because:",
+      "q": "What does an aquifer’s drainable porosity represent?",
       "opts": [
         "ne = φ × K: the product of porosity and hydraulic conductivity, giving the fluid mobility",
-        "ne = φ - θr: water held by capillarity (residual water content θr) cannot be drained by gravity",
+        "The fraction of bulk volume that releases water by gravity drainage",
         "ne = φ/Ss: porosity divided by the specific storage coefficient Ss of the rock",
         "ne = φ × (1-Sr): the residual saturation Sr includes only the structural water bound in clays"
       ],
       "c": 1,
-      "e": "ne ≈ φ - θr: free water minus retained water. Sandstone: ne ≈ 0.15-0.25; clay: φ ≈ 0.5 but ne ≈ 0.01-0.05."
+      "e": "Drainable porosity, or specific yield, distinguishes drained water from retained water. Effective transport porosity denotes pores participating in flow and is not necessarily identical."
     }
   ],
   "4": [
@@ -2144,12 +2144,12 @@ QDB_EN[5] = {
       "q": "The concept of a pumping well's 'capture zone' refers to:",
       "opts": [
         "The aquifer's recharge zone, calculated from the watershed's annual hydrological balance",
-        "The catchment zone (groundwater divide) delimiting all flow paths converging toward the well",
+        "The set of locations from which groundwater can reach the abstraction point",
         "The immediate protection zone (ZPI, 10 m) around the well, as defined by French regulations",
         "The zone of pumping influence, delimited by the zero-drawdown contour"
       ],
       "c": 1,
-      "e": "Capture zone (wellhead protection area, WHPA): traced from streamlines converging toward the well; depends on T, S, Q, and the natural gradient."
+      "e": "The contributing area comprises flow paths supplying the abstraction point. Its boundary may be a groundwater divide, but the terms are not synonymous."
     },
     {
       "tid": 5,
@@ -2176,10 +2176,10 @@ QDB_EN[5] = {
         "Only the vertical permeability Kz of the semi-permeable layer (aquitard) between the two aquifers",
         "The horizontal hydraulic gradient between the two aquifers, independent of the aquitard's properties",
         "Only the total porosity φ of the aquitard, unrelated to its vertical permeability Kz'",
-        "The aquitard’s thickness and vertical hydraulic conductivity."
+        "Aquitard hydraulic resistance, notably thickness and vertical conductivity"
       ],
       "c": 3,
-      "e": "Leaky (semi-confined) model: qz = Δh/c with c = b'/Kz'. Jacob & Hantush (1954). α = Kz'/(S'b')."
+      "e": "For a homogeneous layer, c = b′/K′z. Exchange flux also depends on head difference and transient conditions."
     }
   ]
 };

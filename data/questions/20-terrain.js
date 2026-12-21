@@ -62,15 +62,15 @@ QDB[20] = {
     },
     {
       "uid": "fr-20-006",
-      "q": "Quelle taille minimale pour un échantillon destiné à une lame mince ?",
+      "q": "Comment choisir la taille d’un échantillon destiné à une lame mince ?",
       "opts": [
         "2×2×1 cm",
         "30×20×10 cm",
-        "10×10×5 cm",
+        "Un fragment représentatif assez grand pour le format de lame et la texture étudiée",
         "La taille n'importe pas"
       ],
       "c": 2,
-      "e": "10×10×5 cm permet plusieurs lames et un témoin. En dessous, travail pétrographique difficile."
+      "e": "Il n’existe pas de taille minimale universelle de 10 × 10 × 5 cm. Le laboratoire, le format de lame et l’objectif pétrographique déterminent les besoins."
     },
     {
       "uid": "fr-20-007",
@@ -486,15 +486,15 @@ QDB[20] = {
   "2": [
     {
       "uid": "fr-20-041",
-      "q": "Correction pour passer d'épaisseur apparente à épaisseur vraie ?",
+      "q": "Une ligne recoupe deux limites de couche parallèles sur une distance L. Elle fait un angle α avec le plan de stratification. Quelle est l’épaisseur vraie t ?",
       "opts": [
         "e_vraie = e_app / cos(pendage), avec pendage l'angle réel de la couche",
-        "e_vraie = e_app × sin(α), α = angle entre la coupe et la direction de la couche",
+        "t = L × sin(α)",
         "e_vraie = e_app × cos(α), α = angle entre la ligne de coupe et le pendage réel",
         "e_vraie = e_app × tan(pendage), pendage étant l'angle réel de la couche"
       ],
       "c": 1,
-      "e": "Relation trigonométrique fondamentale. Coupe perpendiculaire (α=90°) → sin(90°)=1 → épaisseur vraie = apparente."
+      "e": "L est la distance entre deux limites parallèles mesurée le long de la ligne. Sa composante normale aux couches donne l’épaisseur vraie."
     },
     {
       "uid": "fr-20-042",
@@ -536,13 +536,13 @@ QDB[20] = {
       "uid": "fr-20-045",
       "q": "Que révèlent les stries (slickensides) sur un plan de faille ?",
       "opts": [
-        "La direction et le sens du dernier mouvement (indicateur cinématique)",
+        "La direction du glissement ; son sens nécessite des indicateurs cinématiques complémentaires",
         "L'âge absolu de la faille, déduit directement de l'aspect des stries",
         "La présence d'eau souterraine ayant circulé le long du plan de faille",
         "La nature chimique précise des fluides ayant emprunté la faille"
       ],
       "c": 0,
-      "e": "Les stries sont parallèles au dernier mouvement. Leur sens (croissants, fibres) indique le mouvement relatif des compartiments."
+      "e": "Des stries seules donnent une orientation de mouvement dans le plan de faille. Le sens se déduit d’indicateurs comme les marches ou les fibres de croissance."
     },
     {
       "uid": "fr-20-046",
@@ -558,15 +558,15 @@ QDB[20] = {
     },
     {
       "uid": "fr-20-047",
-      "q": "Masse minimale pour une datation U-Pb par extraction de zircons ?",
+      "q": "Qu’est-ce qui détermine la masse à prélever pour extraire des zircons destinés à une datation U–Pb ?",
       "opts": [
         "100 g suffiraient amplement pour extraire un nombre de zircons analysables",
         "10 kg seraient systématiquement obligatoires, quelle que soit la roche source",
         "La masse nécessaire dépendrait uniquement de la teneur en silice de la roche",
-        "1 à 2 kg de roche fraîche pour ~100 zircons analysables"
+        "L’abondance et la taille des zircons, ainsi que les besoins du protocole analytique"
       ],
       "c": 3,
-      "e": "Le zircon est rare. Pour obtenir ~100 grains analysables, 1-2 kg est le minimum opérationnel."
+      "e": "La masse nécessaire varie fortement selon la roche et le rendement de séparation. Une valeur de 1 à 2 kg peut être un ordre de grandeur pratique, mais pas un minimum universel."
     },
     {
       "uid": "fr-20-048",
@@ -812,7 +812,7 @@ QDB[20] = {
     },
     {
       "uid": "fr-20-068",
-      "q": "Logiciel professionnel le plus utilisé pour les logs stratigraphiques pétroliers ?",
+      "q": "Quels logiciels peuvent servir à représenter des logs stratigraphiques ?",
       "opts": [
         "Adobe Illustrator équipé de plugins géologiques développés en interne",
         "QGIS avec une extension dédiée nommée StratLog pour les logs de puits",
@@ -960,13 +960,13 @@ QDB[20] = {
       "uid": "fr-20-080",
       "q": "Protocole de purge avant prélèvement d'eau représentative dans un forage ?",
       "opts": [
-        "Pomper ≥3 volumes de colonne, surveiller stabilisation de conductivité, T° et pH",
+        "Une purge adaptée au protocole, avec suivi de la stabilisation des paramètres de terrain",
         "Prélever l'eau dès l'ouverture du forage, avant tout pompage préalable",
         "Filtrer systématiquement l'échantillon sur une membrane de 0,45 µm avant analyse",
         "Pomper pendant 5 minutes, indépendamment du volume réel de la colonne d'eau"
       ],
       "c": 0,
-      "e": "Purge de 3 volumes = standard minimum (ISO 5667-11). Stabilisation des paramètres (±5% sur 3 mesures) confirme la représentativité."
+      "e": "Un nombre fixe de volumes ne convient pas à tous les ouvrages. La méthode, le débit et les critères de stabilisation dépendent des objectifs et du contexte hydrogéologique."
     },
     {
       "uid": "fr-20-081",
@@ -1008,7 +1008,7 @@ QDB[20] = {
       "uid": "fr-20-084",
       "q": "Quel risque spécifique justifie un BOP dès le début d'un forage géothermique >1000 m ?",
       "opts": [
-        "Rencontre d'une zone sous-pression (kick) avec fluides chauds ou gaz libre incontrôlés",
+        "Rencontre d'une zone surpression (kick) avec fluides chauds ou gaz libre incontrôlés",
         "Une simple contamination possible de l'aquifère superficiel par les boues de forage",
         "Des vibrations mécaniques susceptibles d'endommager les capteurs de mesure en fond de trou",
         "Un risque de corrosion progressive des tubages par les fluides géothermaux"
@@ -1030,7 +1030,7 @@ QDB[20] = {
     },
     {
       "uid": "fr-20-086",
-      "q": "Quels paramètres de vol drone garantissent un modèle 3D <2 cm/pixel pour cartographie structurale ?",
+      "q": "Quels paramètres favorisent la qualité d’un modèle 3D photogrammétrique par drone ?",
       "opts": [
         "Un vol automatique à altitude fixe avec la résolution photo par défaut de l'appareil",
         "La résolution de la caméra seule suffirait à déterminer la précision finale du modèle",
@@ -1038,7 +1038,7 @@ QDB[20] = {
         "Dix points de contrôle au sol suffiraient dès lors que le drone dispose d'un GPS RTK"
       ],
       "c": 2,
-      "e": "Résolution <2 cm/pixel : vol bas (<40 m), fort recouvrement, photos obliques pour faces verticales, GCPs RTK. Sans GCPs, erreur >10 cm."
+      "e": "La qualité dépend aussi de l’altitude, de la caméra, du terrain et de la validation par points de contrôle indépendants. Taille du pixel au sol et précision géométrique ne sont pas identiques."
     },
     {
       "uid": "fr-20-087",
@@ -1257,15 +1257,15 @@ QDB_EN[20] = {
       "lvl": 0,
       "idx": 5,
       "uid": "en-20-006",
-      "q": "What is the minimum size for a sample intended for thin-section preparation?",
+      "q": "How should sample size for thin-section preparation be chosen?",
       "opts": [
         "2×2×1 cm",
         "30×20×10 cm",
-        "10×10×5 cm",
+        "A representative piece large enough for the slide format and texture being studied",
         "Size does not matter"
       ],
       "c": 2,
-      "e": "10×10×5 cm allows for several thin sections plus a reference piece. Below that, petrographic work becomes difficult."
+      "e": "There is no universal minimum size of 10 × 10 × 5 cm. Laboratory requirements, slide format and petrographic objectives determine sample needs."
     },
     {
       "tid": 20,
@@ -1786,15 +1786,15 @@ QDB_EN[20] = {
       "lvl": 2,
       "idx": 0,
       "uid": "en-20-041",
-      "q": "What correction converts apparent thickness into true thickness?",
+      "q": "A line crosses two parallel bed boundaries over distance L and makes angle α with the bedding plane. What is the true thickness t?",
       "opts": [
         "e_true = e_app / cos(dip), with dip being the layer's true angle",
-        "e_true = e_app × sin(α), α = angle between the section and the strike of the layer",
+        "t = L × sin(α)",
         "e_true = e_app × cos(α), α = angle between the section line and the true dip",
         "e_true = e_app × tan(dip), dip being the layer's true angle"
       ],
       "c": 1,
-      "e": "A fundamental trigonometric relationship. A perpendicular section (α=90°) → sin(90°)=1 → true thickness = apparent thickness."
+      "e": "L is the distance between two parallel boundaries measured along the line. Its component normal to bedding is the true thickness."
     },
     {
       "tid": 20,
@@ -1848,13 +1848,13 @@ QDB_EN[20] = {
       "uid": "en-20-045",
       "q": "What do slickenlines (slickensides) on a fault plane reveal?",
       "opts": [
-        "The direction and sense of the most recent movement (a kinematic indicator)",
+        "Slip direction; slip sense requires additional kinematic indicators",
         "The fault's absolute age, deduced directly from the appearance of the slickenlines",
         "The presence of groundwater that once circulated along the fault plane",
         "The precise chemical nature of the fluids that traveled along the fault"
       ],
       "c": 0,
-      "e": "Slickenlines are parallel to the most recent movement. Their sense (steps, fibers) indicates the relative movement of the fault blocks."
+      "e": "Striations alone indicate a movement orientation within the fault plane. Sense requires indicators such as steps or growth fibers."
     },
     {
       "tid": 20,
@@ -1876,15 +1876,15 @@ QDB_EN[20] = {
       "lvl": 2,
       "idx": 6,
       "uid": "en-20-047",
-      "q": "What is the minimum sample mass needed for U-Pb dating by zircon extraction?",
+      "q": "What determines sample mass for zircon extraction for U–Pb dating?",
       "opts": [
         "100 g would be more than enough to extract an analyzable number of zircons",
         "10 kg would always be required, regardless of the source rock",
         "The required mass would depend solely on the rock's silica content",
-        "1 to 2 kg of fresh rock for ~100 analyzable zircons"
+        "Zircon abundance and grain size, together with analytical protocol requirements"
       ],
       "c": 3,
-      "e": "Zircon is rare. To obtain ~100 analyzable grains, 1–2 kg is the practical minimum."
+      "e": "Required mass varies greatly with rock type and separation yield. A value of 1–2 kg can be a practical order of magnitude, but is not a universal minimum."
     },
     {
       "tid": 20,
@@ -2193,7 +2193,7 @@ QDB_EN[20] = {
       "lvl": 3,
       "idx": 7,
       "uid": "en-20-068",
-      "q": "What is the most widely used professional software for petroleum stratigraphic logs?",
+      "q": "Which software packages can be used to plot stratigraphic logs?",
       "opts": [
         "Adobe Illustrator, fitted with in-house-developed geological plugins",
         "QGIS with a dedicated extension called StratLog for well logs",
@@ -2377,13 +2377,13 @@ QDB_EN[20] = {
       "uid": "en-20-080",
       "q": "What is the purge protocol before collecting a representative water sample from a borehole?",
       "opts": [
-        "Pump ≥3 well-column volumes, and monitor for stabilization of conductivity, temperature and pH",
+        "Protocol-appropriate purging with monitoring of field-parameter stabilization",
         "Collect the water as soon as the borehole is opened, before any preliminary pumping",
         "Systematically filter the sample through a 0.45 µm membrane before analysis",
         "Pump for 5 minutes, regardless of the actual volume of the water column"
       ],
       "c": 0,
-      "e": "Purging 3 column volumes is the minimum standard (ISO 5667-11). Stabilization of parameters (±5% over 3 readings) confirms representativeness."
+      "e": "A fixed number of volumes is not suitable for every well. Method, flow rate and stabilization criteria depend on objectives and hydrogeological conditions."
     },
     {
       "tid": 20,
@@ -2465,7 +2465,7 @@ QDB_EN[20] = {
       "lvl": 4,
       "idx": 6,
       "uid": "en-20-086",
-      "q": "Which drone flight parameters guarantee a 3D model with <2 cm/pixel resolution for structural mapping?",
+      "q": "Which parameters support the quality of a drone-photogrammetric 3D model?",
       "opts": [
         "An automatic flight at a fixed altitude, using the camera's default photo resolution",
         "The camera resolution alone would be enough to determine the model's final accuracy",
@@ -2473,7 +2473,7 @@ QDB_EN[20] = {
         "Ten ground control points would be enough, provided the drone carries an RTK GPS"
       ],
       "c": 2,
-      "e": "Resolution <2 cm/pixel requires: a low flight (<40 m), high overlap, oblique photos for vertical faces, and RTK GCPs. Without GCPs, the error exceeds 10 cm."
+      "e": "Quality also depends on flight height, camera, terrain and validation with independent checkpoints. Ground sampling distance and geometric accuracy are not identical."
     },
     {
       "tid": 20,

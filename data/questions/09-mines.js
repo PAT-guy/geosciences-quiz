@@ -100,13 +100,13 @@ QDB[9] = {
       "uid": "fr-09-009",
       "q": "Le titre minier (permis d'exploration ou de concession d'exploitation) est accordé par :",
       "opts": [
-        "L'État, qui reste propriétaire du sous-sol dans la plupart des pays, via un droit d'exploiter limité",
+        "L’autorité compétente selon la législation minière du pays",
         "Directement par le propriétaire du terrain de surface, indépendamment de tout droit étatique",
         "Une organisation internationale minière chargée de réguler l'exploitation des ressources",
         "La commune ou la région administrative où se situe géographiquement le gisement"
       ],
       "c": 0,
-      "e": "En France, le code minier consacre la propriété étatique du sous-sol — l'opérateur obtient un titre minier (concession, permis exclusif de recherche) après dossier technique et environnemental."
+      "e": "Les droits sur les ressources et les conditions du titre varient selon la juridiction ; la propriété publique du sous-sol n’est pas une règle universelle."
     },
     {
       "uid": "fr-09-010",
@@ -322,11 +322,11 @@ QDB[9] = {
       "opts": [
         "Remplace l'UCS pour les roches intactes sans fractures en introduisant le module de Young E comme base",
         "Équivaut au RMR (Rock Mass Rating) de Bieniawski directement sans ajustements pour les conditions minières",
-        "Quantifie la qualité de la masse rocheuse fracturée de 10 (très mauvaise) à 100 (roche intacte), pour Hoek-Brown",
+        "Une estimation de la qualité du massif fondée sur sa structure et l’état des discontinuités",
         "Calcule la portance d'un massif rocheux par analogie avec la capacité portante du sol (Terzaghi modifié)"
       ],
       "c": 2,
-      "e": "GSI = f(structure, condition des discontinuités). Paramètres m_b, s, a de Hoek-Brown = f(GSI, mi, D_disturbance)."
+      "e": "Le GSI sert notamment à estimer les paramètres du massif dans le critère de Hoek–Brown. Son utilisation nécessite un relevé géologique et un domaine d’application appropriés."
     },
     {
       "uid": "fr-09-028",
@@ -346,11 +346,11 @@ QDB[9] = {
       "opts": [
         "La formule de Terzaghi pour la portance superficielle adaptée aux piliers de charbon et de potasse",
         "La théorie des plaques circulaires d'Euler pour les piliers cylindriques de potasse sous charge verticale uniforme",
-        "La formule empirique de Salamon-Munro ou Mark : σ_pilier = C₀×(w/h)^a → taille = f(profondeur, résistance)",
+        "La comparaison des charges avec une résistance estimée par des critères adaptés au site",
         "La formule de Griffith pour la propagation des fissures initiant la rupture en traction des piliers"
       ],
       "c": 2,
-      "e": "Piliers charbon : UCS_in-situ = k×(w/h)^0.5 (Van der Merwe 2003). Salamon-Munro : σ_p = 7.2×V^0.46/H^0.66 (t/m²)."
+      "e": "Les méthodes empiriques dépendent du matériau, de la géométrie et de leur domaine de calibration. Une formule simplifiée unique ne couvre pas tous les piliers."
     },
     {
       "uid": "fr-09-030",
@@ -405,12 +405,12 @@ QDB[9] = {
       "q": "La méthode de sublevel stoping est utilisée pour :",
       "opts": [
         "Les gisements tabulaires peu pendants, mieux adaptés à la méthode chambres et piliers",
-        "L'exploitation de gisements pendants à morphologie régulière, par tranches horizontales successives",
+        "L’exploitation de gisements fortement pentés par des chambres desservies depuis des sous-niveaux",
         "Les gisements à très faible résistance mécanique, nécessitant un remblai systématique",
         "L'exploitation des placers alluviaux, par dragage ou lavage gravimétrique des sédiments"
       ],
       "c": 1,
-      "e": "Le sublevel stoping (longhole stoping, VCR) est économique pour les gisements de haute teneur et bonne résistance — la récupération est 80–95% avec une dilution de 10–20%."
+      "e": "Le sublevel stoping utilise des sous-niveaux pour le forage et l’abattage dans des chambres ; il ne se définit pas par un dépilage en tranches horizontales successives."
     },
     {
       "uid": "fr-09-035",
@@ -442,11 +442,11 @@ QDB[9] = {
       "opts": [
         "Il n'utilise pas d'explosifs pour l'abattage courant, seulement pour le sous-coupage initial",
         "Il est très sélectif, ne récupérant que les zones de plus haute teneur du gisement",
-        "Il utilise la gravité pour effondrer un grand volume de minerai, pour un coût inférieur à 5 $/t",
+        "La gravité contribue à extraire de grands volumes avec une forte productivité",
         "Il ne génère pas de résidus de traitement, contrairement à la flottation en surface"
       ],
       "c": 2,
-      "e": "Block caving : sous-coupage → cave sous son propre poids → tirage par LHD. Coût <3-5$/t. Gisements massifs à basse teneur."
+      "e": "Les coûts dépendent du gisement, de la profondeur, des investissements et des conditions d’exploitation. Un coût universel inférieur à 5 $/t n’est pas garanti."
     },
     {
       "uid": "fr-09-038",
@@ -504,23 +504,23 @@ QDB[9] = {
       "opts": [
         "La comparaison entre la teneur totale en soufre (%S) et la teneur en Fe³⁺ dans les éluats de lixiviation",
         "La mesure du pH des effluents miniers divisée par le taux d'oxydation de la pyrite en conditions humides",
-        "Le rapport (NP - AP)/AP : NP (Neutralisation Potential, CaCO₃ équivalent) vs AP (Acid Potential = %S × 31,25)",
+        "Comparer NP et AP par le bilan net NNP = NP − AP et le rapport NPR = NP/AP",
         "Le rapport Cu/S (cuivre sur soufre) des minéraux sulfurés, indicateur de la capacité acide résiduelle"
       ],
       "c": 2,
-      "e": "ABA : AP = %S × 31,25 (kg CaCO₃/t). NP = capacité de neutralisation. NPR = NP/AP. >2 → peu de risque DMA."
+      "e": "Ces indicateurs caractérisent un potentiel acide, pas une vitesse de réaction. Leur interprétation dépend des méthodes et des minéraux ; AP doit être non nul pour calculer NPR."
     },
     {
       "uid": "fr-09-043",
       "q": "La méthode de Block Caving est adaptée aux gisements :",
       "opts": [
         "De faible tonnage et haute teneur (>5 g/t Au), nécessitant une sélectivité maximale par galeries de roulage",
-        "Massifs et à grande échelle (>100 Mt), à roche compétente permettant l'effondrement contrôlé par gravité",
+        "Massifs, de grande taille, et présentant une aptitude au foudroyage adaptée",
         "D'or épithermaux en filon vertical (épaisseur <5 m) exploités par chambres de coupe montantes (cut and fill)",
         "De minéraux lourds de placers alluviaux exploités par dragage hydraulique et concentrateurs spirales"
       ],
       "c": 1,
-      "e": "Block caving : sous-cavage → effondrement du massif → fragmentation naturelle → extraction par points de soutirage (drawpoints)."
+      "e": "Le block caving repose sur la propagation du foudroyage sous gravité. La fracturation, les contraintes et la résistance contrôlent la caveabilité ; une roche compétente ne suffit pas à la garantir."
     },
     {
       "uid": "fr-09-044",
@@ -622,13 +622,13 @@ QDB[9] = {
       "uid": "fr-09-052",
       "q": "Le krigeage en évaluation de gisement est préféré car :",
       "opts": [
-        "C'est un estimateur optimal non biaisé, qui minimise la variance d'estimation (BLUE)",
+        "Il minimise la variance d’erreur parmi les estimateurs linéaires non biaisés dans le modèle retenu",
         "Il est nettement plus rapide à calculer que les méthodes d'estimation polygonale",
         "Il ne nécessite pas de données d'échantillonnage, contrairement aux autres méthodes",
         "Il donne systématiquement des teneurs plus élevées que les autres méthodes d'estimation"
       ],
       "c": 0,
-      "e": "Le krigeage est un estimateur BLUE (Best Linear Unbiased Estimator) qui minimise la variance d'estimation en utilisant le variogramme γ(h) pour pondérer les échantillons selon leur corrélation spatiale."
+      "e": "L’optimalité du krigeage est conditionnelle aux hypothèses, aux données et au modèle de covariance. Elle ne s’étend pas à tous les estimateurs possibles."
     },
     {
       "uid": "fr-09-053",
@@ -658,15 +658,15 @@ QDB[9] = {
     },
     {
       "uid": "fr-09-055",
-      "q": "Le remblai cimenté en pâte (CPB = Cemented Paste Backfill) remplace les haldes de stériles car :",
+      "q": "Quel intérêt présente le remblai cimenté en pâte (CPB) pour la gestion des résidus miniers ?",
       "opts": [
         "Le CPB est totalement imperméable à l'eau et prévient le DMA par isolation complète des sulfures oxydables",
         "Le CPB est nettement plus solide que le béton ordinaire, avec une résistance à la compression supérieure à 40 MPa",
-        "Il recycle les résidus de traitement (tailings) en pâte cimentée qui remplit les chantiers vides et réduit la subsidence",
+        "Il valorise une partie des résidus de traitement pour remplir les vides miniers",
         "Le CPB ne nécessite pas de ciment Portland (coûteux) car la réaction pouzzolanique des tailings suffit"
       ],
       "c": 2,
-      "e": "CPB : tailings + eau + liant (ciment 3-6%) → remblai résistance 0,5-5 MPa. Stabilité, moins de DMA, moins de subsidence."
+      "e": "Le remblai cimenté en pâte peut contribuer au soutènement et réduire les besoins de stockage en surface. Il ne supprime pas nécessairement les haldes de stériles ni tous les résidus."
     },
     {
       "uid": "fr-09-056",
@@ -866,13 +866,13 @@ QDB_EN[9] = {
       "uid": "en-09-007",
       "q": "Kriging is preferred for deposit evaluation because:",
       "opts": [
-        "It is an optimal, unbiased estimator that minimizes the estimation variance (BLUE)",
+        "It minimizes error variance among linear unbiased estimators under the chosen model",
         "It is markedly faster to compute than polygonal estimation methods",
         "It does not require sampling data, unlike other methods",
         "It systematically yields higher grades than other estimation methods"
       ],
       "c": 0,
-      "e": "Kriging is a BLUE (Best Linear Unbiased Estimator) that minimizes the estimation variance by using the variogram γ(h) to weight samples according to their spatial correlation."
+      "e": "Kriging optimality is conditional on assumptions, data and covariance model. It does not extend to every possible estimator."
     },
     {
       "tid": 9,
@@ -898,11 +898,11 @@ QDB_EN[9] = {
       "opts": [
         "It uses no explosives for routine breaking, only for the initial undercutting",
         "It is highly selective, recovering only the highest-grade zones of the deposit",
-        "It uses gravity to collapse a large volume of ore, at a cost below $5/t",
+        "Gravity helps extract large volumes with high productivity",
         "It generates no processing tailings, unlike surface flotation"
       ],
       "c": 2,
-      "e": "Block caving: undercutting → the rock mass caves under its own weight → drawn out by LHD loaders. Cost <$3-5/t. Suited to massive, low-grade deposits."
+      "e": "Costs depend on deposit, depth, capital investment and operating conditions. A universal cost below $5/t is not guaranteed."
     },
     {
       "tid": 9,
@@ -1061,13 +1061,13 @@ QDB_EN[9] = {
       "uid": "en-09-020",
       "q": "The mining title (exploration permit or mining concession) is granted by:",
       "opts": [
-        "The competent public authority under the applicable national mining legislation.",
+        "The competent authority under the country’s mining legislation",
         "Directly by the owner of the surface land, independent of any state right",
         "An international mining organization tasked with regulating resource extraction",
         "The municipality or administrative region where the deposit is geographically located"
       ],
       "c": 0,
-      "e": "In France, the Mining Code enshrines state ownership of the subsurface — the operator obtains a mining title (concession, exclusive exploration permit) after submitting a technical and environmental application."
+      "e": "Resource rights and title conditions vary by jurisdiction; public ownership of the subsurface is not universal."
     }
   ],
   "1": [
@@ -1277,11 +1277,11 @@ QDB_EN[9] = {
       "opts": [
         "Terzaghi's formula for surface bearing capacity adapted to coal and potash pillars",
         "Euler's circular plate theory for cylindrical potash pillars under uniform vertical load",
-        "The empirical Salamon-Munro or Mark formula: σ_pillar = C₀×(w/h)^a → size = f(depth, strength)",
+        "Comparison of loads with strength estimated using site-appropriate criteria",
         "Griffith's formula for crack propagation initiating tensile failure of pillars"
       ],
       "c": 2,
-      "e": "Coal pillars: UCS_in-situ = k×(w/h)^0.5 (Van der Merwe 2003). Salamon-Munro: σ_p = 7.2×V^0.46/H^0.66 (t/m²)."
+      "e": "Empirical methods depend on material, geometry and calibration domain. A single simplified formula does not cover every pillar."
     },
     {
       "tid": 9,
@@ -1384,11 +1384,11 @@ QDB_EN[9] = {
       "opts": [
         "The comparison between total sulfur content (%S) and Fe³⁺ content in leachate eluates",
         "The pH of mine effluents divided by the pyrite oxidation rate under wet conditions",
-        "Comparing acid generation potential with the rock’s neutralization potential.",
+        "Compare NP and AP using net potential NNP = NP − AP and ratio NPR = NP/AP",
         "The Cu/S ratio (copper over sulfur) of sulfide minerals, an indicator of residual acid capacity"
       ],
       "c": 2,
-      "e": "ABA: AP = %S × 31.25 (kg CaCO₃/t). NP = neutralization capacity. NPR = NP/AP. >2 → low AMD risk."
+      "e": "These indicators describe acid potential, not reaction rate. Interpretation depends on methods and minerals; AP must be nonzero to calculate NPR."
     },
     {
       "tid": 9,
@@ -1398,12 +1398,12 @@ QDB_EN[9] = {
       "q": "The block caving method is suited to deposits that are:",
       "opts": [
         "Low tonnage and high grade (>5 g/t Au), requiring maximum selectivity via haulage drifts",
-        "Massive and large-scale (>100 Mt), with competent rock allowing controlled gravitational collapse",
+        "Large and massive, with suitable caveability",
         "Epithermal gold in a vertical vein (thickness <5 m) mined by rising cut-and-fill stopes",
         "Heavy minerals in alluvial placers mined by hydraulic dredging and spiral concentrators"
       ],
       "c": 1,
-      "e": "Block caving: undercutting → collapse of the rock mass → natural fragmentation → extraction via drawpoints."
+      "e": "Block caving relies on gravity-driven cave propagation. Fracturing, stress and strength control caveability; competent rock alone does not guarantee it."
     },
     {
       "tid": 9,
@@ -1547,15 +1547,15 @@ QDB_EN[9] = {
       "lvl": 4,
       "idx": 1,
       "uid": "en-09-052",
-      "q": "Cemented Paste Backfill (CPB) replaces waste rock dumps because:",
+      "q": "How can cemented paste backfill (CPB) help manage mining tailings?",
       "opts": [
         "CPB is totally impermeable to water and prevents AMD by fully isolating oxidizable sulfides",
         "CPB is markedly stronger than ordinary concrete, with a compressive strength above 40 MPa",
-        "It recycles processing tailings into a cemented paste that fills mined-out stopes and reduces subsidence",
+        "It uses some processing tailings to fill mine voids",
         "CPB requires no Portland cement (costly) since the pozzolanic reaction of the tailings alone is sufficient"
       ],
       "c": 2,
-      "e": "CPB: tailings + water + binder (3-6% cement) → backfill strength of 0.5-5 MPa. Stability, less AMD, less subsidence."
+      "e": "Cemented paste backfill can provide support and reduce surface storage needs. It does not necessarily eliminate waste-rock dumps or all tailings."
     },
     {
       "tid": 9,

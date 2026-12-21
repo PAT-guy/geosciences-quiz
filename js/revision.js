@@ -87,6 +87,18 @@ function restoreQuestionHistory() {
     if (match)
       Object.assign(error, { uid: match.uid, tid: match.tid, lvl: match.lvl });
   }
+  // Actualiser les anciens corrigés sans déduire une réponse depuis un index
+  // sauvegardé : les choix peuvent avoir été mélangés ou reformulés.
+  const byUid = new Map(questions.map((q) => [q.uid, q]));
+  state.errors = state.errors.flatMap((error) => {
+    const current = byUid.get(error.uid);
+    if (!current) return [error];
+    const wrong = current.opts.indexOf(error.opts?.[error.wrong]);
+    // Une réponse devenue correcte, ou dont le libellé n'est plus identifiable,
+    // ne doit plus alimenter une révision fondée sur un ancien corrigé.
+    if (wrong < 0 || wrong === current.c) return [];
+    return [{ ...error, ...current, wrong }];
+  });
   // Les anciennes clés tronquées peuvent désigner plusieurs questions.
   // Garder leur échéance, sans attribuer une réussite à la mauvaise question.
   const groups = new Map();

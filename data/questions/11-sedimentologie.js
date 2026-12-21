@@ -7,10 +7,10 @@ QDB[11] = {
         "L'échelle de Mohs, qui classe en réalité la dureté relative des minéraux, non leur taille",
         "La classification de Folk, fondée sur la composition en quartz, feldspaths et lithoclastes",
         "La classification de Dunham, qui décrit la texture des roches carbonatées et non détritiques",
-        "L'échelle de Wentworth (argile < limon < sable < gravier < galet)"
+        "L’échelle de Wentworth : argile, limon, sable, puis graviers au sens large"
       ],
       "c": 3,
-      "e": "Wentworth (1922) : argile <4 µm, limon 4–63 µm, sable 63 µm–2 mm, gravier 2–64 mm."
+      "e": "Les galets appartiennent aux classes grossières incluses dans les graviers au sens large ; ce n’est pas une catégorie placée après tous les graviers."
     },
     {
       "uid": "fr-11-002",
@@ -122,7 +122,7 @@ QDB[11] = {
     },
     {
       "uid": "fr-11-011",
-      "q": "Le taux de sédimentation dans un delta dominé par les vagues produit :",
+      "q": "Quelle morphologie est typique d’un delta dominé par les vagues ?",
       "opts": [
         "Des distributaires multiples en éventail, typiques des deltas dominés par les apports fluviatiles",
         "Des dépôts de marée organisés en prismes tidaux, caractéristiques des deltas dominés par la marée",
@@ -139,10 +139,10 @@ QDB[11] = {
         "Des éruptions volcaniques sous-marines directes, déposant Mn et Fe par retombée immédiate",
         "Une concentration active du manganèse par des organismes benthiques filtreurs spécialisés",
         "Une simple compaction sédimentaire concentrant progressivement les oxydes de manganèse détritiques",
-        "La précipitation diagénétique de Mn et Fe à partir des eaux interstitielles, sur des millions d'années"
+        "Des précipitations hydrogénétiques depuis l’eau de mer et/ou diagénétiques depuis les eaux interstitielles"
       ],
       "c": 3,
-      "e": "Les nodules croissent à ~1 mm par million d'années par précipitation redox de Mn²⁺ oxydé autour de nucléi (dents de requins, fragments basaltiques)."
+      "e": "La contribution de chaque processus varie selon les nodules et le milieu."
     }
   ],
   "1": [
@@ -306,13 +306,13 @@ QDB[11] = {
       "uid": "fr-11-026",
       "q": "La loi de Walther stipule que :",
       "opts": [
-        "Les faciès superposés verticalement correspondent à des environnements latéralement adjacents lors du dépôt",
+        "Dans une succession concordante sans hiatus majeur, des faciès superposés peuvent représenter des milieux initialement adjacents",
         "Les sédiments les plus anciens sont toujours situés à la base, indépendamment de toute déformation",
         "La compaction mécanique est strictement proportionnelle à la profondeur d'enfouissement atteinte",
         "Les faciès présentant la même couleur partagent nécessairement le même âge de dépôt"
       ],
       "c": 0,
-      "e": "La loi de Walther (1894) permet d'interpréter les successions verticales de faciès en termes de migrations latérales d'environnements de dépôt."
+      "e": "La loi de Walther nécessite un contexte de succession continue ; elle ne s’applique pas sans précaution à travers une discordance ou une lacune importante."
     },
     {
       "uid": "fr-11-027",
@@ -345,10 +345,10 @@ QDB[11] = {
         "Un environnement anoxique dépourvu de toute vie benthique, empêchant toute bioturbation",
         "Une haute énergie hydrodynamique détruisant mécaniquement les laminations sans intervention biologique",
         "Une profondeur d'eau inférieure à 10 mètres, limite habituelle de la zone photique benthique",
-        "Une destruction quasi totale des laminations primaires, une redox oxique et des bioturbateurs abondants"
+        "Une bioturbation intense, sans démontrer à elle seule une oxygénation permanente"
       ],
       "c": 3,
-      "e": "L'indice de bioturbation (0=non bioturbé, 6=totalement homogénéisé) reflète l'intensité du reworking biogénique — crucial pour les réservoirs d'hydrocarbures."
+      "e": "Un indice de bioturbation élevé décrit le remaniement des structures. Son interprétation exige aussi les ichnotaxons, le substrat et les conditions de dépôt."
     },
     {
       "uid": "fr-11-030",
@@ -356,11 +356,11 @@ QDB[11] = {
       "opts": [
         "Uniquement les cycles orbitaux de Milankovitch, sans influence tectonique ni sédimentaire",
         "La tectonique locale uniquement, indépendamment de toute variation du niveau marin global",
-        "Des variations eustatiques régionales et des changements de l'apport sédimentaire",
+        "Des variations du niveau marin relatif et des apports sédimentaires",
         "Les éruptions volcaniques régionales uniquement, par apport soudain de cendres dans le bassin"
       ],
       "c": 2,
-      "e": "Les séquences de 3ème ordre (Vail et al. 1977) sont les unités de base de la stratigraphie séquentielle, contrôlées par eustatisme + tectonique + apports."
+      "e": "L’eustatisme est global ; la tectonique et la subsidence modifient régionalement le niveau relatif. Les durées et les causes des séquences varient."
     }
   ],
   "2": [
@@ -429,12 +429,12 @@ QDB[11] = {
       "q": "Le cortège de bas niveau marin (Lowstand Systems Tract, LST) se met en place :",
       "opts": [
         "Lors d'une remontée rapide du niveau marin relatif, juste après la surface d'inondation maximale",
-        "Lors d'une chute puis d'un bas niveau marin relatif, avec dépôt en éventails sous-marins ou progradation basale",
+        "Pendant le bas niveau et le début de la remontée du niveau relatif, après la chute",
         "Uniquement lors des périodes de niveau marin haut et parfaitement stable dans le temps",
         "Indépendamment de toute variation du niveau marin, sous un contrôle strictement tectonique local"
       ],
       "c": 1,
-      "e": "Le LST se dépose après une chute du niveau marin relatif (limite de séquence), avec souvent des éventails sous-marins en base de talus puis une progradation basse le long de la marge."
+      "e": "Dans un découpage à quatre cortèges, la régression forcée liée à la chute appartient au FSST. La géométrie du LST dépend aussi des apports sédimentaires et du bassin."
     },
     {
       "uid": "fr-11-037",
@@ -682,13 +682,13 @@ QDB[11] = {
       "uid": "fr-11-057",
       "q": "En sismique stratigraphique, des clinoformes progradants à fort pendage passant latéralement à des toplaps évoque typiquement :",
       "opts": [
-        "Un cortège de haut niveau (HST) en progradation active sur une marge à forte pente",
+        "Une progradation, dont le cortège doit être déterminé avec les surfaces et le contexte stratigraphiques",
         "Un cortège transgressif (TST) en phase de rétrogradation pure du littoral vers l'intérieur",
         "Une surface d'inondation maximale isolée, sans aucune progradation sédimentaire associée observable",
         "Un intervalle purement pélagique et condensé, sans apport détritique ni progradation notable"
       ],
       "c": 0,
-      "e": "Les clinoformes progradants avec toplaps (terminaison des réflecteurs contre la surface supérieure) traduisent un système à fort apport sédimentaire, typique d'un cortège de haut niveau marin (HST) ou de chute (FSST)."
+      "e": "Des clinoformes progradants ne suffisent pas à identifier un HST. Plusieurs cortèges peuvent être progradants selon le rapport entre apports et accommodation."
     },
     {
       "uid": "fr-11-058",
@@ -709,10 +709,10 @@ QDB[11] = {
         "Une loi linéaire du temps, la subsidence progressant à taux constant sur toute la durée du bassin",
         "Une loi exponentielle décroissante, dominée par la relaxation rapide des contraintes tectoniques",
         "Une loi logarithmique, reflétant un ralentissement progressif indépendant du refroidissement crustal",
-        "Une loi en racine carrée du temps (√t), liée au refroidissement diffusif de la lithosphère"
+        "Une relaxation thermique vers une subsidence limite, souvent décrite par des termes exponentiels"
       ],
       "c": 3,
-      "e": "La subsidence thermique suit √t car le refroidissement de la lithosphère est un processus diffusif."
+      "e": "Dans les modèles post-rift de lithosphère étirée, le refroidissement produit une subsidence asymptotique. La loi en √t caractérise notamment le refroidissement en demi-espace et ne décrit pas universellement le post-rift."
     },
     {
       "uid": "fr-11-060",
@@ -730,13 +730,13 @@ QDB[11] = {
       "uid": "fr-11-061",
       "q": "L'anisotropie de susceptibilité magnétique (ASM) des sédiments révèle :",
       "opts": [
-        "La fabrique magnétique liée à l'orientation des minéraux magnétiques, indicatrice du paléocourant",
+        "Une fabrique magnétique influencée par le dépôt, la compaction et la déformation",
         "La paléointensité absolue du champ magnétique terrestre au moment du dépôt sédimentaire",
         "La composition minéralogique détaillée de l'ensemble des grains constituant le sédiment",
         "La paléotempérature précise de l'eau dans laquelle le sédiment s'est initialement déposé"
       ],
       "c": 0,
-      "e": "L'axe K1 (susceptibilité maximale) s'aligne avec le paléocourant dominant — outil puissant en sédimentologie des bassins."
+      "e": "L’AMS peut contribuer à reconstruire les paléocourants, sous réserve d’identifier les porteurs magnétiques et les effets postérieurs au dépôt. Elle ne constitue pas un indicateur univoque."
     },
     {
       "uid": "fr-11-062",
@@ -768,11 +768,11 @@ QDB[11] = {
       "opts": [
         "Uniquement des interpolations linéaires simples entre les points de données de puits",
         "Des modèles déterministes uniquement, sans intégrer aucune composante stochastique ni statistique",
-        "Des méthodes de simulation séquentielle (SGS, SIS) s'appuyant sur des variogrammes de faciès",
+        "Des méthodes adaptées aux variables catégorielles, comme la simulation séquentielle d’indicatrices",
         "Une simulation Monte-Carlo purement thermodynamique, sans lien avec la géostatistique des faciès"
       ],
       "c": 2,
-      "e": "La simulation géostatistique honore les données de puits, les variogrammes de faciès et les analogues d'affleurements pour des modèles stochastiques."
+      "e": "Les faciès sont des catégories. La SGS standard simule une variable continue gaussienne ; la SIS et d’autres méthodes catégorielles sont plus directement adaptées à des codes de faciès."
     },
     {
       "uid": "fr-11-065",
@@ -951,10 +951,10 @@ QDB[11] = {
         "L'apparition des toutes premières stromatolites, structures microbiennes laminées carbonatées",
         "La disparition totale des carbonates marins, incompatibles avec une atmosphère oxygénée",
         "L'apparition soudaine des évaporites marines, liée à un assèchement climatique global",
-        "La disparition de la pyrite roulée détritique, l'apparition des BIF oxydés et des paléosols à hématite"
+        "La disparition de minéraux détritiques sensibles à l’oxydation et la modification des signatures isotopiques du soufre"
       ],
       "c": 3,
-      "e": "Avant la GOE, l'atmosphère réductrice permettait la préservation de pyrite détritique ; après, O₂ oxyde la pyrite en hématite."
+      "e": "Les BIF existent avant la Grande Oxydation. Les indices incluent la raréfaction de pyrite et uraninite détritiques et la disparition du fractionnement indépendant de la masse du soufre."
     },
     {
       "uid": "fr-11-080",
@@ -983,10 +983,10 @@ QDB_EN[11] = {
         "The Mohs scale, which actually classifies the relative hardness of minerals, not their size",
         "The Folk classification, based on the quartz, feldspar and lithoclast composition",
         "The Dunham classification, which describes the texture of carbonate rocks, not clastic ones",
-        "The Wentworth scale (clay < silt < sand < gravel < pebble)"
+        "The Wentworth scale: clay, silt, sand, then gravel-size material"
       ],
       "c": 3,
-      "e": "Wentworth (1922): clay <4 µm, silt 4–63 µm, sand 63 µm–2 mm, gravel 2–64 mm."
+      "e": "Pebbles belong to the coarse classes included in gravel-size material; they are not a class larger than all gravel."
     },
     {
       "tid": 11,
@@ -1148,10 +1148,10 @@ QDB_EN[11] = {
         "A linear law of time, with subsidence progressing at a constant rate over the entire life of the basin",
         "A decreasing exponential law, dominated by the rapid relaxation of tectonic stresses",
         "A logarithmic law, reflecting a progressive slowdown unrelated to crustal cooling",
-        "A square-root-of-time law (√t), linked to the diffusive cooling of the lithosphere"
+        "Thermal relaxation toward limiting subsidence, often described by exponential terms"
       ],
       "c": 3,
-      "e": "Thermal subsidence follows √t because the cooling of the lithosphere is a diffusive process."
+      "e": "In stretched-lithosphere post-rift models, cooling produces asymptotic subsidence. A √t law notably describes half-space cooling and is not a universal post-rift law."
     },
     {
       "tid": 11,
@@ -1220,13 +1220,13 @@ QDB_EN[11] = {
       "uid": "en-11-017",
       "q": "Anisotropy of magnetic susceptibility (AMS) in sediments reveals:",
       "opts": [
-        "The magnetic fabric related to the orientation of magnetic minerals, indicative of the paleocurrent",
+        "A magnetic fabric influenced by deposition, compaction and deformation",
         "The absolute paleointensity of the Earth's magnetic field at the time of sediment deposition",
         "The detailed mineralogical composition of the entire assemblage of grains making up the sediment",
         "The precise paleotemperature of the water in which the sediment was originally deposited"
       ],
       "c": 0,
-      "e": "The K1 axis (maximum susceptibility) aligns with the dominant paleocurrent — a powerful tool in basin sedimentology."
+      "e": "AMS can help reconstruct paleocurrents if magnetic carriers and post-depositional effects are identified. It is not a unique flow-direction indicator."
     },
     {
       "tid": 11,
@@ -1265,13 +1265,13 @@ QDB_EN[11] = {
       "uid": "en-11-020",
       "q": "Walther's Law states that:",
       "opts": [
-        "Successive conformable facies reflect laterally adjacent environments.",
+        "In a conformable succession without a major hiatus, vertically successive facies can represent originally adjacent environments",
         "The oldest sediments are always located at the base, regardless of any deformation",
         "Mechanical compaction is strictly proportional to the burial depth reached",
         "Facies of the same color necessarily share the same depositional age"
       ],
       "c": 0,
-      "e": "Walther's Law (1894) allows vertical facies successions to be interpreted in terms of lateral migrations of depositional environments."
+      "e": "Walther’s law requires a continuous-succession context; it cannot be applied uncritically across an unconformity or major hiatus."
     },
     {
       "tid": 11,
@@ -1388,10 +1388,10 @@ QDB_EN[11] = {
         "Direct submarine volcanic eruptions, depositing Mn and Fe by immediate fallout",
         "Active concentration of manganese by specialized filter-feeding benthic organisms",
         "Simple sedimentary compaction progressively concentrating detrital manganese oxides",
-        "The diagenetic precipitation of Mn and Fe from pore waters, over millions of years"
+        "Hydrogenetic precipitation from seawater and/or diagenetic precipitation from pore water"
       ],
       "c": 3,
-      "e": "Nodules grow at ~1 mm per million years by redox precipitation of oxidized Mn²⁺ around nuclei (shark teeth, basaltic fragments)."
+      "e": "The contribution of each process varies with nodule type and setting."
     },
     {
       "tid": 11,
@@ -1463,10 +1463,10 @@ QDB_EN[11] = {
         "The appearance of the very first stromatolites, laminated carbonate microbial structures",
         "The total disappearance of marine carbonates, incompatible with an oxygenated atmosphere",
         "The sudden appearance of marine evaporites, linked to global climatic drying",
-        "The disappearance of detrital rounded pyrite, the appearance of oxidized BIFs and hematite paleosols"
+        "Loss of oxidation-sensitive detrital minerals and changes in sulfur isotope signatures"
       ],
       "c": 3,
-      "e": "Before the GOE, the reducing atmosphere allowed the preservation of detrital pyrite; afterward, O₂ oxidizes pyrite to hematite."
+      "e": "BIFs predate the Great Oxidation Event. Evidence includes loss of detrital pyrite and uraninite and disappearance of sulfur mass-independent fractionation."
     },
     {
       "tid": 11,
@@ -1477,11 +1477,11 @@ QDB_EN[11] = {
       "opts": [
         "Only simple linear interpolations between well data points",
         "Deterministic models only, without integrating any stochastic or statistical component",
-        "Sequential simulation methods (SGS, SIS) based on facies variograms",
+        "Methods suited to categorical variables, such as sequential indicator simulation",
         "A purely thermodynamic Monte Carlo simulation, unrelated to facies geostatistics"
       ],
       "c": 2,
-      "e": "Geostatistical simulation honors well data, facies variograms, and outcrop analogs to produce stochastic models."
+      "e": "Facies are categories. Standard SGS simulates a continuous Gaussian variable; SIS and other categorical methods are more directly suited to facies codes."
     },
     {
       "tid": 11,
@@ -1493,10 +1493,10 @@ QDB_EN[11] = {
         "An anoxic environment devoid of any benthic life, preventing any bioturbation",
         "High hydrodynamic energy mechanically destroying laminations without biological intervention",
         "A water depth of less than 10 meters, the usual limit of the benthic photic zone",
-        "Near-total destruction of primary laminations, oxic redox conditions, and abundant bioturbators"
+        "Intense bioturbation, without alone establishing continuously oxic conditions"
       ],
       "c": 3,
-      "e": "The bioturbation index (0=unbioturbated, 6=fully homogenized) reflects the intensity of biogenic reworking — crucial for hydrocarbon reservoirs."
+      "e": "A high bioturbation index describes disruption of sedimentary structures. Interpretation also requires trace-fossil types, substrate and depositional conditions."
     },
     {
       "tid": 11,
@@ -1537,11 +1537,11 @@ QDB_EN[11] = {
       "opts": [
         "Only Milankovitch orbital cycles, with no tectonic or sedimentary influence",
         "Local tectonics only, independent of any global sea level variation",
-        "Regional eustatic variations and changes in sediment supply",
+        "Relative sea-level and sediment-supply variations",
         "Regional volcanic eruptions only, through sudden ash input into the basin"
       ],
       "c": 2,
-      "e": "Third-order sequences (Vail et al. 1977) are the basic units of sequence stratigraphy, controlled by eustasy + tectonics + sediment supply."
+      "e": "Eustasy is global; tectonics and subsidence modify regional relative sea level. Sequence durations and causes vary."
     },
     {
       "tid": 11,
@@ -1762,12 +1762,12 @@ QDB_EN[11] = {
       "q": "The Lowstand Systems Tract (LST) is deposited:",
       "opts": [
         "During a rapid relative sea-level rise, just after the flooding surface",
-        "During a sea-level fall and lowstand, with submarine fans or basal progradation",
+        "During lowstand and early relative sea-level rise, after the fall",
         "Only during periods of high and perfectly stable sea level worldwide",
         "Independently of sea level, under strictly local tectonic uplift"
       ],
       "c": 1,
-      "e": "The LST is deposited after a fall in relative sea level (sequence boundary), often with submarine fans at the base of the slope, followed by low-angle progradation along the margin."
+      "e": "In a four-tract scheme, forced regression during sea-level fall belongs to the FSST. LST geometry also depends on sediment supply and basin setting."
     },
     {
       "uid": "en-11-057",
@@ -1919,13 +1919,13 @@ QDB_EN[11] = {
       "uid": "en-11-069",
       "q": "In seismic stratigraphy, steeply dipping prograding clinoforms passing laterally into toplaps typically suggests:",
       "opts": [
-        "A highstand systems tract (HST) actively prograding on a steep margin",
+        "Progradation, whose systems tract requires bounding surfaces and stratigraphic context",
         "A transgressive systems tract (TST) in a phase of pure landward shoreline retrogradation",
         "An isolated maximum flooding surface, with no associated observable sedimentary progradation",
         "A purely pelagic, condensed interval, with no detrital input or notable progradation"
       ],
       "c": 0,
-      "e": "Prograding clinoforms with toplaps (reflector terminations against the upper surface) reflect a system with high sediment supply, typical of a highstand systems tract (HST) or a falling-stage systems tract (FSST)."
+      "e": "Prograding clinoforms alone do not identify an HST. Several systems tracts can prograde depending on supply relative to accommodation."
     },
     {
       "uid": "en-11-070",

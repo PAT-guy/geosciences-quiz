@@ -781,10 +781,10 @@ QDB[12] = {
         "La datation radiométrique directe des minéraux présents dans les échantillons analysés",
         "La mesure directe de la porosité et de la perméabilité des roches réservoirs échantillonnées",
         "L'identification qualitative des seuls minéraux argileux présents dans les échantillons de forage",
-        "L'analyse multi-éléments in situ, avec une précision suffisante pour le contrôle de grade en temps réel"
+        "L’analyse élémentaire rapide sur le terrain, sous réserve d’étalonnage et de contrôle qualité"
       ],
       "c": 3,
-      "e": "Le pXRF (portable XRF) révolutionne le grade control en mine — il analyse ~30 éléments en 60 secondes sur le terrain, orientant l'échantillonnage et les décisions de forage."
+      "e": "Les performances de la XRF portable dépendent de l’élément, de la matrice, de l’humidité et de la préparation. Une précision adaptée au contrôle de teneur ne peut pas être supposée pour tout échantillon."
     }
   ],
   "4": [
@@ -841,12 +841,12 @@ QDB[12] = {
       "q": "Dans les gisements de type Carlin, l'or dit « invisible » ou submicroscopique se trouve principalement :",
       "opts": [
         "Sous forme de pépites visibles à l'œil nu, disséminées dans une gangue carbonatée poreuse",
-        "Inclus dans le réseau cristallin ou en nanoparticules au sein de la pyrite arsenifère framboïdale",
+        "Dans la pyrite arsénifère, sous forme dissoute dans le réseau et/ou de nanoparticules",
         "Concentré exclusivement dans le quartz filonien, sous forme de paillettes microscopiques",
         "Associé à la scheelite, un tungstate de calcium fluorescent sous lumière ultraviolette"
       ],
       "c": 1,
-      "e": "Dans les gisements de type Carlin (Nevada), l'or est piégé en solution solide ou en nanoparticules dans une pyrite arsenifère (As-py), invisible au microscope optique classique — d'où son caractère réfractaire pour la métallurgie."
+      "e": "La pyrite aurifère des gisements de type Carlin n’est pas nécessairement framboïdale. La distribution de l’or dépend de la génération et de la composition de la pyrite."
     },
     {
       "uid": "fr-12-071",
@@ -913,12 +913,12 @@ QDB[12] = {
       "q": "La géostatistique de simulation (SGSIM) versus le krigeage ordinaire diffère en ce que :",
       "opts": [
         "La simulation géostatistique est systématiquement plus rapide à calculer que le krigeage ordinaire classique",
-        "La simulation reproduit la variabilité locale réelle, alors que le krigeage lisse les estimations",
+        "Les simulations représentent des réalisations possibles de la variabilité conditionnelle, tandis que le krigeage fournit une estimation lissée",
         "Le krigeage ordinaire reproduit mieux la variabilité locale réelle que toute méthode de simulation stochastique",
         "La simulation stochastique n'honore pas les données de puits, contrairement au krigeage qui les respecte strictement"
       ],
       "c": 1,
-      "e": "Le krigeage minimise l'erreur d'estimation (smoothing effect) mais sous-estime la variabilité locale — crucial pour l'évaluation des ressources et la gestion des risques."
+      "e": "Une réalisation géostatistique n’est pas la variabilité réelle connue : elle respecte les données et le modèle probabiliste retenu."
     },
     {
       "uid": "fr-12-077",
@@ -1296,12 +1296,12 @@ QDB_EN[12] = {
       "q": "Stochastic geostatistical simulation (SGSIM) versus ordinary kriging differs in that:",
       "opts": [
         "Geostatistical simulation is systematically faster to compute than conventional ordinary kriging",
-        "Simulation reproduces the actual local variability, whereas kriging smooths the estimates",
+        "Simulations represent possible realizations of conditional variability, whereas kriging provides a smoothed estimate",
         "Ordinary kriging reproduces actual local variability better than any stochastic simulation method",
         "Stochastic simulation does not honor well data, unlike kriging, which strictly respects it"
       ],
       "c": 1,
-      "e": "Kriging minimizes estimation error (smoothing effect) but underestimates local variability — crucial for resource evaluation and risk management."
+      "e": "A geostatistical realization is not known actual variability: it honors data and the selected probabilistic model."
     },
     {
       "tid": 12,
@@ -1873,11 +1873,11 @@ QDB_EN[12] = {
       "opts": [
         "The exact chemical composition of the host rock prior to any mineralization",
         "The absolute age of the mineralization by direct counting of the observed inclusions",
-        "The approximate temperature and salinity of the mineralizing fluid at the time it was trapped",
+        "Rapid field elemental analysis, subject to calibration and quality control",
         "The current erosion depth of the deposit, unrelated to the conditions of deposition"
       ],
       "c": 2,
-      "e": "The homogenization temperature and the ice-melting temperature of fluid inclusions respectively provide information on the trapping temperature and the salinity of the mineralizing hydrothermal fluid."
+      "e": "Portable XRF performance depends on element, matrix, moisture and preparation. Grade-control precision cannot be assumed for every sample."
     },
     {
       "uid": "en-12-066",
@@ -1994,12 +1994,12 @@ QDB_EN[12] = {
       "q": "In Carlin-type deposits, so-called 'invisible' or submicroscopic gold is found mainly:",
       "opts": [
         "As nuggets visible to the naked eye, disseminated within a porous carbonate gangue",
-        "Included within the crystal lattice or as nanoparticles within framboidal arsenian pyrite",
+        "In arsenian pyrite, in solid solution and/or as nanoparticles",
         "Concentrated exclusively in vein quartz, as microscopic flakes",
         "Associated with scheelite, a calcium tungstate that fluoresces under ultraviolet light"
       ],
       "c": 1,
-      "e": "In Carlin-type deposits (Nevada), gold is trapped in solid solution or as nanoparticles within arsenian pyrite (As-py), invisible under a conventional optical microscope — hence its refractory nature for metallurgical processing."
+      "e": "Gold-bearing pyrite in Carlin-type deposits is not necessarily framboidal. Gold distribution depends on pyrite generation and composition."
     },
     {
       "uid": "en-12-076",

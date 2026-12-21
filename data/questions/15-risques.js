@@ -6,11 +6,11 @@ QDB[15] = {
       "opts": [
         "Aléa et risque sont deux termes strictement synonymes, employés indifféremment dans la réglementation parasismique française",
         "Le risque est uniquement déterminé par la vulnérabilité du bâti, indépendamment de la probabilité d'occurrence du séisme",
-        "L'aléa est la probabilité d'occurrence d'un séisme ; le risque intègre aléa × vulnérabilité × exposition",
+        "L’aléa décrit la probabilité d’un mouvement du sol ; le risque intègre aussi l’exposition et la vulnérabilité",
         "L'aléa est calculé a posteriori, une fois les dégâts du séisme observés et quantifiés sur le terrain"
       ],
       "c": 2,
-      "e": "Cette distinction fondamentale s'applique à tous les risques naturels : aléa (phénomène naturel) × enjeux exposés × vulnérabilité = risque."
+      "e": "L’aléa sismique à un site peut être exprimé comme la probabilité de dépasser un niveau de mouvement du sol sur une durée donnée. Le risque porte sur les pertes possibles."
     },
     {
       "uid": "fr-15-002",
@@ -67,10 +67,10 @@ QDB[15] = {
         "N'ayant strictement aucun effet mesurable sur la fréquence et l'intensité des glissements de terrain, quelle que soit la région considérée",
         "Uniquement en modifiant la sismicité régionale par variation de la pression atmosphérique océanique, sans lien avec les précipitations",
         "Réduisant systématiquement le risque volcanique en abaissant la pression sur les réservoirs magmatiques profonds",
-        "Modulant les précipitations mondiales — les années La Niña amplifient les glissements en Amérique du Sud ; El Niño augmente les sécheresses"
+        "Modifiant les précipitations et donc certains risques de glissement, crue ou sécheresse selon la région"
       ],
       "c": 3,
-      "e": "La corrélation entre ENSO et glissements de terrain est documentée dans les Andes, en Asie du Sud-Est et en Californie."
+      "e": "Les téléconnexions ENSO varient dans l’espace, selon la saison et entre événements. El Niño ou La Niña ne produisent pas le même effet sur tout un continent."
     },
     {
       "uid": "fr-15-007",
@@ -125,12 +125,12 @@ QDB[15] = {
       "q": "La directive européenne 2007/60/CE sur les inondations requiert :",
       "opts": [
         "Uniquement la cartographie des crues centennales, sans considération des autres périodes de retour possibles",
-        "La cartographie des zones d'aléa pour 3 périodes de retour (forte, moyenne, faible probabilité) et une cartographie du risque intégrant les enjeux",
+        "Des cartes d’aléa et de risque d’inondation, puis des plans de gestion des risques",
         "L'interdiction totale et systématique de toute construction nouvelle en plaine inondable, quelle que soit la zone",
         "La seule modélisation hydraulique 1D, sans cartographie des enjeux exposés ni des dommages potentiels"
       ],
-      "c": 2,
-      "e": "La directive inondation impose des PGRI (Plans de Gestion des Risques Inondation) incluant des cartographies d'aléa multi-fréquence et des mesures de réduction du risque."
+      "c": 1,
+      "e": "La directive 2007/60/CE prévoit l’évaluation des risques, la cartographie des aléas et des risques, puis des plans de gestion. Elle n’impose pas une interdiction générale de construire dans toute plaine inondable. Source : https://environment.ec.europa.eu/topics/water/floods_en"
     }
   ],
   "1": [
@@ -256,15 +256,15 @@ QDB[15] = {
     },
     {
       "uid": "fr-15-022",
-      "q": "La loi de Gutenberg-Richter N(M) = a – b×M décrit :",
+      "q": "Que décrit la loi de Gutenberg–Richter log₁₀N(M) = a − bM ?",
       "opts": [
         "La relation profondeur-magnitude, reliant statistiquement la profondeur du foyer à l'énergie libérée",
         "La vitesse de propagation des ondes sismiques P et S en fonction de la magnitude du séisme",
-        "La relation fréquence-magnitude des séismes avec b ≈ 1 universellement (10× moins de séismes par unité de magnitude)",
+        "La relation statistique entre magnitude et nombre cumulé de séismes de magnitude au moins M",
         "La relation entre la magnitude Mw et l'intensité macrosismique MSK ressentie en un lieu donné"
       ],
       "c": 2,
-      "e": "b-value ≈ 1 (±0,2) partout dans le monde — b > 1 indique de nombreux petits séismes ; b < 1 peut signaler un stress tectonique élevé ou une activité volcanique."
+      "e": "a et b sont estimés pour un catalogue et une région donnés, dans son domaine de complétude. b est souvent proche de 1, sans être universel."
     },
     {
       "uid": "fr-15-023",
@@ -392,13 +392,13 @@ QDB[15] = {
       "uid": "fr-15-033",
       "q": "Les effondrements karstiques de type « cover-collapse » (dolines) résultent de :",
       "opts": [
-        "La dissolution de roches carbonatées (calcaire, gypse) créant des cavités souterraines dont la voûte finit par s'effondrer",
+        "La migration ou la rupture de matériaux de couverture au-dessus d’une cavité liée à la dissolution de roches solubles",
         "L'extraction minière souterraine de charbon ou de sel provoquant l'affaissement de galeries abandonnées",
         "Le tassement différentiel d'argiles gonflantes sous l'effet de cycles de sécheresse et réhumidification",
         "La liquéfaction de sables saturés lors d'un séisme de forte magnitude"
       ],
       "c": 0,
-      "e": "La dissolution progressive des roches solubles (calcaire, gypse) évide des cavités ; lorsque la voûte de sol de couverture ne peut plus supporter son propre poids, elle s'effondre brutalement (ex. Winter Park, Floride, 1981)."
+      "e": "Ces cavités peuvent se former dans des carbonates ou des évaporites. Le gypse est un sulfate, pas une roche carbonatée."
     },
     {
       "uid": "fr-15-034",
@@ -462,15 +462,15 @@ QDB[15] = {
     },
     {
       "uid": "fr-15-039",
-      "q": "L'échelle de magnitude de moment Mw mesure :",
+      "q": "À partir de quelle grandeur calcule-t-on la magnitude de moment Mw ?",
       "opts": [
         "L'intensité macrosismique ressentie en un lieu donné, exprimée sur l'échelle EMS-98",
         "La durée totale de la rupture sismique le long du plan de faille, exprimée en secondes",
         "La profondeur du foyer sismique par rapport à la surface, exprimée en kilomètres",
-        "L'énergie élastique libérée par un séisme, calculée à partir du moment sismique M₀"
+        "Le moment sismique, lié à la rigidité, à la surface rompue et au glissement"
       ],
       "c": 3,
-      "e": "Mw = (log M₀ / 1,5) − 10,7. Elle remplace la magnitude de Richter car elle s'applique à toutes les magnitudes sans saturation."
+      "e": "Mw est calculée à partir du moment sismique M₀. Elle est corrélée à la taille du séisme, mais ne mesure pas directement son énergie rayonnée."
     },
     {
       "uid": "fr-15-040",
@@ -501,12 +501,12 @@ QDB[15] = {
       "q": "Le coefficient d'amplification topographique en zone sismique est maximal :",
       "opts": [
         "Dans les vallées alluviales, où l'épaisseur des sédiments meubles est maximale",
-        "Au sommet des crêtes et sur les bords de falaises où les ondes sismiques se concentrent (facteur 2–10)",
+        "Une amplification possible liée à la géométrie du relief et aux caractéristiques des ondes",
         "Sur les plateaux plats, en l'absence de tout relief marqué ou de rupture topographique",
         "En fond de bassin sédimentaire, là où la couverture meuble atteint sa plus grande épaisseur"
       ],
       "c": 1,
-      "e": "L'effet de crête (ridge top) est bien documenté (ex. Irpinia 1980) — la topographie concentre les ondes et peut amplifier le mouvement jusqu'à 10× par rapport au pied de versant."
+      "e": "L’amplitude varie avec la fréquence, l’incidence, la structure du sous-sol et la géométrie. Un facteur fixe de 2 à 10 ne peut pas être garanti."
     },
     {
       "uid": "fr-15-043",
@@ -740,7 +740,7 @@ QDB[15] = {
     },
     {
       "uid": "fr-15-062",
-      "q": "La surveillance parasismique d'un barrage en remblai inclut systématiquement :",
+      "q": "Quels moyens peuvent contribuer à la surveillance sismique d’un barrage en remblai ?",
       "opts": [
         "Uniquement des sismomètres installés à distance, sur le socle rocheux environnant le barrage, sans instrumentation interne",
         "La seule observation visuelle du parement et des évacuateurs de crue réalisée après le passage du séisme",
@@ -913,12 +913,12 @@ QDB[15] = {
       "q": "La quantification de l'aléa tsunamigénique par PTHA améliore sur l'approche déterministe en :",
       "opts": [
         "Fournissant uniquement la hauteur maximale possible pour le pire scénario envisageable, sans quantifier l'incertitude",
-        "Intégrant toute l'incertitude épistémique et aléatoire sur les sources sismiques, les modèles de propagation et les relations magnitude-tsunami",
+        "Des probabilités de dépassement tenant compte des sources et des incertitudes représentées dans le modèle",
         "Ignorant systématiquement les tsunamis d'origine non sismique, comme les glissements sous-marins ou les éruptions volcaniques",
         "Calculant uniquement les temps d'arrivée de la vague en un point donné, sans estimer sa hauteur ni son incertitude"
       ],
       "c": 1,
-      "e": "La PTHA produit des courbes de dépassement probabiliste de la hauteur de vague — indispensable pour les normes nucléaires et les systèmes d'alerte."
+      "e": "La PTHA intègre explicitement des scénarios, fréquences et distributions d’incertitude retenus. Elle ne garantit pas de couvrir toutes les sources ni toute l’incertitude réelle."
     },
     {
       "uid": "fr-15-077",
@@ -970,26 +970,26 @@ QDB_EN[15] = {
       "opts": [
         "Hazard and risk are strictly synonymous terms, used interchangeably in French seismic building codes",
         "Risk is determined solely by the vulnerability of buildings, independent of the earthquake's probability of occurrence",
-        "Hazard is the probability of an earthquake occurring; risk integrates hazard × vulnerability × exposure",
+        "Hazard describes ground-motion probability; risk also includes exposure and vulnerability",
         "Hazard is calculated after the fact, once earthquake damage has been observed and quantified in the field"
       ],
       "c": 2,
-      "e": "This fundamental distinction applies to all natural hazards: hazard (natural phenomenon) × exposed assets × vulnerability = risk."
+      "e": "Site seismic hazard can be expressed as the probability of exceeding a ground-motion level over a given period. Risk concerns potential losses."
     },
     {
       "tid": 15,
       "lvl": 0,
       "idx": 1,
       "uid": "en-15-002",
-      "q": "The moment magnitude scale Mw measures:",
+      "q": "Which quantity is used to calculate moment magnitude Mw?",
       "opts": [
         "The macroseismic intensity felt at a given location, expressed on the EMS-98 scale",
         "The total duration of seismic rupture along the fault plane, expressed in seconds",
         "The depth of the earthquake focus below the surface, expressed in kilometers",
-        "The elastic energy released by an earthquake, calculated from the seismic moment M₀"
+        "Seismic moment, related to rigidity, rupture area and slip"
       ],
       "c": 3,
-      "e": "Mw = (log M₀ / 1.5) − 10.7. It replaces the Richter magnitude because it applies to all magnitudes without saturating."
+      "e": "Mw is calculated from seismic moment M₀. It tracks earthquake size but does not directly measure radiated energy."
     },
     {
       "tid": 15,
@@ -1061,10 +1061,10 @@ QDB_EN[15] = {
         "Having strictly no measurable effect on the frequency and intensity of landslides, regardless of the region considered",
         "Only modifying regional seismicity via oceanic atmospheric pressure changes, unrelated to precipitation",
         "Systematically reducing volcanic hazard by lowering pressure on deep magma reservoirs",
-        "Modulating global precipitation — La Niña years amplify landslides in South America; El Niño increases drought"
+        "Changing rainfall and thus some landslide, flood or drought hazards depending on region"
       ],
       "c": 3,
-      "e": "The correlation between ENSO and landslides is documented in the Andes, Southeast Asia, and California."
+      "e": "ENSO teleconnections vary by location, season and event. El Niño or La Niña do not have a uniform effect across an entire continent."
     },
     {
       "tid": 15,
@@ -1164,12 +1164,12 @@ QDB_EN[15] = {
       "q": "The topographic amplification coefficient in seismic zones is greatest:",
       "opts": [
         "In alluvial valleys, where the loose sediment thickness is greatest",
-        "At ridge crests and on cliff edges, where seismic waves concentrate (factor of 2–10)",
+        "Possible amplification linked to relief geometry and wave characteristics",
         "On flat plateaus, in the absence of marked relief or topographic breaks",
         "At the bottom of sedimentary basins, where the loose cover reaches its greatest thickness"
       ],
       "c": 1,
-      "e": "The ridge-top effect is well documented (e.g., Irpinia 1980) — topography concentrates waves and can amplify motion up to 10× relative to the slope base."
+      "e": "Amplitude depends on frequency, incidence, subsurface structure and geometry. A fixed factor of 2–10 cannot be guaranteed."
     },
     {
       "tid": 15,
@@ -1251,15 +1251,15 @@ QDB_EN[15] = {
       "lvl": 0,
       "idx": 19,
       "uid": "en-15-020",
-      "q": "The Gutenberg-Richter law N(M) = a – b×M describes:",
+      "q": "What does the Gutenberg–Richter law log₁₀N(M) = a − bM describe?",
       "opts": [
         "The depth-magnitude relationship, statistically linking focal depth to released energy",
         "The propagation speed of P and S seismic waves as a function of earthquake magnitude",
-        "The statistical relationship between magnitude and event frequency.",
+        "The statistical relationship between magnitude and cumulative number of earthquakes of at least M",
         "The relationship between magnitude Mw and MSK macroseismic intensity felt at a given location"
       ],
       "c": 2,
-      "e": "The Gutenberg–Richter relation is log10 N(M) = a − bM, where N is the number of earthquakes at or above magnitude M. The b value is often near one, but varies by catalogue, region and conditions."
+      "e": "a and b are estimated for a catalog and region within its completeness range. b is often near 1 but is not universal."
     },
     {
       "tid": 15,
@@ -1329,12 +1329,12 @@ QDB_EN[15] = {
       "q": "The European Floods Directive (2007/60/EC) requires:",
       "opts": [
         "Only mapping of hundred-year floods, without considering other possible return periods",
-        "Hazard maps for 3 return periods (high, medium, low probability) and a risk map integrating exposed assets",
+        "Flood hazard and risk maps, followed by flood risk management plans",
         "A total and systematic ban on any new construction in floodplains, regardless of the zone",
         "Only 1D hydraulic modeling, without mapping exposed assets or potential damage"
       ],
-      "c": 2,
-      "e": "The Floods Directive mandates FRMPs (Flood Risk Management Plans) including multi-frequency hazard maps and risk-reduction measures."
+      "c": 1,
+      "e": "Directive 2007/60/EC requires risk assessment, flood hazard and risk mapping, and management plans. It does not impose a blanket construction ban across all floodplains. Source: https://environment.ec.europa.eu/topics/water/floods_en"
     },
     {
       "tid": 15,
@@ -1386,7 +1386,7 @@ QDB_EN[15] = {
       "lvl": 0,
       "idx": 28,
       "uid": "en-15-029",
-      "q": "Seismic monitoring of an embankment dam systematically includes:",
+      "q": "Which measures can contribute to seismic monitoring of an embankment dam?",
       "opts": [
         "Only seismometers installed remotely, on the surrounding bedrock, without internal instrumentation",
         "Only visual inspection of the facing and spillways carried out after the earthquake passes",
@@ -1419,12 +1419,12 @@ QDB_EN[15] = {
       "q": "Quantifying tsunamigenic hazard via PTHA improves on the deterministic approach by:",
       "opts": [
         "Providing only the maximum possible height for the worst-case scenario, without quantifying uncertainty",
-        "Integrating the full epistemic and aleatory uncertainty on seismic sources, propagation models, and magnitude-tsunami relations",
+        "Exceedance probabilities accounting for sources and uncertainties represented in the model",
         "Systematically ignoring tsunamis of non-seismic origin, such as submarine landslides or volcanic eruptions",
         "Calculating only the wave arrival time at a given point, without estimating its height or uncertainty"
       ],
       "c": 1,
-      "e": "PTHA produces probabilistic wave-height exceedance curves — essential for nuclear safety standards and warning systems."
+      "e": "PTHA explicitly incorporates selected scenarios, frequencies and uncertainty distributions. It does not guarantee coverage of every source or all real uncertainty."
     },
     {
       "tid": 15,
@@ -1722,13 +1722,13 @@ QDB_EN[15] = {
       "uid": "en-15-054",
       "q": "Karst 'cover-collapse' sinkholes result from:",
       "opts": [
-        "Collapse of cover material into underlying dissolution cavities.",
+        "Migration or collapse of cover materials above a cavity associated with dissolution of soluble rocks",
         "Underground mining of coal or salt causing the subsidence of abandoned galleries",
         "Differential settlement of expansive clays under cycles of drought and rewetting",
         "Liquefaction of saturated sands during a high-magnitude earthquake"
       ],
       "c": 0,
-      "e": "Progressive dissolution of soluble rocks (limestone, gypsum) hollows out cavities; when the overlying soil roof can no longer support its own weight, it collapses abruptly (e.g., Winter Park, Florida, 1981)."
+      "e": "Such cavities can form in carbonates or evaporites. Gypsum is a sulfate, not a carbonate rock."
     },
     {
       "uid": "en-15-055",

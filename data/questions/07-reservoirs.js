@@ -17,7 +17,7 @@ QDB[7] = {
       "q": "La perméabilité se mesure en :",
       "opts": [
         "Le pourcentage (%) : unité sans dimension utilisée pour la porosité φ (%), non pour la perméabilité",
-        "Darcy (D) ou millidarcy (mD) : 1 D = flux 1 cm³/s pour µ=1 cP sous gradient 1 atm/cm",
+        "Le mètre carré en SI, ou le darcy : 1 D ≈ 9,869 × 10⁻¹³ m²",
         "Les mètres (m) : unité de longueur, utilisée pour la perméabilité en SI (1 m² ≈ 10¹² D), trop grande",
         "Les Pascals (Pa) : unité de pression, non de perméabilité (qui se mesure en m² ou Darcy)"
       ],
@@ -43,10 +43,10 @@ QDB[7] = {
         "Moins de 0,001 md, valeur typique des réservoirs de type shale",
         "Entre 0,001 et 0,1 md, gamme des réservoirs dits tight",
         "Plus de 10 000 md, valeur extrême rarement observée en réservoir",
-        "Au moins 1 md, seuil généralement retenu pour un réservoir conventionnel"
+        "Souvent de l’ordre du millidarcy ou davantage, sans seuil universel"
       ],
       "c": 3,
-      "e": "Réservoir conventionnel : k ≥ 1 md. Tight : 0,1-1 md. Shale : <0,001 md (nanodarcys)."
+      "e": "La distinction conventionnel/non conventionnel dépend de la géologie et des conditions d’exploitation ; elle ne se définit pas par une seule valeur de perméabilité."
     },
     {
       "uid": "fr-07-005",
@@ -196,13 +196,13 @@ QDB[7] = {
       "uid": "fr-07-017",
       "q": "Le contact huile-eau (OWC) dans un réservoir correspond à :",
       "opts": [
-        "Le niveau où la saturation en eau passe de résiduelle à libre, déterminé par diagraphies",
+        "Une limite interprétée entre les domaines dominés par l’huile et par l’eau",
         "La profondeur maximale atteinte par le réservoir en son point le plus bas",
         "Le toit structural du réservoir, immédiatement sous la roche couverture",
         "La base de la couverture imperméable surmontant directement le réservoir"
       ],
       "c": 0,
-      "e": "L'OWC peut être incliné (tilted) dans les réservoirs hydrodynamiques où la pression de l'aquifère varie latéralement — phénomène observé dans de nombreux champs d'Arabie Saoudite."
+      "e": "Une zone de transition capillaire peut séparer les domaines. L’OWC dépend du critère retenu ; il ne se confond pas toujours avec le niveau d’eau libre, défini par une pression capillaire nulle."
     },
     {
       "uid": "fr-07-018",
@@ -357,10 +357,10 @@ QDB[7] = {
         "La résistivité électrique, mesurée par outil d'induction ou de latérolog en sondage",
         "La résistance mécanique de la roche, mesurée par essai de compression en laboratoire",
         "La composition minéralogique, mesurée par diffractométrie X sur échantillon de roche",
-        "La distribution des rayons de gorge de pores, via la relation r = 2σcosθ/Pc"
+        "La pression capillaire d’intrusion, reliée au rayon des seuils par r = 2γ|cos θ|/P_c"
       ],
       "c": 3,
-      "e": "distribution de tailles → perméabilité et hauteur HC. MICP : Hg injecté sous pression progressive → invasion des pores par taille décroissante. Donne Pd, Swi, distribution poreuse."
+      "e": "En intrusion de mercure non mouillant, l’angle de contact est supérieur à 90°. La valeur absolue permet d’exprimer un rayon positif pour une pression d’intrusion positive."
     },
     {
       "uid": "fr-07-031",
@@ -438,13 +438,13 @@ QDB[7] = {
       "uid": "fr-07-037",
       "q": "Les argiles diagénétiques dans les grès réservoirs (illite fibreuse, kaolinite) réduisent la qualité par :",
       "opts": [
-        "L'obstruction des pores-gorges par l'illite fibreuse et le gonflement au contact d'eaux douces",
+        "Une obstruction des seuils de pores et une migration de fines susceptibles de réduire la perméabilité",
         "L'augmentation notable de la porosité totale disponible dans la roche réservoir",
         "La réduction sensible de la saturation en eau résiduelle du réservoir gréseux",
         "L'amélioration générale de la mouillabilité à l'eau de la roche réservoir"
       ],
       "c": 0,
-      "e": "L'illite fibreuse (en cheveux, dans les pores) est particulièrement nuisible — même à 5% volumique, elle peut réduire k de 1000 mD à < 1 mD en bouchant les pores-gorges."
+      "e": "Illite et kaolinite peuvent obstruer les pores ou migrer. Leur effet ne doit pas être assimilé au gonflement des smectites."
     },
     {
       "uid": "fr-07-038",
@@ -730,13 +730,13 @@ QDB[7] = {
       "uid": "fr-07-061",
       "q": "La méthode MICP (Mercury Injection Capillary Pressure) sur carotte mesure :",
       "opts": [
-        "La distribution de taille des pores (PSD), la porosité connectée et la pression d'entrée capillaire",
+        "La distribution des tailles de seuils de pores accessibles au mercure",
         "La perméabilité absolue k (mD) par écoulement de mercure sous gradient de pression imposé",
         "La résistivité électrique ρ (Ω.m) du réseau poreux sous différentes saturations de mercure",
         "La compressibilité uniaxiale cₘ (Pa⁻¹) du réseau poreux sous charge mécanique croissante"
       ],
       "c": 0,
-      "e": "MICP : P_c(S_Hg) → rayon de gorge r = 2σcosθ/Pc. PSD, Pd (entry pressure), perméabilité estimée (Winland)."
+      "e": "La pression d’intrusion est contrôlée par les restrictions d’accès. La méthode ne mesure pas directement une distribution indépendante des tailles de corps de pores."
     },
     {
       "uid": "fr-07-062",
@@ -1020,7 +1020,7 @@ QDB_EN[7] = {
       "q": "Permeability is measured in:",
       "opts": [
         "Percent (%): a dimensionless unit used for porosity φ (%), not for permeability",
-        "Darcy (D) or millidarcy (mD): 1 D = a flow of 1 cm³/s for µ = 1 cP under a gradient of 1 atm/cm",
+        "Square metres in SI, or darcys: 1 D ≈ 9.869 × 10⁻¹³ m²",
         "Meters (m): a length unit, used for permeability in SI (1 m² ≈ 10¹² D), far too large",
         "Pascals (Pa): a pressure unit, not a permeability unit (which is measured in m² or darcys)"
       ],
@@ -1052,10 +1052,10 @@ QDB_EN[7] = {
         "Below 0.001 md, a value typical of shale-type reservoirs",
         "Between 0.001 and 0.1 md, the range typical of so-called tight reservoirs",
         "Above 10,000 md, an extreme value rarely observed in reservoirs",
-        "At least 1 md, the threshold generally used for a conventional reservoir"
+        "Often on the order of millidarcys or higher, without a universal cutoff"
       ],
       "c": 3,
-      "e": "Conventional reservoir: k ≥ 1 md. Tight: 0.1-1 md. Shale: <0.001 md (nanodarcys)."
+      "e": "The conventional/unconventional distinction depends on geology and production conditions; it is not defined by a single permeability value."
     },
     {
       "tid": 7,
@@ -1244,13 +1244,13 @@ QDB_EN[7] = {
       "uid": "en-07-017",
       "q": "The oil-water contact (OWC) in a reservoir corresponds to:",
       "opts": [
-        "The level where water saturation shifts from residual to free, determined from well logs",
+        "An interpreted boundary between oil-dominated and water-dominated zones",
         "The maximum depth reached by the reservoir at its lowest point",
         "The structural top of the reservoir, immediately beneath the cap rock",
         "The base of the impermeable cap rock directly overlying the reservoir"
       ],
       "c": 0,
-      "e": "The OWC can be tilted in hydrodynamic reservoirs where aquifer pressure varies laterally — a phenomenon observed in numerous fields in Saudi Arabia."
+      "e": "A capillary transition zone can separate these domains. OWC depends on the selected criterion; it need not coincide with the free-water level defined by zero capillary pressure."
     },
     {
       "tid": 7,
@@ -1444,10 +1444,10 @@ QDB_EN[7] = {
         "Electrical resistivity, measured by induction or laterolog tools during logging",
         "The mechanical strength of the rock, measured by laboratory compression testing",
         "The mineralogical composition, measured by X-ray diffraction on a rock sample",
-        "The pore-throat radius distribution, via the relation r = 2σcosθ/Pc"
+        "Capillary intrusion pressure, related to pore-throat radius by r = 2γ|cos θ|/P_c"
       ],
       "c": 3,
-      "e": "MICP: mercury is injected under progressively increasing pressure → pores are invaded in order of decreasing size. Size distribution → permeability and HC column height. It yields Pd, Swi, and the pore-size distribution."
+      "e": "For non-wetting mercury intrusion, the contact angle exceeds 90°. The absolute value gives positive radius for positive intrusion pressure."
     },
     {
       "tid": 7,
@@ -1546,13 +1546,13 @@ QDB_EN[7] = {
       "uid": "en-07-037",
       "q": "Diagenetic clays in reservoir sandstones (fibrous illite, kaolinite) reduce reservoir quality by:",
       "opts": [
-        "Pore-throat obstruction by fibrous illite and swelling upon contact with fresh water",
+        "Pore-throat blockage and fines migration that can reduce permeability",
         "A notable increase in the total porosity available in the reservoir rock",
         "A substantial reduction in the residual water saturation of the sandstone reservoir",
         "A general improvement in the water-wetness of the reservoir rock"
       ],
       "c": 0,
-      "e": "Fibrous (hair-like) illite within the pores is particularly damaging — even at 5% by volume, it can reduce k from 1000 mD to below 1 mD by clogging the pore throats."
+      "e": "Illite and kaolinite can obstruct pores or migrate. Their effects should not be equated with smectite swelling."
     },
     {
       "tid": 7,
@@ -2000,13 +2000,13 @@ QDB_EN[7] = {
       "uid": "en-07-067",
       "q": "The MICP (Mercury Injection Capillary Pressure) method on core samples measures:",
       "opts": [
-        "The pore size distribution (PSD), connected porosity, and capillary entry pressure",
+        "The size distribution of pore throats accessible to mercury",
         "The absolute permeability k (mD) from mercury flow under an imposed pressure gradient",
         "The electrical resistivity ρ (Ω.m) of the pore network at different mercury saturations",
         "The uniaxial compressibility cm (Pa⁻¹) of the pore network under increasing mechanical load"
       ],
       "c": 0,
-      "e": "MICP: P_c(S_Hg) → pore-throat radius r = 2σcosθ/Pc. Yields PSD, Pd (entry pressure), and estimated permeability (Winland)."
+      "e": "Intrusion pressure is controlled by entry restrictions. The method does not directly measure an independent pore-body size distribution."
     },
     {
       "tid": 7,

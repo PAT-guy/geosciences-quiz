@@ -865,12 +865,12 @@ QDB[1] = {
       "q": "La réaction hornblende → grenat + Cpx + quartz implique :",
       "opts": [
         "Une hydratation progressive et continue du protolithe",
-        "Une déshydratation à haute T (>700°C), passage au faciès granulite",
+        "La déstabilisation d’un minéral hydraté, pouvant libérer de l’eau selon la réaction complète",
         "Un refroidissement isobare, lent et particulièrement progressif",
         "Une fusion partielle importante et généralisée du protolithe"
       ],
       "c": 1,
-      "e": "Hbl + Pl → Grt + Cpx + Qtz + H₂O. Marque le passage au faciès granulite (T > 700-750°C)."
+      "e": "Cette écriture est schématique et non équilibrée. Les produits et les conditions dépendent de la composition et de la pression ; une déshydratation doit inclure H₂O parmi les produits."
     },
     {
       "uid": "fr-01-073",
@@ -912,13 +912,13 @@ QDB[1] = {
       "uid": "fr-01-076",
       "q": "La densité de probabilité de détection d'une discontinuité par l'imagerie sismique est limitée par :",
       "opts": [
-        "L'angle d'incidence critique et la résolution verticale (λ/4)",
+        "Le contraste d’impédance, la résolution et la géométrie d’acquisition",
         "Uniquement la fréquence d'émission du signal utilisé",
         "Uniquement la vitesse des ondes P mesurée localement",
         "Uniquement la profondeur d'enfouissement de la cible"
       ],
       "c": 0,
-      "e": "La résolution verticale en sismique réflexion est λ/4 = V/(4f). À 2000 m/s et 50 Hz : résolution = 10 m. Les couches < 10 m sont en deçà de la limite de résolution."
+      "e": "La détectabilité dépend aussi du rapport signal/bruit et de l’illumination. λ/4 est un ordre de grandeur de résolution verticale dans certaines conditions, et non une limite universelle."
     },
     {
       "uid": "fr-01-077",
@@ -2102,12 +2102,12 @@ QDB_EN[1] = {
       "q": "The reaction hornblende → garnet + Cpx + quartz implies:",
       "opts": [
         "Progressive, continuous hydration of the protolith",
-        "Dehydration at high T (>700°C), transition to the granulite facies",
+        "Destabilization of a hydrous mineral, potentially releasing water in the complete reaction",
         "Slow, progressive isobaric cooling",
         "Substantial, widespread partial melting of the protolith"
       ],
       "c": 1,
-      "e": "Hbl + Pl → Grt + Cpx + Qtz + H₂O. Marks the transition to the granulite facies (T > 700-750°C)."
+      "e": "This schematic expression is not balanced. Products and conditions depend on composition and pressure; a dehydration reaction must include H₂O among its products."
     },
     {
       "tid": 1,
@@ -2161,13 +2161,13 @@ QDB_EN[1] = {
       "uid": "en-01-076",
       "q": "The detection probability of a discontinuity in seismic imaging is limited by:",
       "opts": [
-        "The critical angle of incidence and the vertical resolution (λ/4)",
+        "Impedance contrast, resolution and acquisition geometry",
         "Only the emission frequency of the signal used",
         "Only the P-wave velocity measured locally",
         "Only the burial depth of the target"
       ],
       "c": 0,
-      "e": "Vertical resolution in reflection seismics is λ/4 = V/(4f). At 2000 m/s and 50 Hz: resolution = 10 m. Layers thinner than 10 m fall below the resolution limit."
+      "e": "Detectability also depends on signal-to-noise ratio and illumination. λ/4 is an approximate vertical-resolution criterion under some conditions, not a universal bound."
     },
     {
       "tid": 1,

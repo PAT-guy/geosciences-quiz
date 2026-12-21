@@ -22,7 +22,7 @@ QDB[16] = {
         "SiO₂ (~66%), Al₂O₃ (~15%), FeO+Fe₂O₃ (~5%), CaO (~4%), Na₂O (~3%) — proche d'une granodiorite"
       ],
       "c": 3,
-      "e": "La composition de la croûte continentale supérieure (Taylor & McLennan 1985) est andesitique — intermédiaire entre les basaltes et les granites."
+      "e": "La croûte continentale supérieure moyenne est souvent décrite comme granodioritique. La composition moyenne de l’ensemble de la croûte continentale est distincte."
     }
   ],
   "1": [
@@ -79,12 +79,12 @@ QDB[16] = {
       "q": "Le pH d'une solution mesure :",
       "opts": [
         "La quantité totale de sels minéraux dissous dans une eau donnée",
-        "La concentration en ions H+, qui détermine l'acidité d'une solution",
+        "pH = −log₁₀ a(H⁺), où a désigne l’activité",
         "La température d'une solution aqueuse mesurée en degrés Celsius",
         "La concentration en ions hydroxyde OH- exclusivement présents"
       ],
       "c": 1,
-      "e": "Le pH = -log[H+] quantifie l'acidité (pH < 7), la neutralité (pH = 7) ou la basicité (pH > 7) d'une solution aqueuse."
+      "e": "La concentration en H⁺ n’est une approximation de l’activité que dans des conditions suffisamment diluées, avec les conventions usuelles."
     },
     {
       "uid": "fr-16-008",
@@ -186,13 +186,13 @@ QDB[16] = {
       "uid": "fr-16-016",
       "q": "Les migrations des chlorofluorocarbones (CFC) dans les eaux souterraines permettent de dater :",
       "opts": [
-        "Les eaux rechargées entre 1950 et 2000 (concordant avec leur production industrielle), avec résolution annuelle",
+        "Une datation apparente des eaux récentes, fondée sur leur mise en équilibre avec l’atmosphère",
         "Les eaux plus anciennes que 50 000 ans, grâce à la stabilité chimique des CFC dans le sous-sol",
         "Uniquement les eaux de surface, à l'exclusion de toute eau ayant transité dans le sous-sol",
         "Les eaux profondes situées bien sous la nappe phréatique, isolées de tout échange atmosphérique"
       ],
       "c": 0,
-      "e": "Les CFC sont des traceurs d'âge des eaux souterraines jeunes (< 50 ans) — leur concentration atmosphérique connue permet de dater la recharge avec précision."
+      "e": "Les CFC peuvent contraindre une recharge depuis le milieu du XXe siècle. Mélange, contamination, dégradation et évolution non monotone du signal atmosphérique limitent l’interprétation et la précision."
     },
     {
       "uid": "fr-16-017",
@@ -381,24 +381,24 @@ QDB[16] = {
       "q": "L'indice de saturation (IS) en géochimie des eaux est calculé par :",
       "opts": [
         "La conductivité électrique seule, mesurée directement dans l'échantillon d'eau prélevé sur site",
-        "IS = log(IAP/Ksp) — IS > 0 indique supersaturation et précipitation ; IS < 0 indique sous-saturation et dissolution",
+        "IS = log₁₀(IAP/Ksp) ; un indice positif indique une sursaturation thermodynamique",
         "La température uniquement, sans aucune considération de la composition chimique de l'eau analysée",
         "Le pH seul, mesuré à l'électrode de verre directement sur le terrain lors de l'échantillonnage"
       ],
       "c": 1,
-      "e": "L'indice de saturation (Langelier pour la calcite, Ryznar pour la corrosivité) est fondamental pour prédire la précipitation de calcaire dans les systèmes aquifères."
+      "e": "La sursaturation rend la précipitation thermodynamiquement possible, sans la garantir : la cinétique et la nucléation interviennent. Un indice négatif indique une sous-saturation."
     },
     {
       "uid": "fr-16-033",
       "q": "Les isotopes stables du soufre (δ³⁴S) permettent de distinguer :",
       "opts": [
-        "Le soufre d'origine météoritique (δ³⁴S ≈ 0‰) du soufre biogène réduit (δ³⁴S < −10‰) et du soufre marin oxydé (δ³⁴S +20‰ actuel)",
+        "Contraindre les sources et transformations du soufre en les combinant au contexte géochimique",
         "Uniquement les sources volcaniques, sans aucune distinction possible avec les autres réservoirs de soufre terrestre",
         "Uniquement les gisements évaporitiques, à l'exclusion de toute autre origine biogénique ou magmatique du soufre",
         "Les sources d'oxygène dissous dans l'eau, déduites du fractionnement isotopique de l'oxygène associé"
       ],
       "c": 0,
-      "e": "Le fractionnement isotopique du soufre par les bactéries sulfato-réductrices est massif (Δ³⁴S de −40 à −70‰) — traceur puissant des processus biogéochimiques."
+      "e": "Les domaines de δ³⁴S peuvent se recouvrir. Fractionnement, mélange et évolution temporelle empêchent une attribution universelle à partir de trois seuils fixes."
     },
     {
       "uid": "fr-16-034",
@@ -661,10 +661,10 @@ QDB[16] = {
         "Uniquement les granites peralumineux riches en éléments incompatibles comme le lithium et le béryllium",
         "Les basaltes MORB exclusivement, à l'exclusion de toute autre roche magmatique ou sédimentaire",
         "Les sédiments carbonatés déposés en contexte de plateforme peu profonde et bien oxygénée",
-        "Dater les sulfures magmatiques et les charbons (riches en Os) avec une demi-vie de ¹⁸⁷Re de 41,6 Ga"
+        "Dater notamment la molybdénite et certains sédiments riches en matière organique"
       ],
       "c": 3,
-      "e": "Re-Os est l'un des rares systèmes applicables aux sulfures et aux roches riches en matière organique (black shales) — crucial pour dater les minéralisations de type porphyre et VMS."
+      "e": "Le système ¹⁸⁷Re–¹⁸⁷Os peut dater des minéralisations et, sous conditions, des dépôts sédimentaires. Le choix du matériau et la fermeture isotopique sont essentiels."
     },
     {
       "uid": "fr-16-056",
@@ -732,25 +732,25 @@ QDB[16] = {
       "opts": [
         "Uniquement la profondeur de fusion partielle, indépendamment de la composition du manteau source",
         "La composition de la croûte sous-jacente traversée lors de la remontée du magma vers la surface",
-        "La composition du manteau source (T, fO₂, composition) sans les effets de cristallisation fractionnée",
+        "La source mantellique, en limitant mais sans exclure les effets de différenciation et d’altération",
         "L'âge précis de mise en place de la chambre magmatique associée à ces laves primitives"
       ],
       "c": 2,
-      "e": "Les laves primitives (picrités, komatiites archéennes) échantillonnent directement le manteau — leur composition en éléments compatibles (Ni, Cr, Co) contraint la T potentielle et fO₂ du manteau source."
+      "e": "Une composition primitive n’est pas nécessairement celle d’un liquide primaire. Accumulation de cristaux, mélange et modification secondaire doivent être évalués."
     }
   ],
   "4": [
     {
       "uid": "fr-16-062",
-      "q": "Le paradoxe du \"missing sink\" dans le cycle du carbone océanique a été partiellement expliqué par la découverte du rôle de :",
+      "q": "Quel effet une fertilisation en fer peut-elle avoir dans certaines régions océaniques HNLC ?",
       "opts": [
         "La pompe biologique de carbone organique particulaire, seule responsable du puits manquant",
-        "La fertilisation en fer stimulant la productivité biologique dans les zones HNLC",
+        "La fertilisation en fer stimulant la productivité dans certaines zones HNLC",
         "L'absence totale d'échange air-mer de CO2 dans les océans subpolaires",
         "La production exclusive de carbonate de calcium biogénique en Antarctique"
       ],
       "c": 1,
-      "e": "Les travaux de Martin (1990) sur la limitation en fer dans les zones HNLC (Pacifique équatorial, Océan Austral) ont montré que la disponibilité du fer contrôle la productivité primaire et donc l'efficacité de la pompe biologique de carbone."
+      "e": "Dans certaines régions riches en nutriments mais pauvres en chlorophylle, le fer limite la productivité. Une hausse de production ne garantit pas un stockage durable équivalent de carbone dans l’océan profond."
     },
     {
       "uid": "fr-16-063",
@@ -793,12 +793,12 @@ QDB[16] = {
       "q": "L'anomalie isotopique du chrome (δ53Cr) détectée dans des Banded Iron Formations archéennes est utilisée pour tracer :",
       "opts": [
         "La température de dépôt des BIF, indépendamment de toute considération redox",
-        "Une oxygénation partielle continentale avant le Grand Événement d'Oxydation",
+        "Des indices possibles d’altération oxydante avant la Grande Oxydation",
         "L'origine météoritique exclusive du fer constitutif des BIF",
         "La salinité du bassin de dépôt, sans lien avec le cycle redox du chrome"
       ],
       "c": 1,
-      "e": "Le fractionnement isotopique du chrome nécessite un cycle redox (oxydation du Cr(III) insoluble en Cr(VI) soluble, catalysée par les oxydes de Mn) ; sa détection dans des BIF antérieures au GOE (~2,4 Ga) suggère des bouffées locales d'oxygène avant l'oxygénation atmosphérique globale."
+      "e": "L’interprétation du δ⁵³Cr nécessite d’évaluer sources, fractionnements et altérations. Un signal isotopique seul n’établit pas un niveau unique d’oxygène atmosphérique."
     },
     {
       "uid": "fr-16-067",
@@ -922,15 +922,15 @@ QDB[16] = {
     },
     {
       "uid": "fr-16-077",
-      "q": "L'anomalie Δ³³S (MIF-S, mass-independent fractionation) dans les sulfures précambriens > 2,4 Ga prouve :",
+      "q": "Que suggère la présence de signatures Δ³³S indépendantes de la masse dans des sulfures précambriens ?",
       "opts": [
         "La présence de vie sulfato-réductrice active dans les océans précambriens de cette époque",
         "Une pression atmosphérique anormalement élevée durant l'ensemble du Précambrien ancien",
-        "L'atmosphère anoxique pré-GOE — ce fractionnement ne se forme qu'en l'absence d'écran UV stratosphérique",
+        "Un indice de processus photochimiques dans une atmosphère très pauvre en oxygène",
         "L'absence totale d'activité volcanique sur Terre durant toute la période précambrienne"
       ],
       "c": 2,
-      "e": "Le MIF-S (Farquhar et al. 2000) est une preuve directe de l'atmosphère anoxique pré-GOE — révolution dans notre compréhension de l'atmosphère primitive."
+      "e": "Les signatures MIF-S contribuent à contraindre l’oxygénation atmosphérique et le cycle du soufre. Leur production et leur conservation dépendent de plusieurs conditions ; elles ne suffisent pas à prouver un état atmosphérique unique."
     },
     {
       "uid": "fr-16-078",
@@ -1071,12 +1071,12 @@ QDB_EN[16] = {
       "q": "The saturation index (SI) in water geochemistry is calculated as:",
       "opts": [
         "Electrical conductivity alone, measured directly in the water sample collected on site",
-        "The logarithm of ion activity product divided by the solubility constant.",
+        "SI = log₁₀(IAP/Ksp); a positive index indicates thermodynamic supersaturation",
         "Temperature alone, without any consideration of the water's chemical composition",
         "pH alone, measured with a glass electrode directly in the field during sampling"
       ],
       "c": 1,
-      "e": "The saturation index (Langelier for calcite, Ryznar for corrosivity) is fundamental for predicting limestone scaling in aquifer systems."
+      "e": "Supersaturation makes precipitation thermodynamically possible without guaranteeing it: kinetics and nucleation matter. A negative index indicates undersaturation."
     },
     {
       "tid": 16,
@@ -1085,13 +1085,13 @@ QDB_EN[16] = {
       "uid": "en-16-008",
       "q": "Stable sulfur isotopes (δ³⁴S) allow one to distinguish:",
       "opts": [
-        "Sulfur sources and transformations with distinct isotope fractionation.",
+        "Constrain sulfur sources and transformations together with geochemical context",
         "Only volcanic sources, with no possible distinction from other terrestrial sulfur reservoirs",
         "Only evaporite deposits, to the exclusion of any other biogenic or magmatic sulfur origin",
         "Sources of dissolved oxygen in water, deduced from associated oxygen isotope fractionation"
       ],
       "c": 0,
-      "e": "Isotopic fractionation of sulfur by sulfate-reducing bacteria is substantial (Δ³⁴S of −40 to −70‰) — a powerful tracer of biogeochemical processes."
+      "e": "δ³⁴S ranges can overlap. Fractionation, mixing and temporal change preclude universal attribution using three fixed thresholds."
     },
     {
       "tid": 16,
@@ -1106,7 +1106,7 @@ QDB_EN[16] = {
         "SiO₂ (~66%), Al₂O₃ (~15%), FeO+Fe₂O₃ (~5%), CaO (~4%), Na₂O (~3%) — close to a granodiorite"
       ],
       "c": 3,
-      "e": "The composition of the upper continental crust (Taylor & McLennan 1985) is andesitic — intermediate between basalt and granite."
+      "e": "Average upper continental crust is often described as granodioritic. The average composition of the entire continental crust is distinct."
     },
     {
       "tid": 16,
@@ -1115,13 +1115,13 @@ QDB_EN[16] = {
       "uid": "en-16-010",
       "q": "Chlorofluorocarbon (CFC) transport in groundwater allows dating of:",
       "opts": [
-        "Water recharged between 1950 and 2000 (matching their industrial production period), with annual resolution",
+        "Apparent dating of recent groundwater based on atmospheric equilibration",
         "Water older than 50,000 years, thanks to the chemical stability of CFCs underground",
         "Only surface water, to the exclusion of any water that has passed through the subsurface",
         "Deep water located well below the water table, isolated from any atmospheric exchange"
       ],
       "c": 0,
-      "e": "CFCs are age tracers for young groundwater (< 50 years) — their known atmospheric concentration history allows precise dating of recharge."
+      "e": "CFCs can constrain recharge since the mid-20th century. Mixing, contamination, degradation and non-monotonic atmospheric histories limit interpretation and precision."
     },
     {
       "tid": 16,
@@ -1298,10 +1298,10 @@ QDB_EN[16] = {
         "Only peraluminous granites rich in incompatible elements such as lithium and beryllium",
         "MORB basalts exclusively, to the exclusion of any other igneous or sedimentary rock",
         "Carbonate sediments deposited in a shallow, well-oxygenated platform setting",
-        "Dating magmatic sulfides and coals (rich in Os), using a ¹⁸⁷Re half-life of 41.6 Ga"
+        "Date notably molybdenite and some organic-rich sediments"
       ],
       "c": 3,
-      "e": "Re-Os is one of the few systems applicable to sulfides and organic-rich rocks (black shales) — crucial for dating porphyry and VMS-type mineralization."
+      "e": "The ¹⁸⁷Re–¹⁸⁷Os system can date mineralization and, under suitable conditions, sediment deposition. Material selection and isotopic closure are essential."
     },
     {
       "tid": 16,
@@ -1477,11 +1477,11 @@ QDB_EN[16] = {
       "opts": [
         "Only the depth of partial melting, independent of the composition of the mantle source",
         "The composition of the crust the magma passed through during its ascent to the surface",
-        "Less evolved melts provide constraints on mantle sources.",
+        "Mantle-source properties, reducing but not excluding differentiation and alteration effects",
         "The precise emplacement age of the magma chamber associated with these primitive lavas"
       ],
       "c": 2,
-      "e": "Primitive lavas (picrites, Archean komatiites) sample the mantle directly — their compatible-element content (Ni, Cr, Co) constrains the potential temperature and fO₂ of the mantle source."
+      "e": "A primitive composition is not necessarily a primary melt. Crystal accumulation, mixing and secondary modification must be assessed."
     },
     {
       "tid": 16,
@@ -1503,15 +1503,15 @@ QDB_EN[16] = {
       "lvl": 0,
       "idx": 35,
       "uid": "en-16-036",
-      "q": "The Δ³³S anomaly (MIF-S, mass-independent fractionation) in Precambrian sulfides older than 2.4 Ga proves:",
+      "q": "What does the presence of mass-independent Δ³³S signatures in Precambrian sulfides suggest?",
       "opts": [
         "The presence of active sulfate-reducing life in the Precambrian oceans of that period",
         "Abnormally high atmospheric pressure throughout the early Precambrian",
-        "A pre-GOE anoxic atmosphere — this fractionation only forms in the absence of a stratospheric UV shield",
+        "Evidence of photochemical processes in a very low-oxygen atmosphere",
         "The total absence of volcanic activity on Earth throughout the entire Precambrian"
       ],
       "c": 2,
-      "e": "MIF-S (Farquhar et al. 2000) is direct proof of the pre-GOE anoxic atmosphere — a landmark shift in our understanding of the early atmosphere."
+      "e": "MIF-S signatures help constrain atmospheric oxygenation and sulfur cycling. Their production and preservation depend on several conditions; alone they do not prove a unique atmospheric state."
     },
     {
       "tid": 16,
@@ -1628,12 +1628,12 @@ QDB_EN[16] = {
       "q": "The pH of a solution measures:",
       "opts": [
         "The total amount of dissolved mineral salts in a given water",
-        "The concentration of H+ ions, which determines the acidity of a solution",
+        "pH = −log₁₀ a(H⁺), where a denotes activity",
         "The temperature of an aqueous solution measured in degrees Celsius",
         "The concentration of hydroxide ions (OH-) exclusively present"
       ],
       "c": 1,
-      "e": "pH = -log[H+] quantifies the acidity (pH < 7), neutrality (pH = 7) or alkalinity (pH > 7) of an aqueous solution."
+      "e": "H⁺ concentration approximates activity only under sufficiently dilute conditions, using the usual conventions."
     },
     {
       "uid": "en-16-046",
@@ -1943,15 +1943,15 @@ QDB_EN[16] = {
   "4": [
     {
       "uid": "en-16-071",
-      "q": "The \"missing sink\" paradox in the oceanic carbon cycle was partly explained by the discovery of the role of:",
+      "q": "What effect can iron fertilization have in some oceanic HNLC regions?",
       "opts": [
         "The biological pump of particulate organic carbon, solely responsible for the missing sink",
-        "Iron fertilization stimulating biological productivity in HNLC zones",
+        "Iron fertilization stimulating productivity in some HNLC regions",
         "The total absence of air-sea CO2 exchange in subpolar oceans",
         "The exclusive production of biogenic calcium carbonate in Antarctica"
       ],
       "c": 1,
-      "e": "Martin's (1990) work on iron limitation in HNLC zones (equatorial Pacific, Southern Ocean) showed that iron availability controls primary productivity and thus the efficiency of the biological carbon pump."
+      "e": "In some high-nutrient, low-chlorophyll regions, iron limits productivity. Increased production does not guarantee equivalent durable deep-ocean carbon storage."
     },
     {
       "uid": "en-16-072",
@@ -1994,12 +1994,12 @@ QDB_EN[16] = {
       "q": "The chromium isotopic anomaly (δ53Cr) detected in Archean Banded Iron Formations is used to trace:",
       "opts": [
         "The deposition temperature of BIFs, independent of any redox consideration",
-        "Partial continental oxygenation before the Great Oxidation Event",
+        "Possible evidence of oxidative weathering before the Great Oxidation Event",
         "The exclusive meteoritic origin of the iron making up the BIFs",
         "The salinity of the depositional basin, unrelated to the chromium redox cycle"
       ],
       "c": 1,
-      "e": "Chromium isotopic fractionation requires a redox cycle (oxidation of insoluble Cr(III) to soluble Cr(VI), catalyzed by Mn oxides); its detection in BIFs predating the GOE (~2.4 Ga) suggests local pulses of oxygen before global atmospheric oxygenation."
+      "e": "Interpreting δ⁵³Cr requires assessing sources, fractionation and alteration. An isotope signal alone does not establish a unique atmospheric oxygen level."
     },
     {
       "uid": "en-16-076",

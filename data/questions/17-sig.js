@@ -7,10 +7,10 @@ QDB[17] = {
         "La fréquence à laquelle le satellite repasse au-dessus d'un même site (résolution temporelle)",
         "Le nombre de bandes spectrales enregistrées simultanément par le capteur",
         "La précision du géoréférencement de l'image après correction géométrique",
-        "La taille du plus petit objet détectable au sol, c'est-à-dire la taille du pixel"
+        "La capacité à distinguer spatialement des détails au sol, liée au capteur et à son échantillonnage"
       ],
       "c": 3,
-      "e": "La résolution spatiale détermine le niveau de détail : Sentinel-2 = 10 m, SPOT = 1,5 m, Pléiades = 0,5 m."
+      "e": "La taille du pixel est un pas d’échantillonnage. La résolution effective dépend aussi de la réponse optique, du contraste, du bruit et du traitement ; détecter un objet n’est pas la même chose que le résoudre."
     },
     {
       "uid": "fr-17-002",
@@ -212,23 +212,23 @@ QDB[17] = {
       "opts": [
         "Une position fixe au-dessus d'un même point de l'équateur en permanence",
         "Une orbite qui ne survole jamais les pôles terrestres",
-        "Un passage répété au-dessus de chaque lieu toujours à la même heure solaire locale",
+        "Des passages à une heure solaire locale approximativement constante sur les traces répétées",
         "Une altitude fixée à 36 000 km comme les satellites météo géostationnaires"
       ],
       "c": 2,
-      "e": "L'orbite héliosynchrone maintient un angle constant avec le Soleil, assurant des conditions d'éclairement comparables à chaque passage."
+      "e": "La précession du plan orbital suit le mouvement annuel apparent du Soleil. Cela n’implique pas que chaque lieu soit observé à chaque orbite ni sous des conditions identiques."
     },
     {
       "uid": "fr-17-019",
-      "q": "Le système GPS (GNSS) détermine une position au sol en mesurant :",
+      "q": "Sur quel principe repose le positionnement par GNSS ?",
       "opts": [
         "La réflexion d'un signal radar émis directement depuis le récepteur au sol",
         "La couleur du sol telle qu'observée par un capteur optique embarqué à bord",
         "La variation locale du champ magnétique terrestre mesurée en continu au sol",
-        "Le temps de trajet des signaux émis par plusieurs satellites pour trianguler la position"
+        "La mesure des pseudo-distances à plusieurs satellites et l’estimation du décalage d’horloge du récepteur"
       ],
       "c": 3,
-      "e": "Le récepteur GPS calcule sa position par triangulation, à partir du temps de propagation des signaux reçus d'au moins 4 satellites."
+      "e": "Le positionnement GNSS repose sur des distances déduites des temps de propagation, et non sur une triangulation angulaire. Quatre satellites permettent en principe d’estimer trois coordonnées et le décalage d’horloge."
     },
     {
       "uid": "fr-17-020",
@@ -283,12 +283,12 @@ QDB[17] = {
       "q": "La projection UTM/WGS84 est utilisée car :",
       "opts": [
         "Elle conserve les surfaces à l'échelle mondiale en un seul système continu, sans découpage en fuseaux",
-        "Elle préserve localement les angles et les surfaces avec une distorsion minimale dans chaque fuseau de 6°",
+        "Elle préserve localement les angles et limite les déformations dans chaque fuseau",
         "Elle représente la sphère terrestre sans aucune distorsion, quelle que soit la zone considérée",
         "Elle est la seule projection cartographique compatible avec les récepteurs GPS grand public"
       ],
       "c": 1,
-      "e": "UTM divise le monde en 60 fuseaux de 6°, minimisant les distorsions dans chaque bande avec projection conforme."
+      "e": "UTM est une projection conforme en fuseaux, généralement larges de 6°. Elle ne conserve pas les surfaces."
     },
     {
       "uid": "fr-17-025",
@@ -330,13 +330,13 @@ QDB[17] = {
       "uid": "fr-17-028",
       "q": "Le DEM dérivé de SRTM a une résolution de :",
       "opts": [
-        "~30 m horizontalement, avec une précision verticale d'environ 6 m (LE90)",
+        "Un modèle numérique d’élévation dont le pas et la précision dépendent du produit et du terrain",
         "1 m horizontalement, comparable à un levé LiDAR aéroporté",
         "~90 m horizontalement uniquement, sans donnée de précision verticale associée",
         "100 m horizontalement, avec une précision verticale annoncée de 1 m"
       ],
       "c": 0,
-      "e": "SRTM (mission 2000) couvre 56°S–60°N à 1 arc-seconde (~30 m). La version initiale publiée hors USA avait 3 arc-sec (~90 m)."
+      "e": "Les produits SRTM courants ont notamment un pas d’environ 30 m. Le pas horizontal ne doit pas être confondu avec la précision verticale, qui varie avec le relief et la couverture."
     },
     {
       "uid": "fr-17-029",
@@ -766,13 +766,13 @@ QDB[17] = {
       "uid": "fr-17-064",
       "q": "Le Deep Learning (CNN) appliqué à la télédétection permet :",
       "opts": [
-        "La classification à grande échelle et la détection d'objets, avec de meilleures performances que les méthodes classiques",
+        "Apprendre des caractéristiques complexes, avec une performance dépendante des données et de la validation",
         "Uniquement la correction atmosphérique automatique et systématique de toutes les images acquises",
         "La génération de modèles numériques de terrain à partir d'images optiques exclusivement, sans autre donnée",
         "La suppression complète du besoin de toute donnée d'entraînement annotée par des experts"
       ],
       "c": 0,
-      "e": "Les CNN (U-Net, ResNet) dominent maintenant la segmentation sémantique et la détection d'objets en télédétection, surpassant SVM et RF sur grands datasets."
+      "e": "Un réseau profond n’est pas systématiquement meilleur qu’un autre classifieur. Il faut une évaluation indépendante adaptée aux classes, aux sites et aux données disponibles."
     },
     {
       "uid": "fr-17-065",
@@ -804,11 +804,11 @@ QDB[17] = {
       "opts": [
         "La déformation totale du sol mesurée directement entre deux passages successifs du satellite",
         "La résolution spatiale maximale que peut atteindre le capteur radar embarqué",
-        "La similarité de phase entre deux acquisitions SAR — une faible cohérence trahit un changement de surface",
+        "La corrélation complexe entre deux acquisitions SAR, sensible à plusieurs sources de décorrélation",
         "La température de surface radiométrique mesurée dans la bande micro-onde utilisée"
       ],
       "c": 2,
-      "e": "γ varie de 0 (décorrélé) à 1 (parfaitement cohérent). La décorrélation temporelle sur végétation limite l'InSAR en zone tropicale."
+      "e": "Une faible cohérence peut provenir de changements de surface, de la végétation, de la géométrie ou du bruit. Elle ne prouve pas seule un changement physique du sol."
     }
   ],
   "4": [
@@ -983,10 +983,10 @@ QDB_EN[17] = {
         "The frequency at which the satellite passes back over the same site (temporal resolution)",
         "The number of spectral bands recorded simultaneously by the sensor",
         "The precision of image georeferencing after geometric correction",
-        "The size of the smallest object detectable on the ground, i.e., the pixel size"
+        "The ability to distinguish spatial ground detail, related to sensor response and sampling"
       ],
       "c": 3,
-      "e": "Spatial resolution determines the level of detail: Sentinel-2 = 10 m, SPOT = 1.5 m, Pléiades = 0.5 m."
+      "e": "Pixel size is a sampling interval. Effective resolution also depends on optical response, contrast, noise and processing; detecting an object differs from resolving it."
     },
     {
       "tid": 17,
@@ -1011,12 +1011,12 @@ QDB_EN[17] = {
       "q": "The UTM/WGS84 projection is used because:",
       "opts": [
         "It preserves surface area worldwide within a single continuous system, without division into zones",
-        "It locally preserves angles and areas with minimal distortion within each 6° zone",
+        "It locally preserves angles and limits distortion within each zone",
         "It represents the terrestrial sphere with no distortion whatsoever, regardless of the area considered",
         "It is the only cartographic projection compatible with consumer-grade GPS receivers"
       ],
       "c": 1,
-      "e": "UTM divides the world into 60 6°-wide zones, minimizing distortion within each band through a conformal projection."
+      "e": "UTM is a conformal projection divided into zones, generally 6° wide. It does not preserve areas."
     },
     {
       "tid": 17,
@@ -1312,11 +1312,11 @@ QDB_EN[17] = {
       "opts": [
         "The total ground deformation measured directly between two successive satellite passes",
         "The maximum spatial resolution achievable by the onboard radar sensor",
-        "The phase similarity between two SAR acquisitions — low coherence betrays a surface change",
+        "Complex correlation between two SAR acquisitions, sensitive to several decorrelation sources",
         "The radiometric surface temperature measured in the microwave band used"
       ],
       "c": 2,
-      "e": "γ ranges from 0 (decorrelated) to 1 (perfectly coherent). Temporal decorrelation over vegetation limits InSAR use in tropical zones."
+      "e": "Low coherence can result from surface change, vegetation, geometry or noise. Alone, it does not prove a physical ground-surface change."
     },
     {
       "tid": 17,
@@ -1370,13 +1370,13 @@ QDB_EN[17] = {
       "uid": "en-17-027",
       "q": "The DEM derived from SRTM has a resolution of:",
       "opts": [
-        "~30 m horizontally, with a vertical accuracy of about 6 m (LE90)",
+        "An elevation model whose spacing and accuracy depend on product and terrain",
         "1 m horizontally, comparable to an airborne LiDAR survey",
         "~90 m horizontally only, with no associated vertical accuracy data",
         "100 m horizontally, with a stated vertical accuracy of 1 m"
       ],
       "c": 0,
-      "e": "SRTM (2000 mission) covers 56°S–60°N at 1 arc-second (~30 m). The version initially released outside the US had 3 arc-sec (~90 m) resolution."
+      "e": "Common SRTM products notably have approximately 30 m spacing. Horizontal spacing is not vertical accuracy, which varies with relief and cover."
     },
     {
       "tid": 17,
@@ -1430,13 +1430,13 @@ QDB_EN[17] = {
       "uid": "en-17-031",
       "q": "Deep learning (CNN) applied to remote sensing enables:",
       "opts": [
-        "Large-scale classification and object detection, with better performance than classical methods",
+        "Learn complex features, with performance dependent on data and validation",
         "Only automatic and systematic atmospheric correction of all acquired images",
         "Generation of digital terrain models from optical images exclusively, with no other data",
         "The complete elimination of any need for expert-annotated training data"
       ],
       "c": 0,
-      "e": "CNNs (U-Net, ResNet) now dominate semantic segmentation and object detection in remote sensing, outperforming SVM and RF on large datasets."
+      "e": "A deep network is not invariably better than another classifier. Independent evaluation must suit the classes, sites and available data."
     },
     {
       "tid": 17,
@@ -1641,23 +1641,23 @@ QDB_EN[17] = {
       "opts": [
         "A fixed position permanently above the same point on the equator",
         "An orbit that never passes over the Earth's poles",
-        "Repeated passes over each location always at the same local solar time",
+        "Passes at approximately constant local solar time along repeated tracks",
         "A fixed altitude of 36,000 km, as with geostationary weather satellites"
       ],
       "c": 2,
-      "e": "A sun-synchronous orbit maintains a constant angle with respect to the Sun, ensuring comparable illumination conditions on each pass."
+      "e": "Orbital-plane precession follows the Sun’s apparent annual motion. This does not mean every location is observed on every orbit or under identical conditions."
     },
     {
       "uid": "en-17-047",
-      "q": "The GPS (GNSS) system determines a ground position by measuring:",
+      "q": "What principle underlies GNSS positioning?",
       "opts": [
         "The reflection of a radar signal emitted directly from the ground receiver",
         "The color of the ground as observed by an onboard optical sensor",
         "The local variation of the Earth's magnetic field, continuously measured at the ground",
-        "The travel time of signals emitted by several satellites, used to triangulate the position"
+        "Pseudorange measurements to several satellites and estimation of receiver clock offset"
       ],
       "c": 3,
-      "e": "The GPS receiver calculates its position by triangulation, based on the propagation time of signals received from at least 4 satellites."
+      "e": "GNSS positioning uses distances inferred from propagation times, rather than angular triangulation. Four satellites can in principle resolve three coordinates and receiver clock offset."
     },
     {
       "uid": "en-17-048",

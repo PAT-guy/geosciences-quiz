@@ -17,12 +17,12 @@ QDB[10] = {
       "q": "Un pli anticlinal est un pli dans lequel :",
       "opts": [
         "Les couches les plus jeunes sont au cœur : c'est la définition d'un synclinal, non d'un anticlinal",
-        "Les couches les plus anciennes sont au cœur et les flancs plongent vers l'extérieur",
+        "Le cœur contient les couches les plus anciennes",
         "Les couches sont horizontales et sub-parallèles : dépôt tabulaire non déformé, avant tout plissement",
         "Les couches plongent vers le centre : c'est un synclinal, dont le cœur contient les couches récentes"
       ],
       "c": 1,
-      "e": "Anticlinal : cœur formé des couches les plus anciennes. Synclinal : cœur formé des couches les plus récentes."
+      "e": "Anticlinal décrit l’âge relatif des couches. Une géométrie convexe vers le haut est un antiforme ; les deux notions peuvent diverger en série renversée."
     },
     {
       "uid": "fr-10-003",
@@ -113,12 +113,12 @@ QDB[10] = {
       "q": "La linéation d'étirement indique :",
       "opts": [
         "La direction perpendiculaire à l'étirement, parallèle au plan de foliation",
-        "La direction maximale d'étirement des minéraux, parallèle au sens du mouvement",
+        "Une direction d’étirement enregistrée par la fabrique, à interpréter avec le contexte cinématique",
         "La direction de la contrainte intermédiaire σ₂, ni maximale σ₁ ni minimale σ₃",
         "L'orientation de la foliation principale, indépendamment du sens de cisaillement"
       ],
       "c": 1,
-      "e": "La linéation d'étirement (axe X de l'ellipsoïde de déformation) marque la direction maximale d'étirement des minéraux, parallèle au sens du mouvement tectonique — c'est un indicateur cinématique essentiel."
+      "e": "Une linéation ne donne pas seule le sens du mouvement. Son parallélisme avec le transport et l’axe X de la déformation dépend du mécanisme et de l’histoire de déformation."
     },
     {
       "uid": "fr-10-011",
@@ -256,7 +256,7 @@ QDB[10] = {
     },
     {
       "uid": "fr-10-022",
-      "q": "La coupe équilibrée (balanced cross section) en géologie structurale vérifie que :",
+      "q": "Que vérifie une coupe équilibrée lorsque les hypothèses de conservation de longueur et d’aire sont applicables ?",
       "opts": [
         "La longueur des couches et l'aire des sections restent constantes avant et après déformation",
         "La coupe reste strictement plane et verticale tout au long de sa construction",
@@ -330,13 +330,13 @@ QDB[10] = {
       "uid": "fr-10-028",
       "q": "La linéation d'étirement (stretching lineation) dans une zone de cisaillement indique :",
       "opts": [
-        "La direction de l'extension maximale (λ₁), parallèle au transport tectonique",
+        "Une direction d’étirement enregistrée par la fabrique, à interpréter avec le contexte cinématique",
         "La direction de la compression maximale, perpendiculaire au plan de cisaillement",
         "L'orientation de la foliation principale, indépendamment du sens de transport",
         "La direction perpendiculaire au plan de cisaillement principal de la zone ductile"
       ],
       "c": 0,
-      "e": "La linéation d'étirement (allongement des grains de quartz, des phénocristaux) est parallèle à la direction de transport — critère cinématique fondamental dans les zones de cisaillement."
+      "e": "Une linéation ne donne pas seule le sens du mouvement. Son parallélisme avec le transport et l’axe X de la déformation dépend du mécanisme et de l’histoire de déformation."
     },
     {
       "uid": "fr-10-029",
@@ -390,15 +390,15 @@ QDB[10] = {
     },
     {
       "uid": "fr-10-033",
-      "q": "Le mécanisme de plissement par flexion de couche (flexural slip) préserve :",
+      "q": "Dans le plissement par flexural slip, comment les bancs accommodent-ils leur déplacement relatif ?",
       "opts": [
         "La puissance apparente des couches constante mais modifie leur puissance vraie par étirement différentiel",
-        "La puissance vraie (orthogonale) des couches et implique un glissement inter-couche (parallèle aux plans axial)",
+        "Par glissement relatif le long des plans de stratification",
         "L'épaisseur apparente des couches, mesurée dans la direction de raccourcissement maximum du pli",
         "La forme en profil elliptique parfait de tous les niveaux compétents et incompétents du pli"
       ],
       "c": 1,
-      "e": "Flexural slip : couches glissent les unes sur les autres (banquettes de chapelet) → puissance vraie conservée → pli parallèle (classe 1B)."
+      "e": "Le plissement par flexural slip implique des déplacements entre bancs, principalement le long des surfaces de stratification."
     },
     {
       "uid": "fr-10-034",
@@ -406,11 +406,11 @@ QDB[10] = {
       "opts": [
         "La direction perpendiculaire au transport tectonique, formant l'axe intermédiaire Y de l'ellipsoïde",
         "L'axe de plissement associé au cisaillement dans les zones de transpression oblique",
-        "La direction du transport tectonique (parallèle à X de l'ellipsoïde de déformation finie)",
+        "Une direction d’étirement enregistrée par la fabrique, à interpréter avec le contexte cinématique",
         "La direction de σ₂ (contrainte principale intermédiaire) dans le repère de contrainte principal"
       ],
       "c": 2,
-      "e": "Stretching linéation (L_s) // X = direction de transport. Avec la foliation (plan XY) → système cinématique complet."
+      "e": "Une linéation ne donne pas seule le sens du mouvement. Son parallélisme avec le transport et l’axe X de la déformation dépend du mécanisme et de l’histoire de déformation."
     },
     {
       "uid": "fr-10-035",
@@ -491,12 +491,12 @@ QDB[10] = {
       "q": "Le critère de Hoek-Brown (1980, 2002) pour les masses rocheuses est :",
       "opts": [
         "σ₁ = σ₃ + UCS : relation linéaire ignorant la non-linéarité de la rupture en roche",
-        "σ₁ = σ₃ + σci(mᵢ×σ₃/σci + s)^a : critère parabolique non-linéaire avec GSI, mᵢ et D",
+        "σ′₁ = σ′₃ + σci (mb σ′₃/σci + s)^a",
         "τ = C' + σn'×tan(φ') : critère linéaire de Mohr-Coulomb en contraintes effectives pour la roche saturée",
         "σ₁/σ₃ = tan²(45°+φ/2) + 2C×tan(45°+φ/2)/σ₃ : extension de Mohr-Coulomb sans paramètre de masse rocheuse"
       ],
       "c": 1,
-      "e": "Critère de Hoek-Brown : mb = mᵢ × exp[(GSI-100)/(28-14D)], avec s et a fonctions de GSI et D ; σci est la résistance en compression uniaxiale (UCS) de la roche intacte."
+      "e": "Pour un massif rocheux, mb, s et a sont les paramètres du critère généralisé. mb est obtenu à partir du paramètre mi de la roche intacte, du GSI et du facteur de perturbation D."
     },
     {
       "uid": "fr-10-042",
@@ -512,7 +512,7 @@ QDB[10] = {
     },
     {
       "uid": "fr-10-043",
-      "q": "L'analyse des failles et stries (inversion des mécanismes au foyer) permet de déduire :",
+      "q": "Que peut estimer l’inversion d’une population de failles et de stries ?",
       "opts": [
         "La magnitude Mw des séismes en utilisant les équations de Wells & Coppersmith (1994) sur la longueur de rupture",
         "La profondeur du point de nucléation des séismes par la densité de sismicité dans un volume donné",
@@ -551,12 +551,12 @@ QDB[10] = {
       "q": "La déformation finie d'un cristal de quartz est mesurée par :",
       "opts": [
         "La biréfringence optique (δ = n_max - n_min) qui diminue proportionnellement à la déformation ductile accumulée",
-        "La forme des grains (rapport d'aspect b/a par EBSD ou microscope optique) donnant le rapport de déformation X/Z",
+        "La géométrie de marqueurs comparée à une forme initiale connue ou estimée",
         "La composition chimique (Al en ppm dans le quartz) donnant la pression de cristallisation sans lien avec la déformation",
         "La couleur de cathodoluminescence (CL) : quartz déformé → luminescence bleue, quartz peu déformé → rouge"
       ],
       "c": 1,
-      "e": "Quartz déformé : rapport d'aspect b/a (grains étirés) → ellipsoïde de déformation finie Rs = X/Z (méthode de Ramsay)."
+      "e": "Un rapport d’aspect de grain ne donne pas directement X/Z si sa forme initiale, son orientation et les effets de recristallisation ne sont pas contraints."
     },
     {
       "uid": "fr-10-047",
@@ -622,7 +622,7 @@ QDB[10] = {
     },
     {
       "uid": "fr-10-052",
-      "q": "La déstabilisation de pente par fluage (creep) dans les zones de cisaillement lithostatique est modélisée par :",
+      "q": "Quelle loi peut représenter le fluage par dislocations dans des conditions géologiques appropriées ?",
       "opts": [
         "La loi de Coulomb avec cohésion résiduelle nulle : τ = σn × tan(φr), valable pour les argiles surconsolidées",
         "La loi newtonienne : τ = η × ε̇ (fluage linéaire), typique de la diffusion pure dans l'asthénosphère",
@@ -649,12 +649,12 @@ QDB[10] = {
       "q": "La cinématique de subduction de type 'slab rollback' implique :",
       "opts": [
         "Une vitesse de convergence croissante avec le temps causée par l'augmentation de la densité du slab plongeant",
-        "Un recul de la fosse de subduction et extension de l'arc arrière par diminution de l'ancrage du slab dans le manteau",
+        "Le recul de la fosse, souvent associé à une extension arrière-arc",
         "Un blocage de la subduction et formation d'une chaîne de collision frontale sans extension arrière-arc",
         "Une accélération de la remontée du panneau plongeant (slab) créant des conditions éclogitiques plus profondes"
       ],
       "c": 1,
-      "e": "Slab rollback : slab dense recule → fosse migre → extension arrière-arc (back-arc basin). Ex: Bassin tyrrhenien, Mer d'Égée."
+      "e": "Le rollback résulte de la dynamique de la plaque plongeante et de ses interactions avec le manteau. L’extension arrière-arc dépend aussi du mouvement de la plaque supérieure."
     },
     {
       "uid": "fr-10-055",
@@ -697,12 +697,12 @@ QDB[10] = {
       "q": "L'indicateur de paléocontraintes par macles de la calcite (twinning calcite paléopiezometry) mesure :",
       "opts": [
         "La pression de fluide dans les veines de calcite lors de leur précipitation dans les fractures ouvertes",
-        "La contrainte différentielle (σ₁-σ₃) minimale ayant produit les macles : ≈10 MPa (macles peu épaisses) à ≈100 MPa (épaisses)",
+        "Des contraintes sur les paléocontraintes, à partir de modèles et calibrations des macles",
         "La température de déformation par la cinétique de maclage, plus lente à basse T° en dessous de 150°C",
         "L'âge absolu de la déformation par la réinitialisation thermochronologique liée à la déformation par maclage"
       ],
       "c": 1,
-      "e": "Calcite twinning piezometry (Rowe & Rutter 1990) : épaisseur des macles → σd. <10 MPa : macles minces type 1, >100 MPa : épaisses type 3."
+      "e": "L’épaisseur des macles seule n’est pas une échelle universelle de contrainte. Température, déformation, taille de grain et méthode d’analyse affectent l’interprétation."
     },
     {
       "uid": "fr-10-059",
@@ -726,7 +726,7 @@ QDB[10] = {
         "Une déformation finie résultant de l’accumulation d’incréments successifs."
       ],
       "c": 3,
-      "e": "La distinction entre déformation coaxiale (pure shear) et non-coaxiale (simple shear) est fondamentale — la vorticité cinématique Wk (0=pure shear, 1=simple shear) quantifie le degré de rotation pendant la déformation."
+      "e": "La déformation finie résulte d’incréments successifs. Un ellipsoïde final ne permet généralement pas de reconstruire un chemin de déformation unique."
     }
   ]
 };
@@ -756,12 +756,12 @@ QDB_EN[10] = {
       "q": "An anticlinal fold is a fold in which:",
       "opts": [
         "The youngest beds are in the core: this is the definition of a syncline, not an anticline",
-        "The oldest beds are in the core and the limbs dip outward",
+        "The core contains the oldest beds",
         "The beds are horizontal and sub-parallel: undeformed tabular deposition, prior to any folding",
         "The beds dip toward the center: this is a syncline, whose core contains the youngest beds"
       ],
       "c": 1,
-      "e": "Anticline: core formed by the oldest beds. Syncline: core formed by the youngest beds."
+      "e": "Anticline describes relative bed ages. An upward-convex geometry is an antiform; the terms can diverge in overturned successions."
     },
     {
       "tid": 10,
@@ -876,12 +876,12 @@ QDB_EN[10] = {
       "q": "Stretching lineation indicates:",
       "opts": [
         "The direction perpendicular to stretching, parallel to the foliation plane",
-        "The direction of maximum mineral stretching, parallel to the sense of movement",
+        "A stretching direction recorded by the fabric, interpreted with kinematic context",
         "The direction of the intermediate stress σ2, neither maximum σ1 nor minimum σ3",
         "The orientation of the main foliation, regardless of the sense of shear"
       ],
       "c": 1,
-      "e": "Stretching lineation (X axis of the strain ellipsoid) marks the direction of maximum mineral elongation, parallel to the sense of tectonic transport — an essential kinematic indicator."
+      "e": "A lineation alone does not give movement sense. Its relationship to transport and the finite-strain X axis depends on deformation mechanism and history."
     },
     {
       "tid": 10,
@@ -1055,7 +1055,7 @@ QDB_EN[10] = {
       "lvl": 1,
       "idx": 1,
       "uid": "en-10-022",
-      "q": "The balanced cross section in structural geology verifies that:",
+      "q": "What does a balanced cross-section check when length- and area-conservation assumptions apply?",
       "opts": [
         "The length of beds and the area of sections remain constant before and after deformation",
         "The section remains strictly planar and vertical throughout its construction",
@@ -1147,13 +1147,13 @@ QDB_EN[10] = {
       "uid": "en-10-028",
       "q": "Stretching lineation in a shear zone indicates:",
       "opts": [
-        "The direction of maximum extension (λ1), parallel to tectonic transport",
+        "A stretching direction recorded by the fabric, interpreted with kinematic context",
         "The direction of maximum compression, perpendicular to the shear plane",
         "The orientation of the main foliation, regardless of the transport direction",
         "The direction perpendicular to the main shear plane of the ductile zone"
       ],
       "c": 0,
-      "e": "Stretching lineation (elongation of quartz grains, phenocrysts) is parallel to the transport direction — a fundamental kinematic criterion in shear zones."
+      "e": "A lineation alone does not give movement sense. Its relationship to transport and the finite-strain X axis depends on deformation mechanism and history."
     },
     {
       "tid": 10,
@@ -1222,15 +1222,15 @@ QDB_EN[10] = {
       "lvl": 2,
       "idx": 2,
       "uid": "en-10-033",
-      "q": "The flexural-slip folding mechanism preserves:",
+      "q": "In flexural-slip folding, how do beds accommodate relative displacement?",
       "opts": [
         "The apparent bed thickness constant, but modifies the true thickness through differential stretching",
-        "The true (orthogonal) thickness of the beds and involves interlayer slip (parallel to the axial plane)",
+        "By relative slip along bedding planes",
         "The apparent thickness of the beds, measured in the direction of maximum fold shortening",
         "A perfectly elliptical profile shape for all competent and incompetent levels of the fold"
       ],
       "c": 1,
-      "e": "Flexural slip: beds slide over one another (like a stack of cards) → true thickness preserved → parallel fold (Class 1B)."
+      "e": "Flexural-slip folding involves interbed displacement, primarily along bedding surfaces."
     },
     {
       "tid": 10,
@@ -1241,11 +1241,11 @@ QDB_EN[10] = {
       "opts": [
         "The direction perpendicular to tectonic transport, forming the intermediate Y axis of the ellipsoid",
         "The fold axis associated with shear in zones of oblique transpression",
-        "The direction of tectonic transport (parallel to X of the finite strain ellipsoid)",
+        "A stretching direction recorded by the fabric, interpreted with kinematic context",
         "The direction of σ2 (intermediate principal stress) in the principal stress frame"
       ],
       "c": 2,
-      "e": "Stretching lineation (L_s) // X = transport direction. Combined with foliation (XY plane) → complete kinematic framework."
+      "e": "A lineation alone does not give movement sense. Its relationship to transport and the finite-strain X axis depends on deformation mechanism and history."
     },
     {
       "tid": 10,
@@ -1347,12 +1347,12 @@ QDB_EN[10] = {
       "q": "The Hoek-Brown criterion (1980, 2002) for rock masses is:",
       "opts": [
         "σ1 = σ3 + UCS: a linear relation ignoring the nonlinearity of rock failure",
-        "σ1 = σ3 + σci(mi×σ3/σci + s)^a: a nonlinear parabolic criterion involving GSI, mi, and D",
+        "σ′₁ = σ′₃ + σci (mb σ′₃/σci + s)^a",
         "τ = C' + σn'×tan(φ'): a linear Mohr-Coulomb criterion in effective stresses for saturated rock",
         "σ1/σ3 = tan²(45°+φ/2) + 2C×tan(45°+φ/2)/σ3: an extension of Mohr-Coulomb without a rock mass parameter"
       ],
       "c": 1,
-      "e": "Hoek-Brown criterion: mb = mi × exp[(GSI−100)/(28−14D)], with s and a functions of GSI and D; σci is the uniaxial compressive strength (UCS) of the intact rock."
+      "e": "For a rock mass, mb, s and a are generalized-criterion parameters. mb is obtained from intact-rock mi, GSI and disturbance factor D."
     },
     {
       "tid": 10,
@@ -1374,7 +1374,7 @@ QDB_EN[10] = {
       "lvl": 3,
       "idx": 2,
       "uid": "en-10-043",
-      "q": "Fault-slip analysis (inversion of focal mechanisms) allows one to deduce:",
+      "q": "What can inversion of a fault-slip population estimate?",
       "opts": [
         "The Mw magnitude of earthquakes using the Wells & Coppersmith (1994) equations for rupture length",
         "The depth of the earthquake nucleation point from the density of seismicity in a given volume",
@@ -1422,12 +1422,12 @@ QDB_EN[10] = {
       "q": "The finite strain of a quartz crystal is measured by:",
       "opts": [
         "Optical birefringence (δ = n_max − n_min), which decreases in proportion to accumulated ductile strain",
-        "Grain shape (aspect ratio b/a by EBSD or optical microscope) giving the strain ratio X/Z",
+        "Marker geometry compared with a known or estimated initial shape",
         "Chemical composition (Al in ppm in quartz) giving crystallization pressure unrelated to strain",
         "Cathodoluminescence (CL) color: strained quartz → blue luminescence, weakly strained quartz → red"
       ],
       "c": 1,
-      "e": "Strained quartz: aspect ratio b/a (elongated grains) → finite strain ellipsoid Rs = X/Z (Ramsay's method)."
+      "e": "A grain aspect ratio does not directly give X/Z unless initial shape, orientation and recrystallization effects are constrained."
     },
     {
       "tid": 10,
@@ -1511,7 +1511,7 @@ QDB_EN[10] = {
       "lvl": 4,
       "idx": 1,
       "uid": "en-10-052",
-      "q": "Slope destabilization by creep in zones of lithostatic shear is modeled by:",
+      "q": "Which law can represent dislocation creep under suitable geological conditions?",
       "opts": [
         "Coulomb's law with zero residual cohesion: τ = σn × tan(φr), valid for overconsolidated clays",
         "Newton's law: τ = η × ε̇ (linear creep), typical of pure diffusion in the asthenosphere",
@@ -1544,12 +1544,12 @@ QDB_EN[10] = {
       "q": "The kinematics of 'slab rollback' subduction implies:",
       "opts": [
         "An increasing convergence velocity over time caused by the increasing density of the subducting slab",
-        "A retreat of the subduction trench and back-arc extension due to decreasing slab anchoring in the mantle",
+        "Trench retreat, often associated with back-arc extension",
         "A blockage of subduction and the formation of a frontal collision belt without back-arc extension",
         "An acceleration of the rise of the subducting slab, creating deeper eclogitic conditions"
       ],
       "c": 1,
-      "e": "Slab rollback: dense slab retreats → trench migrates → back-arc extension (back-arc basin). E.g., Tyrrhenian Basin, Aegean Sea."
+      "e": "Rollback results from slab dynamics and mantle interactions. Back-arc extension also depends on overriding-plate motion."
     },
     {
       "tid": 10,
@@ -1604,12 +1604,12 @@ QDB_EN[10] = {
       "q": "The calcite twinning paleopiezometer measures:",
       "opts": [
         "The fluid pressure in calcite veins at the time of their precipitation in open fractures",
-        "The minimum differential stress (σ1−σ3) that produced the twins: ≈10 MPa (thin twins) to ≈100 MPa (thick twins)",
+        "Constraints on paleostress using twin models and calibrations",
         "The deformation temperature from twinning kinetics, slower at low T° below 150°C",
         "The absolute age of deformation from thermochronological resetting linked to twin deformation"
       ],
       "c": 1,
-      "e": "Calcite twinning piezometry (Rowe & Rutter 1990): twin thickness → σd. <10 MPa: thin type-1 twins, >100 MPa: thick type-3 twins."
+      "e": "Twin thickness alone is not a universal stress scale. Temperature, strain, grain size and analytical method affect interpretation."
     },
     {
       "tid": 10,
@@ -1639,7 +1639,7 @@ QDB_EN[10] = {
         "Finite strain resulting from the accumulation of successive strain increments."
       ],
       "c": 3,
-      "e": "The distinction between coaxial deformation (pure shear) and non-coaxial deformation (simple shear) is fundamental — the kinematic vorticity number Wk (0=pure shear, 1=simple shear) quantifies the degree of rotation during deformation."
+      "e": "Finite strain results from successive increments. A final ellipsoid generally does not uniquely reconstruct the deformation path."
     }
   ]
 };

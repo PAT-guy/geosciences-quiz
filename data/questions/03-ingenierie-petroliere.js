@@ -224,11 +224,11 @@ QDB[3] = {
       "opts": [
         "Toujours égal à 1 : serait le cas d'un pétrole mort désaturé en gaz à la surface (pas in situ)",
         "Toujours < 1 : ce serait le cas d'une huile dégazée à la surface avec FVF < 1 (expansion de l'eau)",
-        "Toujours >1 in situ, car le pétrole contient du gaz dissous sous pression et se dilate par rapport à la surface",
+        "Le rapport du volume d’huile aux conditions du réservoir au volume d’huile aux conditions de référence",
         "Variable mais généralement < 0,9 : c'est le FVF de l'eau de formation (Bw ≈ 1,00-1,05, rarement < 1)"
       ],
       "c": 2,
-      "e": "Bo > 1 car in situ le pétrole contient du gaz dissous (sous pression) et est à T élevée."
+      "e": "Bo dépend de la pression, de la température et du gaz dissous. Une valeur supérieure à 1 est fréquente, mais ne constitue pas sa définition."
     },
     {
       "uid": "fr-03-020",
@@ -373,10 +373,10 @@ QDB[3] = {
         "Est une équation de Darcy reliant le débit à la perte de charge autour du puits",
         "Est la loi de Hooke appliquée à la déformation élastique de la roche réservoir",
         "Est l'équation d'état des gaz parfaits appliquée sans facteur de compressibilité Z",
-        "Est la relation P/Z = Pi/Zi×(1-Gp/G), dont la droite extrapolée donne les réserves G (GIIP)"
+        "P/Z = (Pi/Zi)(1 − Gp/G), où G est le volume initial de gaz en place"
       ],
       "c": 3,
-      "e": "MBE gaz : P/Z = Pi/Zi×(1-Gp/G). Extrapolation à P/Z = 0 → G (GIIP)."
+      "e": "Cette relation suppose notamment un réservoir volumétrique sans apport d’eau significatif. Le gaz en place n’est pas identique aux réserves récupérables."
     },
     {
       "uid": "fr-03-032",
@@ -440,7 +440,7 @@ QDB[3] = {
     },
     {
       "uid": "fr-03-037",
-      "q": "La récupération primaire par solutiongasdrive (expansion élastique) donne typiquement :",
+      "q": "La récupération primaire par entraînement au gaz dissous (solution-gas drive) donne typiquement :",
       "opts": [
         "60-80% : typique d'un gisement de gaz sous expansion élastique pure avec aquifère fort",
         "40-60% : typique d'un waterflooding très efficace dans un réservoir homogène bien balayé",
@@ -894,11 +894,11 @@ QDB_EN[3] = {
       "opts": [
         "Always equal to 1: this would be the case for dead oil degassed at surface (not in situ)",
         "Always < 1: this would be the case for oil degassed at surface with FVF < 1 (water expansion)",
-        "Reservoir oil volume divided by stock-tank oil volume.",
+        "The ratio of oil volume at reservoir conditions to oil volume at reference conditions",
         "Variable but generally < 0.9: this is the FVF of formation water (Bw ≈ 1.00-1.05, rarely < 1)"
       ],
       "c": 2,
-      "e": "Bo is oil volume at reservoir conditions divided by its stock-tank volume. Its value depends on pressure, temperature and dissolved gas. It should not be defined by an unconditional claim that it is always above one."
+      "e": "Bo depends on pressure, temperature and dissolved gas. Values above 1 are common, but do not define the factor."
     },
     {
       "tid": 3,
@@ -1079,10 +1079,10 @@ QDB_EN[3] = {
         "Is a Darcy equation relating flow rate to pressure drop around the well",
         "Is Hooke's law applied to the elastic deformation of the reservoir rock",
         "Is the ideal gas equation of state applied without a compressibility factor Z",
-        "Relates pressure decline to cumulative gas production."
+        "P/Z = (Pi/Zi)(1 − Gp/G), where G is initial gas in place"
       ],
       "c": 3,
-      "e": "Gas MBE: P/Z = Pi/Zi×(1-Gp/G). Extrapolation to P/Z = 0 → G (GIIP)."
+      "e": "This relation assumes, among other conditions, a volumetric reservoir without significant water influx. Gas in place is not the same as recoverable reserves."
     },
     {
       "tid": 3,
@@ -1164,7 +1164,7 @@ QDB_EN[3] = {
       "lvl": 3,
       "idx": 6,
       "uid": "en-03-037",
-      "q": "Primary recovery by solution gas drive (elastic expansion) typically gives:",
+      "q": "Primary recovery by solution-gas drive typically gives:",
       "opts": [
         "60-80%: typical of a gas field under pure elastic expansion with a strong aquifer",
         "40-60%: typical of highly efficient waterflooding in a well-swept homogeneous reservoir",

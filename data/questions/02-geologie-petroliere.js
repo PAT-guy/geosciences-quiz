@@ -66,11 +66,11 @@ QDB[2] = {
       "opts": [
         "Poreuse et perméable, favorable au stockage des HC",
         "Fracturée, laissant fuir les HC par les fractures ouvertes",
-        "Imperméable et plastique, pour éviter la fracturation et retenir les HC",
+        "De faible perméabilité et de pression d’entrée capillaire suffisante",
         "Riche en matière organique (TOC > 2%), donc une roche mère"
       ],
       "c": 2,
-      "e": "La couverture doit être imperméable et plastique pour ne pas se fracturer."
+      "e": "Une couverture retient les hydrocarbures si sa capacité capillaire et son intégrité mécanique sont adaptées. La plasticité n’est pas obligatoire."
     },
     {
       "uid": "fr-02-007",
@@ -79,10 +79,10 @@ QDB[2] = {
         ">40°API, pétrole très léger et fluide",
         "30-40°API, pétrole moyen, fluidité correcte",
         "20-30°API, pétrole moyen-lourd, production complexe",
-        "<20°API, pétrole lourd, production nécessitant l'EOR"
+        "Généralement inférieure à environ 20°API"
       ],
       "c": 3,
-      "e": "°API = 141,5/ρ - 131,5. Léger >40, moyen 20-40, lourd <20°API."
+      "e": "Les seuils dépendent de la classification. Un pétrole lourd ne nécessite pas systématiquement une technique de récupération améliorée."
     },
     {
       "uid": "fr-02-008",
@@ -187,10 +187,10 @@ QDB[2] = {
         "Le déplacement des HC dans le réservoir",
         "La remontée des HC directement vers la surface",
         "La migration des HC entre deux réservoirs distincts",
-        "L'expulsion des HC depuis la roche mère vers le réservoir"
+        "L’expulsion des hydrocarbures de la roche mère vers un milieu de migration"
       ],
       "c": 3,
-      "e": "La migration primaire (expulsion) est favorisée par la surpression de compaction et la génération de fluides. La migration secondaire suit les conduits poreux et les failles."
+      "e": "La migration secondaire transporte ensuite les hydrocarbures vers les accumulations ; le premier milieu atteint n’est pas nécessairement le réservoir final."
     },
     {
       "uid": "fr-02-017",
@@ -208,13 +208,13 @@ QDB[2] = {
       "uid": "fr-02-018",
       "q": "Le GOR (Gas Oil Ratio) d'un réservoir pétrolier mesure :",
       "opts": [
-        "La quantité de gaz dissous produite par baril d'huile",
+        "Le volume de gaz produit rapporté au volume de pétrole produit, aux conditions de référence",
         "La pression régnant dans le réservoir en profondeur",
         "La profondeur exacte à laquelle se trouve le réservoir",
         "La perméabilité relative mesurée du réservoir"
       ],
       "c": 0,
-      "e": "Le GOR conditionne le comportement du fluide en production (point de bulle, séparation gaz/huile) et la valeur économique du champ."
+      "e": "Le GOR de production inclut le gaz produit avec le pétrole ; il ne se limite pas nécessairement au gaz initialement dissous."
     },
     {
       "uid": "fr-02-019",
@@ -452,11 +452,11 @@ QDB[2] = {
       "opts": [
         "De l'eau douce météorique infiltrée, uniquement",
         "De l'eau de mer actuelle, récemment infiltrée dans la roche",
-        "Une saumure résiduelle à haute salinité, piégée depuis le dépôt",
+        "L’eau présente dans les pores, dont l’origine et la salinité dépendent de l’histoire du réservoir",
         "De l'eau produite uniquement par déhydratation des argiles"
       ],
       "c": 2,
-      "e": "La salinité de l'eau de formation (NaCl dominant, + Ca, Mg, SO₄) est mesurée par les logs de résistivité — donnée fondamentale pour l'interprétation pétrophysique."
+      "e": "Une eau de formation peut avoir subi mélange, circulation et réactions eau-roche. Elle n’est pas nécessairement une saumure restée piégée depuis le dépôt."
     },
     {
       "uid": "fr-02-039",
@@ -515,10 +515,10 @@ QDB[2] = {
         "Accumulation de gaz directement en surface du champ",
         "La migration progressive du gaz vers la couverture",
         "Une fracturation induite par la production intensive",
-        "Montée conique du gaz vers le puits, due au différentiel de pression"
+        "La déformation de l’interface gaz–huile vers l’intervalle producteur sous l’effet du soutirage"
       ],
       "c": 3,
-      "e": "Gas coning : gradient de pression → déformation de l'interface gaz-huile → irruption prématurée de gaz."
+      "e": "Un soutirage excessif peut entraîner la venue de gaz de la calotte vers les perforations. Le gaz n’a pas à remonter depuis le bas du réservoir."
     },
     {
       "uid": "fr-02-044",
@@ -657,12 +657,12 @@ QDB[2] = {
       "q": "Le concept de Net-to-Gross (N/G) en ingénierie de réservoir désigne :",
       "opts": [
         "La perméabilité nette mesurée du réservoir considéré",
-        "La proportion de sable réservoir dans l'épaisseur totale forée",
+        "La fraction de l’épaisseur totale considérée comme réservoir utile",
         "Le rapport huile/gaz effectivement produit en surface",
         "Le rapport entre porosité totale et porosité efficace"
       ],
       "c": 1,
-      "e": "Un N/G de 0,5 signifie que 50% de l'épaisseur forée est du sable réservoir — paramètre fondamental pour calculer les OGIP/OOIP."
+      "e": "Le net-to-gross dépend des critères de réservoir utile. Il ne désigne pas nécessairement une fraction sableuse : des réservoirs carbonatés existent aussi."
     },
     {
       "uid": "fr-02-056",
@@ -788,27 +788,27 @@ QDB[2] = {
     },
     {
       "uid": "fr-02-066",
-      "q": "Le modèle dual porosité (Warren-Root) sur un graphe de Horner montre :",
+      "q": "Quelle signature peut présenter un réservoir dual-porosité de Warren–Root sur une courbe de dérivée de pression ?",
       "opts": [
         "Une seule droite de pente m correspondant à un aquifère homogène sans double porosité (Theis classique)",
         "Une courbe exponentielle décroissante sans plateau : caractéristique d'un puits en régime transitoire simple",
         "Une droite de pente 2m caractéristique d'un puits à proximité d'une barrière imperméable (faille étanche)",
-        "Deux droites de pente m séparées par une vallée (S-shape) indiquant le transfert matrice→fracture (Warren-Root)"
+        "Un creux de la dérivée de pression associé au transfert matrice–fractures"
       ],
       "c": 3,
-      "e": "Warren-Root : deux droites de pente m séparées par un plateau horizontal (transfert matrice→fracture)."
+      "e": "Dans un modèle dual-porosité idéalisé, la dérivée peut présenter deux régimes radiaux séparés par un creux de transition. La signature dépend aussi des conditions de mesure."
     },
     {
       "uid": "fr-02-067",
       "q": "Le simulateur compositional est nécessaire quand :",
       "opts": [
         "Le réservoir ne contient que de l'eau de formation",
-        "Le fluide de réservoir a une composition chimique complexe",
+        "Quand les échanges entre composants et le comportement de phase doivent être explicitement représentés",
         "Le réservoir présente une géométrie particulièrement simple",
         "Le GOR mesuré demeure parfaitement constant dans le temps"
       ],
       "c": 1,
-      "e": "Simulateur compositional : suit chaque composant (C1...C10+) via PR-EOS. Nécessaire pour gaz condensat et EOR CO₂."
+      "e": "La complexité de composition seule ne suffit pas à imposer un modèle compositionnel. Les phénomènes étudiés et la précision recherchée guident le choix."
     },
     {
       "uid": "fr-02-068",
@@ -816,11 +816,11 @@ QDB[2] = {
       "opts": [
         "Estimer les réserves du champ, sans aucune donnée de production",
         "Calculer uniquement le STOIIP initial déjà connu du champ",
-        "Ajuster les paramètres incertains (perméabilité, porosité, position des failles)",
+        "Ajuster des paramètres incertains pour reproduire les pressions et productions observées",
         "Optimiser uniquement la position future des nouveaux puits"
       ],
       "c": 2,
-      "e": "L'history matching consiste à ajuster kx, ky, kz, φ et la position des failles pour reproduire les historiques de production observés (débits, GOR, WOR, pressions)."
+      "e": "Le calage historique peut admettre plusieurs modèles compatibles avec les données. Un bon ajustement ne garantit pas une prévision unique."
     },
     {
       "uid": "fr-02-069",
@@ -1126,27 +1126,27 @@ QDB[2] = {
     },
     {
       "uid": "fr-02-094",
-      "q": "La datation des huiles par biomarqueurs moléculaires (âge source) est possible grâce à :",
+      "q": "Comment les stéranes et hopanes peuvent-ils renseigner sur la maturité thermique d’une huile ?",
       "opts": [
         "La radioactivité naturelle des hydrocarbures eux-mêmes produits",
         "Les isotopes du carbone inorganique dissous dans l'huile",
         "Les minéraux authigènes précipités directement dans l'huile",
-        "L'évolution stéréochimique des stéranes/hopanes avec la maturité"
+        "L’évolution stéréochimique des stéranes et hopanes au cours de la maturation"
       ],
       "c": 3,
-      "e": "Le rapport stéranes 20S/(20S+20R) augmente avec la maturité de 0 (immature) à ~0,55 (équilibre thermodynamique) — outil de corrélation source-huile et d'estimation de maturité."
+      "e": "Ces rapports servent d’indicateurs de maturité sous certaines conditions ; ils ne donnent pas directement l’âge absolu de la roche mère."
     },
     {
       "uid": "fr-02-095",
       "q": "Le concept de critical moment dans un système pétrolier désigne :",
       "opts": [
-        "Le moment où tous les éléments du système sont simultanément opérationnels",
+        "Le temps choisi pour représenter au mieux la génération, la migration et l’accumulation des hydrocarbures",
         "La période de production maximale atteinte par le champ",
         "L'âge de la roche mère, uniquement, sans autre facteur",
         "La date de forage du tout premier puits exploratoire"
       ],
       "c": 0,
-      "e": "Si le piège se forme après la migration (trap formed too late) ou si la couverture est érodée avant la découverte, le système échoue même avec tous les autres éléments présents."
+      "e": "Le critical moment est un repère de synthèse du système pétrolier ; ses éléments n’ont pas tous à se former simultanément."
     }
   ]
 };
@@ -1237,11 +1237,11 @@ QDB_EN[2] = {
       "opts": [
         "Porous and permeable, favorable to hydrocarbon storage",
         "Fractured, allowing hydrocarbons to leak through open fractures",
-        "Impermeable and plastic, to avoid fracturing and retain hydrocarbons",
+        "Of low permeability with sufficient capillary entry pressure",
         "Rich in organic matter (TOC > 2%), i.e. a source rock"
       ],
       "c": 2,
-      "e": "The seal must be impermeable and plastic so that it does not fracture."
+      "e": "A seal retains hydrocarbons when capillary capacity and mechanical integrity are adequate. Plasticity is not mandatory."
     },
     {
       "tid": 2,
@@ -1253,10 +1253,10 @@ QDB_EN[2] = {
         ">40°API, a very light and fluid oil",
         "30-40°API, a medium oil, with adequate fluidity",
         "20-30°API, a medium-heavy oil, complex to produce",
-        "<20°API, a heavy oil, requiring EOR for production"
+        "Generally below about 20°API"
       ],
       "c": 3,
-      "e": "°API = 141.5/ρ - 131.5. Light >40, medium 20-40, heavy <20°API."
+      "e": "Thresholds depend on classification. Heavy oil does not invariably require enhanced recovery."
     },
     {
       "tid": 2,
@@ -1388,10 +1388,10 @@ QDB_EN[2] = {
         "The movement of hydrocarbons within the reservoir",
         "The direct rise of hydrocarbons toward the surface",
         "The migration of hydrocarbons between two distinct reservoirs",
-        "The expulsion of hydrocarbons from the source rock into the reservoir"
+        "Expulsion of hydrocarbons from source rock into a migration pathway"
       ],
       "c": 3,
-      "e": "Primary migration (expulsion) is favored by compaction overpressure and fluid generation. Secondary migration follows porous conduits and faults."
+      "e": "Secondary migration then transports hydrocarbons toward accumulations; the first medium reached need not be the final reservoir."
     },
     {
       "tid": 2,
@@ -1415,13 +1415,13 @@ QDB_EN[2] = {
       "uid": "en-02-018",
       "q": "The GOR (Gas-Oil Ratio) of a petroleum reservoir measures:",
       "opts": [
-        "The amount of dissolved gas produced per barrel of oil",
+        "Produced gas volume divided by produced oil volume, at reference conditions",
         "The pressure prevailing in the reservoir at depth",
         "The exact depth at which the reservoir is located",
         "The measured relative permeability of the reservoir"
       ],
       "c": 0,
-      "e": "GOR governs the fluid's behavior during production (bubble point, gas/oil separation) and the field's economic value."
+      "e": "Producing GOR includes gas produced with oil; it is not necessarily restricted to gas initially dissolved in oil."
     },
     {
       "tid": 2,
@@ -1719,11 +1719,11 @@ QDB_EN[2] = {
       "opts": [
         "Infiltrated meteoric fresh water, only",
         "Present-day seawater, recently infiltrated into the rock",
-        "A residual, highly saline brine, trapped since deposition",
+        "Water in the pore space, with origin and salinity controlled by reservoir history",
         "Water produced solely by the dehydration of clays"
       ],
       "c": 2,
-      "e": "The salinity of formation water (dominated by NaCl, plus Ca, Mg, SO₄) is measured with resistivity logs — fundamental data for petrophysical interpretation."
+      "e": "Formation water may have undergone mixing, circulation and water-rock reactions. It need not be brine trapped since deposition."
     },
     {
       "tid": 2,
@@ -1797,10 +1797,10 @@ QDB_EN[2] = {
         "Gas accumulation directly at the surface of the field",
         "The progressive migration of gas toward the seal",
         "Fracturing induced by intensive production",
-        "Gas is drawn toward the producing interval."
+        "Deformation of the gas–oil interface toward the producing interval during withdrawal"
       ],
       "c": 3,
-      "e": "Gas coning: pressure gradient → deformation of the gas-oil interface → premature gas breakthrough."
+      "e": "Excessive withdrawal can draw gas from the gas cap toward perforations. The mechanism does not require gas to rise from below the reservoir."
     },
     {
       "tid": 2,
@@ -1975,12 +1975,12 @@ QDB_EN[2] = {
       "q": "The Net-to-Gross (N/G) concept in reservoir engineering refers to:",
       "opts": [
         "The net measured permeability of the reservoir considered",
-        "The proportion of reservoir sand within the total drilled thickness",
+        "The fraction of gross thickness classified as net reservoir",
         "The oil/gas ratio actually produced at the surface",
         "The ratio between total porosity and effective porosity"
       ],
       "c": 1,
-      "e": "An N/G of 0.5 means that 50% of the drilled thickness is reservoir sand — a fundamental parameter for calculating OGIP/OOIP."
+      "e": "Net-to-gross depends on net-reservoir cutoffs. It is not necessarily a sand fraction: carbonate reservoirs also exist."
     },
     {
       "tid": 2,
@@ -2139,15 +2139,15 @@ QDB_EN[2] = {
       "lvl": 3,
       "idx": 4,
       "uid": "en-02-066",
-      "q": "The dual-porosity model (Warren-Root) on a Horner plot shows:",
+      "q": "What signature can a Warren–Root dual-porosity reservoir show on a pressure-derivative plot?",
       "opts": [
         "A single straight line of slope m, corresponding to a homogeneous aquifer with no dual porosity (classic Theis)",
         "A decreasing exponential curve with no plateau: characteristic of a well in simple transient flow",
         "A straight line of slope 2m, characteristic of a well near an impermeable barrier (sealing fault)",
-        "Two straight lines of slope m separated by a dip (S-shape), indicating matrix-to-fracture transfer (Warren-Root)"
+        "A pressure-derivative dip associated with matrix–fracture transfer"
       ],
       "c": 3,
-      "e": "Warren-Root: two straight lines of slope m separated by a horizontal plateau (matrix-to-fracture transfer)."
+      "e": "In an idealized dual-porosity model, the derivative can show two radial-flow regimes separated by a transition dip. The signature also depends on measurement conditions."
     },
     {
       "tid": 2,
@@ -2157,12 +2157,12 @@ QDB_EN[2] = {
       "q": "A compositional simulator is required when:",
       "opts": [
         "The reservoir contains only formation water",
-        "The reservoir fluid has a complex chemical composition",
+        "When component transfer and phase behavior must be explicitly represented",
         "The reservoir has a particularly simple geometry",
         "The measured GOR remains perfectly constant over time"
       ],
       "c": 1,
-      "e": "Compositional simulator: tracks each component (C1...C10+) via the Peng-Robinson EOS. Required for gas condensate and CO₂ EOR."
+      "e": "Compositional complexity alone does not require compositional simulation. The modeled processes and desired accuracy guide model choice."
     },
     {
       "tid": 2,
@@ -2173,11 +2173,11 @@ QDB_EN[2] = {
       "opts": [
         "Estimating the field's reserves, without any production data",
         "Calculating only the field's already-known initial STOIIP",
-        "Adjusting the uncertain parameters (permeability, porosity, fault position)",
+        "Adjust uncertain parameters to reproduce observed pressures and production",
         "Optimizing only the future position of the new wells"
       ],
       "c": 2,
-      "e": "History matching consists of adjusting kx, ky, kz, φ, and fault positions to reproduce observed production histories (rates, GOR, WOR, pressures)."
+      "e": "Several models may fit historical data. A good match does not guarantee a unique forecast."
     },
     {
       "tid": 2,
@@ -2561,15 +2561,15 @@ QDB_EN[2] = {
       "lvl": 4,
       "idx": 13,
       "uid": "en-02-094",
-      "q": "Dating oils by molecular biomarkers (source age) is possible thanks to:",
+      "q": "How can steranes and hopanes constrain an oil’s thermal maturity?",
       "opts": [
         "The natural radioactivity of the hydrocarbons themselves",
         "The isotopes of inorganic carbon dissolved in the oil",
         "Authigenic minerals precipitated directly within the oil",
-        "The stereochemical evolution of steranes/hopanes with maturity"
+        "Stereochemical evolution of steranes and hopanes during maturation"
       ],
       "c": 3,
-      "e": "The sterane 20S/(20S+20R) ratio increases with maturity from 0 (immature) to ~0.55 (thermodynamic equilibrium) — a tool for source-oil correlation and maturity estimation."
+      "e": "These ratios are maturity indicators under suitable conditions; they do not directly give the source rock’s absolute age."
     },
     {
       "tid": 2,
@@ -2578,13 +2578,13 @@ QDB_EN[2] = {
       "uid": "en-02-095",
       "q": "The concept of critical moment in a petroleum system refers to:",
       "opts": [
-        "The moment when all elements of the system are simultaneously operative",
+        "The time chosen to best represent hydrocarbon generation, migration and accumulation",
         "The period of maximum production reached by the field",
         "The age of the source rock, only, with no other factor",
         "The date on which the very first exploration well was drilled"
       ],
       "c": 0,
-      "e": "If the trap forms after migration (trap formed too late) or if the seal is eroded before discovery, the system fails even with every other element present."
+      "e": "The critical moment is a synthesis reference for a petroleum system; its elements need not all form simultaneously."
     }
   ]
 };

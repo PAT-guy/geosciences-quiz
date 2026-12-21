@@ -4,13 +4,13 @@ QDB[13] = {
       "uid": "fr-13-001",
       "q": "Un essai SPT mesure :",
       "opts": [
-        "Le nombre de coups N pour enfoncer une carotte de 30 cm, indicateur de la densité relative du sable",
+        "Le nombre de coups pour les 30 derniers centimètres de pénétration, après 15 cm de mise en place",
         "La pression de préconsolidation à partir de courbes de compressibilité obtenues in situ par battage",
         "La perméabilité in situ par mesure du temps de remontée du niveau d'eau après pompage dans le forage",
         "La teneur en eau naturelle du sol par pesée d'un échantillon avant et après séchage en laboratoire"
       ],
       "c": 0,
-      "e": "N_SPT est corrélé à φ' pour les sables et à Cu pour les argiles — utilisé massivement en géotechnique internationale."
+      "e": "Le SPT utilise un carottier fendu. La valeur N correspond normalement à la somme des coups sur les deuxième et troisième incréments de 15 cm, avec corrections et règles de refus selon le protocole."
     },
     {
       "uid": "fr-13-002",
@@ -235,12 +235,12 @@ QDB[13] = {
       "q": "La norme NF P 94-500 structure les missions géotechniques en :",
       "opts": [
         "Uniquement deux phases : les études avant travaux et le suivi pendant l'exécution du chantier",
-        "G1 (études préliminaires), G2 (étude géotechnique de projet), G3 (exécution), G4 (diagnostic)",
+        "G1 : étude préalable ; G2 : conception ; G3 : étude et suivi d’exécution ; G4 : supervision ; G5 : diagnostic",
         "Trois niveaux de risque uniquement, sans distinction entre les phases d'étude et d'exécution",
         "Des phases libres sans nomenclature normalisée, laissées à l'appréciation de chaque bureau d'études"
       ],
       "c": 1,
-      "e": "NF P 94-500 (2013) définit une chaîne géotechnique obligatoire pour tous les projets de construction en France, réduisant les sinistres."
+      "e": "La NF P 94-500 définit ces missions géotechniques. Leur prescription dépend du projet, du cadre réglementaire et des contrats."
     },
     {
       "uid": "fr-13-021",
@@ -271,12 +271,12 @@ QDB[13] = {
       "q": "Le programme de reconnaissance géotechnique pour un bâtiment de 5000 m² doit prévoir :",
       "opts": [
         "Un seul sondage central, suffisant quelle que soit la surface ou la complexité géologique",
-        "Environ 1 sondage tous les 500–1000 m² selon la complexité géologique, avec au moins 3 sondages minimum",
+        "Un programme adapté à la géologie, à l’emprise, aux charges et aux risques du projet",
         "Des sondages uniquement aux coins, sans couverture du centre de l'emprise du bâtiment",
         "Des sondages tous les 100 m² systématiquement, quel que soit le contexte géologique local"
       ],
       "c": 1,
-      "e": "NF P 94-500 et EC7 recommandent une maille adaptée à la variabilité géologique et à la taille des ouvrages — le sous-dimensionnement cause des sinistres."
+      "e": "Un nombre universel de sondages ne peut pas être fixé à partir de la seule surface du bâtiment. Leur nature, profondeur et répartition résultent des objectifs de reconnaissance."
     },
     {
       "uid": "fr-13-024",
@@ -418,11 +418,11 @@ QDB[13] = {
       "opts": [
         "Nécessite un soutènement en béton projeté après chaque volée d'abattage",
         "Ne peut être utilisé que dans les massifs rocheux durs, jamais dans les sols meubles",
-        "Excave et pose son soutènement (voussoirs) de façon mécanisée et continue",
+        "Excave mécaniquement ; le mode de soutènement dépend du type de machine et du terrain",
         "Exclut tout suivi des convergences pendant le creusement"
       ],
       "c": 2,
-      "e": "Le tunnelier (TBM) mécanise l'excavation et la pose immédiate d'un revêtement en voussoirs de façon continue, alors que la NATM procède par cycles abattage/soutènement adaptés au comportement du terrain."
+      "e": "Tous les tunneliers ne posent pas des voussoirs et les opérations ne sont pas nécessairement simultanées ou continues. Il existe notamment des machines ouvertes et des boucliers."
     },
     {
       "uid": "fr-13-036",
@@ -466,11 +466,11 @@ QDB[13] = {
       "opts": [
         "Uniquement la résistance non drainée Cu, sans distinction entre les phases de chargement",
         "Les paramètres en contraintes totales c et φ, obtenus sans mesure de la pression interstitielle",
-        "Les paramètres c' et φ' en termes de contraintes effectives et le paramètre de Skempton B",
+        "Les paramètres de résistance en contraintes effectives, grâce à la mesure de pression interstitielle",
         "La perméabilité du sol, déduite du temps de consolidation observé pendant l'essai"
       ],
       "c": 2,
-      "e": "L'essai CU permet d'obtenir c' et φ' (paramètres de résistance à long terme) via les chemins de contraintes effectives."
+      "e": "Dans l’essai consolidé non drainé, la mesure de pression permet de passer aux contraintes effectives. Le coefficient B sert notamment à vérifier la saturation, sans être l’objectif principal de la résistance au cisaillement."
     },
     {
       "uid": "fr-13-040",
@@ -489,12 +489,12 @@ QDB[13] = {
       "q": "Le béton projeté (shotcrete) en soutènement de tunnel est dimensionné selon :",
       "opts": [
         "Uniquement l'ouverture de la section, sans tenir compte de la qualité du massif rocheux",
-        "L'épaisseur nécessaire pour reprendre les convergences de la cavité sans rupture, en fonction du RMR/Q system",
+        "Les charges, les déformations et les mécanismes de rupture attendus, avec les caractéristiques du massif",
         "Le module d'Young du béton seul, indépendamment des convergences mesurées en paroi",
         "La pression hydrostatique de l'eau, seule sollicitation prise en compte dans le dimensionnement"
       ],
       "c": 1,
-      "e": "L'épaisseur de shotcrete (5–30 cm) est calée sur les classifications RMR (Bieniawski) ou Q (Barton) et sur les mesures d'auscultation (convergence)."
+      "e": "RMR et Q peuvent orienter un prédimensionnement. Le dimensionnement doit aussi vérifier la résistance, les déformations, l’adhérence et les conditions d’exécution."
     },
     {
       "uid": "fr-13-042",
@@ -1010,13 +1010,13 @@ QDB_EN[13] = {
       "uid": "en-13-003",
       "q": "An SPT test measures:",
       "opts": [
-        "The blow count N required to drive a 30-cm sampler, an indicator of the relative density of the sand",
+        "The blow count for the final 30 cm of penetration, after 15 cm of seating",
         "The preconsolidation pressure from compressibility curves obtained in situ by hammering",
         "The in situ permeability by measuring the time for water level recovery after pumping in the borehole",
         "The natural water content of the soil by weighing a sample before and after laboratory drying"
       ],
       "c": 0,
-      "e": "N_SPT is correlated with φ' for sands and with Cu for clays — used extensively in geotechnical practice worldwide."
+      "e": "SPT uses a split-spoon sampler. N normally sums blows for the second and third 15 cm increments, with corrections and refusal rules determined by the protocol."
     },
     {
       "tid": 13,
@@ -1086,12 +1086,12 @@ QDB_EN[13] = {
       "q": "Standard NF P 94-500 structures geotechnical assignments into:",
       "opts": [
         "Only two phases: pre-construction studies and monitoring during execution",
-        "G1 (preliminary studies), G2 (project geotechnical study), G3 (execution), G4 (supervision/diagnostic)",
+        "G1: preliminary study; G2: design; G3: execution study and monitoring; G4: supervision; G5: diagnosis",
         "Three risk levels only, without distinguishing between study and execution phases",
         "Free-form phases with no standardized nomenclature, left to each consulting firm's discretion"
       ],
       "c": 1,
-      "e": "NF P 94-500 (2013) defines a mandatory geotechnical chain for all construction projects in France, reducing claims and failures."
+      "e": "NF P 94-500 defines these geotechnical assignments. Their prescription depends on the project, regulations and contracts."
     },
     {
       "tid": 13,
@@ -1207,11 +1207,11 @@ QDB_EN[13] = {
       "opts": [
         "Only the undrained strength Cu, without distinguishing between loading phases",
         "The total-stress parameters c and φ, obtained without pore pressure measurement",
-        "The parameters c' and φ' in terms of effective stress and Skempton's B parameter",
+        "Effective-stress strength parameters using pore-pressure measurements",
         "The soil permeability, deduced from the observed consolidation time during the test"
       ],
       "c": 2,
-      "e": "The CU test yields c' and φ' (long-term strength parameters) via the effective stress paths."
+      "e": "In a consolidated-undrained test, pore-pressure measurements allow effective-stress interpretation. The B coefficient notably checks saturation; it is not the main shear-strength result."
     },
     {
       "tid": 13,
@@ -1371,12 +1371,12 @@ QDB_EN[13] = {
       "q": "Shotcrete used for tunnel support is designed according to:",
       "opts": [
         "Only the opening size of the section, without considering rock mass quality",
-        "The thickness required to resist cavity convergence without failure, as a function of the RMR/Q system",
+        "Expected loads, deformations and failure mechanisms, together with rock-mass characteristics",
         "The Young's modulus of the concrete alone, independent of the convergence measured at the wall",
         "The hydrostatic water pressure, the only load considered in the design"
       ],
       "c": 1,
-      "e": "Shotcrete thickness (5–30 cm) is calibrated against the RMR (Bieniawski) or Q (Barton) classifications and against monitoring data (convergence)."
+      "e": "RMR and Q can guide preliminary sizing. Design must also check strength, deformation, adhesion and construction conditions."
     },
     {
       "tid": 13,
@@ -1416,12 +1416,12 @@ QDB_EN[13] = {
       "q": "A geotechnical investigation program for a 5,000 m² building must include:",
       "opts": [
         "A single central borehole, sufficient regardless of the surface area or geological complexity",
-        "About 1 borehole per 500–1,000 m² depending on geological complexity, with at least 3 boreholes minimum",
+        "A program adapted to geology, footprint, loads and project risks",
         "Boreholes only at the corners, without covering the center of the building footprint",
         "Boreholes every 100 m² systematically, regardless of local geological context"
       ],
       "c": 1,
-      "e": "NF P 94-500 and EC7 recommend a spacing suited to geological variability and structure size — under-investigation causes structural failures."
+      "e": "A universal borehole count cannot be specified from building area alone. Investigation objectives determine methods, depth and distribution."
     },
     {
       "tid": 13,
@@ -1811,11 +1811,11 @@ QDB_EN[13] = {
       "opts": [
         "Requires shotcrete support after each blasting round",
         "Can only be used in hard rock masses, never in loose soils",
-        "Mechanizes excavation, with lining installation depending on machine type.",
+        "Excavates mechanically; support method depends on machine type and ground",
         "Excludes any convergence monitoring during excavation"
       ],
       "c": 2,
-      "e": "The TBM mechanizes excavation and the immediate, continuous installation of a segmental lining, whereas the NATM proceeds through blasting/support cycles adapted to the ground's behavior."
+      "e": "Not all TBMs install segments, and operations are not necessarily simultaneous or continuous. Types notably include open machines and shields."
     }
   ],
   "3": [

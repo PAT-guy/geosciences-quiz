@@ -570,15 +570,15 @@ QDB[4] = {
     },
     {
       "uid": "fr-04-048",
-      "q": "La biozonation aux nannofossiles calcaires du Paléogène atteint une résolution de :",
+      "q": "Que faut-il préciser à propos de la biozonation aux nannofossiles calcaires du Paléogène ?",
       "opts": [
         "10-20 Ma par biozone : précision des macrofossiles de vertébrés, beaucoup moins précis que les nannofossiles",
-        "0,3 à 1,5 Ma par biozone (zones NP/NN de Martini), combinable à la magnétostratigraphie pour affiner la résolution",
+        "Elle varie selon les biozones et leur calibration ; les zones NP concernent le Paléogène",
         "50-100 Ma par biozone : précision des étages de l'Archéen, impossibles à subdiviser par biozonation",
         "< 10 000 ans par biozone : résolution de la dendrochronologie ou de la cyclostratigraphie varves, non biozonation"
       ],
       "c": 1,
-      "e": "Nannofossiles (NP1-NP25 pour le Paléogène) : biozones de 0,5-3 Ma. Combinées à magnéto et cyclostratigraphie → résolution 10-100 ka."
+      "e": "Dans la zonation de Martini, NP correspond au Paléogène et NN au Néogène. La durée des biozones varie ; une résolution unique ne peut pas être garantie."
     },
     {
       "uid": "fr-04-049",
@@ -716,15 +716,15 @@ QDB[4] = {
   "3": [
     {
       "uid": "fr-04-060",
-      "q": "La méthode Re-Os sur molybdénite sédimentaire date :",
+      "q": "Que peut dater la méthode Re–Os dans des sédiments marins riches en matière organique ?",
       "opts": [
         "Uniquement les roches ignées basiques (gabbros, basaltes) riches en rhénium (Re) sidérophile",
         "L'âge de déformation ductile lors du pic métamorphique, non la cristallisation initiale",
-        "L'âge de précipitation diagénétique, avec Os initial reflétant la composition de l'eau de mer",
+        "L’âge du dépôt, si les conditions isotopiques initiales et la fermeture du système sont adéquates",
         "L'âge de fossilisation diagénétique lors de l'enfouissement des organismes dans les sédiments"
       ],
       "c": 2,
-      "e": "Re-Os (¹⁸⁷Re→¹⁸⁷Os, t½=41,6 Ga) : date la formation diagénétique. (⁸⁷Os/¹⁸⁸Os)₀ = composition eau de mer."
+      "e": "Les isochrones Re–Os des sédiments marins riches en matière organique peuvent fournir un âge de dépôt. La molybdénite est habituellement datée pour son âge de cristallisation."
     },
     {
       "uid": "fr-04-061",
@@ -776,15 +776,15 @@ QDB[4] = {
     },
     {
       "uid": "fr-04-065",
-      "q": "L'anomalie SHURAM (Édiacarien, ~580 Ma) est interprétée comme :",
+      "q": "Quelle hypothèse a été proposée pour expliquer l’excursion isotopique de Shuram ?",
       "opts": [
         "Une glaciation globale de type Snowball Earth (720-635 Ma), bien antérieure à l'anomalie SHURAM",
         "L'apparition des tout premiers coraux constructeurs de récifs, bien après le Précambrien",
         "Une simple erreur analytique de mesure isotopique sans signification paléoenvironnementale",
-        "L'oxydation d'un immense réservoir de matière organique dissoute dans l'océan précambrien"
+        "L’oxydation d’un important réservoir de carbone organique dissous"
       ],
       "c": 3,
-      "e": "SHURAM/Wonoka : plus grande excursion δ¹³C négatif du Précambrien (-12‰). Hypothèse : oxydation d'un gigantesque réservoir de DOC."
+      "e": "L’origine de l’excursion de Shuram reste débattue ; des processus diagénétiques et des changements du cycle du carbone sont également discutés."
     },
     {
       "uid": "fr-04-066",
@@ -1030,15 +1030,15 @@ QDB[4] = {
     },
     {
       "uid": "fr-04-086",
-      "q": "La décomposition du signal δ¹⁸O benthique nécessite :",
+      "q": "Comment peut-on séparer les effets de température et de composition de l’eau dans le δ¹⁸O benthique ?",
       "opts": [
         "N'est pas possible : le δ¹⁸O benthique reflète uniquement le volume de glace",
-        "Nécessite la combinaison avec le rapport Mg/Ca, qui isole l'effet de température",
+        "Le combiner à un indicateur de température indépendant, par exemple Mg/Ca après calibration",
         "Est directe et triviale, sans recours à un proxy de température complémentaire",
         "N'est utile que pour le Quaternaire récent, pas pour le Cénozoïque ancien"
       ],
       "c": 1,
-      "e": "Le δ¹⁸O benthique = f(T°) + f(volume de glace). Le Mg/Ca (paléothermomètre indépendant de la température) permet de déconvoluer ce signal composite pour isoler le volume de glace — essentiel pour les reconstructions paléoclimatiques."
+      "e": "Le δ¹⁸O benthique dépend de la température et de la composition isotopique de l’eau. Mg/Ca est une approche possible, avec ses propres effets parasites."
     },
     {
       "uid": "fr-04-087",
@@ -1879,15 +1879,15 @@ QDB_EN[4] = {
       "lvl": 2,
       "idx": 8,
       "uid": "en-04-048",
-      "q": "Calcareous nannofossil biozonation of the Paleogene achieves a resolution of:",
+      "q": "What should be specified about Paleogene calcareous nannofossil biozonation?",
       "opts": [
         "10-20 Myr per biozone: the precision of vertebrate macrofossils, far less precise than nannofossils",
-        "0.3 to 1.5 Myr per biozone (Martini's NP/NN zones), which can be combined with magnetostratigraphy to refine resolution",
+        "It varies with biozones and calibration; NP zones apply to the Paleogene",
         "50-100 Myr per biozone: the precision of Archean stages, impossible to subdivide by biozonation",
         "<10,000 years per biozone: the resolution of dendrochronology or varve cyclostratigraphy, not biozonation"
       ],
       "c": 1,
-      "e": "Nannofossils (NP1-NP25 for the Paleogene): biozones of 0.5-3 Myr. Combined with magneto- and cyclostratigraphy → resolution of 10-100 kyr."
+      "e": "In Martini zonation, NP applies to the Paleogene and NN to the Neogene. Biozone duration varies; no single resolution is guaranteed."
     },
     {
       "tid": 4,
@@ -2061,15 +2061,15 @@ QDB_EN[4] = {
       "lvl": 3,
       "idx": 0,
       "uid": "en-04-060",
-      "q": "The Re-Os method on sedimentary molybdenite dates:",
+      "q": "What can Re–Os dating constrain in organic-rich marine sediments?",
       "opts": [
         "Only basic igneous rocks (gabbros, basalts) rich in siderophile rhenium (Re)",
         "The age of ductile deformation during peak metamorphism, not the initial crystallization",
-        "The age of diagenetic precipitation, with the initial Os reflecting the composition of seawater",
+        "Depositional age, if initial isotopic conditions and system closure are adequate",
         "The age of diagenetic fossilization during the burial of organisms in sediment"
       ],
       "c": 2,
-      "e": "Re-Os (¹⁸⁷Re→¹⁸⁷Os, t½=41.6 Gyr): dates diagenetic formation. (⁸⁷Os/¹⁸⁸Os)₀ = seawater composition."
+      "e": "Re–Os isochrons of organic-rich marine sediments can yield depositional ages. Molybdenite is ordinarily dated for its crystallization age."
     },
     {
       "tid": 4,
@@ -2136,15 +2136,15 @@ QDB_EN[4] = {
       "lvl": 3,
       "idx": 5,
       "uid": "en-04-065",
-      "q": "The SHURAM anomaly (Ediacaran, ~580 Ma) is interpreted as:",
+      "q": "Which hypothesis has been proposed to explain the Shuram isotope excursion?",
       "opts": [
         "A global Snowball Earth-type glaciation (720-635 Ma), well before the SHURAM anomaly",
         "The appearance of the very first reef-building corals, long after the Precambrian",
         "A simple analytical error in isotopic measurement, with no paleoenvironmental significance",
-        "The oxidation of an immense reservoir of dissolved organic matter in the Precambrian ocean"
+        "Oxidation of a large dissolved organic-carbon reservoir"
       ],
       "c": 3,
-      "e": "SHURAM/Wonoka: the largest negative δ¹³C excursion of the Precambrian (-12‰). Hypothesis: oxidation of a gigantic reservoir of dissolved organic carbon (DOC)."
+      "e": "The origin of the Shuram excursion remains debated; diagenetic processes and carbon-cycle changes are also discussed."
     },
     {
       "tid": 4,
@@ -2453,15 +2453,15 @@ QDB_EN[4] = {
       "lvl": 4,
       "idx": 6,
       "uid": "en-04-086",
-      "q": "Deconvolving the benthic δ¹⁸O signal requires:",
+      "q": "How can temperature and water-composition effects in benthic δ¹⁸O be separated?",
       "opts": [
         "It is not possible: benthic δ¹⁸O reflects only ice volume",
-        "It requires combining it with the Mg/Ca ratio, which isolates the temperature effect",
+        "Combine it with an independent temperature proxy, such as calibrated Mg/Ca",
         "It is direct and trivial, without resorting to a complementary temperature proxy",
         "It is useful only for the recent Quaternary, not for the older Cenozoic"
       ],
       "c": 1,
-      "e": "Benthic δ¹⁸O = f(T°) + f(ice volume). Mg/Ca (a temperature-independent paleothermometer) makes it possible to deconvolve this composite signal to isolate ice volume — essential for paleoclimatic reconstructions."
+      "e": "Benthic δ¹⁸O depends on temperature and water isotope composition. Mg/Ca is one possible approach, with its own confounding factors."
     },
     {
       "tid": 4,
