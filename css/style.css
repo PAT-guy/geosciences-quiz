@@ -2298,3 +2298,36 @@ header, .hero { background: #112f36; }
 #s-quiz .lt { min-height: 32px; }
 #s-quiz .lt.active { background: #112f36; color: #ffda92; }
 #s-quiz .qbadge:not(:empty) { text-shadow: 0 1px 3px #162525; }
+
+/* Fiches de cours et travaux pratiques */
+#s-fiches :is(select,.btn-p) { border-radius: 8px; max-width: 100%; min-height: 42px; }
+#s-fiches div:has(> select) { min-width: 0; max-width: 100%; }
+#s-fiches .btn-p { background: #12363c; color: #ffda92; }
+.fiche-card { border: 1px solid var(--lt-border); border-radius: 14px; }
+.fiche-hdr { background: #12363c; color: #fff6de; border-radius: 13px 13px 0 0; padding: 18px; }
+.fiche-hdr-title { font-size: 1.15rem; }
+.fiche-hdr-badge { color: #ffd18b; font-size: 1.3rem; }
+.fiche-hdr[aria-expanded=false] .fiche-hdr-badge { transform: rotate(-90deg); }
+.fiche-body { padding: clamp(10px,2vw,24px); font: .95rem/1.7 system-ui,sans-serif; color: var(--ink); overflow-wrap: anywhere; }
+.fiche-body h4 { margin: 1.5rem 0 .65rem; font-size: 1.22rem; }
+.fiche-body .formula { padding: 14px; font-size: .85rem; border-radius: 8px; margin-block: 12px; }
+.guide { border-radius: 10px; }
+.guide h3 { font: bold 1.18rem Georgia,serif; }
+.practice-layout { display: grid; align-items: start; gap: 16px; padding: 0 16px 16px; }
+.practice-art { background: #12363c; border-radius: 10px; padding: 12px; color: #fff6de; }
+.practice-art svg { width: 100%; max-width: 440px; display: block; margin: auto; }
+.practice-art figcaption { text-align: center; font: .85rem/1.45 system-ui,sans-serif; padding: 10px 0 2px; color: #ffda92; }
+.practice-layout dl { margin: 0; font-family: system-ui,sans-serif; gap: 10px; }
+.practice-layout dl > div { background: var(--paper); padding: 12px; border-radius: 8px; }
+.practice-layout dl > div:nth-child(3) { border-left: 4px solid #489490; }
+.practice-layout dl > div:last-child { border-left: 4px solid #d99a49; }
+.guide { container-type: inline-size; }
+@container (min-width: 680px) {
+  .practice-layout { grid-template-columns: 2fr 3fr; }
+}
+@media (max-width: 540px) {
+  .practice-layout { padding: 0 8px 8px; }
+  #s-fiches div:has(> select) { width: 100%; }
+  #s-fiches select { width: 100%; }
+}
+#content-area-top, #s-fiches .sec-hdr { scroll-margin-top: 76px; }

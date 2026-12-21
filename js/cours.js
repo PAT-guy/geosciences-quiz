@@ -1,5 +1,7 @@
 function buildFicheSelects() {
   const sel = document.getElementById("fiche-tid");
+  const levels = document.getElementById("fiche-lvl");
+  LEVELS.forEach((level, i) => { levels.options[i].textContent = level.name; });
   if (!sel.options.length || sel.options[0].value === "") {
     sel.innerHTML =
       '<option value="">-- Choisir --</option>' +
@@ -22,10 +24,10 @@ function showFiche() {
 <div class="fiche-card">
 <div class="fiche-hdr" onclick="this.nextElementSibling.classList.toggle('open');this.setAttribute('aria-expanded',this.nextElementSibling.classList.contains('open'))" role="button" tabindex="0" aria-expanded="true" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}">
 <span class="fiche-hdr-title">${t.icon} ${t.name} — ${LEVELS[+lvl].name}</span>
-<span class="fiche-hdr-badge">▼ HORS LIGNE <span class="fiche-offline-badge">✓ local</span></span>
+<span class="fiche-hdr-badge" aria-hidden="true">⌄</span>
 </div>
 <div class="fiche-body open">
-<details class="guide"><summary>${guideTitle()}</summary>${guideBody(tid)}</details>
+<details class="guide" open><summary>${guideTitle()}</summary>${guideBody(tid)}</details>
 ${content}</div>
 </div>`;
   setTimeout(function () {
@@ -57,7 +59,7 @@ function guideBody(tid) {
   const labels = en
     ? ["Equipment", "Method", "Worked example", "What to check"]
     : ["Matériel", "Méthode", "Exemple", "Point de vigilance"];
-  return `<h3>${goal}</h3><dl>${fields.map((field, i) =>
+  return `<h3>${goal}</h3><div class="practice-layout">${practicalFigure(tid)}<dl>${fields.map((field, i) =>
     `<div><dt>${labels[i]}</dt><dd>${field}</dd></div>`
-  ).join("")}</dl>`;
+  ).join("")}</dl></div>`;
 }

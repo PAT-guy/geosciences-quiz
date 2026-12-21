@@ -382,8 +382,8 @@
   <p class="sec-hdr">📖 Fiches de Cours</p>
   <p class="sec-sub">Résumés structurés · Sauvegardés automatiquement</p>
   <div style="display:flex;gap:9px;margin-bottom:14px;flex-wrap:wrap;align-items:flex-end">
-    <div><label>Thème</label><select id="fiche-tid" style="min-width:190px"><option value="">-- Choisir --</option></select></div>
-    <div><label>Niveau</label><select id="fiche-lvl"><option value="0">Initié</option><option value="1">Apprenti</option><option value="2" selected>Confirmé</option><option value="3">Expert</option><option value="4">Maître</option></select></div>
+    <div><label for="fiche-tid">Thème</label><select id="fiche-tid"><option value="">-- Choisir --</option></select></div>
+    <div><label for="fiche-lvl">Niveau</label><select id="fiche-lvl"><option value="0">Initié</option><option value="1">Apprenti</option><option value="2" selected>Confirmé</option><option value="3">Expert</option><option value="4">Maître</option></select></div>
     <button class="btn-p" onclick="showFiche()">📖 Ouvrir la fiche</button>
   </div>
   <div id="fiches-list"></div>
@@ -635,6 +635,7 @@
 <script src="js/defi.js"></script>
 <script src="js/revision.js"></script>
 <script src="data/pratique.js"></script>
+<script src="js/schemas.js"></script>
 <script src="js/cours.js"></script>
 <script src="js/flashcards.js"></script>
 <script src="js/glossaire.js"></script>
