@@ -76,7 +76,7 @@ function startDaily(tid, date) {
   else if (prevDate !== today) state.daily.streak = 1;
   state.daily.lastDate = today;
   save();
-  const qs2 = qs.map((q) => ({ ...q, tid: t }));
+  const qs2 = qs.map((q) => ({ ...q, tid: t, lvl: 0 }));
   startQuizWith(qs2, "daily", THEMES[t].icon + " Défi du jour", "Défi du jour");
   const origShow = showResults;
   window._origShowResults = origShow;

@@ -1,6 +1,7 @@
 QDB[11] = {
   "0": [
     {
+      "uid": "fr-11-001",
       "q": "La granulométrie des sédiments clastiques est classée selon :",
       "opts": [
         "L'échelle de Mohs, qui classe en réalité la dureté relative des minéraux, non leur taille",
@@ -12,6 +13,7 @@ QDB[11] = {
       "e": "Wentworth (1922) : argile <4 µm, limon 4–63 µm, sable 63 µm–2 mm, gravier 2–64 mm."
     },
     {
+      "uid": "fr-11-002",
       "q": "Les structures sédimentaires de fond (ripple marks asymétriques) indiquent :",
       "opts": [
         "L'âge absolu de la roche dans laquelle ces structures sont préservées",
@@ -23,6 +25,7 @@ QDB[11] = {
       "e": "La face amont est douce, la face aval raide — elles indiquent le sens d'écoulement du courant."
     },
     {
+      "uid": "fr-11-003",
       "q": "La compaction mécanique d'un sédiment argileux est maximale :",
       "opts": [
         "À grande profondeur (>5 km), lorsque la compaction chimique par pression-dissolution prend le relais",
@@ -34,6 +37,7 @@ QDB[11] = {
       "e": "L'argile fraîche a une porosité de 70–80% ; la compaction mécanique la réduit à 30–40% dans les premiers kilomètres."
     },
     {
+      "uid": "fr-11-004",
       "q": "Un sédiment bioclastique est composé principalement de :",
       "opts": [
         "Clastes volcaniques remaniés, issus de l'érosion de roches ignées proches du bassin",
@@ -45,6 +49,7 @@ QDB[11] = {
       "e": "Les roches bioclastiques (calcaires à coquilles, craie, cherts à radiolaires) sont formées par accumulation de débris d'organismes."
     },
     {
+      "uid": "fr-11-005",
       "q": "L'environnement de dépôt deltaïque se subdivise en :",
       "opts": [
         "La plaine deltaïque (delta plain), le front deltaïque (delta front) et le prodelta",
@@ -56,6 +61,7 @@ QDB[11] = {
       "e": "Le prodelta (zone la plus distale) reçoit les sédiments les plus fins ; le delta front est actif ; la plaine deltaïque est subaérienne."
     },
     {
+      "uid": "fr-11-006",
       "q": "Les turbidites (séquences de Bouma) se déposent dans :",
       "opts": [
         "Les deltas fluviaux en eau peu profonde, où domine le charriage plutôt que la turbidité",
@@ -67,6 +73,7 @@ QDB[11] = {
       "e": "La séquence de Bouma (Ta–Te) décrit le dépôt granoclassé d'un courant turbide décélérant dans les bassins profonds."
     },
     {
+      "uid": "fr-11-007",
       "q": "Le taux de sédimentation dans les bassins océaniques profonds est de l'ordre de :",
       "opts": [
         "Environ 1 m par 1 000 ans (bassin margino-littoral)",
@@ -78,6 +85,7 @@ QDB[11] = {
       "e": "La sédimentation pélagique est très lente (~1–10 cm/ka) ; les deltas peuvent atteindre 1–10 m/ka."
     },
     {
+      "uid": "fr-11-008",
       "q": "La cémentation siliceuse dans les grès est principalement causée par :",
       "opts": [
         "La précipitation de silice dissoute provenant de la dissolution du quartz détritique",
@@ -89,6 +97,7 @@ QDB[11] = {
       "e": "La diagenèse de quartz (dissolution–précipitation) et la transformation des smectites en illites libèrent de la silice qui cimente les grès."
     },
     {
+      "uid": "fr-11-009",
       "q": "Les cherts (silex) se forment principalement par :",
       "opts": [
         "La précipitation directe de silice d'origine volcanique dissoute dans les eaux de bassin",
@@ -100,6 +109,7 @@ QDB[11] = {
       "e": "La silice amorphe (opale-A) des radiolaires se transforme en opale-CT puis en quartz microcristallin lors de l'enfouissement."
     },
     {
+      "uid": "fr-11-010",
       "q": "Les faciès d'estran (intertidal) se distinguent par :",
       "opts": [
         "Un courant unidirectionnel continu, sans alternance entre marée montante et marée descendante",
@@ -111,6 +121,7 @@ QDB[11] = {
       "e": "Les faciès intertidaux présentent des rides en chevrons (herringbone), des fentes de dessiccation et des alternances émersion/submersion."
     },
     {
+      "uid": "fr-11-011",
       "q": "Le taux de sédimentation dans un delta dominé par les vagues produit :",
       "opts": [
         "Des distributaires multiples en éventail, typiques des deltas dominés par les apports fluviatiles",
@@ -122,6 +133,7 @@ QDB[11] = {
       "e": "Les deltas dominés par les vagues (ex. Nil, Danube) développent des morphologies cuspidées avec dispersion des sédiments parallèlement au rivage."
     },
     {
+      "uid": "fr-11-012",
       "q": "Les nodules de manganèse des grands fonds se forment par :",
       "opts": [
         "Des éruptions volcaniques sous-marines directes, déposant Mn et Fe par retombée immédiate",
@@ -135,6 +147,7 @@ QDB[11] = {
   ],
   "1": [
     {
+      "uid": "fr-11-013",
       "q": "Un courant d'eau transporte les particules détritiques selon trois modes principaux, classés selon la taille des grains :",
       "opts": [
         "La dissolution, la précipitation et l'évaporation",
@@ -146,6 +159,7 @@ QDB[11] = {
       "e": "Le charriage déplace les grains grossiers par roulement/glissement au fond, la saltation par bonds successifs, et la suspension transporte les particules fines dans la masse d'eau."
     },
     {
+      "uid": "fr-11-014",
       "q": "Une roche sédimentaire détritique (ou clastique) se forme principalement par :",
       "opts": [
         "La précipitation chimique directe de minéraux dissous dans l'eau de mer",
@@ -157,6 +171,7 @@ QDB[11] = {
       "e": "Les roches détritiques (grès, argilites, conglomérats) résultent de l'érosion, du transport puis du dépôt et de la cimentation de débris de roches antérieures."
     },
     {
+      "uid": "fr-11-015",
       "q": "Selon le principe de superposition énoncé par Nicolas Sténon, dans une série sédimentaire non déformée :",
       "opts": [
         "Les couches les plus anciennes se trouvent à la base, les plus récentes au sommet",
@@ -168,6 +183,7 @@ QDB[11] = {
       "e": "Le principe de superposition (Sténon, 1669) postule que dans une série sédimentaire non perturbée, chaque couche est plus jeune que celle sur laquelle elle repose."
     },
     {
+      "uid": "fr-11-016",
       "q": "Une rivière à chenaux tressés (braided river), par opposition à une rivière méandriforme, se caractérise par :",
       "opts": [
         "Un unique chenal sinueux, à faible charge de fond et méandres bien développés",
@@ -179,6 +195,7 @@ QDB[11] = {
       "e": "Les rivières tressées se développent avec une forte pente et une charge grossière abondante, formant un réseau de chenaux divergents et convergents autour de barres sableuses ou graveleuses."
     },
     {
+      "uid": "fr-11-017",
       "q": "Dans une dune éolienne typique, la face au vent (windward) et la face sous le vent (leeward) présentent :",
       "opts": [
         "Une pente douce au vent et une pente raide (avalanche) sous le vent",
@@ -190,6 +207,7 @@ QDB[11] = {
       "e": "Le vent érode et transporte le sable sur la pente douce au vent ; le sédiment s'accumule puis avalanche sur la pente raide sous le vent (angle de repos ~30-34°), ce qui fait migrer progressivement la dune."
     },
     {
+      "uid": "fr-11-018",
       "q": "Un till glaciaire se distingue des autres sédiments détritiques par :",
       "opts": [
         "Un tri granulométrique parfait, tous les grains présentant une taille strictement identique",
@@ -201,6 +219,7 @@ QDB[11] = {
       "e": "Le till est un diamicton non trié (mal classé), transporté et déposé directement par la glace, sans action de tri par l'eau, contrairement aux dépôts fluvioglaciaires stratifiés."
     },
     {
+      "uid": "fr-11-019",
       "q": "Les roches sédimentaires sont classiquement réparties en trois grandes familles selon leur origine :",
       "opts": [
         "Détritiques, biochimiques et chimiques",
@@ -212,6 +231,7 @@ QDB[11] = {
       "e": "On distingue les roches détritiques (débris de roches), biochimiques (issues d'organismes, ex. calcaire coquillier) et chimiques (précipitation directe, ex. évaporites)."
     },
     {
+      "uid": "fr-11-020",
       "q": "L'ordre correct des grandes étapes du cycle sédimentaire est :",
       "opts": [
         "Diagenèse, transport, érosion, dépôt",
@@ -223,6 +243,7 @@ QDB[11] = {
       "e": "Le cycle sédimentaire suit la séquence érosion (altération et arrachement des matériaux) puis transport, dépôt (sédimentation) et enfin diagenèse (transformation en roche)."
     },
     {
+      "uid": "fr-11-021",
       "q": "Les roches évaporitiques (comme le gypse ou le sel gemme) se forment par :",
       "opts": [
         "La précipitation de minéraux lors de l'évaporation intense d'une eau confinée sursaturée en sels",
@@ -234,6 +255,7 @@ QDB[11] = {
       "e": "Dans un bassin confiné (lagune, mer épicontinentale) soumis à une forte évaporation, la concentration en sels dissous augmente jusqu'à saturation, provoquant la précipitation séquentielle de carbonates, gypse puis halite."
     },
     {
+      "uid": "fr-11-022",
       "q": "La stratification entrecroisée (cross-bedding), visible dans de nombreux grès, résulte de :",
       "opts": [
         "La migration de rides ou de dunes sous l'action d'un courant (eau ou vent)",
@@ -245,6 +267,7 @@ QDB[11] = {
       "e": "Les lits obliques qui composent la stratification entrecroisée enregistrent la migration de formes de lit (rides, dunes) sous l'action d'un courant unidirectionnel."
     },
     {
+      "uid": "fr-11-023",
       "q": "Un olistostrome est :",
       "opts": [
         "Un récif fossile constitué d'organismes constructeurs coloniaux préservés en position de vie",
@@ -256,6 +279,7 @@ QDB[11] = {
       "e": "Les olistromes résultent de glissements gravitaires sous-marins massifs, produisant un mélange chaotique de blocs dans une matrice fine."
     },
     {
+      "uid": "fr-11-024",
       "q": "La transgression marine (TST) en stratigraphie séquentielle correspond à :",
       "opts": [
         "Une baisse continue du niveau marin relatif, repoussant la ligne de rivage vers le large",
@@ -267,6 +291,7 @@ QDB[11] = {
       "e": "Le Transgressive Systems Tract (TST) est borné à sa base par la SIM et au sommet par la surface d'inondation maximale."
     },
     {
+      "uid": "fr-11-025",
       "q": "La séquence shallowing-upward d'une paraséquence indique :",
       "opts": [
         "Une transgression marine rapide, submergeant brutalement la plateforme continentale",
@@ -278,6 +303,7 @@ QDB[11] = {
       "e": "Chaque paraséquence (Van Wagoner) représente un épisode de progradation côtière jusqu'à la prochaine inondation marine."
     },
     {
+      "uid": "fr-11-026",
       "q": "La loi de Walther stipule que :",
       "opts": [
         "Les faciès superposés verticalement correspondent à des environnements latéralement adjacents lors du dépôt",
@@ -289,6 +315,7 @@ QDB[11] = {
       "e": "La loi de Walther (1894) permet d'interpréter les successions verticales de faciès en termes de migrations latérales d'environnements de dépôt."
     },
     {
+      "uid": "fr-11-027",
       "q": "La perméabilité d'un grès à matrice argileuse est fortement réduite car :",
       "opts": [
         "La cimentation siliceuse tardive, qui au contraire augmente généralement la porosité totale du grès",
@@ -300,6 +327,7 @@ QDB[11] = {
       "e": "L'illite en fibres peut réduire la perméabilité de plusieurs ordres de grandeur même avec 15–20% de porosité totale."
     },
     {
+      "uid": "fr-11-028",
       "q": "Le concept source-to-sink en sédimentologie des bassins intègre :",
       "opts": [
         "Uniquement les processus de transport fluvial, sans considérer l'érosion en amont ni le dépôt final",
@@ -311,6 +339,7 @@ QDB[11] = {
       "e": "Le source-to-sink analyse le budget sédimentaire en reliant les taux d'exhumation, les volumes transportés et les épaisseurs déposées."
     },
     {
+      "uid": "fr-11-029",
       "q": "La bioturbation intensive (indice BI = 5–6) dans les sédiments implique :",
       "opts": [
         "Un environnement anoxique dépourvu de toute vie benthique, empêchant toute bioturbation",
@@ -322,6 +351,7 @@ QDB[11] = {
       "e": "L'indice de bioturbation (0=non bioturbé, 6=totalement homogénéisé) reflète l'intensité du reworking biogénique — crucial pour les réservoirs d'hydrocarbures."
     },
     {
+      "uid": "fr-11-030",
       "q": "La séquence stratigraphique de 3ème ordre (0,5–3 Ma) reflète principalement :",
       "opts": [
         "Uniquement les cycles orbitaux de Milankovitch, sans influence tectonique ni sédimentaire",
@@ -335,6 +365,7 @@ QDB[11] = {
   ],
   "2": [
     {
+      "uid": "fr-11-031",
       "q": "La porosité secondaire d'un réservoir sédimentaire résulte de :",
       "opts": [
         "L'espace intergranulaire initial, hérité directement du dépôt du sédiment sans transformation",
@@ -346,6 +377,7 @@ QDB[11] = {
       "e": "La porosité secondaire (dissolution de feldspaths, de ciment carbonaté, fracturation) se développe après le dépôt, contrairement à la porosité primaire intergranulaire héritée du dépôt."
     },
     {
+      "uid": "fr-11-032",
       "q": "La classification de Dunham (1962) pour les roches carbonatées repose sur :",
       "opts": [
         "La composition en quartz, feldspath et lithoclastes, comme pour les grès",
@@ -357,6 +389,7 @@ QDB[11] = {
       "e": "Dunham classe les carbonates de mudstone (boue seule) à wackestone, packstone, grainstone (grains jointifs) puis boundstone (organismes liés en place), selon la texture de dépôt."
     },
     {
+      "uid": "fr-11-033",
       "q": "Les stylolites observées dans les calcaires enfouis résultent de :",
       "opts": [
         "Une dissolution sous pression aux points de contact entre grains, sous forte contrainte lithostatique",
@@ -368,6 +401,7 @@ QDB[11] = {
       "e": "La pression-dissolution concentre la dissolution aux points de contact intergranulaire sous forte contrainte, créant des surfaces irrégulières (stylolites) souvent soulignées par des résidus insolubles (argiles, oxydes)."
     },
     {
+      "uid": "fr-11-034",
       "q": "Par rapport à un delta, un estuaire se caractérise par :",
       "opts": [
         "Une domination des processus marins et tidaux sur les apports fluviatiles, sans progradation nette du littoral",
@@ -379,6 +413,7 @@ QDB[11] = {
       "e": "Dans un estuaire, la marée et les courants marins remanient les apports fluviatiles, alors qu'un delta prograde vers le large car les apports fluviatiles excèdent le remaniement marin."
     },
     {
+      "uid": "fr-11-035",
       "q": "Un grès de haute maturité texturale se caractérise par :",
       "opts": [
         "Des grains anguleux, mal triés, avec une forte proportion de matrice argileuse",
@@ -390,6 +425,7 @@ QDB[11] = {
       "e": "La maturité texturale (Folk) augmente avec le tri, l'arrondi des grains et l'élimination de la matrice fine, reflétant un transport prolongé et un remaniement important (ex. grès de plage, dunes éoliennes)."
     },
     {
+      "uid": "fr-11-036",
       "q": "Le cortège de bas niveau marin (Lowstand Systems Tract, LST) se met en place :",
       "opts": [
         "Lors d'une remontée rapide du niveau marin relatif, juste après la surface d'inondation maximale",
@@ -401,6 +437,7 @@ QDB[11] = {
       "e": "Le LST se dépose après une chute du niveau marin relatif (limite de séquence), avec souvent des éventails sous-marins en base de talus puis une progradation basse le long de la marge."
     },
     {
+      "uid": "fr-11-037",
       "q": "Un debris flow se différencie d'un courant de turbidité par :",
       "opts": [
         "Un écoulement cohésif et laminaire, où la matrice soutient les grains par cohésion et flottabilité",
@@ -412,6 +449,7 @@ QDB[11] = {
       "e": "Le debris flow est un écoulement cohésif à haute concentration en sédiment, soutenu par la résistance de la matrice ; le courant de turbidité, lui, est turbulent et dilué, le support des grains étant assuré par la turbulence du fluide."
     },
     {
+      "uid": "fr-11-038",
       "q": "Un bassin sédimentaire de type rift se forme par :",
       "opts": [
         "La collision de deux plaques continentales et l'empilement de nappes de charriage",
@@ -423,6 +461,7 @@ QDB[11] = {
       "e": "L'extension crustale amincit la lithosphère, crée des failles normales et une subsidence mécanique (phase syn-rift), suivie d'une subsidence thermique post-rift lors du refroidissement."
     },
     {
+      "uid": "fr-11-039",
       "q": "Dans une séquence de Bouma complète, l'intervalle Ta (base) correspond à :",
       "opts": [
         "Un intervalle massif ou granoclassé grossier, correspondant à la charge de fond initiale",
@@ -434,6 +473,7 @@ QDB[11] = {
       "e": "Ta est la base massive/granoclassée grossière, suivie de Tb (laminations planes), Tc (rides/climbing ripples), Td (laminations fines) et Te (pélite de décantation)."
     },
     {
+      "uid": "fr-11-040",
       "q": "Les varves lacustres, alternances de lits clairs et sombres, enregistrent typiquement :",
       "opts": [
         "Des cycles saisonniers annuels : lit clair estival plus grossier, lit sombre hivernal plus fin et organique",
@@ -445,6 +485,7 @@ QDB[11] = {
       "e": "Chaque varve représente typiquement une année : un lit clair (apport printemps-été, parfois production biogène) et un lit sombre plus fin et riche en matière organique (dépôt hivernal sous couvert de glace)."
     },
     {
+      "uid": "fr-11-041",
       "q": "La loi de Stokes décrit la vitesse de chute d'une particule sphérique par :",
       "opts": [
         "V = g × r × ρs, une relation linéaire simplifiée ignorant la viscosité du fluide",
@@ -456,6 +497,7 @@ QDB[11] = {
       "e": "La loi de Stokes explique pourquoi les argiles (r~1 µm) sédimentent lentement et les sables (r~100 µm) rapidement."
     },
     {
+      "uid": "fr-11-042",
       "q": "La diagenèse éogénétique se distingue de la mésogénèse par :",
       "opts": [
         "L'éogénèse opère près de la surface sous l'influence des eaux météoriques ; la mésogénèse en profondeur avec les eaux de formation",
@@ -467,6 +509,7 @@ QDB[11] = {
       "e": "Éogénèse : 0–2 km, eaux météoriques, dissolution aragonite → calcite. Mésogénèse : >2 km, compaction avancée, silice/carbonates."
     },
     {
+      "uid": "fr-11-043",
       "q": "La cimentation carbonatée précoce dans les sédiments marins peut indiquer :",
       "opts": [
         "Une température élevée uniquement, typique d'un enfouissement profond en contexte orogénique",
@@ -478,6 +521,7 @@ QDB[11] = {
       "e": "Les MDAC (Methane-Derived Authigenic Carbonates) précipitent lors de l'oxydation anaérobie du méthane par les archées et les bactéries sulfato-réductrices."
     },
     {
+      "uid": "fr-11-044",
       "q": "La classification de Folk (1954) pour les grès utilise :",
       "opts": [
         "Un diagramme de Pettijohn uniquement, fondé sur la maturité texturale et non la composition",
@@ -489,6 +533,7 @@ QDB[11] = {
       "e": "Folk définit arkose (>25% feldspar), litharenite, greywacke, quartzarenite selon le triangle Q-F-L."
     },
     {
+      "uid": "fr-11-045",
       "q": "La diagenèse des argiles en profondeur (>80°C) convertit principalement :",
       "opts": [
         "La kaolinite en chlorite uniquement, sans transformation notable des minéraux gonflants",
@@ -500,6 +545,7 @@ QDB[11] = {
       "e": "L'illitisation (smectite → illite, T > 70–120°C) est irréversible et libère eau, K⁺ et SiO₂, contrôlant la diagenèse des grès encaissants."
     },
     {
+      "uid": "fr-11-046",
       "q": "Les cycles de Milankovitch dans les sédiments marins sont identifiables par :",
       "opts": [
         "Des variations cycliques du %CaCO₃, de la couleur et de la susceptibilité magnétique à 21, 41 et 100 ka",
@@ -511,6 +557,7 @@ QDB[11] = {
       "e": "L'analyse spectrale des paramètres sédimentaires révèle les cycles orbitaux, permettant la cyclostratigraphie et la calibration des échelles de temps."
     },
     {
+      "uid": "fr-11-047",
       "q": "La dolomitisation secondaire (modèle de dolomite de reflux) nécessite :",
       "opts": [
         "Des saumures denses riches en Mg²⁺, s'infiltrant gravitairement sous une plateforme carbonatée évaporitique",
@@ -522,6 +569,7 @@ QDB[11] = {
       "e": "Le reflux de saumures (Mg/Ca élevé) depuis des lagons évaporitiques remplace la calcite par la dolomite — modèle classique des dolomies massives (Adams & Rhodes 1960)."
     },
     {
+      "uid": "fr-11-048",
       "q": "Le paradoxe de la dolomie (dolomite problem) réside dans le fait que :",
       "opts": [
         "La dolomite ne se forme qu'en zone profonde, sous forte pression et température élevée",
@@ -535,6 +583,7 @@ QDB[11] = {
   ],
   "3": [
     {
+      "uid": "fr-11-049",
       "q": "Dans un point bar de rivière méandriforme, la granulométrie évolue typiquement :",
       "opts": [
         "De façon totalement aléatoire, sans aucune tendance granulométrique verticale identifiable dans la série",
@@ -546,6 +595,7 @@ QDB[11] = {
       "e": "La migration latérale du chenal dépose la charge de fond grossière à la base (lag) puis des sables à stratification entrecroisée décroissante, coiffés par des argiles de levée/plaine d'inondation en fining-upward."
     },
     {
+      "uid": "fr-11-050",
       "q": "Un empilement rétrogradant (retrogradational parasequence set) en stratigraphie séquentielle indique que :",
       "opts": [
         "Le taux de création d'accommodation excède l'apport sédimentaire, chaque paraséquence reculant vers le continent",
@@ -557,6 +607,7 @@ QDB[11] = {
       "e": "Un empilement rétrogradant traduit un rapport accommodation/apport supérieur à 1 (typique du TST) : la ligne de rivage recule vers le continent et chaque paraséquence se dépose en position plus interne que la précédente."
     },
     {
+      "uid": "fr-11-051",
       "q": "Le Net-to-Gross (N/G) d'un réservoir sédimentaire correspond au rapport :",
       "opts": [
         "Volume total du réservoir sur son volume poreux occupé par les hydrocarbures",
@@ -568,6 +619,7 @@ QDB[11] = {
       "e": "Le Net-to-Gross exprime la proportion de roche réservoir (faciès poreux/perméables) par rapport à l'épaisseur totale forée, incluant les niveaux non réservoirs (argiles, cimentations)."
     },
     {
+      "uid": "fr-11-052",
       "q": "Une discordance angulaire (angular unconformity) se distingue d'une paraconformité (disconformity) par :",
       "opts": [
         "Une absence totale et vérifiable de toute lacune de temps dans le cas de la discordance angulaire",
@@ -579,6 +631,7 @@ QDB[11] = {
       "e": "La discordance angulaire enregistre une déformation (plissement/basculement) puis érosion avant le dépôt sus-jacent ; la paraconformité est une simple lacune de sédimentation entre couches restées parallèles, souvent difficile à détecter sans biostratigraphie."
     },
     {
+      "uid": "fr-11-053",
       "q": "Un courant de turbidité en régime supercritique (nombre de Froude > 1) tend à produire :",
       "opts": [
         "Des figures de dépôt à contre-courant (structures chevauchantes, cyclic steps) par ressauts hydrauliques successifs",
@@ -590,6 +643,7 @@ QDB[11] = {
       "e": "En régime supercritique, l'écoulement peut former des ressauts hydrauliques répétés générant des cyclic steps et des structures de dépôt à contre-pente, observés dans les chenaux turbiditiques et les levées."
     },
     {
+      "uid": "fr-11-054",
       "q": "Sur un log diagraphique, une déflexion importante du Gamma Ray vers de faibles valeurs («clean sand») associée à une forte résistivité indique typiquement :",
       "opts": [
         "Un niveau argileux compact et peu poreux, sans intérêt réservoir significatif",
@@ -601,6 +655,7 @@ QDB[11] = {
       "e": "Un faible Gamma Ray traduit une faible teneur en argile (radioactivité naturelle faible) ; une forte résistivité, dans une roche poreuse, suggère la présence d'hydrocarbures (résistants) plutôt que d'eau de formation salée (conductrice)."
     },
     {
+      "uid": "fr-11-055",
       "q": "Une rampe carbonatée (carbonate ramp) se distingue d'une plateforme bordée (rimmed shelf) par :",
       "opts": [
         "Une pente douce et continue vers le large, sans rupture ni barrière récifale marquée",
@@ -612,6 +667,7 @@ QDB[11] = {
       "e": "La rampe présente un profil de pente faible et continu (interne à externe) sans rupture nette, alors que la plateforme bordée possède une marge abrupte (talus) protégée par une barrière (récif, banc oolitique) isolant un lagon interne calme."
     },
     {
+      "uid": "fr-11-056",
       "q": "Le coefficient de Dykstra-Parsons, utilisé en caractérisation de réservoir, quantifie :",
       "opts": [
         "La maturité thermique de la matière organique contenue dans la roche mère associée",
@@ -623,6 +679,7 @@ QDB[11] = {
       "e": "Le coefficient de Dykstra-Parsons (proche de 0 = homogène, proche de 1 = très hétérogène) est calculé à partir de la distribution log-normale des perméabilités et sert à prédire l'efficacité du balayage lors de la récupération assistée."
     },
     {
+      "uid": "fr-11-057",
       "q": "En sismique stratigraphique, des clinoformes progradants à fort pendage passant latéralement à des toplaps évoque typiquement :",
       "opts": [
         "Un cortège de haut niveau (HST) en progradation active sur une marge à forte pente",
@@ -634,6 +691,7 @@ QDB[11] = {
       "e": "Les clinoformes progradants avec toplaps (terminaison des réflecteurs contre la surface supérieure) traduisent un système à fort apport sédimentaire, typique d'un cortège de haut niveau marin (HST) ou de chute (FSST)."
     },
     {
+      "uid": "fr-11-058",
       "q": "La pression capillaire dans un réservoir contrôle notamment :",
       "opts": [
         "La hauteur de la zone de transition eau-huile au-dessus du contact eau-huile libre",
@@ -645,6 +703,7 @@ QDB[11] = {
       "e": "Plus les pores-gorges sont fins (faible perméabilité), plus la pression capillaire est élevée, ce qui accroît la hauteur de la zone de transition entre eau et hydrocarbures au-dessus du contact eau-huile libre (fonction J de Leverett)."
     },
     {
+      "uid": "fr-11-059",
       "q": "La subsidence thermique d'un bassin passif post-rift suit :",
       "opts": [
         "Une loi linéaire du temps, la subsidence progressant à taux constant sur toute la durée du bassin",
@@ -656,6 +715,7 @@ QDB[11] = {
       "e": "La subsidence thermique suit √t car le refroidissement de la lithosphère est un processus diffusif."
     },
     {
+      "uid": "fr-11-060",
       "q": "La maturation thermique de la matière organique est évaluée par :",
       "opts": [
         "Uniquement la couleur visuelle du kérogène observée en lame mince sous microscope optique",
@@ -667,6 +727,7 @@ QDB[11] = {
       "e": "Ro < 0,6% = immature ; 0,6–1,3% = fenêtre à huile ; 1,3–2% = gaz humide ; >2% = gaz sec."
     },
     {
+      "uid": "fr-11-061",
       "q": "L'anisotropie de susceptibilité magnétique (ASM) des sédiments révèle :",
       "opts": [
         "La fabrique magnétique liée à l'orientation des minéraux magnétiques, indicatrice du paléocourant",
@@ -678,6 +739,7 @@ QDB[11] = {
       "e": "L'axe K1 (susceptibilité maximale) s'aligne avec le paléocourant dominant — outil puissant en sédimentologie des bassins."
     },
     {
+      "uid": "fr-11-062",
       "q": "La décompaction d'un forage sédimentaire consiste à :",
       "opts": [
         "Calculer uniquement la porosité actuelle des sédiments, sans reconstituer leur état initial",
@@ -689,6 +751,7 @@ QDB[11] = {
       "e": "La décompaction utilise des courbes porosité-profondeur pour recalculer les épaisseurs initiales et reconstituer l'histoire de subsidence."
     },
     {
+      "uid": "fr-11-063",
       "q": "La géochimie isotopique Sr (⁸⁷Sr/⁸⁶Sr) des carbonates marins est utilisée pour :",
       "opts": [
         "Mesurer directement la paléotempérature de l'eau de mer au moment de la précipitation du carbonate",
@@ -700,6 +763,7 @@ QDB[11] = {
       "e": "La courbe LOWESS du ⁸⁷Sr/⁸⁶Sr marin permet de dater les carbonates du Crétacé à l'actuel avec une précision de ±1–5 Ma."
     },
     {
+      "uid": "fr-11-064",
       "q": "La modélisation stochastique des faciès sédimentaires utilise :",
       "opts": [
         "Uniquement des interpolations linéaires simples entre les points de données de puits",
@@ -711,6 +775,7 @@ QDB[11] = {
       "e": "La simulation géostatistique honore les données de puits, les variogrammes de faciès et les analogues d'affleurements pour des modèles stochastiques."
     },
     {
+      "uid": "fr-11-065",
       "q": "Les mass transport complexes (MTC) dans les marges passives représentent :",
       "opts": [
         "Des dépôts de glissements gravitaires massifs, pouvant atteindre des millions de km³ et menacer les infrastructures",
@@ -724,6 +789,7 @@ QDB[11] = {
   ],
   "4": [
     {
+      "uid": "fr-11-066",
       "q": "Un écoulement hyperpycnal (hyperpycnal flow) se déclenche lorsque :",
       "opts": [
         "La densité de l'eau fluviale chargée en sédiments dépasse celle de l'eau marine réceptrice",
@@ -735,6 +801,7 @@ QDB[11] = {
       "e": "Lorsque la concentration en sédiments en suspension rend l'eau fluviale plus dense que l'eau marine (souvent lors de crues exceptionnelles), le panache plonge et s'écoule le long du fond comme un courant de turbidité quasi-continu, à la différence des courants de turbidité classiques déclenchés par effondrement gravitaire."
     },
     {
+      "uid": "fr-11-067",
       "q": "La stratification oblique en mamelons (hummocky cross-stratification, HCS) est interprétée comme la signature de :",
       "opts": [
         "Un dépôt éolien en climat désertique, sans influence d'aucun plan d'eau",
@@ -746,6 +813,7 @@ QDB[11] = {
       "e": "La HCS résulte de la combinaison d'une houle de tempête à longue période et d'un courant géostrophique ou de retour, produisant des lits courbes en dômes et creux caractéristiques du shoreface inférieur, à la limite d'action des vagues de tempête."
     },
     {
+      "uid": "fr-11-068",
       "q": "Une excursion négative rapide et globale du δ¹³C dans les carbonates marins, associée à un intervalle sédimentaire, est classiquement interprétée comme la signature :",
       "opts": [
         "D'un relargage massif de carbone isotopiquement léger (méthane ou CO₂) dans le système océan-atmosphère",
@@ -757,6 +825,7 @@ QDB[11] = {
       "e": "Le carbone organique (méthane, matière organique) est appauvri en ¹³C ; son relargage massif dans l'océan-atmosphère abaisse rapidement le δ¹³C des carbonates marins contemporains — signature classique des événements hyperthermiques (ex. PETM). Les OAE se signalent surtout par une excursion positive du δ¹³C liée à l'enfouissement accru de carbone organique, une brève excursion négative pouvant néanmoins marquer leur déclenchement."
     },
     {
+      "uid": "fr-11-069",
       "q": "Les contourites, dépôts sédimentaires profonds distincts des turbidites, résultent de :",
       "opts": [
         "L'action de courants de fond géostrophiques persistants (courants de contour) parallèles aux isobathes",
@@ -768,6 +837,7 @@ QDB[11] = {
       "e": "Les contourites se déposent sous l'action durable de courants de fond thermohalins suivant les isobathes ; elles se distinguent des turbidites par une granulométrie plus fine, un granoclassement souvent absent ou inverse, et une bioturbation généralement plus intense."
     },
     {
+      "uid": "fr-11-070",
       "q": "Les structures sédimentaires induites par les microbes (MISS, microbially induced sedimentary structures) dans les grès précambriens témoignent de :",
       "opts": [
         "L'action de tapis microbiens (biofilms) qui stabilisaient et cohésionnaient la surface du sédiment",
@@ -779,6 +849,7 @@ QDB[11] = {
       "e": "Les tapis microbiens (cyanobactéries notamment) cohésionnent et protègent la surface sédimentaire, produisant des structures caractéristiques (roll-up structures, wrinkle structures) préservées surtout avant le développement de la bioturbation métazoaire complexe."
     },
     {
+      "uid": "fr-11-071",
       "q": "L'étude des paléosols (sols fossiles) interstratifiés dans une série sédimentaire continentale permet notamment de :",
       "opts": [
         "Dater directement et précisément l'âge absolu du paléosol par comptage de ses horizons pédologiques",
@@ -790,6 +861,7 @@ QDB[11] = {
       "e": "La morphologie, la minéralogie argileuse et la géochimie (ex. indice CIA) des paléosols renseignent sur le climat et la durée des interruptions de sédimentation (surfaces d'exposition), utiles en stratigraphie séquentielle continentale."
     },
     {
+      "uid": "fr-11-072",
       "q": "Les revêtements de chlorite authigénique (chlorite rims/coatings) autour des grains détritiques dans certains grès profondément enfouis peuvent :",
       "opts": [
         "Détruire totalement et systématiquement la porosité en comblant l'ensemble de l'espace poral disponible",
@@ -801,6 +873,7 @@ QDB[11] = {
       "e": "Un fin revêtement de chlorite précoce autour des grains bloque la nucléation des surcroissances de quartz authigène en profondeur, ce qui explique la préservation de réservoirs profonds anormalement poreux et perméables dans certains bassins."
     },
     {
+      "uid": "fr-11-073",
       "q": "Dans un système source-to-sink, la propagation d'un knickpoint (rupture de pente) le long d'un profil fluvial en réponse à une baisse du niveau de base se traduit en aval par :",
       "opts": [
         "Une réponse instantanée et simultanée sur l'ensemble du profil fluvial, sans aucun décalage temporel",
@@ -812,6 +885,7 @@ QDB[11] = {
       "e": "Le stockage et le déstockage temporaires de sédiments dans le système de transfert (plaine alluviale, piémont) amortissent et retardent les signaux — un phénomène de buffering qui complique la lecture directe des forçages climatiques ou tectoniques externes dans les séries stratigraphiques."
     },
     {
+      "uid": "fr-11-074",
       "q": "En stratigraphie, une cyclicité sédimentaire dite « autogénique » (autocyclique) désigne des variations de faciès générées par :",
       "opts": [
         "Des forçages externes uniquement, tels que l'eustatisme ou la tectonique régionale",
@@ -823,6 +897,7 @@ QDB[11] = {
       "e": "Contrairement aux contrôles allogéniques (externes : eustatisme, climat, tectonique), les processus autogéniques résultent de la dynamique propre du système sédimentaire (ex. avulsion de chenaux deltaïques, compensation de lobes), pouvant générer une cyclicité sans changement de forçage externe — un enjeu majeur d'interprétation en stratigraphie séquentielle haute résolution."
     },
     {
+      "uid": "fr-11-075",
       "q": "Les événements anoxiques océaniques (OAE), enregistrés par des niveaux de black shales riches en matière organique, sont généralement attribués à :",
       "opts": [
         "Une forte productivité primaire et/ou une stratification accrue limitant la ventilation en oxygène des eaux profondes",
@@ -834,6 +909,7 @@ QDB[11] = {
       "e": "Les OAE combinent typiquement une productivité biologique élevée (consommant l'oxygène lors de la dégradation de la matière organique) et/ou une stratification thermohaline renforcée limitant le renouvellement en O₂ des eaux profondes, favorisant la préservation de matière organique sous forme de black shales."
     },
     {
+      "uid": "fr-11-076",
       "q": "L'équation de diffusion sédimentaire de Culling (1960) décrit :",
       "opts": [
         "La compaction des sédiments selon la loi de Terzaghi, reliant contrainte effective et porosité",
@@ -845,6 +921,7 @@ QDB[11] = {
       "e": "κ est la diffusivité sédimentaire. Cette équation décrit le lissage des reliefs par les processus diffusifs (creep, ruissellement)."
     },
     {
+      "uid": "fr-11-077",
       "q": "Le paradoxe Faint Young Sun en sédimentologie du Précambrien pose que :",
       "opts": [
         "Le Soleil primitif était en réalité plus chaud qu'aujourd'hui, expliquant la présence d'eau liquide",
@@ -856,6 +933,7 @@ QDB[11] = {
       "e": "Des teneurs élevées de CO₂, CH₄ et N₂ (pression ~2× actuelle) auraient maintenu les températures au-dessus de 0°C malgré le faible ensoleillement."
     },
     {
+      "uid": "fr-11-078",
       "q": "Le stratigraphic forward modeling (ex. DIONISOS) simule :",
       "opts": [
         "Uniquement la compaction diagénétique des sédiments après leur enfouissement dans le bassin",
@@ -867,6 +945,7 @@ QDB[11] = {
       "e": "Ces modèles prédictifs calculent la géométrie et la lithologie des corps sédimentaires en calibrant les paramètres de transport et de production."
     },
     {
+      "uid": "fr-11-079",
       "q": "Les enregistrements de la Grande Oxydation (GOE, ~2,4 Ga) dans les sédiments incluent :",
       "opts": [
         "L'apparition des toutes premières stromatolites, structures microbiennes laminées carbonatées",
@@ -878,6 +957,7 @@ QDB[11] = {
       "e": "Avant la GOE, l'atmosphère réductrice permettait la préservation de pyrite détritique ; après, O₂ oxyde la pyrite en hématite."
     },
     {
+      "uid": "fr-11-080",
       "q": "L'analyse de provenance des grès par zircons détritiques U-Pb permet de :",
       "opts": [
         "Identifier les aires sources et reconstituer la paléogéographie par comparaison des spectres d'âge",
@@ -897,6 +977,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 0,
+      "uid": "en-11-001",
       "q": "Grain size of clastic sediments is classified according to:",
       "opts": [
         "The Mohs scale, which actually classifies the relative hardness of minerals, not their size",
@@ -911,6 +992,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 1,
+      "uid": "en-11-002",
       "q": "Asymmetric ripple marks (bedform structures) indicate:",
       "opts": [
         "The absolute age of the rock in which these structures are preserved",
@@ -925,6 +1007,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 2,
+      "uid": "en-11-003",
       "q": "Mechanical compaction of a clay sediment is maximal:",
       "opts": [
         "At great depth (>5 km), when chemical compaction by pressure solution takes over",
@@ -939,6 +1022,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 3,
+      "uid": "en-11-004",
       "q": "A bioclastic sediment is composed mainly of:",
       "opts": [
         "Reworked volcanic clasts, derived from the erosion of igneous rocks near the basin",
@@ -953,6 +1037,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 4,
+      "uid": "en-11-005",
       "q": "The deltaic depositional environment is subdivided into:",
       "opts": [
         "The delta plain, the delta front, and the prodelta",
@@ -967,6 +1052,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 5,
+      "uid": "en-11-006",
       "q": "Turbidites (Bouma sequences) are deposited in:",
       "opts": [
         "Shallow-water river deltas, where traction transport dominates over turbidity",
@@ -981,6 +1067,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 6,
+      "uid": "en-11-007",
       "q": "Sedimentation rates in deep ocean basins are typically on the order of:",
       "opts": [
         "About 1 m per 1,000 years (margino-littoral basin)",
@@ -995,6 +1082,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 7,
+      "uid": "en-11-008",
       "q": "An olistostrome is:",
       "opts": [
         "A fossil reef built of colonial reef-building organisms preserved in life position",
@@ -1009,6 +1097,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 8,
+      "uid": "en-11-009",
       "q": "Siliceous cementation in sandstones is mainly caused by:",
       "opts": [
         "The precipitation of dissolved silica derived from the dissolution of detrital quartz",
@@ -1023,6 +1112,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 9,
+      "uid": "en-11-010",
       "q": "Stokes' law describes the settling velocity of a spherical particle by:",
       "opts": [
         "V = g × r × ρs, a simplified linear relation that ignores fluid viscosity",
@@ -1037,6 +1127,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 10,
+      "uid": "en-11-011",
       "q": "Eogenetic diagenesis differs from mesogenesis in that:",
       "opts": [
         "Eogenesis operates near the surface under the influence of meteoric waters; mesogenesis operates at depth with formation waters",
@@ -1051,6 +1142,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 11,
+      "uid": "en-11-012",
       "q": "The thermal subsidence of a post-rift passive basin follows:",
       "opts": [
         "A linear law of time, with subsidence progressing at a constant rate over the entire life of the basin",
@@ -1065,6 +1157,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 12,
+      "uid": "en-11-013",
       "q": "Early carbonate cementation in marine sediments can indicate:",
       "opts": [
         "A high temperature only, typical of deep burial in an orogenic setting",
@@ -1079,6 +1172,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 13,
+      "uid": "en-11-014",
       "q": "Thermal maturation of organic matter is assessed by:",
       "opts": [
         "Only the visual color of kerogen observed in thin section under an optical microscope",
@@ -1093,6 +1187,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 14,
+      "uid": "en-11-015",
       "q": "Marine transgression (TST) in sequence stratigraphy corresponds to:",
       "opts": [
         "A continuous fall in relative sea level, pushing the shoreline seaward",
@@ -1107,6 +1202,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 15,
+      "uid": "en-11-016",
       "q": "Cherts (flint) form mainly by:",
       "opts": [
         "The direct precipitation of silica of volcanic origin dissolved in basin waters",
@@ -1121,6 +1217,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 16,
+      "uid": "en-11-017",
       "q": "Anisotropy of magnetic susceptibility (AMS) in sediments reveals:",
       "opts": [
         "The magnetic fabric related to the orientation of magnetic minerals, indicative of the paleocurrent",
@@ -1135,6 +1232,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 17,
+      "uid": "en-11-018",
       "q": "Intertidal facies are distinguished by:",
       "opts": [
         "A continuous unidirectional current, without alternation between flood and ebb tide",
@@ -1149,6 +1247,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 18,
+      "uid": "en-11-019",
       "q": "A shallowing-upward parasequence sequence indicates:",
       "opts": [
         "A rapid marine transgression, abruptly submerging the continental shelf",
@@ -1163,6 +1262,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 19,
+      "uid": "en-11-020",
       "q": "Walther's Law states that:",
       "opts": [
         "Facies superposed vertically correspond to environments that were laterally adjacent at the time of deposition",
@@ -1177,6 +1277,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 20,
+      "uid": "en-11-021",
       "q": "Culling's (1960) sediment diffusion equation describes:",
       "opts": [
         "The compaction of sediments according to Terzaghi's law, relating effective stress and porosity",
@@ -1191,6 +1292,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 21,
+      "uid": "en-11-022",
       "q": "The permeability of a clay-matrix sandstone is strongly reduced because:",
       "opts": [
         "Late-stage silica cementation, which actually generally increases the total porosity of the sandstone",
@@ -1205,6 +1307,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 22,
+      "uid": "en-11-023",
       "q": "The Folk (1954) classification for sandstones uses:",
       "opts": [
         "Only a Pettijohn diagram, based on textural maturity rather than composition",
@@ -1219,6 +1322,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 23,
+      "uid": "en-11-024",
       "q": "Deep clay diagenesis (>80°C) mainly converts:",
       "opts": [
         "Kaolinite into chlorite only, without notable transformation of swelling minerals",
@@ -1233,6 +1337,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 24,
+      "uid": "en-11-025",
       "q": "Milankovitch cycles in marine sediments are identifiable by:",
       "opts": [
         "Cyclic variations in %CaCO₃, color, and magnetic susceptibility at 21, 41, and 100 kyr",
@@ -1247,6 +1352,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 25,
+      "uid": "en-11-026",
       "q": "Decompaction of a sedimentary borehole consists of:",
       "opts": [
         "Calculating only the current porosity of the sediments, without reconstructing their initial state",
@@ -1261,6 +1367,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 26,
+      "uid": "en-11-027",
       "q": "Sedimentation in a wave-dominated delta produces:",
       "opts": [
         "Multiple fan-shaped distributaries, typical of river-dominated deltas",
@@ -1275,6 +1382,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 27,
+      "uid": "en-11-028",
       "q": "Deep-sea manganese nodules form by:",
       "opts": [
         "Direct submarine volcanic eruptions, depositing Mn and Fe by immediate fallout",
@@ -1289,6 +1397,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 28,
+      "uid": "en-11-029",
       "q": "The source-to-sink concept in basin sedimentology integrates:",
       "opts": [
         "Only fluvial transport processes, without considering upstream erosion or the final deposit",
@@ -1303,6 +1412,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 29,
+      "uid": "en-11-030",
       "q": "Sr isotope geochemistry (⁸⁷Sr/⁸⁶Sr) of marine carbonates is used for:",
       "opts": [
         "Directly measuring the paleotemperature of seawater at the time of carbonate precipitation",
@@ -1317,6 +1427,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 30,
+      "uid": "en-11-031",
       "q": "The Faint Young Sun Paradox in Precambrian sedimentology states that:",
       "opts": [
         "The early Sun was actually hotter than today, explaining the presence of liquid water",
@@ -1331,6 +1442,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 31,
+      "uid": "en-11-032",
       "q": "Stratigraphic forward modeling (e.g., DIONISOS) simulates:",
       "opts": [
         "Only the diagenetic compaction of sediments after their burial in the basin",
@@ -1345,6 +1457,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 32,
+      "uid": "en-11-033",
       "q": "Records of the Great Oxidation Event (GOE, ~2.4 Gyr) in sediments include:",
       "opts": [
         "The appearance of the very first stromatolites, laminated carbonate microbial structures",
@@ -1359,6 +1472,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 33,
+      "uid": "en-11-034",
       "q": "Stochastic modeling of sedimentary facies uses:",
       "opts": [
         "Only simple linear interpolations between well data points",
@@ -1373,6 +1487,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 34,
+      "uid": "en-11-035",
       "q": "Intense bioturbation (bioturbation index BI = 5–6) in sediments implies:",
       "opts": [
         "An anoxic environment devoid of any benthic life, preventing any bioturbation",
@@ -1387,6 +1502,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 35,
+      "uid": "en-11-036",
       "q": "Mass transport complexes (MTC) on passive margins represent:",
       "opts": [
         "Massive gravity slide deposits, which can reach millions of km³ and threaten infrastructure",
@@ -1401,6 +1517,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 36,
+      "uid": "en-11-037",
       "q": "Provenance analysis of sandstones by detrital zircon U-Pb dating allows one to:",
       "opts": [
         "Identify source areas and reconstruct paleogeography by comparing age spectra",
@@ -1415,6 +1532,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 37,
+      "uid": "en-11-038",
       "q": "Third-order sequence stratigraphy (0.5–3 Myr) mainly reflects:",
       "opts": [
         "Only Milankovitch orbital cycles, with no tectonic or sedimentary influence",
@@ -1429,6 +1547,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 38,
+      "uid": "en-11-039",
       "q": "Secondary dolomitization (reflux dolomite model) requires:",
       "opts": [
         "Dense Mg²⁺-rich brines infiltrating gravitationally beneath an evaporitic carbonate platform",
@@ -1443,6 +1562,7 @@ QDB_EN[11] = {
       "tid": 11,
       "lvl": 0,
       "idx": 39,
+      "uid": "en-11-040",
       "q": "The dolomite problem lies in the fact that:",
       "opts": [
         "Dolomite only forms at depth, under high pressure and elevated temperature",
@@ -1456,6 +1576,7 @@ QDB_EN[11] = {
   ],
   "1": [
     {
+      "uid": "en-11-041",
       "q": "A water current transports detrital particles according to three main modes, classified according to grain size:",
       "opts": [
         "Dissolution, precipitation and evaporation",
@@ -1467,6 +1588,7 @@ QDB_EN[11] = {
       "e": "Bedload transport (traction) moves coarse grains by rolling/sliding along the bottom, saltation moves them by successive hops, and suspension transports fine particles within the water column."
     },
     {
+      "uid": "en-11-042",
       "q": "A detrital (or clastic) sedimentary rock forms mainly by:",
       "opts": [
         "The direct chemical precipitation of minerals dissolved in seawater",
@@ -1478,6 +1600,7 @@ QDB_EN[11] = {
       "e": "Detrital rocks (sandstones, mudstones, conglomerates) result from the erosion, transport, deposition and cementation of debris from pre-existing rocks."
     },
     {
+      "uid": "en-11-043",
       "q": "According to the principle of superposition stated by Nicolas Steno, in an undeformed sedimentary series:",
       "opts": [
         "The oldest layers are found at the base, the youngest at the top",
@@ -1489,6 +1612,7 @@ QDB_EN[11] = {
       "e": "The principle of superposition (Steno, 1669) postulates that in an undisturbed sedimentary series, each layer is younger than the one it rests on."
     },
     {
+      "uid": "en-11-044",
       "q": "A braided river, as opposed to a meandering river, is characterized by:",
       "opts": [
         "A single sinuous channel, with low bedload and well-developed meanders",
@@ -1500,6 +1624,7 @@ QDB_EN[11] = {
       "e": "Braided rivers develop under a steep slope and abundant coarse sediment load, forming a network of diverging and converging channels around sandy or gravelly bars."
     },
     {
+      "uid": "en-11-045",
       "q": "In a typical eolian dune, the windward face and the leeward face show:",
       "opts": [
         "A gentle slope on the windward side and a steep (avalanche) slope on the leeward side",
@@ -1511,6 +1636,7 @@ QDB_EN[11] = {
       "e": "Wind erodes and transports sand on the gentle windward slope; sediment accumulates and then avalanches on the steep leeward slope (angle of repose ~30-34°), which progressively causes the dune to migrate."
     },
     {
+      "uid": "en-11-046",
       "q": "Glacial till is distinguished from other detrital sediments by:",
       "opts": [
         "Perfect grain-size sorting, with all grains showing a strictly identical size",
@@ -1522,6 +1648,7 @@ QDB_EN[11] = {
       "e": "Till is an unsorted (poorly sorted) diamicton, transported and deposited directly by ice, without any sorting action by water, unlike stratified fluvioglacial deposits."
     },
     {
+      "uid": "en-11-047",
       "q": "Sedimentary rocks are classically divided into three main families according to their origin:",
       "opts": [
         "Detrital, biochemical and chemical",
@@ -1533,6 +1660,7 @@ QDB_EN[11] = {
       "e": "A distinction is made between detrital rocks (rock debris), biochemical rocks (derived from organisms, e.g. shelly limestone) and chemical rocks (direct precipitation, e.g. evaporites)."
     },
     {
+      "uid": "en-11-048",
       "q": "The correct order of the main stages of the sedimentary cycle is:",
       "opts": [
         "Diagenesis, transport, erosion, deposition",
@@ -1544,6 +1672,7 @@ QDB_EN[11] = {
       "e": "The sedimentary cycle follows the sequence erosion (weathering and detachment of material), then transport, deposition (sedimentation) and finally diagenesis (transformation into rock)."
     },
     {
+      "uid": "en-11-049",
       "q": "Evaporite rocks (such as gypsum or rock salt) form by:",
       "opts": [
         "The precipitation of minerals during evaporation of salt-supersaturated confined water",
@@ -1555,6 +1684,7 @@ QDB_EN[11] = {
       "e": "In a confined basin (lagoon, epicontinental sea) subject to intense evaporation, the concentration of dissolved salts increases up to saturation, causing the sequential precipitation of carbonates, gypsum and then halite."
     },
     {
+      "uid": "en-11-050",
       "q": "Cross-bedding, visible in many sandstones, results from:",
       "opts": [
         "The migration of ripples or dunes under the action of a current (water or wind)",
@@ -1568,6 +1698,7 @@ QDB_EN[11] = {
   ],
   "2": [
     {
+      "uid": "en-11-051",
       "q": "The secondary porosity of a sedimentary reservoir results from:",
       "opts": [
         "The initial intergranular space, inherited directly from sediment deposition without any transformation",
@@ -1579,6 +1710,7 @@ QDB_EN[11] = {
       "e": "Secondary porosity (dissolution of feldspars, carbonate cement, fracturing) develops after deposition, unlike primary intergranular porosity inherited from deposition."
     },
     {
+      "uid": "en-11-052",
       "q": "The Dunham classification (1962) for carbonate rocks is based on:",
       "opts": [
         "The quartz, feldspar and lithoclast composition, as for sandstones",
@@ -1590,6 +1722,7 @@ QDB_EN[11] = {
       "e": "Dunham classifies carbonates from mudstone (mud only) to wackestone, packstone, grainstone (grain-supported) and then boundstone (organisms bound in place), according to depositional texture."
     },
     {
+      "uid": "en-11-053",
       "q": "Stylolites observed in buried limestones result from:",
       "opts": [
         "Pressure dissolution at grain contact points, under high lithostatic stress",
@@ -1601,6 +1734,7 @@ QDB_EN[11] = {
       "e": "Pressure dissolution concentrates dissolution at intergranular contact points under high stress, creating irregular surfaces (stylolites) often underlined by insoluble residues (clays, oxides)."
     },
     {
+      "uid": "en-11-054",
       "q": "Compared to a delta, an estuary is characterized by:",
       "opts": [
         "A dominance of marine and tidal processes over fluvial input, without net shoreline progradation",
@@ -1612,6 +1746,7 @@ QDB_EN[11] = {
       "e": "In an estuary, tides and marine currents rework fluvial input, whereas a delta progrades seaward because fluvial input exceeds marine reworking."
     },
     {
+      "uid": "en-11-055",
       "q": "A texturally highly mature sandstone is characterized by:",
       "opts": [
         "Angular, poorly sorted grains, with a high proportion of clay matrix",
@@ -1623,6 +1758,7 @@ QDB_EN[11] = {
       "e": "Textural maturity (Folk) increases with sorting, grain rounding and the elimination of fine matrix, reflecting prolonged transport and significant reworking (e.g. beach sandstones, eolian dunes)."
     },
     {
+      "uid": "en-11-056",
       "q": "The Lowstand Systems Tract (LST) is deposited:",
       "opts": [
         "During a rapid relative sea-level rise, just after the flooding surface",
@@ -1634,6 +1770,7 @@ QDB_EN[11] = {
       "e": "The LST is deposited after a fall in relative sea level (sequence boundary), often with submarine fans at the base of the slope, followed by low-angle progradation along the margin."
     },
     {
+      "uid": "en-11-057",
       "q": "A debris flow differs from a turbidity current by:",
       "opts": [
         "A cohesive, laminar flow, in which the matrix supports the grains by cohesion and buoyancy",
@@ -1645,6 +1782,7 @@ QDB_EN[11] = {
       "e": "A debris flow is a cohesive, high sediment concentration flow, supported by matrix strength; a turbidity current, in contrast, is turbulent and dilute, with grain support provided by fluid turbulence."
     },
     {
+      "uid": "en-11-058",
       "q": "A rift-type sedimentary basin forms by:",
       "opts": [
         "The collision of two continental plates and the stacking of thrust nappes",
@@ -1656,6 +1794,7 @@ QDB_EN[11] = {
       "e": "Crustal extension thins the lithosphere, creates normal faults and mechanical subsidence (syn-rift phase), followed by post-rift thermal subsidence during cooling."
     },
     {
+      "uid": "en-11-059",
       "q": "In a complete Bouma sequence, the basal Ta interval corresponds to:",
       "opts": [
         "A massive or coarse graded interval, corresponding to the initial bedload",
@@ -1667,6 +1806,7 @@ QDB_EN[11] = {
       "e": "Ta is the coarse massive/graded base, followed by Tb (plane laminations), Tc (ripples/climbing ripples), Td (fine laminations) and Te (pelagic mud drape)."
     },
     {
+      "uid": "en-11-060",
       "q": "Lacustrine varves, alternating light and dark layers, typically record:",
       "opts": [
         "Annual seasonal cycles: a coarser light summer layer and a finer, more organic dark winter layer",
@@ -1680,6 +1820,7 @@ QDB_EN[11] = {
   ],
   "3": [
     {
+      "uid": "en-11-061",
       "q": "In a point bar of a meandering river, grain size typically evolves:",
       "opts": [
         "In a totally random manner, with no identifiable vertical grain-size trend in the series",
@@ -1691,6 +1832,7 @@ QDB_EN[11] = {
       "e": "Lateral migration of the channel deposits the coarse bedload at the base (lag), followed by cross-bedded sands with decreasing scale, capped by fining-upward levee/floodplain clays."
     },
     {
+      "uid": "en-11-062",
       "q": "A retrogradational parasequence set in sequence stratigraphy indicates that:",
       "opts": [
         "The rate of accommodation creation exceeds sediment supply, each parasequence stepping back toward the continent",
@@ -1702,6 +1844,7 @@ QDB_EN[11] = {
       "e": "A retrogradational stacking pattern reflects an accommodation/supply ratio greater than 1 (typical of the TST): the shoreline retreats landward and each parasequence is deposited in a more landward position than the previous one."
     },
     {
+      "uid": "en-11-063",
       "q": "The Net-to-Gross (N/G) of a sedimentary reservoir corresponds to the ratio of:",
       "opts": [
         "Total reservoir volume to its pore volume occupied by hydrocarbons",
@@ -1713,6 +1856,7 @@ QDB_EN[11] = {
       "e": "Net-to-Gross expresses the proportion of reservoir rock (porous/permeable facies) relative to the total drilled thickness, including non-reservoir intervals (clays, cementation)."
     },
     {
+      "uid": "en-11-064",
       "q": "An angular unconformity differs from a disconformity by:",
       "opts": [
         "A total, verifiable absence of any time gap at the angular unconformity",
@@ -1724,6 +1868,7 @@ QDB_EN[11] = {
       "e": "An angular unconformity records deformation (folding/tilting) followed by erosion before overlying deposition; a disconformity is simply a gap in sedimentation between layers that remain parallel, often difficult to detect without biostratigraphy."
     },
     {
+      "uid": "en-11-065",
       "q": "A turbidity current in supercritical flow regime (Froude number > 1) tends to produce:",
       "opts": [
         "Upstream-migrating bedforms (chevron-like structures, cyclic steps) through successive hydraulic jumps",
@@ -1735,6 +1880,7 @@ QDB_EN[11] = {
       "e": "In supercritical flow regime, the flow can form repeated hydraulic jumps generating cyclic steps and upstream-migrating depositional structures, observed in turbidite channels and levees."
     },
     {
+      "uid": "en-11-066",
       "q": "On a well log, a strong deflection of the Gamma Ray toward low values (\"clean sand\") associated with high resistivity typically indicates:",
       "opts": [
         "A compact, low-porosity shale interval, with no significant reservoir interest",
@@ -1746,6 +1892,7 @@ QDB_EN[11] = {
       "e": "Low Gamma Ray reflects low clay content (low natural radioactivity); high resistivity, in a porous rock, suggests the presence of hydrocarbons (resistive) rather than saline formation water (conductive)."
     },
     {
+      "uid": "en-11-067",
       "q": "A carbonate ramp differs from a rimmed shelf by:",
       "opts": [
         "A gentle, continuous slope basinward, with no marked break or reef barrier",
@@ -1757,6 +1904,7 @@ QDB_EN[11] = {
       "e": "The ramp shows a gentle, continuous slope profile (inner to outer) with no sharp break, whereas the rimmed shelf has a steep margin (slope) protected by a barrier (reef, oolitic shoal) isolating a calm internal lagoon."
     },
     {
+      "uid": "en-11-068",
       "q": "The Dykstra-Parsons coefficient, used in reservoir characterization, quantifies:",
       "opts": [
         "The thermal maturity of the organic matter contained in the associated source rock",
@@ -1768,6 +1916,7 @@ QDB_EN[11] = {
       "e": "The Dykstra-Parsons coefficient (close to 0 = homogeneous, close to 1 = highly heterogeneous) is calculated from the log-normal distribution of permeabilities and is used to predict sweep efficiency during enhanced oil recovery."
     },
     {
+      "uid": "en-11-069",
       "q": "In seismic stratigraphy, steeply dipping prograding clinoforms passing laterally into toplaps typically suggests:",
       "opts": [
         "A highstand systems tract (HST) actively prograding on a steep margin",
@@ -1779,6 +1928,7 @@ QDB_EN[11] = {
       "e": "Prograding clinoforms with toplaps (reflector terminations against the upper surface) reflect a system with high sediment supply, typical of a highstand systems tract (HST) or a falling-stage systems tract (FSST)."
     },
     {
+      "uid": "en-11-070",
       "q": "Capillary pressure in a reservoir controls, among other things:",
       "opts": [
         "The height of the water-oil transition zone above the free water-oil contact",
@@ -1792,6 +1942,7 @@ QDB_EN[11] = {
   ],
   "4": [
     {
+      "uid": "en-11-071",
       "q": "A hyperpycnal flow is triggered when:",
       "opts": [
         "The density of sediment-laden river water exceeds that of the receiving seawater",
@@ -1803,6 +1954,7 @@ QDB_EN[11] = {
       "e": "When the concentration of suspended sediment makes the river water denser than the seawater (often during exceptional floods), the plume plunges and flows along the seafloor as a quasi-continuous turbidity current, unlike classic turbidity currents triggered by gravitational collapse."
     },
     {
+      "uid": "en-11-072",
       "q": "Hummocky cross-stratification (HCS) is interpreted as the signature of:",
       "opts": [
         "An eolian deposit in a desert climate, with no influence from any body of water",
@@ -1814,6 +1966,7 @@ QDB_EN[11] = {
       "e": "HCS results from the combination of a long-period storm swell and a geostrophic or return current, producing the characteristic hummocks and swales in curved beds of the lower shoreface, at the limit of storm wave action."
     },
     {
+      "uid": "en-11-073",
       "q": "A rapid, global negative δ¹³C excursion in marine carbonates, associated with a sedimentary interval, is classically interpreted as the signature of:",
       "opts": [
         "A massive release of isotopically light carbon (methane or CO₂) into the ocean-atmosphere system",
@@ -1825,6 +1978,7 @@ QDB_EN[11] = {
       "e": "Organic carbon (methane, organic matter) is depleted in ¹³C; its massive release into the ocean-atmosphere system rapidly lowers the δ¹³C of contemporaneous marine carbonates — a classic signature of hyperthermal events (e.g. PETM). OAEs are instead mainly marked by a positive δ¹³C excursion linked to enhanced organic carbon burial, though a brief negative excursion can nonetheless mark their onset."
     },
     {
+      "uid": "en-11-074",
       "q": "Contourites, deep-water sedimentary deposits distinct from turbidites, result from:",
       "opts": [
         "The action of persistent geostrophic bottom currents (contour currents) parallel to the isobaths",
@@ -1836,6 +1990,7 @@ QDB_EN[11] = {
       "e": "Contourites are deposited under the sustained action of thermohaline bottom currents following the isobaths; they differ from turbidites in having finer grain size, grading that is often absent or inverse, and generally more intense bioturbation."
     },
     {
+      "uid": "en-11-075",
       "q": "Microbially induced sedimentary structures (MISS) in Precambrian sandstones reflect:",
       "opts": [
         "The action of microbial mats (biofilms) that stabilized and cohesionized the sediment surface",
@@ -1847,6 +2002,7 @@ QDB_EN[11] = {
       "e": "Microbial mats (notably cyanobacteria) cohesionize and protect the sediment surface, producing characteristic structures (roll-up structures, wrinkle structures) preserved mainly before the development of complex metazoan bioturbation."
     },
     {
+      "uid": "en-11-076",
       "q": "The study of paleosols (fossil soils) interbedded in a continental sedimentary series makes it possible, in particular, to:",
       "opts": [
         "Directly and precisely date the absolute age of the paleosol by counting its pedological horizons",
@@ -1858,6 +2014,7 @@ QDB_EN[11] = {
       "e": "The morphology, clay mineralogy and geochemistry (e.g. CIA index) of paleosols provide information on climate and the duration of sedimentation breaks (exposure surfaces), useful in continental sequence stratigraphy."
     },
     {
+      "uid": "en-11-077",
       "q": "Authigenic chlorite rims/coatings around detrital grains in certain deeply buried sandstones can:",
       "opts": [
         "Totally and systematically destroy porosity by filling the entire available pore space",
@@ -1869,6 +2026,7 @@ QDB_EN[11] = {
       "e": "A thin, early chlorite coating around grains blocks the nucleation of authigenic quartz overgrowths at depth, which explains the preservation of anomalously porous and permeable deep reservoirs in certain basins."
     },
     {
+      "uid": "en-11-078",
       "q": "In a source-to-sink system, the propagation of a knickpoint along a fluvial profile in response to a base-level fall translates downstream into:",
       "opts": [
         "An instantaneous, simultaneous response across the entire fluvial profile, with no time lag",
@@ -1880,6 +2038,7 @@ QDB_EN[11] = {
       "e": "Temporary storage and release of sediment in the transfer system (floodplain, piedmont) damp and delay signals — a buffering phenomenon that complicates the direct reading of climatic or tectonic forcing in stratigraphic series."
     },
     {
+      "uid": "en-11-079",
       "q": "In stratigraphy, so-called \"autogenic\" (autocyclic) sedimentary cyclicity refers to facies variations generated by:",
       "opts": [
         "External forcing only, such as regional eustasy or tectonic subsidence",
@@ -1891,6 +2050,7 @@ QDB_EN[11] = {
       "e": "Unlike allogenic controls (external: eustasy, climate, tectonics), autogenic processes result from the depositional system's own dynamics (e.g. avulsion of deltaic channels, lobe compensation), which can generate cyclicity without any change in external forcing — a major interpretive issue in high-resolution sequence stratigraphy."
     },
     {
+      "uid": "en-11-080",
       "q": "Oceanic anoxic events (OAEs), recorded by organic-matter-rich black shale intervals, are generally attributed to:",
       "opts": [
         "High primary productivity and/or increased stratification limiting oxygen ventilation of deep waters",

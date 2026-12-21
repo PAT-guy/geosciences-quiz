@@ -1,6 +1,7 @@
 QDB[4] = {
   "0": [
     {
+      "uid": "fr-04-001",
       "q": "La loi de superposition stipule que :",
       "opts": [
         "Dans une série non déformée, les couches les plus récentes sont en haut (Sténon, 1669 : principe de superposition)",
@@ -12,6 +13,7 @@ QDB[4] = {
       "e": "Loi de Sténon (1669) : dans une série non perturbée, les couches les plus anciennes sont à la base et les plus récentes au sommet."
     },
     {
+      "uid": "fr-04-002",
       "q": "Le Crétacé appartient à :",
       "opts": [
         "Paléozoïque",
@@ -23,6 +25,7 @@ QDB[4] = {
       "e": "Le Mésozoïque (252-66 Ma) comprend le Trias, le Jurassique et le Crétacé (145-66 Ma)."
     },
     {
+      "uid": "fr-04-003",
       "q": "La limite K-Pg (66 Ma) marque :",
       "opts": [
         "Le début du Paléozoïque (Cambrien, 538,8 Ma) avec l'explosion de la faune à squelettes minéralisés",
@@ -34,6 +37,7 @@ QDB[4] = {
       "e": "K-Pg (66 Ma) : ~75% des espèces disparaissent. Couche d'iridium et quartz choqué liés à l'impact de Chicxulub (Mexique)."
     },
     {
+      "uid": "fr-04-004",
       "q": "Le Précambrien représente quelle fraction du temps géologique ?",
       "opts": [
         "10%",
@@ -45,6 +49,7 @@ QDB[4] = {
       "e": "Le Précambrien (4,56 Ga à 538,8 Ma) représente environ 88% du temps géologique total."
     },
     {
+      "uid": "fr-04-005",
       "q": "Les ammonites sont de bons fossiles guides car :",
       "opts": [
         "Elles vivaient exclusivement en eau douce, dans des lacs et des rivières continentales",
@@ -56,6 +61,7 @@ QDB[4] = {
       "e": "Fossile guide idéal : évolution rapide, habitat océanique (large distribution), abondance et facilité d'identification."
     },
     {
+      "uid": "fr-04-006",
       "q": "L'extinction Permien-Trias (252 Ma) :",
       "opts": [
         "Une grande diversification avec l'apparition de nombreux nouveaux phylums marins au début du Permien",
@@ -67,6 +73,7 @@ QDB[4] = {
       "e": "La 'Grande Mort' (252 Ma) : ~90-96% des espèces marines. Liée aux Trapps de Sibérie → réchauffement, désoxygénation."
     },
     {
+      "uid": "fr-04-007",
       "q": "L'explosion cambrienne (538,8 Ma) :",
       "opts": [
         "L'extinction des dinosaures non-aviens (66 Ma, K-Pg) et de ~75% des espèces avec Chicxulub",
@@ -78,6 +85,7 @@ QDB[4] = {
       "e": "L'explosion cambrienne voit l'apparition de la quasi-totalité des embranchements animaux actuels."
     },
     {
+      "uid": "fr-04-008",
       "q": "Le principe du recoupement stipule que :",
       "opts": [
         "Une faille plus récente ne peut jamais recouper des roches plus anciennes qu'elle",
@@ -89,6 +97,7 @@ QDB[4] = {
       "e": "Tout dyke, faille ou intrusion recoupant une couche est nécessairement postérieur à cette couche."
     },
     {
+      "uid": "fr-04-009",
       "q": "La biostratigraphie utilise :",
       "opts": [
         "La composition chimique des roches",
@@ -100,6 +109,7 @@ QDB[4] = {
       "e": "La biostratigraphie utilise l'évolution des organismes fossiles (fossiles guides) pour dater et corréler les strates."
     },
     {
+      "uid": "fr-04-010",
       "q": "La stratigraphie séquentielle s'intéresse à :",
       "opts": [
         "La composition minéralogique mesurée par diffractométrie X ou spectrométrie gamma spectral",
@@ -111,6 +121,7 @@ QDB[4] = {
       "e": "Stratigraphie séquentielle (Vail et al. 1977) : séquences délimitées par des discordances, organisées en cortèges HST, LST, TST."
     },
     {
+      "uid": "fr-04-011",
       "q": "Le principe de superposition des couches (Sténon, 1669) stipule que :",
       "opts": [
         "Les couches les plus denses se déposent systématiquement à la base de la série sédimentaire",
@@ -122,6 +133,7 @@ QDB[4] = {
       "e": "Le principe de superposition est la base de la stratigraphie relative — valable tant que la série n'a pas été retournée par la tectonique."
     },
     {
+      "uid": "fr-04-012",
       "q": "Le GSSP (Global Boundary Stratotype Section and Point) est :",
       "opts": [
         "Une carte géologique mondiale standardisée représentant l'ensemble des unités chronostratigraphiques",
@@ -133,6 +145,7 @@ QDB[4] = {
       "e": "Les GSSP ('clous d'or') sont votés par l'ICS et définissent les limites chronostratigraphiques de façon internationale et reproductible dans une coupe stratotypique."
     },
     {
+      "uid": "fr-04-013",
       "q": "La biostratigraphie utilise les fossiles pour :",
       "opts": [
         "Reconstituer uniquement les paléoenvironnements, sans permettre de datation relative",
@@ -144,6 +157,7 @@ QDB[4] = {
       "e": "Les fossiles stratigraphiques (foraminifères, ammonites, pollens) permettent de corréler des niveaux équivalents sur des distances continentales voire mondiales."
     },
     {
+      "uid": "fr-04-014",
       "q": "La discordance angulaire en stratigraphie indique :",
       "opts": [
         "Une simple variation latérale de faciès sédimentaire, sans hiatus ni déformation",
@@ -155,6 +169,7 @@ QDB[4] = {
       "e": "La discordance angulaire (Hutton, 1788, Siccar Point) représente un hiatus stratigraphique majeur avec déformation et érosion de la série inférieure avant dépôt de la série supérieure."
     },
     {
+      "uid": "fr-04-015",
       "q": "L'échelle des temps géologiques est subdivisée de la plus grande à la plus petite unité en :",
       "opts": [
         "Ère → Éon → Période → Époque → Âge",
@@ -166,6 +181,7 @@ QDB[4] = {
       "e": "Les unités chronostratigraphiques correspondantes sont : Éonothème → Érathème → Système → Série → Étage."
     },
     {
+      "uid": "fr-04-016",
       "q": "La limite Crétacé-Paléogène (K-Pg, 66 Ma) est marquée par :",
       "opts": [
         "Uniquement une éruption volcanique massive, sans anomalie géochimique associée",
@@ -177,6 +193,7 @@ QDB[4] = {
       "e": "L'iridium (élément sidérophile rare dans la croûte terrestre) s'est déposé mondialement lors de l'impact Chicxulub (Alvarez et al. 1980). La couche argileuse K-Pg est le GSSP global."
     },
     {
+      "uid": "fr-04-017",
       "q": "La magnétostratigraphie corrèle les strates grâce à :",
       "opts": [
         "La composition chimique et la taille des grains des minéraux ferromagnétiques",
@@ -188,6 +205,7 @@ QDB[4] = {
       "e": "La GPTS (Cande & Kent, 1995) documente les inversions de polarité depuis 160 Ma. Elle permet des corrélations indépendantes de la biostratigraphie."
     },
     {
+      "uid": "fr-04-018",
       "q": "L'Hadéen, l'Archéen, le Protérozoïque et le Phanérozoïque sont des :",
       "opts": [
         "Des ères secondaires appartenant uniquement au Phanérozoïque récent",
@@ -199,6 +217,7 @@ QDB[4] = {
       "e": "L'Hadéen (4,56–4,0 Ga), l'Archéen (4,0–2,5 Ga), le Protérozoïque (2,5–0,538 Ga) et le Phanérozoïque (0,538 Ga–actuel) couvrent l'ensemble de l'histoire terrestre."
     },
     {
+      "uid": "fr-04-019",
       "q": "Le principe d'actualisme (Hutton, Lyell) en stratigraphie affirme que :",
       "opts": [
         "Les processus géologiques actuels sont identiques à ceux du passé — « le présent est la clé du passé »",
@@ -210,6 +229,7 @@ QDB[4] = {
       "e": "L'actualisme (uniformitarisme) s'oppose au catastrophisme de Cuvier — il a permis de concevoir la profondeur du temps géologique et d'interpréter les roches par analogie avec les processus actuels."
     },
     {
+      "uid": "fr-04-020",
       "q": "La limite Permien-Trias (252 Ma) correspond à :",
       "opts": [
         "La plus grande extinction de masse du Phanérozoïque (~96% des espèces marines) associée aux trapps de Sibérie",
@@ -223,6 +243,7 @@ QDB[4] = {
   ],
   "1": [
     {
+      "uid": "fr-04-021",
       "q": "Les cycles de Milankovitch à ~100 ka correspondent à :",
       "opts": [
         "La précession des équinoxes de l'axe terrestre",
@@ -234,6 +255,7 @@ QDB[4] = {
       "e": "Cycles de Milankovitch : excentricité (~100 ka et ~405 ka), obliquité (41 ka), précession (26 ka). Les cycles à 100 ka dominent le Quaternaire."
     },
     {
+      "uid": "fr-04-022",
       "q": "La magnétostratigraphie utilise :",
       "opts": [
         "Les anomalies gravimétriques mesurées au-dessus des formations magnétiques",
@@ -245,6 +267,7 @@ QDB[4] = {
       "e": "Les minéraux ferromagnétiques figent l'orientation du champ. La séquence d'inversions (GPTS) permet des corrélations globales."
     },
     {
+      "uid": "fr-04-023",
       "q": "Un onlap côtier en stratigraphie séquentielle indique :",
       "opts": [
         "Une régression marine avec recul progressif du littoral vers le large",
@@ -256,6 +279,7 @@ QDB[4] = {
       "e": "Coastal onlap : terminaison de réflecteurs en biseau vers le haut → transgression (montée du niveau de base)."
     },
     {
+      "uid": "fr-04-024",
       "q": "La méthode K-Ar est basée sur :",
       "opts": [
         "La désintégration de ²³⁵U",
@@ -267,6 +291,7 @@ QDB[4] = {
       "e": "K-Ar : ⁴⁰K → ⁴⁰Ar (t½ = 1,25 Ga). L'Ar s'accumule depuis la cristallisation. ⁴⁰Ar/³⁹Ar préféré pour les roches altérées."
     },
     {
+      "uid": "fr-04-025",
       "q": "Le GSSP (Global Boundary Stratotype Section and Point) définit les limites stratigraphiques par :",
       "opts": [
         "Une date radiométrique obtenue directement sur les roches de la coupe de référence",
@@ -278,6 +303,7 @@ QDB[4] = {
       "e": "Le GSSP (surnommé le « golden spike ») est un point physique dans une section type, caractérisé par des marqueurs multiples (fossiles, géochimie, magnétostratigraphie) et ratifié par l'ICS. Plus de 90 GSSP ont été ratifiés à ce jour."
     },
     {
+      "uid": "fr-04-026",
       "q": "La chemostratigraphie utilise :",
       "opts": [
         "Uniquement les fossiles, à l'exclusion de toute mesure géochimique",
@@ -289,6 +315,7 @@ QDB[4] = {
       "e": "La chémostratigraphie utilise les variations isotopiques (δ¹³C, δ¹⁸O, ⁸⁷Sr/⁸⁶Sr) comme outils de corrélation globale : les courbes isotopiques constituent de véritables « empreintes digitales » des strates. Exemple : la courbe ⁸⁷Sr/⁸⁶Sr permet de dater les carbonates marins."
     },
     {
+      "uid": "fr-04-027",
       "q": "La vitesse de sédimentation en domaine pélagique profond est de :",
       "opts": [
         "1-5 cm/ka, soit 10-50 m/Ma en domaine pélagique profond loin des apports terrigènes",
@@ -300,6 +327,7 @@ QDB[4] = {
       "e": "Sédiments pélagiques profonds (boues à foraminifères, radiolaires) : 1-5 cm/ka (10-50 m/Ma)."
     },
     {
+      "uid": "fr-04-028",
       "q": "La condensation stratigraphique se produit quand :",
       "opts": [
         "La sédimentation est très rapide, ce qui dilue les biozones sur une grande épaisseur",
@@ -311,6 +339,7 @@ QDB[4] = {
       "e": "La condensation se produit sur des surfaces à très faible taux de sédimentation, où plusieurs biozones se superposent en peu d'épaisseur — parfois plusieurs millions d'années de biozones en quelques centimètres."
     },
     {
+      "uid": "fr-04-029",
       "q": "La stratégraphie séquentielle distingue le LST du TST par :",
       "opts": [
         "La couleur des roches observées en affleurement ou en carotte de forage",
@@ -322,6 +351,7 @@ QDB[4] = {
       "e": "LST se situe sous la surface de transgression (TS) ; TST = entre TS et la surface d'inondation maximale (MFS). Van Wagoner 1988 : LST (bas niveau) → TS → TST (transgression) → MFS → HST (haut niveau) → SU (discordance)."
     },
     {
+      "uid": "fr-04-030",
       "q": "L'accommodation space est défini comme :",
       "opts": [
         "La surface géographique du bassin",
@@ -333,6 +363,7 @@ QDB[4] = {
       "e": "Accommodation (Jervey 1988) : espace entre surface du sédiment et niveau de base. A/S > 1 → rétrogradation."
     },
     {
+      "uid": "fr-04-031",
       "q": "La biozone d'extension totale (range zone) d'un taxon représente :",
       "opts": [
         "L'intervalle de temps durant lequel le taxon est le plus abondant et dominant",
@@ -344,6 +375,7 @@ QDB[4] = {
       "e": "Les biozones d'extension, d'assemblage et de concurrent range sont les trois types principaux utilisés en biostratigraphie pour les corrélations régionales."
     },
     {
+      "uid": "fr-04-032",
       "q": "La stratigraphie séquentielle (Vail et al., 1977) est fondée sur :",
       "opts": [
         "Uniquement les variations eustatiques globales, sans effet de la tectonique locale",
@@ -355,6 +387,7 @@ QDB[4] = {
       "e": "La stratigraphie séquentielle d'Exxon (Vail, Mitchum, Van Wagoner) a révolutionné l'exploration pétrolière en permettant de prédire la distribution des corps réservoirs."
     },
     {
+      "uid": "fr-04-033",
       "q": "L'étage Toarcien (Jurassique inférieur, ~183 Ma) est associé à :",
       "opts": [
         "Une transgression marine majeure, sans anoxie ni excursion isotopique associée",
@@ -366,6 +399,7 @@ QDB[4] = {
       "e": "Le T-OAE (~183 Ma) est l'un des mieux documentés des événements anoxiques océaniques — il est utilisé comme analogue paléo pour comprendre les crises actuelles d'hypoxie marine."
     },
     {
+      "uid": "fr-04-034",
       "q": "La limite Cambrien-Précambrien (538,8 Ma) est définie par :",
       "opts": [
         "La toute première extinction de masse répertoriée dans les archives fossiles",
@@ -377,6 +411,7 @@ QDB[4] = {
       "e": "L'explosion du Cambrien (~538–520 Ma) voit apparaître en quelques millions d'années la plupart des grands plans d'organisation animaux — débat entre causes génétiques, écologiques et environnementales."
     },
     {
+      "uid": "fr-04-035",
       "q": "La cyclostratigraphie utilise les cycles de Milankovitch pour :",
       "opts": [
         "Mesurer directement les vitesses d'érosion actuelles des reliefs continentaux",
@@ -388,6 +423,7 @@ QDB[4] = {
       "e": "La cyclostratigraphie (Laskar, Shackleton) permet d'atteindre une précision de ±20 ka sur les âges des séries sédimentaires marines entre 65 Ma et l'actuel."
     },
     {
+      "uid": "fr-04-036",
       "q": "Le Trias est subdivisé en trois époques dont l'ordre chronologique est :",
       "opts": [
         "Trias supérieur (Carnien-Rhétien) → Trias moyen (Anisien-Ladinien) → Trias inférieur (Induan-Olénékien)",
@@ -399,6 +435,7 @@ QDB[4] = {
       "e": "Le Trias débute après l'extinction PT (252 Ma) et se termine par l'extinction T-J (201 Ma), associée aux CAMP (Central Atlantic Magmatic Province)."
     },
     {
+      "uid": "fr-04-037",
       "q": "La chémostratigraphie isotopique (δ¹³C marin) permet de corréler :",
       "opts": [
         "Uniquement les sédiments lacustres dépourvus de tout signal isotopique marin",
@@ -410,6 +447,7 @@ QDB[4] = {
       "e": "Les excursions δ¹³C (ex. PETM −3‰, OAE2 +2‰) sont des marqueurs chimiostratigraphiques globaux utilisables en l'absence de fossiles ou en complément de la biostratigraphie."
     },
     {
+      "uid": "fr-04-038",
       "q": "La limite Paléozoïque-Mésozoïque correspond à la limite :",
       "opts": [
         "Permien-Trias (252 Ma)",
@@ -421,6 +459,7 @@ QDB[4] = {
       "e": "La limite Paléozoïque-Mésozoïque = Permien-Trias (252 Ma) = plus grande extinction de masse du Phanérozoïque. Le Mésozoïque débute avec le Trias."
     },
     {
+      "uid": "fr-04-039",
       "q": "Les trapps (Large Igneous Provinces, LIP) sont importants en stratigraphie car :",
       "opts": [
         "Ils n'ont statistiquement aucun lien démontré avec les extinctions de masse connues",
@@ -434,6 +473,7 @@ QDB[4] = {
   ],
   "2": [
     {
+      "uid": "fr-04-040",
       "q": "L'astrochronologie du Paléozoïque est difficile car :",
       "opts": [
         "Les sédiments paléozoïques n'existent plus, ayant été totalement érodés ou métamorphisés",
@@ -445,6 +485,7 @@ QDB[4] = {
       "e": "Au-delà de 60 Ma, les solutions orbitales divergent (chaos dynamique). Seul le cycle à 405 ka (Jupiter-Vénus) reste stable."
     },
     {
+      "uid": "fr-04-041",
       "q": "Le PETM (Paleocene-Eocene Thermal Maximum, ~56 Ma) est caractérisé par :",
       "opts": [
         "Une glaciation globale",
@@ -456,6 +497,7 @@ QDB[4] = {
       "e": "Le PETM se traduit par un réchauffement rapide (+5-8°C en 20 000 ans) et une excursion négative massive du δ¹³C (-3 à -5‰). PETM : injection massive de C isotopiquement léger en <20 000 ans → réchauffement brutal. Analogue paléoclimatique."
     },
     {
+      "uid": "fr-04-042",
       "q": "Les OAE (Oceanic Anoxic Events) du Crétacé correspondent à :",
       "opts": [
         "Des glaciations globales",
@@ -467,6 +509,7 @@ QDB[4] = {
       "e": "Les OAE se traduisent par des black shales riches en matière organique (Corg>5%) liés à un réchauffement, une stratification et une désoxygénation des eaux profondes. OAE1a, OAE2 (C/T) : black shales pélagiques, excursions δ¹³C. Associés aux LIPs (Ontong Java, Caribbean Plateau)."
     },
     {
+      "uid": "fr-04-043",
       "q": "La courbe ⁸⁷Sr/⁸⁶Sr des carbonates marins au Cénozoïque :",
       "opts": [
         "Décroît régulièrement depuis le début du Cénozoïque jusqu'à l'actuel",
@@ -478,6 +521,7 @@ QDB[4] = {
       "e": "La courbe ⁸⁷Sr/⁸⁶Sr marine augmente depuis ~40 Ma, avec une accélération reflétant l'altération continentale liée à la surrection himalayenne, surtout marquée depuis 15 Ma. Elle offre une résolution de datation d'environ 1-2 Ma pour le Néogène."
     },
     {
+      "uid": "fr-04-044",
       "q": "La thermochronologie AFT (Apatite Fission Track) donne :",
       "opts": [
         "L'âge de cristallisation magmatique du minéral, indépendamment de toute histoire thermique ultérieure",
@@ -489,6 +533,7 @@ QDB[4] = {
       "e": "L'AFT (Apatite Fission Track) donne l'âge de refroidissement d'un échantillon sous la PAZ (Partial Annealing Zone, 60-120°C) ainsi que la longueur des traces de fission. La modélisation inverse (HeFTy, QTQt) contraint ensuite le chemin température-temps d'exhumation."
     },
     {
+      "uid": "fr-04-045",
       "q": "Le 'Snowball Earth' néoprotérozoïque est soutenu par :",
       "opts": [
         "Des récifs coralliens tropicaux à basse latitude indiquant des eaux chaudes",
@@ -500,6 +545,7 @@ QDB[4] = {
       "e": "Snowball Earth : (1) tillites marines équatoriales, (2) cap carbonates (δ¹³C=-3 à -5‰), (3) BIF repris, (4) anomalie SHURAM."
     },
     {
+      "uid": "fr-04-046",
       "q": "La 'Great Oxidation Event' (GOE (Great Oxidation Event), ~2,4 Ga) :",
       "opts": [
         "Elle a créé les tout premiers océans liquides à la surface de la Terre",
@@ -511,6 +557,7 @@ QDB[4] = {
       "e": "La Great Oxidation Event (GOE, 2,4-2,3 Ga) résulte de la photosynthèse oxygénique des cyanobactéries, qui a fait passer l'atmosphère d'un état réducteur à un état oxydant. Preuves : disparition des formations de fer rubané (BIF), apparition des red beds."
     },
     {
+      "uid": "fr-04-047",
       "q": "Les événements D-O (Dansgaard-Oeschger) entre 110 000 et 12 000 BP sont :",
       "opts": [
         "Des oscillations climatiques lentes, sur des cycles d'environ 100 000 ans",
@@ -522,6 +569,7 @@ QDB[4] = {
       "e": "Les événements D-O (environ 25 durant le dernier glaciaire, périodicité moyenne ~1470 ans) se traduisent par des réchauffements abrupts de +10 à +16°C en quelques décennies au Groenland. Ils sont liés aux oscillations de la circulation méridienne atlantique (AMOC)."
     },
     {
+      "uid": "fr-04-048",
       "q": "La biozonation aux nannofossiles calcaires du Paléogène atteint une résolution de :",
       "opts": [
         "10-20 Ma par biozone : précision des macrofossiles de vertébrés, beaucoup moins précis que les nannofossiles",
@@ -533,6 +581,7 @@ QDB[4] = {
       "e": "Nannofossiles (NP1-NP25 pour le Paléogène) : biozones de 0,5-3 Ma. Combinées à magnéto et cyclostratigraphie → résolution 10-100 ka."
     },
     {
+      "uid": "fr-04-049",
       "q": "La limite Cambrien/Précambrien est définie par :",
       "opts": [
         "L'apparition des trilobites",
@@ -544,6 +593,7 @@ QDB[4] = {
       "e": "Le GSSP de la base du Cambrien est fixé à Fortune Head (Terre-Neuve, Canada), au niveau de la première apparition de la trace fossile Treptichnus pedum, datée à 538,8 ± 0,2 Ma (charte ICS 2024, révisée depuis l'ancienne valeur de 541 Ma)."
     },
     {
+      "uid": "fr-04-050",
       "q": "La zone de transition Édiacarien-Cambrien est caractérisée par :",
       "opts": [
         "Uniquement par l'extinction brutale de la faune Édiacarienne, sans transition progressive",
@@ -555,6 +605,7 @@ QDB[4] = {
       "e": "Les SSF (Small Shelly Fossils) précèdent de quelques millions d'années l'explosion du Cambrien — la transition est progressive, pas abrupte malgré l'apparence dans les sections condensées."
     },
     {
+      "uid": "fr-04-051",
       "q": "Le concept de Maximum Flooding Surface (MFS) en stratigraphie séquentielle représente :",
       "opts": [
         "La surface d'érosion basale marquant le début d'une nouvelle séquence de dépôt",
@@ -566,6 +617,7 @@ QDB[4] = {
       "e": "La MFS est souvent condensée (black shale riche en matière organique) car l'apport clastique est minimum — c'est un excellent repère stratigraphique corrélable à l'échelle du bassin."
     },
     {
+      "uid": "fr-04-052",
       "q": "La transgression-régression glaciaire ordovicienne (fin de l'Ordovicien, 445 Ma) est associée à :",
       "opts": [
         "Une glaciation isolée du Gondwana, sans crise biologique associée d'ampleur notable",
@@ -577,6 +629,7 @@ QDB[4] = {
       "e": "L'extinction de l'Ordovicien-Silurien (2ème en magnitude) a deux pulses — la glaciation (régression, anoxie des eaux froides) et la déglaciation (transgression, anoxie thermique)."
     },
     {
+      "uid": "fr-04-053",
       "q": "La stratigraphie isotopique du strontium (⁸⁷Sr/⁸⁶Sr) permet :",
       "opts": [
         "De mesurer directement la paléotempérature de l'eau de mer au moment du dépôt",
@@ -588,6 +641,7 @@ QDB[4] = {
       "e": "La courbe ⁸⁷Sr/⁸⁶Sr marin varie de façon monotone sur certaines périodes — un échantillon de carbonate donne son âge par projection sur cette courbe (base McArthur, 2020)."
     },
     {
+      "uid": "fr-04-054",
       "q": "L'Anthropocène comme nouvelle époque géologique est discuté car :",
       "opts": [
         "Il n'existe aucun marqueur stratigraphique mesurable de l'activité humaine récente",
@@ -599,6 +653,7 @@ QDB[4] = {
       "e": "L'Anthropocene Working Group a proposé le lac Crawford (Canada) comme GSSP en 2023 — mais l'ICS a voté contre la ratification en mars 2024, maintenant l'Holocène comme époque actuelle."
     },
     {
+      "uid": "fr-04-055",
       "q": "Le Néoprotérozoïque est subdivisé en Tonien, Cryogénien et Édiacarien — le Cryogénien est important car :",
       "opts": [
         "Il correspond directement à la période de l'explosion évolutive du Cambrien",
@@ -610,6 +665,7 @@ QDB[4] = {
       "e": "Les glaciations Sturtienne (~717 Ma) et Marinoïenne (~635 Ma) du Cryogénien sont les plus intenses de l'histoire terrestre — leur sortie explosive (effet de serre CO₂ volcanique) est débattue."
     },
     {
+      "uid": "fr-04-056",
       "q": "Le principe de continuité latérale des couches (Sténon) stipule que :",
       "opts": [
         "Les couches sédimentaires sont systématiquement déposées à l'horizontale, sans exception",
@@ -621,6 +677,7 @@ QDB[4] = {
       "e": "Ce principe permet la corrélation à distance de couches reconnues dans des affleurements séparés — fondement de la cartographie géologique et des corrélations stratigraphiques."
     },
     {
+      "uid": "fr-04-057",
       "q": "La stratigraphie événementielle (event stratigraphy) utilise :",
       "opts": [
         "Des événements géologiques quasi instantanés (impacts, éruptions, crises biologiques) comme marqueurs isochrones de corrélation mondiale",
@@ -632,6 +689,7 @@ QDB[4] = {
       "e": "Les tephra (chronostratigraphie), les couches d'iridium (impact), les black shales (anoxie) et les tufs bentonites sont des repères événementiels largement utilisés."
     },
     {
+      "uid": "fr-04-058",
       "q": "Le temps géologique de l'Éon Hadéen (4,56–4,0 Ga) est reconstitué grâce à :",
       "opts": [
         "Des affleurements hadéens intacts, encore préservés dans certains cratons très anciens",
@@ -643,6 +701,7 @@ QDB[4] = {
       "e": "Le zircon de Jack Hills (4,404 ± 0,008 Ga, Valley et al. 2014) est le plus vieux matériau terrestre connu. L'Hadéen lui-même n'a laissé pratiquement aucune roche crustale."
     },
     {
+      "uid": "fr-04-059",
       "q": "La limite Jurassique-Crétacé (~145 Ma) est l'une des plus difficiles à définir car :",
       "opts": [
         "Il n'existe aucune différence faunique observable entre le Jurassique et le Crétacé",
@@ -656,6 +715,7 @@ QDB[4] = {
   ],
   "3": [
     {
+      "uid": "fr-04-060",
       "q": "La méthode Re-Os sur molybdénite sédimentaire date :",
       "opts": [
         "Uniquement les roches ignées basiques (gabbros, basaltes) riches en rhénium (Re) sidérophile",
@@ -667,6 +727,7 @@ QDB[4] = {
       "e": "Re-Os (¹⁸⁷Re→¹⁸⁷Os, t½=41,6 Ga) : date la formation diagénétique. (⁸⁷Os/¹⁸⁸Os)₀ = composition eau de mer."
     },
     {
+      "uid": "fr-04-061",
       "q": "Le CAMP (Central Atlantic Magmatic Province, ~201 Ma) est lié à :",
       "opts": [
         "La fermeture de l'océan Téthys lors de la collision Afrique-Eurasie au Paléogène (~35-20 Ma)",
@@ -678,6 +739,7 @@ QDB[4] = {
       "e": "CAMP (~201 Ma, >2×10⁶ km³) : basaltes lors de la dislocation de la Pangée. Corrélés à l'extinction T/J."
     },
     {
+      "uid": "fr-04-062",
       "q": "La méthode ⁴⁰Ar/³⁹Ar multi-paliers est préférée au K-Ar car :",
       "opts": [
         "Elle permet de détecter les pertes d'argon et les héritages, et de définir des âges plateau sur des grains individuels",
@@ -689,6 +751,7 @@ QDB[4] = {
       "e": "⁴⁰Ar/³⁹Ar : irradiation neutronique → spectre d'âge → détection des pertes (perte d'Ar), héritages et âge plateau fiable."
     },
     {
+      "uid": "fr-04-063",
       "q": "La décomposition du signal δ¹⁸O des foraminifères benthiques nécessite :",
       "opts": [
         "N'est pas possible à décomposer : le δ¹⁸O benthique refléterait uniquement le volume de glace",
@@ -700,6 +763,7 @@ QDB[4] = {
       "e": "δ¹⁸O_benthiques = f(T°) + f(volume de glace). Mg/Ca → T° indépendamment → δ¹⁸O_eau → volume de glace."
     },
     {
+      "uid": "fr-04-064",
       "q": "La méthode U-Th sur coraux permet de :",
       "opts": [
         "Dater le magmatisme sous-marin des rides médio-océaniques actives",
@@ -711,6 +775,7 @@ QDB[4] = {
       "e": "La méthode U-Th (²³⁰Th/²³⁴U) sur coraux aragonitiques permet de dater 0 à 500 000 ans avec une précision de ±1 m et ±1000 ans en datant des coraux à altitude connue. Elle est la base de la courbe de niveau marin du Quaternaire."
     },
     {
+      "uid": "fr-04-065",
       "q": "L'anomalie SHURAM (Édiacarien, ~580 Ma) est interprétée comme :",
       "opts": [
         "Une glaciation globale de type Snowball Earth (720-635 Ma), bien antérieure à l'anomalie SHURAM",
@@ -722,6 +787,7 @@ QDB[4] = {
       "e": "SHURAM/Wonoka : plus grande excursion δ¹³C négatif du Précambrien (-12‰). Hypothèse : oxydation d'un gigantesque réservoir de DOC."
     },
     {
+      "uid": "fr-04-066",
       "q": "Le GEOCARB III prédit des teneurs en CO₂ atmosphérique au Crétacé de :",
       "opts": [
         "Similaires aux teneurs actuelles, autour de 420 ppm de CO₂ atmosphérique",
@@ -733,6 +799,7 @@ QDB[4] = {
       "e": "GEOCARB III : Crétacé = ~1000-2000 ppm de CO₂ atmosphérique. Cohérent avec les températures élevées du 'greenhouse world'."
     },
     {
+      "uid": "fr-04-067",
       "q": "Le ¹⁰Be cosmogénique dans les sédiments marins permet de :",
       "opts": [
         "Dater directement les roches ignées par accumulation d'isotopes cosmogéniques",
@@ -744,6 +811,7 @@ QDB[4] = {
       "e": "¹⁰Be (t½=1,39 Ma) produit dans l'atmosphère. Son flux inversement proportionnel à l'intensité du champ → proxy de la paléointensité."
     },
     {
+      "uid": "fr-04-068",
       "q": "La 'shoreline trajectory' en stratigraphie séquentielle :",
       "opts": [
         "Mesure la vitesse de sédimentation ",
@@ -755,6 +823,7 @@ QDB[4] = {
       "e": "Shoreline trajectory (Helland-Hansen & Martinsen) : trajectory descendante = régression forcée (eustatisme négatif > subsidence)."
     },
     {
+      "uid": "fr-04-069",
       "q": "L'Édiacarien (635-538,8 Ma) est remarquable pour :",
       "opts": [
         "L'apparition des dinosaures, survenue bien plus tard, au Trias moyen",
@@ -766,6 +835,7 @@ QDB[4] = {
       "e": "L'Édiacarien (période officiellement ratifiée en 2004, 635-538,8 Ma) est caractérisé par la faune d'Édiacara (Dickinsonia, Charnia) apparue après la glaciation Marinoenne, ainsi que par des excursions géochimiques distinctives."
     },
     {
+      "uid": "fr-04-070",
       "q": "Le modèle de l'astrochronologie (astronomical time scale, ATS) atteint une précision de :",
       "opts": [
         "±1 Ma de précision uniforme sur l'ensemble du Phanérozoïque, sans variation",
@@ -777,6 +847,7 @@ QDB[4] = {
       "e": "L'ATS (Pälike, Hilgen, Laskar) combine cyclostratigraphie et radiochronologie U-Pb sur tephra pour créer une échelle de temps flottante ancrée sur les datations radiométriques."
     },
     {
+      "uid": "fr-04-071",
       "q": "La controverse sur la définition du Quaternaire a abouti à :",
       "opts": [
         "La suppression pure et simple du Quaternaire en tant que période géologique formellement reconnue",
@@ -788,6 +859,7 @@ QDB[4] = {
       "e": "En 2009, l'ICS a abaissé la limite Néogène/Quaternaire à 2,588 Ma (inversion géomagnétique Gauss-Matuyama), coïncidant avec l'intensification de la glaciation de l'hémisphère Nord, et a incorporé le Pléistocène supérieur ainsi que l'Holocène au sein du Quaternaire."
     },
     {
+      "uid": "fr-04-072",
       "q": "Le débat entre stratigraphie séquentielle génétique (Galloway) et T-R (transgressive-regressive, Embry) porte sur :",
       "opts": [
         "La seule définition du faciès réservoir, indépendamment de toute limite de séquence",
@@ -799,6 +871,7 @@ QDB[4] = {
       "e": "Les trois écoles de stratigraphie séquentielle (Exxon/Vail, Galloway, Embry) définissent les limites de séquences différemment — chacune est valide dans certains contextes."
     },
     {
+      "uid": "fr-04-073",
       "q": "La téphrochronologie en stratigraphie volcanique utilise :",
       "opts": [
         "La composition géochimique des tephra pour les identifier et les corréler à leur source volcanique, avec une précision de ±1000 ans",
@@ -810,6 +883,7 @@ QDB[4] = {
       "e": "Les empreintes géochimiques (verre volcanique) des grandes éruptions (Toba, Yellowstone, Campi Flegrei) permettent des corrélations sur des milliers de km avec une précision sub-millénaire."
     },
     {
+      "uid": "fr-04-074",
       "q": "La crise de la limite Trias-Jurassique (T-J, 201 Ma) est associée à :",
       "opts": [
         "L'activité des CAMP, dont les émissions de CO₂/SO₂ ont causé un réchauffement et une acidification à l'origine de l'extinction marine",
@@ -821,6 +895,7 @@ QDB[4] = {
       "e": "Les CAMP (~200 Ma, 11 millions de km² de basaltes) sont contemporains de la limite T-J. La corrélation entre LIP et extinction T-J est établie par la datation U-Pb des sills et coulées (Schoene et al. 2010)."
     },
     {
+      "uid": "fr-04-075",
       "q": "L'intégration de la stratigraphie séquentielle avec la modélisation de bassin (forward modelling) permet de :",
       "opts": [
         "Uniquement prédire le faciès du réservoir, sans quantifier les paramètres de contrôle",
@@ -832,6 +907,7 @@ QDB[4] = {
       "e": "Les modèles forward (DIONISOS, Sedsim) calibrent les paramètres de transport/dépôt sur les séquences observées — ils prédisent la distribution des corps sableux non forés."
     },
     {
+      "uid": "fr-04-076",
       "q": "Le concept de diachronisme des biozones implique que :",
       "opts": [
         "Les biozones sont par définition toujours parfaitement synchrones à l'échelle mondiale",
@@ -843,6 +919,7 @@ QDB[4] = {
       "e": "Le diachronisme est un problème majeur en biostratigraphie — il faut toujours recouper plusieurs groupes fossiles et méthodes indépendantes pour des corrélations robustes."
     },
     {
+      "uid": "fr-04-077",
       "q": "La limite Permien-Trias a été datée avec une précision de ±30 000 ans grâce à :",
       "opts": [
         "La datation U-Pb haute précision (TIMS-ID) sur zircons de tufs volcaniques intercalés dans la série (Shen, Bowring et al. 2011)",
@@ -854,6 +931,7 @@ QDB[4] = {
       "e": "La précision de 30 000 ans sur un événement vieux de 252 Ma représente une performance remarquable — elle permet de contraindre la vitesse de l'extinction et son lien avec les trapps de Sibérie."
     },
     {
+      "uid": "fr-04-078",
       "q": "L'échelle de temps géologique (GTS 2020, Gradstein et al.) est révisée régulièrement car :",
       "opts": [
         "Elle est restée définitivement figée et inchangée depuis sa première publication en 2000",
@@ -865,6 +943,7 @@ QDB[4] = {
       "e": "GTS 2012 → GTS 2020 a modifié significativement les âges de nombreuses limites (ex. base du Cambrien de 542 à 538,8 Ma). L'édition GTS 2024 (Gradstein et al.) a depuis actualisé plusieurs âges et intégré les GSSP ratifiés depuis 2020."
     },
     {
+      "uid": "fr-04-079",
       "q": "La stratigraphie des séquences de 3ème ordre (0,5–3 Ma) est contrôlée par :",
       "opts": [
         "Une combinaison d'eustatisme régional, de tectonique locale et d'apports sédimentaires — aucun facteur ne domine systématiquement",
@@ -878,6 +957,7 @@ QDB[4] = {
   ],
   "4": [
     {
+      "uid": "fr-04-080",
       "q": "La cyclostratigraphie astronomique permet de calibrer les échelles de temps géologique car :",
       "opts": [
         "La vitesse de sédimentation est rigoureusement constante sur toute la colonne étudiée",
@@ -889,6 +969,7 @@ QDB[4] = {
       "e": "Astrochronologie (Hinnov, Westerhold) : cycles sédimentaires corrélés aux paramètres de Laskar → précision de 20-40 ka pour le Paléogène."
     },
     {
+      "uid": "fr-04-081",
       "q": "L'Archéen (>2,5 Ga) est corrélé principalement par :",
       "opts": [
         "La biostratigraphie classique fondée sur les fossiles macroscopiques index",
@@ -900,6 +981,7 @@ QDB[4] = {
       "e": "En l'absence de fossiles macroscopiques, l'Archéen est corrélé principalement par la géochronologie U-Pb sur zircon, la géochimie isotopique (Sm-Nd, Lu-Hf) et la magnétostratigraphie."
     },
     {
+      "uid": "fr-04-082",
       "q": "La méthode CA-ID-TIMS sur zircon peut résoudre :",
       "opts": [
         "Uniquement l'âge magmatique global du pluton sans résolution des héritages ni surcroissances",
@@ -911,6 +993,7 @@ QDB[4] = {
       "e": "La méthode CA-ID-TIMS distingue les zones de croissance d'un zircon (héritages, croissances magmatiques et métamorphiques) avec une précision de ±0,1-0,5 Ma. CA-ID-TIMS : après abrasion chimique, révèle noyaux hérités, croissance magmatique primaire et surcroissances métamorphiques."
     },
     {
+      "uid": "fr-04-083",
       "q": "Le δ¹⁸O des foraminifères benthiques au Cénozoïque reflète :",
       "opts": [
         "Uniquement la température T (mesurée par thermomètre Mg/Ca ou δ¹⁸O) sans la composante volume de glace",
@@ -922,6 +1005,7 @@ QDB[4] = {
       "e": "δ¹⁸O benthique = f(T°) + f(δ¹⁸O_eau océanique) = f(T°) + f(volume glace). Déconvolution nécessaire (Mg/Ca)."
     },
     {
+      "uid": "fr-04-084",
       "q": "Le modèle de cycle du carbone GEOCARB prédit des niveaux de CO₂ au Crétacé de :",
       "opts": [
         "Similaires aux teneurs actuelles, de l'ordre de 420 ppm de CO₂ atmosphérique",
@@ -933,6 +1017,7 @@ QDB[4] = {
       "e": "GEOCARB III : Crétacé = ~1000-2000 ppm CO₂. Cohérent avec les températures élevées, l'absence de calottes polaires permanentes."
     },
     {
+      "uid": "fr-04-085",
       "q": "La thermochronologie multi-système (AFT (Apatite Fission Track), AHe, ZHe, ZFT) sur un même échantillon :",
       "opts": [
         "Date uniquement l'âge de cristallisation magmatique initiale du zircon",
@@ -944,6 +1029,7 @@ QDB[4] = {
       "e": "Multi-thermochronologie : ZFT (~240°C) > ZHe (~170°C) > AFT (~110°C) > AHe (~70°C). Modélisation inverse → chemin d'exhumation robuste."
     },
     {
+      "uid": "fr-04-086",
       "q": "La décomposition du signal δ¹⁸O benthique nécessite :",
       "opts": [
         "N'est pas possible : le δ¹⁸O benthique reflète uniquement le volume de glace",
@@ -955,6 +1041,7 @@ QDB[4] = {
       "e": "Le δ¹⁸O benthique = f(T°) + f(volume de glace). Le Mg/Ca (paléothermomètre indépendant de la température) permet de déconvoluer ce signal composite pour isoler le volume de glace — essentiel pour les reconstructions paléoclimatiques."
     },
     {
+      "uid": "fr-04-087",
       "q": "Le problème de l'horloge moléculaire en paléontologie consiste en :",
       "opts": [
         "Le taux de mutation est rigoureusement identique pour tous les gènes et lignées",
@@ -966,6 +1053,7 @@ QDB[4] = {
       "e": "L'horloge moléculaire relaxée (Drummond, Rambaut, 2006, BEAST) intègre des calibrations fossiles multiples et modélise la variation du taux de mutation — elle place souvent les divergences plus tôt que le registre fossile."
     },
     {
+      "uid": "fr-04-088",
       "q": "La controverse sur le déclin graduel vs catastrophique des dinosaures à la K-Pg implique :",
       "opts": [
         "L'extinction des dinosaures aurait commencé environ 50 Ma avant la limite K-Pg",
@@ -977,6 +1065,7 @@ QDB[4] = {
       "e": "L'effet Signor-Lipps (sous-échantillonnage des derniers individus d'un taxon avant l'extinction) rend l'extinction apparemment graduelle même si elle est synchrone — problème taphonomique fondamental."
     },
     {
+      "uid": "fr-04-089",
       "q": "La reconnaissance d'une stratigraphie chimiostratigraphique globale au Néoprotérozoïque repose sur :",
       "opts": [
         "Des excursions δ¹³C de grande amplitude (ex. Shuram, -12‰ à 580 Ma) corrélées mondialement, mais d'origine débattue",
@@ -988,6 +1077,7 @@ QDB[4] = {
       "e": "L'excursion de Shuram (la plus négative du δ¹³C marin connu) précède l'explosion du Cambrien — son origine (oxydation de la matière organique dissoute, diagenèse) est vivement débattue."
     },
     {
+      "uid": "fr-04-090",
       "q": "Le modèle de radiation adaptive explosive du Cambrien est expliqué par :",
       "opts": [
         "Uniquement par la hausse rapide et isolée de l'O₂ atmosphérique, sans autre facteur",
@@ -999,6 +1089,7 @@ QDB[4] = {
       "e": "L'explosion du Cambrien reste l'une des grandes questions de la biologie évolutive — le débat entre facteurs environnementaux (O₂, chimie des océans) et évolutifs (prédation, régulation génétique HOX) est actif."
     },
     {
+      "uid": "fr-04-091",
       "q": "La datation U-Pb haute précision (ID-TIMS) sur zircons de tephra permet d'atteindre :",
       "opts": [
         "±1% de l'âge uniquement, comparable à la précision d'une datation K-Ar classique",
@@ -1010,6 +1101,7 @@ QDB[4] = {
       "e": "L'ID-TIMS (Isotope Dilution Thermal Ionization Mass Spectrometry) sur zircon est l'étalon-or de la géochronologie — il a révolutionné la calibration de l'échelle des temps géologiques depuis les années 2000."
     },
     {
+      "uid": "fr-04-092",
       "q": "Le concept de temps géologique profond (deep time) est important pour la géologie car :",
       "opts": [
         "Il n'a aucune pertinence pratique pour la géologie appliquée ni pour l'ingénierie moderne",
@@ -1021,6 +1113,7 @@ QDB[4] = {
       "e": "La compréhension du temps profond (Hutton, 1788 : 'no vestige of a beginning, no prospect of an end') est le cadre conceptuel fondamental de toutes les géosciences."
     },
     {
+      "uid": "fr-04-093",
       "q": "Le paradoxe de la diversification silurienne post-extinction ordovicienne illustre :",
       "opts": [
         "La résilience remarquable de la biosphère après les extinctions — les niches libérées permettent des radiations rapides en 1-5 Ma",
@@ -1032,6 +1125,7 @@ QDB[4] = {
       "e": "La radiation silurienne (Rhuddanien-Aéronien, ~443–440 Ma) est l'une des plus rapides documentées — elle illustre le concept de 'creative destruction' des extinctions dans l'évolution."
     },
     {
+      "uid": "fr-04-094",
       "q": "La stratigraphie intégrée (integrated stratigraphy) combine pour maximiser la résolution temporelle :",
       "opts": [
         "Uniquement biostratigraphie et radiochronologie, sans autre méthode associée",
@@ -1043,6 +1137,7 @@ QDB[4] = {
       "e": "L'approche intégrée est la norme dans les grands projets IODP et dans la construction de la GTS — elle permet d'atteindre une résolution sub-millénaire sur certains intervalles du Cénozoïque."
     },
     {
+      "uid": "fr-04-095",
       "q": "La corrélation entre les LIP et les extinctions de masse est statistiquement robuste mais mécanistiquement incomplète car :",
       "opts": [
         "Toutes les LIP causent systématiquement des extinctions de masse de même ampleur mesurée",
@@ -1054,6 +1149,7 @@ QDB[4] = {
       "e": "La LIP d'Ontong Java (la plus grande, ~125 Ma) n'est pas associée à une extinction majeure — soulignant que la géographie des émissions de gaz, la paléocirculation et l'état initial des écosystèmes sont des facteurs déterminants."
     },
     {
+      "uid": "fr-04-096",
       "q": "Le débat sur la définition formelle de l'Anthropocène (rejeté par l'ICS en 2024) implique :",
       "opts": [
         "Que l'impact humain est réel et mesurable, mais que sa reconnaissance formelle reste freinée par des critères stratigraphiques stricts",
@@ -1073,6 +1169,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 0,
+      "uid": "en-04-001",
       "q": "The law of superposition states that:",
       "opts": [
         "In an undeformed sequence, the youngest layers lie on top (Steno, 1669: principle of superposition)",
@@ -1087,6 +1184,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 1,
+      "uid": "en-04-002",
       "q": "The Cretaceous belongs to:",
       "opts": [
         "Paleozoic",
@@ -1101,6 +1199,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 2,
+      "uid": "en-04-003",
       "q": "The K-Pg boundary (66 Ma) marks:",
       "opts": [
         "The beginning of the Paleozoic (Cambrian, 538.8 Ma), with the explosion of biomineralized skeletal fauna",
@@ -1115,6 +1214,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 3,
+      "uid": "en-04-004",
       "q": "What fraction of geologic time does the Precambrian represent?",
       "opts": [
         "10%",
@@ -1129,6 +1229,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 4,
+      "uid": "en-04-005",
       "q": "Ammonites are good index fossils because:",
       "opts": [
         "They lived exclusively in freshwater, in lakes and continental rivers",
@@ -1143,6 +1244,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 5,
+      "uid": "en-04-006",
       "q": "The Permian-Triassic extinction (252 Ma):",
       "opts": [
         "A major diversification, with the appearance of many new marine phyla at the start of the Permian",
@@ -1157,6 +1259,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 6,
+      "uid": "en-04-007",
       "q": "The Cambrian explosion (538.8 Ma):",
       "opts": [
         "The extinction of non-avian dinosaurs (66 Ma, K-Pg) and of ~75% of species, associated with the Chicxulub impact",
@@ -1171,6 +1274,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 7,
+      "uid": "en-04-008",
       "q": "The principle of cross-cutting relationships states that:",
       "opts": [
         "A younger fault can never cut across rocks older than itself",
@@ -1185,6 +1289,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 8,
+      "uid": "en-04-009",
       "q": "Biostratigraphy uses:",
       "opts": [
         "The chemical composition of rocks",
@@ -1199,6 +1304,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 9,
+      "uid": "en-04-010",
       "q": "Sequence stratigraphy is concerned with:",
       "opts": [
         "Mineralogical composition measured by X-ray diffraction or spectral gamma-ray spectrometry",
@@ -1213,6 +1319,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 10,
+      "uid": "en-04-011",
       "q": "The principle of superposition of strata (Steno, 1669) states that:",
       "opts": [
         "The densest layers are systematically deposited at the base of the sedimentary sequence",
@@ -1227,6 +1334,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 11,
+      "uid": "en-04-012",
       "q": "The GSSP (Global Boundary Stratotype Section and Point) is:",
       "opts": [
         "A standardized world geologic map representing all chronostratigraphic units",
@@ -1241,6 +1349,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 12,
+      "uid": "en-04-013",
       "q": "Biostratigraphy uses fossils to:",
       "opts": [
         "Reconstruct paleoenvironments only, without allowing relative dating",
@@ -1255,6 +1364,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 13,
+      "uid": "en-04-014",
       "q": "An angular unconformity in stratigraphy indicates:",
       "opts": [
         "A simple lateral variation in sedimentary facies, without hiatus or deformation",
@@ -1269,6 +1379,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 14,
+      "uid": "en-04-015",
       "q": "The geologic time scale is subdivided, from the largest to the smallest unit, into:",
       "opts": [
         "Era → Eon → Period → Epoch → Age",
@@ -1283,6 +1394,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 15,
+      "uid": "en-04-016",
       "q": "The Cretaceous-Paleogene boundary (K-Pg, 66 Ma) is marked by:",
       "opts": [
         "Only a massive volcanic eruption, with no associated geochemical anomaly",
@@ -1297,6 +1409,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 16,
+      "uid": "en-04-017",
       "q": "Magnetostratigraphy correlates strata using:",
       "opts": [
         "The chemical composition and grain size of ferromagnetic minerals",
@@ -1311,6 +1424,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 17,
+      "uid": "en-04-018",
       "q": "The Hadean, Archean, Proterozoic, and Phanerozoic are:",
       "opts": [
         "Secondary eras belonging only to the recent Phanerozoic",
@@ -1325,6 +1439,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 18,
+      "uid": "en-04-019",
       "q": "The principle of uniformitarianism (Hutton, Lyell) in stratigraphy states that:",
       "opts": [
         "Present-day geologic processes are identical to those of the past — \"the present is the key to the past\"",
@@ -1339,6 +1454,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 0,
       "idx": 19,
+      "uid": "en-04-020",
       "q": "The Permian-Triassic boundary (252 Ma) corresponds to:",
       "opts": [
         "The largest mass extinction of the Phanerozoic (~96% of marine species), associated with the Siberian Traps",
@@ -1355,6 +1471,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 0,
+      "uid": "en-04-021",
       "q": "Milankovitch cycles at ~100 kyr correspond to:",
       "opts": [
         "The precession of the equinoxes of Earth's axis",
@@ -1369,6 +1486,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 1,
+      "uid": "en-04-022",
       "q": "Magnetostratigraphy uses:",
       "opts": [
         "Gravimetric anomalies measured above magnetic formations",
@@ -1383,6 +1501,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 2,
+      "uid": "en-04-023",
       "q": "Coastal onlap in sequence stratigraphy indicates:",
       "opts": [
         "A marine regression, with the shoreline progressively retreating seaward",
@@ -1397,6 +1516,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 3,
+      "uid": "en-04-024",
       "q": "The K-Ar method is based on:",
       "opts": [
         "The decay of ²³⁵U",
@@ -1411,6 +1531,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 4,
+      "uid": "en-04-025",
       "q": "The GSSP (Global Boundary Stratotype Section and Point) defines stratigraphic boundaries by:",
       "opts": [
         "A radiometric date obtained directly from the rocks of the reference section",
@@ -1425,6 +1546,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 5,
+      "uid": "en-04-026",
       "q": "Chemostratigraphy uses:",
       "opts": [
         "Fossils only, to the exclusion of any geochemical measurement",
@@ -1439,6 +1561,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 6,
+      "uid": "en-04-027",
       "q": "The sedimentation rate in the deep pelagic realm is:",
       "opts": [
         "1-5 cm/kyr, i.e., 10-50 m/Myr, in the deep pelagic realm far from terrigenous input",
@@ -1453,6 +1576,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 7,
+      "uid": "en-04-028",
       "q": "Stratigraphic condensation occurs when:",
       "opts": [
         "Sedimentation is very rapid, which spreads biozones over a great thickness",
@@ -1467,6 +1591,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 8,
+      "uid": "en-04-029",
       "q": "Sequence stratigraphy distinguishes the LST from the TST by:",
       "opts": [
         "The color of the rocks observed in outcrop or drill core",
@@ -1481,6 +1606,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 9,
+      "uid": "en-04-030",
       "q": "Accommodation space is defined as:",
       "opts": [
         "The geographic surface area of the basin",
@@ -1495,6 +1621,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 10,
+      "uid": "en-04-031",
       "q": "The total range zone of a taxon represents:",
       "opts": [
         "The time interval during which the taxon is most abundant and dominant",
@@ -1509,6 +1636,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 11,
+      "uid": "en-04-032",
       "q": "Sequence stratigraphy (Vail et al., 1977) is founded on:",
       "opts": [
         "Global eustatic variations alone, with no effect of local tectonics",
@@ -1523,6 +1651,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 12,
+      "uid": "en-04-033",
       "q": "The Toarcian stage (Early Jurassic, ~183 Ma) is associated with:",
       "opts": [
         "A major marine transgression, with no associated anoxia or isotopic excursion",
@@ -1537,6 +1666,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 13,
+      "uid": "en-04-034",
       "q": "The Cambrian-Precambrian boundary (538.8 Ma) is defined by:",
       "opts": [
         "The very first mass extinction recorded in the fossil archive",
@@ -1551,6 +1681,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 14,
+      "uid": "en-04-035",
       "q": "Cyclostratigraphy uses Milankovitch cycles to:",
       "opts": [
         "Directly measure the present-day erosion rates of continental relief",
@@ -1565,6 +1696,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 15,
+      "uid": "en-04-036",
       "q": "The Triassic is subdivided into three epochs, whose chronological order is:",
       "opts": [
         "Late Triassic (Carnian-Rhaetian) → Middle Triassic (Anisian-Ladinian) → Early Triassic (Induan-Olenekian)",
@@ -1579,6 +1711,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 16,
+      "uid": "en-04-037",
       "q": "Isotopic chemostratigraphy (marine δ¹³C) allows correlation of:",
       "opts": [
         "Lacustrine sediments only, which lack any marine isotopic signal",
@@ -1593,6 +1726,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 17,
+      "uid": "en-04-038",
       "q": "The Paleozoic-Mesozoic boundary corresponds to the:",
       "opts": [
         "Permian-Triassic boundary (252 Ma)",
@@ -1607,6 +1741,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 1,
       "idx": 18,
+      "uid": "en-04-039",
       "q": "Traps (Large Igneous Provinces, LIPs) are important in stratigraphy because:",
       "opts": [
         "They have no statistically demonstrated link with known mass extinctions",
@@ -1623,6 +1758,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 0,
+      "uid": "en-04-040",
       "q": "Paleozoic astrochronology is difficult because:",
       "opts": [
         "Paleozoic sediments no longer exist, having been entirely eroded or metamorphosed",
@@ -1637,6 +1773,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 1,
+      "uid": "en-04-041",
       "q": "The PETM (Paleocene-Eocene Thermal Maximum, ~56 Ma) is characterized by:",
       "opts": [
         "A global glaciation",
@@ -1651,6 +1788,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 2,
+      "uid": "en-04-042",
       "q": "The OAEs (Oceanic Anoxic Events) of the Cretaceous correspond to:",
       "opts": [
         "Global glaciations",
@@ -1665,6 +1803,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 3,
+      "uid": "en-04-043",
       "q": "The ⁸⁷Sr/⁸⁶Sr curve of marine carbonates during the Cenozoic:",
       "opts": [
         "Decreases steadily from the start of the Cenozoic to the present",
@@ -1679,6 +1818,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 4,
+      "uid": "en-04-044",
       "q": "AFT (Apatite Fission Track) thermochronology gives:",
       "opts": [
         "The magmatic crystallization age of the mineral, independent of any subsequent thermal history",
@@ -1693,6 +1833,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 5,
+      "uid": "en-04-045",
       "q": "The Neoproterozoic 'Snowball Earth' hypothesis is supported by:",
       "opts": [
         "Low-latitude tropical coral reefs indicating warm waters",
@@ -1707,6 +1848,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 6,
+      "uid": "en-04-046",
       "q": "The Great Oxidation Event (GOE, ~2.4 Ga):",
       "opts": [
         "It created the very first liquid oceans on Earth's surface",
@@ -1721,6 +1863,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 7,
+      "uid": "en-04-047",
       "q": "The D-O (Dansgaard-Oeschger) events between 110,000 and 12,000 BP are:",
       "opts": [
         "Slow climatic oscillations, on cycles of about 100,000 years",
@@ -1735,6 +1878,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 8,
+      "uid": "en-04-048",
       "q": "Calcareous nannofossil biozonation of the Paleogene achieves a resolution of:",
       "opts": [
         "10-20 Myr per biozone: the precision of vertebrate macrofossils, far less precise than nannofossils",
@@ -1749,6 +1893,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 9,
+      "uid": "en-04-049",
       "q": "The Cambrian/Precambrian boundary is defined by:",
       "opts": [
         "The appearance of trilobites",
@@ -1763,6 +1908,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 10,
+      "uid": "en-04-050",
       "q": "The Ediacaran-Cambrian transition zone is characterized by:",
       "opts": [
         "Only the abrupt extinction of the Ediacaran fauna, with no gradual transition",
@@ -1777,6 +1923,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 11,
+      "uid": "en-04-051",
       "q": "The concept of Maximum Flooding Surface (MFS) in sequence stratigraphy represents:",
       "opts": [
         "The basal erosion surface marking the start of a new depositional sequence",
@@ -1791,6 +1938,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 12,
+      "uid": "en-04-052",
       "q": "The Ordovician glacial transgression-regression (end of the Ordovician, 445 Ma) is associated with:",
       "opts": [
         "An isolated glaciation of Gondwana, with no associated biological crisis of notable magnitude",
@@ -1805,6 +1953,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 13,
+      "uid": "en-04-053",
       "q": "Strontium isotope stratigraphy (⁸⁷Sr/⁸⁶Sr) makes it possible to:",
       "opts": [
         "Directly measure the paleotemperature of seawater at the time of deposition",
@@ -1819,6 +1968,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 14,
+      "uid": "en-04-054",
       "q": "The Anthropocene as a new geologic epoch is debated because:",
       "opts": [
         "There is no measurable stratigraphic marker of recent human activity",
@@ -1833,6 +1983,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 15,
+      "uid": "en-04-055",
       "q": "The Neoproterozoic is subdivided into the Tonian, Cryogenian, and Ediacaran — the Cryogenian is important because:",
       "opts": [
         "It corresponds directly to the period of the Cambrian evolutionary explosion",
@@ -1847,6 +1998,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 16,
+      "uid": "en-04-056",
       "q": "The principle of lateral continuity of strata (Steno) states that:",
       "opts": [
         "Sedimentary layers are systematically deposited horizontally, with no exception",
@@ -1861,6 +2013,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 17,
+      "uid": "en-04-057",
       "q": "Event stratigraphy uses:",
       "opts": [
         "Near-instantaneous geologic events (impacts, eruptions, biological crises) as isochronous markers for worldwide correlation",
@@ -1875,6 +2028,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 18,
+      "uid": "en-04-058",
       "q": "The geologic time of the Hadean Eon (4.56-4.0 Ga) is reconstructed using:",
       "opts": [
         "Intact Hadean outcrops, still preserved in certain very ancient cratons",
@@ -1889,6 +2043,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 2,
       "idx": 19,
+      "uid": "en-04-059",
       "q": "The Jurassic-Cretaceous boundary (~145 Ma) is one of the hardest to define because:",
       "opts": [
         "There is no observable faunal difference between the Jurassic and the Cretaceous",
@@ -1905,6 +2060,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 0,
+      "uid": "en-04-060",
       "q": "The Re-Os method on sedimentary molybdenite dates:",
       "opts": [
         "Only basic igneous rocks (gabbros, basalts) rich in siderophile rhenium (Re)",
@@ -1919,6 +2075,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 1,
+      "uid": "en-04-061",
       "q": "The CAMP (Central Atlantic Magmatic Province, ~201 Ma) is linked to:",
       "opts": [
         "The closure of the Tethys Ocean during the Africa-Eurasia collision in the Paleogene (~35-20 Ma)",
@@ -1933,6 +2090,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 2,
+      "uid": "en-04-062",
       "q": "The ⁴⁰Ar/³⁹Ar step-heating method is preferred over K-Ar because:",
       "opts": [
         "It makes it possible to detect argon loss and inherited components, and to define plateau ages on individual grains",
@@ -1947,6 +2105,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 3,
+      "uid": "en-04-063",
       "q": "Deconvolving the benthic foraminiferal δ¹⁸O signal requires:",
       "opts": [
         "It cannot be deconvolved: benthic δ¹⁸O would reflect only ice volume",
@@ -1961,6 +2120,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 4,
+      "uid": "en-04-064",
       "q": "The U-Th method on corals makes it possible to:",
       "opts": [
         "Date the submarine magmatism of active mid-ocean ridges",
@@ -1975,6 +2135,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 5,
+      "uid": "en-04-065",
       "q": "The SHURAM anomaly (Ediacaran, ~580 Ma) is interpreted as:",
       "opts": [
         "A global Snowball Earth-type glaciation (720-635 Ma), well before the SHURAM anomaly",
@@ -1989,6 +2150,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 6,
+      "uid": "en-04-066",
       "q": "GEOCARB III predicts atmospheric CO₂ levels during the Cretaceous of:",
       "opts": [
         "Similar to present-day levels, around 420 ppm of atmospheric CO₂",
@@ -2003,6 +2165,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 7,
+      "uid": "en-04-067",
       "q": "Cosmogenic ¹⁰Be in marine sediments makes it possible to:",
       "opts": [
         "Directly date igneous rocks through the accumulation of cosmogenic isotopes",
@@ -2017,6 +2180,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 8,
+      "uid": "en-04-068",
       "q": "The 'shoreline trajectory' in sequence stratigraphy:",
       "opts": [
         "Measures the sedimentation rate",
@@ -2031,6 +2195,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 9,
+      "uid": "en-04-069",
       "q": "The Ediacaran (635-538.8 Ma) is notable for:",
       "opts": [
         "The appearance of dinosaurs, which occurred much later, in the Middle Triassic",
@@ -2045,6 +2210,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 10,
+      "uid": "en-04-070",
       "q": "The astrochronology model (astronomical time scale, ATS) achieves a precision of:",
       "opts": [
         "±1 Myr of uniform precision across the entire Phanerozoic, with no variation",
@@ -2059,6 +2225,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 11,
+      "uid": "en-04-071",
       "q": "The controversy over the definition of the Quaternary resulted in:",
       "opts": [
         "The outright removal of the Quaternary as a formally recognized geologic period",
@@ -2073,6 +2240,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 12,
+      "uid": "en-04-072",
       "q": "The debate between genetic sequence stratigraphy (Galloway) and T-R (transgressive-regressive, Embry) sequence stratigraphy concerns:",
       "opts": [
         "The definition of reservoir facies alone, independent of any sequence boundary",
@@ -2087,6 +2255,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 13,
+      "uid": "en-04-073",
       "q": "Tephrochronology in volcanic stratigraphy uses:",
       "opts": [
         "The geochemical composition of tephra to identify them and correlate them to their volcanic source, with a precision of ±1000 years",
@@ -2101,6 +2270,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 14,
+      "uid": "en-04-074",
       "q": "The Triassic-Jurassic boundary crisis (T-J, 201 Ma) is associated with:",
       "opts": [
         "CAMP activity, whose CO₂/SO₂ emissions caused warming and acidification that drove the marine extinction",
@@ -2115,6 +2285,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 15,
+      "uid": "en-04-075",
       "q": "Integrating sequence stratigraphy with basin forward modeling makes it possible to:",
       "opts": [
         "Only predict reservoir facies, without quantifying the controlling parameters",
@@ -2129,6 +2300,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 16,
+      "uid": "en-04-076",
       "q": "The concept of biozone diachronism implies that:",
       "opts": [
         "Biozones are, by definition, always perfectly synchronous worldwide",
@@ -2143,6 +2315,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 17,
+      "uid": "en-04-077",
       "q": "The Permian-Triassic boundary was dated with a precision of ±30,000 years using:",
       "opts": [
         "High-precision U-Pb dating (ID-TIMS) on zircons from volcanic tuffs interbedded within the sequence (Shen, Bowring et al., 2011)",
@@ -2157,6 +2330,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 18,
+      "uid": "en-04-078",
       "q": "The geologic time scale (GTS 2020, Gradstein et al.) is regularly revised because:",
       "opts": [
         "It has remained permanently fixed and unchanged since its first publication in 2000",
@@ -2171,6 +2345,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 3,
       "idx": 19,
+      "uid": "en-04-079",
       "q": "Third-order sequence stratigraphy (0.5-3 Myr) is controlled by:",
       "opts": [
         "A combination of regional eustasy, local tectonics, and sediment supply — no single factor systematically dominates",
@@ -2187,6 +2362,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 0,
+      "uid": "en-04-080",
       "q": "Astronomical cyclostratigraphy makes it possible to calibrate geologic time scales because:",
       "opts": [
         "The sedimentation rate is strictly constant throughout the studied column",
@@ -2201,6 +2377,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 1,
+      "uid": "en-04-081",
       "q": "The Archean (>2.5 Ga) is correlated mainly by:",
       "opts": [
         "Classical biostratigraphy based on macroscopic index fossils",
@@ -2215,6 +2392,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 2,
+      "uid": "en-04-082",
       "q": "The CA-ID-TIMS method on zircon can resolve:",
       "opts": [
         "Only the overall magmatic age of the pluton, without resolving inherited cores or overgrowths",
@@ -2229,6 +2407,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 3,
+      "uid": "en-04-083",
       "q": "The δ¹⁸O of benthic foraminifera during the Cenozoic reflects:",
       "opts": [
         "Only temperature T (measured by the Mg/Ca or δ¹⁸O thermometer), without the ice-volume component",
@@ -2243,6 +2422,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 4,
+      "uid": "en-04-084",
       "q": "The GEOCARB carbon-cycle model predicts CO₂ levels during the Cretaceous of:",
       "opts": [
         "Similar to present-day levels, around 420 ppm of atmospheric CO₂",
@@ -2257,6 +2437,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 5,
+      "uid": "en-04-085",
       "q": "Multi-system thermochronology (AFT [Apatite Fission Track], AHe, ZHe, ZFT) on a single sample:",
       "opts": [
         "Dates only the initial magmatic crystallization age of the zircon",
@@ -2271,6 +2452,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 6,
+      "uid": "en-04-086",
       "q": "Deconvolving the benthic δ¹⁸O signal requires:",
       "opts": [
         "It is not possible: benthic δ¹⁸O reflects only ice volume",
@@ -2285,6 +2467,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 7,
+      "uid": "en-04-087",
       "q": "The molecular clock problem in paleontology consists of:",
       "opts": [
         "The mutation rate is strictly identical for all genes and lineages",
@@ -2299,6 +2482,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 8,
+      "uid": "en-04-088",
       "q": "The controversy over the gradual versus catastrophic decline of dinosaurs at the K-Pg boundary involves:",
       "opts": [
         "The extinction of dinosaurs would have begun about 50 Myr before the K-Pg boundary",
@@ -2313,6 +2497,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 9,
+      "uid": "en-04-089",
       "q": "The recognition of a global chemostratigraphy in the Neoproterozoic rests on:",
       "opts": [
         "Large-amplitude δ¹³C excursions (e.g., Shuram, -12‰ at 580 Ma) correlated worldwide, but of debated origin",
@@ -2327,6 +2512,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 10,
+      "uid": "en-04-090",
       "q": "The model of explosive Cambrian adaptive radiation is explained by:",
       "opts": [
         "Only by the rapid, isolated rise in atmospheric O₂, with no other factor",
@@ -2341,6 +2527,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 11,
+      "uid": "en-04-091",
       "q": "High-precision U-Pb dating (ID-TIMS) on tephra zircons makes it possible to achieve:",
       "opts": [
         "Only ±1% of the age, comparable to the precision of a conventional K-Ar date",
@@ -2355,6 +2542,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 12,
+      "uid": "en-04-092",
       "q": "The concept of deep time is important for geology because:",
       "opts": [
         "It has no practical relevance for applied geology or modern engineering",
@@ -2369,6 +2557,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 13,
+      "uid": "en-04-093",
       "q": "The paradox of Silurian diversification following the Ordovician extinction illustrates:",
       "opts": [
         "The remarkable resilience of the biosphere after extinctions — vacated niches allow rapid radiations within 1-5 Myr",
@@ -2383,6 +2572,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 14,
+      "uid": "en-04-094",
       "q": "Integrated stratigraphy combines, to maximize temporal resolution:",
       "opts": [
         "Only biostratigraphy and radiochronology, with no other associated method",
@@ -2397,6 +2587,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 15,
+      "uid": "en-04-095",
       "q": "The correlation between LIPs and mass extinctions is statistically robust but mechanistically incomplete because:",
       "opts": [
         "All LIPs systematically cause mass extinctions of the same measured magnitude",
@@ -2411,6 +2602,7 @@ QDB_EN[4] = {
       "tid": 4,
       "lvl": 4,
       "idx": 16,
+      "uid": "en-04-096",
       "q": "The debate over the formal definition of the Anthropocene (rejected by the ICS in 2024) involves:",
       "opts": [
         "That the human impact is real and measurable, but its formal recognition remains hindered by strict stratigraphic criteria",

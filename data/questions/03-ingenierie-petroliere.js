@@ -1,6 +1,7 @@
 QDB[3] = {
   "0": [
     {
+      "uid": "fr-03-001",
       "q": "Le fluide de forage (boue) sert à :",
       "opts": [
         "Lubrifier uniquement le trépan, sans contrôler la pression ni remonter les déblais",
@@ -12,6 +13,7 @@ QDB[3] = {
       "e": "La boue a 4 fonctions : remonter les cuttings, contrôler la pression hydrostatique, refroidir/lubrifier l'outil, stabiliser les parois."
     },
     {
+      "uid": "fr-03-002",
       "q": "Le BOP (Blowout Preventer) est :",
       "opts": [
         "Une pompe de production qui remonte les hydrocarbures depuis le réservoir vers la surface",
@@ -23,6 +25,7 @@ QDB[3] = {
       "e": "Le BOP (Blowout Preventer) permet de fermer hermétiquement le puits en cas de venue de formation imprévue."
     },
     {
+      "uid": "fr-03-003",
       "q": "Les types de casing de l'extérieur vers l'intérieur :",
       "opts": [
         "Production, intermédiaire, surface, conducteur",
@@ -34,6 +37,7 @@ QDB[3] = {
       "e": "De l'extérieur vers l'intérieur : conducteur → surface casing → intermédiaire → production casing → liner de production."
     },
     {
+      "uid": "fr-03-004",
       "q": "Le trépan PDC est préféré au tricône car :",
       "opts": [
         "Il est moins cher à l'achat, bien que son taux de pénétration soit inférieur en formation tendre",
@@ -45,6 +49,7 @@ QDB[3] = {
       "e": "Le PDC (coupes fixes en diamant polycristallin) fore plus rapidement en formations tendres à moyennes."
     },
     {
+      "uid": "fr-03-005",
       "q": "La diagraphie GR mesure :",
       "opts": [
         "La résistivité électrique de la formation, mesurée par outil d'induction ou de latérolog",
@@ -56,6 +61,7 @@ QDB[3] = {
       "e": "Le log GR mesure la radioactivité naturelle (K, U, Th) : argiles = GR élevé, grès/carbonates = GR faible."
     },
     {
+      "uid": "fr-03-006",
       "q": "La fracturation hydraulique crée :",
       "opts": [
         "Un nouveau réservoir en déplaçant les hydrocarbures d'une formation vers une autre plus poreuse",
@@ -67,6 +73,7 @@ QDB[3] = {
       "e": "La frac hydraulique injecte un fluide à P > σ3 → fractures propagées. Le proppant les maintient ouvertes."
     },
     {
+      "uid": "fr-03-007",
       "q": "Le MWD (Measurement While Drilling) permet :",
       "opts": [
         "La mesure des réserves en place du réservoir à partir des données de production historiques",
@@ -78,6 +85,7 @@ QDB[3] = {
       "e": "MWD transmet en temps réel via impulsions de pression dans la boue : inclinaison, azimut, WOB, torque."
     },
     {
+      "uid": "fr-03-008",
       "q": "La pression de fond en forage conventionnel doit être :",
       "opts": [
         "Toujours inférieure à la pression de pore, ce qui favorise les venues de fluide (kick)",
@@ -89,6 +97,7 @@ QDB[3] = {
       "e": "Overbalanced : P_hydrostatique boue légèrement > P_pore. Evite les venues de formation (kicks)."
     },
     {
+      "uid": "fr-03-009",
       "q": "La norme API définit :",
       "opts": [
         "Les taxes et redevances appliquées à la production pétrolière par les États producteurs",
@@ -100,6 +109,7 @@ QDB[3] = {
       "e": "L'API (American Petroleum Institute) édicte des normes techniques mondiales : API 5CT (tubages), API 6A (équipements tête de puits)."
     },
     {
+      "uid": "fr-03-010",
       "q": "Le tubing est :",
       "opts": [
         "Le tube extérieur de protection cimenté contre la formation, aussi appelé casing",
@@ -113,6 +123,7 @@ QDB[3] = {
   ],
   "1": [
     {
+      "uid": "fr-03-011",
       "q": "Le BHA (Bottom Hole Assembly) comprend :",
       "opts": [
         "Uniquement le trépan, sans aucun autre outil ni composant de fond de trou",
@@ -124,6 +135,7 @@ QDB[3] = {
       "e": "BHA : trépan → stabilisateurs → drill collars → MWD/LWD → éventuellement moteur de fond (PDM/turbine)."
     },
     {
+      "uid": "fr-03-012",
       "q": "La diagraphie neutron-densité permet de :",
       "opts": [
         "Mesurer la résistivité électrique Rt des formations par outil d'induction ou de latérolog",
@@ -135,6 +147,7 @@ QDB[3] = {
       "e": "Les logs neutron et densité combinés donnent la porosité totale. En présence de gaz, la porosité neutron chute sous la porosité densité : c'est l'effet « gas crossover », signature caractéristique des réservoirs à gaz."
     },
     {
+      "uid": "fr-03-013",
       "q": "Le DST (Drill Stem Test) mesure :",
       "opts": [
         "L'inclinaison du puits (déviation, °) mesurée par gyroscope ou accéléromètre dans le BHA",
@@ -146,6 +159,7 @@ QDB[3] = {
       "e": "DST : isolation d'un intervalle et production temporaire via la garniture. Mesure P_pore, perméabilité, indice de productivité."
     },
     {
+      "uid": "fr-03-014",
       "q": "La complétion open hole gravel pack est utilisée pour :",
       "opts": [
         "Les puits en roche dure et consolidée, où le risque de production de sable est négligeable",
@@ -157,6 +171,7 @@ QDB[3] = {
       "e": "Gravel pack : écran (screen) + gravier calibré filtre le sable de formation non-consolidé."
     },
     {
+      "uid": "fr-03-015",
       "q": "Le WOB (Weight On Bit) est :",
       "opts": [
         "La pression de la boue mesurée en tête de puits par le manomètre de la pompe de forage",
@@ -168,6 +183,7 @@ QDB[3] = {
       "e": "WOB : force axiale sur le trépan, générée par le poids des drill collars en compression. Avec le RPM, contrôle le ROP."
     },
     {
+      "uid": "fr-03-016",
       "q": "La complétion multistage en puits horizontal :",
       "opts": [
         "Perfore tout le puits horizontal en une seule fois, sans isolation entre les zones traitées",
@@ -179,6 +195,7 @@ QDB[3] = {
       "e": "Multistage frac : isolation des stages par packers/plugs → frac séquentiels → SRV maximum dans le shale/tight."
     },
     {
+      "uid": "fr-03-017",
       "q": "L'équation d'Archie (1942) pour la saturation en eau est :",
       "opts": [
         "k = C×φ³/S² (Kozeny-Carman) : reliant perméabilité (k) et porosité (φ)",
@@ -190,6 +207,7 @@ QDB[3] = {
       "e": "Archie (1942) : Sw^n = (a×Rw)/(φ^m×Rt). Fondamentale pour évaluer la saturation en HC vs eau."
     },
     {
+      "uid": "fr-03-018",
       "q": "La pression de bulle (bubble point) d'un pétrole est :",
       "opts": [
         "La pression capillaire régissant la rétention de l'eau dans les pores fins du réservoir",
@@ -201,6 +219,7 @@ QDB[3] = {
       "e": "Bubble point : P à laquelle le premier gaz libre apparaît lors d'une dépressurisation isotherme."
     },
     {
+      "uid": "fr-03-019",
       "q": "Le facteur volumétrique de formation (Bo) des huiles est :",
       "opts": [
         "Toujours égal à 1 : serait le cas d'un pétrole mort désaturé en gaz à la surface (pas in situ)",
@@ -212,6 +231,7 @@ QDB[3] = {
       "e": "Bo > 1 car in situ le pétrole contient du gaz dissous (sous pression) et est à T élevée."
     },
     {
+      "uid": "fr-03-020",
       "q": "La législation pétrolière internationale comprend :",
       "opts": [
         "Uniquement les normes API, sans aucun autre cadre contractuel ou fiscal",
@@ -225,6 +245,7 @@ QDB[3] = {
   ],
   "2": [
     {
+      "uid": "fr-03-021",
       "q": "L'équation de Darcy radiale en régime permanent est :",
       "opts": [
         "Q = π×r²×φ×ΔP : formule géométrique incorrecte sans viscosité ni gradient de pression radial",
@@ -236,6 +257,7 @@ QDB[3] = {
       "e": "Darcy radial : Q = (2πkh×(Pe-Pw))/(μ×ln(re/rw)+S). Skin S>0 = dommage, S<0 = amélioration."
     },
     {
+      "uid": "fr-03-022",
       "q": "Le facteur skin (S) quantifie :",
       "opts": [
         "Le diamètre effectif du puits mesuré au calibre après la phase de forage",
@@ -247,6 +269,7 @@ QDB[3] = {
       "e": "Skin S>0 : dommage (invasion boue, argiles gonflantes). S<0 : amélioration (frac hydraulique, acidification)."
     },
     {
+      "uid": "fr-03-023",
       "q": "La méthode d'Arps pour le déclin de production : b=0 donne :",
       "opts": [
         "Déclin hyperbolique (0<b<1), courbure variable entre l'exponentiel et l'harmonique",
@@ -258,6 +281,7 @@ QDB[3] = {
       "e": "Arps : b=0 → exponentiel (q=qi×e^(-Dt)), b=1 → harmonique, 0<b<1 → hyperbolique."
     },
     {
+      "uid": "fr-03-024",
       "q": "La stabilité mécanique d'un puits est évaluée par :",
       "opts": [
         "La densité de la boue uniquement, sans tenir compte du champ de contraintes in situ",
@@ -269,6 +293,7 @@ QDB[3] = {
       "e": "L'analyse des contraintes in situ et des critères de rupture (Mohr-Coulomb) définit la « mud weight window » : la fenêtre de densité de boue comprise entre P_min (risque d'effondrement ou de venue) et P_max (risque de fracturation induite)."
     },
     {
+      "uid": "fr-03-025",
       "q": "Le SAGD (Steam Assisted Gravity Drainage) produit :",
       "opts": [
         "Le gaz conventionnel accumulé dans un piège structural, sans besoin d'injection thermique",
@@ -280,6 +305,7 @@ QDB[3] = {
       "e": "SAGD (Butler 1985) : puits horizontal supérieur (vapeur) + puits inférieur (production). Viscosité bitume 10⁶→10 cP."
     },
     {
+      "uid": "fr-03-026",
       "q": "Les réserves prouvées (1P) correspondent à :",
       "opts": [
         "P50, la valeur médiane utilisée pour les réserves probables (2P)",
@@ -291,6 +317,7 @@ QDB[3] = {
       "e": "SPE-PRMS : 1P=P90 (haute confiance, conservateur), 2P=P50 (médiane), 3P=P10 (optimiste)."
     },
     {
+      "uid": "fr-03-027",
       "q": "Le DTS (Distributed Temperature Sensing) par fibre optique :",
       "opts": [
         "Mesure directement la perméabilité de la formation le long du puits, en continu",
@@ -302,6 +329,7 @@ QDB[3] = {
       "e": "DTS (diffusion Raman/Brillouin) : T° tous les 1-2m en temps réel. Identifie les entrées de fluides et zones productrices actives."
     },
     {
+      "uid": "fr-03-028",
       "q": "L'efficacité volumétrique de balayage (EV) en waterflooding est :",
       "opts": [
         "Le rapport entre la perméabilité relative et la viscosité des fluides déplacés",
@@ -313,6 +341,7 @@ QDB[3] = {
       "e": "EV = EA (balayage aréal) × EI (invasion verticale). Récupération totale = EV × ED × STOIIP."
     },
     {
+      "uid": "fr-03-029",
       "q": "Le modèle de propagation de fracture hydraulique PKN suppose :",
       "opts": [
         "Une hauteur de fracture variable, non contrainte par les couches encaissantes",
@@ -324,6 +353,7 @@ QDB[3] = {
       "e": "PKN : hauteur fixée par les barrières lithologiques, largeur ellipsoïdale. Adapté aux longues fractures."
     },
     {
+      "uid": "fr-03-030",
       "q": "La récupération primaire par solutiongasdrive donne typiquement :",
       "opts": [
         "60-80% : typique d'un gisement de gaz sous expansion élastique pure avec aquifère fort",
@@ -337,6 +367,7 @@ QDB[3] = {
   ],
   "3": [
     {
+      "uid": "fr-03-031",
       "q": "La MBE (Material Balance Equation) pour un réservoir à gaz volumétrique (P/Z vs Gp) :",
       "opts": [
         "Est une équation de Darcy reliant le débit à la perte de charge autour du puits",
@@ -348,6 +379,7 @@ QDB[3] = {
       "e": "MBE gaz : P/Z = Pi/Zi×(1-Gp/G). Extrapolation à P/Z = 0 → G (GIIP)."
     },
     {
+      "uid": "fr-03-032",
       "q": "La simulation géomécanique couplée réservoir résout :",
       "opts": [
         "Uniquement les équations de Darcy monophasique sans couplage mécanique ni thermique",
@@ -359,6 +391,7 @@ QDB[3] = {
       "e": "Couplage Biot : conservation de masse (Darcy) + équilibre mécanique. Simule compaction et subsidence."
     },
     {
+      "uid": "fr-03-033",
       "q": "La microsismicité lors d'une fracturation hydraulique est surveillée pour :",
       "opts": [
         "Mesurer la perméabilité de la roche réservoir par perméamétrie sur carottes au laboratoire",
@@ -370,6 +403,7 @@ QDB[3] = {
       "e": "Le suivi microsismique (réseau de géophones de fond ou de surface) localise en 3D les événements microsismiques (magnitude M<0) générés par la propagation des fractures, permettant de cartographier le volume de réservoir stimulé (SRV)."
     },
     {
+      "uid": "fr-03-034",
       "q": "Les réserves de gaz de schiste (shale gas) sont non conventionnelles car :",
       "opts": [
         "Elles se présentent sous forme d'hydrates de méthane piégés dans le pergélisol",
@@ -381,6 +415,7 @@ QDB[3] = {
       "e": "Dans le shale gas, les hydrocarbures restent piégés dans la roche mère elle-même, ultracompacte (k<<1 mD), au lieu de migrer vers un réservoir poreux distinct. La fracturation hydraulique multistage est nécessaire pour créer un volume de réservoir stimulé (SRV) suffisant à la production."
     },
     {
+      "uid": "fr-03-035",
       "q": "La géostatistique SGS (Sequential Gaussian Simulation) génère :",
       "opts": [
         "La perméabilité de la formation, calculée directement par la loi d'Archie à partir des logs",
@@ -392,6 +427,7 @@ QDB[3] = {
       "e": "SGS : N réalisations équiprobables reproduisant les données de puits et le variogramme."
     },
     {
+      "uid": "fr-03-036",
       "q": "L'AICD (Autonomous Inflow Control Device) dans un puits horizontal :",
       "opts": [
         "Produit un flux constant quelle que soit la nature du fluide entrant dans le puits",
@@ -403,6 +439,7 @@ QDB[3] = {
       "e": "L'AICD utilise une géométrie passive préférentiellement restrictive pour les fluides de faible viscosité (eau, gaz) par rapport à l'huile, sans nécessiter de contrôle actif. Il permet de niveler le profil de production le long d'un puits horizontal."
     },
     {
+      "uid": "fr-03-037",
       "q": "La récupération primaire par solutiongasdrive (expansion élastique) donne typiquement :",
       "opts": [
         "60-80% : typique d'un gisement de gaz sous expansion élastique pure avec aquifère fort",
@@ -414,6 +451,7 @@ QDB[3] = {
       "e": "Solutiongasdrive seul : FR=5-15% pour les huiles moyennement visqueuses. D'où l'importance du maintien de pression."
     },
     {
+      "uid": "fr-03-038",
       "q": "Le critère de Riedel pour les fractures associées aux zones de cisaillement prédit :",
       "opts": [
         "Des fractures R à ~15° du plan de cisaillement, R' à ~75°, T (tension) à ~45° et P, formant un réseau géométrique caractéristique",
@@ -425,6 +463,7 @@ QDB[3] = {
       "e": "Les fractures de Riedel se développent en séquence lors du cisaillement progressif — les R se forment en premier, puis X, P et Y au fur et à mesure que la déformation se localise sur la zone principale."
     },
     {
+      "uid": "fr-03-039",
       "q": "La méthode de restauration des coupes équilibrées 2D (Move, KINK) s'applique en :",
       "opts": [
         "Remettant chaque unité stratigraphique à plat selon sa longueur conservée, ce qui révèle la géométrie pré-déformation",
@@ -436,6 +475,7 @@ QDB[3] = {
       "e": "La restauration (bed-length conservation, area conservation) est le test clé d'une coupe équilibrée — si les unités ne se restaurent pas sans gaps ni overlaps, l'interprétation structurale est incohérente."
     },
     {
+      "uid": "fr-03-040",
       "q": "Le modèle de pli par propagation de faille (fault-propagation fold) prédit que :",
       "opts": [
         "La faille préexiste toujours entièrement au pli, sans lien de propagation progressive entre les deux structures",
@@ -449,6 +489,7 @@ QDB[3] = {
   ],
   "4": [
     {
+      "uid": "fr-03-041",
       "q": "Le modèle Brooks-Corey pour la perméabilité relative :",
       "opts": [
         "Une loi log-normale kr = exp(-λ(Sw-Swi)) : modèle de Johnson pour les milieux fracturés hétérogènes",
@@ -460,6 +501,7 @@ QDB[3] = {
       "e": "Brooks-Corey : krₒ et krw = fonctions puissance de la saturation normalisée. Input fondamental de tout simulateur."
     },
     {
+      "uid": "fr-03-042",
       "q": "Le processus CBM (Coalbed Methane) diffère des réservoirs conventionnels car :",
       "opts": [
         "Le gaz est présent sous forme libre dans les pores de la matrice, comme un réservoir conventionnel",
@@ -471,6 +513,7 @@ QDB[3] = {
       "e": "Dans le CBM, le méthane reste adsorbé sur la surface du charbon (isotherme de Langmuir) et ne désorbe que lorsque la pression baisse, via le pompage de l'eau contenue dans les fractures naturelles (cleats). Contrairement à un réservoir conventionnel, le débit de gaz augmente donc progressivement avec le temps."
     },
     {
+      "uid": "fr-03-043",
       "q": "L'optimisation du développement d'un champ maximise le VPN en :",
       "opts": [
         "Produisant systématiquement à débit maximal, sans tenir compte des contraintes économiques",
@@ -482,6 +525,7 @@ QDB[3] = {
       "e": "Optimisation multi-objectif : maximiser VPN sous contraintes techniques (GOR, WOR, P_réservoir) et économiques (CAPEX, OPEX, prix HC)."
     },
     {
+      "uid": "fr-03-044",
       "q": "La géostatistique SGS génère :",
       "opts": [
         "Un seul modèle déterministe unique, sans variabilité entre plusieurs réalisations possibles",
@@ -493,6 +537,7 @@ QDB[3] = {
       "e": "SGS : N réalisations équiprobables reproduisant données de puits et variogramme. Dispersion des réponses → quantification de l'incertitude."
     },
     {
+      "uid": "fr-03-045",
       "q": "La déconvolution multi-puits permet :",
       "opts": [
         "L'analyse d'un seul test de pression sur un seul puits, sans données croisées",
@@ -504,6 +549,7 @@ QDB[3] = {
       "e": "Déconvolution multi-puits (von Schroeter, Levitan) : convertit données brutes P-Q variables en réponse à débit constant unitaire."
     },
     {
+      "uid": "fr-03-046",
       "q": "Le SAGD (Steam Assisted Gravity Drainage) thermique (simulation) résout :",
       "opts": [
         "Uniquement la conservation de masse en écoulement monophasique, sans couplage thermique ni chimique",
@@ -515,6 +561,7 @@ QDB[3] = {
       "e": "Les simulateurs thermiques (type STARS) résolvent simultanément la conservation de masse multiphase (Darcy), la conservation d'énergie (vapeur, conduction dans la roche, pertes vers les couches adjacentes) et la viscosité du bitume, fortement dépendante de la température."
     },
     {
+      "uid": "fr-03-047",
       "q": "L'optimisation par machine learning des puits de fracturation consiste à :",
       "opts": [
         "Choisir les paramètres de fracturation entièrement au hasard, sans tenir compte des données historiques disponibles",
@@ -526,6 +573,7 @@ QDB[3] = {
       "e": "Le machine learning en ingénierie pétrolière entraîne des modèles (random forest, XGBoost, réseaux de neurones) sur des données historiques de fracturation pour optimiser le design (volume, pression, proppant) et maximiser la production, à la place d'un choix arbitraire des paramètres."
     },
     {
+      "uid": "fr-03-048",
       "q": "Le paradoxe de la résistance des failles (fault strength paradox) à San Andreas révèle que :",
       "opts": [
         "San Andreas est en réalité une faille normale à très haute résistance mécanique, cohérente avec les valeurs de friction de laboratoire (~0,6)",
@@ -537,6 +585,7 @@ QDB[3] = {
       "e": "L'absence de pic de chaleur sur San Andreas (Lachenbruch & Sass 1980) implique un coefficient de friction µ < 0,1 — beaucoup plus faible que les valeurs de laboratoire (~0,6). L'explication par la serpentinite, le talc ou la haute pression de fluide est débattue."
     },
     {
+      "uid": "fr-03-049",
       "q": "En pétrophysique numérique (digital rock physics), la perméabilité est estimée à partir d'images micro-CT en :",
       "opts": [
         "Mesurant directement la porosité totale sans tenir compte de la connectivité des pores",
@@ -548,6 +597,7 @@ QDB[3] = {
       "e": "La pétrophysique numérique résout les équations d'écoulement (Stokes, Navier-Stokes ou Lattice-Boltzmann) directement sur la géométrie 3D des pores segmentée par tomographie, sans passer par une carotte physique — complément ou substitut aux mesures de laboratoire pour les échantillons rares ou fragiles."
     },
     {
+      "uid": "fr-03-050",
       "q": "Le forage à pression contrôlée (MPD, Managed Pressure Drilling) est privilégié quand :",
       "opts": [
         "La fenêtre entre pression de pore et pression de fracturation est large, sans risque de kick ni de pertes",
@@ -567,6 +617,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 0,
       "idx": 0,
+      "uid": "en-03-001",
       "q": "Drilling fluid (mud) is used to:",
       "opts": [
         "Lubricate the bit only, without controlling pressure or lifting cuttings",
@@ -581,6 +632,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 0,
       "idx": 1,
+      "uid": "en-03-002",
       "q": "The BOP (Blowout Preventer) is:",
       "opts": [
         "A production pump that lifts hydrocarbons from the reservoir to the surface",
@@ -595,6 +647,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 0,
       "idx": 2,
+      "uid": "en-03-003",
       "q": "The casing types from outermost to innermost are:",
       "opts": [
         "Production, intermediate, surface, conductor",
@@ -609,6 +662,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 0,
       "idx": 3,
+      "uid": "en-03-004",
       "q": "The PDC bit is preferred over the tricone bit because:",
       "opts": [
         "It is cheaper to buy, although its rate of penetration is lower in soft formations",
@@ -623,6 +677,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 0,
       "idx": 4,
+      "uid": "en-03-005",
       "q": "The GR log measures:",
       "opts": [
         "The electrical resistivity of the formation, measured by an induction or laterolog tool",
@@ -637,6 +692,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 0,
       "idx": 5,
+      "uid": "en-03-006",
       "q": "Hydraulic fracturing creates:",
       "opts": [
         "A new reservoir by displacing hydrocarbons from one formation into a more porous one",
@@ -651,6 +707,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 0,
       "idx": 6,
+      "uid": "en-03-007",
       "q": "MWD (Measurement While Drilling) allows:",
       "opts": [
         "Measurement of the reservoir's in-place reserves from historical production data",
@@ -665,6 +722,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 0,
       "idx": 7,
+      "uid": "en-03-008",
       "q": "In conventional drilling, the bottomhole pressure must be:",
       "opts": [
         "Always below the pore pressure, which promotes fluid influxes (kicks)",
@@ -679,6 +737,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 0,
       "idx": 8,
+      "uid": "en-03-009",
       "q": "The API standard defines:",
       "opts": [
         "The taxes and royalties applied to oil production by producing states",
@@ -693,6 +752,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 0,
       "idx": 9,
+      "uid": "en-03-010",
       "q": "The tubing is:",
       "opts": [
         "The outer protective pipe cemented against the formation, also called casing",
@@ -709,6 +769,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 1,
       "idx": 0,
+      "uid": "en-03-011",
       "q": "The BHA (Bottom Hole Assembly) includes:",
       "opts": [
         "Only the bit, without any other downhole tool or component",
@@ -723,6 +784,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 1,
       "idx": 1,
+      "uid": "en-03-012",
       "q": "The neutron-density log allows:",
       "opts": [
         "Measuring the electrical resistivity Rt of formations with an induction or laterolog tool",
@@ -737,6 +799,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 1,
       "idx": 2,
+      "uid": "en-03-013",
       "q": "The DST (Drill Stem Test) measures:",
       "opts": [
         "Well inclination (deviation, °) measured by a gyroscope or accelerometer in the BHA",
@@ -751,6 +814,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 1,
       "idx": 3,
+      "uid": "en-03-014",
       "q": "Open hole gravel pack completion is used for:",
       "opts": [
         "Wells in hard, consolidated rock, where the risk of sand production is negligible",
@@ -765,6 +829,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 1,
       "idx": 4,
+      "uid": "en-03-015",
       "q": "WOB (Weight On Bit) is:",
       "opts": [
         "The mud pressure measured at the wellhead by the drilling pump gauge",
@@ -779,6 +844,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 1,
       "idx": 5,
+      "uid": "en-03-016",
       "q": "Multistage completion in a horizontal well:",
       "opts": [
         "Perforates the entire horizontal well at once, with no isolation between treated zones",
@@ -793,6 +859,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 1,
       "idx": 6,
+      "uid": "en-03-017",
       "q": "Archie's equation (1942) for water saturation is:",
       "opts": [
         "k = C×φ³/S² (Kozeny-Carman): relating permeability (k) to porosity (φ)",
@@ -807,6 +874,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 1,
       "idx": 7,
+      "uid": "en-03-018",
       "q": "The bubble point pressure of an oil is:",
       "opts": [
         "The capillary pressure governing water retention in the reservoir's fine pores",
@@ -821,6 +889,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 1,
       "idx": 8,
+      "uid": "en-03-019",
       "q": "The oil formation volume factor (Bo) is:",
       "opts": [
         "Always equal to 1: this would be the case for dead oil degassed at surface (not in situ)",
@@ -835,6 +904,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 1,
       "idx": 9,
+      "uid": "en-03-020",
       "q": "International petroleum legislation includes:",
       "opts": [
         "Only API standards, without any other contractual or fiscal framework",
@@ -851,6 +921,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 2,
       "idx": 0,
+      "uid": "en-03-021",
       "q": "Darcy's radial equation in steady-state flow is:",
       "opts": [
         "Q = π×r²×φ×ΔP: an incorrect geometric formula, lacking viscosity and radial pressure gradient",
@@ -865,6 +936,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 2,
       "idx": 1,
+      "uid": "en-03-022",
       "q": "The skin factor (S) quantifies:",
       "opts": [
         "The effective well diameter measured with a caliper after the drilling phase",
@@ -879,6 +951,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 2,
       "idx": 2,
+      "uid": "en-03-023",
       "q": "In Arps' method for production decline, b=0 gives:",
       "opts": [
         "Hyperbolic decline (0<b<1), with variable curvature between exponential and harmonic",
@@ -893,6 +966,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 2,
       "idx": 3,
+      "uid": "en-03-024",
       "q": "Wellbore mechanical stability is evaluated by:",
       "opts": [
         "Mud density alone, without accounting for the in situ stress field",
@@ -907,6 +981,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 2,
       "idx": 4,
+      "uid": "en-03-025",
       "q": "SAGD (Steam Assisted Gravity Drainage) produces:",
       "opts": [
         "Conventional gas trapped in a structural trap, without the need for thermal injection",
@@ -921,6 +996,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 2,
       "idx": 5,
+      "uid": "en-03-026",
       "q": "Proven reserves (1P) correspond to:",
       "opts": [
         "P50, the median value used for probable reserves (2P)",
@@ -935,6 +1011,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 2,
       "idx": 6,
+      "uid": "en-03-027",
       "q": "Fiber-optic DTS (Distributed Temperature Sensing):",
       "opts": [
         "Directly measures formation permeability along the wellbore, continuously",
@@ -949,6 +1026,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 2,
       "idx": 7,
+      "uid": "en-03-028",
       "q": "Volumetric sweep efficiency (EV) in waterflooding is:",
       "opts": [
         "The ratio between relative permeability and the viscosity of the displaced fluids",
@@ -963,6 +1041,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 2,
       "idx": 8,
+      "uid": "en-03-029",
       "q": "The PKN hydraulic fracture propagation model assumes:",
       "opts": [
         "A variable fracture height, not constrained by the bounding layers",
@@ -977,6 +1056,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 2,
       "idx": 9,
+      "uid": "en-03-030",
       "q": "Primary recovery by solution gas drive typically gives:",
       "opts": [
         "60-80%: typical of a gas field under pure elastic expansion with a strong aquifer",
@@ -993,6 +1073,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 3,
       "idx": 0,
+      "uid": "en-03-031",
       "q": "The MBE (Material Balance Equation) for a volumetric gas reservoir (P/Z vs. Gp):",
       "opts": [
         "Is a Darcy equation relating flow rate to pressure drop around the well",
@@ -1007,6 +1088,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 3,
       "idx": 1,
+      "uid": "en-03-032",
       "q": "Coupled reservoir geomechanical simulation solves:",
       "opts": [
         "Only single-phase Darcy equations, with no mechanical or thermal coupling",
@@ -1021,6 +1103,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 3,
       "idx": 2,
+      "uid": "en-03-033",
       "q": "Microseismicity during hydraulic fracturing is monitored to:",
       "opts": [
         "Measure reservoir rock permeability by laboratory core permeametry",
@@ -1035,6 +1118,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 3,
       "idx": 3,
+      "uid": "en-03-034",
       "q": "Shale gas reserves are unconventional because:",
       "opts": [
         "They occur as methane hydrates trapped in permafrost",
@@ -1049,6 +1133,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 3,
       "idx": 4,
+      "uid": "en-03-035",
       "q": "SGS (Sequential Gaussian Simulation) geostatistics generates:",
       "opts": [
         "Formation permeability, calculated directly from Archie's law using logs",
@@ -1063,6 +1148,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 3,
       "idx": 5,
+      "uid": "en-03-036",
       "q": "The AICD (Autonomous Inflow Control Device) in a horizontal well:",
       "opts": [
         "Produces a constant flow regardless of the nature of the fluid entering the well",
@@ -1077,6 +1163,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 3,
       "idx": 6,
+      "uid": "en-03-037",
       "q": "Primary recovery by solution gas drive (elastic expansion) typically gives:",
       "opts": [
         "60-80%: typical of a gas field under pure elastic expansion with a strong aquifer",
@@ -1091,6 +1178,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 3,
       "idx": 7,
+      "uid": "en-03-038",
       "q": "The Riedel criterion for fractures associated with shear zones predicts:",
       "opts": [
         "R fractures at ~15° to the shear plane, R' at ~75°, T (tension) at ~45°, and P, forming a characteristic geometric network",
@@ -1105,6 +1193,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 3,
       "idx": 8,
+      "uid": "en-03-039",
       "q": "The 2D balanced cross-section restoration method (Move, KINK) works by:",
       "opts": [
         "Flattening each stratigraphic unit according to its preserved length, which reveals the pre-deformation geometry",
@@ -1119,6 +1208,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 3,
       "idx": 9,
+      "uid": "en-03-040",
       "q": "The fault-propagation fold model predicts that:",
       "opts": [
         "The fault always pre-exists the fold entirely, with no progressive propagation link between the two structures",
@@ -1135,6 +1225,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 4,
       "idx": 0,
+      "uid": "en-03-041",
       "q": "The Brooks-Corey model for relative permeability:",
       "opts": [
         "A log-normal law kr = exp(-λ(Sw-Swi)): Johnson's model for heterogeneous fractured media",
@@ -1149,6 +1240,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 4,
       "idx": 1,
+      "uid": "en-03-042",
       "q": "The CBM (Coalbed Methane) process differs from conventional reservoirs because:",
       "opts": [
         "The gas is present in free form in the matrix pores, as in a conventional reservoir",
@@ -1163,6 +1255,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 4,
       "idx": 2,
+      "uid": "en-03-043",
       "q": "Optimizing field development maximizes NPV by:",
       "opts": [
         "Systematically producing at maximum rate, regardless of economic constraints",
@@ -1177,6 +1270,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 4,
       "idx": 3,
+      "uid": "en-03-044",
       "q": "SGS geostatistics generates:",
       "opts": [
         "A single deterministic model, with no variability among several possible realizations",
@@ -1191,6 +1285,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 4,
       "idx": 4,
+      "uid": "en-03-045",
       "q": "Multi-well deconvolution allows:",
       "opts": [
         "Analysis of a single pressure test on a single well, without cross-referenced data",
@@ -1205,6 +1300,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 4,
       "idx": 5,
+      "uid": "en-03-046",
       "q": "Thermal SAGD (Steam Assisted Gravity Drainage) simulation solves:",
       "opts": [
         "Only single-phase mass conservation, with no thermal or chemical coupling",
@@ -1219,6 +1315,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 4,
       "idx": 6,
+      "uid": "en-03-047",
       "q": "Machine learning optimization of fracturing wells consists of:",
       "opts": [
         "Choosing fracturing parameters entirely at random, without regard to available historical data",
@@ -1233,6 +1330,7 @@ QDB_EN[3] = {
       "tid": 3,
       "lvl": 4,
       "idx": 7,
+      "uid": "en-03-048",
       "q": "The fault strength paradox at the San Andreas Fault reveals that:",
       "opts": [
         "San Andreas is in fact a normal fault of very high mechanical strength, consistent with laboratory friction values (~0.6)",

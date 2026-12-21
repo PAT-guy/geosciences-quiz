@@ -2104,3 +2104,17 @@ body {
     background-color 0.2s,
     color 0.2s;
 }
+
+#exam-controls:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+#exam-review > * {
+  margin-top: 16px;
+  text-align: left;
+}
+#exam-review summary {
+  cursor: pointer;
+}

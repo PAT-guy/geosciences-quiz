@@ -1,6 +1,7 @@
 QDB[6] = {
   "0": [
     {
+      "uid": "fr-06-001",
       "q": "La taphonomie étudie :",
       "opts": [
         "La classification taxonomique hiérarchique des organismes vivants et fossiles, du règne à l'espèce",
@@ -12,6 +13,7 @@ QDB[6] = {
       "e": "Taphonomie : processus (décomposition, transport, enfouissement, diagenèse) contrôlant la préservation des organismes."
     },
     {
+      "uid": "fr-06-002",
       "q": "Les trilobites sont caractéristiques de :",
       "opts": [
         "Le Mésozoïque (252-66 Ma), l'ère des dinosaures et des ammonites",
@@ -23,6 +25,7 @@ QDB[6] = {
       "e": "Les trilobites (Arthropodes marins) sont les fossiles guides du Paléozoïque (538,8-252 Ma)."
     },
     {
+      "uid": "fr-06-003",
       "q": "Un fossile guide idéal doit être :",
       "opts": [
         "Rare et difficile à identifier, réservé aux gisements de préservation exceptionnelle (Lagerstätten)",
@@ -34,6 +37,7 @@ QDB[6] = {
       "e": "Fossile guide : courte durée stratigraphique (bon repère temporel), large répartition géographique, abondance et facilité d'identification."
     },
     {
+      "uid": "fr-06-004",
       "q": "Les ammonites disparaissent lors de :",
       "opts": [
         "L'extinction K-Pg (66 Ma)",
@@ -45,6 +49,7 @@ QDB[6] = {
       "e": "Les ammonites disparaissent à la limite K-Pg (66 Ma). Elles avaient survécu à toutes les extinctions antérieures."
     },
     {
+      "uid": "fr-06-005",
       "q": "Archaeopteryx représente :",
       "opts": [
         "Le premier mammifère : apparu au Trias supérieur (225 Ma) depuis un cynodonte",
@@ -56,6 +61,7 @@ QDB[6] = {
       "e": "Archaeopteryx (Jurassique supérieur, ~150 Ma) : caractères reptiliens + caractères aviaires. Fossile de transition iconique."
     },
     {
+      "uid": "fr-06-006",
       "q": "Les Lagerstätten désignent :",
       "opts": [
         "Une zone de failles transformantes préservant des séquences tectonosédimentaires particulières",
@@ -67,6 +73,7 @@ QDB[6] = {
       "e": "Lagerstätten : gisements d'exceptionnelle préservation incluant les parties molles. Ex : Burgess Shale, Chengjiang."
     },
     {
+      "uid": "fr-06-007",
       "q": "La CCD (Calcite Compensation Depth) est la profondeur sous laquelle :",
       "opts": [
         "La calcite biogénique précipite préférentiellement depuis la colonne d'eau sursaturée",
@@ -78,6 +85,7 @@ QDB[6] = {
       "e": "Au-dessous de la CCD, il n'y a pas de préservation des coquilles calcaires. CCD (3000-5000 m) : en dessous → sédiments dépourvus de carbonate (argiles rouges, radiolarites)."
     },
     {
+      "uid": "fr-06-008",
       "q": "Les radiolaires forment des roches appelées :",
       "opts": [
         "Des calcaires biogènes, formés par accumulation de coquilles carbonatées de foraminifères",
@@ -89,6 +97,7 @@ QDB[6] = {
       "e": "Radiolaires (squelettes siliceux) : leurs accumulations forment les radiolarites. Indicateurs de milieux marins profonds."
     },
     {
+      "uid": "fr-06-009",
       "q": "Le δ¹³C des coquilles fossiles indique :",
       "opts": [
         "L'âge absolu du sédiment, déterminé par datation radiométrique indépendante",
@@ -100,6 +109,7 @@ QDB[6] = {
       "e": "δ¹³C des coquilles : reflète la composition du carbone dissous, l'oxygénation et la productivité du milieu. Une valeur négative traduit des eaux anoxiques riches en carbone organique dégradé."
     },
     {
+      "uid": "fr-06-010",
       "q": "La règle de Cope observe une tendance vers :",
       "opts": [
         "La diminution progressive de la taille corporelle au sein de nombreux lignages fossiles",
@@ -111,6 +121,7 @@ QDB[6] = {
       "e": "Règle de Cope : tendance à l'augmentation de taille dans les lignages de vertébrés. Avantages : protection, thermorégulation."
     },
     {
+      "uid": "fr-06-011",
       "q": "Un fossile stratigraphique (ou index fossil) doit idéalement :",
       "opts": [
         "Avoir une longue extension temporelle, pour couvrir plusieurs étages stratigraphiques successifs",
@@ -122,6 +133,7 @@ QDB[6] = {
       "e": "Les ammonites, foraminifères planctoniques et graptolites sont d'excellents fossiles stratigraphiques — ils évoluent rapidement, sont abondants et ont une distribution mondiale."
     },
     {
+      "uid": "fr-06-012",
       "q": "La paléoécologie reconstruit les environnements anciens à partir de :",
       "opts": [
         "Uniquement des fossiles de vertébrés, à l'exclusion de toute autre trace organique",
@@ -133,6 +145,7 @@ QDB[6] = {
       "e": "La paléoécologie combine la taxonomie des fossiles (écologie fonctionnelle), les traces fossiles (ichnologie) et les proxies géochimiques pour reconstituer les paléoenvironnements."
     },
     {
+      "uid": "fr-06-013",
       "q": "L'ichnologie étudie :",
       "opts": [
         "Les traces et terriers fossiles produits par les organismes : traces de pas, galeries, pistes",
@@ -144,6 +157,7 @@ QDB[6] = {
       "e": "Les ichnofossiles sont souvent préservés là où les corps ne le sont pas — ils révèlent le comportement (locomotion, prédation, terricole) des organismes."
     },
     {
+      "uid": "fr-06-014",
       "q": "Les extinctions de masse du Phanérozoïque sont conventionnellement au nombre de :",
       "opts": [
         "3 extinctions majeures uniquement, les autres n'ayant qu'un impact régional limité",
@@ -155,6 +169,7 @@ QDB[6] = {
       "e": "Les Big Five (Raup & Sepkoski, 1982) ont chacune éliminé > 50% des espèces marines. Une 6ème extinction est en cours selon de nombreux biologistes et paléontologues."
     },
     {
+      "uid": "fr-06-015",
       "q": "Le mode de fossilisation par minéralisation remplace :",
       "opts": [
         "Les tissus organiques par des minéraux (silice, calcite, pyrite) qui remplissent pores et cellules",
@@ -166,6 +181,7 @@ QDB[6] = {
       "e": "La perminéralisation (silicification, pyritisation, calcitisation) peut préserver des détails cellulaires microscopiques — ex. forêts silicifiées du Trias (Arizona), ammonites pyritisées du Jurassique."
     },
     {
+      "uid": "fr-06-016",
       "q": "La règle de Cope stipule que :",
       "opts": [
         "Les espèces de plus petite taille survivent généralement mieux aux crises d'extinction",
@@ -177,6 +193,7 @@ QDB[6] = {
       "e": "La règle de Cope (1887) est observée dans de nombreuses lignées (équidés, cétacés, proboscidiens) mais n'est pas universelle — les extinctions favorisent souvent les formes plus petites."
     },
     {
+      "uid": "fr-06-017",
       "q": "La paléobotanique étudie les plantes fossiles et a révélé que :",
       "opts": [
         "Les plantes terrestres existent depuis le Cambrien (~538,8 Ma), bien avant les vasculaires",
@@ -188,6 +205,7 @@ QDB[6] = {
       "e": "L'évolution végétale a profondément modifié l'atmosphère terrestre (photosynthèse → O₂, décomposition → CO₂) et les cycles biogéochimiques globaux."
     },
     {
+      "uid": "fr-06-018",
       "q": "La micropaleontologie utilise principalement :",
       "opts": [
         "Les foraminifères, ostracodes, nannofossiles calcaires et dinoflagellés, microscopiques et abondants",
@@ -199,6 +217,7 @@ QDB[6] = {
       "e": "Les foraminifères planctoniques (0,1–2 mm) sont les outils biostratigraphiques principaux du Mésozoïque-Cénozoïque marin — leur zonation permet une résolution < 1 Ma."
     },
     {
+      "uid": "fr-06-019",
       "q": "Un fossile d'état (Lagerstätten) se caractérise par :",
       "opts": [
         "Une forte densité de fossiles accumulés, mais sans préservation exceptionnelle des tissus mous",
@@ -212,6 +231,7 @@ QDB[6] = {
   ],
   "1": [
     {
+      "uid": "fr-06-020",
       "q": "La loi de Cope est :",
       "opts": [
         "Une loi universelle s'appliquant sans exception à tous les organismes vivants",
@@ -223,6 +243,7 @@ QDB[6] = {
       "e": "La 'règle de Cope' : tendance à l'augmentation de taille dans les lignages de vertébrés. Avantages : protection, compétition, thermorégulation."
     },
     {
+      "uid": "fr-06-021",
       "q": "La préservation des parties molles dans les Burgess Shale est favorisée par :",
       "opts": [
         "Un milieu fortement oxygéné favorisant la calcification et la sclérotisation des parties molles",
@@ -234,6 +255,7 @@ QDB[6] = {
       "e": "Burgess Shale : enfouissement rapide dans des boues anoxiques dépourvues de charognards → minéralisation précoce des parties molles."
     },
     {
+      "uid": "fr-06-022",
       "q": "Les nannofossiles calcaires (coccolithes) sont produits par :",
       "opts": [
         "Des bactéries productrices de carbonates (cyanobactéries précipitantes), à l'origine de stromatolites",
@@ -245,6 +267,7 @@ QDB[6] = {
       "e": "Coccolithophores (Haptophytes) : algues unicellulaires marines productrices de plaques calcaires. Principaux constituants de la craie."
     },
     {
+      "uid": "fr-06-023",
       "q": "La théorie des équilibres ponctués (Eldredge & Gould, 1972) propose que l'évolution procède par :",
       "opts": [
         "Un changement morphologique graduel et uniforme tout au long du temps géologique",
@@ -256,6 +279,7 @@ QDB[6] = {
       "e": "Équilibres ponctués (Eldredge & Gould, 1972) : longue stasis morphologique alternant avec des épisodes rapides de spéciation (cladogenèse), une lecture appuyée par les archives fossiles."
     },
     {
+      "uid": "fr-06-024",
       "q": "Le biais taphonomique favorise la préservation de :",
       "opts": [
         "Toutes les espèces de manière parfaitement égale, indépendamment de leur anatomie",
@@ -267,6 +291,7 @@ QDB[6] = {
       "e": "Biais taphonomique : sur-représentation des organismes à squelettes durs dans des milieux de dépôt calmes."
     },
     {
+      "uid": "fr-06-025",
       "q": "Les ostracodes permettent de reconstituer :",
       "opts": [
         "La paléosalinité, la paléotempérature et la paléoprofondeur via leurs assemblages et la morphologie",
@@ -278,6 +303,7 @@ QDB[6] = {
       "e": "Ostracodes (Crustacés, ~0,5-2 mm) : indicateurs sensibles de la salinité, T°, pH et profondeur. Mg/Ca et δ¹⁸O = paléothermomètres."
     },
     {
+      "uid": "fr-06-026",
       "q": "La disparité morphologique vs la diversité taxonomique en paléontologie :",
       "opts": [
         "Sont la même mesure : les deux comptent le nombre d'espèces différentes dans un assemblage fossile",
@@ -289,6 +315,7 @@ QDB[6] = {
       "e": "Disparité morphologique (espace de forme) ≠ diversité taxonomique (nombre d'espèces). Au Cambrien, disparité élevée mais diversité encore faible."
     },
     {
+      "uid": "fr-06-027",
       "q": "Les 'Lazarus taxa' en paléontologie désignent :",
       "opts": [
         "Des taxons nouveaux apparus par anagenèse rapide, sans ancêtre connu identifié",
@@ -300,6 +327,7 @@ QDB[6] = {
       "e": "Lazarus taxa : absences temporaires dans le registre fossile dues à des biais taphonomiques ou à des lacunes sédimentaires."
     },
     {
+      "uid": "fr-06-028",
       "q": "La zone de compensation calcaire (CCD (Calcite Compensation Depth)) contrôle :",
       "opts": [
         "La photosynthèse du phytoplancton dans la zone euphotique de surface",
@@ -311,6 +339,7 @@ QDB[6] = {
       "e": "Sous la CCD, la dissolution totale de la calcite empêche toute préservation de carbonates dans les sédiments. CCD : profondeur où dissolution calcite = apport. Contrôle la distribution des sédiments carbonatés vs argiles rouges abyssales."
     },
     {
+      "uid": "fr-06-029",
       "q": "Les isotopes du calcium (δ⁴⁴Ca) dans les coquilles fossiles permettent de :",
       "opts": [
         "Mesurer directement la profondeur d'eau au moment du dépôt sédimentaire",
@@ -322,6 +351,7 @@ QDB[6] = {
       "e": "δ⁴⁴Ca : fractionnement lors de la précipitation biologique (CaCO₃) sensible à la T° et au pH. Potentiel paléothermomètre complémentaire."
     },
     {
+      "uid": "fr-06-030",
       "q": "La phylogénétique cladistique (Hennig, 1966) classe les organismes selon :",
       "opts": [
         "Les caractères primitifs partagés (plésiomorphies), hérités d'un ancêtre commun lointain",
@@ -333,6 +363,7 @@ QDB[6] = {
       "e": "La cladistique révolutionne la systématique — elle remplace la taxonomie traditionnelle par des arbres phylogénétiques basés sur des matrices de caractères morphologiques ou moléculaires."
     },
     {
+      "uid": "fr-06-031",
       "q": "Le concept d'espèce en paléontologie pose un problème spécifique car :",
       "opts": [
         "On ne peut observer que la morphologie des parties dures préservées, sans accès à la génétique",
@@ -344,6 +375,7 @@ QDB[6] = {
       "e": "L'espèce morphologique (morphospecies) est la seule option en paléontologie — elle peut regrouper plusieurs espèces biologiques (cryptic species) ou subdiviser une seule (variation intraspécifique)."
     },
     {
+      "uid": "fr-06-032",
       "q": "L'explosion du Cambrien (~538–520 Ma) est caractérisée par :",
       "opts": [
         "L'extinction rapide des organismes précambriens uniquement, sans nouvelle apparition",
@@ -355,6 +387,7 @@ QDB[6] = {
       "e": "Le Burgess Shale (Colombie-Britannique) et Chengjiang (Yunnan, Chine) révèlent la diversité remarquable de la faune cambrienne — arthropodes, échinodermes, chordés basaux et formes problématiques."
     },
     {
+      "uid": "fr-06-033",
       "q": "Les ammonites sont d'excellents fossiles stratigraphiques car :",
       "opts": [
         "Elles ont au contraire une très longue extension temporelle, peu discriminante",
@@ -366,6 +399,7 @@ QDB[6] = {
       "e": "Les zones d'ammonites permettent une résolution stratigraphique < 1 Ma dans le Jurassique et le Crétacé — elles sont l'ossature de la biostratigraphie mésozoïque mondiale."
     },
     {
+      "uid": "fr-06-034",
       "q": "L'hypersélectivité des extinctions de masse (certains groupes disparaissent, d'autres survivent) est liée à :",
       "opts": [
         "Une combinaison de facteurs : taille corporelle, aire de distribution et spécialisation écologique",
@@ -377,6 +411,7 @@ QDB[6] = {
       "e": "À la K-Pg : les oiseaux (theropodes) survivent, les pterosaures disparaissent. Les mammifères nocturnes survivent, les grands reptiles disparaissent — la sélectivité dépend de la nature de la perturbation."
     },
     {
+      "uid": "fr-06-035",
       "q": "La biostratigraphie de haute résolution utilise plusieurs groupes fossiles simultanément pour :",
       "opts": [
         "Confirmer redondamment la même biozone à l'aide de plusieurs groupes fossiles",
@@ -388,6 +423,7 @@ QDB[6] = {
       "e": "La biostratigraphie intégrée multi-groupes (foraminifères planctoniques + nannofossiles calcaires) donne une résolution de ~200 000 ans dans le Cénozoïque marin — standard des forages IODP."
     },
     {
+      "uid": "fr-06-036",
       "q": "Les conodontes sont importants en biostratigraphie car :",
       "opts": [
         "Ce sont d'excellents fossiles stratigraphiques du Paléozoïque au Trias, à évolution rapide",
@@ -399,6 +435,7 @@ QDB[6] = {
       "e": "Les conodontes (petits éléments phosphatés de vertébrés primitifs) sont les fossiles stratigraphiques dominants du Paléozoïque-Trias marin — leur alterabilité thermique (CAI) est aussi un géothermomètre."
     },
     {
+      "uid": "fr-06-037",
       "q": "Le registre fossile est biaisé vers :",
       "opts": [
         "Les organismes considérés comme les plus évolués sur le plan biologique",
@@ -410,6 +447,7 @@ QDB[6] = {
       "e": "Ces biais taphonomiques (Signor-Lipps effect, pull of the recent) déforment notre perception de la biodiversité passée — la diversité réelle paléozoïque était probablement bien supérieure au registre."
     },
     {
+      "uid": "fr-06-038",
       "q": "La paléobiogéographie étudie la distribution des organismes fossiles pour :",
       "opts": [
         "Uniquement dater les séries sédimentaires, sans reconstituer la paléogéographie",
@@ -421,6 +459,7 @@ QDB[6] = {
       "e": "La distribution des glossoptéris (flore de Gondwana), des mésosaures et des lystrosaurus a fourni des preuves biologiques majeures à l'appui de la dérive des continents de Wegener."
     },
     {
+      "uid": "fr-06-039",
       "q": "Le concept de radiation adaptative désigne :",
       "opts": [
         "L'extinction rapide et généralisée d'un groupe préalablement très diversifié",
@@ -434,6 +473,7 @@ QDB[6] = {
   ],
   "2": [
     {
+      "uid": "fr-06-040",
       "q": "La méthode de Parsimonie (cladistique) minimise :",
       "opts": [
         "Le nombre total de taxons inclus dans l'analyse cladistique",
@@ -445,6 +485,7 @@ QDB[6] = {
       "e": "Parsimonie (logiciels PAUP*, TNT) : recherche l'arbre phylogénétique requérant le minimum de changements évolutifs (homoplasies). Méthode de référence en cladistique."
     },
     {
+      "uid": "fr-06-041",
       "q": "La thermométrie CLAMP (Climate Leaf Analysis Multivariate Program) utilise :",
       "opts": [
         "La composition isotopique (δ¹³C, δ¹⁸O) de la matière organique des feuilles",
@@ -456,6 +497,7 @@ QDB[6] = {
       "e": "CLAMP : 31 caractères morphologiques foliaires corrélés à T°, précipitations, humidité via des régressions sur des forêts actuelles."
     },
     {
+      "uid": "fr-06-042",
       "q": "Les black shales à haute teneur en Corg (TOC (Total Organic Carbon)>5%) du Crétacé sont associés à :",
       "opts": [
         "Une glaciation globale type Snowball Earth (720-635 Ma), bien antérieure au Crétacé (145-66 Ma)",
@@ -467,6 +509,7 @@ QDB[6] = {
       "e": "Black shales d'OAE : productivité marine élevée + stratification thermique → épuisement en O₂ des eaux de fond → préservation de la MO."
     },
     {
+      "uid": "fr-06-043",
       "q": "Le Mg/Ca des foraminifères benthiques est un :",
       "opts": [
         "Paléothermomètre (Mg/Ca = A×exp(B×T)) indépendant du volume de glace",
@@ -478,6 +521,7 @@ QDB[6] = {
       "e": "Mg/Ca benthique (Lear et al. 2000) : Mg/Ca = A×e^(B×T), calibré sur des espèces actuelles. Donne T° des eaux de fond."
     },
     {
+      "uid": "fr-06-044",
       "q": "La règle de Bergmann prévoit que :",
       "opts": [
         "Les organismes des régions chaudes sont systématiquement de plus grande taille corporelle",
@@ -489,6 +533,7 @@ QDB[6] = {
       "e": "Règle de Bergmann (1847) : chez les endothermes, taille corporelle plus grande dans les régions froides. Observée dans le registre fossile."
     },
     {
+      "uid": "fr-06-045",
       "q": "L'extinction de l'Ordovicien-Silurien (~443 Ma, 2e plus grande) est liée à :",
       "opts": [
         "Un impact météoritique majeur, comme celui suspecté à la limite K-Pg",
@@ -500,6 +545,7 @@ QDB[6] = {
       "e": "Extinction O-S (443 Ma, ~86% des espèces) : deux pulses - glaciation (niveau marin bas) et déglaciation (anoxie et transgression)."
     },
     {
+      "uid": "fr-06-046",
       "q": "La paléontologie moléculaire des biomolécules anciennes est limitée par :",
       "opts": [
         "La disponibilité limitée de fossiles adaptés à ce type d'analyse moléculaire",
@@ -511,6 +557,7 @@ QDB[6] = {
       "e": "ADN fossile : demi-vie d'environ 500 ans à 10 °C ; la limite pratique a été repoussée à ~1-2 Ma grâce aux progrès techniques (ADN environnemental du Groenland daté à ~2 Ma, Kjær et al. 2022). Le collagène peut se conserver jusqu'à environ 4 Ma dans des environnements froids et secs."
     },
     {
+      "uid": "fr-06-047",
       "q": "La reconstruction des réseaux trophiques fossiles utilise :",
       "opts": [
         "La morphologie fonctionnelle, les isotopes stables (δ¹⁵N, δ¹³C) et les traces d'alimentation",
@@ -522,6 +569,7 @@ QDB[6] = {
       "e": "δ¹⁵N s'enrichit d'environ 3‰ par niveau trophique et renseigne sur la position dans la chaîne alimentaire ; δ¹³C indique la source de carbone (terrestre ou marin, C3 ou C4)."
     },
     {
+      "uid": "fr-06-048",
       "q": "La sclérochronologie sur les otolithes de poissons fossiles permet de :",
       "opts": [
         "Dater l'otolithe par radiochronologie ¹⁴C sur son carbonate, un usage secondaire et rare",
@@ -533,6 +581,7 @@ QDB[6] = {
       "e": "Otolithes (CaCO₃, aragonite) : stries journalières et annuelles → âge individuel. δ¹⁸O des couches → T° saisonnière de l'eau."
     },
     {
+      "uid": "fr-06-049",
       "q": "La méthode de sondage électromagnétique (TEM/FDEM) en hydrogéologie :",
       "opts": [
         "Mesure directement la profondeur atteinte par chaque puits de forage",
@@ -544,6 +593,7 @@ QDB[6] = {
       "e": "TEM : mesure la réponse transitoire du sous-sol à des courants induits, donnant un profil de conductivité électrique (lié à la salinité, à la lithologie ou à une pollution) sans contact direct avec le sol. Méthode rapide pour cartographier l'intrusion saline et les nappes."
     },
     {
+      "uid": "fr-06-050",
       "q": "La datation U-Pb CA-ID-TIMS sur zircon permet de résoudre :",
       "opts": [
         "Uniquement l'âge magmatique global, sans résoudre ni les héritages ni les surcroissances métamorphiques",
@@ -555,6 +605,7 @@ QDB[6] = {
       "e": "CA-ID-TIMS : après abrasion chimique, révèle noyaux hérités, croissance magmatique primaire et surcroissances métamorphiques."
     },
     {
+      "uid": "fr-06-051",
       "q": "La phylogénétique bayésienne (MrBayes, BEAST) améliore la phylogénétique cladistique par :",
       "opts": [
         "Elle est généralement considérée comme moins précise que la méthode de parsimonie",
@@ -566,6 +617,7 @@ QDB[6] = {
       "e": "L'approche bayésienne donne des probabilités postérieures sur les clades et les âges de divergence — essentielle pour les analyses Total Evidence Dating combinant morphologie et génétique."
     },
     {
+      "uid": "fr-06-052",
       "q": "L'effet Lazare en paléontologie désigne :",
       "opts": [
         "La réapparition apparente d'un taxon dans le registre fossile après une lacune de préservation",
@@ -577,6 +629,7 @@ QDB[6] = {
       "e": "L'effet Lazare (Jablonski, 1986) explique des distributions stratigraphiques discontinues — il souligne les biais de préservation et l'incomplétude du registre fossile."
     },
     {
+      "uid": "fr-06-053",
       "q": "La paléontologie quantitative utilise des méthodes statistiques pour :",
       "opts": [
         "Compter uniquement le nombre brut de fossiles présents dans chaque couche",
@@ -588,6 +641,7 @@ QDB[6] = {
       "e": "Les méthodes de raréfaction (Raup 1975) et de Shareholder Quorum Subsampling (Alroy 2010) corrigent les biais d'échantillonnage pour comparer les diversités entre périodes géologiques."
     },
     {
+      "uid": "fr-06-054",
       "q": "Les foraminifères benthiques profonds (>500 m) sont utilisés comme proxies de :",
       "opts": [
         "La température des eaux profondes (Mg/Ca), l'oxygénation des fonds et la circulation thermohaline",
@@ -599,6 +653,7 @@ QDB[6] = {
       "e": "Les assemblages de foraminifères benthiques, couplés à leur géochimie isotopique et élémentaire, sont la source principale de données sur les conditions des océans profonds anciens."
     },
     {
+      "uid": "fr-06-055",
       "q": "Le débat entre gradualisme et équilibre ponctué (Gould & Eldredge, 1972) en évolution porte sur :",
       "opts": [
         "L'origine précise et unique des grandes extinctions de masse du Phanérozoïque",
@@ -610,6 +665,7 @@ QDB[6] = {
       "e": "L'équilibre ponctué (punctuated equilibria) s'appuie sur le registre fossile — la rareté des formes intermédiaires suggère des transitions rapides invisibles dans les archives géologiques."
     },
     {
+      "uid": "fr-06-056",
       "q": "La paléontologie des vertébrés reconstruit les relations entre dinosaures et oiseaux grâce à :",
       "opts": [
         "La seule ressemblance morphologique générale, sans aucune analyse cladistique détaillée",
@@ -621,6 +677,7 @@ QDB[6] = {
       "e": "Archaeopteryx (Jurassique supérieur, ~150 Ma) est le fossile intermédiaire classique, mais des douzaines de théropodes à plumes (Microraptor, Anchiornis) ont été découverts depuis 1990 en Chine."
     },
     {
+      "uid": "fr-06-057",
       "q": "Les nannofossiles calcaires (coccolithes) sont importants car :",
       "opts": [
         "Ils n'existent que dans les environnements côtiers peu profonds, jamais en pleine mer",
@@ -632,6 +689,7 @@ QDB[6] = {
       "e": "Les coccolithes (2–20 µm) sont observés au MEB et au microscope optique polarisé — les zones de Martini et Okada-Bukry structurent la biostratigraphie du Cénozoïque marin."
     },
     {
+      "uid": "fr-06-058",
       "q": "L'extinction du Dévonien supérieur (~375–359 Ma) se distingue des autres Big Five par :",
       "opts": [
         "Sa soudaineté, jugée comparable à celle de l'extinction K-Pg causée par un impact unique",
@@ -643,6 +701,7 @@ QDB[6] = {
       "e": "L'extinction du Frasnien-Famennien (~374 Ma) a détruit les récifs coralliens pendant ~30 Ma — les causes proposées incluent volcanisme (LIP Viluy), refroidissement climatique et anoxie marine."
     },
     {
+      "uid": "fr-06-059",
       "q": "La paléontologie des invertébrés marins du Paléozoïque est dominée par :",
       "opts": [
         "Uniquement les mollusques bivalves, dominants dès le début du Paléozoïque",
@@ -654,6 +713,7 @@ QDB[6] = {
       "e": "La faune de Cambrien (trilobites, brachiopodes) est remplacée par la Grande Faune Paléozoïque (brachiopodes articulés, crinoïdes, bryozoaires) puis par la Faune Moderne (mollusques, crustacés, échinides)."
     },
     {
+      "uid": "fr-06-060",
       "q": "La reconstruction des réseaux trophiques anciens (paléoécologie trophique) est possible grâce à :",
       "opts": [
         "Les traces de morsures, les coprolithes, les contenus stomacaux préservés et les isotopes (δ¹⁵N)",
@@ -667,6 +727,7 @@ QDB[6] = {
   ],
   "3": [
     {
+      "uid": "fr-06-061",
       "q": "Le Total Evidence Dating (Ronquist et al. 2012) combine :",
       "opts": [
         "Uniquement la morphologie des fossiles, sans aucune donnée moléculaire actuelle",
@@ -678,6 +739,7 @@ QDB[6] = {
       "e": "Le TED (tip dating ou tip-and-node dating) intègre les fossiles comme terminaux dans l'arbre plutôt que comme simples calibrateurs — il réduit l'incertitude sur les âges de divergence."
     },
     {
+      "uid": "fr-06-062",
       "q": "Le paradoxe de l'évolution des angiospermes (Darwin's abominable mystery) porte sur :",
       "opts": [
         "Leur disparition complète et rapide lors de l'extinction K-Pg, il y a 66 Ma",
@@ -689,6 +751,7 @@ QDB[6] = {
       "e": "Des fossiles d'angiospermes du Crétacé inférieur sont maintenant connus mais les ancêtres gymnospermes restent mal identifiés. Des études génétiques suggèrent une origine plus ancienne que le registre fossile."
     },
     {
+      "uid": "fr-06-063",
       "q": "Le débat sur les causes de l'explosion du Cambrien implique comme facteur principal :",
       "opts": [
         "Une combinaison synergique de l'O₂ atmosphérique, de la chimie océanique et des gènes Hox",
@@ -700,6 +763,7 @@ QDB[6] = {
       "e": "Aucun facteur seul n'explique l'explosion du Cambrien — c'est l'émergence simultanée de conditions environnementales permissives et d'innovations génétiques et écologiques qui est retenue."
     },
     {
+      "uid": "fr-06-064",
       "q": "La macroévolution se distingue de la microévolution en paléontologie par :",
       "opts": [
         "Elle concerne les patrons évolutifs à grande échelle, étudiés via le registre fossile",
@@ -711,6 +775,7 @@ QDB[6] = {
       "e": "La macroévolution (diversification des plans d'organisation, règle de Cope, extinctions de masse) opère à des échelles de temps (Ma) inaccessibles à l'observation directe — seul le registre fossile y donne accès."
     },
     {
+      "uid": "fr-06-065",
       "q": "L'ADN ancien (aDNA) extrait de fossiles du Quaternaire révèle :",
       "opts": [
         "La composition chimique élémentaire des os fossiles, sans information génétique",
@@ -722,6 +787,7 @@ QDB[6] = {
       "e": "L'aDNA de Néandertal (Pääbo, Nobel 2022) a révélé 1–4% d'introgression néandertalienne dans le génome des Homo sapiens non-africains — révolution dans notre compréhension de l'évolution humaine."
     },
     {
+      "uid": "fr-06-066",
       "q": "La conservation lagerstätten exceptionnelle du Burgess Shale (Cambrien moyen, ~508 Ma) est due à :",
       "opts": [
         "Un milieu hypersalin évaporitique inhibant toute activité bactérienne de décomposition",
@@ -733,6 +799,7 @@ QDB[6] = {
       "e": "Le Burgess Shale (Walcott 1909, Conway Morris, Briggs) a révélé que la faune cambrienne était aussi diverse que les récifs actuels — il a transformé notre vision de l'explosion du Cambrien."
     },
     {
+      "uid": "fr-06-067",
       "q": "La paléontologie des mammifères du Paléogène illustre :",
       "opts": [
         "Une diversification très lente et progressive des mammifères sur près de 30 Ma",
@@ -744,6 +811,7 @@ QDB[6] = {
       "e": "La grande diversification des mammifères (Cénozoïque) est l'exemple paradigmatique de radiation adaptative post-extinction — elle a produit en 65 Ma autant de diversité morphologique que les 200 Ma précédents de l'ère des dinosaures."
     },
     {
+      "uid": "fr-06-068",
       "q": "Le Signor-Lipps effect implique que :",
       "opts": [
         "Les extinctions apparaissent toujours soudaines et synchrones dans le registre fossile",
@@ -755,6 +823,7 @@ QDB[6] = {
       "e": "L'effet Signor-Lipps (1982) est un biais fondamental de la paléontologie — il rend difficile de distinguer une extinction réellement graduelle d'une extinction synchrone mal préservée."
     },
     {
+      "uid": "fr-06-069",
       "q": "La paléontologie moléculaire (paléoprotéomique) étend les analyses aux :",
       "opts": [
         "L'ADN de tous les fossiles du Paléozoïque, malgré leur très grande ancienneté",
@@ -766,6 +835,7 @@ QDB[6] = {
       "e": "La paléoprotéomique (Welker et al.) a analysé le collagène de Homo antecessor (800 ka) et l'émail de Gigantopithecus (~2 Ma) — révolution pour la phylogénétique des hominines au-delà de la limite de l'aDNA."
     },
     {
+      "uid": "fr-06-070",
       "q": "Le concept de conservation Lagerstätten montre que notre connaissance de la biodiversité passée dépend de :",
       "opts": [
         "Quelques gisements exceptionnels révélant une diversité cachée, invisible dans les gisements ordinaires",
@@ -779,6 +849,7 @@ QDB[6] = {
   ],
   "4": [
     {
+      "uid": "fr-06-071",
       "q": "L'hypothèse du 'Red Queen' (Van Valen 1973) en paléontologie prédit :",
       "opts": [
         "Une augmentation de la durée de vie des espèces avec le temps (meilleure adaptation progressive au milieu)",
@@ -790,6 +861,7 @@ QDB[6] = {
       "e": "Red Queen : extinctions biotic (prédateurs, parasites, compétiteurs évoluent simultanément) → taux d'extinction constant."
     },
     {
+      "uid": "fr-06-072",
       "q": "La méthode de parsimonie (PAUP*, TNT) en phylogénétique paléontologique minimise :",
       "opts": [
         "Le nombre total de taxons inclus dans l'analyse, pour réduire le temps de calcul de l'arbre",
@@ -801,6 +873,7 @@ QDB[6] = {
       "e": "Parcimonie : arbre le plus court (fewer steps) = moins d'homoplasies inférées. CI = consistency index."
     },
     {
+      "uid": "fr-06-073",
       "q": "Les excursions négatives de δ¹³C dans les carbonates marins (black shales) indiquent :",
       "opts": [
         "Un appauvrissement en ¹²C biogène par diminution de la productivité primaire dans les océans",
@@ -812,6 +885,7 @@ QDB[6] = {
       "e": "δ¹³C négatif : apport de ¹²C léger (MO organique, méthane clathrates) ou OAE (matière org. enfouie redistribuée)."
     },
     {
+      "uid": "fr-06-074",
       "q": "L'effet 'Signor-Lipps' (1982) en paléontologie de l'extinction biais :",
       "opts": [
         "Les extinctions vers des âges plus jeunes : les dernières occurrences fossiles sont systématiquement post-mortem",
@@ -823,6 +897,7 @@ QDB[6] = {
       "e": "Signor-Lipps : biais de collecte → dernières occurrences antérieures à l'extinction réelle → extinction semblent graduelles."
     },
     {
+      "uid": "fr-06-075",
       "q": "La palichnologie (ichnofaciès de Seilacher) classe les traces fossiles selon :",
       "opts": [
         "L'âge absolu du traceur en Ma, calibré par les GSSP de la Commission Internationale de Stratigraphie",
@@ -834,6 +909,7 @@ QDB[6] = {
       "e": "Seilacher (1967) : ichnofaciès bathymétriques (Skolithos littoral → Nereites abyssal). Ethologie → comportement inféré."
     },
     {
+      "uid": "fr-06-076",
       "q": "La méthode de calibration moléculaire des arbres (Bayesian clock, BEAST) nécessite :",
       "opts": [
         "Uniquement des séquences ADN modernes ; les fossiles ne peuvent pas être intégrés dans le modèle",
@@ -845,6 +921,7 @@ QDB[6] = {
       "e": "Bayesian clock (BEAST, MrBayes) : séquences + fossiles calibrateurs + modèle d'horloge (strict/relâchée) → chronogramme."
     },
     {
+      "uid": "fr-06-077",
       "q": "Le phénomène de 'stasis' dans le modèle des équilibres ponctués (Eldredge & Gould 1972) est causé par :",
       "opts": [
         "Un manque de mutations dans les populations de grande taille : dérive génétique nulle en grands effectifs",
@@ -856,6 +933,7 @@ QDB[6] = {
       "e": "Stasis : sélection stabilisatrice + canalisations développementales (contraintes internes) → morphologie stable."
     },
     {
+      "uid": "fr-06-078",
       "q": "La paléobiogéographie des Tethyan biota du Mésozoïque est reconstruite par :",
       "opts": [
         "La composition isotopique δ¹³C des carbonates récifaux corrélée aux températures SST reconstitueées",
@@ -867,6 +945,7 @@ QDB[6] = {
       "e": "Téthys fauna (Triassique-Crétacé) : coraux hexacoralliaires, rudistes, ammonites + reconstructions GPlates → paleolatitude."
     },
     {
+      "uid": "fr-06-079",
       "q": "Les biomarqueurs de caroténoïdes aryl-isoprénoïdes dans les schistes noirs signalent :",
       "opts": [
         "Une productivité primaire de phytoplancton calcaire (coccolithophoridés) dans un océan oxygéné de surface",
@@ -878,6 +957,7 @@ QDB[6] = {
       "e": "Arylisoprénoides (C₁₃-C₂₅) : biomarqueurs de Chlorobiaceae (bactéries vertes S) → euxinie phototique = anoxie profonde jusqu'à la lumière."
     },
     {
+      "uid": "fr-06-080",
       "q": "La méthode de l'élément trace Mg/Ca sur foraminifères benthiques mesure :",
       "opts": [
         "La paléosalinité des eaux de fond, le ratio Mg/Ca augmentant linéairement avec la concentration en NaCl",
@@ -897,6 +977,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 0,
+      "uid": "en-06-001",
       "q": "Taphonomy studies:",
       "opts": [
         "The hierarchical taxonomic classification of living and fossil organisms, from kingdom to species",
@@ -911,6 +992,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 1,
+      "uid": "en-06-002",
       "q": "Trilobites are characteristic of:",
       "opts": [
         "The Mesozoic (252-66 Ma), the era of dinosaurs and ammonites",
@@ -925,6 +1007,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 2,
+      "uid": "en-06-003",
       "q": "An ideal index fossil should be:",
       "opts": [
         "Rare and difficult to identify, restricted to exceptional preservation sites (Lagerstätten)",
@@ -939,6 +1022,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 3,
+      "uid": "en-06-004",
       "q": "Ammonites disappeared during:",
       "opts": [
         "The K-Pg extinction (66 Ma)",
@@ -953,6 +1037,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 4,
+      "uid": "en-06-005",
       "q": "Archaeopteryx represents:",
       "opts": [
         "The first mammal: appearing in the Late Triassic (225 Ma) from a cynodont",
@@ -967,6 +1052,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 5,
+      "uid": "en-06-006",
       "q": "Lagerstätten refers to:",
       "opts": [
         "A transform fault zone preserving distinctive tectono-sedimentary sequences",
@@ -981,6 +1067,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 6,
+      "uid": "en-06-007",
       "q": "The CCD (Calcite Compensation Depth) is the depth below which:",
       "opts": [
         "Biogenic calcite preferentially precipitates from the supersaturated water column",
@@ -995,6 +1082,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 7,
+      "uid": "en-06-008",
       "q": "Radiolarians form rocks called:",
       "opts": [
         "Biogenic limestones, formed by the accumulation of foraminiferal carbonate shells",
@@ -1009,6 +1097,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 8,
+      "uid": "en-06-009",
       "q": "The δ¹³C of fossil shells indicates:",
       "opts": [
         "The absolute age of the sediment, determined by independent radiometric dating",
@@ -1023,6 +1112,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 9,
+      "uid": "en-06-010",
       "q": "Cope's rule observes a trend toward:",
       "opts": [
         "A progressive decrease in body size within many fossil lineages",
@@ -1037,6 +1127,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 10,
+      "uid": "en-06-011",
       "q": "A stratigraphic fossil (or index fossil) should ideally:",
       "opts": [
         "Have a long time range, to span several successive stratigraphic stages",
@@ -1051,6 +1142,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 11,
+      "uid": "en-06-012",
       "q": "Paleoecology reconstructs ancient environments from:",
       "opts": [
         "Only vertebrate fossils, to the exclusion of any other organic trace",
@@ -1065,6 +1157,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 12,
+      "uid": "en-06-013",
       "q": "Ichnology studies:",
       "opts": [
         "The trace fossils and burrows produced by organisms: footprints, burrows, trackways",
@@ -1079,6 +1172,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 13,
+      "uid": "en-06-014",
       "q": "Mass extinctions of the Phanerozoic are conventionally numbered at:",
       "opts": [
         "3 major extinctions only, the others having only a limited regional impact",
@@ -1093,6 +1187,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 14,
+      "uid": "en-06-015",
       "q": "The fossilization mode by permineralization replaces:",
       "opts": [
         "Organic tissues with minerals (silica, calcite, pyrite) that fill pores and cells",
@@ -1107,6 +1202,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 15,
+      "uid": "en-06-016",
       "q": "Cope's rule states that:",
       "opts": [
         "Smaller-bodied species generally survive extinction crises better",
@@ -1121,6 +1217,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 16,
+      "uid": "en-06-017",
       "q": "Paleobotany studies fossil plants and has revealed that:",
       "opts": [
         "Land plants have existed since the Cambrian (~538.8 Ma), well before vascular plants",
@@ -1135,6 +1232,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 17,
+      "uid": "en-06-018",
       "q": "Micropaleontology primarily uses:",
       "opts": [
         "Foraminifera, ostracods, calcareous nannofossils, and dinoflagellates, microscopic and abundant",
@@ -1149,6 +1247,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 0,
       "idx": 18,
+      "uid": "en-06-019",
       "q": "A Lagerstätte (Konservat-Lagerstätte) is characterized by:",
       "opts": [
         "A high density of accumulated fossils, but without exceptional soft-tissue preservation",
@@ -1165,6 +1264,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 0,
+      "uid": "en-06-020",
       "q": "Cope's law is:",
       "opts": [
         "A universal law applying without exception to all living organisms",
@@ -1179,6 +1279,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 1,
+      "uid": "en-06-021",
       "q": "The preservation of soft parts in the Burgess Shale is favored by:",
       "opts": [
         "A strongly oxygenated environment favoring calcification and sclerotization of soft parts",
@@ -1193,6 +1294,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 2,
+      "uid": "en-06-022",
       "q": "Calcareous nannofossils (coccoliths) are produced by:",
       "opts": [
         "Carbonate-producing bacteria (precipitating cyanobacteria), the origin of stromatolites",
@@ -1207,6 +1309,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 3,
+      "uid": "en-06-023",
       "q": "The theory of punctuated equilibria (Eldredge & Gould, 1972) proposes that evolution proceeds by:",
       "opts": [
         "Gradual, uniform morphological change throughout geological time",
@@ -1221,6 +1324,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 4,
+      "uid": "en-06-024",
       "q": "Taphonomic bias favors the preservation of:",
       "opts": [
         "All species perfectly equally, independent of their anatomy",
@@ -1235,6 +1339,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 5,
+      "uid": "en-06-025",
       "q": "Ostracods allow the reconstruction of:",
       "opts": [
         "Paleosalinity, paleotemperature, and paleodepth via their assemblages and morphology",
@@ -1249,6 +1354,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 6,
+      "uid": "en-06-026",
       "q": "Morphological disparity versus taxonomic diversity in paleontology:",
       "opts": [
         "Are the same measure: both count the number of different species in a fossil assemblage",
@@ -1263,6 +1369,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 7,
+      "uid": "en-06-027",
       "q": "'Lazarus taxa' in paleontology refer to:",
       "opts": [
         "New taxa arising by rapid anagenesis, with no identified known ancestor",
@@ -1277,6 +1384,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 8,
+      "uid": "en-06-028",
       "q": "The calcite compensation depth (CCD) controls:",
       "opts": [
         "Phytoplankton photosynthesis in the surface euphotic zone",
@@ -1291,6 +1399,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 9,
+      "uid": "en-06-029",
       "q": "Calcium isotopes (δ⁴⁴Ca) in fossil shells allow us to:",
       "opts": [
         "Directly measure the water depth at the time of sediment deposition",
@@ -1305,6 +1414,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 10,
+      "uid": "en-06-030",
       "q": "Cladistic phylogenetics (Hennig, 1966) classifies organisms according to:",
       "opts": [
         "Shared primitive characters (plesiomorphies), inherited from a distant common ancestor",
@@ -1319,6 +1429,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 11,
+      "uid": "en-06-031",
       "q": "The species concept in paleontology poses a specific problem because:",
       "opts": [
         "Only the morphology of preserved hard parts can be observed, with no access to genetics",
@@ -1333,6 +1444,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 12,
+      "uid": "en-06-032",
       "q": "The Cambrian explosion (~538-520 Ma) is characterized by:",
       "opts": [
         "The rapid extinction of Precambrian organisms only, with no new appearances",
@@ -1347,6 +1459,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 13,
+      "uid": "en-06-033",
       "q": "Ammonites are excellent stratigraphic fossils because:",
       "opts": [
         "They actually have a very long time range, which is poorly discriminating",
@@ -1361,6 +1474,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 14,
+      "uid": "en-06-034",
       "q": "The high selectivity of mass extinctions (some groups disappear, others survive) is linked to:",
       "opts": [
         "A combination of factors: body size, geographic range, and ecological specialization",
@@ -1375,6 +1489,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 15,
+      "uid": "en-06-035",
       "q": "High-resolution biostratigraphy uses several fossil groups simultaneously to:",
       "opts": [
         "Redundantly confirm the same biozone using several fossil groups",
@@ -1389,6 +1504,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 16,
+      "uid": "en-06-036",
       "q": "Conodonts are important in biostratigraphy because:",
       "opts": [
         "They are excellent stratigraphic fossils from the Paleozoic to the Triassic, evolving rapidly",
@@ -1403,6 +1519,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 17,
+      "uid": "en-06-037",
       "q": "The fossil record is biased toward:",
       "opts": [
         "Organisms considered biologically the most advanced",
@@ -1417,6 +1534,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 18,
+      "uid": "en-06-038",
       "q": "Paleobiogeography studies the distribution of fossil organisms to:",
       "opts": [
         "Date sedimentary series only, without reconstructing paleogeography",
@@ -1431,6 +1549,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 1,
       "idx": 19,
+      "uid": "en-06-039",
       "q": "The concept of adaptive radiation refers to:",
       "opts": [
         "The rapid, widespread extinction of a previously highly diversified group",
@@ -1447,6 +1566,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 0,
+      "uid": "en-06-040",
       "q": "The parsimony method (cladistics) minimizes:",
       "opts": [
         "The total number of taxa included in the cladistic analysis",
@@ -1461,6 +1581,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 1,
+      "uid": "en-06-041",
       "q": "CLAMP thermometry (Climate Leaf Analysis Multivariate Program) uses:",
       "opts": [
         "The isotopic composition (δ¹³C, δ¹⁸O) of leaf organic matter",
@@ -1475,6 +1596,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 2,
+      "uid": "en-06-042",
       "q": "Cretaceous black shales with high Corg content (TOC (Total Organic Carbon) > 5%) are associated with:",
       "opts": [
         "A global Snowball Earth-type glaciation (720-635 Ma), well predating the Cretaceous (145-66 Ma)",
@@ -1489,6 +1611,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 3,
+      "uid": "en-06-043",
       "q": "The Mg/Ca ratio of benthic foraminifera is a:",
       "opts": [
         "Paleothermometer (Mg/Ca = A×exp(B×T)) independent of ice volume",
@@ -1503,6 +1626,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 4,
+      "uid": "en-06-044",
       "q": "Bergmann's rule predicts that:",
       "opts": [
         "Organisms from warm regions are systematically larger in body size",
@@ -1517,6 +1641,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 5,
+      "uid": "en-06-045",
       "q": "The Ordovician-Silurian extinction (~443 Ma, the second largest) is linked to:",
       "opts": [
         "A major meteorite impact, similar to the one suspected at the K-Pg boundary",
@@ -1531,6 +1656,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 6,
+      "uid": "en-06-046",
       "q": "Molecular paleontology of ancient biomolecules is limited by:",
       "opts": [
         "The limited availability of fossils suited to this type of molecular analysis",
@@ -1545,6 +1671,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 7,
+      "uid": "en-06-047",
       "q": "The reconstruction of fossil food webs uses:",
       "opts": [
         "Functional morphology, stable isotopes (δ¹⁵N, δ¹³C), and feeding traces",
@@ -1559,6 +1686,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 8,
+      "uid": "en-06-048",
       "q": "Sclerochronology on fossil fish otoliths allows us to:",
       "opts": [
         "Date the otolith by ¹⁴C radiochronology on its carbonate, a secondary and rare use",
@@ -1573,6 +1701,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 9,
+      "uid": "en-06-049",
       "q": "The electromagnetic sounding method (TEM/FDEM) in hydrogeology:",
       "opts": [
         "Directly measures the depth reached by each borehole",
@@ -1587,6 +1716,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 10,
+      "uid": "en-06-050",
       "q": "U-Pb CA-ID-TIMS dating on zircon allows resolution of:",
       "opts": [
         "Only the overall magmatic age, without resolving either inherited cores or metamorphic overgrowths",
@@ -1601,6 +1731,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 11,
+      "uid": "en-06-051",
       "q": "Bayesian phylogenetics (MrBayes, BEAST) improves upon cladistic phylogenetics by:",
       "opts": [
         "It is generally considered less accurate than the parsimony method",
@@ -1615,6 +1746,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 12,
+      "uid": "en-06-052",
       "q": "The Lazarus effect in paleontology refers to:",
       "opts": [
         "The apparent reappearance of a taxon in the fossil record after a gap in preservation",
@@ -1629,6 +1761,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 13,
+      "uid": "en-06-053",
       "q": "Quantitative paleontology uses statistical methods to:",
       "opts": [
         "Only count the raw number of fossils present in each layer",
@@ -1643,6 +1776,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 14,
+      "uid": "en-06-054",
       "q": "Deep benthic foraminifera (>500 m) are used as proxies for:",
       "opts": [
         "Deep-water temperature (Mg/Ca), bottom-water oxygenation, and thermohaline circulation",
@@ -1657,6 +1791,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 15,
+      "uid": "en-06-055",
       "q": "The debate between gradualism and punctuated equilibrium (Gould & Eldredge, 1972) in evolution concerns:",
       "opts": [
         "The precise, singular origin of the great mass extinctions of the Phanerozoic",
@@ -1671,6 +1806,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 16,
+      "uid": "en-06-056",
       "q": "Vertebrate paleontology reconstructs the relationships between dinosaurs and birds thanks to:",
       "opts": [
         "Overall morphological resemblance alone, without any detailed cladistic analysis",
@@ -1685,6 +1821,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 17,
+      "uid": "en-06-057",
       "q": "Calcareous nannofossils (coccoliths) are important because:",
       "opts": [
         "They occur only in shallow coastal environments, never in the open ocean",
@@ -1699,6 +1836,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 18,
+      "uid": "en-06-058",
       "q": "The Late Devonian extinction (~375-359 Ma) differs from the other Big Five in:",
       "opts": [
         "Its suddenness, judged comparable to the K-Pg extinction caused by a single impact",
@@ -1713,6 +1851,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 19,
+      "uid": "en-06-059",
       "q": "Paleozoic marine invertebrate paleontology is dominated by:",
       "opts": [
         "Bivalve mollusks alone, dominant from the very beginning of the Paleozoic",
@@ -1727,6 +1866,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 2,
       "idx": 20,
+      "uid": "en-06-060",
       "q": "The reconstruction of ancient food webs (trophic paleoecology) is made possible by:",
       "opts": [
         "Bite marks, coprolites, preserved stomach contents, and isotopes (δ¹⁵N)",
@@ -1743,6 +1883,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 3,
       "idx": 0,
+      "uid": "en-06-061",
       "q": "Total Evidence Dating (Ronquist et al., 2012) combines:",
       "opts": [
         "Only fossil morphology, with no present-day molecular data whatsoever",
@@ -1757,6 +1898,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 3,
       "idx": 1,
+      "uid": "en-06-062",
       "q": "The paradox of angiosperm evolution (Darwin's 'abominable mystery') concerns:",
       "opts": [
         "Their complete and rapid disappearance during the K-Pg extinction, 66 Ma ago",
@@ -1771,6 +1913,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 3,
       "idx": 2,
+      "uid": "en-06-063",
       "q": "The debate over the causes of the Cambrian explosion points to as the main factor:",
       "opts": [
         "A synergistic combination of atmospheric O₂, ocean chemistry, and Hox genes",
@@ -1785,6 +1928,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 3,
       "idx": 3,
+      "uid": "en-06-064",
       "q": "Macroevolution differs from microevolution in paleontology in that:",
       "opts": [
         "It concerns large-scale evolutionary patterns, studied via the fossil record",
@@ -1799,6 +1943,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 3,
       "idx": 4,
+      "uid": "en-06-065",
       "q": "Ancient DNA (aDNA) extracted from Quaternary fossils reveals:",
       "opts": [
         "The elemental chemical composition of fossil bones, with no genetic information",
@@ -1813,6 +1958,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 3,
       "idx": 5,
+      "uid": "en-06-066",
       "q": "The exceptional Lagerstätte preservation of the Burgess Shale (Middle Cambrian, ~508 Ma) is due to:",
       "opts": [
         "A hypersaline evaporitic environment inhibiting all bacterial decay activity",
@@ -1827,6 +1973,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 3,
       "idx": 6,
+      "uid": "en-06-067",
       "q": "Paleogene mammal paleontology illustrates:",
       "opts": [
         "A very slow, gradual diversification of mammals over nearly 30 Ma",
@@ -1841,6 +1988,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 3,
       "idx": 7,
+      "uid": "en-06-068",
       "q": "The Signor-Lipps effect implies that:",
       "opts": [
         "Extinctions always appear sudden and synchronous in the fossil record",
@@ -1855,6 +2003,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 3,
       "idx": 8,
+      "uid": "en-06-069",
       "q": "Molecular paleontology (paleoproteomics) extends analyses to:",
       "opts": [
         "The DNA of all Paleozoic fossils, despite their very great age",
@@ -1869,6 +2018,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 3,
       "idx": 9,
+      "uid": "en-06-070",
       "q": "The concept of Lagerstätte preservation shows that our knowledge of past biodiversity depends on:",
       "opts": [
         "A few exceptional deposits revealing hidden diversity, invisible in ordinary deposits",
@@ -1885,6 +2035,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 4,
       "idx": 0,
+      "uid": "en-06-071",
       "q": "The 'Red Queen' hypothesis (Van Valen, 1973) in paleontology predicts:",
       "opts": [
         "An increase in species lifespan over time (progressively better adaptation to the environment)",
@@ -1899,6 +2050,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 4,
       "idx": 1,
+      "uid": "en-06-072",
       "q": "The parsimony method (PAUP*, TNT) in paleontological phylogenetics minimizes:",
       "opts": [
         "The total number of taxa included in the analysis, to reduce the tree's computation time",
@@ -1913,6 +2065,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 4,
       "idx": 2,
+      "uid": "en-06-073",
       "q": "Negative δ¹³C excursions in marine carbonates (black shales) indicate:",
       "opts": [
         "A depletion in biogenic ¹²C from a decrease in ocean primary productivity",
@@ -1927,6 +2080,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 4,
       "idx": 3,
+      "uid": "en-06-074",
       "q": "The 'Signor-Lipps' effect (1982) in extinction paleontology biases:",
       "opts": [
         "Extinctions toward younger ages: the last fossil occurrences are systematically post-mortem",
@@ -1941,6 +2095,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 4,
       "idx": 4,
+      "uid": "en-06-075",
       "q": "Palichnology (Seilacher's ichnofacies) classifies trace fossils according to:",
       "opts": [
         "The absolute age of the trace-maker in Ma, calibrated by the GSSPs of the International Commission on Stratigraphy",
@@ -1955,6 +2110,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 4,
       "idx": 5,
+      "uid": "en-06-076",
       "q": "The molecular calibration method for trees (Bayesian clock, BEAST) requires:",
       "opts": [
         "Only modern DNA sequences; fossils cannot be integrated into the model",
@@ -1969,6 +2125,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 4,
       "idx": 6,
+      "uid": "en-06-077",
       "q": "The phenomenon of 'stasis' in the punctuated equilibria model (Eldredge & Gould, 1972) is caused by:",
       "opts": [
         "A lack of mutations in large populations: zero genetic drift in large population sizes",
@@ -1983,6 +2140,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 4,
       "idx": 7,
+      "uid": "en-06-078",
       "q": "The paleobiogeography of Mesozoic Tethyan biota is reconstructed by:",
       "opts": [
         "The δ¹³C isotopic composition of reef carbonates correlated with reconstructed SSTs",
@@ -1997,6 +2155,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 4,
       "idx": 8,
+      "uid": "en-06-079",
       "q": "Aryl-isoprenoid carotenoid biomarkers in black shales signal:",
       "opts": [
         "Primary productivity of calcareous phytoplankton (coccolithophores) in an oxygenated surface ocean",
@@ -2011,6 +2170,7 @@ QDB_EN[6] = {
       "tid": 6,
       "lvl": 4,
       "idx": 9,
+      "uid": "en-06-080",
       "q": "The Mg/Ca trace-element method on benthic foraminifera measures:",
       "opts": [
         "Bottom-water paleosalinity, with the Mg/Ca ratio increasing linearly with NaCl concentration",

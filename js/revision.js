@@ -1,5 +1,6 @@
 function addError(q, wrong, tid, lvl) {
   const e = {
+    uid: q.uid,
     q: q.q,
     opts: q.opts,
     c: q.c !== undefined ? q.c : q.correct,
@@ -48,6 +49,7 @@ function startErrorQuiz() {
   const qs = shuf(state.errors)
     .slice(0, 15)
     .map((e) => ({
+      uid: e.uid,
       q: e.q,
       opts: e.opts,
       c: e.c,
@@ -64,11 +66,56 @@ function clearErrors() {
     buildErrors();
   }
 }
-function qId(q) {
-  return btoa(encodeURIComponent(q.q || "")).slice(0, 20);
+function questionList(bank) {
+  return Object.entries(bank).flatMap(([tid, levels]) =>
+    Object.entries(levels).flatMap(([lvl, questions]) =>
+      questions.map((q) => ({ ...q, tid: Number(tid), lvl: Number(lvl) })),
+    ),
+  );
+}
+
+function restoreQuestionHistory() {
+  const questions = [
+    ...questionList(window.QDB_FR || QDB),
+    ...questionList(QDB_EN),
+  ];
+  for (const error of state.errors) {
+    if (error.uid) continue;
+    const match = questions.find(
+      (q) => q.q === error.q && q.opts.every((o, i) => o === error.opts?.[i]),
+    );
+    if (match)
+      Object.assign(error, { uid: match.uid, tid: match.tid, lvl: match.lvl });
+  }
+  // Les anciennes clés tronquées peuvent désigner plusieurs questions.
+  // Garder leur échéance, sans attribuer une réussite à la mauvaise question.
+  const groups = new Map();
+  for (const q of questions) {
+    const legacy = btoa(encodeURIComponent(q.q)).slice(0, 20);
+    if (!state.sm2[legacy]) continue;
+    if (!groups.has(legacy)) groups.set(legacy, []);
+    groups.get(legacy).push(q.uid);
+  }
+  for (const [key, ids] of groups) {
+    const old = state.sm2[key];
+    for (const id of ids)
+      state.sm2[id] ??=
+        ids.length === 1
+          ? old
+          : { ef: 2.5, interval: 1, reps: 0, due: old.due };
+    delete state.sm2[key];
+  }
+}
+
+function dueQuestions() {
+  const now = Date.now();
+  return questionList(QDB)
+    .filter((q) => state.sm2[q.uid]?.due <= now)
+    .sort((a, b) => state.sm2[a.uid].due - state.sm2[b.uid].due);
 }
 function updateSM2(q, correct) {
-  const id = qId(q);
+  const id = q.uid;
+  if (!id) return;
   const e = state.sm2[id] || { ef: 2.5, interval: 1, reps: 0, due: Date.now() };
   const grade = correct ? 4 : 1;
   e.ef = Math.max(
@@ -87,52 +134,29 @@ function updateSM2(q, correct) {
   state.sm2[id] = e;
 }
 function buildSM2() {
-  const now = Date.now();
-  const duePairs = Object.entries(state.sm2).filter(([, e]) => e.due <= now);
-  const sm2El = document.getElementById("sm2-list");
-  const emEl = document.getElementById("sm2-empty");
-  const btnEl = document.getElementById("sm2-btn");
-  if (!duePairs.length) {
-    sm2El.innerHTML = "";
-    emEl.style.display = "block";
-    btnEl.style.display = "none";
-    return;
+  const questions = dueQuestions();
+  const list = document.getElementById("sm2-list");
+  list.replaceChildren();
+  document.getElementById("sm2-empty").style.display = questions.length
+    ? "none"
+    : "block";
+  document.getElementById("sm2-btn").style.display = questions.length
+    ? "block"
+    : "none";
+  if (!questions.length) return;
+  list.textContent =
+    state.lang === "en"
+      ? questions.length + " due today"
+      : questions.length + " à réviser aujourd’hui";
+  for (const q of questions.slice(0, 15)) {
+    const item = document.createElement("div");
+    item.className = "sm2-item";
+    item.textContent = q.q;
+    list.append(item);
   }
-  emEl.style.display = "none";
-  btnEl.style.display = "block";
-  sm2El.innerHTML =
-    `<div style="font-size:.8rem;color:var(--muted);margin-bottom:8px">${duePairs.length} question${duePairs.length > 1 ? "s" : ""} à réviser aujourd'hui :</div>` +
-    duePairs
-      .slice(0, 10)
-      .map(
-        ([id, e]) => `
-<div class="sm2-item">
-<div class="sm2-q">${decodeURIComponent(
-          atob(
-            id +
-              Array(20 - id.length + 1)
-                .join("=")
-                .slice(0, (4 - (id.length % 4)) % 4),
-          ),
-        )}</div>
-<span class="sm2-badge sm2-due">À réviser</span>
-</div>`,
-      )
-      .join("");
 }
 function startSM2Quiz() {
-  const now = Date.now();
-  const dueIds = Object.entries(state.sm2)
-    .filter(([, e]) => e.due <= now)
-    .map(([id]) => id);
-  let qs = [];
-  THEMES.forEach((t) => {
-    for (let l = 0; l < 5; l++) {
-      (QDB[t.id]?.[l] || []).forEach((q) => {
-        if (dueIds.includes(qId(q))) qs.push({ ...q, tid: t.id, lvl: l });
-      });
-    }
-  });
-  if (!qs.length) qs = getQ(0, 0, 5).map((q) => ({ ...q, tid: 0, lvl: 0 }));
-  startQuizWith(shuf(qs).slice(0, 15), "sm2", "🔄 Répétition Espacée", "SM-2");
+  const qs = dueQuestions().slice(0, 15);
+  if (!qs.length) return buildSM2();
+  startQuizWith(qs, "sm2", "🔄 Répétition Espacée", "SM-2");
 }

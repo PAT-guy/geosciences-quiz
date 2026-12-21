@@ -1,6 +1,7 @@
 QDB[17] = {
   "0": [
     {
+      "uid": "fr-17-001",
       "q": "La résolution spatiale d'un capteur satellite est :",
       "opts": [
         "La fréquence à laquelle le satellite repasse au-dessus d'un même site (résolution temporelle)",
@@ -12,6 +13,7 @@ QDB[17] = {
       "e": "La résolution spatiale détermine le niveau de détail : Sentinel-2 = 10 m, SPOT = 1,5 m, Pléiades = 0,5 m."
     },
     {
+      "uid": "fr-17-002",
       "q": "La radar à ouverture synthétique (SAR) présente l'avantage de :",
       "opts": [
         "Fonctionner de jour comme de nuit et à travers la couverture nuageuse grâce aux longueurs d'onde micro-ondes",
@@ -23,6 +25,7 @@ QDB[17] = {
       "e": "Les micro-ondes (bandes C, L, X) traversent les nuages et fonctionnent indépendamment de la lumière solaire."
     },
     {
+      "uid": "fr-17-003",
       "q": "Dans un SIG, un shapefile (.shp) est un format de données :",
       "opts": [
         "Raster, c'est-à-dire une grille régulière de pixels portant chacun une valeur",
@@ -34,6 +37,7 @@ QDB[17] = {
       "e": "Un shapefile stocke des entités géométriques vectorielles et leurs attributs associés (format Esri)."
     },
     {
+      "uid": "fr-17-004",
       "q": "La bande spectrale thermique (infrarouge thermique) d'un satellite mesure :",
       "opts": [
         "La réflectance de la végétation dans le domaine visible et proche infrarouge",
@@ -45,6 +49,7 @@ QDB[17] = {
       "e": "L'IRT (~8–14 µm) mesure l'émission thermique des surfaces pour cartographier la température de surface (LST)."
     },
     {
+      "uid": "fr-17-005",
       "q": "Le LiDAR aéroporté produit :",
       "opts": [
         "Des images multispectrales acquises passivement dans le visible et le proche infrarouge",
@@ -56,6 +61,7 @@ QDB[17] = {
       "e": "Le LiDAR mesure le temps de retour de pulses laser pour créer des modèles altimétriques de haute précision (~10–20 cm)."
     },
     {
+      "uid": "fr-17-006",
       "q": "La différence entre données raster et vecteur en SIG est :",
       "opts": [
         "Le raster est toujours plus précis géométriquement que les données vectorielles correspondantes",
@@ -67,6 +73,7 @@ QDB[17] = {
       "e": "Le raster convient aux données continues (MNT, image satellite) ; le vecteur aux entités discrètes (routes, failles, parcelles)."
     },
     {
+      "uid": "fr-17-007",
       "q": "La résolution temporelle d'un satellite contrôle :",
       "opts": [
         "La fréquence à laquelle un même lieu est réimagé, c'est-à-dire le délai de revisite",
@@ -78,6 +85,7 @@ QDB[17] = {
       "e": "Sentinel-2 revisite en ~5 jours (2 satellites), Landsat en 16 jours. Crucial pour le suivi des phénomènes temporels."
     },
     {
+      "uid": "fr-17-008",
       "q": "Le changement de détection (change detection) en SIG compare :",
       "opts": [
         "Des images acquises par deux satellites totalement différents",
@@ -89,6 +97,7 @@ QDB[17] = {
       "e": "Le change detection (soustraction, ratio, différence NDVI) est crucial pour le suivi de l'occupation des sols, des glissements, des inondations."
     },
     {
+      "uid": "fr-17-009",
       "q": "La résolution radiométrique d'un capteur (8 bits, 12 bits) détermine :",
       "opts": [
         "La taille au sol des pixels projetés par le capteur d'acquisition",
@@ -100,6 +109,7 @@ QDB[17] = {
       "e": "Un capteur 8 bits distingue 256 niveaux ; un 12 bits en distingue 4096. Crucial pour détecter de faibles variations spectrales."
     },
     {
+      "uid": "fr-17-010",
       "q": "Le MNS diffère du MNT par :",
       "opts": [
         "Le MNS est systématiquement plus précis en altitude que le MNT",
@@ -111,6 +121,7 @@ QDB[17] = {
       "e": "Le MNS (first return LiDAR) inclut tous les éléments au-dessus du sol ; le MNT (last return + filtrage) ne conserve que la topographie du sol."
     },
     {
+      "uid": "fr-17-011",
       "q": "La cartographie géologique par télédétection en zone aride est facilitée par :",
       "opts": [
         "La présence d'une végétation dense servant d'indicateur lithologique",
@@ -122,6 +133,7 @@ QDB[17] = {
       "e": "En zone désertique, les affleurements sont directement visibles et les signatures spectrales VNIR/SWIR permettent la cartographie lithologique."
     },
     {
+      "uid": "fr-17-012",
       "q": "La constellation Sentinel (Programme Copernicus) est unique car :",
       "opts": [
         "Elle est la seule constellation satellitaire entièrement commerciale",
@@ -135,6 +147,7 @@ QDB[17] = {
   ],
   "1": [
     {
+      "uid": "fr-17-013",
       "q": "Le rayonnement électromagnétique utilisé par les capteurs optiques passifs provient principalement de :",
       "opts": [
         "La réflexion du rayonnement solaire par la surface terrestre",
@@ -146,6 +159,7 @@ QDB[17] = {
       "e": "Un capteur passif optique mesure le rayonnement solaire réfléchi par les surfaces, contrairement à un capteur actif qui émet son propre signal."
     },
     {
+      "uid": "fr-17-014",
       "q": "Qu'est-ce qui distingue un capteur actif d'un capteur passif en télédétection ?",
       "opts": [
         "Un capteur actif ne peut fonctionner que de jour, contrairement au capteur passif",
@@ -157,6 +171,7 @@ QDB[17] = {
       "e": "Le radar et le LiDAR sont des capteurs actifs (ils émettent une onde et mesurent le retour) ; les caméras optiques sont passives."
     },
     {
+      "uid": "fr-17-015",
       "q": "Sur une carte topographique, les courbes de niveau relient :",
       "opts": [
         "Des points de même température au sol",
@@ -168,6 +183,7 @@ QDB[17] = {
       "e": "Une courbe de niveau (isohypse) relie tous les points d'égale altitude, permettant de représenter le relief en deux dimensions."
     },
     {
+      "uid": "fr-17-016",
       "q": "L'échelle d'une carte au 1:25 000 signifie que :",
       "opts": [
         "La carte couvre une superficie de 25 000 km²",
@@ -179,6 +195,7 @@ QDB[17] = {
       "e": "Une échelle 1:25 000 est un rapport de réduction : 1 unité sur la carte représente 25 000 unités identiques sur le terrain, soit 250 m pour 1 cm."
     },
     {
+      "uid": "fr-17-017",
       "q": "Le spectre électromagnétique utilisé en télédétection s'étend, par longueurs d'onde croissantes, dans l'ordre :",
       "opts": [
         "Ultraviolet, visible, infrarouge, micro-ondes",
@@ -190,6 +207,7 @@ QDB[17] = {
       "e": "Dans l'ordre des longueurs d'onde croissantes : ultraviolet, visible, infrarouge (proche, moyen, thermique), puis micro-ondes."
     },
     {
+      "uid": "fr-17-018",
       "q": "Un satellite en orbite polaire héliosynchrone, comme ceux utilisés en observation de la Terre, se caractérise par :",
       "opts": [
         "Une position fixe au-dessus d'un même point de l'équateur en permanence",
@@ -201,6 +219,7 @@ QDB[17] = {
       "e": "L'orbite héliosynchrone maintient un angle constant avec le Soleil, assurant des conditions d'éclairement comparables à chaque passage."
     },
     {
+      "uid": "fr-17-019",
       "q": "Le système GPS (GNSS) détermine une position au sol en mesurant :",
       "opts": [
         "La réflexion d'un signal radar émis directement depuis le récepteur au sol",
@@ -212,6 +231,7 @@ QDB[17] = {
       "e": "Le récepteur GPS calcule sa position par triangulation, à partir du temps de propagation des signaux reçus d'au moins 4 satellites."
     },
     {
+      "uid": "fr-17-020",
       "q": "Un pixel d'une image satellite numérique représente :",
       "opts": [
         "Une unité de longueur fixe imposée par le format d'export de l'image",
@@ -223,6 +243,7 @@ QDB[17] = {
       "e": "Le pixel (« picture element ») est l'unité de base d'une image numérique ; sa taille au sol définit la résolution spatiale du capteur."
     },
     {
+      "uid": "fr-17-021",
       "q": "Sur une photographie aérienne, la vision stéréoscopique du relief s'obtient grâce à :",
       "opts": [
         "L'agrandissement numérique d'un seul cliché aérien existant, sans traitement supplémentaire",
@@ -234,6 +255,7 @@ QDB[17] = {
       "e": "Deux photos se recouvrant partiellement, vues chacune par un œil, recréent une vision en relief (parallaxe stéréoscopique), comme la vision binoculaire humaine."
     },
     {
+      "uid": "fr-17-022",
       "q": "En SIG, la position d'un point à la surface du globe est le plus souvent repérée par :",
       "opts": [
         "Sa latitude et sa longitude, angles mesurés depuis l'équateur et le méridien de Greenwich",
@@ -245,6 +267,7 @@ QDB[17] = {
       "e": "La latitude (angle par rapport à l'équateur) et la longitude (angle par rapport au méridien de Greenwich) localisent un point à la surface du globe."
     },
     {
+      "uid": "fr-17-023",
       "q": "L'indice NDVI est calculé par :",
       "opts": [
         "(PIR − Rouge) / (PIR + Rouge)",
@@ -256,6 +279,7 @@ QDB[17] = {
       "e": "Le NDVI exploite l'absorption du rouge par la chlorophylle et la forte réflectance en PIR des végétaux sains."
     },
     {
+      "uid": "fr-17-024",
       "q": "La projection UTM/WGS84 est utilisée car :",
       "opts": [
         "Elle conserve les surfaces à l'échelle mondiale en un seul système continu, sans découpage en fuseaux",
@@ -267,6 +291,7 @@ QDB[17] = {
       "e": "UTM divise le monde en 60 fuseaux de 6°, minimisant les distorsions dans chaque bande avec projection conforme."
     },
     {
+      "uid": "fr-17-025",
       "q": "L'interférométrie SAR (InSAR) est utilisée en géologie pour :",
       "opts": [
         "Cartographier la couverture végétale à partir de la texture du signal radar",
@@ -278,6 +303,7 @@ QDB[17] = {
       "e": "La différence de phase entre deux images SAR permet de mesurer des déplacements du sol de l'ordre du millimètre."
     },
     {
+      "uid": "fr-17-026",
       "q": "La composition colorée RGB d'une image satellite Landsat utilise souvent :",
       "opts": [
         "PIR-Rouge-Vert (fausses couleurs), qui met en évidence la végétation saine en rouge vif",
@@ -289,6 +315,7 @@ QDB[17] = {
       "e": "La composition 4-3-2 (PIR-Rouge-Vert) est standard pour l'analyse de végétation, où les végétaux sains apparaissent en rouge vif."
     },
     {
+      "uid": "fr-17-027",
       "q": "L'indice MNDWI est utilisé pour :",
       "opts": [
         "Mesurer la biomasse forestière à partir de l'indice de surface foliaire",
@@ -300,6 +327,7 @@ QDB[17] = {
       "e": "Le MNDWI amplifie le signal de l'eau et supprime le bruit des bâtiments, utile pour cartographier inondations et zones humides."
     },
     {
+      "uid": "fr-17-028",
       "q": "Le DEM dérivé de SRTM a une résolution de :",
       "opts": [
         "~30 m horizontalement, avec une précision verticale d'environ 6 m (LE90)",
@@ -311,6 +339,7 @@ QDB[17] = {
       "e": "SRTM (mission 2000) couvre 56°S–60°N à 1 arc-seconde (~30 m). La version initiale publiée hors USA avait 3 arc-sec (~90 m)."
     },
     {
+      "uid": "fr-17-029",
       "q": "La classification supervisée en télédétection nécessite :",
       "opts": [
         "Uniquement des données spectrales brutes analysées automatiquement, sans aucune intervention humaine",
@@ -322,6 +351,7 @@ QDB[17] = {
       "e": "La classification supervisée (Maximum de vraisemblance, SVM, Random Forest) apprend à partir de pixels d'entraînement labélisés."
     },
     {
+      "uid": "fr-17-030",
       "q": "Le concept FAIR appliqué aux données de télédétection implique :",
       "opts": [
         "La mise à disposition de données géospatiales ouvertes, avec des métadonnées standardisées, pour faciliter leur réutilisation",
@@ -335,6 +365,7 @@ QDB[17] = {
   ],
   "2": [
     {
+      "uid": "fr-17-031",
       "q": "Le capteur MSI de Sentinel-2 acquiert notamment les bandes bleu, vert, rouge et proche infrarouge à une résolution spatiale de :",
       "opts": [
         "60 m",
@@ -346,6 +377,7 @@ QDB[17] = {
       "e": "Les bandes bleu (B2), vert (B3), rouge (B4) et PIR (B8) de Sentinel-2 sont acquises à 10 m ; six bandes red-edge/SWIR sont à 20 m et trois bandes atmosphériques à 60 m."
     },
     {
+      "uid": "fr-17-032",
       "q": "En géodésie, le géoïde se définit comme :",
       "opts": [
         "La surface équipotentielle du champ de pesanteur terrestre, proche du niveau moyen des mers",
@@ -357,6 +389,7 @@ QDB[17] = {
       "e": "Le géoïde est une surface physique irrégulière définie par la gravité, utilisée comme référence des altitudes, distincte de l'ellipsoïde mathématique (WGS84) utilisé pour les coordonnées horizontales."
     },
     {
+      "uid": "fr-17-033",
       "q": "Un datum géodésique (ex. WGS84, NTF) définit :",
       "opts": [
         "Uniquement la résolution spatiale des images satellites acquises sur la zone concernée",
@@ -368,6 +401,7 @@ QDB[17] = {
       "e": "Le datum fixe l'ellipsoïde de référence et son ancrage géocentrique ou local ; des données non recalées sur un même datum peuvent présenter des décalages de plusieurs dizaines à centaines de mètres."
     },
     {
+      "uid": "fr-17-034",
       "q": "En SIG vectoriel, la topologie décrit :",
       "opts": [
         "La taille du pixel associée à chaque entité géométrique numérisée dans le SIG",
@@ -379,6 +413,7 @@ QDB[17] = {
       "e": "La topologie garantit par exemple que deux polygones adjacents partagent exactement la même frontière, ou qu'un réseau de routes est connecté, ce qu'une simple liste de coordonnées ne garantit pas."
     },
     {
+      "uid": "fr-17-035",
       "q": "Lors du rééchantillonnage d'une image raster, la méthode du plus proche voisin (nearest neighbor) :",
       "opts": [
         "Calcule une moyenne pondérée des 16 pixels voisins les plus proches du pixel visé",
@@ -390,6 +425,7 @@ QDB[17] = {
       "e": "Le plus proche voisin ne crée pas de nouvelles valeurs (contrairement au bilinéaire ou au cubique), ce qui est préférable pour les données catégorielles (classification, occupation du sol)."
     },
     {
+      "uid": "fr-17-036",
       "q": "L'interpolation spatiale par krigeage, utilisée par exemple pour générer un MNT à partir de points cotés, se distingue de l'IDW (inverse distance weighting) car elle :",
       "opts": [
         "S'appuie sur un modèle statistique de la variance spatiale (variogramme) pour pondérer les points voisins",
@@ -401,6 +437,7 @@ QDB[17] = {
       "e": "Le krigeage est une méthode géostatistique qui exploite un variogramme pour estimer l'autocorrélation spatiale, offrant une estimation optimale et une mesure d'incertitude, contrairement à l'IDW purement déterministe."
     },
     {
+      "uid": "fr-17-037",
       "q": "Pour permettre la restitution stéréoscopique de clichés aériens, le recouvrement longitudinal habituel entre deux photographies successives est de l'ordre de :",
       "opts": [
         "5 % environ",
@@ -412,6 +449,7 @@ QDB[17] = {
       "e": "Un recouvrement longitudinal d'environ 60 % (et latéral d'environ 20-30 %) garantit une zone de recouvrement stéréoscopique suffisante entre clichés successifs pour la restitution du relief."
     },
     {
+      "uid": "fr-17-038",
       "q": "En analyse spatiale SIG, une opération de zone tampon (buffer) autour d'une rivière permet de :",
       "opts": [
         "Classifier automatiquement l'occupation du sol dans une bande proche du cours d'eau",
@@ -423,6 +461,7 @@ QDB[17] = {
       "e": "Le buffer crée une zone d'influence de largeur définie autour d'une entité (point, ligne, polygone), couramment utilisée pour délimiter des zones réglementaires (ex. bandes tampons le long des cours d'eau)."
     },
     {
+      "uid": "fr-17-039",
       "q": "La numérisation (digitalisation) d'une carte géologique papier consiste à :",
       "opts": [
         "Acquérir de nouvelles données satellitaires pour remplacer la carte existante",
@@ -434,6 +473,7 @@ QDB[17] = {
       "e": "La digitalisation transforme les tracés d'une carte scannée en objets vectoriels géoréférencés (contacts géologiques, failles) pouvant être analysés et croisés avec d'autres couches SIG."
     },
     {
+      "uid": "fr-17-040",
       "q": "Géoréférencer une carte scannée dans un logiciel SIG consiste à :",
       "opts": [
         "Modifier la résolution radiométrique native de l'image scannée avant son intégration",
@@ -445,6 +485,7 @@ QDB[17] = {
       "e": "Le géoréférencement associe des pixels de l'image à des coordonnées terrain connues via des points de contrôle, permettant son intégration dans un système de coordonnées SIG."
     },
     {
+      "uid": "fr-17-041",
       "q": "Le SWIR (1,5–2,5 µm) est particulièrement utile en géologie pour :",
       "opts": [
         "Mesurer la température de surface à partir du rayonnement thermique émis par le sol",
@@ -456,6 +497,7 @@ QDB[17] = {
       "e": "Les argiles (kaolinite, smectite), les carbonates et les minéraux hydrothermaux ont des signatures SWIR diagnostiques."
     },
     {
+      "uid": "fr-17-042",
       "q": "L'orthorectification d'une image satellite utilise :",
       "opts": [
         "Uniquement le déplacement de parallaxe mesuré entre deux prises de vue successives",
@@ -467,6 +509,7 @@ QDB[17] = {
       "e": "L'orthorectification corrige les distorsions dues au relief et à la géométrie d'acquisition pour obtenir une image orthorectifiée."
     },
     {
+      "uid": "fr-17-043",
       "q": "La méthode de fusion Pansharpening combine :",
       "opts": [
         "Une image panchromatique à haute résolution spatiale avec une image multispectrale à plus basse résolution",
@@ -478,6 +521,7 @@ QDB[17] = {
       "e": "Exemples : Brovey, IHS, Gram-Schmidt. Permet d'obtenir du multispectral à la résolution du panchromatique (ex. SPOT : 1,5 m PAN + 6 m MS)."
     },
     {
+      "uid": "fr-17-044",
       "q": "La spectroscopie hyperspectrale se distingue du multispectral par :",
       "opts": [
         "Une meilleure résolution spatiale, permettant de distinguer des objets plus petits",
@@ -489,6 +533,7 @@ QDB[17] = {
       "e": "L'hyperspectral (AVIRIS, PRISMA, DESIS) acquiert des spectres continus (~5 nm de résolution) permettant la cartographie minéralogique fine."
     },
     {
+      "uid": "fr-17-045",
       "q": "L'index SAVI est introduit car :",
       "opts": [
         "Le NDVI ne fonctionne pas correctement sur les surfaces enneigées",
@@ -500,6 +545,7 @@ QDB[17] = {
       "e": "Sur sol nu, le NDVI est biaisé par la réflectance du sol. Le SAVI (L=0,5 standard) corrige cet effet pour les zones arides."
     },
     {
+      "uid": "fr-17-046",
       "q": "L'estimation des surfaces inondées par SAR repose sur :",
       "opts": [
         "La couleur bleue caractéristique de l'eau, directement visible sur l'image optique en couleurs naturelles",
@@ -511,6 +557,7 @@ QDB[17] = {
       "e": "L'eau lisse présente une rétrodiffusion quasi-nulle en SAR (spécular reflection) — idéal pour cartographier les inondations sous couvert nuageux (Sentinel-1, bande C)."
     },
     {
+      "uid": "fr-17-047",
       "q": "La correction atmosphérique d'une image satellite est nécessaire pour :",
       "opts": [
         "Corriger la distorsion géométrique due au relief et à l'angle de visée",
@@ -522,6 +569,7 @@ QDB[17] = {
       "e": "Sans correction atmosphérique (diffusion Rayleigh, absorption vapeur d'eau), les valeurs spectrales ne représentent pas la réflectance réelle."
     },
     {
+      "uid": "fr-17-048",
       "q": "La calibration absolue des capteurs satellites est critique car :",
       "opts": [
         "La calibration n'affecte que la résolution spatiale du capteur, jamais la radiométrie",
@@ -533,6 +581,7 @@ QDB[17] = {
       "e": "Les comparaisons entre capteurs (Landsat 7–8–9, Sentinel-2) nécessitent une calibration harmonisée (ex. protocole Landsat-Sentinel harmonization)."
     },
     {
+      "uid": "fr-17-049",
       "q": "La time series analysis en télédétection permet de :",
       "opts": [
         "Détecter des changements phénologiques, des perturbations (feux, déforestation) et des tendances sur plusieurs décennies",
@@ -546,6 +595,7 @@ QDB[17] = {
   ],
   "3": [
     {
+      "uid": "fr-17-050",
       "q": "La technique Structure-from-Motion (SfM), utilisée pour traiter des photos de drone, permet de reconstruire un nuage de points 3D en :",
       "opts": [
         "Mesurant directement le temps de vol aller-retour d'un faisceau laser réfléchi par la surface",
@@ -557,6 +607,7 @@ QDB[17] = {
       "e": "Le SfM (ex. logiciels Agisoft Metashape, Pix4D) détecte et apparie des points caractéristiques entre images pour résoudre simultanément la géométrie 3D de la scène et les paramètres de la caméra."
     },
     {
+      "uid": "fr-17-051",
       "q": "Le filtrage d'un nuage de points LiDAR pour séparer les points « sol » des points « végétation/bâti » repose typiquement sur :",
       "opts": [
         "Des algorithmes de géométrie locale (ex. TIN progressif) identifiant une surface continue de sol",
@@ -568,6 +619,7 @@ QDB[17] = {
       "e": "Des algorithmes comme la densification progressive de TIN ou les filtres morphologiques identifient itérativement les points formant une surface continue plausible du sol, séparés des objets surélevés (bâtiments, canopée)."
     },
     {
+      "uid": "fr-17-052",
       "q": "Le chatoiement (speckle), bruit caractéristique des images radar SAR, est habituellement réduit par :",
       "opts": [
         "Une simple correction atmosphérique standard appliquée directement à l'image radar brute",
@@ -579,6 +631,7 @@ QDB[17] = {
       "e": "Le speckle résulte des interférences cohérentes entre diffuseurs élémentaires au sein d'un pixel radar ; des filtres adaptatifs (Lee, Frost, Gamma-MAP) exploitant les statistiques locales réduisent ce bruit multiplicatif, avec un compromis résolution/lissage."
     },
     {
+      "uid": "fr-17-053",
       "q": "Le démélange spectral linéaire (linear spectral unmixing) en télédétection hyperspectrale suppose que :",
       "opts": [
         "Chaque pixel de l'image ne peut contenir qu'un seul type de matériau pur",
@@ -590,6 +643,7 @@ QDB[17] = {
       "e": "Le modèle de mélange linéaire estime les fractions surfaciques de matériaux purs (endmembers) composant chaque pixel « mixte », utile pour cartographier des minéraux en proportions sub-pixellaires."
     },
     {
+      "uid": "fr-17-054",
       "q": "L'analyse orientée objet (OBIA), par rapport à une classification pixel par pixel, présente l'avantage de :",
       "opts": [
         "Se limiter exclusivement aux images satellites à très faible résolution spatiale",
@@ -601,6 +655,7 @@ QDB[17] = {
       "e": "L'OBIA regroupe d'abord les pixels en objets (segmentation), puis classe ces objets à partir de critères spectraux, texturaux, géométriques et contextuels, réduisant l'effet de « sel et poivre » de la classification pixel par pixel sur les images à très haute résolution."
     },
     {
+      "uid": "fr-17-055",
       "q": "Pour la cartographie de susceptibilité aux glissements de terrain à partir d'un MNT, les paramètres géomorphométriques dérivés couramment utilisés incluent :",
       "opts": [
         "La pente, la courbure du terrain et l'indice topographique d'humidité (TWI)",
@@ -612,6 +667,7 @@ QDB[17] = {
       "e": "La pente, la courbure (profil et planaire) et le TWI, dérivés du MNT, sont des prédicteurs classiques de susceptibilité aux mouvements de terrain, souvent combinés à la lithologie et à l'occupation du sol dans des modèles statistiques."
     },
     {
+      "uid": "fr-17-056",
       "q": "La rétrodiffusion radar (backscatter) d'un sol nu est fortement influencée par sa constante diélectrique, ce qui permet d'estimer :",
       "opts": [
         "La texture granulométrique du sol de façon directe et unique",
@@ -623,6 +679,7 @@ QDB[17] = {
       "e": "L'eau liquide a une constante diélectrique élevée (~80) comparée aux minéraux secs (~3-5) ; la rétrodiffusion radar augmente donc avec l'humidité du sol, principe exploité par les algorithmes d'humidité des sols dérivés du SAR (ex. Sentinel-1)."
     },
     {
+      "uid": "fr-17-057",
       "q": "La qualité du géoréférencement d'une image, réalisée à partir de points de contrôle au sol (GCP), est quantifiée par :",
       "opts": [
         "Le nombre total de bandes spectrales disponibles sur l'image traitée",
@@ -634,6 +691,7 @@ QDB[17] = {
       "e": "Le RMSE calculé sur les résidus des GCP après transformation géométrique quantifie la précision de recalage ; un RMSE inférieur à un pixel est généralement visé pour un géoréférencement de qualité."
     },
     {
+      "uid": "fr-17-058",
       "q": "L'intégration de données de télédétection dans un modèle géologique 3D implicite consiste principalement à :",
       "opts": [
         "Fournir des contraintes de surface (contacts, failles cartographiés) pour guider l'interpolation implicite des surfaces en profondeur",
@@ -645,6 +703,7 @@ QDB[17] = {
       "e": "Les tracés de contacts et de failles observés en surface (photo-interprétation, MNT) fournissent des contraintes géométriques précieuses pour contraindre l'interpolation implicite des surfaces géologiques en profondeur (logiciels type Leapfrog, GeoModeller)."
     },
     {
+      "uid": "fr-17-059",
       "q": "Comparé au LiDAR aéroporté classique, le LiDAR embarqué sur drone (UAV) offre généralement :",
       "opts": [
         "Une couverture spatiale beaucoup plus étendue par vol, pour un coût équivalent",
@@ -656,6 +715,7 @@ QDB[17] = {
       "e": "Le LiDAR drone vole plus bas et plus lentement, ce qui augmente la densité de points (plusieurs centaines à milliers de points/m²) et permet une plus grande flexibilité, au prix d'une couverture surfacique réduite par mission comparée à un levé aéroporté classique."
     },
     {
+      "uid": "fr-17-060",
       "q": "L'analyse de composantes principales (ACP) en télédétection permet de :",
       "opts": [
         "Classifier automatiquement les images sans données d'entraînement",
@@ -667,6 +727,7 @@ QDB[17] = {
       "e": "L'ACP compresse l'information multispectrale : les premières composantes concentrent la variance utile et révèlent les variations spectrales majeures."
     },
     {
+      "uid": "fr-17-061",
       "q": "L'algorithme Random Forest en classification télédétection est apprécié car :",
       "opts": [
         "Il combine de nombreux arbres de décision, ce qui réduit le surapprentissage par rapport à un arbre isolé",
@@ -678,6 +739,7 @@ QDB[17] = {
       "e": "Random Forest agrège des centaines d'arbres (bagging + sélection aléatoire des variables) pour une robustesse supérieure aux classifieurs simples."
     },
     {
+      "uid": "fr-17-062",
       "q": "La technique PSInSAR (Persistent Scatterers InSAR) améliore l'InSAR standard en :",
       "opts": [
         "En augmentant sensiblement la résolution spatiale native offerte par le capteur radar utilisé",
@@ -689,6 +751,7 @@ QDB[17] = {
       "e": "Les PS (coins métalliques, bâtiments, rochers) maintiennent leur signal dans le temps, permettant des vitesses de déformation millimétrique sur 10–20 ans."
     },
     {
+      "uid": "fr-17-063",
       "q": "L'analyse de la polarimétrie SAR (PolSAR) permet de :",
       "opts": [
         "Mesurer uniquement la déformation du sol observée entre deux acquisitions successives",
@@ -700,6 +763,7 @@ QDB[17] = {
       "e": "La décomposition polarimétriques (Pauli, Freeman-Durden) distingue les cibles artificielles (double rebond) des zones boisées (volumique) et des surfaces lisses."
     },
     {
+      "uid": "fr-17-064",
       "q": "Le Deep Learning (CNN) appliqué à la télédétection permet :",
       "opts": [
         "La classification à grande échelle et la détection d'objets, avec de meilleures performances que les méthodes classiques",
@@ -711,6 +775,7 @@ QDB[17] = {
       "e": "Les CNN (U-Net, ResNet) dominent maintenant la segmentation sémantique et la détection d'objets en télédétection, surpassant SVM et RF sur grands datasets."
     },
     {
+      "uid": "fr-17-065",
       "q": "La technique de data fusion SAR-optique est avantageuse car :",
       "opts": [
         "Le SAR remplace totalement l'optique dans toutes les applications de télédétection",
@@ -722,6 +787,7 @@ QDB[17] = {
       "e": "La complémentarité SAR (pénétration nuages, géométrie 3D) et optique (discrimination spectrale) améliore la cartographie d'occupation du sol et de l'humidité."
     },
     {
+      "uid": "fr-17-066",
       "q": "L'estimation de la biomasse forestière par télédétection utilise principalement :",
       "opts": [
         "Le SAR en bande L (ALOS-PALSAR) pour pénétrer la canopée, le LiDAR pour la hauteur et le multispectral pour l'indice foliaire",
@@ -733,6 +799,7 @@ QDB[17] = {
       "e": "La bande L pénètre la canopée et est sensible à la biomasse ; le LiDAR mesure la hauteur et la structure ; leur combinaison améliore les estimations."
     },
     {
+      "uid": "fr-17-067",
       "q": "La cohérence InSAR (γ) mesure :",
       "opts": [
         "La déformation totale du sol mesurée directement entre deux passages successifs du satellite",
@@ -746,6 +813,7 @@ QDB[17] = {
   ],
   "4": [
     {
+      "uid": "fr-17-068",
       "q": "La méthode SBAS (Small Baseline Subset) en InSAR multi-temporelle se distingue de l'approche PSInSAR classique en :",
       "opts": [
         "Nécessitant exclusivement des cibles ponctuelles métalliques stables sur toute la période d'observation étudiée",
@@ -757,6 +825,7 @@ QDB[17] = {
       "e": "SBAS combine des interférogrammes à faibles baselines (spatiale et temporelle) pour limiter la décorrélation, permettant de suivre la déformation sur des surfaces distribuées et non uniquement des diffuseurs ponctuels comme en PSInSAR classique."
     },
     {
+      "uid": "fr-17-069",
       "q": "Les algorithmes N-FINDR et Pixel Purity Index (PPI), utilisés en traitement hyperspectral, ont pour objectif de :",
       "opts": [
         "Corriger automatiquement les effets atmosphériques résiduels sur l'ensemble des bandes spectrales",
@@ -768,6 +837,7 @@ QDB[17] = {
       "e": "N-FINDR recherche le simplexe de volume maximal dans l'espace spectral (les sommets correspondant aux endmembers), tandis que le PPI projette les spectres sur des vecteurs aléatoires pour repérer les pixels extrêmes, candidats endmembers."
     },
     {
+      "uid": "fr-17-070",
       "q": "Par rapport aux réseaux convolutifs (CNN) classiques, les architectures de type Transformer (ex. Vision Transformer) appliquées à la segmentation sémantique d'images satellites présentent l'intérêt de :",
       "opts": [
         "Capturer des dépendances spatiales à longue portée via des mécanismes d'auto-attention, complétant les filtres convolutifs locaux",
@@ -779,6 +849,7 @@ QDB[17] = {
       "e": "Le mécanisme d'auto-attention des Transformers relie chaque portion de l'image à l'ensemble du contexte global, contrairement au champ récepteur local des convolutions, ce qui améliore la segmentation de structures étendues."
     },
     {
+      "uid": "fr-17-071",
       "q": "Contrairement à un LiDAR discret (multi-échos), un système LiDAR à forme d'onde complète (full-waveform) enregistre :",
       "opts": [
         "Uniquement le tout premier écho laser reçu, sans aucune information sur les échos suivants",
@@ -790,6 +861,7 @@ QDB[17] = {
       "e": "Le full-waveform échantillonne l'intensité rétrodiffusée en continu (souvent à l'échelle de la nanoseconde), au lieu de ne détecter que quelques échos discrets, offrant une description plus fine de la structure verticale (strates de canopée, sursol complexe)."
     },
     {
+      "uid": "fr-17-072",
       "q": "La tomographie SAR (TomoSAR) exploite de multiples acquisitions à baselines différentes pour :",
       "opts": [
         "Mesurer uniquement la vitesse de déplacement horizontal en surface d'un glacier",
@@ -801,6 +873,7 @@ QDB[17] = {
       "e": "En combinant plusieurs baselines, la tomographie SAR reconstruit un profil 3D de la réflectivité au sein d'une cellule de résolution, utile par exemple pour estimer la structure verticale de la canopée forestière."
     },
     {
+      "uid": "fr-17-073",
       "q": "La correction topographique (ou correction d'illumination), appliquée aux images optiques acquises en relief accidenté, vise à :",
       "opts": [
         "Remplacer entièrement la correction atmosphérique standard appliquée sur ces terrains accidentés",
@@ -812,6 +885,7 @@ QDB[17] = {
       "e": "Sur terrain accidenté, deux versants de même nature mais d'orientation différente reçoivent un éclairement solaire différent (effet d'ombrage topographique) ; des modèles (ex. C-correction, Minnaert) normalisent cet effet à partir d'un MNT pour homogénéiser la réflectance apparente entre versants."
     },
     {
+      "uid": "fr-17-074",
       "q": "Dans les modèles de machine learning appliqués à la cartographie géologique prédictive, la quantification de l'incertitude (ex. par forêts aléatoires probabilistes ou approches bayésiennes) sert principalement à :",
       "opts": [
         "Fournir, en plus de la classe prédite, une mesure de confiance guidant la validation terrain",
@@ -823,6 +897,7 @@ QDB[17] = {
       "e": "L'estimation d'incertitude (probabilités de classe, intervalles de confiance) permet de distinguer les zones bien contraintes des zones ambiguës, orientant les campagnes de vérification terrain vers les secteurs les moins fiables."
     },
     {
+      "uid": "fr-17-075",
       "q": "La cartographie numérique des sols (digital soil mapping) utilise des variables auxiliaires dérivées de la télédétection et du MNT (indices spectraux, pente, courbure) pour :",
       "opts": [
         "Remplacer intégralement les analyses de laboratoire sur échantillons de sol prélevés sur le terrain",
@@ -834,6 +909,7 @@ QDB[17] = {
       "e": "Le digital soil mapping (approche SCORPAN) combine covariables environnementales (télédétection, MNT, climat) et points d'observation terrain dans des modèles prédictifs (krigeage avec dérive externe, random forest) pour cartographier spatialement les propriétés des sols."
     },
     {
+      "uid": "fr-17-076",
       "q": "Le suivi de la dégradation du pergélisol par télédétection multi-capteurs combine typiquement :",
       "opts": [
         "L'InSAR pour le tassement du sol, l'optique multi-temporel pour la végétation, et les MNT pour la morphologie",
@@ -845,6 +921,7 @@ QDB[17] = {
       "e": "Le suivi combine l'InSAR (subsidence liée à la fonte de la glace de sol), les séries optiques (changements de végétation, thermokarst, lacs thermokarstiques) et les MNT multi-dates (évolution de la morphologie de surface)."
     },
     {
+      "uid": "fr-17-077",
       "q": "La décomposition polarimétrique à quatre composantes de Yamaguchi, qui étend la décomposition de Freeman-Durden, ajoute un mécanisme de diffusion supplémentaire correspondant à :",
       "opts": [
         "La diffusion thermique directement émise par les surfaces artificielles chauffées",
@@ -856,6 +933,7 @@ QDB[17] = {
       "e": "Yamaguchi ajoute la composante « helix » aux trois mécanismes de Freeman-Durden (surface, double rebond, volumique) pour mieux modéliser les zones où la symétrie de réflexion azimutale n'est pas vérifiée, comme les milieux urbains denses."
     },
     {
+      "uid": "fr-17-078",
       "q": "Le concept de digital twin de la surface terrestre combine :",
       "opts": [
         "Des données satellitaires multi-sources, des modèles physiques et l'IA, pour une représentation continue et actualisée du territoire",
@@ -867,6 +945,7 @@ QDB[17] = {
       "e": "Le jumeau numérique terrestre (ex. Destination Earth de l'UE) intègre temps réel, historique et modèles prédictifs pour le monitoring environnemental."
     },
     {
+      "uid": "fr-17-079",
       "q": "La théorie du transfert radiatif (RTM) est utilisée en télédétection pour :",
       "opts": [
         "Modéliser l'interaction rayonnement-atmosphère-surface, pour développer des algorithmes de correction et de retrieval",
@@ -878,6 +957,7 @@ QDB[17] = {
       "e": "Les RTM (MODTRAN, 6S, PROSAIL pour la végétation) permettent de simuler les observations satellitaires et d'inverser les modèles pour retrouver les paramètres de surface."
     },
     {
+      "uid": "fr-17-080",
       "q": "Le Machine Learning en cartographie géologique automatisée (ex. USGS Earth MRI) utilise :",
       "opts": [
         "Uniquement des images optiques multispectrales classiques, sans aucune autre source de données",
@@ -897,6 +977,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 0,
+      "uid": "en-17-001",
       "q": "The spatial resolution of a satellite sensor is:",
       "opts": [
         "The frequency at which the satellite passes back over the same site (temporal resolution)",
@@ -911,6 +992,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 1,
+      "uid": "en-17-002",
       "q": "The NDVI index is calculated as:",
       "opts": [
         "(NIR − Red) / (NIR + Red)",
@@ -925,6 +1007,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 2,
+      "uid": "en-17-003",
       "q": "The UTM/WGS84 projection is used because:",
       "opts": [
         "It preserves surface area worldwide within a single continuous system, without division into zones",
@@ -939,6 +1022,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 3,
+      "uid": "en-17-004",
       "q": "Synthetic aperture radar (SAR) has the advantage of:",
       "opts": [
         "Operating day and night and through cloud cover, thanks to microwave wavelengths",
@@ -953,6 +1037,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 4,
+      "uid": "en-17-005",
       "q": "In a GIS, a shapefile (.shp) is a data format that is:",
       "opts": [
         "Raster, i.e., a regular grid of pixels each carrying a value",
@@ -967,6 +1052,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 5,
+      "uid": "en-17-006",
       "q": "The thermal (thermal infrared) spectral band of a satellite measures:",
       "opts": [
         "Vegetation reflectance in the visible and near-infrared domain",
@@ -981,6 +1067,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 6,
+      "uid": "en-17-007",
       "q": "SAR interferometry (InSAR) is used in geology to:",
       "opts": [
         "Map vegetation cover from the texture of the radar signal",
@@ -995,6 +1082,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 7,
+      "uid": "en-17-008",
       "q": "Airborne LiDAR produces:",
       "opts": [
         "Multispectral images acquired passively in the visible and near-infrared",
@@ -1009,6 +1097,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 8,
+      "uid": "en-17-009",
       "q": "The difference between raster and vector data in a GIS is:",
       "opts": [
         "Raster is always geometrically more precise than the corresponding vector data",
@@ -1023,6 +1112,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 9,
+      "uid": "en-17-010",
       "q": "The RGB color composite of a Landsat satellite image often uses:",
       "opts": [
         "NIR-Red-Green (false color), which highlights healthy vegetation in bright red",
@@ -1037,6 +1127,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 10,
+      "uid": "en-17-011",
       "q": "Atmospheric correction of a satellite image is necessary in order to:",
       "opts": [
         "Correct geometric distortion caused by relief and viewing angle",
@@ -1051,6 +1142,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 11,
+      "uid": "en-17-012",
       "q": "The MNDWI index is used to:",
       "opts": [
         "Measure forest biomass from the leaf area index",
@@ -1065,6 +1157,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 12,
+      "uid": "en-17-013",
       "q": "Supervised classification in remote sensing requires:",
       "opts": [
         "Only raw spectral data analyzed automatically, with no human intervention",
@@ -1079,6 +1172,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 13,
+      "uid": "en-17-014",
       "q": "A satellite's temporal resolution controls:",
       "opts": [
         "The frequency with which a given location is re-imaged, i.e., the revisit interval",
@@ -1093,6 +1187,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 14,
+      "uid": "en-17-015",
       "q": "SWIR (1.5–2.5 µm) is particularly useful in geology for:",
       "opts": [
         "Measuring surface temperature from thermal radiation emitted by the ground",
@@ -1107,6 +1202,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 15,
+      "uid": "en-17-016",
       "q": "Principal component analysis (PCA) in remote sensing is used to:",
       "opts": [
         "Automatically classify images without training data",
@@ -1121,6 +1217,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 16,
+      "uid": "en-17-017",
       "q": "Orthorectification of a satellite image uses:",
       "opts": [
         "Only the parallax displacement measured between two successive image acquisitions",
@@ -1135,6 +1232,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 17,
+      "uid": "en-17-018",
       "q": "Change detection in a GIS compares:",
       "opts": [
         "Images acquired by two entirely different satellites",
@@ -1149,6 +1247,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 18,
+      "uid": "en-17-019",
       "q": "The radiometric resolution of a sensor (8-bit, 12-bit) determines:",
       "opts": [
         "The ground size of the pixels projected by the acquiring sensor",
@@ -1163,6 +1262,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 19,
+      "uid": "en-17-020",
       "q": "The pansharpening fusion method combines:",
       "opts": [
         "A high-spatial-resolution panchromatic image with a lower-resolution multispectral image",
@@ -1177,6 +1277,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 20,
+      "uid": "en-17-021",
       "q": "Hyperspectral spectroscopy differs from multispectral imaging in that it offers:",
       "opts": [
         "Better spatial resolution, allowing smaller objects to be distinguished",
@@ -1191,6 +1292,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 21,
+      "uid": "en-17-022",
       "q": "The Random Forest algorithm is popular for remote sensing classification because:",
       "opts": [
         "It combines many decision trees, which reduces overfitting compared to a single tree",
@@ -1205,6 +1307,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 22,
+      "uid": "en-17-023",
       "q": "InSAR coherence (γ) measures:",
       "opts": [
         "The total ground deformation measured directly between two successive satellite passes",
@@ -1219,6 +1322,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 23,
+      "uid": "en-17-024",
       "q": "A DSM differs from a DTM in that:",
       "opts": [
         "The DSM is always more accurate in elevation than the DTM",
@@ -1233,6 +1337,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 24,
+      "uid": "en-17-025",
       "q": "The SAVI index was introduced because:",
       "opts": [
         "NDVI does not work correctly over snow-covered surfaces",
@@ -1247,6 +1352,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 25,
+      "uid": "en-17-026",
       "q": "The PSInSAR (Persistent Scatterers InSAR) technique improves on standard InSAR by:",
       "opts": [
         "Substantially increasing the native spatial resolution offered by the radar sensor used",
@@ -1261,6 +1367,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 26,
+      "uid": "en-17-027",
       "q": "The DEM derived from SRTM has a resolution of:",
       "opts": [
         "~30 m horizontally, with a vertical accuracy of about 6 m (LE90)",
@@ -1275,6 +1382,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 27,
+      "uid": "en-17-028",
       "q": "Geological mapping by remote sensing in arid areas is facilitated by:",
       "opts": [
         "The presence of dense vegetation serving as a lithological indicator",
@@ -1289,6 +1397,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 28,
+      "uid": "en-17-029",
       "q": "SAR polarimetry analysis (PolSAR) makes it possible to:",
       "opts": [
         "Measure only the ground deformation observed between two successive radar acquisitions",
@@ -1303,6 +1412,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 29,
+      "uid": "en-17-030",
       "q": "Time-series analysis in remote sensing makes it possible to:",
       "opts": [
         "Detect phenological changes, disturbances (fires, deforestation), and trends over several decades",
@@ -1317,6 +1427,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 30,
+      "uid": "en-17-031",
       "q": "Deep learning (CNN) applied to remote sensing enables:",
       "opts": [
         "Large-scale classification and object detection, with better performance than classical methods",
@@ -1331,6 +1442,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 31,
+      "uid": "en-17-032",
       "q": "The concept of a digital twin of the Earth's surface combines:",
       "opts": [
         "Multi-source satellite data, physical models, and AI, for a continuous, up-to-date representation of the territory",
@@ -1345,6 +1457,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 32,
+      "uid": "en-17-033",
       "q": "Absolute calibration of satellite sensors is critical because:",
       "opts": [
         "Calibration affects only the sensor's spatial resolution, never its radiometry",
@@ -1359,6 +1472,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 33,
+      "uid": "en-17-034",
       "q": "Radiative transfer theory (RTM) is used in remote sensing to:",
       "opts": [
         "Model radiation-atmosphere-surface interaction, for developing correction and retrieval algorithms",
@@ -1373,6 +1487,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 34,
+      "uid": "en-17-035",
       "q": "The FAIR concept applied to remote sensing data implies:",
       "opts": [
         "Making open geospatial data available with standardized metadata to facilitate reuse",
@@ -1387,6 +1502,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 35,
+      "uid": "en-17-036",
       "q": "The Sentinel constellation (Copernicus Programme) is unique because:",
       "opts": [
         "It is the only fully commercial satellite constellation",
@@ -1401,6 +1517,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 36,
+      "uid": "en-17-037",
       "q": "Estimating forest biomass by remote sensing mainly uses:",
       "opts": [
         "L-band SAR (ALOS-PALSAR) to penetrate the canopy, LiDAR for height, and multispectral imagery for the leaf area index",
@@ -1415,6 +1532,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 37,
+      "uid": "en-17-038",
       "q": "SAR-optical data fusion is advantageous because:",
       "opts": [
         "SAR entirely replaces optical imagery in all remote sensing applications",
@@ -1429,6 +1547,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 38,
+      "uid": "en-17-039",
       "q": "Estimating flooded areas by SAR relies on:",
       "opts": [
         "The characteristic blue color of water, directly visible on a natural-color optical image",
@@ -1443,6 +1562,7 @@ QDB_EN[17] = {
       "tid": 17,
       "lvl": 0,
       "idx": 39,
+      "uid": "en-17-040",
       "q": "Machine learning in automated geological mapping (e.g., USGS Earth MRI) uses:",
       "opts": [
         "Only conventional multispectral optical images, with no other data source",
@@ -1456,6 +1576,7 @@ QDB_EN[17] = {
   ],
   "1": [
     {
+      "uid": "en-17-041",
       "q": "The electromagnetic radiation used by passive optical sensors originates mainly from:",
       "opts": [
         "The reflection of solar radiation by the Earth's surface",
@@ -1467,6 +1588,7 @@ QDB_EN[17] = {
       "e": "A passive optical sensor measures solar radiation reflected by surfaces, unlike an active sensor, which emits its own signal."
     },
     {
+      "uid": "en-17-042",
       "q": "What distinguishes an active sensor from a passive sensor in remote sensing?",
       "opts": [
         "An active sensor can only operate during the day and never after dusk, unlike a passive sensor",
@@ -1478,6 +1600,7 @@ QDB_EN[17] = {
       "e": "Radar and LiDAR are active sensors (they emit a wave and measure the return); optical cameras are passive."
     },
     {
+      "uid": "en-17-043",
       "q": "On a topographic map, contour lines connect:",
       "opts": [
         "Points of equal ground temperature",
@@ -1489,6 +1612,7 @@ QDB_EN[17] = {
       "e": "A contour line (isohypse) connects all points of equal elevation, making it possible to represent relief in two dimensions."
     },
     {
+      "uid": "en-17-044",
       "q": "A map scale of 1:25,000 means that:",
       "opts": [
         "The map covers an area of 25,000 km²",
@@ -1500,6 +1624,7 @@ QDB_EN[17] = {
       "e": "A scale of 1:25,000 is a reduction ratio: 1 unit on the map represents 25,000 identical units on the ground, i.e. 250 m for every 1 cm."
     },
     {
+      "uid": "en-17-045",
       "q": "The electromagnetic spectrum used in remote sensing extends, in order of increasing wavelength, as follows:",
       "opts": [
         "Ultraviolet, visible, infrared, microwave",
@@ -1511,6 +1636,7 @@ QDB_EN[17] = {
       "e": "In order of increasing wavelength: ultraviolet, visible, infrared (near, mid, thermal), then microwave."
     },
     {
+      "uid": "en-17-046",
       "q": "A satellite in a sun-synchronous polar orbit, like those used for Earth observation, is characterized by:",
       "opts": [
         "A fixed position permanently above the same point on the equator",
@@ -1522,6 +1648,7 @@ QDB_EN[17] = {
       "e": "A sun-synchronous orbit maintains a constant angle with respect to the Sun, ensuring comparable illumination conditions on each pass."
     },
     {
+      "uid": "en-17-047",
       "q": "The GPS (GNSS) system determines a ground position by measuring:",
       "opts": [
         "The reflection of a radar signal emitted directly from the ground receiver",
@@ -1533,6 +1660,7 @@ QDB_EN[17] = {
       "e": "The GPS receiver calculates its position by triangulation, based on the propagation time of signals received from at least 4 satellites."
     },
     {
+      "uid": "en-17-048",
       "q": "A pixel of a digital satellite image represents:",
       "opts": [
         "A fixed unit of length imposed by the image's export format",
@@ -1544,6 +1672,7 @@ QDB_EN[17] = {
       "e": "The pixel (\"picture element\") is the basic unit of a digital image; its ground size defines the sensor's spatial resolution."
     },
     {
+      "uid": "en-17-049",
       "q": "In an aerial photograph, stereoscopic vision of relief is obtained through:",
       "opts": [
         "Digital enlargement of a single existing aerial photograph, without further processing",
@@ -1555,6 +1684,7 @@ QDB_EN[17] = {
       "e": "Two partially overlapping photographs, each viewed by one eye, recreate a three-dimensional view (stereoscopic parallax), similar to human binocular vision."
     },
     {
+      "uid": "en-17-050",
       "q": "In GIS, the position of a point on the Earth's surface is most often located by:",
       "opts": [
         "Its latitude and longitude, angles measured from the equator and the Greenwich meridian",
@@ -1568,6 +1698,7 @@ QDB_EN[17] = {
   ],
   "2": [
     {
+      "uid": "en-17-051",
       "q": "The MSI sensor on Sentinel-2 notably acquires the blue, green, red, and near-infrared bands at a spatial resolution of:",
       "opts": [
         "60 m",
@@ -1579,6 +1710,7 @@ QDB_EN[17] = {
       "e": "The blue (B2), green (B3), red (B4), and NIR (B8) bands of Sentinel-2 are acquired at 10 m; six red-edge/SWIR bands are at 20 m, and three atmospheric bands are at 60 m."
     },
     {
+      "uid": "en-17-052",
       "q": "In geodesy, the geoid is defined as:",
       "opts": [
         "The equipotential surface of the Earth's gravity field, close to mean sea level",
@@ -1590,6 +1722,7 @@ QDB_EN[17] = {
       "e": "The geoid is an irregular physical surface defined by gravity, used as the reference for elevations, distinct from the mathematical ellipsoid (WGS84) used for horizontal coordinates."
     },
     {
+      "uid": "en-17-053",
       "q": "A geodetic datum (e.g., WGS84, NTF) defines:",
       "opts": [
         "Only the spatial resolution of satellite images acquired over the area concerned",
@@ -1601,6 +1734,7 @@ QDB_EN[17] = {
       "e": "The datum fixes the reference ellipsoid and its geocentric or local anchoring; data not aligned to the same datum can show offsets of several tens to hundreds of meters."
     },
     {
+      "uid": "en-17-054",
       "q": "In vector GIS, topology describes:",
       "opts": [
         "The pixel size associated with each geometric feature digitized in the GIS software",
@@ -1612,6 +1746,7 @@ QDB_EN[17] = {
       "e": "Topology ensures, for example, that two adjacent polygons share exactly the same boundary, or that a road network is connected, which a simple list of coordinates does not guarantee."
     },
     {
+      "uid": "en-17-055",
       "q": "When resampling a raster image, the nearest neighbor method:",
       "opts": [
         "Computes a weighted average of the 16 nearest neighboring pixels of the target pixel",
@@ -1623,6 +1758,7 @@ QDB_EN[17] = {
       "e": "Nearest neighbor does not create new values (unlike bilinear or cubic resampling), which is preferable for categorical data (classification, land cover)."
     },
     {
+      "uid": "en-17-056",
       "q": "Spatial interpolation by kriging, used for example to generate a DEM from elevation points, differs from IDW (inverse distance weighting) in that it:",
       "opts": [
         "Relies on a statistical variogram model of spatial variance to weight neighbors",
@@ -1634,6 +1770,7 @@ QDB_EN[17] = {
       "e": "Kriging is a geostatistical method that uses a variogram to estimate spatial autocorrelation, providing an optimal estimate and a measure of uncertainty, unlike the purely deterministic IDW."
     },
     {
+      "uid": "en-17-057",
       "q": "To enable stereoscopic restitution of aerial photographs, the usual longitudinal overlap between two successive photographs is on the order of:",
       "opts": [
         "about 5%",
@@ -1645,6 +1782,7 @@ QDB_EN[17] = {
       "e": "A longitudinal overlap of about 60% (and a lateral overlap of about 20-30%) ensures a sufficient stereoscopic overlap zone between successive photographs for relief restitution."
     },
     {
+      "uid": "en-17-058",
       "q": "In GIS spatial analysis, a buffer operation around a river makes it possible to:",
       "opts": [
         "Automatically classify land cover within a band close to the watercourse",
@@ -1656,6 +1794,7 @@ QDB_EN[17] = {
       "e": "A buffer creates a zone of influence of defined width around a feature (point, line, polygon), commonly used to delineate regulatory zones (e.g., buffer strips along watercourses)."
     },
     {
+      "uid": "en-17-059",
       "q": "Digitizing a paper geological map consists of:",
       "opts": [
         "Acquiring new satellite data to replace the existing map",
@@ -1667,6 +1806,7 @@ QDB_EN[17] = {
       "e": "Digitization converts the traced lines of a scanned map into georeferenced vector objects (geological contacts, faults) that can be analyzed and cross-referenced with other GIS layers."
     },
     {
+      "uid": "en-17-060",
       "q": "Georeferencing a scanned map in GIS software consists of:",
       "opts": [
         "Modifying the native radiometric resolution of the scanned image before its integration",
@@ -1680,6 +1820,7 @@ QDB_EN[17] = {
   ],
   "3": [
     {
+      "uid": "en-17-061",
       "q": "The Structure-from-Motion (SfM) technique, used to process drone photographs, makes it possible to reconstruct a 3D point cloud by:",
       "opts": [
         "Directly measuring the round-trip travel time of a laser beam reflected off the surface",
@@ -1691,6 +1832,7 @@ QDB_EN[17] = {
       "e": "SfM (e.g., Agisoft Metashape, Pix4D software) detects and matches feature points between images to simultaneously solve for the 3D geometry of the scene and the camera parameters."
     },
     {
+      "uid": "en-17-062",
       "q": "Filtering a LiDAR point cloud to separate \"ground\" points from \"vegetation/building\" points typically relies on:",
       "opts": [
         "Local geometry algorithms (e.g., progressive TIN) identifying a continuous ground surface",
@@ -1702,6 +1844,7 @@ QDB_EN[17] = {
       "e": "Algorithms such as progressive TIN densification or morphological filters iteratively identify the points forming a plausible continuous ground surface, separated from elevated objects (buildings, canopy)."
     },
     {
+      "uid": "en-17-063",
       "q": "Speckle, a characteristic noise of SAR radar images, is usually reduced by:",
       "opts": [
         "A simple standard atmospheric correction applied directly to the raw radar image",
@@ -1713,6 +1856,7 @@ QDB_EN[17] = {
       "e": "Speckle results from coherent interference between elementary scatterers within a radar pixel; adaptive filters (Lee, Frost, Gamma-MAP) exploiting local statistics reduce this multiplicative noise, involving a trade-off between resolution and smoothing."
     },
     {
+      "uid": "en-17-064",
       "q": "Linear spectral unmixing in hyperspectral remote sensing assumes that:",
       "opts": [
         "Each pixel of the image can only contain a single type of pure material",
@@ -1724,6 +1868,7 @@ QDB_EN[17] = {
       "e": "The linear mixing model estimates the areal fractions of pure materials (endmembers) composing each \"mixed\" pixel, useful for mapping minerals at sub-pixel proportions."
     },
     {
+      "uid": "en-17-065",
       "q": "Object-based image analysis (OBIA), compared to pixel-by-pixel classification, offers the advantage of:",
       "opts": [
         "Being limited exclusively to satellite images with very low spatial resolution",
@@ -1735,6 +1880,7 @@ QDB_EN[17] = {
       "e": "OBIA first groups pixels into objects (segmentation), then classifies these objects based on spectral, textural, geometric, and contextual criteria, reducing the \"salt and pepper\" effect of pixel-by-pixel classification on very high resolution images."
     },
     {
+      "uid": "en-17-066",
       "q": "For landslide susceptibility mapping from a DEM, the commonly used derived geomorphometric parameters include:",
       "opts": [
         "Slope, terrain curvature, and the topographic wetness index (TWI)",
@@ -1746,6 +1892,7 @@ QDB_EN[17] = {
       "e": "Slope, curvature (profile and planform), and TWI, derived from the DEM, are classic predictors of landslide susceptibility, often combined with lithology and land cover in statistical models."
     },
     {
+      "uid": "en-17-067",
       "q": "The radar backscatter of bare soil is strongly influenced by its dielectric constant, which makes it possible to estimate:",
       "opts": [
         "Soil grain-size texture directly and uniquely, with no other possible estimate",
@@ -1757,6 +1904,7 @@ QDB_EN[17] = {
       "e": "Liquid water has a high dielectric constant (~80) compared to dry minerals (~3-5); radar backscatter therefore increases with soil moisture, a principle exploited by SAR-derived soil moisture algorithms (e.g., Sentinel-1)."
     },
     {
+      "uid": "en-17-068",
       "q": "The quality of an image's georeferencing, performed using ground control points (GCPs), is quantified by:",
       "opts": [
         "The total number of spectral bands available in the processed image",
@@ -1768,6 +1916,7 @@ QDB_EN[17] = {
       "e": "The RMSE calculated on the GCP residuals after geometric transformation quantifies the registration accuracy; an RMSE of less than one pixel is generally targeted for high-quality georeferencing."
     },
     {
+      "uid": "en-17-069",
       "q": "The integration of remote sensing data into an implicit 3D geological model mainly consists of:",
       "opts": [
         "Providing surface constraints (mapped contacts, faults) to guide the implicit interpolation of subsurface surfaces",
@@ -1779,6 +1928,7 @@ QDB_EN[17] = {
       "e": "Surface traces of contacts and faults (photo-interpretation, DEM) provide valuable geometric constraints for constraining the implicit interpolation of geological surfaces at depth (software such as Leapfrog, GeoModeller)."
     },
     {
+      "uid": "en-17-070",
       "q": "Compared to conventional airborne LiDAR, drone-mounted (UAV) LiDAR generally offers:",
       "opts": [
         "Much greater spatial coverage per flight, at an equivalent cost",
@@ -1792,6 +1942,7 @@ QDB_EN[17] = {
   ],
   "4": [
     {
+      "uid": "en-17-071",
       "q": "The SBAS (Small Baseline Subset) method in multi-temporal InSAR differs from the classic PSInSAR approach in that it:",
       "opts": [
         "Requires exclusively stable metallic point targets throughout the entire observation period studied",
@@ -1803,6 +1954,7 @@ QDB_EN[17] = {
       "e": "SBAS combines interferograms with small baselines (spatial and temporal) to limit decorrelation, making it possible to monitor deformation over distributed surfaces and not only point scatterers as in classic PSInSAR."
     },
     {
+      "uid": "en-17-072",
       "q": "The N-FINDR and Pixel Purity Index (PPI) algorithms, used in hyperspectral processing, aim to:",
       "opts": [
         "Automatically correct residual atmospheric effects across all spectral bands",
@@ -1814,6 +1966,7 @@ QDB_EN[17] = {
       "e": "N-FINDR searches for the maximum-volume simplex in spectral space (its vertices corresponding to the endmembers), while PPI projects the spectra onto random vectors to identify extreme pixels, which are candidate endmembers."
     },
     {
+      "uid": "en-17-073",
       "q": "Compared to classic convolutional neural networks (CNNs), Transformer-type architectures (e.g., Vision Transformer) applied to the semantic segmentation of satellite images offer the advantage of:",
       "opts": [
         "Capturing long-range spatial dependencies via self-attention, complementing local filters",
@@ -1825,6 +1978,7 @@ QDB_EN[17] = {
       "e": "The self-attention mechanism of Transformers relates each portion of the image to the entire global context, unlike the local receptive field of convolutions, which improves the segmentation of extended structures."
     },
     {
+      "uid": "en-17-074",
       "q": "Unlike a discrete-return (multi-echo) LiDAR, a full-waveform LiDAR system records:",
       "opts": [
         "Only the very first laser echo received, with no information on subsequent echoes",
@@ -1836,6 +1990,7 @@ QDB_EN[17] = {
       "e": "Full-waveform LiDAR samples the backscattered intensity continuously (often at the nanosecond scale), instead of detecting only a few discrete echoes, providing a finer description of vertical structure (canopy layers, complex understory)."
     },
     {
+      "uid": "en-17-075",
       "q": "SAR tomography (TomoSAR) exploits multiple acquisitions with different baselines to:",
       "opts": [
         "Measure only the horizontal surface displacement velocity of a glacier",
@@ -1847,6 +2002,7 @@ QDB_EN[17] = {
       "e": "By combining multiple baselines, SAR tomography reconstructs a 3D reflectivity profile within a resolution cell, useful for example for estimating the vertical structure of the forest canopy."
     },
     {
+      "uid": "en-17-076",
       "q": "Topographic correction (or illumination correction), applied to optical images acquired over rugged terrain, aims to:",
       "opts": [
         "Entirely replace the standard atmospheric correction applied over this rugged terrain",
@@ -1858,6 +2014,7 @@ QDB_EN[17] = {
       "e": "On rugged terrain, two slopes of the same nature but with different orientations receive different solar illumination (topographic shading effect); models (e.g., C-correction, Minnaert) normalize this effect using a DEM to homogenize apparent reflectance between slopes."
     },
     {
+      "uid": "en-17-077",
       "q": "In machine learning models applied to predictive geological mapping, uncertainty quantification (e.g., via probabilistic random forests or Bayesian approaches) mainly serves to:",
       "opts": [
         "Provide, in addition to the predicted class, a confidence measure guiding field validation",
@@ -1869,6 +2026,7 @@ QDB_EN[17] = {
       "e": "Uncertainty estimation (class probabilities, confidence intervals) makes it possible to distinguish well-constrained areas from ambiguous ones, directing field verification campaigns toward the least reliable sectors."
     },
     {
+      "uid": "en-17-078",
       "q": "Digital soil mapping uses auxiliary variables derived from remote sensing and the DEM (spectral indices, slope, curvature) to:",
       "opts": [
         "Entirely replace laboratory analyses of soil samples collected in the field",
@@ -1880,6 +2038,7 @@ QDB_EN[17] = {
       "e": "Digital soil mapping (SCORPAN approach) combines environmental covariates (remote sensing, DEM, climate) and field observation points in predictive models (kriging with external drift, random forest) to spatially map soil properties."
     },
     {
+      "uid": "en-17-079",
       "q": "Monitoring permafrost degradation using multi-sensor remote sensing typically combines:",
       "opts": [
         "InSAR for ground subsidence, multi-temporal optical imagery for vegetation, and DEMs for morphology",
@@ -1891,6 +2050,7 @@ QDB_EN[17] = {
       "e": "Monitoring combines InSAR (subsidence linked to ground ice melt), optical time series (vegetation changes, thermokarst, thermokarst lakes), and multi-date DEMs (evolution of surface morphology)."
     },
     {
+      "uid": "en-17-080",
       "q": "The Yamaguchi four-component polarimetric decomposition, which extends the Freeman-Durden decomposition, adds an additional scattering mechanism corresponding to:",
       "opts": [
         "Thermal emission directly radiated by heated artificial surfaces",

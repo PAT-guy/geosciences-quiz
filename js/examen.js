@@ -29,6 +29,9 @@ function startExam() {
     qs,
     score: 0,
     mode: "exam",
+    answers: [],
+    flags: new Set(),
+    deadline: tMin ? Date.now() + tMin * 60000 : null,
     done: false,
   };
   go("quiz");
@@ -37,7 +40,7 @@ function startExam() {
   document.getElementById("qmode-badge").innerHTML =
     '<div class="mode-badge">Examen blanc</div>';
   document.getElementById("quiz-back-btn").onclick = () => {
-    if (confirm("Abandonner l'examen ?")) go("exam");
+    if (state.cur.done || confirm("Abandonner l'examen ?")) go("exam");
   };
   document.getElementById("q-area").style.display = "block";
   document.getElementById("res-box").style.display = "none";
@@ -45,7 +48,7 @@ function startExam() {
     const top = document.getElementById("exam-top");
     top.style.display = "flex";
     state.exam.timeLeft = tMin * 60;
-    if (examTimerInterval) clearInterval(examTimerInterval);
+
     const tickExamTimer = () => {
       const m = Math.floor(state.exam.timeLeft / 60)
         .toString()
@@ -60,10 +63,12 @@ function startExam() {
     };
     tickExamTimer(); // affiche la durée choisie tout de suite, sans attendre la première seconde du décompte
     examTimerInterval = setInterval(() => {
-      state.exam.timeLeft--;
+      state.exam.timeLeft = Math.max(
+        0,
+        Math.ceil((state.cur.deadline - Date.now()) / 1000),
+      );
       tickExamTimer();
       if (state.exam.timeLeft <= 0) {
-        clearInterval(examTimerInterval);
         showResults();
       }
     }, 1000);
@@ -71,4 +76,117 @@ function startExam() {
     document.getElementById("exam-top").style.display = "none";
   }
   renderQ();
+}
+
+function stopExamTimer() {
+  clearInterval(examTimerInterval);
+  examTimerInterval = null;
+  document.getElementById("exam-top").style.display = "none";
+}
+function examExpired() {
+  return state.cur.deadline !== null && Date.now() >= state.cur.deadline;
+}
+function renderExamControls() {
+  const { idx, qs, answers, flags } = state.cur;
+  const en = state.lang === "en";
+  document.getElementById("exam-prog").textContent =
+    "Q " + (idx + 1) + "/" + qs.length;
+  document.querySelectorAll(".obt").forEach((button, i) => {
+    button.setAttribute("aria-pressed", String(answers[idx] === i));
+    button.style.outline = answers[idx] === i ? "2px solid var(--rust)" : "";
+  });
+  const controls = document.getElementById("exam-controls");
+  controls.replaceChildren();
+  function button(label, action) {
+    const el = document.createElement("button");
+    el.className = "btn-s";
+    el.textContent = label;
+    el.onclick = () => {
+      if (examExpired()) showResults();
+      else action();
+    };
+    controls.append(el);
+    return el;
+  }
+  const picker = document.createElement("select");
+  picker.setAttribute("aria-label", "Question");
+  qs.forEach((q, i) =>
+    picker.add(
+      new Option(
+        "Q " +
+          (i + 1) +
+          (answers[i] != null ? " ✓" : "") +
+          (flags.has(i) ? " ⚑" : ""),
+        i,
+      ),
+    ),
+  );
+  picker.value = idx;
+  picker.onchange = () => {
+    state.cur.idx = Number(picker.value);
+    renderQ();
+  };
+  controls.append(picker);
+  button(en ? "Previous" : "Précédente", () => {
+    state.cur.idx--;
+    renderQ();
+  }).disabled = idx === 0;
+  button(
+    flags.has(idx)
+      ? en
+        ? "Unflag"
+        : "Retirer le repère"
+      : en
+        ? "Flag"
+        : "À revoir",
+    () => {
+      if (flags.has(idx)) flags.delete(idx);
+      else flags.add(idx);
+      renderExamControls();
+    },
+  );
+  button(en ? "Next" : "Suivante", nextQ).disabled = idx === qs.length - 1;
+  button(en ? "Submit" : "Terminer", () => {
+    const left = qs.length - answers.filter((x) => x != null).length;
+    if (
+      confirm(
+        en
+          ? "Submit exam? Unanswered: " + left
+          : "Rendre la copie ? Questions sans réponse : " + left,
+      )
+    )
+      showResults();
+  }).className = "btn-p";
+}
+
+function gradeExam() {
+  const { qs, answers } = state.cur;
+  const en = state.lang === "en";
+  const review = document.getElementById("exam-review");
+  const grade = document.createElement("h3");
+  review.replaceChildren(grade);
+  qs.forEach((q, i) => {
+    const chosen = answers[i];
+    if (chosen != null) recordAnswer(q, chosen, chosen === q.c);
+    const row = document.createElement("details");
+    const title = document.createElement("summary");
+    title.textContent = (chosen === q.c ? "✓ " : "✗ ") + (i + 1) + ". " + q.q;
+    const explanation = document.createElement("p");
+    explanation.textContent =
+      (en ? "Your answer: " : "Ta réponse : ") +
+      (q.opts[chosen] ?? "—") +
+      (en ? " · Correct answer: " : " · Bonne réponse : ") +
+      q.opts[q.c] +
+      " — " +
+      (q.e || "");
+    row.append(title, explanation);
+    review.append(row);
+  });
+  grade.textContent =
+    (en ? "Review" : "Corrigé") +
+    " · " +
+    ((20 * state.cur.score) / qs.length).toFixed(1) +
+    "/20";
+  save();
+  updateHdrStats();
 }

@@ -1,6 +1,7 @@
 QDB[14] = {
   "0": [
     {
+      "uid": "fr-14-001",
       "q": "La dorsale médio-océanique est le siège de :",
       "opts": [
         "La subduction de la croûte océanique sous une plaque continentale voisine",
@@ -12,6 +13,7 @@ QDB[14] = {
       "e": "Les dorsales (longueur totale ~70 000 km) produisent ~3 km² de plancher océanique par an par accrétion magmatique et hydrothermale."
     },
     {
+      "uid": "fr-14-002",
       "q": "La plateforme continentale (shelf) se caractérise par :",
       "opts": [
         "Une profondeur de 200–2000 m, correspondant à la zone bathyale supérieure",
@@ -23,6 +25,7 @@ QDB[14] = {
       "e": "Le shelf est le prolongement sous-marin du continent — riche en ressources (pétrole, gaz, minéraux, pêche), il couvre ~8% de la surface océanique."
     },
     {
+      "uid": "fr-14-003",
       "q": "Les fumeurs noirs hydrothermaux émettent des fluides riches en :",
       "opts": [
         "Oxygène dissous, provenant de l'eau de mer froide infiltrée dans la croûte",
@@ -34,6 +37,7 @@ QDB[14] = {
       "e": "Les fluides hydrothermaux lessivés la croûte basaltique précipitent des amas sulfurés (VMS) riches en Cu-Zn-Fe à leur contact avec l'eau de mer froide."
     },
     {
+      "uid": "fr-14-004",
       "q": "La salinité moyenne des océans est d'environ :",
       "opts": [
         "Environ 10 g/kg, comme l'eau saumâtre d'un estuaire",
@@ -45,6 +49,7 @@ QDB[14] = {
       "e": "La salinité océanique est quasi-constante à 35 g/kg (variations 33–37 PSU selon les régions) — un équilibre entre apports fluviaux, précipitations et évaporation."
     },
     {
+      "uid": "fr-14-005",
       "q": "Le courant circum-antarctique (ACC) est le courant océanique le plus puissant car :",
       "opts": [
         "Il circule sans obstacle terrestre autour de l'Antarctique, transportant ~140 Sv et contrôlant le climat global",
@@ -56,6 +61,7 @@ QDB[14] = {
       "e": "L'ACC (140 Sv = 140 × 10⁶ m³/s) est 100 fois plus important que tous les fleuves terrestres réunis — il redistribue la chaleur entre les océans."
     },
     {
+      "uid": "fr-14-006",
       "q": "Les sédiments pélagiques dominants dans les bassins océaniques profonds sont :",
       "opts": [
         "Les turbidites, déposées par des courants de densité issus du talus continental",
@@ -67,6 +73,7 @@ QDB[14] = {
       "e": "La CCD (~4,5 km) dissout les carbonates — en dessous, seule la silice des radiolaires persiste. Les argiles rouges s'accumulent dans les zones les plus profondes."
     },
     {
+      "uid": "fr-14-007",
       "q": "La propagation des tsunamis est régie par :",
       "opts": [
         "La vitesse du vent en surface, qui détermine la hauteur des vagues de tempête",
@@ -78,6 +85,7 @@ QDB[14] = {
       "e": "En eau profonde (h=4000 m) : c ≈ 200 m/s = 720 km/h. Les tsunamis ralentissent et amplifient leur hauteur en eau peu profonde."
     },
     {
+      "uid": "fr-14-008",
       "q": "Les nodules polymétalliques des grands fonds (Mn, Fe, Co, Ni, Cu) se trouvent principalement dans :",
       "opts": [
         "Les dorsales médio-océaniques, où le volcanisme actif empêche leur accumulation",
@@ -89,6 +97,7 @@ QDB[14] = {
       "e": "La zone de Clarion-Clipperton (Pacifique) concentre les plus grandes ressources de nodules — leur exploitation soulève des enjeux environnementaux majeurs."
     },
     {
+      "uid": "fr-14-009",
       "q": "La thermocline saisonnière dans les océans tempérés se forme en raison de :",
       "opts": [
         "Des vents violents en hiver, qui homogénéisent la colonne d'eau sur toute sa profondeur",
@@ -100,6 +109,7 @@ QDB[14] = {
       "e": "La thermocline permanente (~200–1000 m) sépare les eaux chaudes de surface des eaux froides profondes — la saisonnière se développe et disparaît chaque année."
     },
     {
+      "uid": "fr-14-010",
       "q": "La circulation thermohaline globale (Conveyor Belt) est entraînée par :",
       "opts": [
         "Le vent seul, qui entraîne uniquement la circulation de surface des océans",
@@ -111,6 +121,7 @@ QDB[14] = {
       "e": "La NADW et l'AABW plongent et alimentent la circulation abyssale globale — perturbée par le réchauffement climatique, elle menace le transport de chaleur vers l'Europe du Nord."
     },
     {
+      "uid": "fr-14-011",
       "q": "L'acidification des océans correspond à :",
       "opts": [
         "La basification des océans, provoquée par la dissolution du carbonate de calcium",
@@ -122,6 +133,7 @@ QDB[14] = {
       "e": "L'acidification menace les organismes calcifiants (coraux, mollusques, ptéropodes) par dissolution de l'aragonite et de la calcite à des profondeurs croissantes."
     },
     {
+      "uid": "fr-14-012",
       "q": "L'upwelling côtier (remontée d'eaux profondes froides) se produit quand :",
       "opts": [
         "Les marées sont très fortes, générant un brassage vertical intense de la colonne d'eau",
@@ -133,6 +145,7 @@ QDB[14] = {
       "e": "Les zones d'upwelling (Pérou, Namibie, Californie, Maroc) sont les plus productives — elles abritent >25% des captures mondiales de poissons malgré <1% de la surface océanique."
     },
     {
+      "uid": "fr-14-013",
       "q": "Les canyons sous-marins sont principalement contrôlés par :",
       "opts": [
         "Les courants de fond contouritiques uniquement, parallèles aux isobathes de la marge",
@@ -144,6 +157,7 @@ QDB[14] = {
       "e": "Les canyons sous-marins (ex. Congo, La Jolla) canalisent les sédiments du plateau aux bassins profonds — ce sont les principales voies de transfert sédimentaire marge-bassin."
     },
     {
+      "uid": "fr-14-014",
       "q": "La vitesse d'expansion des dorsales médio-océaniques varie de :",
       "opts": [
         "2–4 cm/an pour toutes les dorsales, quelle que soit leur position géographique",
@@ -157,6 +171,7 @@ QDB[14] = {
   ],
   "1": [
     {
+      "uid": "fr-14-015",
       "q": "Une fosse océanique correspond à une dépression allongée du fond marin formée par :",
       "opts": [
         "Le retrait d'un glacier continental qui creuse une vallée sous-marine",
@@ -168,6 +183,7 @@ QDB[14] = {
       "e": "Les fosses océaniques marquent la zone où une plaque océanique plonge sous une plaque adjacente, créant les plus grandes profondeurs des océans."
     },
     {
+      "uid": "fr-14-016",
       "q": "La fosse des Mariannes, la plus profonde du monde, atteint une profondeur d'environ :",
       "opts": [
         "2 000 m",
@@ -179,6 +195,7 @@ QDB[14] = {
       "e": "Le point le plus profond de la fosse des Mariannes (Challenger Deep) avoisine 11 000 m, bien plus que l'altitude de l'Everest."
     },
     {
+      "uid": "fr-14-017",
       "q": "Le glacis continental (continental rise) désigne :",
       "opts": [
         "La zone abrupte reliant directement le plateau continental à la plaine abyssale",
@@ -190,6 +207,7 @@ QDB[14] = {
       "e": "Le glacis prolonge le talus continental par une pente très douce où s'accumulent les sédiments transportés depuis le continent, notamment par les courants de turbidité."
     },
     {
+      "uid": "fr-14-018",
       "q": "Les basaltes en coussins (pillow lavas), typiques du plancher océanique, se forment par :",
       "opts": [
         "Le refroidissement lent d'un magma emprisonné en profondeur sous plusieurs kilomètres de roche",
@@ -201,6 +219,7 @@ QDB[14] = {
       "e": "Au contact de l'eau froide, la surface de la lave se fige instantanément en une croûte vitreuse qui se boursoufle en lobes arrondis empilés, donnant la structure en coussins."
     },
     {
+      "uid": "fr-14-019",
       "q": "Un courant de turbidité est :",
       "opts": [
         "Un courant marin de surface entraîné par les vents dominants",
@@ -212,6 +231,7 @@ QDB[14] = {
       "e": "Un courant de turbidité est un mélange eau-sédiments plus dense que l'eau environnante, qui s'écoule sous l'effet de la gravité le long des pentes, talus et canyons sous-marins."
     },
     {
+      "uid": "fr-14-020",
       "q": "Les sédiments hémipélagiques se distinguent des sédiments pélagiques par :",
       "opts": [
         "Une origine exclusivement volcanique du sédiment, sans aucun apport biogène",
@@ -223,6 +243,7 @@ QDB[14] = {
       "e": "Contrairement aux sédiments pélagiques (loin des côtes, essentiellement biogènes), les sédiments hémipélagiques mêlent apports terrigènes fins et particules biogènes près des marges continentales."
     },
     {
+      "uid": "fr-14-021",
       "q": "Les encroûtements cobaltifères (ferromanganèse) se forment principalement :",
       "opts": [
         "Sur les flancs rocheux des volcans sous-marins et guyots, par précipitation lente à partir de l'eau de mer",
@@ -234,6 +255,7 @@ QDB[14] = {
       "e": "Ces encroûtements se déposent lentement (quelques millimètres par million d'années) sur les substrats rocheux exposés des flancs de volcans sous-marins, enrichis en cobalt, nickel et manganèse."
     },
     {
+      "uid": "fr-14-022",
       "q": "La rupture de pente (shelf break), qui marque la limite entre le plateau continental et le talus, se situe généralement autour de :",
       "opts": [
         "2 000 m de profondeur",
@@ -245,6 +267,7 @@ QDB[14] = {
       "e": "Le rebord du plateau continental (shelf break) se situe en moyenne vers 130–200 m de profondeur ; au-delà, la pente s'accentue nettement pour former le talus continental."
     },
     {
+      "uid": "fr-14-023",
       "q": "Les sulfures massifs hydrothermaux se différencient des nodules polymétalliques car ils :",
       "opts": [
         "Se forment aussi par précipitation lente directement dans les sédiments abyssaux",
@@ -256,6 +279,7 @@ QDB[14] = {
       "e": "Les sulfures massifs se déposent rapidement autour des fumeurs noirs, sur roche volcanique, alors que les nodules croissent très lentement sur les sédiments des plaines abyssales."
     },
     {
+      "uid": "fr-14-024",
       "q": "Le forage scientifique océanique moderne utilise des navires comme le JOIDES Resolution pour :",
       "opts": [
         "Cartographier uniquement la surface de l'océan par satellite",
@@ -267,6 +291,7 @@ QDB[14] = {
       "e": "Les navires de forage scientifique comme le JOIDES Resolution extraient des carottes continues de sédiments et de roches, archives précieuses de l'histoire de la Terre."
     },
     {
+      "uid": "fr-14-025",
       "q": "La faille transformante connecte deux segments de dorsale en :",
       "opts": [
         "Une zone de subduction, où la croûte océanique plonge sous une plaque adjacente",
@@ -278,6 +303,7 @@ QDB[14] = {
       "e": "Les failles transformantes (Wilson 1965) conservent la longueur de la dorsale et créent des zones de fractures perpendiculaires à l'axe de la dorsale."
     },
     {
+      "uid": "fr-14-026",
       "q": "Le cycle du carbone océanique implique une pompe biologique qui :",
       "opts": [
         "Transfère le carbone de la surface vers les profondeurs via la photosynthèse, la mort et la reminéralisation de la matière organique",
@@ -289,6 +315,7 @@ QDB[14] = {
       "e": "La pompe biologique exporte du carbone organique de la surface vers les profondeurs via la photosynthèse, la mort et la sédimentation, mais moins de 1% de la production primaire de surface atteint finalement le fond océanique, le reste étant reminéralisé dans la colonne d'eau."
     },
     {
+      "uid": "fr-14-027",
       "q": "Les hydrates de gaz (clathrates) se forment dans les sédiments marins :",
       "opts": [
         "Uniquement dans les dorsales hydrothermales, sous l'effet direct de la chaleur magmatique",
@@ -300,6 +327,7 @@ QDB[14] = {
       "e": "Les hydrates contiennent environ deux fois le carbone des réserves conventionnelles d'hydrocarbures. Leur zone de stabilité se situe généralement au-delà de 300–500 m de profondeur ; leur déstabilisation par réchauffement pourrait libérer progressivement du CH₄."
     },
     {
+      "uid": "fr-14-028",
       "q": "Le niveau marin relatif résulte de la combinaison de :",
       "opts": [
         "L'eustatisme (volume des océans), la tectonique régionale, l'isostasie et la compaction sédimentaire locale",
@@ -311,6 +339,7 @@ QDB[14] = {
       "e": "Le niveau relatif peut monter même si le niveau eustasique global baisse (si la subsidence locale est forte) — crucial pour la gestion du risque côtier."
     },
     {
+      "uid": "fr-14-029",
       "q": "La classification des marges continentales distingue :",
       "opts": [
         "Les marges chaudes et les marges froides, une distinction fondée sur la seule température de l'eau de surface",
@@ -324,6 +353,7 @@ QDB[14] = {
   ],
   "2": [
     {
+      "uid": "fr-14-030",
       "q": "La zone de Wadati-Benioff, définie par l'alignement des foyers sismiques, permet de :",
       "opts": [
         "Localiser l'axe des dorsales médio-océaniques en expansion",
@@ -335,6 +365,7 @@ QDB[14] = {
       "e": "Les séismes s'alignent selon un plan incliné qui marque la trajectoire de la plaque subduite, de la fosse jusqu'à plusieurs centaines de kilomètres de profondeur."
     },
     {
+      "uid": "fr-14-031",
       "q": "Le prisme d'accrétion, à l'avant d'une zone de subduction, résulte :",
       "opts": [
         "De l'accumulation et du plissement des sédiments raclés sur la plaque plongeante",
@@ -346,6 +377,7 @@ QDB[14] = {
       "e": "Une partie des sédiments portés par la plaque océanique subduite est raclée et empilée en écailles chevauchantes, formant un prisme sédimentaire déformé côté plaque supérieure."
     },
     {
+      "uid": "fr-14-032",
       "q": "Lors de la formation d'une marge passive par rifting, la subsidence initiale rapide (phase syn-rift) est suivie par :",
       "opts": [
         "Une subsidence thermique plus lente, liée au refroidissement progressif de la lithosphère amincie",
@@ -357,6 +389,7 @@ QDB[14] = {
       "e": "Après l'amincissement crustal syn-rift, la lithosphère refroidit et se contracte, produisant une subsidence thermique plus lente et régulière en phase post-rift."
     },
     {
+      "uid": "fr-14-033",
       "q": "Les dépôts contouritiques (contourites) se distinguent des turbidites par :",
       "opts": [
         "Un dépôt par des courants de fond parallèles aux isobathes, plutôt que par un écoulement gravitaire perpendiculaire à la pente",
@@ -368,6 +401,7 @@ QDB[14] = {
       "e": "Les contourites résultent de courants de fond géostrophiques qui remanient les sédiments parallèlement à la pente, alors que les turbidites résultent d'écoulements gravitaires perpendiculaires à la pente."
     },
     {
+      "uid": "fr-14-034",
       "q": "La diagenèse précoce des sédiments marins correspond :",
       "opts": [
         "Les transformations physico-chimiques du sédiment après son dépôt, avant tout métamorphisme",
@@ -379,6 +413,7 @@ QDB[14] = {
       "e": "La diagenèse précoce regroupe les processus de compaction, dissolution et cimentation qui transforment le sédiment meuble en roche, dès les premiers mètres sous l'interface eau-sédiment."
     },
     {
+      "uid": "fr-14-035",
       "q": "Le volcanisme des arcs insulaires associés à la subduction résulte principalement de :",
       "opts": [
         "La fusion partielle du coin mantellique sus-jacent, hydraté par des fluides",
@@ -390,6 +425,7 @@ QDB[14] = {
       "e": "La déshydratation de la plaque plongeante libère des fluides qui abaissent le point de fusion du coin mantellique sus-jacent, générant les magmas des arcs volcaniques."
     },
     {
+      "uid": "fr-14-036",
       "q": "La croissance des nodules polymétalliques sur les plaines abyssales est estimée à :",
       "opts": [
         "Plusieurs mètres par siècle, un rythme comparable à celui d'un delta fluviatile",
@@ -401,6 +437,7 @@ QDB[14] = {
       "e": "Les nodules polymétalliques croissent extrêmement lentement, de l'ordre de quelques millimètres par million d'années, par précipitation hydrogénétique à partir de l'eau de mer."
     },
     {
+      "uid": "fr-14-037",
       "q": "Les guyots, sommets plats de volcans sous-marins décrits par Harry Hess, résultent de :",
       "opts": [
         "L'érosion sommitale d'anciennes îles volcaniques par les vagues, suivie de leur subsidence thermique progressive",
@@ -412,6 +449,7 @@ QDB[14] = {
       "e": "Les guyots sont d'anciens volcans dont le sommet, aplani par l'érosion marine près de la surface, s'est ensuite enfoncé sous le niveau de la mer par subsidence thermique de la lithosphère océanique vieillissante."
     },
     {
+      "uid": "fr-14-038",
       "q": "La circulation hydrothermale convective à l'origine des sulfures massifs implique :",
       "opts": [
         "Une simple percolation d'eau douce continentale à travers la croûte océanique fracturée",
@@ -423,6 +461,7 @@ QDB[14] = {
       "e": "L'eau de mer s'infiltre dans la croûte fracturée, se réchauffe à proximité de la chambre magmatique, lessive les métaux de la roche encaissante, puis remonte et précipite des sulfures au contact de l'eau froide."
     },
     {
+      "uid": "fr-14-039",
       "q": "Le prisme d'accrétion et le volcanisme d'arc définissent ensemble une marge active car :",
       "opts": [
         "Ces deux éléments résultent directement de la subduction d'une plaque océanique sous une autre plaque",
@@ -434,6 +473,7 @@ QDB[14] = {
       "e": "Une marge active associe typiquement fosse, prisme d'accrétion et arc volcanique, tous générés par la subduction d'une plaque océanique — contrairement aux marges passives, non sismiques et sans volcanisme actif."
     },
     {
+      "uid": "fr-14-040",
       "q": "La cartographie des fonds marins par sonar multifaisceaux (MBES) mesure :",
       "opts": [
         "La composition chimique des sédiments, déterminée par prélèvement direct au fond",
@@ -445,6 +485,7 @@ QDB[14] = {
       "e": "Le MBES (ex. Kongsberg EM122 pour les grands fonds) couvre une largeur ≈ 4× la profondeur et résout la bathymétrie à ±0,1% de la profondeur."
     },
     {
+      "uid": "fr-14-041",
       "q": "Le budget sédimentaire d'un delta requiert de quantifier :",
       "opts": [
         "Uniquement l'apport fluviatile, sans tenir compte de la redistribution côtière",
@@ -456,6 +497,7 @@ QDB[14] = {
       "e": "Les grands deltas (Mississippi, Mékong, Nil) subissent une crise majeure : diminution des apports sédimentaires (barrages) + subsidence + montée des eaux → submersion."
     },
     {
+      "uid": "fr-14-042",
       "q": "La structure de la croûte océanique (ophiolite complète) se subdivise de haut en bas en :",
       "opts": [
         "Péridotites → gabbros → basaltes → sédiments, séquence inversée par rapport à l'ordre réel de mise en place",
@@ -467,6 +509,7 @@ QDB[14] = {
       "e": "La séquence ophiolitique (Penrose 1972) : couche 1 (sédiments), 2A (basaltes), 2B (dykes), 3 (gabbros), manteau (harzburgites)."
     },
     {
+      "uid": "fr-14-043",
       "q": "L'isostasie glaciaire (rebond post-glaciaire) en Scandinavie résulte de :",
       "opts": [
         "La subduction de la croûte baltique sous le bouclier scandinave",
@@ -478,6 +521,7 @@ QDB[14] = {
       "e": "La fonte des inlandsis (~10 km d'épaisseur) soulage le manteau asthénosphérique qui remonte lentement — la Scandinavie monte encore 8 mm/an."
     },
     {
+      "uid": "fr-14-044",
       "q": "La tectonique en transtension crée des bassins pull-apart caractérisés par :",
       "opts": [
         "Une subsidence rapide en traction entre deux failles décrochantes, produisant des bassins rhomboïques",
@@ -489,6 +533,7 @@ QDB[14] = {
       "e": "Les bassins pull-apart (ex. Mer Morte, Golf de Corinthe) se développent aux relais extensifs des failles décrochantes — avec des vitesses de subsidence > 1 mm/an."
     },
     {
+      "uid": "fr-14-045",
       "q": "L'interface sédiment-eau (SWI) contrôle les cycles biogéochimiques car :",
       "opts": [
         "La SWI ne serait pertinente qu'en zones côtières, sans aucun rôle en milieu océanique profond",
@@ -500,6 +545,7 @@ QDB[14] = {
       "e": "La SWI est le siège des gradients chimiques les plus intenses de l'océan — les flux de NO₃⁻, PO₄³⁻, NH₄⁺, H₂S et CH₄ à travers cette interface régulent la productivité océanique."
     },
     {
+      "uid": "fr-14-046",
       "q": "Le projet IODP contribue à la géologie marine en :",
       "opts": [
         "Cartographiant uniquement les dorsales médio-océaniques par sonar multifaisceaux",
@@ -511,6 +557,7 @@ QDB[14] = {
       "e": "IODP (successeur d'ODP et DSDP) a foré >4000 sites depuis 1968, révolutionnant la compréhension de l'histoire climatique, de la tectonique des plaques et de la biosphère profonde."
     },
     {
+      "uid": "fr-14-047",
       "q": "La biosphère profonde dans les sédiments et roches du fond océanique représente :",
       "opts": [
         "< 0,01% de la biomasse, un rôle jugé négligeable dans les cycles biogéochimiques",
@@ -524,6 +571,7 @@ QDB[14] = {
   ],
   "3": [
     {
+      "uid": "fr-14-048",
       "q": "Dans un prisme d'accrétion, le bilan de masse à long terme peut basculer vers l'érosion tectonique lorsque :",
       "opts": [
         "La plaque supérieure incorpore systématiquement tous les sédiments de la plaque plongeante, sans aucune perte",
@@ -535,6 +583,7 @@ QDB[14] = {
       "e": "Quand les apports sédimentaires sont faibles (marge affamée), la subduction peut raboter la base de la plaque supérieure (érosion tectonique) plutôt que d'accréter des sédiments, entraînant un recul du front de marge (ex. marge péruvienne)."
     },
     {
+      "uid": "fr-14-049",
       "q": "Le modèle de McKenzie (1978) décrit la subsidence d'une marge passive à partir d'un facteur d'étirement β qui contrôle :",
       "opts": [
         "Uniquement la vitesse d'expansion ultérieure de la dorsale médio-océanique associée",
@@ -546,6 +595,7 @@ QDB[14] = {
       "e": "Le facteur β (rapport épaisseur initiale/finale de la croûte) détermine à la fois la subsidence mécanique immédiate liée à l'amincissement et l'ampleur de la subsidence thermique qui se poursuit pendant des dizaines de millions d'années."
     },
     {
+      "uid": "fr-14-050",
       "q": "La zonation métallogénique observée dans les amas sulfurés hydrothermaux montre typiquement :",
       "opts": [
         "Une distribution aléatoire des métaux, sans aucune relation avec la distance à l'évent",
@@ -557,6 +607,7 @@ QDB[14] = {
       "e": "Le gradient thermique décroissant depuis l'évent contrôle la précipitation successive des sulfures : chalcopyrite (Cu) à haute température près du conduit, sphalérite (Zn) et galène à plus basse température en périphérie."
     },
     {
+      "uid": "fr-14-051",
       "q": "Les variations de la profondeur de compensation des carbonates (CCD) au cours du temps géologique renseignent sur :",
       "opts": [
         "Les paléo-équilibres entre production carbonatée, dissolution et circulation océanique profonde",
@@ -568,6 +619,7 @@ QDB[14] = {
       "e": "Les remontées et descentes de la CCD, enregistrées dans les séquences sédimentaires, tracent l'évolution du bilan carbonaté océanique (production, dissolution, circulation profonde) au cours des temps géologiques."
     },
     {
+      "uid": "fr-14-052",
       "q": "L'interprétation sismique multitrace des systèmes turbiditiques profonds permet d'identifier :",
       "opts": [
         "Uniquement la composition minéralogique exacte des sédiments par analyse des ondes",
@@ -579,6 +631,7 @@ QDB[14] = {
       "e": "La sismique réflexion 3D révèle l'architecture des systèmes turbiditiques profonds (chenaux méandriformes, levées, lobes distaux), essentielle pour comprendre le transfert sédimentaire vers les bassins profonds."
     },
     {
+      "uid": "fr-14-053",
       "q": "Le forage océanique avec système de riser (ex. navire Chikyu), par rapport au forage riserless (ex. JOIDES Resolution), permet :",
       "opts": [
         "Un forage plus profond sous le plancher océanique, avec circulation contrôlée de la boue de forage et gestion de la pression",
@@ -590,6 +643,7 @@ QDB[14] = {
       "e": "Le système de riser relie le navire au fond et permet de faire circuler la boue de forage en circuit fermé, contrôlant la pression et autorisant des forages plus profonds et plus stables que le forage riserless."
     },
     {
+      "uid": "fr-14-054",
       "q": "La théorie de Darwin sur la subsidence des atolls et guyots, confirmée par les forages du XXe siècle, propose que :",
       "opts": [
         "Un volcan océanique s'enfonce progressivement tandis que les coraux poursuivent leur croissance vers la surface, jusqu'à ce que la subsidence l'emporte",
@@ -601,6 +655,7 @@ QDB[14] = {
       "e": "Selon Darwin, un volcan océanique émergé s'enfonce lentement par subsidence thermique ; si la croissance récifale suit ce rythme, elle forme un atoll, mais si elle est dépassée, le récif est submergé, laissant un guyot."
     },
     {
+      "uid": "fr-14-055",
       "q": "Le décollement basal d'un prisme d'accrétion correspond à :",
       "opts": [
         "Une faille normale qui accommode uniquement l'extension au sommet du prisme",
@@ -612,6 +667,7 @@ QDB[14] = {
       "e": "Le décollement basal est la surface de détachement le long de laquelle les sédiments sont raclés et empilés en écailles au-dessus de la plaque plongeante, structurant l'ensemble du prisme d'accrétion."
     },
     {
+      "uid": "fr-14-056",
       "q": "Les dérives sédimentaires contouritiques (contourite drifts) fournissent des archives précieuses car elles enregistrent :",
       "opts": [
         "Uniquement les événements volcaniques ponctuels affectant la région, sans continuité temporelle",
@@ -623,6 +679,7 @@ QDB[14] = {
       "e": "Les dérives contouritiques, façonnées par des courants de fond persistants, enregistrent en continu les variations de la circulation thermohaline profonde au cours du temps géologique."
     },
     {
+      "uid": "fr-14-057",
       "q": "La magnétostratigraphie combinée à la biostratigraphie des carottes marines permet d'établir :",
       "opts": [
         "Une échelle des temps géologiques calée par les inversions magnétiques et les biozones fossiles",
@@ -634,6 +691,7 @@ QDB[14] = {
       "e": "En croisant les inversions du champ magnétique enregistrées dans le sédiment (magnétostratigraphie) avec les successions de faunes et flores fossiles (biostratigraphie), on construit une échelle des temps géologiques précise et corrélable globalement."
     },
     {
+      "uid": "fr-14-058",
       "q": "La géochimie des basaltes de rides médio-océaniques (MORB) montre des rapports ⁸⁷Sr/⁸⁶Sr faibles (~0,703) indiquant :",
       "opts": [
         "Une contamination crustale, qui enrichirait le magma en éléments radiogéniques",
@@ -645,6 +703,7 @@ QDB[14] = {
       "e": "Les MORB (N-MORB, E-MORB) échantillonnent le manteau supérieur appauvri. La distinction avec les OIB révèle l'hétérogénéité mantellique."
     },
     {
+      "uid": "fr-14-059",
       "q": "La modélisation numérique de la dispersion des sédiments fins en zone côtière utilise :",
       "opts": [
         "Des modèles 1D uniquement, limités à un profil vertical sans variation spatiale",
@@ -656,6 +715,7 @@ QDB[14] = {
       "e": "ROMS (Regional Ocean Modeling System) et Delft3D résolvent les équations 3D couplées au transport sédimentaire pour prédire les zones de dépôt et d'érosion côtière."
     },
     {
+      "uid": "fr-14-060",
       "q": "L'anomalie de Bouger en milieu marin mesure les variations de gravité corrigées de :",
       "opts": [
         "La rotation de la Terre uniquement, via la correction de latitude standard",
@@ -667,6 +727,7 @@ QDB[14] = {
       "e": "L'anomalie de Bouger marine révèle les contrastes de densité de la croûte — bassins sédimentaires (anomalie négative), croûte mafique ou ophiolites (anomalie positive)."
     },
     {
+      "uid": "fr-14-061",
       "q": "La dispersion granulométrique des sédiments en eau profonde suit souvent une loi :",
       "opts": [
         "Gaussienne parfaite, avec une moyenne et un écart-type constants quel que soit le milieu",
@@ -678,6 +739,7 @@ QDB[14] = {
       "e": "La loi log-normale décrit bien les sédiments monomodaux ; la bimodalité indique souvent des mélanges de deux populations de taille (turbidite fine + hémipélagique)."
     },
     {
+      "uid": "fr-14-062",
       "q": "La reconstitution paléobathymétrique utilise :",
       "opts": [
         "La loi d'approfondissement thermique des dorsales (d = d₀ + k√age), les proxies d'assemblages fossiles et les marqueurs de CCD",
@@ -689,6 +751,7 @@ QDB[14] = {
       "e": "La loi de Parsons-Sclater (d ≈ 2500 + 350√t en m) et les assemblages de foraminifères benthiques permettent de reconstituer la profondeur des bassins au cours du temps."
     },
     {
+      "uid": "fr-14-063",
       "q": "Les Large Igneous Provinces (LIP) sous-marines sont importantes pour les extinctions car :",
       "opts": [
         "Les LIP créent uniquement de nouvelles îles, sans effet sur la composition atmosphérique",
@@ -700,6 +763,7 @@ QDB[14] = {
       "e": "Les LIP (>10⁶ km³ de basaltes en <1 Ma) sont corrélés avec plusieurs événements anoxiques océaniques (OAE) et extinctions biologiques (ex. Kerguelen, Deccan, CAMP)."
     },
     {
+      "uid": "fr-14-064",
       "q": "La discrimination entre volcanisme de point chaud (OIB) et MORB par la géochimie est basée sur :",
       "opts": [
         "Uniquement la teneur en SiO₂, qui ne varie guère entre ces deux types de basaltes océaniques",
@@ -713,6 +777,7 @@ QDB[14] = {
   ],
   "4": [
     {
+      "uid": "fr-14-065",
       "q": "L'érosion tectonique aux marges convergentes affamées en sédiments (ex. marge péruvienne), comparée à l'accrétion sédimentaire des marges bien alimentées (ex. Nankai), illustre :",
       "opts": [
         "Que toutes les marges convergentes accrètent systématiquement la totalité des sédiments entrants, sans exception",
@@ -724,6 +789,7 @@ QDB[14] = {
       "e": "La comparaison de marges convergentes contrastées montre que le régime du forearc (accrétion ou érosion tectonique) dépend en grande partie du volume de sédiments disponible à la fosse, modulant le bilan de masse à long terme de la marge."
     },
     {
+      "uid": "fr-14-066",
       "q": "L'hypothèse d'un lien entre déstabilisation des hydrates de méthane et glissements sous-marins de grande ampleur (comme celui de Storegga) repose sur :",
       "opts": [
         "La certitude que seule la dissociation des hydrates explique tout l'événement, sans autre facteur",
@@ -735,6 +801,7 @@ QDB[14] = {
       "e": "La dissociation des hydrates de méthane peut fragiliser le sédiment en réduisant sa résistance au cisaillement, ce qui en fait un facteur déstabilisant potentiel parmi d'autres (surpression, séismes, charge glaciaire) invoqués pour expliquer de grands glissements sous-marins comme Storegga."
     },
     {
+      "uid": "fr-14-067",
       "q": "Une subduction à faible pendage (flat-slab subduction) a pour conséquence caractéristique :",
       "opts": [
         "Une intensification du volcanisme d'arc, localisé exactement au-dessus de la fosse",
@@ -746,6 +813,7 @@ QDB[14] = {
       "e": "Quand la plaque plongeante progresse presque horizontalement sous la plaque supérieure, le coin mantellique asthénosphérique est réduit ou supprimé, ce qui atténue ou éteint le volcanisme d'arc et déplace la déformation loin de la fosse."
     },
     {
+      "uid": "fr-14-068",
       "q": "Les courbes isotopiques du δ¹⁸O des foraminifères benthiques (courbe de Zachos) construites à partir de carottes océaniques profondes retracent principalement :",
       "opts": [
         "Les variations couplées du volume des glaces continentales et de la température des eaux profondes au cours du Cénozoïque",
@@ -757,6 +825,7 @@ QDB[14] = {
       "e": "Le δ¹⁸O des foraminifères benthiques combine un signal de température de l'eau profonde et un signal de volume des glaces continentales, permettant de reconstituer l'évolution climatique du Cénozoïque (courbe de Zachos et al.)."
     },
     {
+      "uid": "fr-14-069",
       "q": "Le programme de forage NanTroSEIZE (IODP), mené dans la fosse de Nankai, vise principalement à :",
       "opts": [
         "Étudier la structure du prisme d'accrétion et les processus de la zone sismogénique à l'origine des grands séismes de subduction",
@@ -768,6 +837,7 @@ QDB[14] = {
       "e": "NanTroSEIZE fore à travers le prisme d'accrétion de Nankai pour instrumenter et comprendre directement la zone sismogénique responsable des séismes majeurs de subduction, un objectif unique parmi les programmes de forage océanique."
     },
     {
+      "uid": "fr-14-070",
       "q": "Les ophiolites de Chypre (complexe du Troodos), riches en gisements de sulfures massifs, sont étudiées comme :",
       "opts": [
         "Des analogues fossiles de croûte océanique, révélant des systèmes hydrothermaux anciens semblables aux fumeurs noirs",
@@ -779,6 +849,7 @@ QDB[14] = {
       "e": "Les ophiolites du Troodos, fragments de croûte océanique obductés sur le continent, exposent à l'affleurement des amas sulfurés hydrothermaux fossiles, analogues directs des sulfures massifs actuels observés aux dorsales."
     },
     {
+      "uid": "fr-14-071",
       "q": "Les réflecteurs divergents vers le large (Seaward Dipping Reflectors, SDR), observés sur certaines marges passives volcaniques, correspondent à :",
       "opts": [
         "Des empilements de coulées basaltiques subaériennes à sous-marines émises lors d'un rifting fortement magmatique",
@@ -790,6 +861,7 @@ QDB[14] = {
       "e": "Les SDR résultent d'empilements successifs de coulées basaltiques, émises en contexte de rifting riche en magma, qui basculent progressivement vers le large lors de la subsidence de la marge volcanique."
     },
     {
+      "uid": "fr-14-072",
       "q": "Le débat historique sur l'origine des guyots (sommets plats de volcans sous-marins), tranché par les forages du milieu du XXe siècle, opposait principalement :",
       "opts": [
         "Une origine par érosion sommitale suivie de subsidence, à une origine par simple aplanissement sédimentaire sans subsidence",
@@ -801,6 +873,7 @@ QDB[14] = {
       "e": "Les forages ont confirmé l'hypothèse de Hess : les guyots sont d'anciens volcans érodés près de la surface puis subsidés, plutôt que de simples reliefs aplanis par sédimentation sans mouvement vertical."
     },
     {
+      "uid": "fr-14-073",
       "q": "L'enregistrement sédimentaire du Maximum Thermique Paléocène-Éocène (PETM) dans les séries pélagiques profondes se caractérise notamment par :",
       "opts": [
         "Un niveau de dissolution carbonatée marquant une remontée transitoire de la CCD",
@@ -812,6 +885,7 @@ QDB[14] = {
       "e": "Le PETM (~56 Ma) est marqué dans les carottes océaniques profondes par un horizon de dissolution carbonatée, résultant d'une remontée rapide de la CCD sous l'effet d'un apport massif de carbone qui a acidifié l'océan."
     },
     {
+      "uid": "fr-14-074",
       "q": "La comparaison des budgets de subsidence entre marges volcaniques (riches en SDR) et marges non volcaniques (amagmatiques) montre que :",
       "opts": [
         "Les deux types de marges présentent une subsidence et une structure crustale identiques",
@@ -823,6 +897,7 @@ QDB[14] = {
       "e": "L'ampleur du magmatisme syn-rift conditionne l'épaisseur et la nature de la croûte formée, ce qui module ensuite la trajectoire de subsidence thermique post-rift, différente entre marges volcaniques et marges amagmatiques."
     },
     {
+      "uid": "fr-14-075",
       "q": "La convection mantellique à grande échelle contrôle la géologie marine en dictant :",
       "opts": [
         "Uniquement la localisation des séismes, sans lien avec la topographie des fonds",
@@ -834,6 +909,7 @@ QDB[14] = {
       "e": "La topographie dynamique (soulèvement mantellique) peut varier de ±1 km — elle biaise les reconstructions du niveau marin et la géomorphologie des marges."
     },
     {
+      "uid": "fr-14-076",
       "q": "Le paradoxe de la composition des MORB versus le manteau primitif indique :",
       "opts": [
         "Que le manteau serait totalement homogène, avec une composition uniforme identique à toutes les profondeurs",
@@ -845,6 +921,7 @@ QDB[14] = {
       "e": "L'hétérogénéité du manteau (réservoirs HIMU, EM1, EM2, DMM, FOZO) est cartographiée via les isotopes Sr-Nd-Pb-Hf des basaltes — mémoire du recyclage de la croûte sur des milliards d'années."
     },
     {
+      "uid": "fr-14-077",
       "q": "Les simulations de circulation océanique à résolution eddy-resolving (<1/10°) révèlent :",
       "opts": [
         "Un rôle majeur des tourbillons méso-échelle (10–300 km) dans le transport de chaleur et de matière organique",
@@ -856,6 +933,7 @@ QDB[14] = {
       "e": "Les tourbillons méso-échelle jouent un rôle majeur dans le transport de chaleur méridional (une part substantielle selon les régions, en particulier dans l'océan Austral) — leur résolution numérique a transformé la compréhension du mélange et du transport dans l'océan."
     },
     {
+      "uid": "fr-14-078",
       "q": "La migration vers l'ouest (westward drift) des plaques tectoniques est interprétée comme :",
       "opts": [
         "La résultante de la convection mantellique vers l'est, à l'origine d'un déplacement inverse des plaques",
@@ -867,6 +945,7 @@ QDB[14] = {
       "e": "La dérive vers l'ouest (Doglioni et al.) est controversée mais soutenue par l'asymétrie des fosses de subduction et la morphologie des dorsales Pacifique versus Atlantique."
     },
     {
+      "uid": "fr-14-079",
       "q": "L'estimation du budget sédimentaire global des océans (BQART de Syvitski & Milliman) estime :",
       "opts": [
         "La subsidence thermique d'un bassin, calculée en fonction de l'âge de la croûte océanique",
@@ -878,6 +957,7 @@ QDB[14] = {
       "e": "BQART : Qs = ω B Q^0.31 A^0.5 R T, où B intègre les facteurs anthropiques et lithologiques. Permet de prédire les apports sédimentaires mondiaux."
     },
     {
+      "uid": "fr-14-080",
       "q": "La déstabilisation des hydrates de gaz sous-marins par le réchauffement climatique pourrait :",
       "opts": [
         "Libérer progressivement du CH₄ en rétroaction positive, sans déstabilisation catastrophique immédiate selon les modèles actuels",
@@ -897,6 +977,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 0,
+      "uid": "en-14-001",
       "q": "The mid-ocean ridge is the site of:",
       "opts": [
         "Subduction of oceanic crust beneath a neighboring continental plate",
@@ -911,6 +992,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 1,
+      "uid": "en-14-002",
       "q": "The continental shelf is characterized by:",
       "opts": [
         "A depth of 200–2,000 m, corresponding to the upper bathyal zone",
@@ -925,6 +1007,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 2,
+      "uid": "en-14-003",
       "q": "Black smoker hydrothermal vents emit fluids rich in:",
       "opts": [
         "Dissolved oxygen, derived from cold seawater infiltrating the crust",
@@ -939,6 +1022,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 3,
+      "uid": "en-14-004",
       "q": "The average salinity of the oceans is approximately:",
       "opts": [
         "About 10 g/kg, like the brackish water of an estuary",
@@ -953,6 +1037,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 4,
+      "uid": "en-14-005",
       "q": "The Antarctic Circumpolar Current (ACC) is the most powerful ocean current because:",
       "opts": [
         "It flows unobstructed by land around Antarctica, transporting ~140 Sv and controlling global climate",
@@ -967,6 +1052,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 5,
+      "uid": "en-14-006",
       "q": "The dominant pelagic sediments in deep ocean basins are:",
       "opts": [
         "Turbidites, deposited by density currents originating from the continental slope",
@@ -981,6 +1067,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 6,
+      "uid": "en-14-007",
       "q": "Tsunami propagation is governed by:",
       "opts": [
         "Wind speed at the surface, which determines the height of storm waves",
@@ -995,6 +1082,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 7,
+      "uid": "en-14-008",
       "q": "Deep-sea polymetallic nodules (Mn, Fe, Co, Ni, Cu) are found mainly in:",
       "opts": [
         "Mid-ocean ridges, where active volcanism prevents their accumulation",
@@ -1009,6 +1097,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 8,
+      "uid": "en-14-009",
       "q": "Seasonal thermocline in temperate oceans forms due to:",
       "opts": [
         "Strong winter winds, which homogenize the water column over its entire depth",
@@ -1023,6 +1112,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 9,
+      "uid": "en-14-010",
       "q": "A transform fault connects two ridge segments by:",
       "opts": [
         "A subduction zone, where oceanic crust plunges beneath an adjacent plate",
@@ -1037,6 +1127,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 10,
+      "uid": "en-14-011",
       "q": "The global thermohaline circulation (the Conveyor Belt) is driven by:",
       "opts": [
         "Wind alone, which drives only the surface circulation of the oceans",
@@ -1051,6 +1142,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 11,
+      "uid": "en-14-012",
       "q": "The oceanic carbon cycle involves a biological pump that:",
       "opts": [
         "Transfers carbon from the surface to the depths via photosynthesis, death, and remineralization of organic matter",
@@ -1065,6 +1157,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 12,
+      "uid": "en-14-013",
       "q": "Ocean acidification corresponds to:",
       "opts": [
         "The basification of the oceans, caused by the dissolution of calcium carbonate",
@@ -1079,6 +1172,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 13,
+      "uid": "en-14-014",
       "q": "Seafloor mapping by multibeam sonar (MBES) measures:",
       "opts": [
         "The chemical composition of sediments, determined by direct sampling of the seafloor",
@@ -1093,6 +1187,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 14,
+      "uid": "en-14-015",
       "q": "Coastal upwelling (the rise of cold deep water) occurs when:",
       "opts": [
         "Tides are very strong, generating intense vertical mixing of the water column",
@@ -1107,6 +1202,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 15,
+      "uid": "en-14-016",
       "q": "Gas hydrates (clathrates) form in marine sediments:",
       "opts": [
         "Only in hydrothermal ridges, under the direct effect of magmatic heat",
@@ -1121,6 +1217,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 16,
+      "uid": "en-14-017",
       "q": "Submarine canyons are mainly controlled by:",
       "opts": [
         "Contour currents alone, flowing parallel to the isobaths of the margin",
@@ -1135,6 +1232,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 17,
+      "uid": "en-14-018",
       "q": "Relative sea level results from the combination of:",
       "opts": [
         "Eustasy (ocean volume), regional tectonics, isostasy, and local sediment compaction",
@@ -1149,6 +1247,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 18,
+      "uid": "en-14-019",
       "q": "The spreading rate of mid-ocean ridges ranges from:",
       "opts": [
         "2–4 cm/yr for all ridges, regardless of their geographic position",
@@ -1163,6 +1262,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 19,
+      "uid": "en-14-020",
       "q": "A delta's sediment budget requires quantifying:",
       "opts": [
         "Only fluvial input, without considering coastal redistribution",
@@ -1177,6 +1277,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 20,
+      "uid": "en-14-021",
       "q": "The structure of oceanic crust (complete ophiolite sequence) is subdivided from top to bottom into:",
       "opts": [
         "Peridotites → gabbros → basalts → sediments, a sequence inverted relative to the actual order of emplacement",
@@ -1191,6 +1292,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 21,
+      "uid": "en-14-022",
       "q": "The geochemistry of mid-ocean ridge basalts (MORB) shows low ⁸⁷Sr/⁸⁶Sr ratios (~0.703), indicating:",
       "opts": [
         "Crustal contamination, which would enrich the magma in radiogenic elements",
@@ -1205,6 +1307,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 22,
+      "uid": "en-14-023",
       "q": "Numerical modeling of fine sediment dispersion in coastal zones uses:",
       "opts": [
         "1D models only, limited to a vertical profile with no spatial variation",
@@ -1219,6 +1322,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 23,
+      "uid": "en-14-024",
       "q": "The Bouguer anomaly at sea measures gravity variations corrected for:",
       "opts": [
         "Earth's rotation only, via the standard latitude correction",
@@ -1233,6 +1337,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 24,
+      "uid": "en-14-025",
       "q": "The classification of continental margins distinguishes:",
       "opts": [
         "Warm margins and cold margins, a distinction based solely on surface water temperature",
@@ -1247,6 +1352,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 25,
+      "uid": "en-14-026",
       "q": "Grain-size dispersion of deep-water sediments often follows a:",
       "opts": [
         "Perfect Gaussian distribution, with a constant mean and standard deviation regardless of setting",
@@ -1261,6 +1367,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 26,
+      "uid": "en-14-027",
       "q": "Glacial isostasy (post-glacial rebound) in Scandinavia results from:",
       "opts": [
         "The subduction of the Baltic crust beneath the Scandinavian shield",
@@ -1275,6 +1382,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 27,
+      "uid": "en-14-028",
       "q": "Paleobathymetric reconstruction uses:",
       "opts": [
         "The thermal deepening law of ridges (d = d₀ + k√age), fossil assemblage proxies, and CCD markers",
@@ -1289,6 +1397,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 28,
+      "uid": "en-14-029",
       "q": "Transtensional tectonics creates pull-apart basins characterized by:",
       "opts": [
         "Rapid subsidence under tension between two strike-slip faults, producing rhomboidal basins",
@@ -1303,6 +1412,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 29,
+      "uid": "en-14-030",
       "q": "The sediment-water interface (SWI) controls biogeochemical cycles because:",
       "opts": [
         "The SWI would only be relevant in coastal zones, with no role in the deep ocean",
@@ -1317,6 +1427,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 30,
+      "uid": "en-14-031",
       "q": "Large-scale mantle convection controls marine geology by dictating:",
       "opts": [
         "Only the location of earthquakes, with no link to seafloor topography",
@@ -1331,6 +1442,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 31,
+      "uid": "en-14-032",
       "q": "The paradox of MORB composition versus the primitive mantle indicates:",
       "opts": [
         "That the mantle would be entirely homogeneous, with a uniform composition identical at all depths",
@@ -1345,6 +1457,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 32,
+      "uid": "en-14-033",
       "q": "The IODP project contributes to marine geology by:",
       "opts": [
         "Mapping only mid-ocean ridges by multibeam sonar",
@@ -1359,6 +1472,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 33,
+      "uid": "en-14-034",
       "q": "The deep biosphere in seafloor sediments and rocks represents:",
       "opts": [
         "<0.01% of biomass, a role considered negligible in biogeochemical cycles",
@@ -1373,6 +1487,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 34,
+      "uid": "en-14-035",
       "q": "Submarine Large Igneous Provinces (LIP) are important for extinction events because:",
       "opts": [
         "LIPs create only new islands, with no effect on atmospheric composition",
@@ -1387,6 +1502,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 35,
+      "uid": "en-14-036",
       "q": "Eddy-resolving ocean circulation simulations (<1/10°) reveal:",
       "opts": [
         "A major role of mesoscale eddies (10–300 km) in the transport of heat and organic matter",
@@ -1401,6 +1517,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 36,
+      "uid": "en-14-037",
       "q": "The westward drift of tectonic plates is interpreted as:",
       "opts": [
         "The result of eastward mantle convection, causing a reverse displacement of the plates",
@@ -1415,6 +1532,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 37,
+      "uid": "en-14-038",
       "q": "The estimation of the global ocean sediment budget (Syvitski & Milliman's BQART) estimates:",
       "opts": [
         "The thermal subsidence of a basin, calculated as a function of oceanic crust age",
@@ -1429,6 +1547,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 38,
+      "uid": "en-14-039",
       "q": "The destabilization of submarine gas hydrates by climate warming could:",
       "opts": [
         "Progressively release CH₄ as a positive feedback, without immediate catastrophic destabilization according to current models",
@@ -1443,6 +1562,7 @@ QDB_EN[14] = {
       "tid": 14,
       "lvl": 0,
       "idx": 39,
+      "uid": "en-14-040",
       "q": "Discrimination between hot-spot (OIB) and MORB volcanism by geochemistry is based on:",
       "opts": [
         "Only SiO₂ content, which barely varies between these two types of oceanic basalt",
@@ -1456,6 +1576,7 @@ QDB_EN[14] = {
   ],
   "1": [
     {
+      "uid": "en-14-041",
       "q": "An oceanic trench corresponds to an elongated depression of the seafloor formed by:",
       "opts": [
         "The retreat of a continental glacier that carves out a submarine valley",
@@ -1467,6 +1588,7 @@ QDB_EN[14] = {
       "e": "Oceanic trenches mark the zone where an oceanic plate plunges beneath an adjacent plate, creating the greatest depths in the oceans."
     },
     {
+      "uid": "en-14-042",
       "q": "The Mariana Trench, the deepest in the world, reaches a depth of approximately:",
       "opts": [
         "2,000 m",
@@ -1478,6 +1600,7 @@ QDB_EN[14] = {
       "e": "The deepest point of the Mariana Trench (Challenger Deep) is close to 11,000 m, far exceeding the elevation of Mount Everest."
     },
     {
+      "uid": "en-14-043",
       "q": "The continental rise refers to:",
       "opts": [
         "The steep zone directly connecting the continental shelf to the abyssal plain",
@@ -1489,6 +1612,7 @@ QDB_EN[14] = {
       "e": "The continental rise extends the continental slope as a very gentle gradient where sediments transported from the continent accumulate, notably via turbidity currents."
     },
     {
+      "uid": "en-14-044",
       "q": "Pillow lavas, typical of the ocean floor, form by:",
       "opts": [
         "The slow cooling of magma trapped at depth beneath several kilometers of rock",
@@ -1500,6 +1624,7 @@ QDB_EN[14] = {
       "e": "On contact with cold water, the surface of the lava instantly solidifies into a glassy crust that bulges into stacked rounded lobes, producing the pillow structure."
     },
     {
+      "uid": "en-14-045",
       "q": "A turbidity current is:",
       "opts": [
         "A surface marine current driven by prevailing winds",
@@ -1511,6 +1636,7 @@ QDB_EN[14] = {
       "e": "A turbidity current is a water-sediment mixture denser than the surrounding water, which flows under the effect of gravity along submarine slopes, continental margins, and canyons."
     },
     {
+      "uid": "en-14-046",
       "q": "Hemipelagic sediments are distinguished from pelagic sediments by:",
       "opts": [
         "An exclusively volcanic origin, with no biogenic particles at all",
@@ -1522,6 +1648,7 @@ QDB_EN[14] = {
       "e": "Unlike pelagic sediments (far from coasts, essentially biogenic), hemipelagic sediments combine fine terrigenous input with biogenic particles near continental margins."
     },
     {
+      "uid": "en-14-047",
       "q": "Cobalt-rich ferromanganese crusts form mainly:",
       "opts": [
         "On the rocky flanks of submarine volcanoes and guyots, by slow precipitation from seawater",
@@ -1533,6 +1660,7 @@ QDB_EN[14] = {
       "e": "These crusts are deposited very slowly (a few millimeters per million years) on the exposed rocky substrates of submarine volcano flanks, enriched in cobalt, nickel, and manganese."
     },
     {
+      "uid": "en-14-048",
       "q": "The shelf break, which marks the boundary between the continental shelf and the continental slope, is generally located around:",
       "opts": [
         "2,000 m depth",
@@ -1544,6 +1672,7 @@ QDB_EN[14] = {
       "e": "The shelf break occurs on average around 130–200 m depth; beyond it, the gradient steepens markedly to form the continental slope."
     },
     {
+      "uid": "en-14-049",
       "q": "Hydrothermal massive sulfides differ from polymetallic nodules in that they:",
       "opts": [
         "Also form by slow precipitation directly within abyssal sediments",
@@ -1555,6 +1684,7 @@ QDB_EN[14] = {
       "e": "Massive sulfides are deposited rapidly around black smokers on volcanic rock, whereas nodules grow very slowly on abyssal plain sediments."
     },
     {
+      "uid": "en-14-050",
       "q": "Modern scientific ocean drilling uses vessels such as the JOIDES Resolution to:",
       "opts": [
         "Map only the ocean surface by satellite",
@@ -1568,6 +1698,7 @@ QDB_EN[14] = {
   ],
   "2": [
     {
+      "uid": "en-14-051",
       "q": "The Wadati-Benioff zone, defined by the alignment of earthquake foci, makes it possible to:",
       "opts": [
         "Locate the axis of spreading mid-ocean ridges",
@@ -1579,6 +1710,7 @@ QDB_EN[14] = {
       "e": "Earthquakes align along an inclined plane that marks the trajectory of the subducting plate, from the trench down to several hundred kilometers depth."
     },
     {
+      "uid": "en-14-052",
       "q": "The accretionary wedge, at the front of a subduction zone, results from:",
       "opts": [
         "The accumulation and folding of sediments scraped off the descending plate",
@@ -1590,6 +1722,7 @@ QDB_EN[14] = {
       "e": "Part of the sediments carried by the subducting oceanic plate is scraped off and stacked into overlapping thrust slices, forming a deformed sedimentary wedge on the overriding plate side."
     },
     {
+      "uid": "en-14-053",
       "q": "During the formation of a passive margin by rifting, the rapid initial subsidence (syn-rift phase) is followed by:",
       "opts": [
         "Slower thermal subsidence, linked to the progressive cooling of the thinned lithosphere",
@@ -1601,6 +1734,7 @@ QDB_EN[14] = {
       "e": "After syn-rift crustal thinning, the lithosphere cools and contracts, producing a slower, more regular thermal subsidence during the post-rift phase."
     },
     {
+      "uid": "en-14-054",
       "q": "Contourite deposits are distinguished from turbidites by:",
       "opts": [
         "Deposition by bottom currents parallel to the isobaths, not by gravity flow",
@@ -1612,6 +1746,7 @@ QDB_EN[14] = {
       "e": "Contourites result from geostrophic bottom currents that rework sediments parallel to the slope, whereas turbidites result from gravity flows perpendicular to the slope."
     },
     {
+      "uid": "en-14-055",
       "q": "Early diagenesis of marine sediments corresponds to:",
       "opts": [
         "The physicochemical transformations of the sediment after its deposition, prior to any metamorphism",
@@ -1623,6 +1758,7 @@ QDB_EN[14] = {
       "e": "Early diagenesis encompasses the processes of compaction, dissolution, and cementation that transform loose sediment into rock, starting within the first few meters below the water-sediment interface."
     },
     {
+      "uid": "en-14-056",
       "q": "Volcanism in island arcs associated with subduction results mainly from:",
       "opts": [
         "Partial melting of the overlying mantle wedge, hydrated by fluids",
@@ -1634,6 +1770,7 @@ QDB_EN[14] = {
       "e": "Dehydration of the descending plate releases fluids that lower the melting point of the overlying mantle wedge, generating the magmas of volcanic arcs."
     },
     {
+      "uid": "en-14-057",
       "q": "The growth rate of polymetallic nodules on abyssal plains is estimated at:",
       "opts": [
         "Several meters per century, a rate comparable to that of a river delta",
@@ -1645,6 +1782,7 @@ QDB_EN[14] = {
       "e": "Polymetallic nodules grow extremely slowly, on the order of a few millimeters per million years, through hydrogenetic precipitation from seawater."
     },
     {
+      "uid": "en-14-058",
       "q": "Guyots, the flat-topped submarine volcanoes described by Harry Hess, result from:",
       "opts": [
         "Summit erosion of former volcanic islands by waves, followed by their progressive thermal subsidence",
@@ -1656,6 +1794,7 @@ QDB_EN[14] = {
       "e": "Guyots are former volcanoes whose summit, planed off by marine erosion near the surface, subsequently sank below sea level through thermal subsidence of the aging oceanic lithosphere."
     },
     {
+      "uid": "en-14-059",
       "q": "The convective hydrothermal circulation that gives rise to massive sulfides involves:",
       "opts": [
         "Simple percolation of continental freshwater through fractured oceanic crust",
@@ -1667,6 +1806,7 @@ QDB_EN[14] = {
       "e": "Seawater infiltrates the fractured crust, heats up near the magma chamber, leaches metals from the host rock, then rises and precipitates sulfides on contact with cold water."
     },
     {
+      "uid": "en-14-060",
       "q": "The accretionary wedge and arc volcanism together define an active margin because:",
       "opts": [
         "Both features result directly from subduction of one oceanic plate beneath another",
@@ -1680,6 +1820,7 @@ QDB_EN[14] = {
   ],
   "3": [
     {
+      "uid": "en-14-061",
       "q": "In an accretionary wedge, the long-term mass balance can shift toward tectonic erosion when:",
       "opts": [
         "The overriding plate incorporates all sediment of the descending plate, no loss",
@@ -1691,6 +1832,7 @@ QDB_EN[14] = {
       "e": "When sediment supply is low (a sediment-starved margin), subduction can plane down the base of the overriding plate (tectonic erosion) rather than accreting sediment, leading to a retreat of the margin front (e.g., the Peruvian margin)."
     },
     {
+      "uid": "en-14-062",
       "q": "The McKenzie model (1978) describes the subsidence of a passive margin based on a stretching factor β that controls:",
       "opts": [
         "Only the subsequent spreading rate of the associated mid-ocean ridge",
@@ -1702,6 +1844,7 @@ QDB_EN[14] = {
       "e": "The β factor (ratio of initial to final crustal thickness) determines both the immediate mechanical subsidence linked to thinning and the magnitude of the thermal subsidence that continues for tens of millions of years."
     },
     {
+      "uid": "en-14-063",
       "q": "The metallogenic zonation observed in hydrothermal massive sulfide deposits typically shows:",
       "opts": [
         "A random distribution of metals, with no relationship to distance from the vent",
@@ -1713,6 +1856,7 @@ QDB_EN[14] = {
       "e": "The thermal gradient decreasing away from the vent controls the successive precipitation of sulfides: chalcopyrite (Cu) at high temperature near the conduit, sphalerite (Zn) and galena at lower temperature in peripheral zones."
     },
     {
+      "uid": "en-14-064",
       "q": "Variations in the calcite compensation depth (CCD) through geological time provide information on:",
       "opts": [
         "Paleo-equilibria between carbonate production, dissolution, and deep ocean circulation",
@@ -1724,6 +1868,7 @@ QDB_EN[14] = {
       "e": "The rises and falls of the CCD, recorded in sedimentary sequences, trace the evolution of the oceanic carbonate budget (production, dissolution, deep circulation) through geological time."
     },
     {
+      "uid": "en-14-065",
       "q": "Multichannel seismic interpretation of deep turbidite systems makes it possible to identify:",
       "opts": [
         "Only the exact mineralogical composition of the sediments through wave analysis",
@@ -1735,6 +1880,7 @@ QDB_EN[14] = {
       "e": "3D seismic reflection reveals the architecture of deep turbidite systems (meandering channels, levees, distal lobes), essential for understanding sediment transfer to deep basins."
     },
     {
+      "uid": "en-14-066",
       "q": "Riser drilling (e.g., the vessel Chikyu), compared to riserless drilling (e.g., JOIDES Resolution), allows:",
       "opts": [
         "Deeper drilling below the seafloor, with controlled circulation of drilling mud and pressure management",
@@ -1746,6 +1892,7 @@ QDB_EN[14] = {
       "e": "The riser system connects the vessel to the seafloor and allows drilling mud to circulate in a closed loop, controlling pressure and enabling deeper, more stable drilling than riserless drilling."
     },
     {
+      "uid": "en-14-067",
       "q": "Darwin's theory on the subsidence of atolls and guyots, confirmed by 20th-century drilling, proposes that:",
       "opts": [
         "An oceanic volcano progressively sinks while corals continue growing toward the surface, until subsidence outpaces growth",
@@ -1757,6 +1904,7 @@ QDB_EN[14] = {
       "e": "According to Darwin, an emergent oceanic volcano slowly sinks through thermal subsidence; if reef growth keeps pace, it forms an atoll, but if growth is outpaced, the reef is submerged, leaving a guyot."
     },
     {
+      "uid": "en-14-068",
       "q": "The basal décollement of an accretionary wedge corresponds to:",
       "opts": [
         "A normal fault that accommodates only extension at the top of the wedge",
@@ -1768,6 +1916,7 @@ QDB_EN[14] = {
       "e": "The basal décollement is the detachment surface along which sediments are scraped off and stacked into slices above the descending plate, structuring the entire accretionary wedge."
     },
     {
+      "uid": "en-14-069",
       "q": "Contourite drifts provide valuable archives because they record:",
       "opts": [
         "Only isolated volcanic events affecting the region, with no temporal continuity",
@@ -1779,6 +1928,7 @@ QDB_EN[14] = {
       "e": "Contourite drifts, shaped by persistent bottom currents, continuously record variations in deep thermohaline circulation through geological time."
     },
     {
+      "uid": "en-14-070",
       "q": "Magnetostratigraphy combined with biostratigraphy of marine cores makes it possible to establish:",
       "opts": [
         "A geological time scale calibrated by magnetic reversals and fossil biozones",
@@ -1792,6 +1942,7 @@ QDB_EN[14] = {
   ],
   "4": [
     {
+      "uid": "en-14-071",
       "q": "Tectonic erosion at sediment-starved convergent margins (e.g., the Peruvian margin), compared with sedimentary accretion at well-fed margins (e.g., Nankai), illustrates that:",
       "opts": [
         "All convergent margins systematically accrete the entirety of incoming sediment, without exception",
@@ -1803,6 +1954,7 @@ QDB_EN[14] = {
       "e": "Comparing contrasting convergent margins shows that the forearc regime (accretion or tectonic erosion) depends largely on the volume of sediment available at the trench, modulating the margin's long-term mass balance."
     },
     {
+      "uid": "en-14-072",
       "q": "The hypothesis of a link between methane hydrate destabilization and large-scale submarine landslides (such as the Storegga slide) rests on:",
       "opts": [
         "The certainty that hydrate dissociation alone explains the entire event, with no other factor",
@@ -1814,6 +1966,7 @@ QDB_EN[14] = {
       "e": "Dissociation of methane hydrates can weaken sediment by reducing its shear strength, making it a potential destabilizing factor among others (overpressure, earthquakes, glacial loading) invoked to explain large submarine landslides such as Storegga."
     },
     {
+      "uid": "en-14-073",
       "q": "Flat-slab subduction has as a characteristic consequence:",
       "opts": [
         "An intensification of arc volcanism, localized exactly above the trench",
@@ -1825,6 +1978,7 @@ QDB_EN[14] = {
       "e": "When the descending plate advances nearly horizontally beneath the overriding plate, the asthenospheric mantle wedge is reduced or eliminated, which weakens or extinguishes arc volcanism and shifts deformation far from the trench."
     },
     {
+      "uid": "en-14-074",
       "q": "The δ¹⁸O isotopic curves of benthic foraminifera (the Zachos curve), built from deep ocean cores, primarily trace:",
       "opts": [
         "The coupled variations in continental ice volume and deep-water temperature during the Cenozoic",
@@ -1836,6 +1990,7 @@ QDB_EN[14] = {
       "e": "The δ¹⁸O of benthic foraminifera combines a deep-water temperature signal with a continental ice-volume signal, allowing reconstruction of Cenozoic climate evolution (the Zachos et al. curve)."
     },
     {
+      "uid": "en-14-075",
       "q": "The NanTroSEIZE drilling program (IODP), conducted in the Nankai Trough, primarily aims to:",
       "opts": [
         "Study accretionary wedge structure and the seismogenic zone behind big quakes",
@@ -1847,6 +2002,7 @@ QDB_EN[14] = {
       "e": "NanTroSEIZE drills through the Nankai accretionary wedge to directly instrument and understand the seismogenic zone responsible for major subduction earthquakes, a unique objective among ocean drilling programs."
     },
     {
+      "uid": "en-14-076",
       "q": "The ophiolites of Cyprus (the Troodos complex), rich in massive sulfide deposits, are studied as:",
       "opts": [
         "Fossil analogues of oceanic crust, revealing ancient hydrothermal systems similar to black smokers",
@@ -1858,6 +2014,7 @@ QDB_EN[14] = {
       "e": "The Troodos ophiolites, fragments of oceanic crust obducted onto the continent, expose fossil massive sulfide deposits at outcrop, direct analogues of the massive sulfides observed today at ridges."
     },
     {
+      "uid": "en-14-077",
       "q": "Seaward Dipping Reflectors (SDR), observed on certain volcanic passive margins, correspond to:",
       "opts": [
         "Stacks of subaerial to submarine basaltic flows erupted during strongly magmatic rifting",
@@ -1869,6 +2026,7 @@ QDB_EN[14] = {
       "e": "SDRs result from successive stacks of basaltic flows, erupted in a magma-rich rifting context, which progressively tilt seaward as the volcanic margin subsides."
     },
     {
+      "uid": "en-14-078",
       "q": "The historical debate over the origin of guyots (flat-topped submarine volcanoes), settled by mid-20th-century drilling, mainly pitted:",
       "opts": [
         "An origin by summit erosion followed by subsidence, against an origin by simple sedimentary flattening without subsidence",
@@ -1880,6 +2038,7 @@ QDB_EN[14] = {
       "e": "Drilling confirmed Hess's hypothesis: guyots are former volcanoes eroded near the surface and subsequently subsided, rather than simple relief flattened by sedimentation with no vertical movement."
     },
     {
+      "uid": "en-14-079",
       "q": "The sedimentary record of the Paleocene-Eocene Thermal Maximum (PETM) in deep pelagic sequences is notably characterized by:",
       "opts": [
         "A carbonate dissolution horizon marking a transient shoaling of the CCD",
@@ -1891,6 +2050,7 @@ QDB_EN[14] = {
       "e": "The PETM (~56 Ma) is marked in deep ocean cores by a carbonate dissolution horizon, resulting from a rapid shoaling of the CCD caused by a massive carbon input that acidified the ocean."
     },
     {
+      "uid": "en-14-080",
       "q": "Comparing subsidence budgets between volcanic margins (rich in SDRs) and non-volcanic (amagmatic) margins shows that:",
       "opts": [
         "Both types of margins display identical subsidence and crustal structure",

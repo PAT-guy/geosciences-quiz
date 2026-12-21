@@ -7,19 +7,22 @@ function buildDashboard() {
     );
     const done = keys.filter((k) => state.progress[k].done).length;
     const tot = keys.reduce((s, k) => s + (state.progress[k].score || 0), 0);
-    const max = keys.length * 10;
+    const max = keys.reduce(
+      (sum, k) => sum + (state.progress[k].total || 10),
+      0,
+    );
     const pct = max > 0 ? Math.round((tot / max) * 100) : null;
     return {
       tid: t.id,
       name: t.icon + " " + t.name,
       done,
       pct,
-      never: done === 0,
+      never: keys.length === 0,
     };
   });
   const jamaisOuverts = allThemeScores.filter((t) => t.never).slice(0, 3);
   const faibles = allThemeScores
-    .filter((t) => !t.never && t.pct !== null && t.pct < 60)
+    .filter((t) => !t.never && t.pct !== null && t.pct < 70)
     .sort((a, b) => a.pct - b.pct)
     .slice(0, 3);
   const prioriteEl = document.getElementById("dash-priorite");
@@ -84,28 +87,25 @@ function buildDashboard() {
         `<div class="rs"><div class="rs-v">${s.v}</div><div class="rs-l">${s.l}</div></div>`,
     )
     .join("");
-  const themeScores = THEMES.map((t) => {
-    const keys = Object.keys(state.progress).filter((k) =>
-      k.startsWith(t.id + "_"),
-    );
-    const tot = keys.reduce((s, k) => s + (state.progress[k].score || 0), 0);
-    const max = keys.length * 10;
-    const pct = max > 0 ? Math.round((tot / max) * 100) : 0;
-    return {
-      name: t.icon + " " + t.name,
-      pct,
-      done: keys.filter((k) => state.progress[k].done).length,
-    };
-  })
-    .filter((t) => t.done > 0)
+  const themeScores = allThemeScores
+    .filter((t) => !t.never)
     .sort((a, b) => b.pct - a.pct);
   const row = (t) =>
     `<div class="stat-row"><span class="sr-name">${t.name}</span><div class="stat-bar-w"><div class="stat-bar" style="width:${t.pct}%"></div></div><span class="stat-val">${t.pct}%</span></div>`;
   document.getElementById("dash-strong").innerHTML =
-    themeScores.slice(0, 5).map(row).join("") ||
+    themeScores
+      .filter((t) => t.pct >= 70)
+      .slice(0, 5)
+      .map(row)
+      .join("") ||
     '<p style="font-size:.78rem;color:var(--muted);font-style:italic">Pas encore de données.</p>';
   document.getElementById("dash-weak").innerHTML =
-    themeScores.slice(-5).reverse().map(row).join("") ||
+    themeScores
+      .filter((t) => t.pct < 70)
+      .slice(-5)
+      .reverse()
+      .map(row)
+      .join("") ||
     '<p style="font-size:.78rem;color:var(--muted);font-style:italic">Pas encore de données.</p>';
   const tgEl = document.getElementById("dash-themes-grid");
   if (tgEl) {
@@ -178,7 +178,10 @@ function startWeakQuiz() {
       k.startsWith(t.id + "_"),
     );
     const tot = keys.reduce((s, k) => s + (state.progress[k].score || 0), 0);
-    const max = keys.length * 10;
+    const max = keys.reduce(
+      (sum, k) => sum + (state.progress[k].total || 10),
+      0,
+    );
     const pct = max > 0 ? Math.round((tot / max) * 100) : 101;
     return { tid: t.id, pct };
   })
@@ -270,6 +273,7 @@ function importData(file) {
     if (data.stats) state.stats = data.stats;
     if (data.errors) state.errors = data.errors;
     if (data.sm2) state.sm2 = data.sm2;
+    restoreQuestionHistory();
     if (data.daily) state.daily = data.daily;
     if (data.goal) state.goal = data.goal;
     save();

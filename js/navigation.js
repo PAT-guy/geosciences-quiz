@@ -31,12 +31,14 @@ function load() {
     if (d.progress) state.progress = d.progress;
     if (d.errors) state.errors = d.errors;
     if (d.sm2) state.sm2 = d.sm2;
+    restoreQuestionHistory();
     if (d.stats) state.stats = d.stats;
     if (d.daily) state.daily = d.daily;
     if (d.goal) state.goal = d.goal;
   } catch (e) {}
 }
 function go(sec) {
+  stopExamTimer();
   document
     .querySelectorAll('[id^="s-"]')
     .forEach((el) => (el.style.display = "none"));
@@ -57,17 +59,6 @@ function go(sec) {
     if (_rb) _rb.style.display = "none";
     if (_ql) _ql.style.display = "";
     if (_qh) _qh.style.display = "";
-    if (!state.cur || !state.cur.qs || !state.cur.qs.length) {
-      state.cur = {
-        tid: -1,
-        lvl: -1,
-        idx: 0,
-        qs: [],
-        score: 0,
-        mode: "",
-        done: false,
-      };
-    }
   }
   if (sec === "errors") buildErrors();
   if (sec === "sm2") buildSM2();

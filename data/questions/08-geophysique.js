@@ -1,6 +1,7 @@
 QDB[8] = {
   "0": [
     {
+      "uid": "fr-08-001",
       "q": "La sismique réflexion est utilisée pour :",
       "opts": [
         "Mesurer la densité apparente ρ (g/cm³) par outil compensé à source gamma (RHOB ou FDC)",
@@ -12,6 +13,7 @@ QDB[8] = {
       "e": "La sismique réflexion est la méthode principale d'exploration pétrolière et géologique."
     },
     {
+      "uid": "fr-08-002",
       "q": "L'onde P (compressionnelle) se propage :",
       "opts": [
         "Perpendiculairement à la direction de propagation, comme les ondes S (cisaillement)",
@@ -23,6 +25,7 @@ QDB[8] = {
       "e": "Onde P (Primaire ou compressionnelle) : déformation parallèle à la direction de propagation. Se propage dans les solides, liquides et gaz."
     },
     {
+      "uid": "fr-08-003",
       "q": "La gravimétrie mesure :",
       "opts": [
         "Les anomalies de g (Δg en mGal = 10⁻⁵ m/s²) liées aux contrastes de densité (Δρ) en profondeur",
@@ -34,6 +37,7 @@ QDB[8] = {
       "e": "La gravimétrie mesure les variations de g liées aux contrastes de densité : sel (anomalie négative), roches denses (anomalie positive)."
     },
     {
+      "uid": "fr-08-004",
       "q": "L'impédance acoustique Z d'une roche est :",
       "opts": [
         "La résistivité électrique (ρ_e) mesurée par outil d'induction ou latero log",
@@ -45,6 +49,7 @@ QDB[8] = {
       "e": "Z = ρ × Vp. Le coefficient de réflexion R = (Z2-Z1)/(Z2+Z1). Fondamental en sismique réflexion."
     },
     {
+      "uid": "fr-08-005",
       "q": "La discontinuité de Moho est à :",
       "opts": [
         "~10 km partout, valeur en réalité proche de l'épaisseur de la seule croûte océanique",
@@ -56,6 +61,7 @@ QDB[8] = {
       "e": "Moho (Mohorovičić) : changement brusque de vitesse des ondes P (6,5 → 8 km/s). ~35-40 km sous les continents."
     },
     {
+      "uid": "fr-08-006",
       "q": "L'anomalie magnétique des fonds océaniques permet de :",
       "opts": [
         "Mesurer la profondeur bathymétrique du plancher océanique par écho-sondage",
@@ -67,6 +73,7 @@ QDB[8] = {
       "e": "Les basaltes figent l'orientation du champ magnétique terrestre lors de leur refroidissement à la dorsale, enregistrant les inversions successives sous forme de bandes symétriques de polarité normale/inverse — leur largeur, combinée à l'échelle des inversions, donne le taux d'expansion."
     },
     {
+      "uid": "fr-08-007",
       "q": "La méthode de réfraction sismique est utilisée pour :",
       "opts": [
         "Imager des structures très profondes, au-delà de plusieurs kilomètres sous la surface",
@@ -78,6 +85,7 @@ QDB[8] = {
       "e": "Réfraction sismique : ondes critiquement réfractées à la base des couches → arrivée précoce aux géophones éloignés → Vp et géométrie des couches."
     },
     {
+      "uid": "fr-08-008",
       "q": "Les ondes de surface (Rayleigh et Love) se distinguent des ondes de volume car :",
       "opts": [
         "Elles sont plus rapides que les ondes P (Vp ≈ 6-8 km/s) et arrivent en premier sur les sismogrammes",
@@ -89,6 +97,7 @@ QDB[8] = {
       "e": "Ondes de surface : Rayleigh (mouvement elliptique) et Love (mouvement transversal horizontal). Plus lentes mais à grande amplitude → destructrices."
     },
     {
+      "uid": "fr-08-009",
       "q": "La tomographie sismique de la Terre visualise :",
       "opts": [
         "Uniquement la croûte supérieure jusqu'à la discontinuité de Conrad (~20 km)",
@@ -100,6 +109,7 @@ QDB[8] = {
       "e": "Tomographie sismique : les zones à ondes rapides (bleu) correspondent aux régions froides (plaques subductées) ; les zones à ondes lentes (rouge) correspondent aux régions chaudes (panaches). Elle révèle ainsi la dynamique du manteau."
     },
     {
+      "uid": "fr-08-010",
       "q": "La méthode MASW mesure :",
       "opts": [
         "La réflectivité des couches sismiques mesurée par le coefficient de réflexion en incidence normale",
@@ -111,6 +121,7 @@ QDB[8] = {
       "e": "MASW (Multichannel Analysis of Surface Waves) : dispersion des ondes de Rayleigh → profil Vs. Utilisée pour caractériser les couches superficielles."
     },
     {
+      "uid": "fr-08-011",
       "q": "La sismique réflexion repose sur le principe que :",
       "opts": [
         "Les ondes sismiques traversent systématiquement la Terre sans jamais se réfléchir aux interfaces",
@@ -122,6 +133,7 @@ QDB[8] = {
       "e": "Le coefficient de réflexion R = (Z₂−Z₁)/(Z₂+Z₁) à chaque interface — il est positif si Z₂ > Z₁ (déphasage nul) et négatif dans le cas contraire."
     },
     {
+      "uid": "fr-08-012",
       "q": "La gravimétrie mesure les variations de :",
       "opts": [
         "L'accélération gravitationnelle g en surface, liée aux contrastes de densité du sous-sol",
@@ -133,6 +145,7 @@ QDB[8] = {
       "e": "L'anomalie de Bouguer (après corrections de terrain, d'altitude et de marée) révèle les contrastes de densité — les bassins sédimentaires (densité faible) donnent des anomalies négatives."
     },
     {
+      "uid": "fr-08-013",
       "q": "La méthode magnétique mesure les variations de :",
       "opts": [
         "La radioactivité naturelle des roches, émise par les isotopes potassium, uranium et thorium",
@@ -144,6 +157,7 @@ QDB[8] = {
       "e": "Les anomalies magnétiques révèlent la distribution des minéraux ferromagnétiques (magnétite, pyrrhotine) — utiles pour cartographier les socles, les dykes et les sulfures massifs."
     },
     {
+      "uid": "fr-08-014",
       "q": "La méthode électrique de résistivité mesure :",
       "opts": [
         "La vitesse de propagation des ondes sismiques P et S dans les différentes couches",
@@ -155,6 +169,7 @@ QDB[8] = {
       "e": "La résistivité ρ (Ω·m) varie de <1 (argiles saturées) à >10⁶ (roches cristallines sèches). Elle permet de cartographier les aquifères, les argiles et les zones minéralisées."
     },
     {
+      "uid": "fr-08-015",
       "q": "Le sondage électromagnétique (TDEM, FDEM) est utilisé pour :",
       "opts": [
         "Mesurer la radioactivité naturelle des formations affleurantes par un détecteur en surface",
@@ -166,6 +181,7 @@ QDB[8] = {
       "e": "Les méthodes EM (domaine temporel ou fréquentiel) induisent des courants dans le sous-sol conducteur — elles pénètrent jusqu'à plusieurs centaines de mètres et sont insensibles au couvert végétal."
     },
     {
+      "uid": "fr-08-016",
       "q": "Le log de radioactivité naturelle (gamma-ray) dans un puits mesure :",
       "opts": [
         "La perméabilité directement, sans passer par une mesure indirecte de lithologie",
@@ -177,6 +193,7 @@ QDB[8] = {
       "e": "Le gamma-ray (API) est le log de lithologie le plus utilisé — il permet de distinguer les niveaux argileux des niveaux propres (grès, calcaires) et d'identifier les minéraux uranium porteurs."
     },
     {
+      "uid": "fr-08-017",
       "q": "La tomographie sismique reconstruit :",
       "opts": [
         "La composition minéralogique précise des roches, déduite d'une analyse pétrographique directe",
@@ -188,6 +205,7 @@ QDB[8] = {
       "e": "La tomographie sismique (à l'échelle crustale ou de champ pétrolier) est analogue au scanner médical — les vitesses Vp/Vs révèlent lithologie, saturation et température."
     },
     {
+      "uid": "fr-08-018",
       "q": "La méthode magnétotellurique (MT) mesure :",
       "opts": [
         "La composition isotopique des roches profondes, mesurée par spectrométrie de masse en laboratoire",
@@ -199,6 +217,7 @@ QDB[8] = {
       "e": "La MT utilise les sources naturelles (orages, pulsations géomagnétiques) — elle est la seule méthode géophysique pouvant imager la croûte et le manteau supérieur (profondeur > 10 km)."
     },
     {
+      "uid": "fr-08-019",
       "q": "La diagraphie de sonic (log de vitesse) mesure :",
       "opts": [
         "Le temps de transit des ondes P (et parfois S) dans les formations traversées, exprimé en µs/ft",
@@ -210,6 +229,7 @@ QDB[8] = {
       "e": "Le log sonic est utilisé pour calculer la porosité, construire les sismogrammes synthétiques (calage sismique-puits) et identifier les zones fracturées ou sous-compactées."
     },
     {
+      "uid": "fr-08-020",
       "q": "La polarisation provoquée (IP) en prospection électrique détecte :",
       "opts": [
         "Uniquement les aquifères salins, sans réponse pour les minéraux métalliques disséminés",
@@ -223,6 +243,7 @@ QDB[8] = {
   ],
   "1": [
     {
+      "uid": "fr-08-021",
       "q": "Le NMO (Normal MoveOut) en sismique réflexion permet de :",
       "opts": [
         "Amplifier uniformément toutes les réflexions sismiques sans tenir compte de l'offset",
@@ -234,6 +255,7 @@ QDB[8] = {
       "e": "NMO : correction ΔTNMO = t₀[√(1+(x/Vt₀)²)-1]. Aligne les réflexions → sommation (stack) → amélioration du rapport signal/bruit."
     },
     {
+      "uid": "fr-08-022",
       "q": "La déconvolution sismique (Wiener) vise à :",
       "opts": [
         "Amplifier uniformément tous les réflecteurs sismiques, quelle que soit leur profondeur",
@@ -245,6 +267,7 @@ QDB[8] = {
       "e": "Déconvolution : divise dans le domaine fréquentiel le sismogramme par l'ondelette → meilleure résolution temporelle."
     },
     {
+      "uid": "fr-08-023",
       "q": "La migration PSDM (Pre-Stack Depth Migration) est nécessaire quand :",
       "opts": [
         "La géologie est horizontale et simple, sans variation latérale de vitesse notable",
@@ -256,6 +279,7 @@ QDB[8] = {
       "e": "PSDM : nécessaire dans les structures complexes (flancs de dômes de sel, zones de chevauchement) où les fortes variations latérales de vitesse distordent l'image en temps — seule une migration en profondeur restitue correctement la géométrie."
     },
     {
+      "uid": "fr-08-024",
       "q": "L'analyse AVO (Amplitude Versus Offset = variation d'amplitude avec la distance source-récepteur) permet de :",
       "opts": [
         "Calculer la densité de la roche directement par inversion des amplitudes sismiques absolues",
@@ -267,6 +291,7 @@ QDB[8] = {
       "e": "AVO : les anomalies de classe I, II, III identifient les zones à gaz ('bright spots') et les changements de lithologie/fluides."
     },
     {
+      "uid": "fr-08-025",
       "q": "Le profil sismique vertical (VSP) est acquis en :",
       "opts": [
         "Plaçant les géophones en surface uniquement, sans aucun capteur descendu dans le puits",
@@ -278,6 +303,7 @@ QDB[8] = {
       "e": "VSP : géophones descendus dans le puits, source en surface. Donne la calibration temps-profondeur et les vitesses d'intervalle."
     },
     {
+      "uid": "fr-08-026",
       "q": "L'équation de Gassmann relie :",
       "opts": [
         "La densité ρ (g/cm³) seule, sans renseignement sur les modules élastiques ni sur la vitesse",
@@ -289,6 +315,7 @@ QDB[8] = {
       "e": "Gassmann (1951) prédit comment K_sat varie lors d'un changement de fluide saturant (eau → gaz), à partir de K_dry, K_fluid et de la porosité : c'est la base de la substitution de fluides en sismique (AVO, sismique 4D)."
     },
     {
+      "uid": "fr-08-027",
       "q": "La magnétotellurique (MT) mesure :",
       "opts": [
         "Le gradient géothermique local, mesuré par thermométrie directe en forage profond",
@@ -300,6 +327,7 @@ QDB[8] = {
       "e": "MT : les champs EM naturels (éclairs, ionosphère) induisent des courants dans la Terre. E/H (impédance) → profil de résistivité profonde."
     },
     {
+      "uid": "fr-08-028",
       "q": "L'InSAR (Interférométrie SAR (Synthetic Aperture Radar)) mesure les déformations avec une précision de :",
       "opts": [
         "Plusieurs mètres (±1-5 m) : précision du GPS différentiel sans correction atmosphérique",
@@ -311,6 +339,7 @@ QDB[8] = {
       "e": "InSAR (Sentinel-1, ALOS-2) : précision mm-cm. Applications : déformation cosismique, volcanique, subsidence, glissements lents."
     },
     {
+      "uid": "fr-08-029",
       "q": "L'anisotropie sismique VTI (Vertically Transverse Isotropy) dans les shales résulte de :",
       "opts": [
         "Des fractures verticales ouvertes, alignées selon la contrainte horizontale maximale",
@@ -322,6 +351,7 @@ QDB[8] = {
       "e": "Dans les shales, les ondes sismiques se propagent plus rapidement horizontalement que verticalement (Vph > Vpv), du fait de l'alignement des argiles selon des plans basaux horizontaux. Les paramètres de Thomsen (ε, δ, γ) quantifient cette anisotropie VTI."
     },
     {
+      "uid": "fr-08-030",
       "q": "La méthode des fonctions récepteur permet de :",
       "opts": [
         "Mesurer la résistivité électrique des formations par un outil d'induction en forage",
@@ -333,6 +363,7 @@ QDB[8] = {
       "e": "Fonctions récepteur (Langston 1979) : déconvolution de la composante radiale par la composante verticale de l'onde P incidente pour isoler les phases S converties (Ps) et imager les discontinuités profondes comme le Moho ou la LAB."
     },
     {
+      "uid": "fr-08-031",
       "q": "La correction de Bouguer en gravimétrie terrestre soustrait :",
       "opts": [
         "L'attraction de la dalle de roche entre le point de mesure et le datum, en plus de la correction d'altitude",
@@ -344,6 +375,7 @@ QDB[8] = {
       "e": "La correction d'air libre (-0,3086 mGal/m) corrige la distance au centre de la Terre. La correction de Bouguer (-0,0419 × ρ × h mGal) retire l'effet de la masse de roche interposée."
     },
     {
+      "uid": "fr-08-032",
       "q": "L'analyse spectrale des anomalies magnétiques permet d'estimer :",
       "opts": [
         "La composition chimique exacte des minéraux magnétiques, par analyse géochimique des échantillons",
@@ -355,6 +387,7 @@ QDB[8] = {
       "e": "La profondeur à la source magnétique peut être estimée par la méthode de la demi-largeur (rule of thumb : demi-largeur ≈ profondeur pour un corps sphérique)."
     },
     {
+      "uid": "fr-08-033",
       "q": "La réfraction sismique (méthode intercept time) donne accès à :",
       "opts": [
         "La vitesse des réfracteurs et leur profondeur, utile pour imager le socle jusqu'à quelques centaines de mètres",
@@ -366,6 +399,7 @@ QDB[8] = {
       "e": "La réfraction (Snell-Descartes : sin i₁/V₁ = sin i₂/V₂ = 1 pour i critique) donne des profils de vitesse jusqu'à ~500 m — moins résolu que la réflexion mais moins coûteux."
     },
     {
+      "uid": "fr-08-034",
       "q": "Le log de neutron-densité croisé permet de :",
       "opts": [
         "Mesurer la résistivité électrique des formations, indépendamment de leur porosité",
@@ -377,6 +411,7 @@ QDB[8] = {
       "e": "Le croisement neutron-densité identifie les gaz (effet fishook : neutron diminue, densité augmente en zone à gaz), les évaporites (croisement caractéristique) et la lithologie."
     },
     {
+      "uid": "fr-08-035",
       "q": "La sismique passive (microséismicité) enregistre :",
       "opts": [
         "Les séismes naturels ou induits (fracturation hydraulique, tassement) dont la localisation révèle les zones actives",
@@ -388,6 +423,7 @@ QDB[8] = {
       "e": "La microsismicité induite par la fracturation hydraulique cartographie les fractures créées en 3D — un déplacement de quelques mm suffit pour générer un événement détectable (M<0)."
     },
     {
+      "uid": "fr-08-036",
       "q": "L'AVO (Amplitude Versus Offset) en géophysique pétrolière utilise :",
       "opts": [
         "La variation de la fréquence dominante du signal avec l'offset source-récepteur",
@@ -399,6 +435,7 @@ QDB[8] = {
       "e": "Les classes AVO (I à IV) caractérisent le comportement sable/argile — une anomalie de classe III (bright spot croissant avec l'offset) est typique des sables à gaz non consolidés."
     },
     {
+      "uid": "fr-08-037",
       "q": "La magnétostratigraphie utilise la rémanence magnétique des roches pour :",
       "opts": [
         "Mesurer l'intensité actuelle du champ magnétique terrestre en un point donné du globe",
@@ -410,6 +447,7 @@ QDB[8] = {
       "e": "La GPTS (Gradstein et al.) code les chrons normaux (N) et inversés (R) depuis 160 Ma — calée sur les datations radiométriques des anomalies magnétiques des dorsales."
     },
     {
+      "uid": "fr-08-038",
       "q": "La méthode MASW (Multichannel Analysis of Surface Waves) mesure :",
       "opts": [
         "La résistivité électrique superficielle du sol, mesurée par un dispositif à quatre électrodes",
@@ -421,6 +459,7 @@ QDB[8] = {
       "e": "MASW extrait la courbe de dispersion des ondes de Rayleigh (vitesse de phase vs fréquence) et l'inverse pour obtenir Vs(z) — standard pour la classification EC8 des sites (Vs,30)."
     },
     {
+      "uid": "fr-08-039",
       "q": "La sismique interférométrique (noise correlation) reconstruit :",
       "opts": [
         "Des fonctions de Green entre deux stations en corrélant le bruit sismique ambiant, sans source active",
@@ -432,6 +471,7 @@ QDB[8] = {
       "e": "L'interférométrie sismique (Campillo & Paul 2003, Shapiro & Campillo 2004) utilise le bruit ambiant (micro-séismes océaniques) pour reconstruire des fonctions de Green et imager la croûte."
     },
     {
+      "uid": "fr-08-040",
       "q": "Le log FMI (Formation Micro Imager) dans un puits produit :",
       "opts": [
         "Une image de résistivité haute résolution de la paroi du forage, révélant fractures, laminages et failles",
@@ -445,6 +485,7 @@ QDB[8] = {
   ],
   "2": [
     {
+      "uid": "fr-08-041",
       "q": "La méthode de réflexion sismique utilise principalement les ondes :",
       "opts": [
         "S (de cisaillement) : plus lentes que P, ne se propagent pas dans les liquides, détectées par géophones horizontaux",
@@ -456,6 +497,7 @@ QDB[8] = {
       "e": "Sismique réflexion : ondes P (Vp=2-7 km/s en roche), enregistrées par géophones verticaux. Ondes S par géophones horizontaux."
     },
     {
+      "uid": "fr-08-042",
       "q": "Le traitement sismique NMO (Normal MoveOut) correction sert à :",
       "opts": [
         "Amplifier les réflecteurs profonds atténués par l'absorption anélastique de la roche (facteur Q)",
@@ -467,6 +509,7 @@ QDB[8] = {
       "e": "NMO : ΔtNMO = t₀[√(1+(x/Vₙₘₒ/t₀)²)-1]. Correction → alignement des réflexions → stack CMP."
     },
     {
+      "uid": "fr-08-043",
       "q": "La migration sismique post-stack déplace les événements sismiques :",
       "opts": [
         "De l'espace des réflecteurs vers l'espace des paramètres (intercept, gradient AVO)",
@@ -478,6 +521,7 @@ QDB[8] = {
       "e": "Migration (Claerbout 1971) : défocalisation → sommets de diffracteurs. Kirhhoff, FK, RTM (Reverse Time Migration)."
     },
     {
+      "uid": "fr-08-044",
       "q": "L'anomalie de Bouguer en gravimétrie est calculée en :",
       "opts": [
         "Soustrayant uniquement la valeur théorique de g (ellipsoïde de référence WGS84) de la valeur mesurée",
@@ -489,6 +533,7 @@ QDB[8] = {
       "e": "Anomalie de Bouguer = g_mesurée - g_théorique + correction air libre - correction Bouguer - correction terrain."
     },
     {
+      "uid": "fr-08-045",
       "q": "La tomographie sismique (full-waveform inversion, FWI) diffère de la tomographie classique car :",
       "opts": [
         "Elle n'utilise pas les temps de 1ères arrivées mais uniquement les amplitudes des réflexions post-stack",
@@ -500,6 +545,7 @@ QDB[8] = {
       "e": "FWI (Tarantola 1984) : δm = -H⁻¹×∇E, avec E = ||d_obs - d_syn||². Résolution sub-longueur d'onde possible."
     },
     {
+      "uid": "fr-08-046",
       "q": "Le facteur de qualité Q en sismologie mesure :",
       "opts": [
         "La qualité du signal (rapport S/B) exprimé en décibels (dB) sur les enregistrements sismographiques",
@@ -511,6 +557,7 @@ QDB[8] = {
       "e": "Q (quality factor) : Q = 2πE/ΔE par cycle. Q_p roches sèches ≈ 50-200, saturées ≈ 20-50. Contrôle l'atténuation."
     },
     {
+      "uid": "fr-08-047",
       "q": "Les ondes de Love (surface) se distinguent des ondes de Rayleigh car :",
       "opts": [
         "Elles se propagent plus lentement que les ondes de Rayleigh dans tous les milieux élastiques",
@@ -522,6 +569,7 @@ QDB[8] = {
       "e": "Love (SH horizontal, Love=SH guidée dans couche lente), Rayleigh (P+SV, mouvement elliptique rétrograde)."
     },
     {
+      "uid": "fr-08-048",
       "q": "La méthode MASW (Multichannel Analysis of Surface Waves) en géotechnique mesure :",
       "opts": [
         "La résistivité apparente ρa (Ω.m) par injection de courant et mesure de potentiel multiélectrodes",
@@ -533,6 +581,7 @@ QDB[8] = {
       "e": "MASW : multichannel record → dispersion curve (Vr vs f) → inversion → Vs(z). Classe de sol EC8 : Vs30."
     },
     {
+      "uid": "fr-08-049",
       "q": "La déconvolution sismique de Wiener-Levinson vise à :",
       "opts": [
         "Amplifier les basses fréquences pour améliorer la résolution verticale des réflecteurs profonds",
@@ -544,6 +593,7 @@ QDB[8] = {
       "e": "Déconvolution Wiener : filtre optimal W_opt = R_sd/R_dd minimisant ||d_obs - W*r_desired||². Compression ondelette."
     },
     {
+      "uid": "fr-08-050",
       "q": "L'AVO (Amplitude Versus Offset) utilise les équations de Zoeppritz pour déduire :",
       "opts": [
         "Les vitesses de groupe des ondes de Rayleigh et Love depuis les données de sismique multicomposante",
@@ -557,6 +607,7 @@ QDB[8] = {
   ],
   "3": [
     {
+      "uid": "fr-08-051",
       "q": "La FWI (Full Waveform Inversion) sismique requiert comme point de départ :",
       "opts": [
         "Un modèle de vitesse uniforme (V=constante) car la FWI converge globalement depuis n'importe quel modèle",
@@ -568,6 +619,7 @@ QDB[8] = {
       "e": "Cycle-skipping : si modèle initial erroné de >1/2 longueur d'onde → convergence vers minimum local. TFWI ou MSFWI."
     },
     {
+      "uid": "fr-08-052",
       "q": "Le récepteur-fantôme (receiver ghost) en sismique marine est causé par :",
       "opts": [
         "La réflexion de l'onde montante sur la surface libre (mer), créant une interférence avec la réflexion primaire",
@@ -579,6 +631,7 @@ QDB[8] = {
       "e": "Receiver ghost : onde montante → réflexion surface libre (réflexion coefficient -1) → interférence. Notch à f=Veau/(2d)."
     },
     {
+      "uid": "fr-08-053",
       "q": "La décomposition en ondes planes (τ-p, Slant Stack) transforme les données sismiques :",
       "opts": [
         "Du domaine x-t vers le domaine fréquence-nombre d'onde (f-k) par transformée de Fourier 2D",
@@ -590,6 +643,7 @@ QDB[8] = {
       "e": "τ-p transform (Slant Stack) : τ = t - p×x avec p = sin(θ)/V = lenteur. Sépare les ondes selon leur plongée."
     },
     {
+      "uid": "fr-08-054",
       "q": "La sismique 4D (repeat 3D time-lapse) détecte les changements de :",
       "opts": [
         "Stratigraphie fine entre les acquisitions séparées de 1-5 ans si la résolution sismique est suffisante",
@@ -601,6 +655,7 @@ QDB[8] = {
       "e": "4D : ΔR = f(ΔSw, ΔP) via Gassmann. Saturation : Vp↑↓ selon remplacement gaz/eau. Pression : k×(σ_eff)."
     },
     {
+      "uid": "fr-08-055",
       "q": "Le BSR (Bottom Simulating Reflector) en sismique marine marque :",
       "opts": [
         "Le fond marin bathymétrique suivi par l'outil de sismique réflexion profonde grand-offset (OBS)",
@@ -612,6 +667,7 @@ QDB[8] = {
       "e": "BSR : hydrate (Vp↑) au-dessus / gaz libre (Vp↓) en dessous → fort contraste → réflexion polarity reversal."
     },
     {
+      "uid": "fr-08-056",
       "q": "La gravimétrie absolute (Méthode Micro-g FG5) mesure g avec une précision de :",
       "opts": [
         "±1 mGal = ±10⁻⁵ m/s² : précision du gravimètre relatif LaCoste-Romberg G en terrain favorable",
@@ -623,6 +679,7 @@ QDB[8] = {
       "e": "FG5 (Micro-g Solutions) : chute libre 20 cm dans vide, interférométrie laser → g avec σ ≈ 2 µGal. Standard absolu."
     },
     {
+      "uid": "fr-08-057",
       "q": "La méthode SEISMIC INTERFEROMETRY utilise :",
       "opts": [
         "Des sources sismiques actives (explosifs, vibroseis) corrélées par inter-corrélation pour améliorer le rapport S/N",
@@ -634,6 +691,7 @@ QDB[8] = {
       "e": "Interferometry sismique (Claerbout 1968) : C_AB(τ) = ∫u_A(t)×u_B(t+τ)dt ≈ G(A,B,τ). Bruit → onde virtuelle."
     },
     {
+      "uid": "fr-08-058",
       "q": "Les ondes T (SOFAR channel) sont des ondes :",
       "opts": [
         "Sismiques P converties en ondes de surface dans les sédiments du fond marin (conversion P→Stoneley)",
@@ -645,6 +703,7 @@ QDB[8] = {
       "e": "Ondes T (Tertiary) : ondes acoustiques (1-100 Hz) dans le canal SOFAR (vitesse minimale). Détectées à des milliers de km."
     },
     {
+      "uid": "fr-08-059",
       "q": "La tomographie aux ondes de surface par ambient noise est principalement sensible à :",
       "opts": [
         "La structure de vitesse P (Vp) et à la densité ρ de la lithosphère par inversion des temps d'arrivées directes",
@@ -658,6 +717,7 @@ QDB[8] = {
   ],
   "4": [
     {
+      "uid": "fr-08-060",
       "q": "La relation de dispersion des ondes de Rayleigh en milieu de Voigt (visco-élastique) est modifiée par :",
       "opts": [
         "L'ajout d'un terme de densité ρ² dans l'équation de dispersion, doublant les modes propres possibles",
@@ -669,6 +729,7 @@ QDB[8] = {
       "e": "Visco-élasticité : V*(ω) = Vr[1+i/(2Q)] (approx.). Atténuation α = πf/(V×Q). Rayleigh dispersif en milieu 1D."
     },
     {
+      "uid": "fr-08-061",
       "q": "La méthode RTM (Reverse Time Migration) résout l'équation d'onde :",
       "opts": [
         "En avant (forward) uniquement, depuis les sources vers les récepteurs, dans le domaine fréquence-nombre d'onde",
@@ -680,6 +741,7 @@ QDB[8] = {
       "e": "RTM : u_fwd(x,t) source forward + u_bwd(x,t) récepteur backward → image I = ∫u_fwd×u_bwd dt. Prends en compte toutes les ondes."
     },
     {
+      "uid": "fr-08-062",
       "q": "La 'crustal thickness' du Moho sismique est typiquement déterminée par :",
       "opts": [
         "La tomographie de vitesse P uniquement par les temps d'arrivée Pn (onde tête d'onde dans le manteau)",
@@ -691,6 +753,7 @@ QDB[8] = {
       "e": "Receiver Functions (Langston 1979) : P→Ps au Moho → temps relatif Ps-P → profondeur H. Combiné avec Vp/Vs (poisson)."
     },
     {
+      "uid": "fr-08-063",
       "q": "La méthode de Haskell-Thomson (matrice de propagation) en sismologie calcule :",
       "opts": [
         "La déconvolution multidimensionnelle (EPSI) des multiples de surface libre par factorisation matricielle",
@@ -702,6 +765,7 @@ QDB[8] = {
       "e": "Haskell-Thomson (1950-1953) : matrices de propagation 4×4 P-SV (ou 2×2 SH) → synthétiques traces, courbes dispersion."
     },
     {
+      "uid": "fr-08-064",
       "q": "L'inversion conjointe sismo-électromagnétique (JI) améliore la résolution car :",
       "opts": [
         "La sismique contrainte la structure (géométrie) et l'EM la résistivité (fluides) : complémentarité structurale-pétrophysique",
@@ -713,6 +777,7 @@ QDB[8] = {
       "e": "JI seismic+EM : sismique → géométrie (interfaces) ; EM (MT/CSEM) → résistivité (fluide HC/eau). Cross-gradient : ∇m_seis×∇m_EM=0."
     },
     {
+      "uid": "fr-08-065",
       "q": "La tomographie par ondes de corps (PKP, PcP) du noyau interne révèle :",
       "opts": [
         "Un noyau interne totalement liquide similaire au noyau externe, sans onde S transmise",
@@ -724,6 +789,7 @@ QDB[8] = {
       "e": "PKP_DF traverse le noyau interne : Vp fast ~N-S, slow ~équatorial. Anisotropie due aux cristaux Fe-ε alignés (Song & Helmberger)."
     },
     {
+      "uid": "fr-08-066",
       "q": "L'effet de 'velocity pull-up' en sismique réflexion est causé par :",
       "opts": [
         "Une couche lente (carbonate argileuse) au-dessus d'un réservoir, décalant les réflecteurs vers le bas",
@@ -735,6 +801,7 @@ QDB[8] = {
       "e": "Pull-up : corps rapide (V↑) → temps de trajet ↓ → réflecteurs sous-jacents semblent plus hauts en temps."
     },
     {
+      "uid": "fr-08-067",
       "q": "La méthode DAS (Distributed Acoustic Sensing) par fibre optique en sismologie permet :",
       "opts": [
         "De mesurer la résistivité électrique distribuée du puits grâce à la conduction le long de la fibre optique",
@@ -746,6 +813,7 @@ QDB[8] = {
       "e": "DAS : impulsions laser → rétrodiffusion Rayleigh → déformation axiale ε(x,t). Sensibilité ondes P, tube waves, VSP."
     },
     {
+      "uid": "fr-08-068",
       "q": "La rétrodiffusion de Brillouin dans les fibres optiques (DTS/DAS) est utilisée pour :",
       "opts": [
         "Mesurer la résistivité électrique de la fibre par le décalage de fréquence de Brillouin Δν_B",
@@ -757,6 +825,7 @@ QDB[8] = {
       "e": "Brillouin : Δν_B = 2n×Va/λ ≈ 10 GHz. Sensible à T et ε. BOTDR = Brillouin Optical Time Domain Reflectometry. DTS: T précision ±1°C."
     },
     {
+      "uid": "fr-08-069",
       "q": "La tomographie de coda-Q (Aki & Chouet 1975) mesure :",
       "opts": [
         "La vitesse de groupe des ondes de surface par analyse temps-fréquence (FTAN) de la coda des séismes locaux",
@@ -776,6 +845,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 0,
+      "uid": "en-08-001",
       "q": "Seismic reflection is used to:",
       "opts": [
         "Measure the apparent density ρ (g/cm³) using a compensated gamma-source tool (RHOB or FDC)",
@@ -790,6 +860,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 1,
+      "uid": "en-08-002",
       "q": "The P-wave (compressional wave) propagates:",
       "opts": [
         "Perpendicular to the direction of propagation, like S-waves (shear waves)",
@@ -804,6 +875,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 2,
+      "uid": "en-08-003",
       "q": "Gravimetry measures:",
       "opts": [
         "Anomalies in g (Δg in mGal = 10⁻⁵ m/s²) related to density contrasts (Δρ) at depth",
@@ -818,6 +890,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 3,
+      "uid": "en-08-004",
       "q": "The acoustic impedance Z of a rock is:",
       "opts": [
         "The electrical resistivity (ρ_e) measured by an induction or laterolog tool",
@@ -832,6 +905,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 4,
+      "uid": "en-08-005",
       "q": "The Moho discontinuity lies at:",
       "opts": [
         "~10 km everywhere, a value actually close to the thickness of oceanic crust alone",
@@ -846,6 +920,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 5,
+      "uid": "en-08-006",
       "q": "Magnetic anomalies on the ocean floor are used to:",
       "opts": [
         "Measure the bathymetric depth of the ocean floor by echo sounding",
@@ -860,6 +935,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 6,
+      "uid": "en-08-007",
       "q": "The seismic refraction method is used to:",
       "opts": [
         "Image very deep structures, beyond several kilometers below the surface",
@@ -874,6 +950,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 7,
+      "uid": "en-08-008",
       "q": "Surface waves (Rayleigh and Love) differ from body waves because:",
       "opts": [
         "They travel faster than P-waves (Vp ≈ 6-8 km/s) and arrive first on the seismograms",
@@ -888,6 +965,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 8,
+      "uid": "en-08-009",
       "q": "Seismic tomography of the Earth visualizes:",
       "opts": [
         "Only the upper crust down to the Conrad discontinuity (~20 km)",
@@ -902,6 +980,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 9,
+      "uid": "en-08-010",
       "q": "The MASW method measures:",
       "opts": [
         "The seismic reflectivity of the layers, measured by the normal-incidence reflection coefficient",
@@ -916,6 +995,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 10,
+      "uid": "en-08-011",
       "q": "Seismic reflection relies on the principle that:",
       "opts": [
         "Seismic waves always pass through the Earth without ever reflecting at interfaces",
@@ -930,6 +1010,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 11,
+      "uid": "en-08-012",
       "q": "Gravimetry measures variations in:",
       "opts": [
         "The gravitational acceleration g at the surface, related to subsurface density contrasts",
@@ -944,6 +1025,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 12,
+      "uid": "en-08-013",
       "q": "The magnetic method measures variations in:",
       "opts": [
         "The natural radioactivity of the rocks, emitted by the potassium, uranium, and thorium isotopes",
@@ -958,6 +1040,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 13,
+      "uid": "en-08-014",
       "q": "The electrical resistivity method measures:",
       "opts": [
         "The propagation velocity of P- and S-waves through the different layers",
@@ -972,6 +1055,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 14,
+      "uid": "en-08-015",
       "q": "Electromagnetic sounding (TDEM, FDEM) is used to:",
       "opts": [
         "Measure the natural radioactivity of outcropping formations with a surface detector",
@@ -986,6 +1070,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 15,
+      "uid": "en-08-016",
       "q": "The natural radioactivity (gamma-ray) log in a well measures:",
       "opts": [
         "Permeability directly, without going through an indirect measurement of lithology",
@@ -1000,6 +1085,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 16,
+      "uid": "en-08-017",
       "q": "Seismic tomography reconstructs:",
       "opts": [
         "The precise mineralogical composition of the rocks, derived from direct petrographic analysis",
@@ -1014,6 +1100,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 17,
+      "uid": "en-08-018",
       "q": "The magnetotelluric (MT) method measures:",
       "opts": [
         "The isotopic composition of deep rocks, measured by laboratory mass spectrometry",
@@ -1028,6 +1115,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 18,
+      "uid": "en-08-019",
       "q": "The sonic log (velocity log) measures:",
       "opts": [
         "The transit time of P-waves (and sometimes S-waves) through the formations penetrated, expressed in µs/ft",
@@ -1042,6 +1130,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 0,
       "idx": 19,
+      "uid": "en-08-020",
       "q": "Induced Polarization (IP) in electrical prospecting detects:",
       "opts": [
         "Only saline aquifers, with no response for disseminated metallic minerals",
@@ -1058,6 +1147,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 0,
+      "uid": "en-08-021",
       "q": "NMO (Normal MoveOut) in seismic reflection is used to:",
       "opts": [
         "Uniformly amplify all seismic reflections without regard to offset",
@@ -1072,6 +1162,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 1,
+      "uid": "en-08-022",
       "q": "Seismic (Wiener) deconvolution aims to:",
       "opts": [
         "Uniformly amplify all seismic reflectors, regardless of their depth",
@@ -1086,6 +1177,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 2,
+      "uid": "en-08-023",
       "q": "PSDM (Pre-Stack Depth Migration) is necessary when:",
       "opts": [
         "The geology is flat and simple, with no notable lateral velocity variation",
@@ -1100,6 +1192,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 3,
+      "uid": "en-08-024",
       "q": "AVO analysis (Amplitude Versus Offset = amplitude variation with source-receiver distance) is used to:",
       "opts": [
         "Directly calculate rock density by inversion of absolute seismic amplitudes",
@@ -1114,6 +1207,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 4,
+      "uid": "en-08-025",
       "q": "The vertical seismic profile (VSP) is acquired by:",
       "opts": [
         "Placing the geophones at the surface only, with no sensor lowered into the well",
@@ -1128,6 +1222,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 5,
+      "uid": "en-08-026",
       "q": "Gassmann's equation relates:",
       "opts": [
         "Density ρ (g/cm³) alone, providing no information on the elastic moduli or on velocity",
@@ -1142,6 +1237,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 6,
+      "uid": "en-08-027",
       "q": "Magnetotellurics (MT) measures:",
       "opts": [
         "The local geothermal gradient, measured by direct thermometry in a deep borehole",
@@ -1156,6 +1252,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 7,
+      "uid": "en-08-028",
       "q": "InSAR (Synthetic Aperture Radar Interferometry) measures ground deformation with a precision of:",
       "opts": [
         "Several meters (±1-5 m): the precision of differential GPS without atmospheric correction",
@@ -1170,6 +1267,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 8,
+      "uid": "en-08-029",
       "q": "Seismic VTI (Vertically Transverse Isotropy) anisotropy in shales results from:",
       "opts": [
         "Open vertical fractures, aligned with the maximum horizontal stress",
@@ -1184,6 +1282,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 9,
+      "uid": "en-08-030",
       "q": "The receiver function method is used to:",
       "opts": [
         "Measure the electrical resistivity of the formations with a downhole induction tool",
@@ -1198,6 +1297,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 10,
+      "uid": "en-08-031",
       "q": "The Bouguer correction in terrestrial gravimetry subtracts:",
       "opts": [
         "The attraction of the slab of rock between the measurement point and the datum, in addition to the elevation correction",
@@ -1212,6 +1312,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 11,
+      "uid": "en-08-032",
       "q": "Spectral analysis of magnetic anomalies is used to estimate:",
       "opts": [
         "The exact chemical composition of the magnetic minerals, by geochemical analysis of samples",
@@ -1226,6 +1327,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 12,
+      "uid": "en-08-033",
       "q": "Seismic refraction (the intercept-time method) provides access to:",
       "opts": [
         "The velocity of the refractors and their depth, useful for imaging the basement down to a few hundred meters",
@@ -1240,6 +1342,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 13,
+      "uid": "en-08-034",
       "q": "The crossed neutron-density log is used to:",
       "opts": [
         "Measure the electrical resistivity of the formations, independent of their porosity",
@@ -1254,6 +1357,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 14,
+      "uid": "en-08-035",
       "q": "Passive seismic monitoring (microseismicity) records:",
       "opts": [
         "Natural or induced earthquakes (hydraulic fracturing, subsidence), whose location reveals the active zones",
@@ -1268,6 +1372,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 15,
+      "uid": "en-08-036",
       "q": "AVO (Amplitude Versus Offset) in petroleum geophysics uses:",
       "opts": [
         "The variation of the dominant signal frequency with source-receiver offset",
@@ -1282,6 +1387,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 16,
+      "uid": "en-08-037",
       "q": "Magnetostratigraphy uses the remanent magnetization of rocks to:",
       "opts": [
         "Measure the current intensity of the Earth's magnetic field at a given point on the globe",
@@ -1296,6 +1402,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 17,
+      "uid": "en-08-038",
       "q": "The MASW (Multichannel Analysis of Surface Waves) method measures:",
       "opts": [
         "The near-surface electrical resistivity of the ground, measured with a four-electrode array",
@@ -1310,6 +1417,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 18,
+      "uid": "en-08-039",
       "q": "Seismic interferometry (noise correlation) reconstructs:",
       "opts": [
         "Green's functions between two stations by correlating the ambient seismic noise, without an active source",
@@ -1324,6 +1432,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 1,
       "idx": 19,
+      "uid": "en-08-040",
       "q": "The FMI (Formation Micro Imager) log in a well produces:",
       "opts": [
         "A high-resolution resistivity image of the borehole wall, revealing fractures, laminations, and faults",
@@ -1340,6 +1449,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 2,
       "idx": 0,
+      "uid": "en-08-041",
       "q": "The seismic reflection method primarily uses:",
       "opts": [
         "S-waves (shear): slower than P-waves, unable to propagate through liquids, detected by horizontal geophones",
@@ -1354,6 +1464,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 2,
       "idx": 1,
+      "uid": "en-08-042",
       "q": "The NMO (Normal MoveOut) correction in seismic processing is used to:",
       "opts": [
         "Amplify deep reflectors attenuated by the anelastic absorption of the rock (Q factor)",
@@ -1368,6 +1479,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 2,
       "idx": 2,
+      "uid": "en-08-043",
       "q": "Post-stack seismic migration repositions seismic events:",
       "opts": [
         "From reflector space to parameter space (intercept, AVO gradient)",
@@ -1382,6 +1494,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 2,
       "idx": 3,
+      "uid": "en-08-044",
       "q": "The Bouguer anomaly in gravimetry is calculated by:",
       "opts": [
         "Subtracting only the theoretical value of g (WGS84 reference ellipsoid) from the measured value",
@@ -1396,6 +1509,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 2,
       "idx": 4,
+      "uid": "en-08-045",
       "q": "Seismic tomography by full-waveform inversion (FWI) differs from conventional tomography because:",
       "opts": [
         "It does not use first-arrival travel times but only the amplitudes of post-stack reflections",
@@ -1410,6 +1524,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 2,
       "idx": 5,
+      "uid": "en-08-046",
       "q": "The quality factor Q in seismology measures:",
       "opts": [
         "The signal quality (S/N ratio), expressed in decibels (dB) on seismographic recordings",
@@ -1424,6 +1539,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 2,
       "idx": 6,
+      "uid": "en-08-047",
       "q": "Love (surface) waves differ from Rayleigh waves because:",
       "opts": [
         "They travel more slowly than Rayleigh waves in all elastic media",
@@ -1438,6 +1554,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 2,
       "idx": 7,
+      "uid": "en-08-048",
       "q": "The MASW (Multichannel Analysis of Surface Waves) method in geotechnical engineering measures:",
       "opts": [
         "The apparent resistivity ρa (Ω.m) by current injection and multi-electrode potential measurement",
@@ -1452,6 +1569,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 2,
       "idx": 8,
+      "uid": "en-08-049",
       "q": "Wiener-Levinson seismic deconvolution aims to:",
       "opts": [
         "Amplify the low frequencies to improve the vertical resolution of deep reflectors",
@@ -1466,6 +1584,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 2,
       "idx": 9,
+      "uid": "en-08-050",
       "q": "AVO (Amplitude Versus Offset) uses the Zoeppritz equations to derive:",
       "opts": [
         "The group velocities of Rayleigh and Love waves from multicomponent seismic data",
@@ -1482,6 +1601,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 3,
       "idx": 0,
+      "uid": "en-08-051",
       "q": "Seismic FWI (Full Waveform Inversion) requires, as a starting point:",
       "opts": [
         "A uniform velocity model (V=constant), since FWI converges globally from any starting model",
@@ -1496,6 +1616,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 3,
       "idx": 1,
+      "uid": "en-08-052",
       "q": "The receiver ghost in marine seismic surveys is caused by:",
       "opts": [
         "The reflection of the upgoing wave off the free surface (sea surface), creating interference with the primary reflection",
@@ -1510,6 +1631,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 3,
       "idx": 2,
+      "uid": "en-08-053",
       "q": "Plane-wave decomposition (τ-p, Slant Stack) transforms the seismic data:",
       "opts": [
         "From the x-t domain to the frequency-wavenumber (f-k) domain via a 2D Fourier transform",
@@ -1524,6 +1646,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 3,
       "idx": 3,
+      "uid": "en-08-054",
       "q": "4D seismic (repeat 3D time-lapse surveys) detects changes in:",
       "opts": [
         "Fine stratigraphy between surveys acquired 1-5 years apart, provided the seismic resolution is sufficient",
@@ -1538,6 +1661,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 3,
       "idx": 4,
+      "uid": "en-08-055",
       "q": "The BSR (Bottom Simulating Reflector) in marine seismics marks:",
       "opts": [
         "The bathymetric seafloor as tracked by deep, large-offset reflection seismics (OBS)",
@@ -1552,6 +1676,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 3,
       "idx": 5,
+      "uid": "en-08-056",
       "q": "Absolute gravimetry (the Micro-g FG5 method) measures g with a precision of:",
       "opts": [
         "±1 mGal = ±10⁻⁵ m/s²: the precision of a LaCoste-Romberg G relative gravimeter under favorable field conditions",
@@ -1566,6 +1691,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 3,
       "idx": 6,
+      "uid": "en-08-057",
       "q": "The SEISMIC INTERFEROMETRY method uses:",
       "opts": [
         "Active seismic sources (explosives, vibroseis) cross-correlated to improve the S/N ratio",
@@ -1580,6 +1706,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 3,
       "idx": 7,
+      "uid": "en-08-058",
       "q": "T-waves (SOFAR channel) are:",
       "opts": [
         "Seismic P-waves converted into surface waves within the seafloor sediments (P→Stoneley conversion)",
@@ -1594,6 +1721,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 3,
       "idx": 8,
+      "uid": "en-08-059",
       "q": "Ambient noise surface-wave tomography is primarily sensitive to:",
       "opts": [
         "The P-wave velocity (Vp) structure and the density ρ of the lithosphere, by inverting direct arrival times",
@@ -1610,6 +1738,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 4,
       "idx": 0,
+      "uid": "en-08-060",
       "q": "The dispersion relation of Rayleigh waves in a Voigt (viscoelastic) medium is modified by:",
       "opts": [
         "The addition of a density-squared term ρ² in the dispersion equation, doubling the possible eigenmodes",
@@ -1624,6 +1753,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 4,
       "idx": 1,
+      "uid": "en-08-061",
       "q": "The RTM (Reverse Time Migration) method solves the wave equation:",
       "opts": [
         "Forward only, propagating from the sources to the receivers, in the frequency-wavenumber domain",
@@ -1638,6 +1768,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 4,
       "idx": 2,
+      "uid": "en-08-062",
       "q": "The 'crustal thickness' at the seismic Moho is typically determined by:",
       "opts": [
         "P-wave velocity tomography alone, using Pn arrival times (the head wave traveling within the mantle)",
@@ -1652,6 +1783,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 4,
       "idx": 3,
+      "uid": "en-08-063",
       "q": "The Haskell-Thomson method (propagator matrix) in seismology calculates:",
       "opts": [
         "Multidimensional deconvolution (EPSI) of free-surface multiples through matrix factorization",
@@ -1666,6 +1798,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 4,
       "idx": 4,
+      "uid": "en-08-064",
       "q": "Joint seismic-electromagnetic inversion (JI) improves resolution because:",
       "opts": [
         "Seismics constrains the structure (geometry) while EM constrains the resistivity (fluids): a structural-petrophysical complementarity",
@@ -1680,6 +1813,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 4,
       "idx": 5,
+      "uid": "en-08-065",
       "q": "Body-wave tomography (PKP, PcP) of the inner core reveals:",
       "opts": [
         "An inner core that is entirely liquid, similar to the outer core, transmitting no S-waves",
@@ -1694,6 +1828,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 4,
       "idx": 6,
+      "uid": "en-08-066",
       "q": "The 'velocity pull-up' effect in seismic reflection is caused by:",
       "opts": [
         "A slow layer (argillaceous carbonate) overlying a reservoir, shifting the reflectors downward",
@@ -1708,6 +1843,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 4,
       "idx": 7,
+      "uid": "en-08-067",
       "q": "The DAS (Distributed Acoustic Sensing) fiber-optic method in seismology allows:",
       "opts": [
         "Measurement of the distributed electrical resistivity of the well through conduction along the optical fiber",
@@ -1722,6 +1858,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 4,
       "idx": 8,
+      "uid": "en-08-068",
       "q": "Brillouin backscattering in optical fibers (DTS/DAS) is used to:",
       "opts": [
         "Measure the electrical resistivity of the fiber via the Brillouin frequency shift Δν_B",
@@ -1736,6 +1873,7 @@ QDB_EN[8] = {
       "tid": 8,
       "lvl": 4,
       "idx": 9,
+      "uid": "en-08-069",
       "q": "Coda-Q tomography (Aki & Chouet 1975) measures:",
       "opts": [
         "The group velocity of surface waves by time-frequency analysis (FTAN) of the coda of local earthquakes",

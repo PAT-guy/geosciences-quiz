@@ -37,6 +37,12 @@ function startQuizWith(qs, mode, title, badge) {
 }
 function renderQ() {
   const { qs, idx, score } = state.cur;
+  const exam = state.cur.mode === "exam";
+  document.getElementById("live-sc").parentElement.style.display = exam
+    ? "none"
+    : "";
+  document.getElementById("exam-controls").hidden = !exam;
+  document.getElementById("exam-review").replaceChildren();
   if (idx >= qs.length) {
     showResults();
     return;
@@ -88,10 +94,18 @@ function renderQ() {
   document.getElementById("expl").className = "expl";
   document.getElementById("expl").innerHTML = "";
   document.getElementById("next-btn").style.display = "none";
+  if (exam) return renderExamControls();
   linkifyGlossary(document.getElementById("q-txt"));
   linkifyGlossary(document.getElementById("opts"));
 }
 function answer(chosen) {
+  if (state.cur.done) return;
+  if (state.cur.mode === "exam") {
+    if (examExpired()) return showResults();
+    state.cur.answers[state.cur.idx] = chosen;
+    renderExamControls();
+    return;
+  }
   const { qs, idx } = state.cur;
   const q = qs[idx];
   const correct =
@@ -131,6 +145,11 @@ function answer(chosen) {
   expl.innerHTML = `<strong>${isRight ? "✓ Correct !" : "✗ Incorrect."}</strong> ${q.e || q.expl || ""}`;
   expl.className = "expl show";
   document.getElementById("next-btn").style.display = "";
+  recordAnswer(q, chosen, isRight);
+  save();
+  updateHdrStats();
+}
+function recordAnswer(q, chosen, isRight) {
   if (isRight) {
     state.cur.score++;
     state.stats.correct = (state.stats.correct || 0) + 1;
@@ -139,12 +158,10 @@ function answer(chosen) {
       state.stats.bestStreak = state.stats.streak;
   } else {
     state.stats.streak = 0;
-    addError(q, chosen, state.cur.tid, state.cur.lvl);
+    addError(q, chosen, q.tid ?? state.cur.tid, q.lvl ?? state.cur.lvl);
   }
   state.stats.total = (state.stats.total || 0) + 1;
   updateSM2(q, isRight);
-  save();
-  updateHdrStats();
 }
 function nextQ() {
   state.cur.idx++;
@@ -152,6 +169,10 @@ function nextQ() {
   else renderQ();
 }
 function showResults() {
+  if (state.cur.done) return;
+  state.cur.done = true;
+  stopExamTimer();
+  if (state.cur.mode === "exam") gradeExam();
   document.getElementById("q-area").style.display = "none";
   const { score, qs, tid, lvl, mode } = state.cur;
   const total = qs.length;
