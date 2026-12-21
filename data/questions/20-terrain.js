@@ -151,7 +151,7 @@ QDB[20] = {
         "La prise de blocs de roche jugés représentatifs à l'œil, sans consigner leur position ni leur contexte d'affleurement",
         "Une collecte informelle sans fiche de description, dès lors que l'affleurement paraît suffisamment homogène et évident",
         "Un prélèvement aléatoire sans protocole prédéfini, la justification du choix étant reportée à la rédaction du rapport final",
-        "Un protocole documenté (localisation GPS, photo, description, numéro d'échantillon) garantissant la représentativité et la traçabilité des analyses"
+        "Un protocole assurant la représentativité, la localisation et la traçabilité."
       ],
       "c": 3,
       "e": "La qualité d'un échantillon dépend autant de son contexte géologique que de sa représentativité — une mauvaise localisation ou description invalide les analyses de laboratoire les plus précises."
@@ -172,7 +172,7 @@ QDB[20] = {
       "uid": "fr-20-015",
       "q": "Un levé géologique de terrain produit un carnet de terrain qui doit contenir :",
       "opts": [
-        "Les mesures structurales, descriptions lithologiques, croquis de coupes, photos géoréférencées, localisation GPS et contexte de chaque observation",
+        "Les observations localisées, mesures, descriptions, croquis et identifiants des échantillons.",
         "Uniquement les mesures de pendage et de direction relevées à la boussole, consignées sans croquis ni description lithologique",
         "Les seules photographies géoréférencées des affleurements, sans description lithologique ni mesure structurale associée",
         "Un simple récit narratif du déroulement de la journée, sans mesures ni localisation précise des observations"
@@ -307,7 +307,7 @@ QDB[20] = {
       "q": "Que mesure précisément le clinomètre de la boussole Brunton ?",
       "opts": [
         "L'azimut magnétique de la ligne de plus grande pente du plan visé",
-        "L'angle d'inclinaison d'une surface par rapport à l'horizontale, c'est-à-dire son pendage",
+        "L’inclinaison d’un plan par rapport à l’horizontale.",
         "La profondeur estimée d'un affleurement sous la couverture végétale",
         "La résistance de la roche à la compression, testée au marteau"
       ],
@@ -476,7 +476,7 @@ QDB[20] = {
       "opts": [
         "Le remplacement complet et définitif des sorties de terrain traditionnelles, la formation pratique n'étant plus jugée nécessaire",
         "Uniquement la visualisation tridimensionnelle des données sismiques en salle, sans lien avec l'affleurement réel ni superposition d'informations structurales",
-        "La superposition d'informations géologiques (carte, coupe, données de puits) sur l'affleurement réel via des lunettes AR, ou la visite virtuelle d'affleurements inaccessibles en formation",
+        "Enrichir l’affleurement réel par des données ou explorer un modèle virtuel.",
         "La mesure entièrement automatique des pendages sur l'affleurement virtuel, sans aucune intervention ni vérification humaine sur site"
       ],
       "c": 2,
@@ -975,10 +975,10 @@ QDB[20] = {
         "Une simple représentation de la distribution granulométrique d'un échantillon",
         "Une mesure où la portée correspondrait à la profondeur maximale d'investigation",
         "Une mesure où le palier correspondrait directement à la valeur moyenne de la variable",
-        "Mesure la dissimilarité entre paires de points vs distance ; portée = indépendance spatiale, palier = variance totale"
+        "La variation moyenne entre paires de mesures en fonction de leur séparation spatiale."
       ],
       "c": 3,
-      "e": "Pépite + structure spatiale (portée, palier) = composantes du variogramme. Sans portée définie, le krigeage n'est pas applicable."
+      "e": "Le variogramme décrit la semi-variance en fonction de la séparation spatiale. Selon le modèle, un effet de pépite, un palier et une portée peuvent être identifiés. Le krigeage exige un modèle de variogramme adapté, qui peut aussi être sans palier."
     },
     {
       "uid": "fr-20-082",
@@ -1367,7 +1367,7 @@ QDB_EN[20] = {
         "Taking rock blocks judged representative by eye, without recording their position or outcrop context",
         "An informal collection without a description sheet, provided the outcrop looks homogeneous and obvious enough",
         "Random sampling with no predefined protocol, justifying the choice only later when writing the final report",
-        "A documented protocol (GPS location, photo, description, sample number) ensuring representativeness and traceability of the analyses"
+        "A protocol ensuring representative sampling, location records and traceability."
       ],
       "c": 3,
       "e": "The quality of a sample depends as much on its geological context as on its representativeness — poor location data or description invalidates even the most precise laboratory analyses."
@@ -1394,7 +1394,7 @@ QDB_EN[20] = {
       "uid": "en-20-015",
       "q": "A field geological survey produces a field notebook, which must contain:",
       "opts": [
-        "Structural measurements, lithological descriptions, cross-section sketches, geo-referenced photos, GPS location and the context of each observation",
+        "Located observations, measurements, descriptions, sketches and sample identifiers.",
         "Only the dip and strike measurements taken with the compass, recorded without sketches or lithological description",
         "Only geo-referenced photographs of outcrops, without any associated lithological description or structural measurement",
         "A simple narrative account of the day's events, without measurements or precise location of observations"
@@ -1562,7 +1562,7 @@ QDB_EN[20] = {
       "q": "What exactly does the clinometer on a Brunton compass measure?",
       "opts": [
         "The magnetic azimuth of the line of steepest descent of the targeted plane",
-        "The angle of inclination of a surface relative to the horizontal, i.e. its dip",
+        "The inclination of a plane relative to horizontal.",
         "The estimated depth of an outcrop beneath vegetation cover",
         "The rock's compressive strength, tested with a hammer"
       ],
@@ -1773,7 +1773,7 @@ QDB_EN[20] = {
       "opts": [
         "The complete and permanent replacement of traditional field trips, since practical training is no longer considered necessary",
         "Only the three-dimensional visualization of seismic data indoors, with no link to the real outcrop or overlay of structural information",
-        "Overlaying geological information (map, cross-section, well data) onto the real outcrop via AR glasses, or virtually visiting inaccessible outcrops for training purposes",
+        "Overlay data on a real outcrop or explore a virtual model.",
         "The fully automatic measurement of dips on the virtual outcrop, without any human intervention or on-site verification"
       ],
       "c": 2,
@@ -2395,10 +2395,10 @@ QDB_EN[20] = {
         "A simple representation of a sample's grain-size distribution",
         "A measurement in which the range would correspond to the maximum investigation depth",
         "A measurement in which the sill would correspond directly to the variable's mean value",
-        "It measures dissimilarity between pairs of points as a function of distance; range = spatial independence, sill = total variance"
+        "Average variation between pairs of measurements as a function of spatial separation."
       ],
       "c": 3,
-      "e": "Nugget + spatial structure (range, sill) = the components of the variogram. Without a defined range, kriging cannot be applied."
+      "e": "A variogram describes semivariance as a function of spatial separation. Depending on the model it may show a nugget, sill and range. Kriging requires an appropriate variogram model, which may also be unbounded."
     },
     {
       "tid": 20,

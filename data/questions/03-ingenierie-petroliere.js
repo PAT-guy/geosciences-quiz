@@ -454,7 +454,7 @@ QDB[3] = {
       "uid": "fr-03-038",
       "q": "Le critère de Riedel pour les fractures associées aux zones de cisaillement prédit :",
       "opts": [
-        "Des fractures R à ~15° du plan de cisaillement, R' à ~75°, T (tension) à ~45° et P, formant un réseau géométrique caractéristique",
+        "Un ensemble de fractures dont les orientations dépendent du cisaillement.",
         "Des fractures orientées uniquement parallèlement au plan de cisaillement principal, sans famille secondaire",
         "Des fractures orientées uniquement perpendiculairement à la direction de transport, sans système R ni T",
         "Des fractures réparties de façon aléatoire, sans aucune relation géométrique avec le cisaillement"
@@ -541,7 +541,7 @@ QDB[3] = {
       "q": "La déconvolution multi-puits permet :",
       "opts": [
         "L'analyse d'un seul test de pression sur un seul puits, sans données croisées",
-        "D'analyser simultanément les données de pression variable de plusieurs puits pour déduire la réponse impulsionnelle du réservoir",
+        "Estimer la réponse du réservoir à partir de plusieurs historiques de débit et de pression.",
         "De déterminer uniquement le facteur skin S de la zone endommagée proche du puits, sans autre paramètre",
         "De déterminer la composition détaillée du fluide (C₁ à C₁₀+) par chromatographie en phase gazeuse"
       ],
@@ -554,7 +554,7 @@ QDB[3] = {
       "opts": [
         "Uniquement la conservation de masse en écoulement monophasique, sans couplage thermique ni chimique",
         "Uniquement la perméabilité relative des trois phases, sans bilan d'énergie thermique associé",
-        "La conservation de masse multiphase (Darcy) couplée à la conservation d'énergie et à la viscosité du bitume fonction de T",
+        "Les bilans de masse et d’énergie couplés aux propriétés thermiques des fluides.",
         "Uniquement l'équation d'état (EOS) des gaz, sans transfert de chaleur ni écoulement liquide associé"
       ],
       "c": 2,
@@ -567,7 +567,7 @@ QDB[3] = {
         "Choisir les paramètres de fracturation entièrement au hasard, sans tenir compte des données historiques disponibles",
         "Réduire systématiquement le nombre de stages afin de limiter les coûts globaux du traitement",
         "Simplement augmenter le volume de fluide injecté, indépendamment des données des puits voisins",
-        "Utiliser des algorithmes de machine learning (random forest, XGBoost, réseaux de neurones) entraînés sur l'historique pour prédire la production"
+        "Apprendre des relations dans les données historiques pour prédire la production."
       ],
       "c": 3,
       "e": "Le machine learning en ingénierie pétrolière entraîne des modèles (random forest, XGBoost, réseaux de neurones) sur des données historiques de fracturation pour optimiser le design (volume, pression, proppant) et maximiser la production, à la place d'un choix arbitraire des paramètres."
@@ -1181,7 +1181,7 @@ QDB_EN[3] = {
       "uid": "en-03-038",
       "q": "The Riedel criterion for fractures associated with shear zones predicts:",
       "opts": [
-        "R fractures at ~15° to the shear plane, R' at ~75°, T (tension) at ~45°, and P, forming a characteristic geometric network",
+        "A set of fractures with orientations related to the shear direction.",
         "Fractures oriented only parallel to the principal shear plane, with no secondary set",
         "Fractures oriented only perpendicular to the transport direction, with no R or T system",
         "Randomly distributed fractures, with no geometric relation to the shear"
@@ -1289,7 +1289,7 @@ QDB_EN[3] = {
       "q": "Multi-well deconvolution allows:",
       "opts": [
         "Analysis of a single pressure test on a single well, without cross-referenced data",
-        "Simultaneous analysis of variable-pressure data from several wells to derive the reservoir's impulse response",
+        "Estimate reservoir response from multiple production-rate and pressure histories.",
         "Determination of only the skin factor S of the near-wellbore damaged zone, with no other parameter",
         "Determination of detailed fluid composition (C1 to C10+) by gas chromatography"
       ],
@@ -1305,7 +1305,7 @@ QDB_EN[3] = {
       "opts": [
         "Only single-phase mass conservation, with no thermal or chemical coupling",
         "Only the relative permeability of the three phases, with no associated thermal energy balance",
-        "Multiphase mass conservation (Darcy) coupled with energy conservation and bitumen viscosity as a function of T",
+        "Mass and energy balances coupled to fluid thermal properties.",
         "Only the equation of state (EOS) for gases, with no heat transfer or associated liquid flow"
       ],
       "c": 2,
@@ -1321,7 +1321,7 @@ QDB_EN[3] = {
         "Choosing fracturing parameters entirely at random, without regard to available historical data",
         "Systematically reducing the number of stages to limit overall treatment costs",
         "Simply increasing the volume of injected fluid, independent of neighboring wells' data",
-        "Using machine learning algorithms (random forest, XGBoost, neural networks) trained on historical data to predict production"
+        "Learn relationships in historical data to predict production."
       ],
       "c": 3,
       "e": "Machine learning in petroleum engineering trains models (random forest, XGBoost, neural networks) on historical fracturing data to optimize the design (volume, pressure, proppant) and maximize production, replacing an arbitrary choice of parameters."

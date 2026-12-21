@@ -19,7 +19,7 @@ QDB[5] = {
         "La vitesse des ondes sismiques P et S dans un milieu saturé : domaine de la sismique active",
         "La concentration d'un soluté transporté par advection-dispersion, modélisée par l'équation EAD",
         "La pression capillaire (Pc = 2σcosθ/r) régissant la rétention de l'eau dans les pores fins",
-        "Le débit d'eau en milieu poreux, proportionnel au gradient hydraulique : q = -K × (dh/dL), avec K la conductivité hydraulique"
+        "Le flux de Darcy est proportionnel au gradient de charge hydraulique."
       ],
       "c": 3,
       "e": "Loi de Darcy (1856) : q = -K × i. Valable pour l'écoulement laminaire (Re < 1-10)."
@@ -307,7 +307,7 @@ QDB[5] = {
       "q": "La vulnérabilité d'un aquifère (méthode DRASTIC) combine :",
       "opts": [
         "Sa profondeur seule jusqu'au toit de la nappe, sans les six autres critères DRASTIC",
-        "7 facteurs hydrogéologiques pondérés (profondeur, recharge, aquifère, sol, topographie, impact, conductivité)",
+        "Sept critères pondérés décrivant la protection et les propriétés du système aquifère.",
         "Sa teneur actuelle en nitrates, mesurée directement dans les eaux de la nappe captée",
         "Sa transmissivité seule, sans tenir compte de la recharge ni du type de sol sus-jacent"
       ],
@@ -658,7 +658,7 @@ QDB[5] = {
       "opts": [
         "Dater directement les eaux souterraines à partir de leur rapport isotopique δ²H/δ¹⁸O",
         "Mesurer la perméabilité de l'aquifère à partir des mêmes échantillons isotopiques",
-        "Tracer l'origine des eaux (météorique, marine, magmatique) via leur position sur la droite météorique mondiale",
+        "Comparer les signatures isotopiques pour contraindre l’origine et l’histoire des eaux.",
         "Identifier précisément les contaminants organiques dissous dans les eaux prélevées"
       ],
       "c": 2,
@@ -669,7 +669,7 @@ QDB[5] = {
       "q": "Le phénomène de subsidence induite par le pompage intensif des aquifères est dû à :",
       "opts": [
         "L'augmentation progressive de la densité de l'eau souterraine sous l'effet du pompage intensif",
-        "La compaction irréversible des niveaux argileux intercalaires, due à la baisse de pression de pore (contraintes effectives)",
+        "La baisse de pression interstitielle augmente les contraintes et compacte les niveaux compressibles.",
         "L'érosion mécanique progressive du substratum rocheux par les courants d'eau souterraine",
         "La dissolution progressive et continue des niveaux carbonatés par l'eau pompée en profondeur"
       ],
@@ -707,7 +707,7 @@ QDB[5] = {
         "Les DNAPL sont totalement solubles dans l'eau, quelle que soit leur concentration initiale",
         "Les DNAPL remontent toujours spontanément vers la surface sous l'effet de leur flottabilité",
         "Les DNAPL ne migrent jamais en profondeur dans les aquifères, restant confinés en surface",
-        "Les DNAPL (solvants chlorés TCE, PCE), plus denses que l'eau, s'accumulent au fond de l'aquifère en sources persistantes"
+        "Des liquides denses pénètrent en profondeur et entretiennent durablement la contamination."
       ],
       "c": 3,
       "e": "Les DNAPL forment des réservoirs résiduels dans les zones de faible perméabilité — leur dissolution lente alimente la nappe pendant des décennies. Les techniques d'assainissement (ISCO, biostimulation) sont limitées en efficacité."
@@ -719,7 +719,7 @@ QDB[5] = {
         "Mesurer directement la perméabilité intrinsèque de chaque niveau géologique traversé",
         "Dater précisément les eaux souterraines à partir de leur signature électrique propre",
         "Calculer le bilan hydrique complet d'un bassin versant à partir des données obtenues",
-        "Imager la géométrie des aquifères, l'interface eau douce/salée et les zones polluées par la résistivité électrique"
+        "Représenter les contrastes de résistivité liés aux formations et aux eaux."
       ],
       "c": 3,
       "e": "L'ERT donne des images 2D/3D de la résistivité — les aquifères saturés en eau douce ont des résistivités de 10–100 Ω·m, les eaux salines < 1 Ω·m, les argiles 1–10 Ω·m."
@@ -998,7 +998,7 @@ QDB_EN[5] = {
         "The velocity of P- and S-seismic waves in a saturated medium: the domain of active seismics",
         "The concentration of a solute transported by advection-dispersion, modeled by the ADE",
         "The capillary pressure (Pc = 2σcosθ/r) governing water retention in fine pores",
-        "The flow of water through a porous medium, proportional to the hydraulic gradient: q = -K × (dh/dL), where K is the hydraulic conductivity"
+        "Darcy flux is proportional to the hydraulic-head gradient."
       ],
       "c": 3,
       "e": "Darcy's law (1856): q = -K × i. Valid for laminar flow (Re < 1-10)."
@@ -1358,7 +1358,7 @@ QDB_EN[5] = {
       "q": "The vulnerability of an aquifer (DRASTIC method) combines:",
       "opts": [
         "Its depth alone, down to the top of the water table, without the other six DRASTIC criteria",
-        "7 weighted hydrogeological factors (depth, recharge, aquifer, soil, topography, impact, conductivity)",
+        "Seven weighted criteria describing aquifer protection and hydrogeological properties.",
         "Its current nitrate content, measured directly in the water of the tapped aquifer",
         "Its transmissivity alone, without accounting for recharge or the type of overlying soil"
       ],
@@ -1796,7 +1796,7 @@ QDB_EN[5] = {
       "opts": [
         "Directly date groundwater from its δ²H/δ¹⁸O isotopic ratio",
         "Measure the aquifer's permeability from the same isotopic samples",
-        "Trace the origin of waters (meteoric, marine, magmatic) via their position on the Global Meteoric Water Line",
+        "Compare isotope signatures to constrain water sources and history.",
         "Precisely identify the dissolved organic contaminants in the sampled waters"
       ],
       "c": 2,
@@ -1810,7 +1810,7 @@ QDB_EN[5] = {
       "q": "The phenomenon of subsidence induced by intensive aquifer pumping is due to:",
       "opts": [
         "The progressive increase in groundwater density under the effect of intensive pumping",
-        "The irreversible compaction of interbedded clay layers, caused by the decline in pore pressure (effective stress)",
+        "Lower pore pressure increases effective stress and compacts compressible layers.",
         "The progressive mechanical erosion of the rock substratum by groundwater currents",
         "The progressive, continuous dissolution of carbonate horizons by deeply pumped water"
       ],
@@ -1857,7 +1857,7 @@ QDB_EN[5] = {
         "DNAPLs are fully soluble in water, regardless of their initial concentration",
         "DNAPLs always rise spontaneously toward the surface owing to their buoyancy",
         "DNAPLs never migrate to depth within aquifers, remaining confined at the surface",
-        "DNAPLs (chlorinated solvents such as TCE, PCE), denser than water, accumulate at the bottom of the aquifer as persistent sources"
+        "Dense liquids penetrate to depth and act as persistent contamination sources."
       ],
       "c": 3,
       "e": "DNAPLs form residual reservoirs in low-permeability zones — their slow dissolution feeds the aquifer for decades. Remediation techniques (ISCO, biostimulation) have limited effectiveness."
@@ -1872,7 +1872,7 @@ QDB_EN[5] = {
         "Directly measure the intrinsic permeability of each geologic level traversed",
         "Precisely date groundwater from its own electrical signature",
         "Calculate the complete water balance of a catchment from the data obtained",
-        "Image aquifer geometry, the freshwater/saltwater interface, and polluted zones through electrical resistivity"
+        "Image resistivity contrasts associated with geological formations and groundwater."
       ],
       "c": 3,
       "e": "ERT gives 2D/3D images of resistivity — freshwater-saturated aquifers have resistivities of 10-100 Ω·m, saline waters <1 Ω·m, and clays 1-10 Ω·m."

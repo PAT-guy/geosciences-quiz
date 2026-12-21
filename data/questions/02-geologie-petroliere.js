@@ -31,7 +31,7 @@ QDB[2] = {
         "Les hydrocarbures y sont toujours particulièrement denses",
         "La porosité de la roche réservoir y est toujours maximale",
         "Les failles y sont généralement absentes de la structure",
-        "Les HC, moins denses que l'eau, migrent vers le haut sous la couverture imperméable"
+        "Les hydrocarbures remontent et s’accumulent au sommet sous une couverture étanche."
       ],
       "c": 3,
       "e": "Les HC (moins denses que l'eau) migrent vers le haut et s'accumulent sous la couverture imperméable de l'anticlinal."
@@ -381,7 +381,7 @@ QDB[2] = {
         "Elle mesure directement la teneur en hydrocarbures en place",
         "Elle détecte directement la pression des fluides de réservoir",
         "Elle identifie directement la composition chimique des roches",
-        "Les discontinuités d'impédance acoustique imagent la géométrie des structures en 3D"
+        "Les réflexions dessinent la géométrie des interfaces du sous-sol."
       ],
       "c": 3,
       "e": "L'impédance acoustique Z = ρ × Vp. Les réflexions aux interfaces permettent d'imager les anticlinaux, les failles et les discordances qui constituent les pièges."
@@ -694,7 +694,7 @@ QDB[2] = {
       "opts": [
         "Dissoudre chimiquement la cimentation diagénétique existante",
         "Augmenter durablement la pression globale du réservoir",
-        "Créer un réseau de fractures connectant la matrice à faible perméabilité aux puits",
+        "Améliorer la connexion hydraulique entre la roche peu perméable et le puits.",
         "Créer des pièges pétroliers additionnels dans la formation"
       ],
       "c": 2,
@@ -707,7 +707,7 @@ QDB[2] = {
         "Uniquement de la profondeur d'enfouissement atteinte",
         "La seule présence d'hydrocarbures déjà en place",
         "L'absence totale de couverture imperméable efficace",
-        "La compaction déséquilibrée, la génération de fluides ou le chargement tectonique"
+        "Une compaction non drainée, la génération de fluides ou des contraintes tectoniques."
       ],
       "c": 3,
       "e": "Les surpressions (pression pore > hydrostatique) sont des risques majeurs en forage (kick, blowout). Elles se détectent par sismique (D-exponent, vitesse Vp anormalement basse)."
@@ -829,7 +829,7 @@ QDB[2] = {
         "La densité de forage observée dans la région étudiée",
         "La température mesurée de l'aquifère profond ciblé",
         "La viscosité dynamique µ du fluide injecté en profondeur",
-        "L'augmentation de la pression de pore, réduisant la contrainte sur les failles"
+        "La hausse de pression interstitielle réduit la contrainte normale effective sur les failles."
       ],
       "c": 3,
       "e": "ΔPp réduit (σn-Pp) → glissement si τ >= C + σn_eff×tan(φ). Risque évalué par volume/débit injectés."
@@ -850,7 +850,7 @@ QDB[2] = {
       "uid": "fr-02-071",
       "q": "Le concept de petroleum system risk factor (chance of success) décompose le risque d'exploration en :",
       "opts": [
-        "Charge (source + migration), réservoir, piège et couverture, facteurs multipliés",
+        "La charge, le réservoir, le piège et la couverture.",
         "Uniquement la probabilité globale de trouver du pétrole",
         "La profondeur et la taille estimées du réservoir cible",
         "L'âge de la roche mère, uniquement, sans autre critère"
@@ -863,7 +863,7 @@ QDB[2] = {
       "q": "La modélisation géomécanique 4D des réservoirs en production permet de :",
       "opts": [
         "Uniquement calculer la subsidence de surface déjà observée",
-        "Prédire les déformations du réservoir et anticiper les réactivations de failles",
+        "Prévoir les déformations et l’évolution mécanique pendant la production.",
         "Remplacer entièrement la sismique 4D déjà existante",
         "Mesurer directement la saturation résiduelle en huile"
       ],
@@ -1193,7 +1193,7 @@ QDB_EN[2] = {
         "Hydrocarbons trapped there are always particularly dense",
         "The reservoir rock's porosity is always at a maximum there",
         "Faults are generally absent from this type of structure",
-        "Hydrocarbons, being less dense than water, migrate upward beneath the impermeable seal"
+        "Hydrocarbons rise and accumulate at the crest beneath a sealing layer."
       ],
       "c": 3,
       "e": "Hydrocarbons (less dense than water) migrate upward and accumulate beneath the impermeable seal of the anticline."
@@ -1630,7 +1630,7 @@ QDB_EN[2] = {
         "It directly measures the in-place hydrocarbon content",
         "It directly detects reservoir fluid pressure",
         "It directly identifies the chemical composition of the rocks",
-        "Acoustic-impedance discontinuities image the 3D geometry of structures"
+        "Reflections outline the geometry of subsurface interfaces."
       ],
       "c": 3,
       "e": "Acoustic impedance Z = ρ × Vp. Reflections at interfaces allow imaging of anticlines, faults, and unconformities that form traps."
@@ -2021,7 +2021,7 @@ QDB_EN[2] = {
       "opts": [
         "Chemically dissolve the existing diagenetic cementation",
         "Durably increase the reservoir's overall pressure",
-        "Create a fracture network connecting the low-permeability matrix to the wells",
+        "Improve hydraulic connection between low-permeability rock and the well.",
         "Create additional petroleum traps within the formation"
       ],
       "c": 2,
@@ -2037,7 +2037,7 @@ QDB_EN[2] = {
         "Only the burial depth reached",
         "The mere presence of hydrocarbons already in place",
         "The total absence of an effective impermeable seal",
-        "Disequilibrium compaction, fluid generation, or tectonic loading"
+        "Undrained compaction, fluid generation or tectonic loading."
       ],
       "c": 3,
       "e": "Overpressures (pore pressure > hydrostatic) are major drilling hazards (kick, blowout). They are detected via seismics (D-exponent, anomalously low Vp)."
@@ -2189,7 +2189,7 @@ QDB_EN[2] = {
         "The drilling density observed in the studied region",
         "The measured temperature of the targeted deep aquifer",
         "The dynamic viscosity µ of the fluid injected at depth",
-        "The increase in pore pressure, reducing the effective stress on faults"
+        "Rising pore pressure reduces effective normal stress on faults."
       ],
       "c": 3,
       "e": "ΔPp reduces (σn-Pp) → slip occurs if τ ≥ C + σn_eff×tan(φ). Risk is assessed from the injected volume/rate."
@@ -2216,7 +2216,7 @@ QDB_EN[2] = {
       "uid": "en-02-071",
       "q": "The petroleum system risk factor (chance of success) decomposes exploration risk into:",
       "opts": [
-        "Charge (source + migration), reservoir, trap, and seal, multiplied together",
+        "Charge, reservoir, trap and seal.",
         "Only the overall probability of finding petroleum",
         "The estimated depth and size of the target reservoir",
         "The age of the source rock, only, with no other criterion"
@@ -2232,7 +2232,7 @@ QDB_EN[2] = {
       "q": "4D geomechanical modeling of producing reservoirs allows one to:",
       "opts": [
         "Only calculate the surface subsidence already observed",
-        "Predict reservoir deformation and anticipate fault reactivation",
+        "Predict deformation and mechanical changes during production.",
         "Entirely replace existing 4D seismics",
         "Directly measure residual oil saturation"
       ],

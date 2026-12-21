@@ -138,7 +138,7 @@ QDB[7] = {
       "opts": [
         "Pascal (Pa), unité de pression utilisée à tort pour la perméabilité",
         "m/s, comme pour la conductivité hydraulique en hydrogéologie classique",
-        "Darcy (D) ou millidarcy (mD), unités classiques de la perméabilité en ingénierie pétrolière",
+        "En darcys ou millidarcys.",
         "%, comme pour la porosité, en confondant les deux grandeurs physiques"
       ],
       "c": 2,
@@ -208,7 +208,7 @@ QDB[7] = {
       "uid": "fr-07-018",
       "q": "La porosité secondaire de fracture dans un réservoir est bénéfique car :",
       "opts": [
-        "Elle augmente fortement la perméabilité effective, malgré une porosité volumique souvent inférieure à 1 %",
+        "Les fractures connectées peuvent transmettre beaucoup de fluide pour un faible volume poreux.",
         "Elle augmente très significativement les réserves totales d'hydrocarbures en place",
         "Elle réduit fortement la saturation en eau résiduelle dans la matrice environnante",
         "Elle empêche presque totalement toute production ultérieure d'eau de formation"
@@ -393,7 +393,7 @@ QDB[7] = {
         "Mesurer uniquement la pression statique, sans échantillonnage de fluide",
         "Calculer uniquement la perméabilité, sans mesure directe de pression",
         "Identifier uniquement les minéraux argileux présents dans la formation",
-        "Mesurer la pression de réservoir, échantillonner les fluides et identifier les contacts fluides"
+        "Mesurer la pression, prélever les fluides et repérer leurs contacts."
       ],
       "c": 3,
       "e": "Le Modular Formation Dynamics Tester (MDT Schlumberger) mesure la pression en multiple points, détermine la mobilité (k/µ) et échantillonne les fluides — outil fondamental de la caractérisation de réservoir."
@@ -451,7 +451,7 @@ QDB[7] = {
       "q": "La wettability (mouillabilité) d'un réservoir est critique car :",
       "opts": [
         "Elle détermine uniquement la saturation résiduelle en gaz du réservoir considéré",
-        "Elle contrôle la distribution des fluides à l'échelle des pores, avec un fort impact sur la récupération",
+        "Elle influence la distribution des fluides et leurs déplacements dans les pores.",
         "Elle ne change jamais au cours de la production, quelles que soient les conditions",
         "Elle est rigoureusement identique pour tous les réservoirs pétroliers exploités"
       ],
@@ -563,7 +563,7 @@ QDB[7] = {
         "Uniquement les données de production (débits et pressions historiques) sans données géologiques",
         "Uniquement la simulation dynamique des écoulements, sans construction géologique préalable",
         "Uniquement les données sismiques, sans intégrer les diagraphies ni les données de carottes",
-        "Les données sismiques, les diagraphies de puits, les carottes et la géostatistique, intégrées en un modèle 3D cohérent"
+        "Les observations de puits et la sismique dans une représentation géologique en trois dimensions."
       ],
       "c": 3,
       "e": "Le modèle statique (geocellular model) combine l'interprétation sismique (géométrie, faciès), les diagraphies (lithologie, porosité, saturation), les carottes (pétrographie) et la géostatistique (krigeage, simulation séquentielle gaussienne) pour produire une distribution spatiale 3D des propriétés du réservoir."
@@ -587,7 +587,7 @@ QDB[7] = {
         "Une loi empirique directe reliant kr à la saturation, sans référence à la géométrie des pores",
         "Une corrélation statistique simple entre la perméabilité relative et la porosité totale mesurée",
         "La viscosité respective des fluides en présence, seule variable prise en compte dans le modèle",
-        "L'intégration de la distribution de tailles de gorges de pores obtenue par MICP, kr étant calculé à partir de la courbe Pc-Sw"
+        "La distribution des tailles de pores et la relation pression capillaire–saturation."
       ],
       "c": 3,
       "e": "Burdine : kr calculé à partir de la courbe Pc-Sw → distribution de tailles de gorges. Plus rigoureux que les corrélations empiriques."
@@ -658,7 +658,7 @@ QDB[7] = {
       "opts": [
         "L'augmentation de la pression du réservoir, qui repousse mécaniquement les hydrocarbures restants",
         "La réduction directe de la saturation en huile résiduelle par dissolution chimique du pétrole",
-        "L'augmentation de la viscosité de l'eau injectée, réduisant le rapport de mobilité et améliorant le balayage (sweep efficiency)",
+        "Épaississant l’eau injectée pour réduire sa mobilité et améliorer le balayage.",
         "La dissolution des paraffines et asphaltènes par un solvant injecté avec l'eau de récupération"
       ],
       "c": 2,
@@ -668,7 +668,7 @@ QDB[7] = {
       "uid": "fr-07-056",
       "q": "L'analyse Decline Curve Analysis (DCA) par la méthode de Arps est limitée car :",
       "opts": [
-        "Elle suppose un déclin stabilisé non atteint dans les puits de shale (b>1 transitoire) : elle surestime souvent les réserves",
+        "Extrapoler un régime transitoire comme un déclin stabilisé peut surestimer la récupération.",
         "Elle sous-estime systématiquement les réserves, quel que soit le régime d'écoulement observé",
         "Elle ne s'applique qu'aux réservoirs de gaz sec, jamais aux réservoirs d'huile conventionnelle",
         "Elle donne une précision garantie de ±1 % sur les réserves, quelle que soit la maturité du puits"
@@ -839,7 +839,7 @@ QDB[7] = {
       "q": "La technique SAGD (Steam Assisted Gravity Drainage) est utilisée pour :",
       "opts": [
         "Extraire le gaz de schiste (shale gas) par fracturation hydraulique multi-étages en puits horizontal",
-        "Extraire les huiles extra-lourdes (sables bitumineux, Athabasca) par injection de vapeur créant une chambre de drainage gravitaire",
+        "Chauffer le bitume et faciliter son drainage gravitaire vers le puits producteur.",
         "Augmenter la perméabilité des grès tight par acidification ou fracturation hydraulique massive",
         "Récupérer l'huile résiduelle dans les réservoirs conventionnels déplétés par injection de polymères"
       ],
@@ -1171,7 +1171,7 @@ QDB_EN[7] = {
       "opts": [
         "Pascal (Pa), a pressure unit mistakenly used for permeability",
         "m/s, as used for hydraulic conductivity in classical hydrogeology",
-        "Darcy (D) or millidarcy (mD), the standard permeability units in petroleum engineering",
+        "In darcies or millidarcies.",
         "%, as for porosity, conflating the two distinct physical quantities"
       ],
       "c": 2,
@@ -1259,7 +1259,7 @@ QDB_EN[7] = {
       "uid": "en-07-018",
       "q": "Secondary fracture porosity in a reservoir is beneficial because:",
       "opts": [
-        "It strongly increases effective permeability, despite a bulk porosity often below 1%",
+        "Connected fractures can transmit substantial flow despite a small pore volume.",
         "It very significantly increases total hydrocarbons in place",
         "It strongly reduces residual water saturation in the surrounding matrix",
         "It almost entirely prevents any subsequent production of formation water"
@@ -1489,7 +1489,7 @@ QDB_EN[7] = {
         "Measure only static pressure, without fluid sampling",
         "Calculate only permeability, without any direct pressure measurement",
         "Identify only the clay minerals present in the formation",
-        "Measure reservoir pressure, sample fluids, and identify fluid contacts"
+        "Measure pressure, collect fluid samples and locate fluid contacts."
       ],
       "c": 3,
       "e": "The Modular Formation Dynamics Tester (MDT, Schlumberger) measures pressure at multiple points, determines mobility (k/µ), and samples fluids — a fundamental tool for reservoir characterization."
@@ -1562,7 +1562,7 @@ QDB_EN[7] = {
       "q": "Reservoir wettability is critical because:",
       "opts": [
         "It determines only the residual gas saturation of the reservoir in question",
-        "It controls fluid distribution at the pore scale, with a strong impact on recovery",
+        "It affects fluid distribution and displacement within pores.",
         "It never changes over the course of production, regardless of conditions",
         "It is strictly identical across all producing petroleum reservoirs"
       ],
@@ -1701,7 +1701,7 @@ QDB_EN[7] = {
         "Only production data (historical rates and pressures), without any geological data",
         "Only dynamic flow simulation, without any prior geological construction",
         "Only seismic data, without integrating well logs or core data",
-        "Seismic data, well logs, cores, and geostatistics, integrated into a single coherent 3D model"
+        "Well observations and seismic data within a three-dimensional geological representation."
       ],
       "c": 3,
       "e": "The static (geocellular) model combines seismic interpretation (geometry, facies), well logs (lithology, porosity, saturation), core data (petrography), and geostatistics (kriging, sequential Gaussian simulation) to produce a 3D spatial distribution of reservoir properties."
@@ -1731,7 +1731,7 @@ QDB_EN[7] = {
         "A direct empirical law relating kr to saturation, with no reference to pore geometry",
         "A simple statistical correlation between relative permeability and measured total porosity",
         "The respective viscosities of the fluids present, the only variable considered in the model",
-        "Integration of the pore-throat size distribution obtained from MICP, with kr calculated from the Pc-Sw curve"
+        "The pore-size distribution and the capillary pressure–saturation relationship."
       ],
       "c": 3,
       "e": "Burdine: kr is calculated from the Pc-Sw curve → pore-throat size distribution. This is more rigorous than empirical correlations."
@@ -1820,7 +1820,7 @@ QDB_EN[7] = {
       "opts": [
         "An increase in reservoir pressure, which mechanically pushes out the remaining hydrocarbons",
         "A direct reduction in residual oil saturation through chemical dissolution of the oil",
-        "An increase in the viscosity of the injected water, which reduces the mobility ratio and improves sweep efficiency",
+        "Thickening injected water to reduce its mobility and improve reservoir sweep.",
         "Dissolution of paraffins and asphaltenes by a solvent injected together with the recovery water"
       ],
       "c": 2,
@@ -1833,7 +1833,7 @@ QDB_EN[7] = {
       "uid": "en-07-056",
       "q": "Decline Curve Analysis (DCA) using the Arps method is limited because:",
       "opts": [
-        "It assumes a stabilized decline that is not reached in shale wells (transient b>1): it often overestimates reserves",
+        "Extrapolating transient flow as stabilized decline can overestimate recovery.",
         "It systematically underestimates reserves, regardless of the flow regime observed",
         "It applies only to dry-gas reservoirs, never to conventional oil reservoirs",
         "It guarantees a precision of ±1% on reserves, regardless of well maturity"
@@ -2048,7 +2048,7 @@ QDB_EN[7] = {
         "A single straight line of slope m, indicating a homogeneous reservoir with no dominant inter-porosity transfer",
         "A downward deflection from t=0 onward, indicating a pressure barrier adjacent to the well",
         "Continuous curvature with no well-defined straight line, the signature of a heterogeneous reservoir with a permeability gradient",
-        "Two straight lines of slope m separated by a depression (an S-shaped trough) linked to matrix-to-fracture transfer"
+        "Two semilog flow regimes separated by a transition due to matrix–fracture exchange."
       ],
       "c": 3,
       "e": "Warren-Root: slope m (fractures) → plateau (matrix-to-fracture transfer, λ) → slope m again (total system, ω)."

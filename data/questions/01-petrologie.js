@@ -548,7 +548,7 @@ QDB[1] = {
       "uid": "fr-01-046",
       "q": "La cristallisation fractionnée d'un magma basaltique produit successivement :",
       "opts": [
-        "Dunite → gabbro → diorite → tonalite → granodiorite → rhyolite (série de Bowen)",
+        "Des minéraux précoces mafiques puis un liquide résiduel généralement plus différencié.",
         "Granodiorite → diorite → gabbro → dunite, ordre inversé",
         "Rhyolite → dacite → andésite → basalte, ordre inversé",
         "Péridotite → pyroxénite → norite → gabbro, uniquement"
@@ -659,7 +659,7 @@ QDB[1] = {
         "De l'oxygène libéré directement dans la plaque en subduction",
         "Du méthane, uniquement présent dans les sédiments pélitiques",
         "Des fluides enrichis en terres rares (REE), uniquement",
-        "H₂O et CO₂ dans le coin mantellique, abaissant le solidus et déclenchant la fusion"
+        "Des fluides, notamment de l’eau, favorisant la fusion du manteau sus-jacent."
       ],
       "c": 3,
       "e": "La déshydratation de la plaque subduite (serpentinites, amphibolites) libère des fluides aqueux enrichis en éléments à forte mobilité (Ba, K, Sr, Pb) qui métasomatisent le manteau."
@@ -790,7 +790,7 @@ QDB[1] = {
       "uid": "fr-01-066",
       "q": "Le modèle de différenciation de la Lune (Lunar Magma Ocean, LMO) prédit que :",
       "opts": [
-        "Cristallisation d'un océan magmatique global : croûte anorthositique, cumulats mafiques, résidu KREEP",
+        "Une croûte anorthositique, des cumulats mafiques et un résidu enrichi.",
         "La Lune se serait formée directement par accrétion de roches déjà solidifiées",
         "Le manteau lunaire est en tout point identique à celui de la Terre actuelle",
         "La croûte lunaire serait de nature basaltique sur l'ensemble de sa surface"
@@ -937,7 +937,7 @@ QDB[1] = {
       "q": "Les mylonites ultramylonites témoignent de :",
       "opts": [
         "Un métamorphisme de choc d'origine météoritique violente",
-        "D’une déformation ductile intense accompagnée d’une réduction de la taille des grains.",
+        "D’une déformation ductile intense réduisant la taille des grains.",
         "Un refroidissement rapide et brutal d'un magma intrusif",
         "Une brecciation hydraulique liée à la surpression de fluides"
       ],
@@ -973,7 +973,7 @@ QDB[1] = {
       "q": "La thermodynamique de Gibbs appliquée aux systèmes pétrologiques stipule que :",
       "opts": [
         "La pression maximale du système est atteinte lors de la fusion partielle",
-        "À l'équilibre, le potentiel chimique de chaque composant est égal dans toutes les phases coexistantes",
+        "L’égalité des potentiels chimiques entre phases à l’équilibre.",
         "Le nombre de phases est toujours strictement inférieur au nombre de composants",
         "L'assemblage minéralogique observé ne dépend jamais de la température"
       ],
@@ -987,7 +987,7 @@ QDB[1] = {
         "La différenciation d'un magma basaltique d'origine continentale",
         "Un métamorphisme de haute pression affectant des roches crustales",
         "L'exhumation tectonique d'un manteau lithosphérique continental ancien",
-        "L'obduction d'une lithosphère océanique formée en contexte de subduction intra-océanique (SSZ)"
+        "L’obduction de lithosphère océanique formée au-dessus d’une zone de subduction."
       ],
       "c": 3,
       "e": "L'ophiolite d'Oman (Sémail) représente 15 000 km² de lithosphère océanique obductée — sa composition bonitique et ses signatures SSZ indiquent une formation en contexte d'arc-avant."
@@ -997,7 +997,7 @@ QDB[1] = {
       "q": "La magnétite (Fe₃O₄) dans les roches magmatiques est utilisée pour :",
       "opts": [
         "La datation U-Pb du minéral hôte, uniquement, sans autre usage",
-        "Le paléomagnétisme, enregistré lors du refroidissement sous la T° de Curie (~578°C)",
+        "L’enregistrement d’une aimantation pendant le refroidissement sous la température de Curie.",
         "La détermination directe de la fugacité d'oxygène ou de CO₂",
         "La reconstitution indirecte des paléo-pressions subies"
       ],
@@ -1008,7 +1008,7 @@ QDB[1] = {
       "uid": "fr-01-084",
       "q": "Le concept de 'restite' en pétrologie granitique désigne :",
       "opts": [
-        "Les minéraux réfractaires non fondus lors de l'anatexie, transportés avec le magma",
+        "Le résidu minéral non fondu de la fusion partielle.",
         "Le liquide résiduel obtenu après cristallisation fractionnée",
         "Les enclaves crustales entièrement assimilées par le magma",
         "Les minéraux tardifs associés à une pegmatite granitique"
@@ -1707,7 +1707,7 @@ QDB_EN[1] = {
       "uid": "en-01-046",
       "q": "Fractional crystallization of a basaltic magma successively produces:",
       "opts": [
-        "Dunite → gabbro → diorite → tonalite → granodiorite → rhyolite (Bowen's series)",
+        "Early mafic minerals followed by a generally more evolved residual melt.",
         "Granodiorite → diorite → gabbro → dunite, reversed order",
         "Rhyolite → dacite → andesite → basalt, reversed order",
         "Peridotite → pyroxenite → norite → gabbro, only"
@@ -1845,7 +1845,7 @@ QDB_EN[1] = {
         "Oxygen released directly into the subducting plate",
         "Methane, present only in pelitic sediments",
         "Fluids enriched in rare earth elements (REE), only",
-        "H₂O and CO₂ into the mantle wedge, lowering the solidus and triggering melting"
+        "Fluids, notably water, that promote melting of the overlying mantle."
       ],
       "c": 3,
       "e": "Dehydration of the subducting slab (serpentinites, amphibolites) releases aqueous fluids enriched in highly mobile elements (Ba, K, Sr, Pb) that metasomatize the mantle."
@@ -2009,7 +2009,7 @@ QDB_EN[1] = {
       "uid": "en-01-066",
       "q": "The Lunar Magma Ocean (LMO) differentiation model predicts that:",
       "opts": [
-        "Crystallization of a global magma ocean produced an anorthositic crust, mafic cumulates, and a KREEP residue",
+        "An anorthositic crust, mafic cumulates and an enriched residual liquid.",
         "The Moon formed directly by accretion of already solidified rocks",
         "The lunar mantle is identical in every respect to Earth's present-day mantle",
         "The lunar crust would be basaltic in nature over its entire surface"
@@ -2192,7 +2192,7 @@ QDB_EN[1] = {
       "q": "Ultramylonites bear witness to:",
       "opts": [
         "Shock metamorphism of violent meteoritic origin",
-        "Intense ductile deformation accompanied by grain-size reduction.",
+        "Intense ductile strain that refines the grain size.",
         "Rapid, abrupt cooling of an intrusive magma",
         "Hydraulic brecciation linked to fluid overpressure"
       ],
@@ -2237,7 +2237,7 @@ QDB_EN[1] = {
       "q": "Gibbs thermodynamics applied to petrological systems states that:",
       "opts": [
         "The system's maximum pressure is reached during partial melting",
-        "At equilibrium, the chemical potential of each component is equal in every coexisting phase",
+        "Equality of chemical potentials between phases at equilibrium.",
         "The number of phases is always strictly less than the number of components",
         "The observed mineral assemblage never depends on temperature"
       ],
@@ -2254,7 +2254,7 @@ QDB_EN[1] = {
         "Differentiation of a basaltic magma of continental origin",
         "High-pressure metamorphism affecting crustal rocks",
         "Tectonic exhumation of an ancient continental lithospheric mantle",
-        "Obduction of oceanic lithosphere formed in an intra-oceanic subduction setting (SSZ)"
+        "Obduction of oceanic lithosphere formed above a subduction zone."
       ],
       "c": 3,
       "e": "The Oman ophiolite (Semail) represents 15,000 km² of obducted oceanic lithosphere — its boninitic composition and SSZ signatures indicate formation in a forearc setting."
@@ -2267,7 +2267,7 @@ QDB_EN[1] = {
       "q": "Magnetite (Fe₃O₄) in igneous rocks is used for:",
       "opts": [
         "U-Pb dating of the host mineral only, with no other application",
-        "Paleomagnetism, recorded during cooling below the Curie temperature (~578°C)",
+        "Recording magnetization on cooling below the Curie temperature.",
         "The direct determination of oxygen or CO₂ fugacity",
         "The indirect reconstruction of past pressures experienced"
       ],
@@ -2281,7 +2281,7 @@ QDB_EN[1] = {
       "uid": "en-01-084",
       "q": "The concept of 'restite' in granite petrology refers to:",
       "opts": [
-        "The refractory minerals left unmelted during anatexis, carried along with the magma",
+        "The unmelted mineral residue of partial melting.",
         "The residual liquid obtained after fractional crystallization",
         "Crustal enclaves that have been entirely assimilated by the magma",
         "Late-stage minerals associated with a granitic pegmatite"

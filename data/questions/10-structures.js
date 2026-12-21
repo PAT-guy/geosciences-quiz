@@ -161,7 +161,7 @@ QDB[10] = {
       "q": "Le stéréogramme (projection de Schmidt ou Wulff) est utilisé en géologie structurale pour :",
       "opts": [
         "Calculer l'âge absolu des structures géologiques par méthode radiométrique",
-        "Représenter les orientations des plans et des lignes (failles, axes de plis) sur une projection sphérique 2D",
+        "Projeter en deux dimensions les orientations de plans et de lignes.",
         "Mesurer directement les contraintes actuelles présentes dans le massif rocheux",
         "Représenter la succession stratigraphique le long d'une coupe géologique"
       ],
@@ -173,7 +173,7 @@ QDB[10] = {
       "q": "La fracturation cassante se produit quand :",
       "opts": [
         "Les roches sont en fusion partielle, formant un magma capable de fluer sans rupture",
-        "Les contraintes dépassent la résistance de la roche (Mohr-Coulomb) sous ~300°C, produisant failles et diaclases",
+        "La sollicitation excède la résistance dans des conditions favorables à la rupture cassante.",
         "La température locale dépasse le solidus, entraînant un comportement visqueux",
         "La pression dépasse 2 GPa, indépendamment de la température ou du taux de déformation"
       ],
@@ -222,7 +222,7 @@ QDB[10] = {
       "opts": [
         "L'âge absolu de la déformation, déterminé par datation radiométrique des minéraux",
         "La composition minéralogique précise de la mylonite, par analyse pétrographique",
-        "Le sens de cisaillement dans la zone ductile — ces asymétries donnent le sens de déplacement relatif des blocs",
+        "Le sens du déplacement relatif dans la zone de cisaillement.",
         "La profondeur de formation de la mylonite, déduite du géobaromètre minéralogique"
       ],
       "c": 2,
@@ -247,7 +247,7 @@ QDB[10] = {
       "q": "La mesure d'une faille sur le terrain est décrite par :",
       "opts": [
         "Son azimut uniquement, sans mesure du pendage ni du sens de pendage",
-        "Son azimut (strike), son pendage (dip) et le sens de pendage — ex. N45E/30°NW en notation quadrant",
+        "La direction du plan et son inclinaison avec le sens de pendage.",
         "Son épaisseur et sa longueur totale mesurées directement sur l'affleurement",
         "La nature du minéral de remplissage observé dans le plan de faille"
       ],
@@ -272,7 +272,7 @@ QDB[10] = {
       "opts": [
         "L'injection de magma basaltique dans les sédiments du bassin d'avant-arc",
         "L'érosion progressive de la plaque chevauchante par les courants marins profonds",
-        "L'accumulation de sédiments raclés de la plaque plongeante sur la plaque chevauchante, en écailles imbriquées",
+        "Le raclage et l’empilement de matériaux de la plaque subduite.",
         "La déposition de sédiments continentaux en contexte de rift intracontinental"
       ],
       "c": 2,
@@ -309,10 +309,10 @@ QDB[10] = {
         "Uniquement les ondes S, sans utiliser les premiers mouvements des ondes P",
         "L'atténuation des ondes sismiques avec la distance épicentrale parcourue",
         "La vitesse de propagation des ondes de surface (Rayleigh et Love)",
-        "Les premiers mouvements des ondes P (compression ou dilatation) pour déterminer le mécanisme au foyer"
+        "Les domaines de compression et de dilatation pour contraindre les axes de contrainte."
       ],
       "c": 3,
-      "e": "Les premières arrivées en compression (+) ou dilatation (−) définissent les quadrants du mécanisme au foyer — leur compilation statistique révèle le régime de contraintes régional."
+      "e": "La méthode des dièdres droits superpose les domaines de compression et de dilatation de mécanismes au foyer ou de données de failles pour contraindre les orientations possibles des axes principaux de contrainte."
     },
     {
       "uid": "fr-10-027",
@@ -321,7 +321,7 @@ QDB[10] = {
         "La rotation progressive de la foliation métamorphique sous contrainte régionale",
         "L'inversion de la polarité magnétique des roches, enregistrée lors de leur formation",
         "L'érosion totale et rapide d'une chaîne de montagnes jusqu'au socle cristallin",
-        "La réactivation en compression de failles normales antérieures, qui plissent les sédiments du bassin initial"
+        "La réactivation en compression d’anciennes structures extensives."
       ],
       "c": 3,
       "e": "L'inversion tectonique (ex. Bassin de Paris aux Pyrénées, mer du Nord en compression) réactive les failles normales en failles inverses — les axes d'anticlinal d'inversion contiennent de nombreux pièges pétroliers."
@@ -356,7 +356,7 @@ QDB[10] = {
       "opts": [
         "Elle s'applique uniquement à la lithosphère océanique, jamais aux marges continentales",
         "Elle n'est valable que pour les 100 derniers millions d'années de l'histoire terrestre",
-        "Elle relie les structures au contexte, par exemple les failles normales aux rifts et les chevauchements aux collisions.",
+        "Elle associe les structures aux mouvements relatifs des plaques.",
         "Elle ne prédit ni la déformation fragile ni la déformation ductile des roches encaissantes"
       ],
       "c": 2,
@@ -440,7 +440,7 @@ QDB[10] = {
       "uid": "fr-10-037",
       "q": "La triangulation cinématique dans un bloc rocheux instable évalue :",
       "opts": [
-        "Si la géométrie des discontinuités permet un mode de rupture (plan, coin, basculement) selon la pente",
+        "Les ruptures rendues possibles par la géométrie des discontinuités et de la pente.",
         "La résistance uniaxiale du bloc rocheux, mesurée en laboratoire sur échantillon",
         "La seule présence d'eau dans les fractures, sans analyse de la géométrie du bloc",
         "L'âge des fractures uniquement, indépendamment de leur orientation géométrique"
@@ -588,7 +588,7 @@ QDB[10] = {
       "opts": [
         "Une précision décimétrique uniquement, insuffisante pour détecter les mouvements annuels",
         "Une résolution temporelle de plusieurs décennies seulement entre deux mesures successives",
-        "Une précision de quelques mm/an sur les déplacements horizontaux, permettant de quantifier le couplage intersismique",
+        "Des mesures répétées de position permettant d’estimer des vitesses millimétriques annuelles.",
         "Une couverture uniquement continentale, sans mesure possible sur le plancher océanique"
       ],
       "c": 2,
@@ -936,7 +936,7 @@ QDB_EN[10] = {
       "q": "The stereonet (Schmidt or Wulff projection) is used in structural geology to:",
       "opts": [
         "Calculate the absolute age of geological structures by radiometric methods",
-        "Represent the orientations of planes and lines (faults, fold axes) on a 2D spherical projection",
+        "Project plane and line orientations onto a two-dimensional diagram.",
         "Directly measure the current stresses present in the rock mass",
         "Represent the stratigraphic succession along a geological cross-section"
       ],
@@ -951,7 +951,7 @@ QDB_EN[10] = {
       "q": "Brittle fracturing occurs when:",
       "opts": [
         "Rocks are in partial melting, forming a magma capable of flowing without rupture",
-        "Stresses exceed the strength of the rock (Mohr-Coulomb) below ~300°C, producing faults and joints",
+        "Loading exceeds rock strength under conditions favoring brittle failure.",
         "The local temperature exceeds the solidus, resulting in viscous behavior",
         "Pressure exceeds 2 GPa, regardless of temperature or strain rate"
       ],
@@ -1012,7 +1012,7 @@ QDB_EN[10] = {
       "opts": [
         "The absolute age of deformation, determined by radiometric dating of the minerals",
         "The precise mineralogical composition of the mylonite, by petrographic analysis",
-        "The sense of shear in the ductile zone — these asymmetries give the relative sense of block displacement",
+        "The sense of relative displacement within the shear zone.",
         "The depth of formation of the mylonite, deduced from mineralogical geobarometry"
       ],
       "c": 2,
@@ -1043,7 +1043,7 @@ QDB_EN[10] = {
       "q": "Field measurement of a fault is described by:",
       "opts": [
         "Its azimuth only, without measuring dip or dip direction",
-        "Its strike, its dip, and the dip direction — e.g., N45E/30°NW in quadrant notation",
+        "The plane’s strike, inclination and dip direction.",
         "Its thickness and total length measured directly on the outcrop",
         "The nature of the fill mineral observed in the fault plane"
       ],
@@ -1074,7 +1074,7 @@ QDB_EN[10] = {
       "opts": [
         "The injection of basaltic magma into forearc basin sediments",
         "The progressive erosion of the overriding plate by deep marine currents",
-        "The accumulation of sediments scraped off the subducting plate onto the overriding plate, in imbricate thrust sheets",
+        "Scraping and stacking material from the subducting plate.",
         "The deposition of continental sediments in an intracontinental rift setting"
       ],
       "c": 2,
@@ -1120,10 +1120,10 @@ QDB_EN[10] = {
         "S waves only, without using the first-motion polarity of P waves",
         "The attenuation of seismic waves with epicentral distance traveled",
         "The propagation velocity of surface waves (Rayleigh and Love)",
-        "The first-motion polarity of P waves (compression or dilatation) to determine the focal mechanism"
+        "Compressional and dilatational domains to constrain stress-axis orientations."
       ],
       "c": 3,
-      "e": "First arrivals in compression (+) or dilatation (−) define the quadrants of the focal mechanism — their statistical compilation reveals the regional stress regime."
+      "e": "The right-dihedra method superposes compressional and dilatational domains from focal mechanisms or fault-slip data to constrain possible principal stress-axis orientations."
     },
     {
       "tid": 10,
@@ -1135,7 +1135,7 @@ QDB_EN[10] = {
         "The progressive rotation of metamorphic foliation under regional stress",
         "The reversal of the magnetic polarity of rocks, recorded during their formation",
         "The total and rapid erosion of a mountain chain down to the crystalline basement",
-        "The compressive reactivation of pre-existing normal faults, which folds the sediments of the original basin"
+        "Compressional reactivation of older extensional structures."
       ],
       "c": 3,
       "e": "Tectonic inversion (e.g., Paris Basin, Pyrenees, North Sea under compression) reactivates normal faults as reverse faults — inversion anticline axes host numerous petroleum traps."
@@ -1179,7 +1179,7 @@ QDB_EN[10] = {
       "opts": [
         "It applies only to oceanic lithosphere, never to continental margins",
         "It is valid only for the last 100 million years of Earth's history",
-        "It links characteristic structures to settings such as rifts, subduction zones and collisions.",
+        "It relates structures to relative plate motions.",
         "It predicts neither brittle nor ductile deformation of the host rocks"
       ],
       "c": 2,
@@ -1284,7 +1284,7 @@ QDB_EN[10] = {
       "uid": "en-10-037",
       "q": "Kinematic triangulation for an unstable rock block assesses:",
       "opts": [
-        "Whether the geometry of the discontinuities allows a failure mode (planar, wedge, toppling) given the slope",
+        "Failure modes permitted by the geometry of discontinuities and the slope.",
         "The uniaxial strength of the rock block, measured in the laboratory on a sample",
         "The mere presence of water in the fractures, without analyzing the block's geometry",
         "The age of the fractures only, independent of their geometric orientation"
@@ -1468,7 +1468,7 @@ QDB_EN[10] = {
       "opts": [
         "Only decimeter-scale precision, insufficient to detect annual movements",
         "A temporal resolution of only several decades between two successive measurements",
-        "A precision of a few mm/yr on horizontal displacements, allowing interseismic coupling to be quantified",
+        "Repeated position measurements resolving motion at millimetres per year.",
         "Only continental coverage, with no possible measurement on the ocean floor"
       ],
       "c": 2,

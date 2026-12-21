@@ -174,7 +174,7 @@ QDB[8] = {
       "opts": [
         "Mesurer la radioactivité naturelle des formations affleurantes par un détecteur en surface",
         "Cartographier les variations de densité des formations à partir de mesures gravimétriques",
-        "Mesurer les variations de conductivité en profondeur sans contact au sol, utile pour détecter aquifères salins et sulfures",
+        "Estimer la conductivité du sous-sol à partir de sa réponse électromagnétique.",
         "Mesurer la vitesse des ondes S transmises depuis une source sismique en surface"
       ],
       "c": 2,
@@ -211,10 +211,10 @@ QDB[8] = {
         "La composition isotopique des roches profondes, mesurée par spectrométrie de masse en laboratoire",
         "Le champ gravitationnel uniquement, sans aucune information sur la conductivité électrique",
         "La résistivité des formations superficielles uniquement, jusqu'à quelques dizaines de mètres",
-        "Les variations naturelles du champ électromagnétique terrestre, pour imager la conductivité jusqu'à plusieurs dizaines de km"
+        "Les variations naturelles des champs électrique et magnétique pour estimer la conductivité."
       ],
       "c": 3,
-      "e": "La MT utilise les sources naturelles (orages, pulsations géomagnétiques) — elle est la seule méthode géophysique pouvant imager la croûte et le manteau supérieur (profondeur > 10 km)."
+      "e": "La magnétotellurique exploite les variations naturelles des champs électrique et magnétique pour estimer la distribution de conductivité de la croûte et du manteau supérieur."
     },
     {
       "uid": "fr-08-019",
@@ -307,7 +307,7 @@ QDB[8] = {
       "q": "L'équation de Gassmann relie :",
       "opts": [
         "La densité ρ (g/cm³) seule, sans renseignement sur les modules élastiques ni sur la vitesse",
-        "Le module d'incompressibilité de la roche saturée K_sat au module de la roche sèche K_dry et à celui du fluide K_fluid",
+        "Les modules de la roche sèche, du fluide et du squelette minéral à celui de la roche saturée.",
         "La vitesse sonique Vp seule, sans tenir compte de la densité ρ pour calculer l'impédance",
         "La porosité totale φ seule, sans lien avec l'impédance acoustique Z = ρ × Vp de la roche"
       ],
@@ -390,13 +390,13 @@ QDB[8] = {
       "uid": "fr-08-033",
       "q": "La réfraction sismique (méthode intercept time) donne accès à :",
       "opts": [
-        "La vitesse des réfracteurs et leur profondeur, utile pour imager le socle jusqu'à quelques centaines de mètres",
+        "Les vitesses sismiques et les profondeurs des interfaces réfractantes.",
         "La stratigraphie détaillée en profondeur, y compris les fines intercalations argileuses",
         "Les contrastes de densité uniquement, sans aucune information sur la vitesse sismique",
         "La résistivité électrique des formations, mesurée par injection d'un courant continu"
       ],
       "c": 0,
-      "e": "La réfraction (Snell-Descartes : sin i₁/V₁ = sin i₂/V₂ = 1 pour i critique) donne des profils de vitesse jusqu'à ~500 m — moins résolu que la réflexion mais moins coûteux."
+      "e": "Pour une interface plane entre deux milieux, l’angle critique vérifie sin(i_c) = V_1/V_2, avec V_2 > V_1. La méthode des temps d’interception estime vitesses et profondeurs sous des hypothèses géométriques adaptées."
     },
     {
       "uid": "fr-08-034",
@@ -451,7 +451,7 @@ QDB[8] = {
       "q": "La méthode MASW (Multichannel Analysis of Surface Waves) mesure :",
       "opts": [
         "La résistivité électrique superficielle du sol, mesurée par un dispositif à quatre électrodes",
-        "La vitesse de phase des ondes de Rayleigh, pour obtenir un profil de Vs utile à la classification sismique des sites",
+        "La dispersion des ondes de surface pour inverser un profil de vitesse de cisaillement.",
         "La réflectivité des formations profondes, déduite de l'amplitude des ondes réfléchies",
         "L'atténuation des ondes P avec la distance, liée au facteur de qualité Q du milieu"
       ],
@@ -1060,7 +1060,7 @@ QDB_EN[8] = {
       "opts": [
         "Measure the natural radioactivity of outcropping formations with a surface detector",
         "Map density variations in the formations from gravimetric measurements",
-        "Measure conductivity variations at depth without ground contact, useful for detecting saline aquifers and sulfide bodies",
+        "Estimate subsurface conductivity from the electromagnetic response.",
         "Measure the velocity of S-waves transmitted from a surface seismic source"
       ],
       "c": 2,
@@ -1106,10 +1106,10 @@ QDB_EN[8] = {
         "The isotopic composition of deep rocks, measured by laboratory mass spectrometry",
         "The gravitational field alone, with no information on electrical conductivity",
         "The resistivity of near-surface formations only, down to a few tens of meters",
-        "The natural variations of the Earth's electromagnetic field, used to image conductivity down to several tens of kilometers"
+        "Natural electric and magnetic field variations to estimate conductivity."
       ],
       "c": 3,
-      "e": "MT uses natural sources (thunderstorms, geomagnetic pulsations) — it is the only geophysical method able to image the crust and upper mantle (depths > 10 km)."
+      "e": "Magnetotellurics uses natural electric and magnetic field variations to estimate the conductivity distribution of the crust and upper mantle."
     },
     {
       "tid": 8,
@@ -1226,7 +1226,7 @@ QDB_EN[8] = {
       "q": "Gassmann's equation relates:",
       "opts": [
         "Density ρ (g/cm³) alone, providing no information on the elastic moduli or on velocity",
-        "The bulk modulus of the saturated rock K_sat to the bulk modulus of the dry rock K_dry and that of the fluid K_fluid",
+        "Dry-rock, fluid and mineral bulk moduli to the saturated-rock bulk modulus.",
         "The sonic velocity Vp alone, without accounting for density ρ when calculating impedance",
         "The total porosity φ alone, unrelated to the acoustic impedance Z = ρ × Vp of the rock"
       ],
@@ -1330,13 +1330,13 @@ QDB_EN[8] = {
       "uid": "en-08-033",
       "q": "Seismic refraction (the intercept-time method) provides access to:",
       "opts": [
-        "The velocity of the refractors and their depth, useful for imaging the basement down to a few hundred meters",
+        "Seismic velocities and depths of refracting interfaces.",
         "Detailed stratigraphy at depth, including thin clay interbeds",
         "Density contrasts alone, with no information on seismic velocity",
         "The electrical resistivity of the formations, measured by injecting a direct current"
       ],
       "c": 0,
-      "e": "Refraction (Snell's law: sin i1/V1 = sin i2/V2 = 1 at the critical angle) yields velocity profiles down to ~500 m — lower resolution than reflection but cheaper."
+      "e": "For a planar interface between two layers, the critical angle satisfies sin(i_c) = V_1/V_2, with V_2 > V_1. Intercept-time analysis estimates velocities and depths under appropriate geometric assumptions."
     },
     {
       "tid": 8,
@@ -1406,7 +1406,7 @@ QDB_EN[8] = {
       "q": "The MASW (Multichannel Analysis of Surface Waves) method measures:",
       "opts": [
         "The near-surface electrical resistivity of the ground, measured with a four-electrode array",
-        "The phase velocity of Rayleigh waves, to obtain a Vs profile useful for seismic site classification",
+        "Surface-wave dispersion to invert a shear-wave velocity profile.",
         "The reflectivity of deep formations, derived from the amplitude of reflected waves",
         "The attenuation of P-waves with distance, related to the quality factor Q of the medium"
       ],

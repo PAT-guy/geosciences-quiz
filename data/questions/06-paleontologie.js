@@ -199,7 +199,7 @@ QDB[6] = {
         "Les plantes terrestres existent depuis le Cambrien (~538,8 Ma), bien avant les vasculaires",
         "Les gymnospermes sont apparues plus récemment que les angiospermes, à la fin du Crétacé",
         "Les premières plantes terrestres étaient déjà des arbres pourvus de feuilles complexes",
-        "Les plantes vasculaires apparaissent au Silurien (~430 Ma), les forêts au Dévonien et les angiospermes au Crétacé"
+        "L’apparition successive des plantes vasculaires, des forêts et des angiospermes."
       ],
       "c": 3,
       "e": "L'évolution végétale a profondément modifié l'atmosphère terrestre (photosynthèse → O₂, décomposition → CO₂) et les cycles biogéochimiques globaux."
@@ -208,7 +208,7 @@ QDB[6] = {
       "uid": "fr-06-018",
       "q": "La micropaleontologie utilise principalement :",
       "opts": [
-        "Les foraminifères, ostracodes, nannofossiles calcaires et dinoflagellés, microscopiques et abondants",
+        "Des microfossiles tels que foraminifères, ostracodes et nannofossiles.",
         "Uniquement les foraminifères benthiques, à l'exclusion des formes planctoniques",
         "Les spores et pollens exclusivement, à l'exclusion de tout microfossile marin",
         "Les diatomées uniquement, ignorant les autres groupes de microfossiles siliceux"
@@ -380,7 +380,7 @@ QDB[6] = {
       "opts": [
         "L'extinction rapide des organismes précambriens uniquement, sans nouvelle apparition",
         "L'apparition des premières plantes terrestres vasculaires colonisant les continents",
-        "L'apparition rapide, en quelques millions d'années, de la plupart des grands plans d'organisation animaux",
+        "Une diversification rapide des animaux et de leurs caractères morphologiques.",
         "Le début exclusif des vertébrés, sans diversification des autres embranchements"
       ],
       "c": 2,
@@ -465,7 +465,7 @@ QDB[6] = {
         "L'extinction rapide et généralisée d'un groupe préalablement très diversifié",
         "La migration progressive d'un groupe entier vers un nouveau continent inoccupé",
         "L'hybridation répétée entre deux espèces proches partageant le même habitat",
-        "La diversification rapide d'un groupe dans des niches écologiques variées à partir d'un ancêtre commun"
+        "La diversification d’une lignée dans différentes niches écologiques."
       ],
       "c": 3,
       "e": "La radiation adaptative est souvent déclenchée par la colonisation d'un nouveau territoire (archipels, après extinctions) qui libère des niches écologiques — Darwin l'a observée chez les pinsons des Galapagos."
@@ -671,7 +671,7 @@ QDB[6] = {
         "La seule ressemblance morphologique générale, sans aucune analyse cladistique détaillée",
         "Des études génétiques menées directement sur de l'ADN fossile bien préservé et daté",
         "L'absence quasi totale de fossiles intermédiaires reliant dinosaures et oiseaux modernes",
-        "Des caractères anatomiques partagés (os creux, clavicule en V) confirmant que les oiseaux sont des théropodes"
+        "Des caractères partagés qui placent les oiseaux parmi les dinosaures théropodes."
       ],
       "c": 3,
       "e": "Archaeopteryx (Jurassique supérieur, ~150 Ma) est le fossile intermédiaire classique, mais des douzaines de théropodes à plumes (Microraptor, Anchiornis) ont été découverts depuis 1990 en Chine."
@@ -682,7 +682,7 @@ QDB[6] = {
       "opts": [
         "Ils n'existent que dans les environnements côtiers peu profonds, jamais en pleine mer",
         "Ils ne sont présents que dans les dépôts lacustres d'eau douce, jamais en milieu marin",
-        "Ils sont abondants, à évolution rapide, et constituent la majorité des dépôts carbonatés pélagiques (craie)",
+        "Leur abondance et leur évolution en font des outils de corrélation des sédiments marins.",
         "Ils ne sont visibles qu'au microscope électronique à balayage (MEB), jamais en optique"
       ],
       "c": 2,
@@ -745,7 +745,7 @@ QDB[6] = {
         "Leur disparition complète et rapide lors de l'extinction K-Pg, il y a 66 Ma",
         "Leur absence totale et inexpliquée dans les archives fossiles précambriennes",
         "L'absence persistante de plantes à fleurs dans les régions tropicales anciennes",
-        "Leur apparition apparemment soudaine et leur diversification explosive au Crétacé moyen (~130-90 Ma)"
+        "L’apparition et la diversification rapides des plantes à fleurs dans le registre fossile."
       ],
       "c": 3,
       "e": "Des fossiles d'angiospermes du Crétacé inférieur sont maintenant connus mais les ancêtres gymnospermes restent mal identifiés. Des études génétiques suggèrent une origine plus ancienne que le registre fossile."
@@ -779,7 +779,7 @@ QDB[6] = {
       "q": "L'ADN ancien (aDNA) extrait de fossiles du Quaternaire révèle :",
       "opts": [
         "La composition chimique élémentaire des os fossiles, sans information génétique",
-        "La diversité génétique paléolithique et les hybridations entre Sapiens, Néandertaliens et Dénisoviens",
+        "Des parentés génétiques et des métissages entre populations humaines anciennes.",
         "L'âge des fossiles par radiochronologie appliquée aux tissus mous préservés",
         "La structure fonctionnelle complète des paléo-écosystèmes du Pléistocène ancien"
       ],
@@ -816,7 +816,7 @@ QDB[6] = {
       "opts": [
         "Les extinctions apparaissent toujours soudaines et synchrones dans le registre fossile",
         "Le registre fossile est toujours complet pour les grands groupes taxonomiques étudiés",
-        "Toute extinction paraît plus graduelle qu'elle n'est réellement, les derniers individus étant sous-échantillonnés",
+        "L’incomplétude des fossiles peut faire paraître une extinction brutale progressive.",
         "Les extinctions graduelles n'existent pas réellement, toutes étant en fait instantanées"
       ],
       "c": 2,
@@ -838,7 +838,7 @@ QDB[6] = {
       "uid": "fr-06-070",
       "q": "Le concept de conservation Lagerstätten montre que notre connaissance de la biodiversité passée dépend de :",
       "opts": [
-        "Quelques gisements exceptionnels révélant une diversité cachée, invisible dans les gisements ordinaires",
+        "La conservation exceptionnelle révèle des organismes habituellement absents du registre fossile.",
         "Des milliers de gisements ordinaires uniformément répartis à travers le monde",
         "Uniquement des gisements marins exceptionnellement bien préservés et documentés",
         "La seule qualité des techniques de fouille et d'analyse paléontologique modernes"
@@ -1223,7 +1223,7 @@ QDB_EN[6] = {
         "Land plants have existed since the Cambrian (~538.8 Ma), well before vascular plants",
         "Gymnosperms appeared more recently than angiosperms, at the end of the Cretaceous",
         "The first land plants were already trees with complex leaves",
-        "Vascular plants appeared in the Silurian (~430 Ma), forests in the Devonian, and angiosperms in the Cretaceous"
+        "The successive appearance of vascular plants, forests and flowering plants."
       ],
       "c": 3,
       "e": "Plant evolution profoundly altered Earth's atmosphere (photosynthesis → O₂, decomposition → CO₂) and global biogeochemical cycles."
@@ -1235,7 +1235,7 @@ QDB_EN[6] = {
       "uid": "en-06-018",
       "q": "Micropaleontology primarily uses:",
       "opts": [
-        "Foraminifera, ostracods, calcareous nannofossils, and dinoflagellates, microscopic and abundant",
+        "Microfossils such as foraminifera, ostracods and nannofossils.",
         "Only benthic foraminifera, to the exclusion of planktonic forms",
         "Spores and pollen exclusively, to the exclusion of any marine microfossil",
         "Diatoms only, ignoring other groups of siliceous microfossils"
@@ -1449,7 +1449,7 @@ QDB_EN[6] = {
       "opts": [
         "The rapid extinction of Precambrian organisms only, with no new appearances",
         "The appearance of the first vascular land plants colonizing the continents",
-        "The rapid appearance, within a few million years, of most major animal body plans",
+        "Rapid diversification of animals and their morphological features.",
         "The exclusive origin of vertebrates, without diversification of other phyla"
       ],
       "c": 2,
@@ -1555,7 +1555,7 @@ QDB_EN[6] = {
         "The rapid, widespread extinction of a previously highly diversified group",
         "The gradual migration of an entire group to a new, unoccupied continent",
         "Repeated hybridization between two closely related species sharing the same habitat",
-        "The rapid diversification of a group into varied ecological niches from a common ancestor"
+        "Diversification of a lineage into different ecological niches."
       ],
       "c": 3,
       "e": "Adaptive radiation is often triggered by the colonization of new territory (archipelagos, post-extinction settings) that frees up ecological niches — Darwin observed it in the Galápagos finches."
@@ -1812,7 +1812,7 @@ QDB_EN[6] = {
         "Overall morphological resemblance alone, without any detailed cladistic analysis",
         "Genetic studies conducted directly on well-preserved and dated fossil DNA",
         "The near-total absence of intermediate fossils linking dinosaurs to modern birds",
-        "Shared anatomical characters (hollow bones, a V-shaped furcula) confirming that birds are theropods"
+        "Shared characters placing birds within theropod dinosaurs."
       ],
       "c": 3,
       "e": "Archaeopteryx (Late Jurassic, ~150 Ma) is the classic transitional fossil, but dozens of feathered theropods (Microraptor, Anchiornis) have been discovered in China since 1990."
@@ -1826,7 +1826,7 @@ QDB_EN[6] = {
       "opts": [
         "They occur only in shallow coastal environments, never in the open ocean",
         "They occur only in freshwater lacustrine deposits, never in marine settings",
-        "They are abundant, evolve rapidly, and make up the majority of pelagic carbonate deposits (chalk)",
+        "Their abundance and evolution make them useful for correlating marine sediments.",
         "They are visible only under the scanning electron microscope (SEM), never under optical microscopy"
       ],
       "c": 2,
@@ -1904,7 +1904,7 @@ QDB_EN[6] = {
         "Their complete and rapid disappearance during the K-Pg extinction, 66 Ma ago",
         "Their total, unexplained absence from the Precambrian fossil record",
         "The persistent absence of flowering plants in ancient tropical regions",
-        "Their apparently sudden appearance and explosive diversification in the mid-Cretaceous (~130-90 Ma)"
+        "The rapid appearance and diversification of flowering plants in the fossil record."
       ],
       "c": 3,
       "e": "Early Cretaceous angiosperm fossils are now known, but the gymnosperm ancestors remain poorly identified. Genetic studies suggest an origin older than the fossil record indicates."
@@ -1947,7 +1947,7 @@ QDB_EN[6] = {
       "q": "Ancient DNA (aDNA) extracted from Quaternary fossils reveals:",
       "opts": [
         "The elemental chemical composition of fossil bones, with no genetic information",
-        "Paleolithic genetic diversity and hybridization among Sapiens, Neanderthals, and Denisovans",
+        "Genetic relationships and interbreeding among ancient human populations.",
         "The age of fossils by radiochronology applied to preserved soft tissues",
         "The complete functional structure of Early Pleistocene paleo-ecosystems"
       ],
@@ -1993,7 +1993,7 @@ QDB_EN[6] = {
       "opts": [
         "Extinctions always appear sudden and synchronous in the fossil record",
         "The fossil record is always complete for the major taxonomic groups studied",
-        "Every extinction appears more gradual than it actually was, because the last individuals are under-sampled",
+        "Incomplete sampling can make an abrupt extinction appear gradual.",
         "Gradual extinctions do not really exist, all being in fact instantaneous"
       ],
       "c": 2,
@@ -2021,7 +2021,7 @@ QDB_EN[6] = {
       "uid": "en-06-070",
       "q": "The concept of Lagerstätte preservation shows that our knowledge of past biodiversity depends on:",
       "opts": [
-        "A few exceptional deposits revealing hidden diversity, invisible in ordinary deposits",
+        "Exceptional preservation reveals organisms normally absent from the fossil record.",
         "Thousands of ordinary deposits uniformly distributed across the world",
         "Only marine deposits that are exceptionally well preserved and documented",
         "The quality of modern paleontological excavation and analysis techniques alone"

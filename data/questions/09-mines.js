@@ -90,7 +90,7 @@ QDB[9] = {
       "opts": [
         "Uniquement de la poussière de surface, sans risque géotechnique ni chimique associé",
         "Uniquement une contamination visuelle du paysage, sans impact sur les eaux ou les sols",
-        "Rupture de digue (coulée de boues), drainage minier acide, poussières et contamination des eaux souterraines",
+        "La rupture des ouvrages de stockage et la dispersion de contaminants.",
         "Des vibrations sismiques induites, comparables à celles des tirs de mine à ciel ouvert"
       ],
       "c": 2,
@@ -151,7 +151,7 @@ QDB[9] = {
       "q": "La méthode de chambres et piliers (room and pillar) est utilisée pour :",
       "opts": [
         "Les gisements très pendants, exploités à grande profondeur par foudroyage gravitaire",
-        "L'exploitation de gisements tabulaires peu pendants (charbon, potasse) où des piliers naturels soutiennent le toit",
+        "Des gisements peu inclinés exploités en laissant des piliers pour soutenir le toit.",
         "Les gisements de type stockwerk, à minéralisation disséminée en réseau de veinules",
         "L'exploitation de minerais très résistants mécaniquement, quelle que soit leur pendage"
       ],
@@ -175,7 +175,7 @@ QDB[9] = {
       "q": "La récupération métallurgique d'un minerai sulfuré de cuivre par flottation est optimisée par :",
       "opts": [
         "Uniquement la température de la pulpe, sans ajustement du pH ni des réactifs",
-        "L'ajustement du pH, des réactifs (collecteur, moussant, déprimants) et la finesse de broyage selon la minéralogie",
+        "L’adaptation du broyage et des réactifs aux caractéristiques du minerai.",
         "La seule vitesse de rotation des cellules de flottation, sans dosage de réactifs",
         "Le rapport eau/solide uniquement, indépendamment de la chimie des réactifs employés"
       ],
@@ -295,7 +295,7 @@ QDB[9] = {
       "q": "Le drainage minier acide (DMA) se forme quand :",
       "opts": [
         "Les eaux de mine restent alcalines en permanence, tamponnées par les carbonates",
-        "Les sulfures (pyrite, pyrrhotine) des stériles s'oxydent au contact de l'eau et de l'O₂ : FeS₂+O₂+H₂O → Fe²⁺+SO₄²⁻+H⁺",
+        "Les sulfures des stériles s’oxydent en présence d’eau et d’oxygène et produisent de l’acidité.",
         "Les minéraux carbonatés sont présents en excès, neutralisant toute acidité générée",
         "L'exploitation est entièrement souterraine, sans aucun stockage de résidus en surface"
       ],
@@ -382,7 +382,7 @@ QDB[9] = {
       "opts": [
         "Uniquement la résistance à la compression et le RQD, sans les conditions de joints",
         "Le seul RQD (Rock Quality Designation), sans aucun autre paramètre géotechnique",
-        "RQD/Jn × Jr/Ja × Jw/SRF : 6 paramètres décrivant la qualité de la masse rocheuse et les conditions aux joints",
+        "Les propriétés des discontinuités, la fracturation, l’eau et les contraintes.",
         "La résistance à la compression et la perméabilité de la masse rocheuse uniquement"
       ],
       "c": 2,
@@ -416,7 +416,7 @@ QDB[9] = {
       "uid": "fr-09-035",
       "q": "Le plan de fermeture de mine doit obligatoirement prévoir :",
       "opts": [
-        "La réhabilitation physique, chimique (DMA) et biologique (revégétalisation) du site sur 50-100 ans post-fermeture",
+        "La stabilisation du site, la réhabilitation et la surveillance après l’exploitation.",
         "Uniquement le démantèlement des équipements, sans traitement chimique ni revégétalisation",
         "La vente des infrastructures résiduelles, sans aucune obligation de réhabilitation du site",
         "La simple clôture physique du périmètre minier, sans traitement des sols contaminés"
@@ -467,7 +467,7 @@ QDB[9] = {
         "Uniquement l'angle de pente des talus, sans considérer la géologie structurale",
         "La nature du minerai exploité, indépendamment des propriétés mécaniques de la roche",
         "La profondeur de la fosse uniquement, sans tenir compte de la présence d'eau",
-        "Un facteur de sécurité comparant résistance et entraînement, avec prise en compte du terrain et de l’eau."
+        "La stabilité sous l’effet des forces résistantes, motrices et de l’eau."
       ],
       "c": 3,
       "e": "Les analyses de stabilité de talus (Bishop, Morgenstern-Price, MEF) sont réglementairement obligatoires — un FS < 1,2 en conditions saturées est dangereux."
@@ -541,7 +541,7 @@ QDB[9] = {
         "La dilution planifiée concerne uniquement les chantiers en roche dure ; la non-planifiée les mines en roche tendre",
         "La dilution planifiée est toujours < 5% dans les mines modernes ; la non-planifiée dépasse systématiquement 20%",
         "La dilution planifiée augmente les coûts de traitement ; la non-planifiée améliore la récupération métallurgique",
-        "La dilution planifiée est intégrée dans le modèle de ressources (halo, épontes) ; la non-planifiée est accidentelle (tirs mal maîtrisés)"
+        "La dilution prévue est intégrée au projet, la dilution imprévue dépasse ce qui était planifié."
       ],
       "c": 3,
       "e": "Dilution planifiée : incluse dans le modèle minier (épontes, résidus de tirs). Non-planifiée : abattage excessif → plans d'appel."
@@ -562,7 +562,7 @@ QDB[9] = {
       "uid": "fr-09-047",
       "q": "La dilution sélective dans une mine souterraine à haute teneur est minimisée par :",
       "opts": [
-        "Une cartographie géologique détaillée des limites, un contrôle de tir précis et une extraction sélective mécanisée",
+        "Un bon repérage des limites du minerai et un contrôle précis de l’extraction.",
         "L'augmentation de la taille des chantiers d'extraction, quitte à réduire la sélectivité",
         "La réduction volontaire des paramètres de tir, sans contrôle de la limite minéralisée",
         "L'absence de soutènement des parois, favorisant un effondrement contrôlé des épontes"
@@ -882,7 +882,7 @@ QDB_EN[9] = {
       "q": "Cemented Paste Backfill (CPB) allows:",
       "opts": [
         "The extraction of backfill already in place for resale as a construction material",
-        "Mined-out voids to be filled with a mixture of processing tailings and cement",
+        "Filling mined-out voids with processing tailings mixed with binder.",
         "The flotation yield to be improved by adjusting the pH of the mineral pulp",
         "The grade of the ore sent to the processing plant to be artificially raised"
       ],
@@ -958,7 +958,7 @@ QDB_EN[9] = {
       "opts": [
         "Only a geological grade estimate, with no associated economic analysis",
         "A government mining agreement, obtained prior to any geological estimate",
-        "Demonstrated economic mineability after applying the relevant technical and economic modifying factors.",
+        "Economic mineability established after applying the relevant modifying factors.",
         "An approved environmental study, independent of any economic analysis"
       ],
       "c": 2,
@@ -989,7 +989,7 @@ QDB_EN[9] = {
         "Their density alone, as in classical gravity-separation methods on a shaking table",
         "Their color and surface luster, criteria used in automated optical ore sorting",
         "Their particle size alone, following prior calibrated screening of the crushed ore",
-        "Differences in wettability that allow selected minerals to attach to air bubbles."
+        "Selective attachment of minerals to bubbles according to their wettability."
       ],
       "c": 3,
       "e": "Flotation (used for two-thirds of the world's base-metal processing) relies on collectors (xanthates) that render sulfides hydrophobic and frothers (MIBC) that stabilize the bubbles."
@@ -1139,7 +1139,7 @@ QDB_EN[9] = {
       "q": "The optimization of the ultimate pit (pit optimization) by the Lerchs-Grossmann algorithm (1965) calculates:",
       "opts": [
         "The ideal geometric shape of the pit, determined solely by the slope angle",
-        "The maximum economic limit of the pit, maximizing NPV given the waste cost and ore value",
+        "The ultimate pit boundary that maximizes economic value under the model’s constraints.",
         "Only the maximum depth of the pit, without optimization of its economic value",
         "The optimal location of access ramps, independent of ore value"
       ],
@@ -1247,7 +1247,7 @@ QDB_EN[9] = {
       "opts": [
         "Replaces UCS for intact, fracture-free rock by introducing Young's modulus E as its basis",
         "Is directly equivalent to Bieniawski's RMR (Rock Mass Rating) without adjustments for mining conditions",
-        "Quantifies the quality of the fractured rock mass from 10 (very poor) to 100 (intact rock), for Hoek-Brown",
+        "An estimate of rock-mass quality from block structure and discontinuity conditions.",
         "Calculates the bearing capacity of a rock mass by analogy with soil bearing capacity (modified Terzaghi)"
       ],
       "c": 2,
@@ -1293,7 +1293,7 @@ QDB_EN[9] = {
         "The dissolution of magnetite and ilmenite in iron-oxide-rich waste rock piles",
         "The precipitation of ferric iron hydroxide Fe(OH)₃, coloring drainage water ochre",
         "The acid-base reaction between host limestones and copper sulfides in the ore",
-        "The oxidation of pyrite (FeS₂) by O₂ and sulfur-oxidizing bacteria → H₂SO₄ + Fe²⁺/³⁺ → pH<4"
+        "Oxidation of sulfides in the presence of oxygen and water, producing acidity."
       ],
       "c": 3,
       "e": "FeS₂ + 7/2 O₂ + H₂O → Fe²⁺ + 2SO₄²⁻ + 2H⁺. Acidithiobacillus ferrooxidans bacteria accelerate the reaction by ×10⁶. AMD = acidic water."
@@ -1351,7 +1351,7 @@ QDB_EN[9] = {
       "q": "The sublevel stoping method is used for:",
       "opts": [
         "Gently dipping tabular deposits, better suited to the room and pillar method",
-        "Mining of steeply dipping deposits with regular morphology, by successive horizontal slices",
+        "Extracting steeply dipping deposits through stopes developed from sublevels.",
         "Deposits with very low mechanical strength, requiring systematic backfilling",
         "Mining of alluvial placers, by dredging or gravimetric washing of sediments"
       ],
@@ -1443,7 +1443,7 @@ QDB_EN[9] = {
       "q": "Heap leaching is economical for:",
       "opts": [
         "High-grade gold ores (>3 g/t) requiring fine grinding (<75 µm) to liberate encapsulated gold",
-        "Low-grade gold and copper ores (0.3-1 g/t Au or 0.2-0.5% Cu) with low operating cost",
+        "Low-grade ores whose mineralogy and permeability permit economical heap treatment.",
         "Sulfide zinc and lead ores requiring acid leaching in a pressurized reactor (POX)",
         "High-grade nickel sulfide ores requiring matte smelting and electrolytic refining"
       ],
@@ -1475,7 +1475,7 @@ QDB_EN[9] = {
         "Artificially increase the residual grade of the deposit remaining in place",
         "Improve the natural ventilation of stopes during ongoing mining",
         "Store flotation tailings on surface, avoiding any underground backfill",
-        "Stabilize the voids created by mining, enable pillar recovery and reduce surface subsidence"
+        "Support mined-out voids, facilitate pillar recovery and limit subsidence."
       ],
       "c": 3,
       "e": "Paste fill (cemented paste backfill, 3–7% cement) is the standard technique in modern underground mines — it enables recovery of 90–95% of the ore, including pillars."

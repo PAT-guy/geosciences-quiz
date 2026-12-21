@@ -17,7 +17,7 @@ QDB[21] = {
       "q": "Que propose James Hutton dans sa Theory of the Earth (1785) ?",
       "opts": [
         "La dérive des continents, dont les fragments s'écarteraient horizontalement sous l'effet de forces encore inconnues",
-        "L'actualisme : la Terre est façonnée sur des durées immenses par les mêmes processus lents (érosion, sédimentation) observables aujourd'hui",
+        "Des cycles géologiques sur des durées immenses, interprétés à partir des processus actuels.",
         "L'impact météoritique comme cause principale des grandes extinctions visibles dans les couches sédimentaires",
         "L'existence d'un noyau terrestre liquide, responsable du champ magnétique et de la chaleur interne persistante"
       ],
@@ -40,7 +40,7 @@ QDB[21] = {
       "uid": "fr-21-004",
       "q": "Qui a proposé la dérive des continents en 1912 ?",
       "opts": [
-        "Alfred Wegener, à partir de la correspondance des côtes, des fossiles et des structures géologiques entre continents",
+        "Alfred Wegener, en rapprochant les données géographiques, fossiles et géologiques.",
         "Harry Hess, en étudiant l'expansion des fonds océaniques depuis les dorsales médio-océaniques",
         "Eduard Suess, en reconstituant les paléogéographies de la Téthys et du Gondwana",
         "Arthur Holmes, en proposant la convection mantellique comme moteur des mouvements de la croûte"
@@ -126,7 +126,7 @@ QDB[21] = {
       "opts": [
         "La théorie des plaques tectoniques, formulée deux siècles avant sa confirmation sismique du XXe siècle",
         "La classification des roches ignées selon leur teneur en silice, reprise plus tard dans le diagramme QAPF",
-        "Les principes fondamentaux de la stratigraphie (superposition, continuité latérale, horizontalité originelle) publiés dans le Prodromus (1669)",
+        "Les principes de superposition, d’horizontalité originelle et de continuité latérale.",
         "La découverte de la radioactivité naturelle des roches et son usage en datation, formalisée deux siècles plus tard"
       ],
       "c": 2,
@@ -151,7 +151,7 @@ QDB[21] = {
         "La dérive des continents, théorie qu'il aurait en réalité défendue bien avant même Wegener",
         "La radiochronologie géologique fondée sur la désintégration des isotopes radioactifs, développée un siècle après lui",
         "La classification systématique des séquences sédimentaires par cycles eustatiques, formalisée bien plus tard",
-        "L'uniformitarisme dans ses Principles of Geology (1830–1833), influençant profondément Darwin et fondant la géologie moderne comme science"
+        "L’uniformitarisme, diffusé par ses Principles of Geology."
       ],
       "c": 3,
       "e": "Lyell soutint que les processus géologiques actuels (érosion, sédimentation, volcanisme) suffisent à expliquer l'ensemble de l'histoire terrestre — rejet des catastrophes comme explication principale."
@@ -306,7 +306,7 @@ QDB[21] = {
       "uid": "fr-21-026",
       "q": "Quelle est la contribution décisive d'Arthur Holmes (1913, 1928) ?",
       "opts": [
-        "Première datation U-Pb précise et proposition des courants de convection comme moteur de la dérive",
+        "La datation radiométrique et l’hypothèse de courants de convection.",
         "La découverte du noyau interne solide à partir des ondes sismiques PKP",
         "La première cartographie détaillée du relief du fond des océans",
         "La définition de l'échelle logarithmique de magnitude des séismes"
@@ -343,7 +343,7 @@ QDB[21] = {
       "q": "En quoi les échantillons Apollo (1969) sont-ils importants pour la géologie ?",
       "opts": [
         "Ils confirment directement la dérive des continents proposée par Wegener en 1912",
-        "Ils calibrent la chronologie du bombardement tardif et informent sur la formation de la Lune (3,9-4,4 Ga)",
+        "Ils contraignent l’évolution lunaire et la chronologie des impacts.",
         "Ils permettent la toute première datation U-Pb réalisée sur des roches terrestres",
         "Ils révèlent l'existence d'un noyau interne solide au centre de la Terre"
       ],
@@ -403,7 +403,7 @@ QDB[21] = {
       "q": "La découverte de la structure interne de la Terre (noyau, manteau, croûte) fut établie par :",
       "opts": [
         "Les forages très profonds (> 100 km), qui auraient directement échantillonné le manteau",
-        "La sismologie : Wiechert et Oldham (noyau, 1906), Mohorovičić (discontinuité croûte-manteau, 1909), Lehmann (noyau interne solide, 1936)",
+        "L’analyse de la propagation des ondes sismiques dans la Terre.",
         "L'analyse chimique directe des magmas remontés lors des éruptions volcaniques à travers le monde",
         "Les mesures du flux de chaleur géothermique en différents points du globe, compilées sur plusieurs décennies"
       ],
@@ -599,7 +599,7 @@ QDB[21] = {
         "Primaire, Secondaire, Tertiaire — basées sur la seule lithologie des terrains observés",
         "Précambrien, Phanérozoïque, Quaternaire — basées sur l'âge radiométrique des roches",
         "Archéen, Protérozoïque, Phanérozoïque — basées sur l'évolution de la composition atmosphérique",
-        "Paléozoïque, Mésozoïque, Cénozoïque — basées sur les changements de faunes fossiles à travers les extinctions de masse"
+        "Paléozoïque, Mésozoïque et Cénozoïque, distingués par les faunes fossiles."
       ],
       "c": 3,
       "e": "Phillips fonde la division en ères sur les grandes ruptures fauniques (extinctions de masse) — une approche biostratigraphique qui structure encore notre échelle des temps géologiques."
@@ -742,7 +742,7 @@ QDB[21] = {
       "uid": "fr-21-062",
       "q": "En quoi la méthode Pb-Pb de Patterson sur les météorites est-elle supérieure à la méthode U-Pb classique pour dater la Terre ?",
       "opts": [
-        "Le rapport Pb/Pb n'est pas affecté par les processus de différenciation chimique qui ont fractionné U et Pb lors de la formation de la Terre — l'isochrone est plus robuste",
+        "Les météorites fournissent une référence ancienne pour les compositions isotopiques du plomb.",
         "Les météorites contiennent proportionnellement beaucoup plus de zircon utilisable que les roches terrestres correspondantes",
         "La méthode Pb-Pb serait, par nature, analytiquement plus précise que la méthode ID-TIMS classique employée en routine",
         "Le rapport Pb/Pb serait, contrairement aux apparences, totalement indépendant de la demi-vie de l'uranium utilisée dans le calcul"
@@ -755,7 +755,7 @@ QDB[21] = {
       "q": "Comment la tomographie sismique confirme-t-elle les modèles de convection mantellique ?",
       "opts": [
         "Elle mesure directement et en continu les vitesses réelles de convection à l'intérieur du manteau",
-        "Elle image des anomalies de vitesse froides (slabs subduits) plongeant dans le manteau et des anomalies chaudes (panaches) remontant depuis la CMB",
+        "Elle révèle des anomalies de vitesse compatibles avec des matériaux chauds ascendants et froids descendants.",
         "Elle détecte les variations de densité interne du manteau uniquement par des mesures gravimétriques satellitaires",
         "Elle cartographie les zones de fusion partielle du manteau par une méthode dédiée de réflexion sismique"
       ],
@@ -961,7 +961,7 @@ QDB[21] = {
       "q": "Pourquoi les météorites chondritiques sont-elles le matériel de référence pour l'isochrone Pb-Pb de Patterson, et pas les roches terrestres ?",
       "opts": [
         "Les chondrites contiendraient simplement, en toute hypothèse, davantage d'uranium que les granites terrestres comparables",
-        "Les chondrites n'ont pas subi de différenciation magmatique — leur rapport U/Pb primitif représente la composition initiale du Système Solaire, non altérée par les processus planétaires",
+        "Elles conservent une archive de la formation du Système solaire, moins remaniée que les roches terrestres.",
         "Les roches terrestres seraient toutes systématiquement trop altérées chimiquement pour permettre une datation Pb-Pb fiable",
         "La demi-vie du ²³⁸U serait, contrairement aux faits, trop courte pour être appliquée valablement aux roches terrestres"
       ],
@@ -1068,7 +1068,7 @@ QDB[21] = {
       "uid": "fr-21-089",
       "q": "L'émergence des géosciences comme outil de compréhension du changement climatique depuis les années 1980 illustre :",
       "opts": [
-        "Comment des méthodes développées pour la recherche fondamentale (forages de glace, carottes marines, spéléothèmes) sont devenues des instruments politiques dans le débat climatique — positionnant le géologue comme témoin du passé et expert du futur",
+        "L’usage des archives géologiques pour éclairer le changement climatique et les décisions publiques.",
         "Que la géologie aurait toujours été, historiquement et depuis ses toutes premières origines, centrée avant tout sur l'étude du changement climatique planétaire, hypothèse que l'histoire des sciences ne confirme pas vraiment",
         "Que les géosciences ne pourraient en aucun cas contribuer utilement à l'élaboration des politiques climatiques internationales actuelles et des décisions futures, ce qui ne correspond pas à la chronologie généralement admise",
         "Que les données paléoclimatiques contrediraient systématiquement l'ensemble des modèles de changement climatique actuels et futurs proposés par le GIEC, une affirmation que les archives scientifiques ne permettent pas d'étayer"
@@ -1119,7 +1119,7 @@ QDB[21] = {
         "La géologie ne jouerait, en pratique, aucun rôle véritable dans la transition énergétique mondiale actuellement engagée par la plupart des États, ce qui reste débattu parmi les spécialistes du domaine",
         "Les géologues pétroliers seraient simplement reconvertis vers les métiers du renouvelable sans aucune formation complémentaire ni reconversion, selon une interprétation aujourd'hui largement dépassée",
         "La demande en géologues diminuerait mécaniquement et durablement avec le déclin progressif de l'exploitation pétrolière mondiale annoncé, une hypothèse depuis largement révisée par les données ultérieures",
-        "Les géologues sont au cœur de toutes les solutions : géothermie, CCS, stockage H₂, minerais critiques pour les batteries, monitoring environnemental — mais doivent adapter leurs méthodes et leur communication à de nouveaux publics"
+        "Adapter les compétences aux ressources et aux stockages nécessaires à la transition."
       ],
       "c": 3,
       "e": "L'AIE estime que les besoins en géologues spécialisés (géothermie, CCS, minerais critiques) vont doubler ou tripler d'ici 2040 — mais la profession doit se repositionner activement dans la narration de la transition énergétique."
@@ -1131,7 +1131,7 @@ QDB[21] = {
         "Des spécialistes travaillant isolément dans une seule sous-discipline très étroite, sans jamais dialoguer avec les autres domaines connexes de la géologie, position difficile à concilier avec les observations disponibles",
         "De grandes institutions organisées de façon strictement hiérarchique, sans aucune place laissée à l'initiative individuelle des chercheurs travaillant isolément, contrairement à ce que suggèrent les données actuellement disponibles",
         "Des géologues de terrain expérimentés mais totalement dépourvus de toute formation théorique approfondie en laboratoire académique moderne et rigoureux, un point de vue minoritaire dans l'historiographie des sciences",
-        "Des esprits capables de synthèse transdisciplinaire (Hutton combinant chimie et terrain, Wegener combinant climatologie et cartographie, Alvarez combinant physique et géologie) — illustrant que les frontières disciplinaires sont des obstacles à l'innovation"
+        "Des chercheurs capables de rapprocher des observations de plusieurs disciplines."
       ],
       "c": 3,
       "e": "La plupart des révolutions géoscientifiques sont venues de personnes formées à la frontière de disciplines — la tectonique des plaques a été construite par des géophysiciens, des géologues, des paléomagnéticiens et des océanographes travaillant ensemble."
@@ -1176,7 +1176,7 @@ QDB_EN[21] = {
       "q": "What did James Hutton propose in his Theory of the Earth (1785)?",
       "opts": [
         "Continental drift, with fragments supposedly drifting apart horizontally under forces still unknown",
-        "Uniformitarianism: the Earth is shaped over immense spans of time by the same slow processes (erosion, sedimentation) observable today",
+        "Geological cycles over immense spans of time, interpreted using present-day processes.",
         "Meteorite impact as the main cause of the great extinctions visible in the sedimentary layers",
         "The existence of a liquid Earth's core, responsible for the magnetic field and the persistent internal heat"
       ],
@@ -1205,7 +1205,7 @@ QDB_EN[21] = {
       "uid": "en-21-004",
       "q": "Who proposed continental drift in 1912?",
       "opts": [
-        "Alfred Wegener, based on the matching coastlines, fossils and geological structures between continents",
+        "Alfred Wegener, by combining geographical, fossil and geological evidence.",
         "Harry Hess, by studying seafloor spreading from mid-ocean ridges",
         "Eduard Suess, by reconstructing the paleogeographies of the Tethys and Gondwana",
         "Arthur Holmes, by proposing mantle convection as the driver of crustal movements"
@@ -1312,7 +1312,7 @@ QDB_EN[21] = {
       "opts": [
         "Plate tectonic theory, formulated two centuries before its 20th-century seismic confirmation",
         "The classification of igneous rocks by silica content, later adopted in the QAPF diagram",
-        "The fundamental principles of stratigraphy (superposition, lateral continuity, original horizontality), published in the Prodromus (1669)",
+        "The principles of superposition, original horizontality and lateral continuity.",
         "The discovery of the natural radioactivity of rocks and its use in dating, formalized two centuries later"
       ],
       "c": 2,
@@ -1343,7 +1343,7 @@ QDB_EN[21] = {
         "Continental drift, a theory he supposedly championed well before even Wegener",
         "Geological radiochronology based on the decay of radioactive isotopes, developed a century after him",
         "The systematic classification of sedimentary sequences by eustatic cycles, formalized much later",
-        "Uniformitarianism, in his Principles of Geology (1830–1833), profoundly influencing Darwin and founding modern geology as a science"
+        "Uniformitarianism, promoted through his Principles of Geology."
       ],
       "c": 3,
       "e": "Lyell argued that present-day geological processes (erosion, sedimentation, volcanism) are sufficient to explain the whole of Earth's history — rejecting catastrophes as the main explanation."
@@ -1537,7 +1537,7 @@ QDB_EN[21] = {
       "uid": "en-21-026",
       "q": "What was Arthur Holmes's decisive contribution (1913, 1928)?",
       "opts": [
-        "The first precise U-Pb dating and the proposal of convection currents as the driver of drift",
+        "Radiometric dating and the hypothesis of convection currents.",
         "The discovery of the solid inner core from PKP seismic waves",
         "The first detailed mapping of the ocean floor's relief",
         "The definition of the logarithmic earthquake magnitude scale"
@@ -1583,7 +1583,7 @@ QDB_EN[21] = {
       "q": "Why are the Apollo samples (1969) important for geology?",
       "opts": [
         "They directly confirmed the continental drift proposed by Wegener in 1912",
-        "Lunar rocks help constrain the Moon’s history and the timing of major impacts.",
+        "They constrain lunar evolution and the chronology of impacts.",
         "They enabled the very first U-Pb dating ever performed on terrestrial rocks",
         "They revealed the existence of a solid inner core at the center of the Earth"
       ],
@@ -1658,7 +1658,7 @@ QDB_EN[21] = {
       "q": "How was the discovery of the Earth's internal structure (core, mantle, crust) established?",
       "opts": [
         "By very deep boreholes (>100 km), which supposedly directly sampled the mantle",
-        "By seismology: Wiechert and Oldham (core, 1906), Mohorovičić (crust-mantle discontinuity, 1909), Lehmann (solid inner core, 1936)",
+        "Analysis of seismic-wave propagation through Earth.",
         "By the direct chemical analysis of magmas brought up during volcanic eruptions around the world",
         "By geothermal heat-flow measurements at various points around the globe, compiled over several decades"
       ],
@@ -1902,7 +1902,7 @@ QDB_EN[21] = {
         "Primary, Secondary, Tertiary — based solely on the lithology of the observed terrains",
         "Precambrian, Phanerozoic, Quaternary — based on the radiometric age of the rocks",
         "Archean, Proterozoic, Phanerozoic — based on the evolution of atmospheric composition",
-        "Paleozoic, Mesozoic, Cenozoic — based on changes in fossil faunas across mass extinctions"
+        "Paleozoic, Mesozoic and Cenozoic, distinguished by their fossil faunas."
       ],
       "c": 3,
       "e": "Phillips bases the division into eras on the major faunal breaks (mass extinctions) — a biostratigraphic approach that still structures our geological time scale today."
@@ -2081,7 +2081,7 @@ QDB_EN[21] = {
       "uid": "en-21-062",
       "q": "Why is Patterson's Pb-Pb method on meteorites superior to the classical U-Pb method for dating the Earth?",
       "opts": [
-        "The Pb/Pb ratio is not affected by the chemical differentiation processes that fractionated U and Pb during the Earth's formation — the isochron is more robust",
+        "Meteorites provide an ancient reference for lead-isotope compositions.",
         "Meteorites proportionally contain much more usable zircon than the corresponding terrestrial rocks",
         "The Pb-Pb method would inherently be analytically more precise than the classical ID-TIMS method used routinely",
         "The Pb/Pb ratio would, contrary to appearances, be totally independent of the uranium half-life used in the calculation"
@@ -2097,7 +2097,7 @@ QDB_EN[21] = {
       "q": "How does seismic tomography confirm mantle convection models?",
       "opts": [
         "It directly and continuously measures actual convection velocities inside the mantle",
-        "It images cold velocity anomalies (subducted slabs) sinking into the mantle and hot anomalies (plumes) rising from the CMB",
+        "It reveals velocity anomalies consistent with hot rising and cold sinking material.",
         "It detects internal mantle density variations solely through satellite gravimetric measurements",
         "It maps mantle partial melting zones through a dedicated seismic reflection method"
       ],
@@ -2354,7 +2354,7 @@ QDB_EN[21] = {
       "q": "Why are chondritic meteorites the reference material for Patterson's Pb-Pb isochron, rather than terrestrial rocks?",
       "opts": [
         "Chondrites would simply, as a matter of assumption, contain more uranium than comparable terrestrial granites",
-        "Chondrites did not undergo magmatic differentiation — their primitive U/Pb ratio represents the initial composition of the Solar System, unaltered by planetary processes",
+        "They retain a record of Solar System formation that is less reworked than terrestrial rocks.",
         "Terrestrial rocks would all be systematically too chemically altered to allow reliable Pb-Pb dating",
         "The half-life of ²³⁸U would, contrary to the facts, be too short to be validly applied to terrestrial rocks"
       ],
@@ -2488,7 +2488,7 @@ QDB_EN[21] = {
       "uid": "en-21-089",
       "q": "The emergence of the geosciences as a tool for understanding climate change since the 1980s illustrates:",
       "opts": [
-        "How methods developed for fundamental research (ice cores, marine cores, speleothems) have become political instruments in the climate debate — positioning the geologist as a witness of the past and an expert on the future",
+        "The use of geological archives to inform climate understanding and public decisions.",
         "That geology would always have been, historically and since its very earliest origins, centered above all on the study of global climate change, a claim the history of science does not really confirm",
         "That the geosciences could in no way usefully contribute to shaping current and future international climate policy, which does not match the generally accepted chronology",
         "That paleoclimatic data would systematically contradict all current and future climate change models proposed by the IPCC, a claim the scientific record does not support"
@@ -2551,7 +2551,7 @@ QDB_EN[21] = {
         "Geology would, in practice, play no real role in the energy transition currently underway in most states, which remains debated among specialists in the field",
         "Petroleum geologists would simply be retrained for renewable energy jobs without any further training or reconversion, an interpretation now largely outdated",
         "Demand for geologists would mechanically and permanently decline with the announced progressive decline of global oil extraction, a hypothesis since largely revised by later data",
-        "Geologists are at the heart of every solution: geothermal energy, CCS, H₂ storage, critical minerals for batteries, environmental monitoring — but must adapt their methods and communication to new audiences"
+        "Adapt expertise to resources and storage needed for the energy transition."
       ],
       "c": 3,
       "e": "The IEA estimates that the need for specialized geologists (geothermal, CCS, critical minerals) will double or triple by 2040 — but the profession must actively reposition itself in the narrative of the energy transition."
@@ -2566,7 +2566,7 @@ QDB_EN[21] = {
         "Specialists working in isolation within a single narrow sub-discipline, never engaging with other related fields of geology, a position hard to reconcile with the available observations",
         "Large institutions organized in a strictly hierarchical manner, leaving no room for the individual initiative of researchers working in isolation, contrary to what the currently available data suggest",
         "Field geologists who were experienced but entirely lacking any thorough theoretical training in a modern, rigorous academic laboratory, a minority view in the historiography of science",
-        "Minds capable of transdisciplinary synthesis (Hutton combining chemistry and fieldwork, Wegener combining climatology and cartography, Alvarez combining physics and geology) — illustrating that disciplinary boundaries are obstacles to innovation"
+        "Researchers who connect evidence from several disciplines."
       ],
       "c": 3,
       "e": "Most geoscience revolutions have come from people trained at the boundary between disciplines — plate tectonics was built by geophysicists, geologists, paleomagnetists, and oceanographers working together."

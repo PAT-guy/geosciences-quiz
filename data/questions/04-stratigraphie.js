@@ -139,7 +139,7 @@ QDB[4] = {
         "Une carte géologique mondiale standardisée représentant l'ensemble des unités chronostratigraphiques",
         "Un code international de nomenclature stratigraphique régissant les noms des unités rocheuses",
         "Un forage de référence profond utilisé pour les corrélations stratigraphiques à l'échelle mondiale",
-        "Un niveau physique de référence dans une coupe géologique, définissant précisément la limite entre deux étages du temps géologique"
+        "Un point de référence dans une coupe définissant une limite chronostratigraphique."
       ],
       "c": 3,
       "e": "Les GSSP ('clous d'or') sont votés par l'ICS et définissent les limites chronostratigraphiques de façon internationale et reproductible dans une coupe stratotypique."
@@ -150,7 +150,7 @@ QDB[4] = {
       "opts": [
         "Reconstituer uniquement les paléoenvironnements, sans permettre de datation relative",
         "Calculer directement la vitesse de sédimentation à partir de l'abondance fossile",
-        "Corréler et dater les strates grâce aux zones d'assemblage ou d'extension de taxons index à évolution rapide",
+        "Corréler les couches et estimer leur âge relatif grâce aux associations de fossiles.",
         "Identifier la composition chimique et minéralogique des roches encaissantes"
       ],
       "c": 2,
@@ -220,7 +220,7 @@ QDB[4] = {
       "uid": "fr-04-019",
       "q": "Le principe d'actualisme (Hutton, Lyell) en stratigraphie affirme que :",
       "opts": [
-        "Les processus géologiques actuels sont identiques à ceux du passé — « le présent est la clé du passé »",
+        "Les processus observables aujourd’hui permettent d’interpréter les traces du passé.",
         "Les catastrophes sont les seuls moteurs de l'histoire géologique",
         "Les processus anciens étaient toujours plus intenses que les actuels",
         "La vitesse de sédimentation a toujours été strictement constante dans le temps"
@@ -232,7 +232,7 @@ QDB[4] = {
       "uid": "fr-04-020",
       "q": "La limite Permien-Trias (252 Ma) correspond à :",
       "opts": [
-        "La plus grande extinction de masse du Phanérozoïque (~96% des espèces marines) associée aux trapps de Sibérie",
+        "La plus grande crise d’extinction du Phanérozoïque, associée au volcanisme sibérien.",
         "Une simple régression marine sans lien avec une quelconque extinction biologique",
         "L'impact d'une météorite de grande taille, comparable à l'événement de Chicxulub",
         "Le début de l'apparition des premières forêts terrestres arborescentes"
@@ -368,7 +368,7 @@ QDB[4] = {
       "opts": [
         "L'intervalle de temps durant lequel le taxon est le plus abondant et dominant",
         "La zone géographique complète d'extension biogéographique du taxon considéré",
-        "L'intervalle stratigraphique complet d'apparition à disparition d'un taxon, borné par la FAD et la LAD",
+        "L’intervalle entre la première et la dernière occurrence observées du taxon.",
         "L'intervalle stratigraphique séparant deux extinctions de masse successives"
       ],
       "c": 2,
@@ -515,7 +515,7 @@ QDB[4] = {
         "Décroît régulièrement depuis le début du Cénozoïque jusqu'à l'actuel",
         "Est rigoureusement identique à la courbe δ¹⁸O benthique sur tout le Cénozoïque",
         "Reste constante depuis 66 Ma, sans variation significative détectable",
-        "Augmente depuis ~40 Ma, avec une accélération marquée depuis 15 Ma liée à la surrection himalayenne"
+        "Une tendance à la hausse au cours d’une grande partie du Cénozoïque récent."
       ],
       "c": 3,
       "e": "La courbe ⁸⁷Sr/⁸⁶Sr marine augmente depuis ~40 Ma, avec une accélération reflétant l'altération continentale liée à la surrection himalayenne, surtout marquée depuis 15 Ma. Elle offre une résolution de datation d'environ 1-2 Ma pour le Néogène."
@@ -550,7 +550,7 @@ QDB[4] = {
       "opts": [
         "Elle a créé les tout premiers océans liquides à la surface de la Terre",
         "Elle a formé les tout premiers cratons continentaux stables et émergés",
-        "Elle marque la première accumulation significative d'O₂ atmosphérique, produit par la photosynthèse des cyanobactéries",
+        "La première accumulation durable et importante d’oxygène dans l’atmosphère.",
         "Elle correspond à la toute première glaciation majeure connue dans l'histoire de la Terre"
       ],
       "c": 2,
@@ -563,7 +563,7 @@ QDB[4] = {
         "Des oscillations climatiques lentes, sur des cycles d'environ 100 000 ans",
         "Des tsunamis globaux déclenchés par des séismes sous-marins majeurs",
         "Des événements volcaniques explosifs enregistrés dans les carottes de glace",
-        "Des oscillations climatiques quasi-périodiques, avec réchauffements abrupts en quelques décennies"
+        "Des réchauffements rapides du Groenland suivis de refroidissements plus progressifs."
       ],
       "c": 3,
       "e": "Les événements D-O (environ 25 durant le dernier glaciaire, périodicité moyenne ~1470 ans) se traduisent par des réchauffements abrupts de +10 à +16°C en quelques décennies au Groenland. Ils sont liés aux oscillations de la circulation méridienne atlantique (AMOC)."
@@ -635,7 +635,7 @@ QDB[4] = {
         "De mesurer directement la paléotempérature de l'eau de mer au moment du dépôt",
         "De corréler les roches plutoniques entre elles à l'échelle d'un même batholite",
         "De dater uniquement les sédiments lacustres continentaux non marins",
-        "De dater les carbonates marins du Crétacé à l'actuel, avec une précision de ±1-5 Ma, grâce à la courbe LOWESS"
+        "Comparer le rapport isotopique des carbonates à la courbe de référence de l’eau de mer."
       ],
       "c": 3,
       "e": "La courbe ⁸⁷Sr/⁸⁶Sr marin varie de façon monotone sur certaines périodes — un échantillon de carbonate donne son âge par projection sur cette courbe (base McArthur, 2020)."
@@ -742,7 +742,7 @@ QDB[4] = {
       "uid": "fr-04-062",
       "q": "La méthode ⁴⁰Ar/³⁹Ar multi-paliers est préférée au K-Ar car :",
       "opts": [
-        "Elle permet de détecter les pertes d'argon et les héritages, et de définir des âges plateau sur des grains individuels",
+        "Le chauffage par paliers permet de repérer des perturbations et d’identifier un âge plateau.",
         "Elle est globalement moins précise que la méthode K-Ar conventionnelle sur roche totale",
         "Elle ne nécessite pas d'irradiation neutronique préalable en réacteur nucléaire",
         "Elle mesure uniquement l'âge de dépôt du sédiment, non celui de cristallisation"
@@ -829,7 +829,7 @@ QDB[4] = {
         "L'apparition des dinosaures, survenue bien plus tard, au Trias moyen",
         "La formation des tout premiers granites de la croûte continentale primitive",
         "L'extinction totale des cyanobactéries productrices d'oxygène atmosphérique",
-        "Les tout premiers organismes multicellulaires complexes, dépourvus de squelette (faune d'Édiacara)"
+        "Des assemblages remarquables d’organismes complexes, souvent conservés sans parties minéralisées."
       ],
       "c": 3,
       "e": "L'Édiacarien (période officiellement ratifiée en 2004, 635-538,8 Ma) est caractérisé par la faune d'Édiacara (Dickinsonia, Charnia) apparue après la glaciation Marinoenne, ainsi que par des excursions géochimiques distinctives."
@@ -1047,7 +1047,7 @@ QDB[4] = {
         "Le taux de mutation est rigoureusement identique pour tous les gènes et lignées",
         "Les fossiles donnent systématiquement des âges plus anciens que les estimations moléculaires",
         "La phylogénétique moléculaire est toujours plus précise que la biostratigraphie classique",
-        "Le taux de mutation moléculaire varie dans le temps et entre lignées, nécessitant des calibrations fossiles multiples"
+        "Des vitesses d’évolution variables exigeant des calibrations indépendantes."
       ],
       "c": 3,
       "e": "L'horloge moléculaire relaxée (Drummond, Rambaut, 2006, BEAST) intègre des calibrations fossiles multiples et modélise la variation du taux de mutation — elle place souvent les divergences plus tôt que le registre fossile."
@@ -1152,13 +1152,13 @@ QDB[4] = {
       "uid": "fr-04-096",
       "q": "Le débat sur la définition formelle de l'Anthropocène (rejeté par l'ICS en 2024) implique :",
       "opts": [
-        "Que l'impact humain est réel et mesurable, mais que sa reconnaissance formelle reste freinée par des critères stratigraphiques stricts",
+        "Un impact humain mesurable et une définition stratigraphique formelle restée contestée.",
         "Que l'activité humaine récente ne laisse strictement aucune trace mesurable dans les archives sédimentaires",
         "Que l'Holocène, en tant qu'époque géologique, ne peut scientifiquement pas être subdivisé davantage",
         "Que la question est purement politique et entièrement dépourvue de tout fondement scientifique réel"
       ],
       "c": 0,
-      "e": "Le vote de l'ICS (mars 2024) contre la ratification reflète un désaccord sur la durée minimale requise pour définir une époque formelle (10 ka minimum) et la difficulté d'identifier un GSSP globalement synchrone."
+      "e": "Le rejet en 2024 concerne la proposition d’époque formelle et son GSSP. Il ne remet pas en cause l’impact humain sur le système Terre. Aucune durée minimale universelle de 10 000 ans n’est exigée pour une époque."
     }
   ]
 };
@@ -1340,7 +1340,7 @@ QDB_EN[4] = {
         "A standardized world geologic map representing all chronostratigraphic units",
         "An international code of stratigraphic nomenclature governing the names of rock units",
         "A deep reference borehole used for worldwide stratigraphic correlations",
-        "A physical reference level in a geologic section that precisely defines the boundary between two stages of geologic time"
+        "A reference point in a section defining a chronostratigraphic boundary."
       ],
       "c": 3,
       "e": "GSSPs ('golden spikes') are ratified by the ICS and define chronostratigraphic boundaries in an internationally reproducible way within a stratotype section."
@@ -1354,7 +1354,7 @@ QDB_EN[4] = {
       "opts": [
         "Reconstruct paleoenvironments only, without allowing relative dating",
         "Directly calculate the sedimentation rate from fossil abundance",
-        "Correlate and date strata using assemblage or range zones of rapidly evolving index taxa",
+        "Correlate strata and estimate relative ages using fossil assemblages.",
         "Identify the chemical and mineralogical composition of the host rocks"
       ],
       "c": 2,
@@ -1442,7 +1442,7 @@ QDB_EN[4] = {
       "uid": "en-04-019",
       "q": "The principle of uniformitarianism (Hutton, Lyell) in stratigraphy states that:",
       "opts": [
-        "Present-day geologic processes are identical to those of the past — \"the present is the key to the past\"",
+        "Processes observed today can help interpret evidence of the geological past.",
         "Catastrophes are the sole drivers of geologic history",
         "Ancient processes were always more intense than present-day ones",
         "The sedimentation rate has always been strictly constant through time"
@@ -1457,7 +1457,7 @@ QDB_EN[4] = {
       "uid": "en-04-020",
       "q": "The Permian-Triassic boundary (252 Ma) corresponds to:",
       "opts": [
-        "The largest mass extinction of the Phanerozoic (~96% of marine species), associated with the Siberian Traps",
+        "The largest Phanerozoic extinction crisis, associated with Siberian volcanism.",
         "A simple marine regression unrelated to any biological extinction",
         "The impact of a large meteorite, comparable to the Chicxulub event",
         "The onset of the first arborescent (tree-forming) terrestrial forests"
@@ -1626,7 +1626,7 @@ QDB_EN[4] = {
       "opts": [
         "The time interval during which the taxon is most abundant and dominant",
         "The full biogeographic extent of the taxon in question",
-        "The complete stratigraphic interval from a taxon's appearance to its disappearance, bounded by its FAD and LAD",
+        "The interval between the taxon’s observed first and last occurrences.",
         "The stratigraphic interval separating two successive mass extinctions"
       ],
       "c": 2,
@@ -1809,7 +1809,7 @@ QDB_EN[4] = {
         "Decreases steadily from the start of the Cenozoic to the present",
         "Is strictly identical to the benthic δ¹⁸O curve throughout the Cenozoic",
         "Remains constant since 66 Ma, with no detectable significant variation",
-        "Increases since ~40 Ma, with a marked acceleration since 15 Ma linked to Himalayan uplift"
+        "A rising trend through much of the later Cenozoic."
       ],
       "c": 3,
       "e": "The marine ⁸⁷Sr/⁸⁶Sr curve has been increasing since ~40 Ma, with an acceleration reflecting continental weathering linked to Himalayan uplift, especially marked since 15 Ma. It provides a dating resolution of about 1-2 Myr for the Neogene."
@@ -1853,7 +1853,7 @@ QDB_EN[4] = {
       "opts": [
         "It created the very first liquid oceans on Earth's surface",
         "It formed the very first stable, emergent continental cratons",
-        "It marks the first significant accumulation of atmospheric O₂, produced by cyanobacterial photosynthesis",
+        "The first major sustained accumulation of oxygen in the atmosphere.",
         "It corresponds to the very first major glaciation known in Earth's history"
       ],
       "c": 2,
@@ -1869,7 +1869,7 @@ QDB_EN[4] = {
         "Slow climatic oscillations, on cycles of about 100,000 years",
         "Global tsunamis triggered by major submarine earthquakes",
         "Explosive volcanic events recorded in ice cores",
-        "Quasi-periodic climatic oscillations, with abrupt warmings occurring within a few decades"
+        "Rapid Greenland warming episodes followed by more gradual cooling."
       ],
       "c": 3,
       "e": "D-O events (about 25 during the last glacial period, mean periodicity ~1470 years) manifest as abrupt warmings of +10 to +16°C within a few decades in Greenland. They are linked to oscillations in the Atlantic Meridional Overturning Circulation (AMOC)."
@@ -1959,7 +1959,7 @@ QDB_EN[4] = {
         "Directly measure the paleotemperature of seawater at the time of deposition",
         "Correlate plutonic rocks with one another within a single batholith",
         "Date only continental, non-marine lacustrine sediments",
-        "Date marine carbonates from the Cretaceous to the present, with a precision of ±1-5 Myr, using the LOWESS curve"
+        "Compare carbonate isotope ratios with a reference curve for seawater."
       ],
       "c": 3,
       "e": "The marine ⁸⁷Sr/⁸⁶Sr curve varies monotonically over certain periods — a carbonate sample yields its age by projection onto this curve (McArthur database, 2020)."
@@ -2093,7 +2093,7 @@ QDB_EN[4] = {
       "uid": "en-04-062",
       "q": "The ⁴⁰Ar/³⁹Ar step-heating method is preferred over K-Ar because:",
       "opts": [
-        "It makes it possible to detect argon loss and inherited components, and to define plateau ages on individual grains",
+        "Step heating can reveal disturbances and identify an age plateau.",
         "It is generally less precise than the conventional whole-rock K-Ar method",
         "It does not require prior neutron irradiation in a nuclear reactor",
         "It measures only the sediment's depositional age, not its crystallization age"
@@ -2201,7 +2201,7 @@ QDB_EN[4] = {
         "The appearance of dinosaurs, which occurred much later, in the Middle Triassic",
         "The formation of the very first granites of the primitive continental crust",
         "The total extinction of oxygen-producing cyanobacteria",
-        "The very first complex multicellular organisms, lacking a skeleton (the Ediacara biota)"
+        "Notable assemblages of complex organisms, often preserved without mineralized parts."
       ],
       "c": 3,
       "e": "The Ediacaran (a period officially ratified in 2004, 635-538.8 Ma) is characterized by the Ediacara biota (Dickinsonia, Charnia), which appeared after the Marinoan glaciation, as well as by distinctive geochemical excursions."
@@ -2473,7 +2473,7 @@ QDB_EN[4] = {
         "The mutation rate is strictly identical for all genes and lineages",
         "Fossils systematically give older ages than molecular estimates",
         "Molecular phylogenetics is always more precise than classical biostratigraphy",
-        "The molecular mutation rate varies through time and between lineages, requiring multiple fossil calibrations"
+        "Variable evolutionary rates requiring independent calibrations."
       ],
       "c": 3,
       "e": "The relaxed molecular clock (Drummond, Rambaut, 2006, BEAST) integrates multiple fossil calibrations and models the variation in mutation rate — it often places divergences earlier than the fossil record."
@@ -2605,13 +2605,13 @@ QDB_EN[4] = {
       "uid": "en-04-096",
       "q": "The debate over the formal definition of the Anthropocene (rejected by the ICS in 2024) involves:",
       "opts": [
-        "That the human impact is real and measurable, but its formal recognition remains hindered by strict stratigraphic criteria",
+        "Measurable human impacts alongside a contested formal stratigraphic definition.",
         "That recent human activity leaves strictly no measurable trace in the sedimentary archive",
         "That the Holocene, as a geologic epoch, cannot scientifically be subdivided any further",
         "That the question is purely political and entirely devoid of any real scientific basis"
       ],
       "c": 0,
-      "e": "The ICS vote (March 2024) against ratification reflects disagreement over the minimum duration required to define a formal epoch (10 kyr minimum) and the difficulty of identifying a globally synchronous GSSP."
+      "e": "The 2024 rejection concerns the proposed formal epoch and its GSSP. It does not deny human impacts on the Earth system. There is no universal minimum duration of 10,000 years required for an epoch."
     }
   ]
 };
