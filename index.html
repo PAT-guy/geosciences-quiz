@@ -100,8 +100,35 @@
 <!-- ── HERO ── -->
 <div class="hero">
   <div class="hero-inner">
+    <svg class="geo-landscape" viewBox="0 0 500 300" aria-hidden="true">
+      <defs>
+        <linearGradient id="sunset" x2="0" y2="1"><stop stop-color="#ffe4a3"/><stop offset="1" stop-color="#eb8d55"/></linearGradient>
+        <pattern id="bedding" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#fff4cc" stroke-opacity=".23"/></pattern>
+        <clipPath id="section"><path d="M0 232L74 181 106 192 155 140 180 153 240 72 253 83 274 49 319 113 340 103 400 167 457 118 500 142V300H0Z"/></clipPath>
+      </defs>
+      <g fill="none" stroke="#ffe0a2" stroke-opacity=".28">
+        <circle cx="360" cy="106" r="92"/><circle cx="360" cy="106" r="99"/>
+        <path d="M70 105h430M360 0v213" stroke-dasharray="3 6"/>
+      </g>
+      <circle cx="360" cy="106" r="77" fill="url(#sunset)"/>
+      <path fill="#417476" d="M0 240L122 153 143 162 188 105 232 144 262 100 314 146 403 91 432 107 479 63 500 81V260Z"/>
+      <g clip-path="url(#section)">
+        <path fill="#87aca2" d="M0 0H500V300H0Z"/>
+        <path fill="#f3e7c9" d="M161 175L272 20 330 122 285 92 300 130 271 93 227 144 239 107 204 155 214 126Z"/>
+        <path fill="#305b60" d="M0 227L155 140 132 184 180 153 240 72 218 138 274 49 251 128 275 111 258 158 340 103 331 143 401 168 457 118 500 149V300H0Z"/>
+        <path fill="#183d44" d="M0 233L119 177 179 196 252 145 277 151 343 123 387 171 500 116V300H0Z"/>
+        <path fill="#e1ae6e" d="M0 233Q90 165 166 206T324 186T500 158V300H0Z"/>
+        <path fill="#a9553c" d="M0 240Q90 170 166 218T324 197T500 172V300H0Z"/>
+        <path fill="url(#bedding)" d="M0 240Q90 170 166 218T324 197T500 172V300H0Z"/>
+        <path fill="#683f36" d="M0 248Q90 187 166 234T330 211T500 189V300H0Z"/>
+        <path fill="#d48654" d="M0 261Q90 192 166 242T330 223T500 203V300H0Z"/>
+        <path fill="#244d51" d="M0 275Q90 210 166 259T330 239T500 228V300H0Z"/>
+        <path fill="#112f36" d="M0 284Q90 223 166 270T330 253T500 238V300H0Z"/>
+        <path fill="none" stroke="#72a59b" stroke-width="2" d="M0 294Q90 234 166 285T330 268T500 254M103 265Q158 284 165 300M320 292Q417 221 500 271"/>
+      </g>
+    </svg>
     <div class="hero-text">
-      <h1 class="hero-title">GéoSciences<br><em>Quiz</em></h1>
+      <h1 class="hero-title">GéoSciences <em>Quiz</em></h1>
       <p class="hero-sub">L'outil de révision complet pour les géosciences — UniLaSalle Beauvais.<br>Quiz, fiches de cours, stratigraphie, métiers et plus.</p>
       <div class="hero-stats-row">
         <div class="hero-stat"><span class="hero-stat-n" id="hero-n-q">—</span><span class="hero-stat-l">Questions</span></div>

@@ -2138,3 +2138,64 @@ body {
 }
 .guide dt { font-weight: 700; font-size: .85rem; }
 .guide dd { margin: .25rem 0 0; font-size: .87rem; line-height: 1.55; }
+
+/* Accueil et navigation */
+:root:not([data-theme="dark"]) {
+  --paper: #f6f5ee;
+  --lt-border: #d7dad0;
+  --ink: #172f32;
+}
+header, .hero { background: #112f36; }
+.sidebar { background: #0e282e; }
+.sb-label, .brand-sub, .hdr-stat .sl { color: #a0bbba; }
+.sb-label { font-size: .64rem; }
+.nb { color: #e0ebe6; font: .84rem/1.35 system-ui, sans-serif; }
+.nb.active, .nb:hover { background: #24474c; color: #ffda92; }
+.brand-name, .hdr-stat .sv { color: #ffda92; }
+.hero { overflow: hidden; border: 0; }
+.hero-inner { position: relative; isolation: isolate; align-items: center; min-height: 250px; }
+.geo-landscape {
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  width: 58%;
+  right: -24px;
+  bottom: -14px;
+  mask-image: linear-gradient(90deg, transparent, black 27%);
+}
+.hero-title { font-size: clamp(2rem, 3.8vw, 3rem); color: #fff9e9; letter-spacing: -.035em; }
+.hero-title em, .hero-stat-n { color: #ffd18b; }
+.hero-sub { font: .92rem/1.55 system-ui, sans-serif; max-width: 48%; color: #dae8e4; }
+.hero-stat-l, .hero-prog-l, .hero-prog-title, .gw-label, .gw-text:empty::before, .prog-toggle-label { color: #c3d7d4; }
+.hero-stat-l { font: .68rem system-ui, sans-serif; }
+.hero-cta-micro { border-radius: 8px; background: #ffd18b; color: #142e31; box-shadow: none; font: 700 .9rem system-ui, sans-serif; min-height: 44px; }
+.hero-cta-micro:hover { background: #ffe3af; }
+.hero-prog-wrap { background: #112f36f5; border-radius: 10px; }
+.hero:has(.hero-prog-wrap[style*="block"]) .geo-landscape { display: none; }
+.hero:has(.hero-prog-wrap[style*="block"]) .hero-sub { max-width: 100%; }
+.goal-widget { background: #112f36; }
+.gw-text { overflow-wrap: anywhere; min-width: 0; }
+.home-intent-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; align-items: start; }
+.intent-card { border-radius: 12px; }
+.intent-card:last-child { grid-column: 1/-1; }
+.intent-card .intent-card-hdr { padding: 18px; }
+.intent-card .intent-name { font-size: 1.07rem; }
+.intent-card .intent-desc { font: .8rem/1.45 system-ui, sans-serif; color: var(--muted); }
+.intent-icon { padding: 9px; border-radius: 10px; background: var(--paper); }
+@media (max-width: 680px) {
+  .hdr-stats { display: none; }
+  .brand { margin-right: auto; }
+  .home-intent-grid { grid-template-columns: 1fr; gap: 8px; }
+  .intent-card .intent-card-hdr { padding: 12px; }
+  .hero-sub { max-width: 100%; font-size: .84rem; }
+  .hero-inner { min-height: auto; }
+  .geo-landscape { width: 190px; right: -25px; bottom: -17px; }
+  .hero-stats-row { margin-bottom: 12px; }
+  .hero-cta-micro { font-size: .78rem; padding: 10px 12px; }
+  .hero-stat-l { font-size: .57rem; }
+  .hero-title { font-size: 1.95rem; }
+}
+@media (max-width: 360px) {
+  .geo-landscape { width: 148px; }
+  .hero-title { font-size: 1.7rem; }
+}
