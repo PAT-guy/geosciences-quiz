@@ -186,10 +186,10 @@ QDB[0] = {
       "uid": "fr-00-016",
       "q": "La biréfringence d'un minéral est :",
       "opts": [
-        "La dispersion de la lumière en ses différentes couleurs",
-        "Sa capacité générale à réfracter la lumière incidente",
-        "Son indice de réfraction moyen mesuré au réfractomètre",
-        "La différence entre ses indices de réfraction extrêmes n_max et n_min"
+        "La dispersion selon la longueur d’onde",
+        "La déviation à l’interface air–minéral",
+        "La moyenne des indices de réfraction",
+        "L’écart entre les indices extrêmes"
       ],
       "c": 3,
       "e": "La biréfringence δ = n_max - n_min. Elle contrôle les couleurs d'interférence observées en lumière polarisée analysée."
@@ -848,10 +848,10 @@ QDB_EN[0] = {
       "uid": "en-00-016",
       "q": "The birefringence of a mineral is:",
       "opts": [
-        "The dispersion of light into its different colors",
-        "Its general ability to refract incident light",
-        "Its average refractive index measured with a refractometer",
-        "The difference between its extreme refractive indices n_max and n_min"
+        "Dispersion as a function of wavelength",
+        "Deflection at the air–mineral interface",
+        "The mean of the refractive indices",
+        "The difference between the extreme indices"
       ],
       "c": 3,
       "e": "Birefringence δ = n_max - n_min. It controls the interference colors observed under crossed polarized light."

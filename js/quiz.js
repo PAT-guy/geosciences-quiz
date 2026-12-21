@@ -11,7 +11,7 @@ function startLevel(tid, lvl) {
   state.cur.idx = 0;
   state.cur.score = 0;
   state.cur.done = false;
-  state.cur.qs = getQ(tid, lvl, 10);
+  state.cur.qs = getQ(tid, lvl, 10).map(shuffleOptions);
   if (!state.cur.qs.length) {
     document.getElementById("q-area").innerHTML =
       '<p style="color:var(--muted);font-style:italic">Pas de questions pour ce niveau. Essayez un autre niveau.</p>';
@@ -22,7 +22,7 @@ function startLevel(tid, lvl) {
   renderQ();
 }
 function startQuizWith(qs, mode, title, badge) {
-  state.cur = { tid: -1, lvl: -1, idx: 0, qs, score: 0, mode, done: false };
+  state.cur = { tid: -1, lvl: -1, idx: 0, qs: qs.map(shuffleOptions), score: 0, mode, done: false };
   go("quiz");
   document.getElementById("q-title").textContent = title || "Quiz";
   document.getElementById("qlvl-area").style.display = "none";

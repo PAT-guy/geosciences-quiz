@@ -112,10 +112,10 @@ QDB[1] = {
       "uid": "fr-01-010",
       "q": "Le grès est composé de :",
       "opts": [
-        "Argile fine compactée",
+        "Particules d’argile compactées",
         "Grains de sable cimentés",
-        "Cristaux de carbonates",
-        "Cristaux d'évaporites"
+        "Cristaux de carbonate recristallisés",
+        "Cristaux de sel précipités"
       ],
       "c": 1,
       "e": "Le grès est une roche détritique formée de grains de sable (principalement quartz) liés par un ciment diagénétique."
@@ -124,10 +124,10 @@ QDB[1] = {
       "uid": "fr-01-011",
       "q": "La classification QAPF des roches plutoniques utilise les proportions modales de :",
       "opts": [
-        "Quartz, Amphibole, Pyroxène et Feldspath",
-        "Olivine, Pyroxène, Amphibole et Feldspath",
-        "Quartz, Albite, Pyroxène et Feldspathoïde",
-        "Quartz, Feldspath alcalin, Plagioclase et Feldspathoïde"
+        "Quartz, feldspath alcalin, plagioclase, clinopyroxène",
+        "Quartz, feldspath alcalin, plagioclase, orthopyroxène",
+        "Quartz, feldspath alcalin, plagioclase, anthophyllite",
+        "Quartz, feldspath alcalin, plagioclase, feldspathoïde"
       ],
       "c": 3,
       "e": "Le diagramme de Streckeisen (QAPF) classe les roches plutoniques selon Q (quartz), A (feldspath alcalin), P (plagioclase), F (feldspathoïde)."
@@ -1163,10 +1163,10 @@ QDB_EN[1] = {
       "uid": "en-01-010",
       "q": "Sandstone is composed of:",
       "opts": [
-        "Compacted fine clay",
+        "Compacted clay particles",
         "Cemented sand grains",
-        "Carbonate crystals",
-        "Evaporite crystals"
+        "Recrystallized carbonate crystals",
+        "Precipitated salt crystals"
       ],
       "c": 1,
       "e": "Sandstone is a detrital rock made of sand grains (mainly quartz) bound by a diagenetic cement."
@@ -1178,10 +1178,10 @@ QDB_EN[1] = {
       "uid": "en-01-011",
       "q": "The QAPF classification of plutonic rocks uses the modal proportions of:",
       "opts": [
-        "Quartz, Amphibole, Pyroxene, and Feldspar",
-        "Olivine, Pyroxene, Amphibole, and Feldspar",
-        "Quartz, Albite, Pyroxene, and Feldspathoid",
-        "Quartz, Alkali feldspar, Plagioclase, and Feldspathoid"
+        "Quartz, alkali feldspar, plagioclase, clinopyroxene",
+        "Quartz, alkali feldspar, plagioclase, orthopyroxene",
+        "Quartz, alkali feldspar, plagioclase, anthophyllite",
+        "Quartz, alkali feldspar, plagioclase, feldspathoid"
       ],
       "c": 3,
       "e": "The Streckeisen (QAPF) diagram classifies plutonic rocks according to Q (quartz), A (alkali feldspar), P (plagioclase), and F (feldspathoid)."

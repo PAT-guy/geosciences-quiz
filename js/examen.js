@@ -26,7 +26,7 @@ function startExam() {
     tid: -1,
     lvl: -1,
     idx: 0,
-    qs,
+    qs: qs.map(shuffleOptions),
     score: 0,
     mode: "exam",
     answers: [],
