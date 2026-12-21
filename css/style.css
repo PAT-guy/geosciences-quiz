@@ -2430,3 +2430,6 @@ header, .hero { background: #112f36; }
 .drill-choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr)); gap:8px; }
 .drill-body > button { margin:0 6px 6px 0; }
 .drill-body button:focus-visible { outline:3px solid #438d86; }
+.drill-score { color:var(--muted); font-weight:600; }
+.drill-review { display:grid; gap:8px; margin:12px 0; }
+.drill-review button { text-align:left; }

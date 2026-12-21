@@ -224,6 +224,7 @@ function renderAtlas(kind) {
   const pool = entries.filter(entry => !fold(clues(entry).join(" ")).includes(fold(entry.name)));
   let deck = [];
   let previous;
+  const attempts = [];
   function round() {
     if (!deck.length) deck = shuf(pool);
     if (deck.length > 1 && deck.at(-1) === previous) deck.unshift(deck.pop());
@@ -246,12 +247,23 @@ function renderAtlas(kind) {
     choices.className = "drill-choices";
     const feedback = document.createElement("p");
     feedback.setAttribute("role","status");
-    board.append(question, description, choices, feedback);
+    const score = document.createElement("p");
+    score.className = "drill-score";
+    score.textContent = tr("Séance en cours", "Current session") + " · " +
+      attempts.filter(attempt => attempt.correct).length + "/" + attempts.length;
+    const finish = document.createElement("button");
+    finish.textContent = tr("Bilan de la séance", "Session summary");
+    finish.onclick = summary;
+    board.append(score, question, description, choices, feedback, finish);
     for (const entry of shuf([target,...alternatives])) {
       const button = document.createElement("button");
       button.textContent = entry.name;
       choices.append(button);
       button.onclick = () => {
+        if (button.disabled) return;
+        attempts.push({target, chosen: entry, correct: entry === target});
+        score.textContent = tr("Séance en cours", "Current session") + " · " +
+          attempts.filter(attempt => attempt.correct).length + "/" + attempts.length;
         for (const option of choices.children) option.disabled = true;
         feedback.textContent = entry === target ? tr("Bonne réponse ! ", "Correct! ") + target.name :
           tr("La fiche correspondante est ", "The matching entry is ") + target.name + ".";
@@ -265,6 +277,38 @@ function renderAtlas(kind) {
         sheet.focus();
       };
     }
+  }
+  function summary() {
+    board.replaceChildren();
+    const title = document.createElement("h3");
+    const correct = attempts.filter(attempt => attempt.correct).length;
+    title.textContent = tr("Bilan de la séance", "Session summary") + " · " + correct + "/" + attempts.length;
+    const note = document.createElement("p");
+    note.textContent = attempts.length ? tr("Ouvre une fiche pour revoir ses critères.", "Open an entry to review its features.") :
+      tr("Réponds à un premier spécimen pour commencer.", "Answer a first specimen to get started.");
+    const list = document.createElement("div");
+    list.className = "drill-review";
+    attempts.forEach(attempt => {
+      const row = document.createElement("button");
+      row.textContent = (attempt.correct ? "✓ " : "✗ ") + attempt.target.name +
+        (attempt.correct ? "" : " — " + tr("Ta réponse", "Your answer") + " · " + attempt.chosen.name);
+      row.onclick = () => inspect([attempt.target]);
+      list.append(row);
+    });
+    const resume = document.createElement("button");
+    resume.textContent = tr("Continuer la séance", "Continue session");
+    resume.onclick = () => { round(); choicesFocus(); };
+    const restart = document.createElement("button");
+    restart.textContent = tr("Nouvelle séance", "New session");
+    restart.onclick = () => {
+      attempts.length = 0;
+      deck = [];
+      round();
+      choicesFocus();
+    };
+    board.append(title, note, list, resume, restart);
+    title.tabIndex = -1;
+    title.focus();
   }
   function choicesFocus() { board.querySelector(".drill-choices button")?.focus(); }
   drill.ontoggle = () => { if (drill.open && !board.childElementCount) round(); };
