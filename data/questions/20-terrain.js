@@ -369,7 +369,7 @@ QDB[20] = {
         "Tracer une ligne horizontale quelconque sur la carte, sans se soucier de son orientation par rapport aux structures observées",
         "Dessiner uniquement les couches directement visibles en paroi de falaise, sans extrapoler au-delà de l'affleurement",
         "Reporter directement en surface des données sismiques acquises indépendamment de toute observation de terrain",
-        "Choisir une ligne perpendiculaire aux structures, mesurer les épaisseurs apparentes, corriger pour le pendage et la topographie, et reporter les contacts et figurés lithologiques à l'échelle"
+        "Mesurer les couches et reporter les contacts à l’échelle en tenant compte du pendage et du relief."
       ],
       "c": 3,
       "e": "L'épaisseur vraie e = épaisseur apparente × sin(pendage − angle de pente) pour une coupe perpendiculaire aux couches — la correction topographique est indispensable pour les coupes en terrain accidenté."
@@ -609,7 +609,7 @@ QDB[20] = {
       "q": "L'analyse structurale multi-échelle en géologie de terrain intègre les données de :",
       "opts": [
         "Uniquement les données recueillies à l'échelle de l'affleurement visité, sans jamais les relier à des observations faites à d'autres échelles disponibles",
-        "L'échelle micrométrique (lame mince, EBSD), mesoscopique (affleurement), cartographique (carte géologique) et régionale (sismique, gravimétrie) pour une cohérence d'interprétation à toutes les échelles",
+        "La lame mince, l’affleurement, la carte géologique et les levés géophysiques régionaux.",
         "La seule échelle cartographique régionale, sans intégrer aucune donnée de terrain ponctuelle ni aucune observation microscopique",
         "L'échelle du gisement minier uniquement, sans mise en relation avec le contexte structural régional ni les données microscopiques"
       ],
@@ -695,7 +695,7 @@ QDB[20] = {
         "Uniquement le stockage des fichiers de terrain sur un disque dur local personnel, sans partage ni sauvegarde distante ni description associée",
         "La publication des données brutes de terrain en ligne, sans aucune métadonnée descriptive ni licence de réutilisation clairement associée",
         "La conservation des seuls rapports finaux rédigés, sans archivage systématique ni indexation des données primaires collectées sur le terrain",
-        "Des données Findables (indexées), Accessible (via protocoles ouverts), Interoperable (formats standardisés) et Reusable (licences claires, métadonnées complètes) — standard imposé par de nombreux financeurs"
+        "Des données faciles à trouver, accessibles, interopérables et réutilisables."
       ],
       "c": 3,
       "e": "Les portails de données géoscientifiques (Pangaea, SESAR, GeoNetwork) respectent les standards FAIR — la science ouverte impose de plus en plus le partage des données primaires de terrain."
@@ -1023,7 +1023,7 @@ QDB[20] = {
         "Les deux méthodes seraient en réalité strictement équivalentes, produisant toujours le même tenseur de contrainte",
         "L'inversion des mécanismes au foyer serait toujours plus précise, puisqu'elle ne nécessiterait aucune donnée de terrain",
         "La méthode d'Angelier utiliserait en réalité des données sismologiques de réseau plutôt que des failles striées",
-        "Mécanismes au foyer : polarité des ondes P sur réseau sismologique ; Angelier : failles striées sur affleurement — même tenseur, données et résolutions très différentes"
+        "L’une utilise des données sismiques, l’autre des failles striées observées sur le terrain."
       ],
       "c": 3,
       "e": "Complémentarité : mécanismes au foyer = contraintes actuelles crustales (ambiguïté 2 plans) ; Angelier = paléocontraintes locales avec chronologie."
@@ -1142,7 +1142,7 @@ QDB[20] = {
       "opts": [
         "Aucun changement notable dans la pratique quotidienne des géologues de terrain, malgré l'évolution rapide du climat régional observée depuis plusieurs décennies",
         "Une amélioration générale et durable de l'accès aux affleurements partout dans le monde, sans aucune exception régionale identifiée par les équipes de terrain",
-        "Des conditions d'accès modifiées (fonte du pergélisol limitant les accès arctiques, sécheresses prolongées créant de nouveaux affleurements, événements extrêmes plus fréquents) imposant une adaptation des protocoles de sécurité",
+        "L’évolution des conditions d’accès aux sites et la révision des protocoles de sécurité.",
         "La disparition progressive de certaines formations géologiques présentant un intérêt scientifique, sans impact sur les protocoles de sécurité de terrain établis"
       ],
       "c": 2,
@@ -1155,7 +1155,7 @@ QDB[20] = {
         "Uniquement des contextes relevant de l'archéologie judiciaire classique, sans application aux enquêtes criminelles récentes ni environnementales",
         "La seule datation d'infractions environnementales anciennes, par une méthode géochronologique dédiée aux enquêtes judiciaires spécifiques",
         "La seule localisation de corps dissimulés dans des sédiments fluviaux ou lacustres, à l'exclusion de tout autre usage judiciaire possible",
-        "L'analyse de traces de sol, de poussières minérales et de sédiments dans des contextes judiciaires — identification de provenance, de transfert et d'altération pour des enquêtes criminelles ou environnementales"
+        "L’analyse de sols, de sédiments et de poussières minérales dans un contexte judiciaire."
       ],
       "c": 3,
       "e": "La géologie forensique (Kenneth Pye, John Hunter) identifie la provenance de sédiments, de minéraux ou de pollens sur des suspects ou des véhicules — elle a contribué à résoudre des affaires criminelles majeures au Royaume-Uni et aux États-Unis."
@@ -1165,7 +1165,7 @@ QDB[20] = {
       "q": "L'intégration de la géologie dans l'aménagement du territoire (géologie de l'environnement) impose que :",
       "opts": [
         "La géologie n'interviendrait qu'après la construction, en cas de problème avéré nécessitant une expertise corrective coûteuse et tardive, sans étude préalable",
-        "Les documents d'urbanisme intègrent les données géologiques (cartographie des risques, ressources en eau, stabilité des terrains) dès la phase de planification — rôle du géologue comme expert indispensable en amont des décisions d'aménagement",
+        "Les données sur les risques, les eaux souterraines et les terrains guident la planification.",
         "Les géologues ne seraient consultés qu'en situation de crise géotechnique avérée, jamais en amont des projets d'aménagement du territoire concerné et de ses risques",
         "L'urbanisme pourrait se développer sans aucune contrainte géologique préalable, dès lors que le béton employé est jugé suffisamment résistant, dense et normé"
       ],
@@ -1639,7 +1639,7 @@ QDB_EN[20] = {
         "Drawing any horizontal line on the map, without regard to its orientation relative to the observed structures",
         "Drawing only the layers directly visible in the cliff face, without extrapolating beyond the outcrop",
         "Directly plotting at the surface seismic data acquired independently of any field observation",
-        "Choosing a line perpendicular to the structures, measuring apparent thicknesses, correcting for dip and topography, and plotting the contacts and lithological symbols to scale"
+        "Measure beds and plot contacts to scale, accounting for dip and topography."
       ],
       "c": 3,
       "e": "True thickness e = apparent thickness × sin(dip − slope angle) for a section perpendicular to the layers — the topographic correction is essential for cross-sections in rugged terrain."
@@ -1939,7 +1939,7 @@ QDB_EN[20] = {
       "q": "Multi-scale structural analysis in field geology integrates data from:",
       "opts": [
         "Only the data collected at the scale of the visited outcrop, never relating it to observations made at other available scales",
-        "The micrometer scale (thin section, EBSD), the mesoscopic scale (outcrop), the map scale (geological map) and the regional scale (seismics, gravimetry), for an interpretation consistent across all scales",
+        "Thin sections, outcrops, geological maps and regional geophysical surveys.",
         "Only the regional map scale, with no integration of point-based field data or microscopic observations",
         "Only the scale of the mineral deposit, with no relation to the regional structural context or microscopic data"
       ],
@@ -2046,7 +2046,7 @@ QDB_EN[20] = {
         "Only storing field files on a personal local hard drive, with no sharing, no remote backup and no associated description",
         "Publishing raw field data online, with no descriptive metadata and no clearly associated reuse license",
         "Preserving only the final written reports, with no systematic archiving or indexing of the primary data collected in the field",
-        "Data that are Findable (indexed), Accessible (via open protocols), Interoperable (standardized formats) and Reusable (clear licenses, complete metadata) — a standard imposed by many funding bodies"
+        "Data that are findable, accessible, interoperable and reusable."
       ],
       "c": 3,
       "e": "Geoscience data portals (Pangaea, SESAR, GeoNetwork) follow the FAIR standards — open science is increasingly requiring the sharing of primary field data."
@@ -2455,7 +2455,7 @@ QDB_EN[20] = {
         "The two methods would in fact be strictly equivalent, always producing the same stress tensor",
         "Focal-mechanism inversion would always be more precise, since it would require no field data at all",
         "The Angelier method would in fact use network seismological data rather than striated faults",
-        "Focal mechanisms: P-wave polarity recorded on a seismological network; Angelier: striated faults measured on outcrops — the same underlying tensor, but very different data and resolution"
+        "One uses seismic records, the other uses striated faults measured in the field."
       ],
       "c": 3,
       "e": "The two are complementary: focal mechanisms give present-day crustal stresses (with a two-plane ambiguity); Angelier gives local paleostresses along with a chronology."
@@ -2604,7 +2604,7 @@ QDB_EN[20] = {
       "opts": [
         "No notable change in the daily practice of field geologists, despite the rapid regional climate change observed over several decades",
         "A general, lasting improvement in access to outcrops worldwide, with no regional exception identified by field teams",
-        "Changed access conditions (permafrost thaw limiting Arctic access, prolonged droughts exposing new outcrops, more frequent extreme events) requiring an adaptation of safety protocols",
+        "Changes in site access and the need to adapt field safety protocols.",
         "The gradual disappearance of certain geological formations of scientific interest, with no impact on established field safety protocols"
       ],
       "c": 2,
@@ -2620,7 +2620,7 @@ QDB_EN[20] = {
         "Only contexts belonging to classic judicial archaeology, with no application to recent criminal or environmental investigations",
         "Only the dating of old environmental offenses, via a geochronological method dedicated specifically to judicial investigations",
         "Only locating bodies concealed within fluvial or lacustrine sediments, to the exclusion of any other possible judicial use",
-        "Analyzing soil traces, mineral dust and sediments in judicial contexts — identifying provenance, transfer and alteration for criminal or environmental investigations"
+        "The analysis of soils, sediments and mineral dust in a forensic investigation."
       ],
       "c": 3,
       "e": "Forensic geology (Kenneth Pye, John Hunter) identifies the provenance of sediments, minerals or pollen found on suspects or vehicles — it has helped solve major criminal cases in the United Kingdom and the United States."
@@ -2633,7 +2633,7 @@ QDB_EN[20] = {
       "q": "What does integrating geology into land-use planning (environmental geology) require?",
       "opts": [
         "That geology would only step in after construction, once a confirmed problem requires costly, belated corrective expertise, with no prior study",
-        "Urban planning documents must incorporate geological data (hazard mapping, water resources, ground stability) from the planning stage onward — the geologist acts as an essential expert upstream of planning decisions",
+        "Information on hazards, groundwater and ground stability informs planning.",
         "That geologists would be consulted only in a confirmed geotechnical crisis, never upstream of land-use planning projects and their risks",
         "That urban development could proceed with no prior geological constraint at all, so long as the concrete used is deemed sufficiently strong, dense and standard-compliant"
       ],

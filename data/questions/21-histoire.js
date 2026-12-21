@@ -381,7 +381,7 @@ QDB[21] = {
         "Deux théories concurrentes sur l'origine chimique de la vie primitive, opposant un milieu réducteur à un milieu hydrothermal profond",
         "Le créationnisme biblique, défendant une création fixe des espèces, à l'évolutionnisme naissant défendu par Lamarck à la même époque",
         "La dérive des continents à peine esquissée à la théorie fixiste alors largement dominante dans la géologie académique du continent",
-        "Abraham Werner (Neptune : toutes les roches formées par précipitation depuis un océan primitif) à James Hutton (Pluton : rôle fondamental du feu interne dans la formation des granites et basaltes)"
+        "Werner, partisan d’une origine océanique des roches, et Hutton, qui soulignait le rôle de la chaleur interne."
       ],
       "c": 3,
       "e": "La controverse Neptunisme/Plutonisme a structuré la géologie de la fin du XVIIIe — Hutton prouva l'origine ignée des granites (contact avec des calcaires à Salisbury Crags) et établit la théorie de la Terre basée sur le cycle des roches."
@@ -391,7 +391,7 @@ QDB[21] = {
       "q": "Louis Agassiz (1807–1873) révolutionna la compréhension du Quaternaire par :",
       "opts": [
         "La découverte de fossiles de poissons remarquablement bien préservés du Dévonien écossais, qui fit sa première réputation scientifique",
-        "La théorie des glaciations (Eiszeit) — il reconnut que d'énormes calottes glaciaires avaient jadis recouvert l'Europe et l'Amérique du Nord, interprétant les blocs erratiques, stries glaciaires et moraines",
+        "La théorie d’anciennes glaciations continentales, fondée sur les stries et blocs erratiques.",
         "La classification détaillée des chaînes de montagnes alpines par leur âge relatif, établie à partir de leurs faunes fossiles",
         "L'invention de la boussole d'inclinaison utilisée plus tard par d'autres chercheurs pour mesurer le paléomagnétisme des roches"
       ],
@@ -644,7 +644,7 @@ QDB[21] = {
       "uid": "fr-21-054",
       "q": "L'histoire de la controverse sur l'impact de Chicxulub (Alvarez et al. 1980) illustre :",
       "opts": [
-        "La résistance initiale de la communauté géologique aux idées venues de l'extérieur (physique des particules), puis l'acceptation progressive face à l'accumulation de preuves concordantes sur 10–15 ans",
+        "Une hypothèse d’abord contestée, puis acceptée à mesure que les preuves convergeaient.",
         "L'acceptation immédiate et sans réserve d'une hypothèse pourtant révolutionnaire, sans aucune discussion critique préalable",
         "Le rejet définitif et permanent de l'hypothèse par la paléontologie classique, jamais reconsidéré depuis les années 1980",
         "L'absence quasi totale de débat scientifique autour de cette question, la communauté restant indifférente à la découverte"
@@ -659,7 +659,7 @@ QDB[21] = {
         "Une science restée purement descriptive, sans jamais recourir à la quantification ni à la modélisation physique des processus",
         "Des modèles de Davis encore utilisés aujourd'hui sans aucune modification, alors même que les outils numériques ont évolué",
         "Une géomorphologie quantitative qui ne s'applique en aucun cas aux surfaces planétaires, faute de données topographiques comparables",
-        "L'analyse des paysages est passée de descriptions qualitatives (cycles d'érosion de Davis, 1889) à des modèles physiques quantitatifs (stream power incision, hillslope diffusion) applicables à toutes les planètes"
+        "L’étude des reliefs a intégré la mesure et la modélisation physique de l’érosion."
       ],
       "c": 3,
       "e": "La géomorphologie quantitative moderne (Dietrich, Kirby, Whipple) extrait des taux d'érosion et de soulèvement tectonique depuis les profils de rivières et la topographie — transférable à Mars, Titan et Venus."
@@ -718,7 +718,7 @@ QDB[21] = {
       "opts": [
         "Un conflit permanent et irréconciliable entre les deux approches disciplinaires, chacune rejetant les méthodes de l'autre",
         "La domination totale de la biologie moléculaire, rendant les fossiles obsolètes pour toute reconstruction phylogénétique",
-        "Une synthèse entre le registre fossile (timing, morphologie) et la phylogénétique moléculaire (relations, taux d'évolution) permettant de tester des modèles évolutifs impossibles par une seule approche",
+        "Une approche qui confronte les fossiles aux phylogénies moléculaires.",
         "La fin complète de l'utilisation des fossiles en biologie évolutive moderne, désormais fondée sur les seules données génétiques"
       ],
       "c": 2,
@@ -841,7 +841,7 @@ QDB[21] = {
         "Des géologues de terrain, qui défendaient par tradition religieuse et méthodologique une Terre relativement jeune et récente en âge",
         "Des biologistes hostiles aux nouvelles théories de l'évolution des espèces, qui nécessitaient un temps géologique extrêmement long",
         "Des astronomes qui contestaient les estimations de l'âge du Soleil lui-même à partir des modèles de combustion connus à l'époque victorienne",
-        "Lord Kelvin (William Thomson), qui calcula un âge de 20–40 Ma pour la Terre basé sur son refroidissement thermique — ignorant la chaleur interne produite par la radioactivité, découverte après ses calculs"
+        "Lord Kelvin, qui estimait l’âge de la Terre à partir de son refroidissement."
       ],
       "c": 3,
       "e": "Kelvin publia son calcul en 1862 — Darwin et les géologues savaient que ses 20–40 Ma étaient incompatibles avec leurs observations mais ne pouvaient pas le réfuter. La découverte de la radioactivité (1896) invalida son hypothèse de base."
@@ -850,7 +850,7 @@ QDB[21] = {
       "uid": "fr-21-071",
       "q": "La contribution de J. Tuzo Wilson à la tectonique des plaques inclut :",
       "opts": [
-        "La définition des points chauds (hot spots, 1963), la théorie des failles transformantes (1965) et le cycle de Wilson pour l'ouverture/fermeture des océans — trois concepts fondamentaux en une décennie",
+        "Les points chauds, les failles transformantes et le cycle d’ouverture et de fermeture des océans.",
         "Uniquement la théorie des points chauds, expliquant à elle seule la formation des chaînes d'îles volcaniques comme Hawaï",
         "La découverte initiale des anomalies magnétiques symétriques autour des dorsales, attribuée en réalité à Vine et Matthews",
         "La datation radiométrique systématique des basaltes du plancher océanique, menée surtout dans les programmes de forage ultérieurs"
@@ -1093,7 +1093,7 @@ QDB[21] = {
       "q": "La controverse sur l'Anthropocène dans la communauté géoscientifique en 2024 illustre que :",
       "opts": [
         "La science géologique serait une activité purement technique, entièrement neutre, objective et détachée de tout contexte social ou politique",
-        "Les sciences géologiques ne sont pas imperméables aux débats socio-politiques — la définition formelle d'une époque géologique centrée sur l'impact humain soulève des questions dépassant les critères stratigraphiques purs",
+        "La définition d’une époque géologique peut soulever des enjeux scientifiques et sociétaux.",
         "Les géologues n'auraient, par principe scientifique strict, aucune opinion personnelle sur les questions environnementales actuelles et politiques",
         "La stratigraphie serait par nature méthodologiquement incapable d'étudier des périodes aussi récentes que l'Anthropocène de l'ère industrielle"
       ],
@@ -1630,7 +1630,7 @@ QDB_EN[21] = {
         "Two competing theories on the chemical origin of primitive life, pitting a reducing environment against a deep hydrothermal one",
         "Biblical creationism, defending a fixed creation of species, against the nascent evolutionism championed by Lamarck at the same time",
         "The barely sketched-out idea of continental drift against fixism, then still the dominant theory in continental academic geology",
-        "Abraham Werner (Neptunism: all rocks formed by precipitation from a primordial ocean) against James Hutton (Plutonism: the fundamental role of internal heat in forming granites and basalts)"
+        "Werner, who proposed an oceanic origin for rocks, and Hutton, who emphasized internal heat."
       ],
       "c": 3,
       "e": "The Neptunism/Plutonism controversy shaped late-18th-century geology — Hutton proved the igneous origin of granites (through their contact with limestones at Salisbury Crags) and established a theory of the Earth based on the rock cycle."
@@ -1643,7 +1643,7 @@ QDB_EN[21] = {
       "q": "How did Louis Agassiz (1807–1873) revolutionize our understanding of the Quaternary?",
       "opts": [
         "The discovery of remarkably well-preserved fossil fish from the Scottish Devonian, which first made his scientific reputation",
-        "The theory of glaciation (Eiszeit) — he recognized that huge ice sheets had once covered Europe and North America, interpreting erratic boulders, glacial striations and moraines",
+        "The theory of former continental glaciation, supported by striations and erratic boulders.",
         "The detailed classification of Alpine mountain chains by their relative age, established from their fossil faunas",
         "The invention of the dip compass, later used by other researchers to measure the paleomagnetism of rocks"
       ],
@@ -1959,7 +1959,7 @@ QDB_EN[21] = {
       "uid": "en-21-054",
       "q": "The history of the controversy over the Chicxulub impact (Alvarez et al. 1980) illustrates:",
       "opts": [
-        "The geological community's initial resistance to ideas from outside the field (particle physics), followed by gradual acceptance as concordant evidence accumulated over 10-15 years",
+        "An initially contested hypothesis that gained acceptance as evidence converged.",
         "The immediate and unconditional acceptance of a hypothesis that was nonetheless revolutionary, without any prior critical discussion",
         "The definitive and permanent rejection of the hypothesis by classical paleontology, never reconsidered since the 1980s",
         "The near-total absence of scientific debate around this question, with the community remaining indifferent to the discovery"
@@ -1977,7 +1977,7 @@ QDB_EN[21] = {
         "A science that remained purely descriptive, never resorting to quantification or physical process modeling",
         "Davis's models are still used today without any modification, even as digital tools have evolved",
         "A quantitative geomorphology that in no way applies to planetary surfaces, for lack of comparable topographic data",
-        "Landscape analysis moved from qualitative descriptions (Davis's erosion cycles, 1889) to quantitative physical models (stream power incision, hillslope diffusion) applicable to all planets"
+        "Landscape analysis came to include quantitative measurements and physical models of erosion."
       ],
       "c": 3,
       "e": "Modern quantitative geomorphology (Dietrich, Kirby, Whipple) extracts erosion and tectonic uplift rates from river profiles and topography — transferable to Mars, Titan, and Venus."
@@ -2051,7 +2051,7 @@ QDB_EN[21] = {
       "opts": [
         "A permanent, irreconcilable conflict between the two disciplinary approaches, each rejecting the other's methods",
         "The total dominance of molecular biology, making fossils obsolete for any phylogenetic reconstruction",
-        "A synthesis between the fossil record (timing, morphology) and molecular phylogenetics (relationships, rates of evolution) allowing evolutionary models to be tested that neither approach could test alone",
+        "An approach that tests evolutionary models against fossils and molecular phylogenies.",
         "The complete end of fossil use in modern evolutionary biology, now based solely on genetic data"
       ],
       "c": 2,
@@ -2204,7 +2204,7 @@ QDB_EN[21] = {
         "Field geologists, who traditionally defended a relatively young Earth for religious and methodological reasons",
         "Biologists hostile to new theories of species evolution, which required an extremely long geological time",
         "Astronomers who disputed estimates of the Sun's own age based on the combustion models known in the Victorian era",
-        "Lord Kelvin (William Thomson), who calculated an age of 20-40 Ma for the Earth based on its thermal cooling — ignoring the internal heat produced by radioactivity, discovered after his calculations"
+        "Lord Kelvin, who estimated Earth’s age from its rate of cooling."
       ],
       "c": 3,
       "e": "Kelvin published his calculation in 1862 — Darwin and geologists knew that his 20-40 Ma was incompatible with their observations but could not refute it. The discovery of radioactivity (1896) invalidated his basic assumption."
@@ -2216,7 +2216,7 @@ QDB_EN[21] = {
       "uid": "en-21-071",
       "q": "J. Tuzo Wilson's contribution to plate tectonics includes:",
       "opts": [
-        "Defining hot spots (1963), the theory of transform faults (1965), and the Wilson cycle for ocean opening/closing — three fundamental concepts in a decade",
+        "Hotspots, transform faults and the cycle of ocean opening and closure.",
         "Only the hot spot theory, explaining by itself the formation of volcanic island chains like Hawaii",
         "The initial discovery of the symmetric magnetic anomalies around ridges, actually attributed to Vine and Matthews",
         "The systematic radiometric dating of seafloor basalts, carried out mainly in later drilling programs"
@@ -2519,7 +2519,7 @@ QDB_EN[21] = {
       "q": "The controversy over the Anthropocene within the geoscience community in 2024 illustrates that:",
       "opts": [
         "Geological science would be a purely technical activity, entirely neutral, objective, and detached from any social or political context",
-        "The geological sciences are not immune to socio-political debates — the formal definition of a geological epoch centered on human impact raises questions that go beyond pure stratigraphic criteria",
+        "Defining a geological epoch can raise both scientific and societal questions.",
         "Geologists would, as a matter of strict scientific principle, have no personal opinion on current environmental and political issues",
         "Stratigraphy would by nature be methodologically incapable of studying periods as recent as the industrial-era Anthropocene"
       ],

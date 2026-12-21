@@ -163,7 +163,7 @@ QDB[4] = {
         "Une simple variation latérale de faciès sédimentaire, sans hiatus ni déformation",
         "Un simple changement du taux de sédimentation, sans interruption ni déformation",
         "Un épisode de métamorphisme régional affectant l'ensemble de la série sédimentaire",
-        "Une phase d'érosion ou de non-dépôt entre deux séries inclinées différemment — preuve d'un épisode tectonique entre les deux dépôts"
+        "Un hiatus entre deux séries dont les couches ont des pendages différents."
       ],
       "c": 3,
       "e": "La discordance angulaire (Hutton, 1788, Siccar Point) représente un hiatus stratigraphique majeur avec déformation et érosion de la série inférieure avant dépôt de la série supérieure."
@@ -851,7 +851,7 @@ QDB[4] = {
       "q": "La controverse sur la définition du Quaternaire a abouti à :",
       "opts": [
         "La suppression pure et simple du Quaternaire en tant que période géologique formellement reconnue",
-        "Son abaissement à 2,588 Ma (base du Gélasien), lié à l'intensification de la glaciation de l'hémisphère Nord, l'Holocène restant la dernière époque",
+        "Fixer sa base à celle du Gélasien, vers 2,58 Ma.",
         "Le maintien strict de son début à 1,8 Ma, sans aucune modification depuis sa définition initiale",
         "Son extension rétroactive jusqu'à 3,6 Ma, englobant l'ensemble du Pliocène supérieur et moyen"
       ],
@@ -1131,7 +1131,7 @@ QDB[4] = {
         "Uniquement biostratigraphie et radiochronologie, sans autre méthode associée",
         "La seule sismique et la biostratigraphie, sans données isotopiques complémentaires",
         "Les seuls logs de puits et la magnétostratigraphie, sans données de surface",
-        "Biostratigraphie, magnétostratigraphie, chémostratigraphie et cyclostratigraphie — chaque méthode compensant les limites des autres"
+        "Biostratigraphie, magnétostratigraphie, chimiostratigraphie et cyclostratigraphie."
       ],
       "c": 3,
       "e": "L'approche intégrée est la norme dans les grands projets IODP et dans la construction de la GTS — elle permet d'atteindre une résolution sub-millénaire sur certains intervalles du Cénozoïque."
@@ -1370,7 +1370,7 @@ QDB_EN[4] = {
         "A simple lateral variation in sedimentary facies, without hiatus or deformation",
         "A simple change in sedimentation rate, without interruption or deformation",
         "An episode of regional metamorphism affecting the entire sedimentary sequence",
-        "A phase of erosion or non-deposition between two differently tilted sequences — evidence of a tectonic episode between the two depositional periods"
+        "A hiatus between two successions whose beds have different dips."
       ],
       "c": 3,
       "e": "The angular unconformity (Hutton, 1788, Siccar Point) represents a major stratigraphic hiatus involving deformation and erosion of the lower sequence before deposition of the upper sequence."
@@ -2229,7 +2229,7 @@ QDB_EN[4] = {
       "q": "The controversy over the definition of the Quaternary resulted in:",
       "opts": [
         "The outright removal of the Quaternary as a formally recognized geologic period",
-        "Its lower boundary being set at 2.588 Ma (base of the Gelasian), linked to the intensification of Northern Hemisphere glaciation, with the Holocene remaining the most recent epoch",
+        "Setting its base at the base of the Gelasian, about 2.58 Ma.",
         "The strict retention of its onset at 1.8 Ma, with no modification since its initial definition",
         "Its retroactive extension back to 3.6 Ma, encompassing the entire late and middle Pliocene"
       ],
@@ -2578,7 +2578,7 @@ QDB_EN[4] = {
         "Only biostratigraphy and radiochronology, with no other associated method",
         "Seismic data and biostratigraphy alone, without complementary isotopic data",
         "Well logs and magnetostratigraphy alone, without surface data",
-        "Biostratigraphy, magnetostratigraphy, chemostratigraphy, and cyclostratigraphy — each method compensating for the limitations of the others"
+        "Biostratigraphy, magnetostratigraphy, chemostratigraphy and cyclostratigraphy."
       ],
       "c": 3,
       "e": "The integrated approach is the norm in major IODP projects and in constructing the GTS — it makes it possible to achieve sub-millennial resolution over certain intervals of the Cenozoic."

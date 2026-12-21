@@ -578,7 +578,7 @@ QDB[3] = {
       "opts": [
         "San Andreas est en réalité une faille normale à très haute résistance mécanique, cohérente avec les valeurs de friction de laboratoire (~0,6)",
         "Le coefficient de friction (~0,6, valeur de laboratoire) est identique sur toutes les failles actives de la Terre, sans exception connue",
-        "La faille de San Andreas est anormalement faible mécaniquement (pas de chaleur frictionnelle attendue, orientation non optimale), ce qui évoque une forte pression de fluide ou des minéraux peu frictionnels comme le talc",
+        "La faille paraît mécaniquement faible, possiblement à cause de la pression des fluides ou de minéraux peu frictionnels.",
         "La faiblesse apparente de San Andreas s'explique uniquement par sa grande profondeur d'enracinement dans la croûte continentale"
       ],
       "c": 2,
@@ -601,7 +601,7 @@ QDB[3] = {
       "q": "Le forage à pression contrôlée (MPD, Managed Pressure Drilling) est privilégié quand :",
       "opts": [
         "La fenêtre entre pression de pore et pression de fracturation est large, sans risque de kick ni de pertes",
-        "La fenêtre opérationnelle entre pression de pore et pression de fracturation est étroite (formations HPHT profondes), nécessitant un contrôle fin et continu de la pression annulaire pour éviter simultanément venues de fluide et pertes de boue",
+        "La pression de pore et la pression de fracturation sont proches.",
         "Le puits est vertical et peu profond, sans contrainte de pression particulière",
         "Aucun équipement de contrôle de pression en surface n'est disponible sur site"
       ],
@@ -1335,7 +1335,7 @@ QDB_EN[3] = {
       "opts": [
         "San Andreas is in fact a normal fault of very high mechanical strength, consistent with laboratory friction values (~0.6)",
         "The coefficient of friction (~0.6, laboratory value) is identical on every active fault on Earth, with no known exception",
-        "The San Andreas Fault is anomalously mechanically weak (no expected frictional heat, non-optimal orientation), suggesting either high fluid pressure or low-friction minerals such as talc",
+        "The fault appears mechanically weak, possibly due to fluid pressure or low-friction minerals.",
         "The apparent weakness of San Andreas is explained solely by its great depth of rooting within the continental crust"
       ],
       "c": 2,

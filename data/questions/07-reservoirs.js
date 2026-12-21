@@ -694,7 +694,7 @@ QDB[7] = {
       "opts": [
         "Uniquement mesurer la pression statique initiale du réservoir avant toute mise en production",
         "Déterminer la saturation en eau résiduelle par mesure directe sur des carottes conservées",
-        "Caractériser la connectivité hydraulique entre deux puits en mesurant la réponse en pression d'un puits observateur lors du pompage du puits actif",
+        "Évaluer la connexion hydraulique entre deux puits par leur réponse en pression.",
         "Calculer la composition chimique du gaz du réservoir par chromatographie en surface"
       ],
       "c": 2,
@@ -1865,7 +1865,7 @@ QDB_EN[7] = {
       "opts": [
         "Only measure the initial static reservoir pressure before any production begins",
         "Determine residual water saturation by direct measurement on preserved cores",
-        "Characterize the hydraulic connectivity between two wells by measuring the pressure response at an observation well while the active well is being produced",
+        "Assess hydraulic connectivity using the pressure response in an observation well.",
         "Calculate the chemical composition of the reservoir gas by surface chromatography"
       ],
       "c": 2,
