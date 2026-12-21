@@ -1,0 +1,31 @@
+name: Vérifier le quiz
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validation:
+    name: Banque et construction
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tester le validateur
+        run: node --test tests/*.test.mjs
+      - name: Construire le site et le fichier autonome
+        run: python3 build.py
+      - name: Vérifier les questions, les scripts et le fichier autonome
+        run: node scripts/check.mjs
+      - name: Vérifier que le cache versionné est à jour
+        run: git diff --exit-code -- assets.js

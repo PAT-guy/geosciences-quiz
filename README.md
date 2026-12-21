@@ -12,3 +12,18 @@ Ouvrir index.html avec ses dossiers voisins ou lancer `python3 -m http.server 80
 ## Préparer une publication
 
 Depuis la racine, lancer `python3 build.py` après chaque modification. Inclure le fichier généré assets.js dans le commit pour actualiser le cache hors ligne. Le fichier autonome dist/geosciences-quiz.html peut être distribué seul. Le navigateur conserve la progression par origine. Utiliser l'export et l'import pour changer d'adresse ou d'appareil.
+
+## Contrôles automatiques
+
+GitHub Actions lance le workflow **Vérifier le quiz** à chaque push et pull request, ainsi que manuellement depuis l’onglet Actions. Il vérifie la banque française et anglaise, les identifiants uniques, les quatre propositions distinctes et non vides, l’indice correct, les énoncés et explications, les thèmes et niveaux, le chargement des fichiers de questions, la syntaxe des scripts et la construction du fichier autonome. Il échoue également si `assets.js` n’a pas été régénéré après une modification.
+
+Pour lancer les mêmes contrôles localement avec Node.js 22 ou plus récent et Python 3.12 :
+
+```sh
+node --test tests/*.test.mjs
+python3 build.py
+node scripts/check.mjs
+git diff --exit-code -- assets.js
+```
+
+Si la dernière commande signale un changement après une modification du site, inclure le nouvel `assets.js` dans le commit. Les contrôles n’imposent pas le même nombre de questions dans les deux langues et ne valident pas leur exactitude scientifique. Le workflow signale les échecs ; leur blocage obligatoire avant fusion dépend des règles de protection de branche du dépôt.
