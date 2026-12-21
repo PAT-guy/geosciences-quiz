@@ -1476,7 +1476,7 @@ QDB_EN[18] = {
       "q": "The silicon (Si) cycle is coupled to paleoclimate via:",
       "opts": [
         "Only the biological production of diatoms in the ocean",
-        "Silicate weathering, which consumes CO₂ and regulates climate on geological time scales (the Urey cycle)",
+        "Through silicate weathering, which consumes CO₂ over geological timescales.",
         "Direct mantle degassing of silica in gaseous form",
         "The precipitation of cherts in deep sedimentary basins"
       ],

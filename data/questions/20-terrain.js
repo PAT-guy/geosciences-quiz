@@ -451,7 +451,7 @@ QDB[20] = {
       "q": "Le test à l'acide chlorhydrique (HCl 10%) sur le terrain permet d'identifier :",
       "opts": [
         "L'identification de la totalité des minéraux composant une roche, quelle que soit leur nature chimique",
-        "Les carbonates : la calcite effervescence vigoureusement (CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂), la dolomite réagit faiblement à froid mais vigoureusement en poudre",
+        "Les carbonates, par une effervescence généralement plus nette pour la calcite que pour la dolomite à froid.",
         "Les sulfures, reconnaissables à un dégagement caractéristique et malodorant de gaz sulfuré (H₂S) au contact",
         "Les silicates, par une réaction de dissolution partielle rapide et effervescente au contact de l'acide"
       ],
@@ -633,7 +633,7 @@ QDB[20] = {
       "q": "La corrélation entre deux coupes stratigraphiques distantes utilise comme critères :",
       "opts": [
         "Uniquement la couleur apparente des couches, comparée visuellement d'une coupe à l'autre, sans marqueur fossile ni isotopique commun aux deux sites",
-        "Les marqueurs biostratigraphiques (fossiles index), les téphras (horizons isochroniques), les niveaux de charbon ou d'évaporites reconnaissables et les critères chémostratigraphiques (δ¹³C, ⁸⁷Sr/⁸⁶Sr)",
+        "Des fossiles repères, des couches de cendres et des signatures chimiques comparables.",
         "La seule épaisseur totale des formations, mesurée indépendamment sur chaque coupe, sans marqueur biostratigraphique commun reconnu sur les deux sites",
         "La seule proximité géographique immédiate entre les deux coupes, jugée suffisante pour établir une corrélation fiable et univoque"
       ],

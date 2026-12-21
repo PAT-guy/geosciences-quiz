@@ -680,7 +680,7 @@ QDB[4] = {
       "uid": "fr-04-057",
       "q": "La stratigraphie événementielle (event stratigraphy) utilise :",
       "opts": [
-        "Des événements géologiques quasi instantanés (impacts, éruptions, crises biologiques) comme marqueurs isochrones de corrélation mondiale",
+        "Les traces d’événements brefs pour corréler des horizons de même âge.",
         "Uniquement les extinctions biologiques majeures, à l'exclusion de tout autre marqueur",
         "Les seuls impacts météoritiques documentés dans le registre géologique mondial",
         "Les seules variations eustatiques globales du niveau marin observées à long terme"
@@ -874,7 +874,7 @@ QDB[4] = {
       "uid": "fr-04-073",
       "q": "La téphrochronologie en stratigraphie volcanique utilise :",
       "opts": [
-        "La composition géochimique des tephra pour les identifier et les corréler à leur source volcanique, avec une précision de ±1000 ans",
+        "L’empreinte géochimique des cendres pour corréler des dépôts entre sites.",
         "Uniquement la couleur macroscopique des niveaux de tephra observés sur le terrain",
         "La seule épaisseur des niveaux de cendres volcaniques déposés dans la série",
         "La minéralogie grossière des tephra uniquement, sans analyse géochimique fine"
@@ -1929,7 +1929,7 @@ QDB_EN[4] = {
         "The basal erosion surface marking the start of a new depositional sequence",
         "The surface corresponding to the maximum deposition of detrital sediment in the basin",
         "The physical boundary between two depositional systems of different sedimentary nature",
-        "The surface of maximum transgression, where the rate of sea-level rise exceeds the sedimentation rate — it separates the TST from the HST"
+        "The culmination of transgression, marking the transition from the TST to the HST."
       ],
       "c": 3,
       "e": "The MFS is often condensed (an organic-rich black shale) because clastic input is at a minimum — it is an excellent stratigraphic marker that can be correlated at the basin scale."
@@ -1972,7 +1972,7 @@ QDB_EN[4] = {
       "q": "The Anthropocene as a new geologic epoch is debated because:",
       "opts": [
         "There is no measurable stratigraphic marker of recent human activity",
-        "The proposed marker (1950 radionuclides, microplastics) is globally synchronous, but its GSSP has not been ratified by the ICS",
+        "The proposal used a mid-twentieth-century marker, but formal epoch status was rejected in 2024.",
         "The Holocene cannot scientifically be subdivided into distinct epochs",
         "The ICS officially ratified the Anthropocene as a new epoch in 2023"
       ],
@@ -2016,7 +2016,7 @@ QDB_EN[4] = {
       "uid": "en-04-057",
       "q": "Event stratigraphy uses:",
       "opts": [
-        "Near-instantaneous geologic events (impacts, eruptions, biological crises) as isochronous markers for worldwide correlation",
+        "Deposits or signals from short-lived events to correlate strata of the same age.",
         "Only major biological extinctions, to the exclusion of any other marker",
         "Only documented meteorite impacts in the world geologic record",
         "Only long-term, globally observed eustatic sea-level variations"
@@ -2258,7 +2258,7 @@ QDB_EN[4] = {
       "uid": "en-04-073",
       "q": "Tephrochronology in volcanic stratigraphy uses:",
       "opts": [
-        "The geochemical composition of tephra to identify them and correlate them to their volcanic source, with a precision of ±1000 years",
+        "The geochemical fingerprint of volcanic ash to correlate deposits between sites.",
         "Only the macroscopic color of tephra layers observed in the field",
         "The thickness of the volcanic ash layers deposited in the sequence alone",
         "The coarse mineralogy of tephra alone, without fine-scale geochemical analysis"
@@ -2548,7 +2548,7 @@ QDB_EN[4] = {
         "It has no practical relevance for applied geology or modern engineering",
         "It is useful only for paleontology, with no application in structural geology",
         "It applies only to the Precambrian eon, with no relevance to the Phanerozoic",
-        "It allows us to conceive of processes imperceptible on a human scale that produce major geologic effects over millions of years"
+        "Slow processes can have major geological effects over millions of years."
       ],
       "c": 3,
       "e": "The understanding of deep time (Hutton, 1788: 'no vestige of a beginning, no prospect of an end') is the fundamental conceptual framework of all the geosciences."

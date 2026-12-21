@@ -53,7 +53,7 @@ QDB[13] = {
       "q": "Le phénomène de retrait-gonflement des argiles (RGA) cause en France :",
       "opts": [
         "Des glissements de terrain majeurs affectant les versants argileux en pente forte",
-        "Des dommages aux maisons individuelles lors des alternances sécheresse/réhumidification — premier risque naturel en coût d'indemnisation",
+        "Des dommages aux maisons dus aux mouvements des sols lors des cycles de séchage et de réhumidification.",
         "Des inondations souterraines dues à la remontée de nappe dans les argiles gonflantes",
         "Des séismes de faible magnitude induits par les variations de volume des argiles"
       ],

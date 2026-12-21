@@ -439,7 +439,7 @@ QDB[8] = {
       "q": "La magnétostratigraphie utilise la rémanence magnétique des roches pour :",
       "opts": [
         "Mesurer l'intensité actuelle du champ magnétique terrestre en un point donné du globe",
-        "Corréler les inversions de polarité géomagnétique des roches avec l'échelle GPTS, un outil de datation indépendant de la biostratigraphie",
+        "Comparer la succession des polarités des roches à l’échelle des inversions géomagnétiques.",
         "Identifier les minéraux ferromagnétiques porteurs de l'aimantation dans un échantillon",
         "Cartographier les anomalies magnétiques de surface liées aux corps intrusifs profonds"
       ],

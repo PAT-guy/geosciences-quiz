@@ -77,7 +77,7 @@ QDB[9] = {
       "q": "La ventilation des chantiers souterrains est obligatoire pour :",
       "opts": [
         "Uniquement évacuer la chaleur dégagée par les engins et équipements souterrains",
-        "Diluer les gaz dangereux (CO, NO₂ après tir, CH₄) et les poussières sous les seuils réglementaires, en maintenant une température acceptable",
+        "Maintenir les concentrations de gaz et de poussières sous les limites et contrôler la température.",
         "Contrôler uniquement l'humidité ambiante, sans agir sur la teneur en gaz toxiques",
         "Alimenter en air comprimé l'ensemble des compresseurs utilisés pour le forage souterrain"
       ],
@@ -467,7 +467,7 @@ QDB[9] = {
         "Uniquement l'angle de pente des talus, sans considérer la géologie structurale",
         "La nature du minerai exploité, indépendamment des propriétés mécaniques de la roche",
         "La profondeur de la fosse uniquement, sans tenir compte de la présence d'eau",
-        "L'analyse du facteur de sécurité FS (résistance/poussée motrice), tenant compte de la géologie, des propriétés mécaniques et de l'eau"
+        "Un facteur de sécurité comparant résistance et entraînement, avec prise en compte du terrain et de l’eau."
       ],
       "c": 3,
       "e": "Les analyses de stabilité de talus (Bishop, Morgenstern-Price, MEF) sont réglementairement obligatoires — un FS < 1,2 en conditions saturées est dangereux."
@@ -1094,7 +1094,7 @@ QDB_EN[9] = {
       "q": "The design of an underground extraction shaft (shaft sinking) must take into account:",
       "opts": [
         "Only the planned maximum depth, without regard to the geology traversed",
-        "The depth, the target throughput, the geology (water inflows, fractured zones), ventilation and lining of unstable ground",
+        "Depth, throughput, ground conditions, water inflows, ventilation and lining requirements.",
         "Only the nature of the extracted ore, independent of the host geology",
         "The cost of explosives only, without considering lining or ventilation"
       ],

@@ -417,7 +417,7 @@ QDB[15] = {
       "q": "Le système DART (Deep-ocean Assessment and Reporting of Tsunamis) permet de :",
       "opts": [
         "Prévoir la date et l'heure exactes du prochain séisme générateur de tsunami",
-        "Détecter en temps réel le passage d'une onde de tsunami en haute mer via des capteurs de pression de fond reliés à une bouée de surface",
+        "Détecter une onde de tsunami au large par des capteurs de pression sur le fond océanique.",
         "Mesurer uniquement la température de surface de l'océan pour anticiper les tsunamis",
         "Remplacer entièrement les sismomètres côtiers dans les systèmes d'alerte aux tsunamis"
       ],
@@ -635,7 +635,7 @@ QDB[15] = {
       "q": "Le clouage d'un versant instable (soil nailing) stabilise la pente en :",
       "opts": [
         "Drainant uniquement les eaux souterraines, sans aucun renforcement mécanique du massif",
-        "Introduisant des inclusions passives (clous) qui mobilisent un effort de traction et de cisaillement, augmentant la résistance globale du massif",
+        "Armant le terrain par des inclusions passives qui mobilisent une résistance quand le sol se déforme.",
         "Modifiant la géométrie de la pente par terrassement, sans introduction d'élément structural",
         "Injectant du ciment uniquement pour réduire la perméabilité, sans renforcement mécanique"
       ],

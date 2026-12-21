@@ -356,7 +356,7 @@ QDB[10] = {
       "opts": [
         "Elle s'applique uniquement à la lithosphère océanique, jamais aux marges continentales",
         "Elle n'est valable que pour les 100 derniers millions d'années de l'histoire terrestre",
-        "Elle prédit les structures selon le contexte : rifts (failles normales), subduction (accrétion), collisions (chevauchements) et décrochements",
+        "Elle relie les structures au contexte, par exemple les failles normales aux rifts et les chevauchements aux collisions.",
         "Elle ne prédit ni la déformation fragile ni la déformation ductile des roches encaissantes"
       ],
       "c": 2,
@@ -711,7 +711,7 @@ QDB[10] = {
         "Chaque segment produit systématiquement des séismes de magnitude identique et prévisible",
         "La segmentation des failles ne modifie en rien l'évaluation de l'aléa sismique régional",
         "Les segments d'une même faille active sont toujours de longueur strictement identique",
-        "Elle détermine la longueur maximale de rupture, qui contrôle la magnitude maximale — des segments peuvent se relier lors d'un grand séisme"
+        "La longueur de rupture dépend des segments mobilisés, qui peuvent rompre ensemble lors d’un séisme."
       ],
       "c": 3,
       "e": "La rupture multi-segment (ex. Turquie 2023, séquence de Karamanlı, M7.8+7.5) est l'un des phénomènes les plus difficiles à anticiper en sismologie — elle peut dépasser les magnitudes de référence des études d'aléa."
@@ -1437,7 +1437,7 @@ QDB_EN[10] = {
       "q": "Transpression and transtension define oblique tectonic regimes in which:",
       "opts": [
         "Shear is purely horizontal, with no associated vertical component",
-        "A compressive or extensional component is added to the pure shear of a strike-slip fault, forming flower structures",
+        "Strike-slip motion is combined with shortening in transpression or extension in transtension.",
         "Deformation is purely vertical, with no shear component",
         "Compression and extension are always mutually exclusive in space"
       ],

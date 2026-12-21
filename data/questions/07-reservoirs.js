@@ -718,7 +718,7 @@ QDB[7] = {
       "opts": [
         "De remplacer entièrement les essais physiques en laboratoire, rendant l'analyse de carottes inutile",
         "De mesurer uniquement la porosité totale de l'échantillon, sans accès aux propriétés d'écoulement dynamique",
-        "La simulation numérique de l'écoulement dans des images 3D micro-CT de carottes, pour calculer porosité et perméabilités, en complément des mesures physiques",
+        "Des simulations d’écoulement dans des images micro-CT pour estimer la perméabilité des roches.",
         "D'imager uniquement les grandes fractures naturelles à l'échelle du champ pétrolier tout entier"
       ],
       "c": 2,
@@ -863,7 +863,7 @@ QDB[7] = {
       "q": "La surveillance de réservoir par sismique 4D (time-lapse) détecte les changements en :",
       "opts": [
         "Mesurant directement et en continu la pression de pore par des capteurs permanents installés en fond de puits",
-        "Comparant les attributs sismiques entre deux acquisitions séparées par plusieurs années de production, ce qui révèle les changements de saturation et de pression",
+        "Comparant des acquisitions répétées pour repérer les effets des variations de pression et de saturation.",
         "Remplaçant entièrement les logs de puits de contrôle habituels par un suivi sismique en surface",
         "Cartographiant uniquement la lithologie initiale du réservoir, avant toute mise en production"
       ],
@@ -1758,7 +1758,7 @@ QDB_EN[7] = {
       "uid": "en-07-051",
       "q": "The relative permeability kr of a fluid phase is defined as:",
       "opts": [
-        "The ratio of effective permeability to absolute permeability as a function of saturation, with krw+kro≤1 per the Corey or Brooks-Corey models",
+        "The phase’s effective permeability divided by the rock’s absolute permeability.",
         "The ratio of absolute permeability to fluid viscosity, expressed in darcys per centipoise",
         "The permeability measured at 100% hydrocarbon saturation, disregarding the other phases",
         "The mobility of a single fluid in single-phase flow, with no competition between phases"

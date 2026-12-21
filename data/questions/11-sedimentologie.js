@@ -574,7 +574,7 @@ QDB[11] = {
       "opts": [
         "La dolomite ne se forme qu'en zone profonde, sous forte pression et température élevée",
         "La dolomite est plus soluble que la calcite, ce qui empêcherait sa préservation à long terme",
-        "La dolomite est abondante dans les archives géologiques anciennes mais quasi absente des précipités marins actuels malgré une eau de mer supersaturée",
+        "La dolomite est courante dans les roches anciennes mais précipite rarement dans les mers actuelles.",
         "La dolomite n'existe pas dans les roches métamorphiques, contrairement à la calcite recristallisée"
       ],
       "c": 2,

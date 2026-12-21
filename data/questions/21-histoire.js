@@ -187,7 +187,7 @@ QDB[21] = {
         "L'invention du GPS et des satellites, permettant enfin de mesurer directement le déplacement des plaques en temps réel",
         "La datation des premiers échantillons lunaires rapportés sur Terre par le programme Apollo à la fin des années 1960",
         "Les forages profonds dans les fosses océaniques révélant l'âge croissant du plancher avec la distance à la dorsale",
-        "La découverte des anomalies magnétiques symétriques de part et d'autre des dorsales par Vine et Matthews (1963), confirmant l'expansion des fonds océaniques de Hess (1962)"
+        "Les bandes magnétiques symétriques qui enregistrent l’expansion des fonds océaniques."
       ],
       "c": 3,
       "e": "L'expansion des fonds océaniques (sea-floor spreading, Hess 1962) + les anomalies magnétiques (Vine-Matthews 1963) + la sismologie globale ont convergé vers la tectonique des plaques (McKenzie, Morgan, Le Pichon, 1967–68)."
@@ -705,7 +705,7 @@ QDB[21] = {
       "q": "L'essor de la géoinformatique (années 1990–2000) a transformé la géologie par :",
       "opts": [
         "La suppression quasi complète des campagnes de travaux de terrain, remplacées entièrement par le traitement de données à distance",
-        "L'intégration des SIG, de la modélisation numérique 3D, du traitement d'images satellites et de la simulation de processus géologiques — rendant quantitatif ce qui était qualitatif",
+        "L’usage conjoint des SIG, des images satellitaires et de la modélisation numérique des formations.",
         "La seule amélioration graphique des cartes topographiques déjà existantes, sans nouvelle fonctionnalité d'analyse spatiale",
         "L'automatisation complète et sans supervision de la cartographie géologique, rendant obsolète le jugement du géologue"
       ],
@@ -985,7 +985,7 @@ QDB[21] = {
       "q": "Comment la découverte de la couche d'iridium K-Pg (Alvarez, 1980) a-t-elle transformé la paléontologie des extinctions de masse ?",
       "opts": [
         "Elle aurait prouvé de façon définitive que toutes les extinctions de masse résultent d'un impact",
-        "Elle a introduit les catastrophes astronomiques (impacts) comme agents d'extinction valides, révolutionnant un débat dominé par le gradualisme darwinien",
+        "Elle a établi une piste testable reliant un impact extraterrestre à une extinction de masse.",
         "Elle aurait permis de dater l'ensemble des extinctions de masse grâce à leur couche d'iridium propre",
         "Elle aurait confirmé que le volcanisme du Deccan est l'unique cause de l'extinction K-Pg"
       ],
@@ -1388,7 +1388,7 @@ QDB_EN[21] = {
         "The invention of GPS and satellites, finally allowing plate motion to be measured directly in real time",
         "The dating of the first lunar samples returned to Earth by the Apollo program in the late 1960s",
         "Deep boreholes in ocean trenches revealing the seafloor's increasing age with distance from the ridge",
-        "The discovery, by Vine and Matthews (1963), of symmetric magnetic anomalies on either side of mid-ocean ridges, confirming Hess's (1962) seafloor spreading"
+        "Symmetric magnetic stripes that record seafloor spreading at mid-ocean ridges."
       ],
       "c": 3,
       "e": "Seafloor spreading (Hess, 1962) + magnetic anomalies (Vine-Matthews, 1963) + global seismology converged into plate tectonics (McKenzie, Morgan, Le Pichon, 1967–68)."
@@ -1583,7 +1583,7 @@ QDB_EN[21] = {
       "q": "Why are the Apollo samples (1969) important for geology?",
       "opts": [
         "They directly confirmed the continental drift proposed by Wegener in 1912",
-        "They calibrated the chronology of the late heavy bombardment and informed our understanding of the Moon's formation (3.9–4.4 Ga)",
+        "Lunar rocks help constrain the Moon’s history and the timing of major impacts.",
         "They enabled the very first U-Pb dating ever performed on terrestrial rocks",
         "They revealed the existence of a solid inner core at the center of the Earth"
       ],
@@ -2020,7 +2020,7 @@ QDB_EN[21] = {
       "q": "The role of women in the history of geology has long been underestimated — among the pioneers:",
       "opts": [
         "Women only really began participating in the geosciences after the 1970s, being entirely absent from the field before that, according to this view",
-        "Inge Lehmann (inner core), Marie Tharp (mapping of the ridges), Tilly Edinger (paleoneurology), Florence Bascom (first woman GSA member) — all making major discoveries despite institutional barriers",
+        "Inge Lehmann (inner core), Marie Tharp (seafloor maps), Tilly Edinger (paleoneurology) and Florence Bascom (petrography).",
         "Marie Curie, a physicist and chemist, wrongly considered the only notable female geoscientist in the entire history of Earth sciences",
         "Women geologists have historically played only a purely administrative role, never publishing original scientific results of their own"
       ],

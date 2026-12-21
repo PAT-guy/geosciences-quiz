@@ -757,7 +757,7 @@ QDB[14] = {
         "Les LIP créent uniquement de nouvelles îles, sans effet sur la composition atmosphérique",
         "Les LIP réduisent le niveau marin en accroissant le volume des bassins océaniques",
         "Les LIP refroidissent le climat par injection de soufre stratosphérique prolongée",
-        "Les éruptions massives de plateau océanique (ex. Ontong Java, 125 Ma) libèrent CO₂ et SO₂ causant des OAE et potentiellement des extinctions"
+        "Les émissions de gaz peuvent perturber le climat et l’oxygénation de l’océan."
       ],
       "c": 3,
       "e": "Les LIP (>10⁶ km³ de basaltes en <1 Ma) sont corrélés avec plusieurs événements anoxiques océaniques (OAE) et extinctions biologiques (ex. Kerguelen, Deccan, CAMP)."
@@ -1118,7 +1118,7 @@ QDB_EN[14] = {
         "A subduction zone, where oceanic crust plunges beneath an adjacent plate",
         "A collision zone, where two continental margins come into contact",
         "An additional accretion zone, creating a local excess of oceanic crust",
-        "A sinistral or dextral strike-slip motion that conserves the total length of the ridge without creating or destroying crust"
+        "Strike-slip motion parallel to the transform, with neither creation nor destruction of crust along it."
       ],
       "c": 3,
       "e": "Transform faults (Wilson 1965) conserve the length of the ridge and create fracture zones perpendicular to the ridge axis."
@@ -1493,7 +1493,7 @@ QDB_EN[14] = {
         "LIPs create only new islands, with no effect on atmospheric composition",
         "LIPs lower sea level by increasing the volume of ocean basins",
         "LIPs cool the climate through prolonged stratospheric sulfur injection",
-        "Massive oceanic plateau eruptions (e.g., Ontong Java, 125 Myr) release CO₂ and SO₂, causing OAEs and potentially mass extinctions"
+        "Large eruptions can release gases that disrupt climate and ocean oxygenation."
       ],
       "c": 3,
       "e": "LIPs (>10⁶ km³ of basalt in <1 Myr) are correlated with several oceanic anoxic events (OAE) and biological extinctions (e.g., Kerguelen, Deccan, CAMP)."

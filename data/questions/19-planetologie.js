@@ -455,7 +455,7 @@ QDB[19] = {
         "Une surface uniformément basaltique semblable à celle de la Lune, sans dépôts salins particuliers",
         "L'absence totale de modification géologique depuis 4,56 milliards d'années, une surface figée dès la formation",
         "Des preuves directes de vie microbienne passée dans les dépôts sédimentaires du cratère Occator",
-        "Des dépôts de sel (chlorures, carbonates de Na) dans les cratères interprétés comme des vestiges d'un océan liquide ancien et d'une activité cryovolcanique récente"
+        "Des sels de surface témoignent de la circulation de saumures et d’une activité géologique récente."
       ],
       "c": 3,
       "e": "Occator crater (bright spots) montre des sels de sodium/ammonium déposés récemment (<2 Ma) par des fluides brins — Cérès a été géologiquement actif beaucoup plus récemment que prévu."
@@ -672,7 +672,7 @@ QDB[19] = {
       "opts": [
         "La composition mesurée du vent solaire uniquement, sans référence aux météorites primitives",
         "La composition moyenne de la croûte terrestre, considérée comme un proxy fiable de la nébuleuse initiale",
-        "La composition chondritique CI (chondrites carbonées de type Ivuna), considérées comme représentatives de la nébuleuse solaire sauf pour H, He, C, N, O volatils",
+        "Les chondrites CI reproduisent les abondances solaires de nombreux éléments non volatils.",
         "La composition des météorites ferreuses uniquement, issues des noyaux de planétésimaux différenciés"
       ],
       "c": 2,
@@ -888,7 +888,7 @@ QDB[19] = {
       "uid": "fr-19-074",
       "q": "La détection de phosphine (PH₃) dans l'atmosphère de Vénus en 2020 a suscité une controverse car :",
       "opts": [
-        "Les données ALMA initiales ont été révisées à la baisse après réanalyse, et une origine abiotique par photochimie de haute altitude est désormais privilégiée à une origine biologique",
+        "L’interprétation du signal spectral et son attribution à la phosphine restent débattues.",
         "La phosphine serait un gaz totalement inconnu en dehors du système solaire, rendant toute détection suspecte a priori",
         "Le télescope ALMA aurait été jugé incapable de détecter la moindre molécule dans l'atmosphère vénusienne dense et nuageuse",
         "Sa présence confirmerait à elle seule, sans ambiguïté possible, l'existence de vie microbienne dans les nuages de Vénus"
@@ -1252,7 +1252,7 @@ QDB_EN[19] = {
       "opts": [
         "The measured composition of the solar wind alone, with no reference to primitive meteorites",
         "The average composition of Earth's crust, taken as a reliable proxy for the initial nebula",
-        "CI chondritic composition (Ivuna-type carbonaceous chondrites), considered representative of the solar nebula except for the volatile elements H, He, C, N, O",
+        "CI chondrites closely match solar abundances for many nonvolatile elements.",
         "The composition of iron meteorites alone, derived from the cores of differentiated planetesimals"
       ],
       "c": 2,
