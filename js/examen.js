@@ -171,15 +171,18 @@ function gradeExam() {
     const row = document.createElement("details");
     const title = document.createElement("summary");
     title.textContent = (chosen === q.c ? "✓ " : "✗ ") + (i + 1) + ". " + q.q;
-    const explanation = document.createElement("p");
-    explanation.textContent =
-      (en ? "Your answer: " : "Ta réponse : ") +
-      (q.opts[chosen] ?? "—") +
-      (en ? " · Correct answer: " : " · Bonne réponse : ") +
-      q.opts[q.c] +
-      " — " +
-      (q.e || "");
-    row.append(title, explanation);
+    row.append(title);
+    for (const [label, value] of [
+      [en ? "Your answer" : "Ta réponse", q.opts[chosen] ?? (en ? "Unanswered" : "Sans réponse")],
+      [en ? "Correct answer" : "Bonne réponse", q.opts[q.c]],
+      [en ? "Explanation" : "Explication", q.e],
+    ]) {
+      const line = document.createElement("p");
+      const heading = document.createElement("strong");
+      heading.textContent = label;
+      line.append(heading, value || "");
+      row.append(line);
+    }
     review.append(row);
   });
   grade.textContent =

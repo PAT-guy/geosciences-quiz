@@ -25,6 +25,7 @@ function startQuizWith(qs, mode, title, badge) {
   state.cur = { tid: -1, lvl: -1, idx: 0, qs: qs.map(shuffleOptions), score: 0, mode, done: false };
   go("quiz");
   document.getElementById("q-title").textContent = title || "Quiz";
+  document.getElementById("q-badge").textContent = "";
   document.getElementById("qlvl-area").style.display = "none";
   document.getElementById("exam-top").style.display = "none";
   document.getElementById("qmode-badge").innerHTML = badge
@@ -48,20 +49,20 @@ function renderQ() {
     return;
   }
   const q = qs[idx];
-  document.getElementById("q-ctr").textContent = `Q ${idx + 1}/${qs.length}`;
+  document.getElementById("q-ctr").textContent = `Question ${idx + 1} / ${qs.length}`;
   var _tb = document.getElementById("q-theme-badge");
   if (_tb) {
     var _q = qs[idx];
     var _tid = _q.tid !== undefined ? _q.tid : state.cur.tid;
     var _lvl = _q.lvl !== undefined ? _q.lvl : state.cur.lvl;
-    var _lN = ["Initié", "Apprenti", "Confirmé", "Expert", "Maître"];
+    var _lN = LEVELS.map(level => level.name);
     var _th =
       _tid >= 0 && THEMES[_tid]
         ? THEMES[_tid].icon + " " + THEMES[_tid].name
         : "";
     var _lv = _lvl >= 0 ? " · " + (_lN[_lvl] || "N" + _lvl) : "";
     _tb.textContent = _th + _lv;
-    _tb.style.display = _th ? "inline-block" : "none";
+    _tb.style.display = _th && state.cur.tid !== _tid ? "inline-block" : "none";
   }
   document.getElementById("live-sc").textContent = score;
   document.getElementById("live-tot").textContent = idx;
@@ -87,7 +88,7 @@ function renderQ() {
     .map(
       (o, i) =>
         `<button class="obt" onclick="answer(${i})" data-i="${i}">
-<span class="oltr">${letters[i]}</span>${o}
+<span class="oltr">${letters[i]}</span><span class="option-text">${o}</span>
 </button>`,
     )
     .join("");
@@ -111,19 +112,20 @@ function answer(chosen) {
   const correct =
     q.c !== undefined ? q.c : q.correct !== undefined ? q.correct : 0;
   const isRight = chosen === correct;
+  const en = state.lang === "en";
   document.querySelectorAll(".obt").forEach((b, i) => {
     b.disabled = true;
     const oltr = b.querySelector(".oltr");
     if (i === correct) {
       b.classList.add("correct");
       if (oltr) oltr.innerHTML += ' <span aria-hidden="true">✓</span>';
-      b.setAttribute("aria-label", b.textContent.trim() + " — bonne réponse");
+      b.setAttribute("aria-label", b.textContent.trim() + (en ? " — correct answer" : " — bonne réponse"));
     } else if (i === chosen && !isRight) {
       b.classList.add("wrong");
       if (oltr) oltr.innerHTML += ' <span aria-hidden="true">✗</span>';
       b.setAttribute(
         "aria-label",
-        b.textContent.trim() + " — réponse choisie, incorrecte",
+        b.textContent.trim() + (en ? " — your answer, incorrect" : " — réponse choisie, incorrecte"),
       );
     }
   });
@@ -142,10 +144,23 @@ function answer(chosen) {
     }
   }
   const expl = document.getElementById("expl");
-  expl.innerHTML = `<strong>${isRight ? "✓ Correct !" : "✗ Incorrect."}</strong> ${q.e || q.expl || ""}`;
-  expl.className = "expl show";
+  const verdict = document.createElement("strong");
+  const letter = i => "ABCD"[i];
+  verdict.textContent = isRight
+    ? (en ? "✓ Correct answer" : "✓ Bonne réponse") + " · " + letter(correct)
+    : en
+      ? `Your answer ${letter(chosen)} · Correct answer ${letter(correct)}`
+      : `Ta réponse ${letter(chosen)} · Bonne réponse ${letter(correct)}`;
+  expl.replaceChildren(verdict, document.createTextNode(q.e || q.expl || ""));
+  expl.className = "expl show " + (isRight ? "success" : "review");
+  document.getElementById("next-btn").textContent = idx + 1 === qs.length
+    ? (en ? "Results →" : "Résultats →")
+    : (en ? "Next →" : "Suivante →");
   document.getElementById("next-btn").style.display = "";
   recordAnswer(q, chosen, isRight);
+  document.getElementById("live-sc").textContent = state.cur.score;
+  document.getElementById("live-tot").textContent = idx + 1;
+  document.getElementById("prog-f").style.width = ((idx + 1) / qs.length) * 100 + "%";
   save();
   updateHdrStats();
 }
