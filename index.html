@@ -212,7 +212,7 @@
         <button class="ia-btn" onclick="go('fiches');if(event)event.stopPropagation()">📄 Fiches de cours</button>
         <button class="ia-btn" onclick="go('glossary');if(event)event.stopPropagation()">📖 Glossaire (<span id="glossary-count-home">…</span> termes)</button>
         <button class="ia-btn" onclick="go('strat');if(event)event.stopPropagation()">⏳ Charte stratigraphique</button>
-        <button class="ia-btn" onclick="go('minerals');if(event)event.stopPropagation()">💎 Minéraux (100)</button>
+        <button class="ia-btn" onclick="go('minerals');if(event)event.stopPropagation()">💎 Minéraux (102)</button>
         <button class="ia-btn" onclick="go('rocks');if(event)event.stopPropagation()">🪨 Roches (44)</button>
         <button class="ia-btn" onclick="go('fossils');if(event)event.stopPropagation()">🦕 Fossiles guides</button>
         <button class="ia-btn" onclick="go('geomap');if(event)event.stopPropagation()">🗺️ Carte mondiale (<span id="geomap-count-home">200</span>)</button>
@@ -424,14 +424,7 @@
 </div>
 
 <!-- MINÉRAUX -->
-<div id="s-minerals" style="display:none">
-  <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">💎 Fiches Minéraux</p>
-  <p class="sec-sub">30 minéraux courants · Propriétés · Mémotechniques · Cliquez pour les détails</p>
-  <div class="min-grid" id="min-grid"></div>
-  <div id="min-det" style="display:none;background:var(--card-bg);border:1px solid var(--lt-border);border-left:4px solid var(--rust);padding:16px;margin-top:11px"></div>
-</div>
-
+<div id="s-minerals" style="display:none" class="atlas"></div>
 <!-- CHRONOLOGIE -->
 
 
@@ -464,8 +457,10 @@
 </main>
 
 
-  <div id="s-rocks" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:10px">🪨 Roches</h2><div id="rocks-list"></div></div>
-  <div id="s-fossils" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:10px">🦕 Fossiles guides</h2><div id="fossils-list"></div></div>
+  <div id="s-rocks" style="display:none" class="atlas"></div>
+
+  <div id="s-fossils" style="display:none" class="atlas"></div>
+
   <div id="s-history" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:10px">🏛 Histoire de la Géologie</h2><div id="history-items"></div></div>
   <div id="s-tools" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
@@ -642,6 +637,7 @@
 <script src="js/modules.js"></script>
 <script src="js/economie.js"></script>
 <script src="js/metiers.js"></script>
+<script src="js/atlas.js"></script>
 <script src="js/collections.js"></script>
 <script src="js/outils.js"></script>
 <script src="js/bibliographie.js"></script>

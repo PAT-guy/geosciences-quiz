@@ -8,41 +8,6 @@ function rockFamSVG(fam) {
     return '<svg viewBox="0 0 80 80" width="70" height="70" role="img" aria-hidden="true"><rect width="80" height="80" fill="#4a4030"/><path d="M0,8 Q40,2 80,10" stroke="#8a7a5a" stroke-width="4" fill="none"/><path d="M0,20 Q40,26 80,18" stroke="#a89878" stroke-width="4" fill="none"/><path d="M0,34 Q40,28 80,36" stroke="#8a7a5a" stroke-width="4" fill="none"/><path d="M0,48 Q40,54 80,46" stroke="#c9a876" stroke-width="4" fill="none"/><path d="M0,60 Q40,54 80,62" stroke="#8a7a5a" stroke-width="4" fill="none"/><path d="M0,72 Q40,78 80,70" stroke="#a89878" stroke-width="4" fill="none"/></svg>';
   return '<svg viewBox="0 0 80 80" width="70" height="70" role="img" aria-hidden="true"><rect width="80" height="80" fill="#e8e0ce"/><rect y="0" width="80" height="16" fill="#c0945a"/><rect y="16" width="80" height="18" fill="#a8926a"/><rect y="34" width="80" height="15" fill="#c0945a"/><rect y="49" width="80" height="17" fill="#8b7355"/><rect y="66" width="80" height="14" fill="#a8926a"/><circle cx="12" cy="24" r="2.4" fill="#5c3d1e"/><circle cx="45" cy="8" r="2" fill="#5c3d1e"/><circle cx="65" cy="40" r="2.6" fill="#5c3d1e"/><circle cx="25" cy="57" r="2" fill="#5c3d1e"/><circle cx="55" cy="73" r="2.3" fill="#5c3d1e"/><circle cx="70" cy="20" r="1.8" fill="#5c3d1e"/></svg>';
 }
-function renderRocks() {
-  const el = document.getElementById("rocks-list");
-  if (!el) return;
-  const fams = [...new Set(ROCKS.map((r) => r.fam))];
-  const filter = el.getAttribute("data-fam") || "all";
-  el.innerHTML = `
-<div style="display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px">
-<button class="btn-s ${filter === "all" ? "btn-s-active" : ""}" onclick="filterRocks('all')">Toutes (${ROCKS.length})</button>
-${fams.map((f) => `<button class="btn-s ${filter === f ? "btn-s-active" : ""}" onclick="filterRocks('${f}')">${f}</button>`).join("")}
-</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px">
-${ROCKS.filter((r) => filter === "all" || r.fam === filter)
-  .map(
-    (r) => `
-<div style="background:var(--card-bg);border:1px solid var(--lt-border);border-left:4px solid var(--rust);padding:14px;display:flex;gap:12px">
-<div style="flex-shrink:0;border-radius:4px;overflow:hidden;line-height:0">${rockFamSVG(r.fam)}</div>
-<div style="flex:1;min-width:0">
-<div style="font-family:'Playfair Display',serif;font-weight:700;font-size:.95rem;margin-bottom:6px">${r.n}</div>
-<div style="font-size:.62rem;color:var(--rust);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">${r.fam}</div>
-<div style="font-size:.76rem;color:var(--muted);margin-bottom:4px"><strong>Minéralogie :</strong> ${r.min}</div>
-<div style="font-size:.76rem;color:var(--muted);margin-bottom:4px"><strong>Usages :</strong> ${r.usage}</div>
-<div style="font-size:.74rem;color:var(--muted)">📍 ${r.gisement}</div>
-</div>
-</div>`,
-  )
-  .join("")}
-</div>`;
-}
-function filterRocks(fam) {
-  const el = document.getElementById("rocks-list");
-  if (el) {
-    el.setAttribute("data-fam", fam);
-    renderRocks();
-  }
-}
 function fossilCatSVG(cat) {
   var svgs = {
     invertebres:
@@ -76,56 +41,6 @@ function fossilCatSVG(cat) {
   if (c.indexOf("precambr") > -1) return svgs.precambrien;
   if (c.indexOf("alg") > -1) return svgs.algues;
   return "";
-}
-function renderFossils() {
-  const el = document.getElementById("fossils-list");
-  if (!el) return;
-  const cats = [...new Set(FOSSILS.map((f) => f.cat))];
-  const filter = el.getAttribute("data-cat") || "all";
-  const catLabels = {
-    invertebres: "Invertébrés",
-    cephalopodes: "Céphalopodes",
-    echinodermes: "Échinodermes",
-    foraminiferes: "Foraminifères",
-    vertebres: "Vertébrés",
-    vegetaux: "Végétaux",
-    ichnofossiles: "Ichnofossiles",
-    precambrien: "Précambrien",
-  };
-  el.innerHTML = `
-<div style="display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px">
-<button class="btn-s ${filter === "all" ? "btn-s-active" : ""}" onclick="filterFossils('all')">Tous (${FOSSILS.length})</button>
-${cats.map((c) => `<button class="btn-s ${filter === c ? "btn-s-active" : ""}" onclick="filterFossils('${c}')">${catLabels[c] || c}</button>`).join("")}
-</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px">
-${FOSSILS.filter((f) => filter === "all" || f.cat === filter)
-  .map(
-    (f) => `
-<div style="background:var(--card-bg);border:1px solid var(--lt-border);border-left:4px solid var(--gold);padding:14px;display:flex;gap:10px">
-<div style="flex-shrink:0;border-radius:4px;overflow:hidden;line-height:0">${fossilCatSVG(f.cat)}</div>
-<div style="flex:1;min-width:0">
-<div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
-<span style="font-size:1.4rem">${f.img || "🦕"}</span>
-<div>
-<div style="font-family:'Playfair Display',serif;font-weight:700;font-size:.9rem">${f.n}</div>
-<div style="font-size:.65rem;color:var(--gold);text-transform:uppercase;letter-spacing:.04em">${f.cat}</div>
-</div>
-</div>
-<div style="font-size:.74rem;color:var(--rust);margin-bottom:5px">⏳ ${f.peri}</div>
-<div style="font-size:.74rem;color:var(--muted);margin-bottom:4px">📍 ${f.zone}</div>
-<div style="font-size:.76rem;color:var(--muted);line-height:1.5">${f.desc}</div>
-</div>
-</div>`,
-  )
-  .join("")}
-</div>`;
-}
-function filterFossils(cat) {
-  const el = document.getElementById("fossils-list");
-  if (el) {
-    el.setAttribute("data-cat", cat);
-    renderFossils();
-  }
 }
 function renderHistory() {
   const el = document.getElementById("history-items");
