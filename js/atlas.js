@@ -118,6 +118,43 @@ function renderAtlas(kind) {
       fold(mineral.col).includes(fold(colour.value.trim()));
     resetObservations = () => { system.value = cleavage.value = colour.value = ""; };
   }
+  if (kind === "rocks") {
+    const key = document.createElement("details");
+    key.className = "mineral-key rock-key";
+    key.innerHTML = `<summary>${tr("Identifier une roche", "Identify a rock")}</summary>
+      <fieldset><legend>${tr("Minéraux observés", "Observed minerals")}</legend>
+      <p>${tr("Coche les minéraux reconnus. Les fiches retenues mentionnent chacun d’eux comme constituant possible. Compare leur abondance et la texture de ton échantillon.", "Select the minerals you recognise. Matching entries list each as a possible constituent. Compare their abundance and the texture of your sample.")}</p>
+      <div class="rock-observations"></div></fieldset>`;
+    root.querySelector(".atlas-controls").after(key);
+    const minerals = [
+      ["Quartz", /quartz/],
+      ["Plagioclase", /plagioclase|labradorite/],
+      [tr("Feldspath potassique","K-feldspar"), /feldspath k|k-feldspar|sanidine/],
+      ["Mica", /mica|biotite|muscovite/],
+      ["Amphibole", /amphibole|hornblende|tremolite/],
+      [tr("Pyroxène","Pyroxene"), /pyroxene|augite|diopside|jadeite/],
+      ["Olivine", /olivine/], ["Calcite", /calcite/], ["Dolomite", /dolomite/],
+      [tr("Grenat","Garnet"), /grenat|garnet/]
+    ];
+    const controls = minerals.map(([name, pattern]) => {
+      const label = document.createElement("label");
+      const box = document.createElement("input");
+      box.type = "checkbox";
+      box.onchange = draw;
+      label.append(box, name);
+      key.querySelector(".rock-observations").append(label);
+      return {box, pattern};
+    });
+    matchesObservation = rock => {
+      // Les compositions signalent aussi certaines absences diagnostiques.
+      // « Peu ou pas » reste compatible avec une présence en faible quantité.
+      const composition = fold(rock.min)
+        .replace("peu ou pas de", "peu de").replace("little to no", "little")
+        .replace(/(?:pas de|no) (?:quartz|plagioclase)\b/g, "");
+      return controls.every(({box, pattern}) => !box.checked || pattern.test(composition));
+    };
+    resetObservations = () => controls.forEach(({box}) => { box.checked = false; });
+  }
   const grid = root.querySelector(".atlas-grid");
   const tray = root.querySelector(".atlas-selection");
   const dialog = root.querySelector("dialog");

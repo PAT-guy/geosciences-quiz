@@ -2420,3 +2420,8 @@ header, .hero { background: #112f36; }
 .mineral-key p { margin:10px 0; color:var(--muted); }
 .key-fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr)); gap:10px; }
 .key-fields label { display:grid; gap:4px; font:600 .85rem system-ui; color:var(--ink); }
+.rock-key fieldset { border:0; margin-top:12px; min-width:0; }
+.rock-key legend { font-weight:600; }
+.rock-observations { display:flex; flex-wrap:wrap; gap:6px; }
+.rock-observations label { display:flex; align-items:center; gap:7px; padding:8px; border:1px solid var(--lt-border); border-radius:8px; cursor:pointer; font:inherit; }
+.rock-observations label:has(:checked) { border-color:#368a84; background:var(--cream); }
