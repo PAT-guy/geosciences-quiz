@@ -1,0 +1,243 @@
+let state = {
+  lang: "fr",
+  cur: { tid: 0, lvl: 0, idx: 0, qs: [], score: 0, mode: "theme", done: false },
+  exam: { timer: null, timeLeft: 0 },
+  fc: { cards: [], idx: 0, flipped: false },
+  progress: {},
+  errors: [],
+  sm2: {},
+  stats: { total: 0, correct: 0, streak: 0, bestStreak: 0 },
+  daily: { date: "", tid: 0, done: false, streak: 0 },
+  goal: "",
+};
+function save() {
+  try {
+    localStorage.setItem(
+      "geo_state",
+      JSON.stringify({
+        progress: state.progress,
+        errors: state.errors,
+        sm2: state.sm2,
+        stats: state.stats,
+        daily: state.daily,
+        goal: state.goal,
+      }),
+    );
+  } catch (e) {}
+}
+function load() {
+  try {
+    const d = JSON.parse(localStorage.getItem("geo_state") || "{}");
+    if (d.progress) state.progress = d.progress;
+    if (d.errors) state.errors = d.errors;
+    if (d.sm2) state.sm2 = d.sm2;
+    if (d.stats) state.stats = d.stats;
+    if (d.daily) state.daily = d.daily;
+    if (d.goal) state.goal = d.goal;
+  } catch (e) {}
+}
+function go(sec) {
+  document
+    .querySelectorAll('[id^="s-"]')
+    .forEach((el) => (el.style.display = "none"));
+  document.querySelectorAll(".nb").forEach((b) => b.classList.remove("active"));
+  const el = document.getElementById("s-" + sec);
+  if (el) el.style.display = "block";
+  const nb = document.getElementById("nb-" + sec);
+  if (nb) nb.classList.add("active");
+  updateHdrStats();
+  if (sec === "home") buildHome();
+  if (sec === "quiz" || sec === "themes") {
+    buildThemeGrid("themes-grid2");
+    var _qa = document.getElementById("q-area");
+    var _rb = document.getElementById("res-box");
+    var _ql = document.getElementById("qlvl-area");
+    var _qh = document.getElementById("qhdr");
+    if (_qa) _qa.style.display = "none";
+    if (_rb) _rb.style.display = "none";
+    if (_ql) _ql.style.display = "";
+    if (_qh) _qh.style.display = "";
+    if (!state.cur || !state.cur.qs || !state.cur.qs.length) {
+      state.cur = {
+        tid: -1,
+        lvl: -1,
+        idx: 0,
+        qs: [],
+        score: 0,
+        mode: "",
+        done: false,
+      };
+    }
+  }
+  if (sec === "errors") buildErrors();
+  if (sec === "sm2") buildSM2();
+  if (sec === "fiches") {
+    buildFicheSelects();
+    var _ftSel = document.getElementById("fiche-tid");
+    if (_ftSel && !_ftSel.value) _ftSel.value = "0";
+    showFiche();
+  }
+  if (sec === "flash") {
+    buildFlashSelects();
+    var _fc = document.getElementById("fc-area");
+    if (_fc) _fc.innerHTML = "";
+  }
+  if (sec === "express") {
+    buildExpressSelects();
+    var _qa2 = document.getElementById("q-area");
+    var _rb2 = document.getElementById("res-box");
+    if (_qa2) _qa2.style.display = "none";
+    if (_rb2) _rb2.style.display = "none";
+  }
+  if (sec === "glossary") renderGlossary();
+  if (sec === "rocks") renderRocks();
+  if (sec === "fossils") renderFossils();
+  if (sec === "history") renderHistory();
+  if (sec === "biblio") renderBiblio();
+  if (sec === "tools") renderTools();
+  if (sec === "links") renderLinks();
+  if (sec === "assoc") renderAssoc();
+  if (sec === "terrain") renderTerrain();
+  if (sec === "careers") renderCareers();
+  if (sec === "career-quiz") {
+    var _qa = document.getElementById("career-quiz-area");
+    if (_qa) startCareerQuiz();
+  }
+  if (sec === "economy") renderEconomy();
+  if (sec === "courses") renderCourses();
+  if (sec === "minerals") renderMinerals();
+
+  if (sec === "dashboard") buildDashboard();
+  if (sec === "daily") buildDaily();
+  if (sec === "strat") buildStratChart();
+  if (sec === "about") {
+  }
+  if (sec === "geomap") renderGeoMap();
+  if (window._origShowResults) {
+    window.showResults = window._origShowResults;
+    window._origShowResults = null;
+  }
+  if (el && window._navFocusEnabled) {
+    const heading = el.querySelector("h1,h2,.sec-hdr,.qhdr h2");
+    if (heading) {
+      if (!heading.hasAttribute("tabindex"))
+        heading.setAttribute("tabindex", "-1");
+      heading.focus({ preventScroll: false });
+    }
+    document
+      .getElementById("content-area-top")
+      ?.scrollIntoView({ block: "start" });
+  }
+}
+function updateHdrStats() {
+  document.getElementById("gs-score").textContent = state.stats.correct || 0;
+  document.getElementById("gs-levels").textContent = Object.keys(
+    state.progress,
+  ).filter((k) => state.progress[k].done).length;
+  document.getElementById("gs-streak").textContent = state.stats.streak || 0;
+}
+function buildHome() {
+  // Mise à jour compteurs hero
+  (function () {
+    var qEl = document.getElementById("hero-n-q");
+    var mEl = document.getElementById("hero-n-m");
+    if (qEl) {
+      var total = 0;
+      if (typeof QDB !== "undefined") {
+        Object.keys(QDB).forEach(function (k) {
+          Object.keys(QDB[k]).forEach(function (l) {
+            total += QDB[k][l].length;
+          });
+        });
+      }
+      qEl.textContent =
+        total > 0
+          ? total.toLocaleString(state.lang === "en" ? "en-US" : "fr-FR")
+          : "1 720";
+    }
+    if (mEl && typeof CAREERS !== "undefined") {
+      mEl.textContent = CAREERS.length;
+    }
+    var gEl = document.getElementById("glossary-count-home");
+    if (gEl && typeof GLOSSARY !== "undefined") {
+      gEl.textContent = GLOSSARY.length;
+    }
+    var geoEl = document.getElementById("geomap-count-home");
+    if (geoEl && typeof GISEMENTS_FR !== "undefined") {
+      geoEl.textContent = GISEMENTS_FR.length;
+    }
+  })();
+  buildThemeGrid("themes-grid");
+  renderStreakRiskBanner();
+  renderGoalWidget();
+}
+// Titre d'identité selon le nombre de niveaux validés sur un thème (effet
+// d'identité : "je SUIS Confirmé en X" motive plus qu'un pourcentage brut).
+// Rien avant le 1er niveau validé, pour ne pas noyer un nouvel utilisateur
+// sous des badges "Débutant" partout.
+function themeTitleFor(doneCount) {
+  if (doneCount >= 5) return "Maître";
+  if (doneCount >= 3) return "Confirmé";
+  if (doneCount >= 1) return "Apprenti";
+  return null;
+}
+function buildThemeGrid(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.innerHTML = THEMES.map((t) => {
+    const dones = Array.from(
+      { length: 5 },
+      (_, l) => state.progress[t.id + "_" + l]?.done,
+    );
+    // Zeigarnik : un niveau tenté mais pas encore réussi (score enregistré, done:false)
+    // reste visuellement "ouvert" — boucle inachevée que l'œil repère tout de suite.
+    const inProgress = Array.from({ length: 5 }, (_, l) => {
+      const p = state.progress[t.id + "_" + l];
+      return p && !p.done && (p.total || 0) > 0;
+    });
+    const pts = Object.values(state.progress)
+      .filter((p) => p.tid === t.id)
+      .reduce((s, p) => s + (p.score || 0), 0);
+    const hasCourse = Object.values(COURSE_THEME_MAP).includes(t.id);
+    const doneCount = dones.filter(Boolean).length;
+    const title = themeTitleFor(doneCount);
+    return `<div class="tc" onclick="startTheme(${t.id})" role="button" tabindex="0" aria-label="Quiz du thème ${t.name}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startTheme(${t.id})}" style="${hasCourse ? "border-top-color:var(--gold)" : ""}">
+${hasCourse ? `<div style="position:absolute;top:6px;left:8px;font-size:.58rem;color:var(--gold);font-family:'JetBrains Mono',monospace">📖 cours dispo</div>` : ""}
+<div class="tc-cat">${t.cat}</div>
+<div class="tc-icon">${t.icon}</div>
+${title ? `<div class="theme-title-badge">${title} en ${t.name}</div>` : ""}
+<div class="tc-name">${t.name}</div>
+<div class="tc-desc">${t.desc}</div>
+<div class="tc-dots">${dones.map((d, l) => `<div class="dot${d ? " done" : inProgress[l] ? " inprogress" : l === 0 || dones.slice(0, l).every(Boolean) ? " avail" : ""}" title="${d ? "Validé" : inProgress[l] ? "À reprendre" : ""}"></div>`).join("")}
+<span class="dot-pts">${pts}pts</span></div>
+</div>`;
+  }).join("");
+}
+function startTheme(tid) {
+  state.cur = {
+    tid,
+    lvl: 0,
+    idx: 0,
+    qs: [],
+    score: 0,
+    mode: "theme",
+    done: false,
+  };
+  go("quiz");
+  document.getElementById("q-title").textContent =
+    THEMES[tid].icon + " " + THEMES[tid].name;
+  document.getElementById("qlvl-area").style.display = "";
+  document.getElementById("exam-top").style.display = "none";
+  document.getElementById("qmode-badge").innerHTML =
+    '<div class="mode-badge">Quiz thématique</div>';
+  document.getElementById("quiz-back-btn").onclick = () => go("themes");
+  buildLvlTabs(tid);
+  startLevel(tid, 0);
+}
+function buildLvlTabs(tid) {
+  const el = document.getElementById("lvl-tabs");
+  el.innerHTML = LEVELS.map((l, i) => {
+    const done = state.progress[tid + "_" + i]?.done;
+    return `<button class="lt${i === 0 ? " active" : ""}${done ? " done" : ""}" id="lt${i}" onclick="startLevel(${tid},${i})" title="${l.desc || ""}">${l.badge} ${l.name}</button>`;
+  }).join("");
+}

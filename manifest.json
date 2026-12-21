@@ -1,0 +1,30 @@
+{
+  "name": "GéoSciences Quiz — UniLaSalle Beauvais",
+  "short_name": "GéoSciences Quiz",
+  "description": "Outil de révision hors ligne pour les géosciences : 1720 questions, 22 thèmes, fiches de cours, glossaire et fiches métiers.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f2ece0",
+  "theme_color": "#1e1a14",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzFlMWExNCIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjUyIiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iLjg1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI2NCIgcj0iMzMiIHN0cm9rZT0iI2I4OTMzYSIgc3Ryb2tlLXdpZHRoPSIzLjUiIGZpbGw9Im5vbmUiIG9wYWNpdHk9Ii42NSIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjE2IiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iMy41IiBmaWxsPSJub25lIiBvcGFjaXR5PSIuNTUiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI2IiBmaWxsPSIjYjg5MzNhIi8+PC9zdmc+",
+      "sizes": "128x128",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzFlMWExNCIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjUyIiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iLjg1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI2NCIgcj0iMzMiIHN0cm9rZT0iI2I4OTMzYSIgc3Ryb2tlLXdpZHRoPSIzLjUiIGZpbGw9Im5vbmUiIG9wYWNpdHk9Ii42NSIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjE2IiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iMy41IiBmaWxsPSJub25lIiBvcGFjaXR5PSIuNTUiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI2IiBmaWxsPSIjYjg5MzNhIi8+PC9zdmc+",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzFlMWExNCIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjUyIiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iLjg1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI2NCIgcj0iMzMiIHN0cm9rZT0iI2I4OTMzYSIgc3Ryb2tlLXdpZHRoPSIzLjUiIGZpbGw9Im5vbmUiIG9wYWNpdHk9Ii42NSIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjE2IiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iMy41IiBmaWxsPSJub25lIiBvcGFjaXR5PSIuNTUiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI2IiBmaWxsPSIjYjg5MzNhIi8+PC9zdmc+",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
