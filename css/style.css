@@ -2425,3 +2425,8 @@ header, .hero { background: #112f36; }
 .rock-observations { display:flex; flex-wrap:wrap; gap:6px; }
 .rock-observations label { display:flex; align-items:center; gap:7px; padding:8px; border:1px solid var(--lt-border); border-radius:8px; cursor:pointer; font:inherit; }
 .rock-observations label:has(:checked) { border-color:#368a84; background:var(--cream); }
+.atlas-drill { margin:10px 0; }
+.drill-body h3 { margin-top:12px; font-size:1.04rem; }
+.drill-choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr)); gap:8px; }
+.drill-body > button { margin:0 6px 6px 0; }
+.drill-body button:focus-visible { outline:3px solid #438d86; }

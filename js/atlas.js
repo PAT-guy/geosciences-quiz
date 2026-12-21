@@ -56,6 +56,7 @@ function renderAtlas(kind) {
       ${kind==="minerals" ? '<select aria-label="Mohs"><option value="">Mohs</option>'+Array.from({length:10},(_,i)=>`<option value="${i+1}">Mohs ${i+1}</option>`).join("")+'</select>' : ""}
       <button class="atlas-reset">${tr("Réinitialiser","Reset")}</button>
     </div>
+    <details class="atlas-drill mineral-key"><summary>${tr("Entraînement à l’identification","Identification practice")}</summary><div class="drill-body"></div></details>
     <p class="atlas-info"><strong role="status"></strong> · ${tr("Schémas indicatifs par forme ou famille. Sélectionne deux fiches pour les comparer.","Illustrations by shape or family. Select two entries to compare.")}</p>
     <div class="atlas-selection" hidden></div>
     <div class="atlas-grid"></div>
@@ -211,6 +212,62 @@ function renderAtlas(kind) {
     dialog.showModal();
     dialog.scrollTop = 0;
   }
+  const drill = root.querySelector(".atlas-drill");
+  const board = drill.querySelector(".drill-body");
+  function clues(entry) {
+    const x = entry.x;
+    if (kind === "minerals") return [x.f, "Mohs " + x.h, x.sys];
+    if (kind === "rocks") return [x.min, x.fam];
+    return [x.desc, x.peri];
+  }
+  // Garder les fiches dont les indices ne citent pas directement la réponse.
+  const pool = entries.filter(entry => !fold(clues(entry).join(" ")).includes(fold(entry.name)));
+  let deck = [];
+  let previous;
+  function round() {
+    if (!deck.length) deck = shuf(pool);
+    if (deck.length > 1 && deck.at(-1) === previous) deck.unshift(deck.pop());
+    const target = deck.pop();
+    previous = target;
+    const hint = clues(target).join(" · ");
+    const names = new Set([fold(target.name)]);
+    const alternatives = shuf(entries).filter(entry => {
+      const name = fold(entry.name);
+      if (names.has(name) || clues(entry).join(" · ") === hint) return false;
+      names.add(name);
+      return true;
+    }).slice(0,3);
+    board.replaceChildren();
+    const question = document.createElement("h3");
+    question.textContent = tr("Quelle fiche correspond à ces indices ?", "Which entry matches these clues?");
+    const description = document.createElement("p");
+    description.textContent = hint;
+    const choices = document.createElement("div");
+    choices.className = "drill-choices";
+    const feedback = document.createElement("p");
+    feedback.setAttribute("role","status");
+    board.append(question, description, choices, feedback);
+    for (const entry of shuf([target,...alternatives])) {
+      const button = document.createElement("button");
+      button.textContent = entry.name;
+      choices.append(button);
+      button.onclick = () => {
+        for (const option of choices.children) option.disabled = true;
+        feedback.textContent = entry === target ? tr("Bonne réponse ! ", "Correct! ") + target.name :
+          tr("La fiche correspondante est ", "The matching entry is ") + target.name + ".";
+        const sheet = document.createElement("button");
+        sheet.textContent = tr("Vérifier sur la fiche", "View identification sheet");
+        sheet.onclick = () => inspect([target]);
+        const next = document.createElement("button");
+        next.textContent = tr("Spécimen suivant", "Next specimen");
+        next.onclick = () => { round(); choicesFocus(); };
+        board.append(sheet, next);
+        sheet.focus();
+      };
+    }
+  }
+  function choicesFocus() { board.querySelector(".drill-choices button")?.focus(); }
+  drill.ontoggle = () => { if (drill.open && !board.childElementCount) round(); };
   function updateSelection() {
     tray.hidden = !selected.size;
     tray.innerHTML = [...selected].map(e=>`<button data-remove="${e.id}">${e.name} ×</button>`).join("")+
