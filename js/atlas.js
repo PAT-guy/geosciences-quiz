@@ -66,6 +66,58 @@ function renderAtlas(kind) {
     </dialog>`;
   const input = root.querySelector("input");
   const [family,mohs] = root.querySelectorAll("select");
+  let matchesObservation = () => true;
+  let resetObservations = () => {};
+  if (mohs) {
+    const key = document.createElement("details");
+    key.className = "mineral-key";
+    key.innerHTML = `<summary>${tr("Identifier un minéral", "Identify a mineral")}</summary>
+      <p>${tr("Commence par la dureté et le clivage. Ajoute la couleur et le système cristallin si tu les connais. Compare ensuite les fiches compatibles.", "Start with hardness and cleavage. Add colour and crystal system when known, then compare the matching entries.")}</p>
+      <div class="key-fields"></div>`;
+    root.querySelector(".atlas-controls").after(key);
+    const fields = key.querySelector(".key-fields");
+    function field(title, control) {
+      const label = document.createElement("label");
+      label.append(title, control);
+      fields.append(label);
+      return control;
+    }
+    function choices(title, values) {
+      const control = document.createElement("select");
+      control.add(new Option(tr("Inconnu", "Unknown"), ""));
+      for (const [value, name] of values) control.add(new Option(name, value));
+      control.onchange = draw;
+      return field(title, control);
+    }
+    field(tr("Dureté Mohs", "Mohs hardness"), mohs);
+    mohs.options[0].textContent = tr("Inconnue", "Unknown");
+    const cleavage = choices(tr("Clivage", "Cleavage"), [
+      ["none", tr("Absent", "Absent")],
+      ["basal", tr("Basal", "Basal")],
+      ["two", tr("Deux directions", "Two directions")],
+      ["three", tr("Trois directions", "Three directions")],
+      ["four", tr("Quatre directions", "Four directions")],
+      ["six", tr("Six directions", "Six directions")],
+      ["poor", tr("Imparfait ou indistinct", "Imperfect or indistinct")]
+    ]);
+    const system = choices(tr("Système cristallin","Crystal system"),
+      [...new Set(entries.map(e=>e.x.sys))].sort().map(name=>[name,name]));
+    const colour = document.createElement("input");
+    colour.type = "search";
+    colour.placeholder = tr("Ex. blanc", "e.g. white");
+    colour.oninput = draw;
+    field(tr("Couleur décrite", "Reported colour"), colour);
+    const patterns = {
+      none: /^(aucun|none)/, basal: /^(?!aucun|none).*basal/,
+      two: /deux|two|2 dir/, three: /3 dir|rhombo/,
+      four: /4 dir/, six: /6 dir/, poor: /^(imparfait|imperfect|indistinct)/
+    };
+    matchesObservation = mineral =>
+      (!system.value || mineral.sys === system.value) &&
+      (!cleavage.value || patterns[cleavage.value].test(fold(mineral.cl))) &&
+      fold(mineral.col).includes(fold(colour.value.trim()));
+    resetObservations = () => { system.value = cleavage.value = colour.value = ""; };
+  }
   const grid = root.querySelector(".atlas-grid");
   const tray = root.querySelector(".atlas-selection");
   const dialog = root.querySelector("dialog");
@@ -106,6 +158,7 @@ function renderAtlas(kind) {
   function draw() {
     const words = fold(input.value).trim().split(/\s+/);
     const results = entries.filter(e=>{
+      if (!matchesObservation(e.x)) return false;
       if (family.value && e.group!==family.value) return false;
       if (mohs?.value) {
         const [low,high=low] = String(e.x.h).replace(",",".").split("–").map(Number);
@@ -138,6 +191,7 @@ function renderAtlas(kind) {
     mohs.onchange = draw;
   }
   root.querySelector(".atlas-reset").onclick = () => {
+    resetObservations();
     input.value = family.value = "";
     if (mohs) mohs.value = "";
     draw();
