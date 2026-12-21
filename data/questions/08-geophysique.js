@@ -866,7 +866,7 @@ QDB_EN[8] = {
         "Perpendicular to the direction of propagation, like S-waves (shear waves)",
         "Only through solids, since it requires the medium to resist shear",
         "Only through liquids, being unable to propagate through a rigid solid medium",
-        "Parallel to the direction of propagation, through alternating compressions and dilations of the medium"
+        "Particle motion along the wave’s direction of travel."
       ],
       "c": 3,
       "e": "P-wave (Primary or compressional): the deformation is parallel to the direction of propagation. It travels through solids, liquids, and gases."
@@ -1544,11 +1544,11 @@ QDB_EN[8] = {
       "opts": [
         "They travel more slowly than Rayleigh waves in all elastic media",
         "They decay more rapidly with depth because their energy is confined near the surface",
-        "They have a horizontal shear (SH) motion with no vertical component, and require an underlying low-velocity layer",
+        "Horizontal transverse motion in a suitable layered medium.",
         "They are recorded only in the far field (>1000 km) by global seismic networks"
       ],
       "c": 2,
-      "e": "Love waves (horizontal SH motion, guided within a low-velocity layer), Rayleigh waves (P+SV, retrograde elliptical motion)."
+      "e": "Love waves have horizontal transverse polarization. Their guiding structure typically includes a slower shear-wave layer above a faster substrate."
     },
     {
       "tid": 8,
@@ -1606,7 +1606,7 @@ QDB_EN[8] = {
       "opts": [
         "A uniform velocity model (V=constant), since FWI converges globally from any starting model",
         "A model derived solely from NMO data, since FWI can only take arrival times as input",
-        "An initial velocity model close to the true solution (±5-10%), because FWI is a nonlinear problem subject to cycle-skipping",
+        "A suitable initial model to reduce cycle-skipping.",
         "A geostatistical density model (variogram, kriging), used to constrain the seismic inversion"
       ],
       "c": 2,
@@ -1619,7 +1619,7 @@ QDB_EN[8] = {
       "uid": "en-08-052",
       "q": "The receiver ghost in marine seismic surveys is caused by:",
       "opts": [
-        "The reflection of the upgoing wave off the free surface (sea surface), creating interference with the primary reflection",
+        "Interference from the sea-surface reflection.",
         "Interference between the direct wave and the reflection off the seafloor (seabed multiple)",
         "Attenuation of the wave by a water column saturated with biogenic gas (BSR, gas hydrates)",
         "Diffraction of the waves by irregularities on the seafloor (bathymetric roughness)"
@@ -1801,7 +1801,7 @@ QDB_EN[8] = {
       "uid": "en-08-064",
       "q": "Joint seismic-electromagnetic inversion (JI) improves resolution because:",
       "opts": [
-        "Seismics constrains the structure (geometry) while EM constrains the resistivity (fluids): a structural-petrophysical complementarity",
+        "Complementary sensitivity to geometry and electrical properties.",
         "The two methods are entirely redundant (identical sensitivity), and JI only reduces noise",
         "JI imposes a single unified parameterization (Vs=ρ), reducing the number of unknowns in the inverse problem",
         "Neural networks combining the two datasets converge faster toward the global solution"

@@ -17,7 +17,7 @@ QDB[15] = {
       "q": "Un glissement rotationnel se distingue d'un glissement translationnel par :",
       "opts": [
         "Une vitesse de déplacement nettement plus élevée, souvent supérieure à plusieurs mètres par seconde",
-        "Une surface de rupture courbée (concave) avec rotation de la masse vs une surface plane dans les glissements translationnels",
+        "Une rupture courbe accompagnée d’une rotation.",
         "Une absence totale de matériau cohérent, caractéristique des écoulements de débris granulaires",
         "Une plus grande extension en surface, pouvant atteindre plusieurs kilomètres de large"
       ],
@@ -113,7 +113,7 @@ QDB[15] = {
       "q": "Le Plan Communal de Sauvegarde (PCS) en France est :",
       "opts": [
         "Un plan de prévention des risques élaboré à l'échelle intercommunale par les services déconcentrés de l'État",
-        "Un document opérationnel communal définissant l'organisation de la gestion de crise et l'alerte de la population en cas de catastrophe",
+        "L’organisation communale de sauvegarde et d’alerte en situation de crise.",
         "Un document financier destiné à l'indemnisation des sinistrés après une catastrophe naturelle reconnue",
         "Une carte d'aléa naturel réglementaire, annexée au plan local d'urbanisme et opposable aux tiers"
       ],
@@ -199,7 +199,7 @@ QDB[15] = {
       "q": "L'éruption de la montagne Pelée (Martinique, 1902) est restée célèbre pour avoir démontré la dangerosité :",
       "opts": [
         "Des lahars, coulées de boue ayant enseveli la ville de Saint-Pierre",
-        "Des nuées ardentes, avalanches de gaz brûlants et de cendres qui ont détruit Saint-Pierre en quelques minutes",
+        "Des courants pyroclastiques chauds et rapides.",
         "Des tsunamis volcaniques générés par l'effondrement du dôme dans la mer des Caraïbes",
         "Des seules retombées de cendres, sans aucun écoulement pyroclastique au sol"
       ],
@@ -235,7 +235,7 @@ QDB[15] = {
       "q": "Un tsunami peut être généré par :",
       "opts": [
         "Uniquement un séisme sous-marin de forte magnitude, survenant en zone de subduction",
-        "Un séisme sous-marin, mais aussi un glissement de terrain, une éruption volcanique ou un impact météoritique",
+        "Un déplacement rapide d’eau d’origine sismique, gravitaire ou volcanique.",
         "Uniquement les grandes marées associées aux alignements Terre-Lune-Soleil",
         "Uniquement les tempêtes tropicales générant une surcote marine importante"
       ],
@@ -271,7 +271,7 @@ QDB[15] = {
       "q": "La sismicité induite par les opérations de fracturation hydraulique est liée à :",
       "opts": [
         "La création de nouvelles failles par la propagation directe des fractures hydrauliques induites",
-        "L'injection de fluides qui modifie les pressions de pores et réactive des failles préexistantes (contraintes critiquement chargées)",
+        "Des variations de pression et de contrainte pouvant réactiver des failles.",
         "L'augmentation locale de la température en profondeur due au frottement des fluides injectés",
         "Le retrait de fluides du sous-sol, entraînant une compaction et une subsidence de la roche réservoir"
       ],
@@ -307,7 +307,7 @@ QDB[15] = {
       "q": "La gouvernance multi-niveaux des risques naturels est nécessaire car :",
       "opts": [
         "La gestion locale seule est toujours suffisante pour couvrir l'ensemble des besoins face aux catastrophes naturelles",
-        "Les aléas transcendent les frontières administratives et nécessitent des compétences complémentaires à toutes les échelles (Sendai Framework 2015-2030)",
+        "Les risques mobilisent plusieurs territoires et compétences.",
         "Les États seuls, sans coopération internationale ni collectivités locales, peuvent gérer efficacement toutes les catastrophes",
         "Les organisations internationales gèrent directement et exclusivement toutes les crises sur le terrain, sans relais national"
       ],
@@ -453,7 +453,7 @@ QDB[15] = {
       "q": "Le zonage sismique réglementaire français (décret de 2010) répartit le territoire en :",
       "opts": [
         "Deux zones uniquement : sismique et asismique, sans gradation intermédiaire",
-        "Cinq zones de sismicité croissante (de très faible à forte), déterminant les règles de construction parasismique applicables",
+        "Cinq zones définissant des exigences de construction parasismique.",
         "Une zone unique nationale, la France métropolitaine étant considérée comme globalement asismique",
         "Dix zones, calquées directement sur le découpage des anciennes régions administratives"
       ],
@@ -490,7 +490,7 @@ QDB[15] = {
       "opts": [
         "Uniquement la sismologie, à l'exclusion de toute autre méthode de surveillance instrumentale ou géodésique",
         "La seule observation visuelle du panache, des coulées et des odeurs de soufre par les vulcanologues sur site",
-        "Sismologie (essaims volcano-tectoniques), déformation (GPS/InSAR), géochimie des gaz (SO₂, CO₂) et thermométrie pour prévenir les éruptions",
+        "Des mesures sismiques, géodésiques, thermiques et de gaz.",
         "Les données météorologiques principalement, notamment la pression atmosphérique et la direction du vent local"
       ],
       "c": 2,
@@ -623,7 +623,7 @@ QDB[15] = {
       "q": "La qualité de localisation d'un séisme par un réseau sismologique dépend fortement de :",
       "opts": [
         "Uniquement du nombre total de stations dans le pays, indépendamment de leur répartition",
-        "La couverture azimutale du réseau autour de l'épicentre (gap azimutal) et de la proximité des stations à la source",
+        "La répartition des stations, leur distance et le modèle de vitesse.",
         "La seule puissance de calcul des ordinateurs traitant les données sismologiques",
         "La profondeur d'enfouissement des sismomètres, qui doit toujours dépasser 100 mètres"
       ],
@@ -684,7 +684,7 @@ QDB[15] = {
       "opts": [
         "Uniquement la magnitude maximale attendue sur la faille active la plus proche du site étudié",
         "La localisation exacte et la date du prochain séisme majeur attendu dans la région",
-        "La probabilité de dépassement d'un niveau de mouvement du sol (PGA) pour une période de retour donnée (475 ans pour EC8)",
+        "La fréquence ou probabilité de dépasser un mouvement du sol donné.",
         "L'intensité macrosismique MSK ressentie en un site donné lors du dernier séisme historique"
       ],
       "c": 2,
@@ -694,7 +694,7 @@ QDB[15] = {
       "uid": "fr-15-058",
       "q": "L'indice de susceptibilité aux glissements de terrain est calculé par :",
       "opts": [
-        "Analyse multi-critères (pente, lithologie, couverture végétale, humidité, séismes) pondérée par des statistiques d'inventaire historique",
+        "La combinaison de facteurs de terrain et d’un inventaire des glissements.",
         "La seule pente topographique, mesurée à partir d'un modèle numérique de terrain à haute résolution spatiale",
         "La pluviométrie annuelle uniquement, sans intégration d'aucun autre facteur de prédisposition au glissement",
         "La carte géologique seule, sans aucune pondération statistique ni donnée d'inventaire historique des événements"
@@ -781,7 +781,7 @@ QDB[15] = {
       "q": "Le modèle ETAS (Epidemic-Type Aftershock Sequence), utilisé en sismologie statistique, permet de :",
       "opts": [
         "Prédire de façon déterministe la date et le lieu exacts du prochain séisme principal",
-        "Modéliser la sismicité comme un processus auto-excité, où chaque séisme peut lui-même déclencher des répliques en cascade",
+        "Des séismes qui en déclenchent d’autres en cascade.",
         "Calculer uniquement la magnitude de moment Mw à partir du moment sismique scalaire M₀",
         "Cartographier la profondeur du Moho à partir de l'inversion des temps de trajet des ondes"
       ],
@@ -793,7 +793,7 @@ QDB[15] = {
       "q": "Un « tsunami earthquake » (séisme tsunamigène lent) se caractérise par :",
       "opts": [
         "Une magnitude de moment exceptionnellement élevée, supérieure à celle de tout autre type de séisme",
-        "Une rupture lente et peu profonde générant un tsunami disproportionné par rapport à la magnitude et aux secousses ressenties",
+        "Un tsunami important malgré des secousses relativement faibles.",
         "Une absence totale de rupture en surface, le séisme restant confiné à plus de 300 km de profondeur",
         "Une localisation exclusivement continentale, ce type de séisme ne pouvant survenir en subduction"
       ],
@@ -852,7 +852,7 @@ QDB[15] = {
       "uid": "fr-15-071",
       "q": "L'analyse du signal sismique généré par un glissement de terrain de grande ampleur permet notamment de :",
       "opts": [
-        "Déterminer sa localisation, sa masse et sa dynamique (accélération, durée) à distance, y compris en l'absence de témoin visuel",
+        "Estimer où, quand et comment la masse s’est déplacée.",
         "Prévoir avec certitude l'occurrence de glissements futurs dans la même zone, sans aucune incertitude",
         "Mesurer uniquement la composition minéralogique du matériau mobilisé lors du glissement",
         "Remplacer entièrement l'instrumentation géotechnique de terrain dans le suivi des versants"
@@ -877,7 +877,7 @@ QDB[15] = {
       "q": "L'application de l'apprentissage profond (deep learning) à la sismologie moderne a notamment permis de :",
       "opts": [
         "Remplacer totalement la nécessité de disposer de réseaux de sismomètres et de stations GPS au sol",
-        "Améliorer la détection et le pointé automatique des phases sismiques (P, S), révélant des micro-séismes auparavant noyés dans le bruit",
+        "Automatiser la détection et le pointé de signaux faibles.",
         "Prédire de manière fiable et déterministe la date exacte des séismes futurs sur toutes les failles actives",
         "Éliminer totalement l'incertitude associée aux modèles d'aléa sismique probabiliste (PSHA)"
       ],
@@ -948,7 +948,7 @@ QDB[15] = {
       "uid": "fr-15-079",
       "q": "La zonation du risque volcanique pour le Vésuve (Italie) intègre :",
       "opts": [
-        "La zone rouge (évacuation immédiate lors d'alerte) et la zone jaune (risque retombées de cendres), avec une gestion démographique préventive",
+        "Les zones d’exposition aux courants pyroclastiques et aux retombées.",
         "Uniquement la zone d'écoulement de lave, délimitée à partir des coulées historiques enregistrées depuis l'Antiquité",
         "La gestion du risque sismique uniquement, sans aucune considération des aléas propres au volcanisme explosif",
         "Un plan de protection reposant sur des barrières physiques construites en amont du massif volcanique actif"
@@ -999,7 +999,7 @@ QDB_EN[15] = {
       "q": "A rotational slide is distinguished from a translational slide by:",
       "opts": [
         "A markedly higher displacement velocity, often exceeding several meters per second",
-        "A curved (concave) rupture surface with rotation of the mass, versus a planar surface in translational slides",
+        "A curved failure surface with rotation.",
         "A total absence of coherent material, characteristic of granular debris flows",
         "A greater surface extent, potentially reaching several kilometers wide"
       ],
@@ -1193,7 +1193,7 @@ QDB_EN[15] = {
       "uid": "en-15-016",
       "q": "Tsunami risk in the Indian Ocean is assessed using:",
       "opts": [
-        "Numerical models (MOST, COMCOT) simulating propagation and coastal inundation from earthquake source scenarios",
+        "Source scenarios, propagation models and coastal inundation modelling.",
         "Only historical data compiled from tsunamis that occurred over recent centuries",
         "Direct measurement of offshore wave amplitude, without propagation modeling",
         "Only the seismic intensity of the source, without accounting for coastal bathymetry"
@@ -1510,7 +1510,7 @@ QDB_EN[15] = {
       "opts": [
         "Levees never effectively protect against floods, whatever their design or maintenance",
         "Levees systematically speed up downstream flooding by concentrating discharge in the channelized watercourse",
-        "Protection by levees encourages urbanization of the protected zones, paradoxically increasing damage when the levee fails or is overtopped",
+        "Protection encourages development while residual failure risk remains.",
         "The levee effect is purely positive, with no negative consequence on land use in the protected area"
       ],
       "c": 2,
@@ -1675,7 +1675,7 @@ QDB_EN[15] = {
       "q": "The Richter scale (local magnitude ML), developed in 1935, has as its major limitation:",
       "opts": [
         "A systematic underestimation of shallow earthquakes only",
-        "Saturation for large-magnitude earthquakes (above about M6.5-7), underestimating their actual energy",
+        "Saturation limits its ability to characterize large events.",
         "A total inability to measure earthquakes occurring outside California",
         "An exclusive sensitivity to surface waves, ignoring P and S body waves"
       ],
@@ -1759,7 +1759,7 @@ QDB_EN[15] = {
       "q": "In the open ocean, the propagation speed of a tsunami depends mainly on:",
       "opts": [
         "The magnitude of the source earthquake: the higher it is, the faster the wave propagates",
-        "The water depth, according to the shallow-water wave relation v = √(g×h), which can exceed 700 km/h on the open sea",
+        "Water depth through the shallow-water wave relation.",
         "The distance to the coast alone, regardless of the bathymetry crossed",
         "The surface water temperature, with warmer waters favoring faster propagation"
       ],
@@ -1832,7 +1832,7 @@ QDB_EN[15] = {
       "uid": "en-15-063",
       "q": "A fragility curve, used in quantitative seismic risk assessment, expresses:",
       "opts": [
-        "The probability of reaching or exceeding a given damage state as a function of a seismic ground-motion parameter (e.g., PGA)",
+        "Damage-state exceedance probability for a given shaking measure.",
         "The intrinsic mechanical strength of the building material, independent of any loading",
         "The probability of occurrence of an earthquake of a given magnitude on an identified fault",
         "The reconstruction cost of a building after an earthquake, as a percentage of its initial value"
@@ -2014,7 +2014,7 @@ QDB_EN[15] = {
       "uid": "en-15-078",
       "q": "Numerical simulations of dynamic fault rupture (dynamic rupture modeling) seek to reproduce:",
       "opts": [
-        "The spontaneous propagation of rupture along the fault plane, by solving the elastodynamic equations coupled with a friction law",
+        "Rupture propagation coupled to stress and friction.",
         "Only the statistical distribution of magnitudes observed worldwide over several decades",
         "Only the geographic distribution of aftershocks, with no physical modeling of the rupture process",
         "The chemical composition of the rocks along the fault plane, excluding any mechanical dynamics"
@@ -2027,7 +2027,7 @@ QDB_EN[15] = {
       "q": "The application of deep learning to modern seismology has notably made it possible to:",
       "opts": [
         "Entirely eliminate the need for networks of ground-based seismometers and GPS stations",
-        "Improve the detection and automatic picking of seismic phases (P, S), revealing microearthquakes previously buried in noise",
+        "Automatic phase picking and detection of weak signals.",
         "Reliably and deterministically predict the exact date of future earthquakes on all active faults",
         "Completely eliminate the uncertainty associated with probabilistic seismic hazard (PSHA) models"
       ],

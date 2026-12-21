@@ -41,7 +41,7 @@ QDB[13] = {
       "q": "La liquéfaction des sables saturés sous séisme se produit quand :",
       "opts": [
         "La contrainte effective augmente soudainement sous l'effet des vibrations sismiques cycliques",
-        "Les surpressions interstitielles cycliques annulent la contrainte effective (σ'=0) — le sol se comporte comme un liquide",
+        "La hausse de pression d’eau réduit fortement la contrainte effective et la résistance.",
         "La cohésion du sol disparaît brutalement sous l'effet du cisaillement cyclique répété",
         "La nappe phréatique monte jusqu'à saturer complètement la couche de sable superficielle"
       ],
@@ -285,7 +285,7 @@ QDB[13] = {
         "L'utilisation exclusive de roches très résistantes, en évitant tout massif fracturé",
         "L'augmentation de la section du tunnel, pour réduire les contraintes de traction en paroi",
         "Des explosifs moins puissants, afin de limiter l'endommagement du massif rocheux",
-        "Des soutènements (boulons, béton projeté) convertissant les tractions en compressions et redistribuant les contraintes"
+        "Des soutènements limitant les déplacements et redistribuant les efforts."
       ],
       "c": 3,
       "e": "Les roches (granite, calcaire) ont Tc ≈ Rc/10. Les ouvrages souterrains utilisent le soutènement pour mettre la couronne en compression et éviter la rupture en traction."
@@ -576,7 +576,7 @@ QDB[13] = {
       "opts": [
         "La perméabilité du noyau argileux devient nulle sous l'effet du compactage",
         "Le tassement du remblai dépasse la revanche de sécurité de l'ouvrage",
-        "Le gradient hydraulique de sortie dépasse le gradient critique, entraînant une érosion interne progressive",
+        "Des particules sont entraînées par l’écoulement, ce qui développe des conduits d’érosion interne.",
         "La résistance au cisaillement chute sous l'effet des cycles de gel-dégel"
       ],
       "c": 2,
@@ -817,7 +817,7 @@ QDB[13] = {
       "q": "La méthode des éléments discrets (DEM, Cundall & Strack 1979) modélise un milieu granulaire :",
       "opts": [
         "Comme un continuum homogène équivalent, sans distinction entre particules",
-        "Comme un assemblage de particules en interaction par des lois de contact, captant la micromécanique",
+        "Par des éléments distincts interagissant à leurs contacts.",
         "Uniquement par des équations de diffusion de la pression interstitielle",
         "Par une discrétisation en éléments finis continus classiques"
       ],
@@ -831,7 +831,7 @@ QDB[13] = {
         "Évaluer uniquement leur résistance à la compression simple, sans effet thermique",
         "Déterminer leur seule composition minéralogique par diffraction aux rayons X",
         "Mesurer leur perméabilité indépendamment de la température ambiante",
-        "Simuler les interactions entre chaleur, écoulements de fluide et déformations mécaniques de la roche hôte"
+        "Coupler la température, la circulation de fluide et la déformation."
       ],
       "c": 3,
       "e": "Les modèles thermo-hydro-mécaniques (THM) couplent la chaleur dégagée par les colis, les écoulements de fluide interstitiel et la déformation de la roche hôte (ex. argilites du Callovo-Oxfordien), un enjeu central de la recherche sur le stockage géologique profond."
@@ -853,7 +853,7 @@ QDB[13] = {
       "q": "L'utilisation de l'apprentissage automatique (machine learning) pour la caractérisation géotechnique des sites vise notamment à :",
       "opts": [
         "Remplacer intégralement les essais en place par des prédictions purement statistiques sans validation",
-        "Interpoler et prédire la variabilité spatiale des paramètres géotechniques à partir de données éparses (sondages, CPT, géophysique)",
+        "Estimer la variabilité des paramètres à partir d’observations disponibles.",
         "Éliminer le besoin de reconnaissance géotechnique pour les projets de grande ampleur",
         "Calculer directement les coefficients partiels de sécurité imposés par l'Eurocode 7"
       ],
@@ -866,7 +866,7 @@ QDB[13] = {
       "opts": [
         "Injecter du ciment Portland classique sous très haute pression dans le sol en place",
         "Chauffer le sol en profondeur pour vitrifier les grains entre eux à haute température",
-        "Utiliser des bactéries uréolytiques pour précipiter de la calcite entre les grains et améliorer la résistance du sol",
+        "Créer des liaisons carbonatées entre les grains grâce à des processus microbiens.",
         "Congeler temporairement le sol en profondeur pour stabiliser une excavation provisoire"
       ],
       "c": 2,
@@ -902,11 +902,11 @@ QDB[13] = {
       "opts": [
         "Un excès de teneur en eau uniquement, sans modification de la structure minéralogique",
         "Une forte teneur en carbonates qui fragilise la structure floculée de l'argile",
-        "Le lessivage post-glaciaire du sel de pore des argiles marines, réduisant leur résistance résiduelle à presque zéro",
+        "Au lessivage de sels dans certaines argiles marines très sensibles.",
         "Une structure laminée particulière héritée du dépôt glacio-lacustre initial"
       ],
       "c": 2,
-      "e": "Les quick clays (ex. Rissa 1978) ont une sensibilité St > 30 — légèrement perturbées, elles liquéfient spontanément (résistance : 50 kPa → <1 kPa)."
+      "e": "Certaines argiles marines déposées après les glaciations deviennent très sensibles lorsque leur eau interstitielle est lessivée. Leur remaniement peut alors faire chuter fortement leur résistance."
     },
     {
       "uid": "fr-13-076",
@@ -936,7 +936,7 @@ QDB[13] = {
       "uid": "fr-13-078",
       "q": "L'approche numérique Material Point Method (MPM) est utilisée en géotechnique pour :",
       "opts": [
-        "Simuler les grandes déformations (glissements, coulées boueuses) que la MEF classique ne peut pas traiter sans remaillage",
+        "Les grandes déformations et déplacements des matériaux.",
         "Calculer uniquement les tassements élastiques, sans traiter les grandes déformations",
         "Remplacer les essais de laboratoire par une simulation purement numérique du comportement",
         "Modéliser la perméabilité des roches fracturées à partir de leur réseau de fissures"
@@ -1266,7 +1266,7 @@ QDB_EN[13] = {
       "q": "Shrink-swell phenomena in clays (RGA) cause in France:",
       "opts": [
         "Major landslides destabilizing steep slopes formed of clay-rich material",
-        "Damage to individual houses during drought/rewetting cycles — France's top natural hazard by insurance cost",
+        "Damage from ground movement during drying and rewetting.",
         "Underground flooding caused by rising groundwater in swelling clay layers",
         "Small-magnitude earthquakes induced by volume changes within clay deposits"
       ],
@@ -1387,7 +1387,7 @@ QDB_EN[13] = {
       "opts": [
         "The shear stress at failure, independent of the applied seismic acceleration",
         "The static safety factor, calculated with no dynamic loading",
-        "The cumulative permanent displacement by integrating the seismic acceleration exceeding the critical acceleration Ac",
+        "Accumulated sliding displacement above a critical acceleration.",
         "The water saturation at the time of failure, unrelated to the earthquake's acceleration"
       ],
       "c": 2,
@@ -1446,7 +1446,7 @@ QDB_EN[13] = {
       "q": "The rheology of clays under cyclic loading (geotechnical fatigue) is critical for:",
       "opts": [
         "Earth dams alone, subject to repeated seasonal drawdown and refilling cycles",
-        "Offshore wind turbine foundations, subjected to millions of cycles that can cause non-classical progressive settlement",
+        "Structures repeatedly loaded, including offshore foundations.",
         "Tunnels with no dynamic loading, where only the static permanent load of the ground applies",
         "Static highway embankments, subjected only to daily traffic loads"
       ],
@@ -1460,7 +1460,7 @@ QDB_EN[13] = {
       "uid": "en-13-033",
       "q": "The Material Point Method (MPM) numerical approach is used in geotechnics for:",
       "opts": [
-        "Simulating large deformations (landslides, mudflows) that conventional FEM cannot handle without remeshing",
+        "Large material movements and deformations.",
         "Calculating only elastic settlements, without treating large deformations",
         "Replacing laboratory tests with a purely numerical simulation of behavior",
         "Modeling the permeability of fractured rocks from their fracture network"
@@ -1506,7 +1506,7 @@ QDB_EN[13] = {
       "q": "Real-time geotechnical monitoring by fiber optics (BOTDR) allows one to:",
       "opts": [
         "Only measure temperature, with no information on the structure's deformation",
-        "Continuously measure deformation distributed along the entire length of a structure (pile, wall, embankment)",
+        "Distributed deformation along the sensing fiber.",
         "Replace inclinometers only, without continuous measurement along the full length",
         "Directly calculate stability margins from deformation measurements"
       ],
@@ -1811,7 +1811,7 @@ QDB_EN[13] = {
       "opts": [
         "Requires shotcrete support after each blasting round",
         "Can only be used in hard rock masses, never in loose soils",
-        "Excavates and installs its support (segmental lining) in a mechanized and continuous manner",
+        "Mechanizes excavation, with lining installation depending on machine type.",
         "Excludes any convergence monitoring during excavation"
       ],
       "c": 2,
@@ -1919,7 +1919,7 @@ QDB_EN[13] = {
       "uid": "en-13-069",
       "q": "In a karst context, the geotechnical investigation must particularly look for:",
       "opts": [
-        "The presence of dissolution cavities and decompressed zones that could cause localized collapses",
+        "Dissolution cavities and weakened ground.",
         "Only the presence of deep water tables within the limestone mass",
         "The organic matter content of the site's surface soils",
         "The frost resistance of the natural ground's surface materials"

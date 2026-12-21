@@ -983,7 +983,7 @@ QDB_EN[10] = {
         "A sharp, planar rupture surface, typical of shallow brittle faults",
         "The presence of cataclasite, a crushed rock characteristic of brittle deformation",
         "The total absence of visible deformation in the surrounding host rocks",
-        "A band of progressive ductile deformation (mylonites), without a sharp discontinuity, formed at T > 300-400°C"
+        "Distributed strain in a zone of ductile deformation."
       ],
       "c": 3,
       "e": "Ductile shear zones (e.g., the Rennes shear zone, the Cevennes shear zone) accommodate kilometers of horizontal or oblique displacement in the lower crust."

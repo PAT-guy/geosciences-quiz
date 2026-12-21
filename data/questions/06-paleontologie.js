@@ -1525,7 +1525,7 @@ QDB_EN[6] = {
         "Organisms considered biologically the most advanced",
         "Continental environments rather than shallow marine environments",
         "Abundant microscopic organisms, to the exclusion of large organisms",
-        "Organisms with hard parts, living in shallow marine environments, and geographically abundant"
+        "Widespread organisms with durable hard parts."
       ],
       "c": 3,
       "e": "These taphonomic biases (the Signor-Lipps effect, the pull of the Recent) distort our perception of past biodiversity — the true Paleozoic diversity was probably far greater than the record suggests."
@@ -1586,7 +1586,7 @@ QDB_EN[6] = {
       "opts": [
         "The isotopic composition (δ¹³C, δ¹⁸O) of leaf organic matter",
         "Only the absolute leaf size, with no other morphological character",
-        "The morphological characters of fossil leaves, correlated with present-day climatic parameters",
+        "Fossil-leaf morphology calibrated against climate.",
         "The elemental chemical composition (N, P) of fossilized leaf tissue"
       ],
       "c": 2,

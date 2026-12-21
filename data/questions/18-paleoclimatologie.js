@@ -54,7 +54,7 @@ QDB[18] = {
       "opts": [
         "Elles permettent de dater précisément les éruptions volcaniques passées",
         "Elles enregistrent les variations du champ magnétique terrestre",
-        "Leur croissance et leur δ¹⁸O enregistrent les précipitations et les températures continentales passées",
+        "Leur composition et leur croissance enregistrent des conditions environnementales passées.",
         "Elles contiennent des grains de pollen fossilisés exploitables"
       ],
       "c": 2,
@@ -91,7 +91,7 @@ QDB[18] = {
         "La glace absorbe davantage de rayonnement infrarouge que l'eau liquide",
         "La glace augmente directement la teneur en vapeur d'eau atmosphérique",
         "La banquise réchauffe activement les eaux océaniques sous-jacentes",
-        "L'extension des glaces augmente l'albédo de la surface et réduit l'absorption du rayonnement solaire"
+        "Davantage de glace réfléchit davantage de lumière solaire."
       ],
       "c": 3,
       "e": "L'albédo de la glace (~0,8) est bien plus élevé que celui de l'océan (~0,06), créant une rétroaction positive."
@@ -246,7 +246,7 @@ QDB[18] = {
       "uid": "fr-18-021",
       "q": "Un épisode de Heinrich correspond à :",
       "opts": [
-        "Des décharges massives d'icebergs dans l'Atlantique Nord, refroidissant les eaux et courants de surface",
+        "Une forte décharge d’icebergs enregistrée dans les sédiments atlantiques.",
         "Une période de réchauffement brutal enregistrée uniquement en Antarctique",
         "Une éruption volcanique majeure ayant affecté durablement le climat global",
         "Un cycle orbital de Milankovitch de périodicité régulière d'environ 41 000 ans"
@@ -259,7 +259,7 @@ QDB[18] = {
       "q": "Les téphras dans les sédiments marins servent à :",
       "opts": [
         "Mesurer directement le paléo-pH des eaux océaniques environnantes",
-        "Permettre une corrélation stratigraphique précise entre sites distants, grâce à la téphrochronologie",
+        "Corréler des dépôts par des horizons volcaniques identifiables.",
         "Reconstituer la paléobathymétrie des bassins sédimentaires marins",
         "Dater directement les couches sédimentaires par la méthode du carbone 14"
       ],
@@ -368,13 +368,13 @@ QDB[18] = {
       "uid": "fr-18-031",
       "q": "La datation par les séries de l'uranium (U-Th), utilisée pour dater spéléothèmes et coraux, repose sur :",
       "opts": [
-        "La décroissance de l'uranium 234 en thorium 230, applicable jusqu'à environ 500 000 ans",
+        "Le déséquilibre entre l’uranium et le thorium et leur évolution radioactive.",
         "Le comptage des lamines de croissance visibles à l'œil nu",
         "La mesure du rapport Mg/Ca de la calcite précipitée",
         "La décroissance du carbone 14 incorporé dans le carbonate"
       ],
       "c": 0,
-      "e": "Le thorium 230, insoluble, s'accumule par décroissance de l'uranium 234 dissous initialement incorporé ; le rapport ²³⁰Th/²³⁴U donne l'âge de précipitation du carbonate."
+      "e": "La datation U–Th exploite le retour vers l’équilibre radioactif, notamment la production de ²³⁰Th à partir de ²³⁴U. Elle exige de vérifier l’état initial et le comportement de système fermé."
     },
     {
       "uid": "fr-18-032",
@@ -429,7 +429,7 @@ QDB[18] = {
       "q": "La productivité biologique de l'océan est reconstruite par :",
       "opts": [
         "Le rapport Mg/Ca mesuré dans les tests de foraminifères",
-        "Les flux de carbone organique enfouis dans les sédiments et les biomarqueurs associés",
+        "Des indicateurs sédimentaires et biologiques de la production et de l’export.",
         "Le δ¹⁸O mesuré dans les carottes de glaces polaires",
         "La susceptibilité magnétique des sédiments marins déposés"
       ],
@@ -466,7 +466,7 @@ QDB[18] = {
       "opts": [
         "Mesurer directement les températures passées sur le terrain",
         "Dater précisément les carottes de glace par comptage de couches",
-        "Quantifier l'incertitude sur les projections climatiques en comparant plusieurs modèles indépendants",
+        "Explorer les différences entre modèles et certaines sources d’incertitude.",
         "Calibrer directement les proxies géochimiques utilisés en paléoclimatologie"
       ],
       "c": 2,
@@ -671,7 +671,7 @@ QDB[18] = {
       "q": "La profondeur de compensation de la calcite (CCD) remonte en période de réchauffement car :",
       "opts": [
         "La CCD remonte systématiquement lors de tout réchauffement climatique",
-        "L'augmentation du CO₂ acidifie l'eau de mer, ce qui dissout les carbonates à moindre profondeur",
+        "Une baisse de saturation en carbonate favorise la dissolution plus haut.",
         "Les organismes calcifiants disparaissent totalement en période chaude",
         "La circulation thermohaline s'accélère et remonte les eaux profondes"
       ],
@@ -709,7 +709,7 @@ QDB[18] = {
         "Les données sédimentaires disponibles pour le Crétacé sont trop rares",
         "Le champ magnétique du Crétacé, inversé en permanence, perturbe les simulations",
         "La paléogéographie continentale du Crétacé reste largement inconnue",
-        "Les modèles peinent à reproduire le faible gradient thermique équateur-pôle sans invoquer un CO₂ très élevé"
+        "Reproduire des températures polaires élevées et de faibles gradients thermiques."
       ],
       "c": 3,
       "e": "Le gradient pôle-équateur du Crétacé (~15°C vs ~45°C aujourd'hui) nécessite des rétroactions supplémentaires non comprises dans les modèles actuels."
@@ -731,7 +731,7 @@ QDB[18] = {
       "q": "Le PETM est un analogue imparfait du changement climatique actuel car :",
       "opts": [
         "Le PETM aurait été globalement bien plus froid que le climat actuel d'aujourd'hui",
-        "Le taux d'injection de CO₂ actuel (~10 GtC/an) est environ dix fois plus rapide que celui du PETM (~1 GtC/an)",
+        "Les rythmes d’émission et les conditions initiales diffèrent.",
         "L'océan du PETM n'aurait subi aucune acidification notable ni significative",
         "Les rétroactions observées au PETM ne s'appliqueraient plus aujourd'hui"
       ],
@@ -866,7 +866,7 @@ QDB[18] = {
       "opts": [
         "Le méthane libéré refroidit activement le pergélisol environnant",
         "Le méthane ne contribue en rien aux rétroactions climatiques connues",
-        "Le dégel du pergélisol libère du CH₄ qui réchauffe le climat, ce qui accélère à son tour le dégel",
+        "Le dégel peut libérer des gaz qui renforcent le réchauffement.",
         "Le pergélisol libère principalement du CO₂ et jamais de méthane"
       ],
       "c": 2,
@@ -877,7 +877,7 @@ QDB[18] = {
       "q": "La formule de distillation de Rayleigh pour le fractionnement isotopique explique :",
       "opts": [
         "La teneur en CO₂ piégée dans les bulles d'air des glaces polaires",
-        "L'appauvrissement progressif en ¹⁸O des précipitations vers les pôles : R_L = R₀ × f^(α−1)",
+        "Un fractionnement progressif au cours de l’élimination d’une phase.",
         "La profondeur de la CCD dans les bassins océaniques profonds",
         "L'amplification thermique observée aux hautes latitudes polaires"
       ],
@@ -902,7 +902,7 @@ QDB[18] = {
       "opts": [
         "Une éruption volcanique majeure ayant apporté du CO₂ isotopiquement léger",
         "Une fonte rapide et généralisée des calottes polaires existantes",
-        "Un épisode anoxique océanique (OAE 2) avec enfouissement massif de carbone organique appauvri en ¹³C",
+        "L’enfouissement accru de carbone organique pauvre en ¹³C.",
         "Un changement brutal de la circulation thermohaline globale"
       ],
       "c": 2,
@@ -913,7 +913,7 @@ QDB[18] = {
       "q": "Le modèle GEOCARB estime la concentration passée de CO₂ en combinant :",
       "opts": [
         "Les seuls proxies géochimiques mesurés dans les carottes de glace polaires",
-        "Les cycles du carbone, du soufre et des silicates sur 550 Ma, couplés au volcanisme et à l'altération",
+        "Les bilans à long terme entre dégazage, altération et enfouissement.",
         "Les seules données d'expansion mesurées au niveau des dorsales océaniques",
         "Les analyses de densité stomatique des feuilles fossiles utilisées seules"
       ],
@@ -950,7 +950,7 @@ QDB[18] = {
       "opts": [
         "Un refroidissement global durable de plusieurs millions d'années",
         "L'apparition des toutes premières calottes glaciaires terrestres",
-        "Des océans partiellement vaporisés et des réinitialisations du cycle du carbone à l'échelle globale",
+        "De fortes perturbations thermiques et géochimiques lors d’impacts majeurs.",
         "Un enrichissement en CO₂ volcanique directement d'origine météoritique"
       ],
       "c": 2,
@@ -1058,7 +1058,7 @@ QDB_EN[18] = {
         "The onset of the very first Northern Hemisphere glaciations",
         "The complete and permanent disappearance of the Antarctic ice sheet",
         "The evolutionary appearance of the first benthic foraminifera",
-        "The shift in glacial cycle periodicity from 41,000 years (obliquity) to 100,000 years (eccentricity)"
+        "A shift from dominant 41-kyr to approximately 100-kyr cycles."
       ],
       "c": 3,
       "e": "Before ~1 Ma, cycles were dominated by obliquity (41 ka); afterward, by eccentricity (100 ka)."
@@ -1133,7 +1133,7 @@ QDB_EN[18] = {
         "Ice absorbs more infrared radiation than liquid water",
         "Ice directly increases atmospheric water vapor content",
         "Sea ice actively warms the underlying ocean waters",
-        "The extent of ice increases surface albedo and reduces solar radiation absorption"
+        "More ice reflects more sunlight."
       ],
       "c": 3,
       "e": "The albedo of ice (~0.8) is far higher than that of the ocean (~0.06), creating a positive feedback loop."
@@ -1221,7 +1221,7 @@ QDB_EN[18] = {
       "q": "Tephra layers in marine sediments serve to:",
       "opts": [
         "Directly measure the paleo-pH of the surrounding ocean waters",
-        "Enable precise stratigraphic correlation between distant sites, through tephrochronology",
+        "Correlate deposits using identifiable volcanic horizons.",
         "Reconstruct the paleobathymetry of marine sedimentary basins",
         "Directly date sedimentary layers using the carbon-14 method"
       ],
@@ -1281,7 +1281,7 @@ QDB_EN[18] = {
       "q": "The Rayleigh distillation formula for isotopic fractionation explains:",
       "opts": [
         "The CO₂ content trapped in air bubbles of polar ice",
-        "The progressive depletion of ¹⁸O in precipitation toward the poles: R_L = R₀ × f^(α−1)",
+        "Progressive fractionation as one phase is removed.",
         "The depth of the CCD in deep ocean basins",
         "The thermal amplification observed at high polar latitudes"
       ],
@@ -1371,7 +1371,7 @@ QDB_EN[18] = {
       "q": "The GEOCARB model estimates past CO₂ concentration by combining:",
       "opts": [
         "Only geochemical proxies measured in polar ice cores",
-        "The carbon, sulfur, and silicate cycles over 550 Ma, coupled with volcanism and weathering",
+        "Long-term balances of degassing, weathering and burial.",
         "Only spreading-rate data measured at oceanic ridges",
         "Only stomatal density analyses of fossil leaves, used alone"
       ],
@@ -1447,7 +1447,7 @@ QDB_EN[18] = {
       "opts": [
         "A sudden global cooling of several degrees within a few centuries",
         "A major, rapid extinction of calcifying foraminifera",
-        "A massive injection of isotopically light carbon, of volcanic origin or from methane clathrates",
+        "Addition of large quantities of ¹³C-depleted carbon.",
         "A widespread increase in global ocean productivity"
       ],
       "c": 2,
@@ -1521,7 +1521,7 @@ QDB_EN[18] = {
       "q": "The PETM is an imperfect analog for today's climate change because:",
       "opts": [
         "The PETM would have been overall much colder than today's climate",
-        "Today's CO₂ injection rate (~10 GtC/year) is roughly ten times faster than that of the PETM (~1 GtC/year)",
+        "Emission rates and initial conditions differ.",
         "The PETM ocean would have undergone no notable or significant acidification",
         "The feedbacks observed during the PETM no longer apply today"
       ],
@@ -1551,7 +1551,7 @@ QDB_EN[18] = {
       "q": "Geomagnetic field variability influences paleoclimate via:",
       "opts": [
         "A direct, measurable thermal effect of the magnetic field on the atmosphere",
-        "Modulation of the galactic cosmic ray flux, which can affect cloud nucleation (the Svensmark hypothesis)",
+        "Modulation of cosmic rays, with climatic effects still debated.",
         "A direct, rapid shift of climate zones toward Earth's poles",
         "A measurable, lasting change in Earth's rotational axis"
       ],

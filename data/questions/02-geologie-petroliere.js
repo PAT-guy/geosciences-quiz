@@ -31,7 +31,7 @@ QDB[2] = {
         "Les hydrocarbures y sont toujours particulièrement denses",
         "La porosité de la roche réservoir y est toujours maximale",
         "Les failles y sont généralement absentes de la structure",
-        "Les hydrocarbures remontent et s’accumulent au sommet sous une couverture étanche."
+        "La migration ascendante des hydrocarbures sous la couverture du pli."
       ],
       "c": 3,
       "e": "Les HC (moins denses que l'eau) migrent vers le haut et s'accumulent sous la couverture imperméable de l'anticlinal."
@@ -1373,7 +1373,7 @@ QDB_EN[2] = {
         "Porosity created by diagenetic dissolution",
         "Porosity created by late fracturing",
         "Porosity measured directly from well logs",
-        "The intergranular space created at deposition, before any diagenesis"
+        "Original pore space created during deposition."
       ],
       "c": 3,
       "e": "Primary (intergranular) porosity is reduced by compaction and diagenetic cementation. Secondary porosity (dissolution, fractures) can offset this loss."
@@ -1447,7 +1447,7 @@ QDB_EN[2] = {
       "opts": [
         "Fractured rocks, with very high permeability",
         "Porous limestones, quite permeable to fluids",
-        "Very low-permeability rocks (shales, evaporites), with high capillary pressure",
+        "Low-permeability material with sufficient capillary entry pressure.",
         "High-porosity sandstones, offering high permeability"
       ],
       "c": 2,
@@ -1812,7 +1812,7 @@ QDB_EN[2] = {
         "Only the progressive mechanical compaction of the sediments",
         "A regional sea-level fall during deposition",
         "Erosion of the seal overlying the target reservoir",
-        "Disequilibrium compaction, smectite-illite transformation, and hydrocarbon generation"
+        "Pressure generation faster than drainage can dissipate it."
       ],
       "c": 3,
       "e": "Overpressure: rapid compaction, S→I transformation, thermal cracking. A major drilling hazard (blowout risk)."
@@ -2247,7 +2247,7 @@ QDB_EN[2] = {
       "q": "Characterizing carbonate reservoirs is more complex than sandstones because:",
       "opts": [
         "Carbonates are always completely impermeable to fluids",
-        "Multi-scale porosity (matrix, vugs, fractures) has a non-unique relationship with k",
+        "Several pore types with different connections and flow properties.",
         "Carbonate porosity is always markedly higher",
         "Carbonates never contain in-place hydrocarbons"
       ],
@@ -2353,7 +2353,7 @@ QDB_EN[2] = {
       "opts": [
         "Only the precise detection of deep reservoirs",
         "The lack of geological data in very deep water",
-        "The prohibitive costs of floating platforms and the bottom-hole pressure",
+        "High costs, deep-water operations and demanding pressure control.",
         "Strict environmental regulation, only"
       ],
       "c": 2,
@@ -2518,7 +2518,7 @@ QDB_EN[2] = {
       "uid": "en-02-091",
       "q": "The transition challenge for the petroleum industry toward low-carbon energy involves:",
       "opts": [
-        "Redeploying seismic and subsurface skills toward geothermal energy, CO₂ storage, and wind power",
+        "Applying subsurface expertise to lower-carbon energy and storage.",
         "The total, immediate abandonment of every geoscience profession",
         "The immediate and total disappearance of hydrocarbons",
         "No notable change at all for current petroleum geologists"

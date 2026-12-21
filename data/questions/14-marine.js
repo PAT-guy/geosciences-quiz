@@ -66,7 +66,7 @@ QDB[14] = {
       "opts": [
         "Les turbidites, déposées par des courants de densité issus du talus continental",
         "Les évaporites, précipitées par évaporation intense en milieu confiné",
-        "Les boues à foraminifères calcaires (au-dessus de la CCD) et les boues à radiolaires siliceux (en profondeur)",
+        "Des sédiments biogènes calcaires ou siliceux et des argiles.",
         "Les sédiments terrigènes grossiers, apportés directement par les fleuves côtiers"
       ],
       "c": 2,
@@ -114,7 +114,7 @@ QDB[14] = {
       "opts": [
         "Le vent seul, qui entraîne uniquement la circulation de surface des océans",
         "L'énergie géothermale sous-marine, dissipée le long des dorsales médio-océaniques",
-        "La formation d'eaux profondes denses dans les régions polaires (NADW, AABW) par refroidissement et salinisation",
+        "Des différences de densité liées à la température et à la salinité.",
         "Les marées uniquement, sans contribution des différences de densité de l'eau"
       ],
       "c": 2,
@@ -163,7 +163,7 @@ QDB[14] = {
         "2–4 cm/an pour toutes les dorsales, quelle que soit leur position géographique",
         "10–20 cm/an uniquement, valeur constante observée sur l'ensemble du système de rides",
         "< 1 cm/an pour toutes les dorsales, un taux jugé négligeable à l'échelle géologique",
-        "Lente (1–3 cm/an, dorsale Atlantique) à rapide (8–16 cm/an, dorsale Pacifique Est) avec des morphologies distinctes"
+        "De quelques centimètres à plus de dix centimètres par an."
       ],
       "c": 3,
       "e": "Les dorsales lentes ont une vallée axiale profonde (rift) ; les dorsales rapides ont un axe bombé sans rift — contrôle fondamental sur la morphologie et l'hydrothermalisme."
@@ -235,7 +235,7 @@ QDB[14] = {
       "q": "Les sédiments hémipélagiques se distinguent des sédiments pélagiques par :",
       "opts": [
         "Une origine exclusivement volcanique du sédiment, sans aucun apport biogène",
-        "Un mélange de particules terrigènes fines et de particules biogènes, déposé près des marges continentales",
+        "Une contribution terrigène fine mêlée aux particules pélagiques.",
         "Une absence totale de particules issues de l'érosion des continents voisins",
         "Une localisation exclusive au niveau des dorsales médio-océaniques actives"
       ],
@@ -246,7 +246,7 @@ QDB[14] = {
       "uid": "fr-14-021",
       "q": "Les encroûtements cobaltifères (ferromanganèse) se forment principalement :",
       "opts": [
-        "Sur les flancs rocheux des volcans sous-marins et guyots, par précipitation lente à partir de l'eau de mer",
+        "Sur des surfaces rocheuses exposées à une précipitation lente.",
         "Dans les canyons sous-marins, par dépôt rapide des courants de turbidité",
         "Sur le plateau continental, en mélange avec les sédiments terrigènes grossiers",
         "Le long des failles transformantes, par altération hydrothermale directe du magma"
@@ -440,7 +440,7 @@ QDB[14] = {
       "uid": "fr-14-037",
       "q": "Les guyots, sommets plats de volcans sous-marins décrits par Harry Hess, résultent de :",
       "opts": [
-        "L'érosion sommitale d'anciennes îles volcaniques par les vagues, suivie de leur subsidence thermique progressive",
+        "D’une érosion proche du niveau marin suivie de subsidence.",
         "Un dépôt sédimentaire ininterrompu qui aplanit tous les reliefs volcaniques sous-marins",
         "Une érosion glaciaire, identique à celle qui façonne les fjords continentaux",
         "Une explosion volcanique qui arase systématiquement le sommet de l'édifice"
@@ -515,7 +515,7 @@ QDB[14] = {
         "La subduction de la croûte baltique sous le bouclier scandinave",
         "L'expansion thermique des roches sous l'effet du réchauffement climatique actuel",
         "L'accrétion océanique en mer Baltique, créant une nouvelle croûte basaltique",
-        "La remontée de la lithosphère après la fonte des calottes de glace pléistocènes, à un taux actuel de ~8 mm/an"
+        "La réponse à l’allègement de la charge glaciaire."
       ],
       "c": 3,
       "e": "La fonte des inlandsis (~10 km d'épaisseur) soulage le manteau asthénosphérique qui remonte lentement — la Scandinavie monte encore 8 mm/an."
@@ -551,7 +551,7 @@ QDB[14] = {
         "Cartographiant uniquement les dorsales médio-océaniques par sonar multifaisceaux",
         "Développant des modèles de circulation océanique sans prélèvement d'échantillons",
         "Installant des observatoires de fond de mer uniquement, sans opération de forage",
-        "Forant le plancher océanique pour accéder aux archives sédimentaires et basaltiques inaccessibles à la surface"
+        "Prélevant des carottes du sous-sol océanique."
       ],
       "c": 3,
       "e": "IODP (successeur d'ODP et DSDP) a foré >4000 sites depuis 1968, révolutionnant la compréhension de l'histoire climatique, de la tectonique des plaques et de la biosphère profonde."
@@ -659,7 +659,7 @@ QDB[14] = {
       "q": "Le décollement basal d'un prisme d'accrétion correspond à :",
       "opts": [
         "Une faille normale qui accommode uniquement l'extension au sommet du prisme",
-        "Une surface de chevauchement majeure séparant les sédiments accrétés du socle de la plaque plongeante",
+        "Un horizon de glissement basal séparant matériaux accrétés et sous-charriés.",
         "Une zone de fusion partielle localisée sous l'arc volcanique associé",
         "Une discontinuité purement sédimentaire, sans aucun rejeu tectonique associé"
       ],
@@ -671,7 +671,7 @@ QDB[14] = {
       "q": "Les dérives sédimentaires contouritiques (contourite drifts) fournissent des archives précieuses car elles enregistrent :",
       "opts": [
         "Uniquement les événements volcaniques ponctuels affectant la région, sans continuité temporelle",
-        "Les variations à long terme de l'intensité et de la trajectoire des courants profonds, liées à la circulation thermohaline",
+        "Les changements de circulation des eaux profondes.",
         "Exclusivement la fonte des glaciers continentaux voisins, sans lien avec la circulation océanique",
         "La seule activité sismique locale, sans rapport avec les courants de fond"
       ],
@@ -816,7 +816,7 @@ QDB[14] = {
       "uid": "fr-14-068",
       "q": "Les courbes isotopiques du δ¹⁸O des foraminifères benthiques (courbe de Zachos) construites à partir de carottes océaniques profondes retracent principalement :",
       "opts": [
-        "Les variations couplées du volume des glaces continentales et de la température des eaux profondes au cours du Cénozoïque",
+        "La température des eaux profondes et le volume des glaces.",
         "La seule salinité de surface des océans tropicaux, sans lien avec la température ni les glaces",
         "La composition en silice des tests d'organismes planctoniques exclusivement",
         "La vitesse d'expansion des dorsales médio-océaniques au cours du Cénozoïque"
@@ -864,7 +864,7 @@ QDB[14] = {
       "uid": "fr-14-072",
       "q": "Le débat historique sur l'origine des guyots (sommets plats de volcans sous-marins), tranché par les forages du milieu du XXe siècle, opposait principalement :",
       "opts": [
-        "Une origine par érosion sommitale suivie de subsidence, à une origine par simple aplanissement sédimentaire sans subsidence",
+        "L’érosion d’une île suivie de son enfoncement, face à une hypothèse d’aplanissement sédimentaire.",
         "Une origine glaciaire à une origine strictement biogénique, sans lien avec le volcanisme",
         "Une origine purement tectonique par faille normale à une origine purement magmatique sans érosion",
         "Une origine liée aux courants de turbidité à une origine liée à la seule bioérosion corallienne"
@@ -951,10 +951,10 @@ QDB[14] = {
         "La subsidence thermique d'un bassin, calculée en fonction de l'âge de la croûte océanique",
         "La diagenèse précoce des carbonates, contrôlée par la température et la pression de charge",
         "La maturité de la matière organique, évaluée par l'indice de réflectance de la vitrinite",
-        "Le flux sédimentaire fluvial (Qt) en fonction du débit (Q), du relief (A), de la lithologie (R) et de la température (T)"
+        "Les flux fluviaux à partir du bassin, du climat et des facteurs d’érosion."
       ],
       "c": 3,
-      "e": "BQART : Qs = ω B Q^0.31 A^0.5 R T, où B intègre les facteurs anthropiques et lithologiques. Permet de prédire les apports sédimentaires mondiaux."
+      "e": "BQART relie le flux sédimentaire fluvial à des caractéristiques du bassin, notamment son aire, son relief, son climat et des facteurs d’érosion. C’est une relation empirique qui doit être utilisée dans son domaine de validité."
     },
     {
       "uid": "fr-14-080",
@@ -1013,7 +1013,7 @@ QDB_EN[14] = {
         "Dissolved oxygen, derived from cold seawater infiltrating the crust",
         "Calcium carbonate, precipitated directly from the basaltic magma",
         "Warm freshwater, derived from the partial melting of polar ice",
-        "Metals (Fe, Cu, Zn, Mn) and sulfur at 350–400°C, precipitating sulfides upon contact with cold water"
+        "Hot, metal- and sulfur-rich fluids that precipitate sulfides."
       ],
       "c": 3,
       "e": "Hydrothermal fluids that have leached the basaltic crust precipitate sulfide mounds (VMS) rich in Cu-Zn-Fe upon contact with cold seawater."
@@ -1040,7 +1040,7 @@ QDB_EN[14] = {
       "uid": "en-14-005",
       "q": "The Antarctic Circumpolar Current (ACC) is the most powerful ocean current because:",
       "opts": [
-        "It flows unobstructed by land around Antarctica, transporting ~140 Sv and controlling global climate",
+        "It circles Antarctica without a continental barrier.",
         "It is the warmest, due to its position near the equator",
         "It is the saltiest, due to strong evaporation in Antarctica",
         "It is the shallowest, confined to the top few meters of the water column"
@@ -1118,7 +1118,7 @@ QDB_EN[14] = {
         "A subduction zone, where oceanic crust plunges beneath an adjacent plate",
         "A collision zone, where two continental margins come into contact",
         "An additional accretion zone, creating a local excess of oceanic crust",
-        "Strike-slip motion parallel to the transform, with neither creation nor destruction of crust along it."
+        "Relative horizontal displacement along the transform."
       ],
       "c": 3,
       "e": "Transform faults (Wilson 1965) conserve the length of the ridge and create fracture zones perpendicular to the ridge axis."
@@ -1145,7 +1145,7 @@ QDB_EN[14] = {
       "uid": "en-14-012",
       "q": "The oceanic carbon cycle involves a biological pump that:",
       "opts": [
-        "Transfers carbon from the surface to the depths via photosynthesis, death, and remineralization of organic matter",
+        "Exports some carbon fixed at the surface to deeper water.",
         "Produces CO₂ only on the seafloor, with no exchange with the water column",
         "Regulates surface salinity by evaporation and precipitation of dissolved salts",
         "Does not interact with the atmosphere, carbon remaining confined to the euphotic zone"
@@ -1296,7 +1296,7 @@ QDB_EN[14] = {
       "q": "The geochemistry of mid-ocean ridge basalts (MORB) shows low ⁸⁷Sr/⁸⁶Sr ratios (~0.703), indicating:",
       "opts": [
         "Crustal contamination, which would enrich the magma in radiogenic elements",
-        "A depleted mantle, little contaminated by continental crust, with long residence times in the mantle",
+        "A mantle source relatively depleted in incompatible elements.",
         "A hot-spot origin, linked to the rise of a deep mantle plume",
         "An enriched mantle, having accumulated incompatible elements over time"
       ],
@@ -1342,7 +1342,7 @@ QDB_EN[14] = {
       "opts": [
         "Warm margins and cold margins, a distinction based solely on surface water temperature",
         "Shallow margins and deep margins, a distinction based solely on slope bathymetry",
-        "Passive margins (low seismicity, thick sediments, e.g., Atlantic) and active margins (seismic, volcanic, e.g., Pacific)",
+        "Passive and active margins, distinguished by tectonic setting.",
         "Sandy margins and rocky margins, a distinction based solely on the nature of surface sediment"
       ],
       "c": 2,
@@ -1385,7 +1385,7 @@ QDB_EN[14] = {
       "uid": "en-14-028",
       "q": "Paleobathymetric reconstruction uses:",
       "opts": [
-        "The thermal deepening law of ridges (d = d₀ + k√age), fossil assemblage proxies, and CCD markers",
+        "Fossil, sedimentary and geophysical evidence of former depth.",
         "Only seismic data, without calibration by fossil assemblages",
         "Seismic wave velocity alone, unrelated to crustal age",
         "The geothermal gradient alone, independent of observed water depth"
@@ -2029,7 +2029,7 @@ QDB_EN[14] = {
       "uid": "en-14-078",
       "q": "The historical debate over the origin of guyots (flat-topped submarine volcanoes), settled by mid-20th-century drilling, mainly pitted:",
       "opts": [
-        "An origin by summit erosion followed by subsidence, against an origin by simple sedimentary flattening without subsidence",
+        "Erosion followed by sinking versus sedimentary flattening.",
         "A glacial origin against a strictly biogenic origin, unrelated to volcanism",
         "A purely tectonic origin by normal faulting against a purely magmatic origin without erosion",
         "An origin linked to turbidity currents against an origin linked solely to coral bioerosion"

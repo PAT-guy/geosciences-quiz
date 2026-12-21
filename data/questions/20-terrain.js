@@ -1984,7 +1984,7 @@ QDB_EN[20] = {
       "q": "Preparation for a field mission in a remote or hostile area must include:",
       "opts": [
         "Only checking that a charged mobile phone is available on site, with no written safety plan or survival equipment",
-        "A written safety plan (contacts, routes, check-in times), emergency communications (satellite, radio), survival equipment and first-aid training",
+        "A safety plan, emergency communications and suitable equipment and training.",
         "Only checking the weather forecast for the day of departure, with no communication plan or survival equipment",
         "A simple verbal go-ahead from the lab head, with no written document or emergency communication equipment"
       ],
@@ -2167,7 +2167,7 @@ QDB_EN[20] = {
       "opts": [
         "Rake and plunge would in fact be strictly synonymous terms",
         "Rake would be measured on the map, plunge only in the field",
-        "Rake is measured from strike within the fault plane, whereas plunge is measured from horizontal.",
+        "Rake is an angle in the plane; plunge is an inclination below horizontal.",
         "Rake would apply to normal faults, plunge to strike-slip faults"
       ],
       "c": 2,
@@ -2181,7 +2181,7 @@ QDB_EN[20] = {
       "q": "What is the standard protocol before entering an old mine or cavity?",
       "opts": [
         "Simply wear a helmet fitted with a headlamp before entering",
-        "A 4-gas test (O₂, CO, CH₄, H₂S), backup lighting, outside communication, and never going in alone",
+        "Authorization, hazard assessment, atmosphere checks and a trained rescue plan.",
         "Simply check that the cavity was recently visited by someone else",
         "Do a quick visual check of the ceiling from the cavity's entrance"
       ],
@@ -2257,7 +2257,7 @@ QDB_EN[20] = {
       "opts": [
         "By the gradual and permanent elimination of traditional fieldwork in favor of desk-based processing alone",
         "By merely visualizing already-existing data in three dimensions, without any new acquisition or geostatistical model",
-        "By integrating field observations in real time into 3D geostatistical models that use optimization algorithms to guide subsequent sampling decisions",
+        "Integrating observations with models to guide subsequent work.",
         "By simply digitizing paper field notebooks, with no methodological improvement or real-time integration"
       ],
       "c": 2,
@@ -2425,7 +2425,7 @@ QDB_EN[20] = {
         "The reflection of electromagnetic waves off deep geological interfaces",
         "The diffraction of seismic waves at the contact with resistant layers",
         "The nuclear magnetic resonance of ions present in interstitial fluids",
-        "The decay of induced eddy currents, with depth increasing with time after the current is switched off"
+        "The decay of induced currents after the transmitter is switched off."
       ],
       "c": 3,
       "e": "After the current is switched off, secondary currents diffuse downward with depth. A signal recorded at increasing time corresponds to increasing depth."
@@ -2498,7 +2498,7 @@ QDB_EN[20] = {
       "q": "Extreme-environment geology (the cryosphere, the deep sea, conflict zones) confronts geologists with:",
       "opts": [
         "Conditions considered identical to those of ordinary temperate terrain, with standard equipment deemed sufficient everywhere and no specific polar training",
-        "Specific safety protocols (polar training, decompression chambers, security procedures in conflict zones) and adapted observation techniques that push back the frontiers of field practice",
+        "Safety procedures and observations adapted to the environment.",
         "A near-total absence of any specific risk, provided the team already has solid experience in temperate fieldwork, with no dedicated additional training",
         "Conditions now documented solely by robots and satellites, with no direct human fieldwork and no adapted safety protocol"
       ],

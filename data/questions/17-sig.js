@@ -54,7 +54,7 @@ QDB[17] = {
       "opts": [
         "Des images multispectrales acquises passivement dans le visible et le proche infrarouge",
         "Des cartes de température de surface dérivées du rayonnement thermique émis",
-        "Un nuage de points 3D à partir duquel on génère des modèles numériques de terrain et de surface (MNT, MNS) très précis",
+        "Un nuage de points permettant de construire des modèles du relief et des surfaces.",
         "Des cartes de susceptibilité magnétique utiles à la prospection du sous-sol"
       ],
       "c": 2,
@@ -101,7 +101,7 @@ QDB[17] = {
       "q": "La résolution radiométrique d'un capteur (8 bits, 12 bits) détermine :",
       "opts": [
         "La taille au sol des pixels projetés par le capteur d'acquisition",
-        "Le nombre de niveaux de gris distinguables (256 ou 4096) et la sensibilité aux contrastes fins",
+        "Le nombre de valeurs numériques disponibles pour coder le signal.",
         "Le nombre total de bandes spectrales enregistrées par le capteur",
         "La précision géométrique du géoréférencement de l'image finale"
       ],
@@ -115,7 +115,7 @@ QDB[17] = {
         "Le MNS est systématiquement plus précis en altitude que le MNT",
         "Le MNT est produit exclusivement à partir de données LiDAR",
         "Le MNS utilise des données radar, le MNT des données optiques uniquement",
-        "Le MNS inclut les bâtiments et la végétation ; le MNT ne représente que le sol nu sous ces éléments"
+        "Le MNS inclut les objets au-dessus du sol."
       ],
       "c": 3,
       "e": "Le MNS (first return LiDAR) inclut tous les éléments au-dessus du sol ; le MNT (last return + filtrage) ne conserve que la topographie du sol."
@@ -297,7 +297,7 @@ QDB[17] = {
         "Cartographier la couverture végétale à partir de la texture du signal radar",
         "Mesurer la température de surface des lacs et plans d'eau continentaux",
         "Détecter la profondeur des nappes phréatiques sous la surface du sol",
-        "Mesurer des déformations de surface millimétriques liées à la subsidence, aux séismes ou aux volcans"
+        "Suivre des déplacements de surface par les différences de phase radar."
       ],
       "c": 3,
       "e": "La différence de phase entre deux images SAR permet de mesurer des déplacements du sol de l'ordre du millimètre."
@@ -405,7 +405,7 @@ QDB[17] = {
       "q": "En SIG vectoriel, la topologie décrit :",
       "opts": [
         "La taille du pixel associée à chaque entité géométrique numérisée dans le SIG",
-        "Les relations spatiales entre entités (adjacence, connexion, inclusion), non réductibles aux coordonnées",
+        "L’adjacence, la connexion et l’inclusion entre objets.",
         "Le système de projection cartographique choisi pour l'affichage de la carte",
         "La résolution radiométrique des capteurs ayant servi à digitaliser les entités"
       ],
@@ -525,7 +525,7 @@ QDB[17] = {
       "q": "La spectroscopie hyperspectrale se distingue du multispectral par :",
       "opts": [
         "Une meilleure résolution spatiale, permettant de distinguer des objets plus petits",
-        "Des centaines de bandes contiguës, permettant d'identifier des minéraux par leur spectre de réflectance complet",
+        "Un grand nombre de bandes étroites et contiguës.",
         "Une meilleure résolution temporelle grâce à une revisite plus fréquente",
         "L'utilisation de capteurs actifs de type radar à synthèse d'ouverture"
       ],
@@ -561,7 +561,7 @@ QDB[17] = {
       "q": "La correction atmosphérique d'une image satellite est nécessaire pour :",
       "opts": [
         "Corriger la distorsion géométrique due au relief et à l'angle de visée",
-        "Convertir la luminance mesurée en réflectance de surface en supprimant les effets de l'atmosphère",
+        "Estimer la réflectance du sol en corrigeant le trajet atmosphérique.",
         "Améliorer artificiellement la résolution spatiale du capteur",
         "Fusionner les données raster et vecteur d'un même territoire"
       ],
@@ -584,7 +584,7 @@ QDB[17] = {
       "uid": "fr-17-049",
       "q": "La time series analysis en télédétection permet de :",
       "opts": [
-        "Détecter des changements phénologiques, des perturbations (feux, déforestation) et des tendances sur plusieurs décennies",
+        "Les évolutions saisonnières, perturbations et tendances.",
         "Améliorer artificiellement, après coup, la résolution spatiale native des capteurs utilisés",
         "Corriger uniquement les effets atmosphériques présents sur une image acquise à une date unique",
         "Classifier les différents types de sol à partir d'une seule image acquise à un instant donné"
@@ -721,7 +721,7 @@ QDB[17] = {
         "Classifier automatiquement les images sans données d'entraînement",
         "Corriger les effets topographiques liés au relief accidenté",
         "Fusionner les données LiDAR et les images optiques multispectrales",
-        "Réduire la redondance entre bandes spectrales corrélées et extraire les axes de variance maximale"
+        "Réduire les corrélations entre bandes en extrayant des composantes de variance maximale."
       ],
       "c": 3,
       "e": "L'ACP compresse l'information multispectrale : les premières composantes concentrent la variance utile et révèlent les variations spectrales majeures."
@@ -756,7 +756,7 @@ QDB[17] = {
       "opts": [
         "Mesurer uniquement la déformation du sol observée entre deux acquisitions successives",
         "Cartographier directement les températures de surface à partir du signal radar",
-        "Décomposer le signal rétrodiffusé en mécanismes de diffusion : double rebond, diffusion volumique, surface lisse",
+        "Les mécanismes de diffusion associés aux propriétés de la cible.",
         "Fusionner automatiquement des images optiques et des images radar acquises séparément"
       ],
       "c": 2,
@@ -840,7 +840,7 @@ QDB[17] = {
       "uid": "fr-17-070",
       "q": "Par rapport aux réseaux convolutifs (CNN) classiques, les architectures de type Transformer (ex. Vision Transformer) appliquées à la segmentation sémantique d'images satellites présentent l'intérêt de :",
       "opts": [
-        "Capturer des dépendances spatiales à longue portée via des mécanismes d'auto-attention, complétant les filtres convolutifs locaux",
+        "Les relations spatiales lointaines modélisées par l’attention.",
         "Se limiter obligatoirement à des images en niveaux de gris, sans traitement multispectral possible",
         "Ne nécessiter aucune donnée d'entraînement annotée, contrairement aux CNN",
         "Fonctionner uniquement sur des séries temporelles SAR, jamais sur de l'imagerie optique"
@@ -936,7 +936,7 @@ QDB[17] = {
       "uid": "fr-17-078",
       "q": "Le concept de digital twin de la surface terrestre combine :",
       "opts": [
-        "Des données satellitaires multi-sources, des modèles physiques et l'IA, pour une représentation continue et actualisée du territoire",
+        "Des observations et des modèles actualisés d’un territoire.",
         "Uniquement des données LiDAR acquises par voie aéroportée, sans intégration d'autres sources satellitaires",
         "Des images satellites historiques archivées, sans aucune actualisation ni intégration de modèles",
         "Des modèles géologiques 3D figés, établis une fois pour toutes et jamais mis à jour"
@@ -962,7 +962,7 @@ QDB[17] = {
       "opts": [
         "Uniquement des images optiques multispectrales classiques, sans aucune autre source de données",
         "Des modèles statistiques univariés simples, appliqués sans aucun apprentissage automatique",
-        "Des réseaux de neurones entraînés sur des données géophysiques, géochimiques et satellitaires pour prédire les minéralisations",
+        "Des modèles entraînés sur des observations pour classer les terrains et prédire leur potentiel.",
         "Uniquement des données issues de forages géologiques réalisés directement sur le terrain"
       ],
       "c": 2,
@@ -1073,7 +1073,7 @@ QDB_EN[17] = {
         "Map vegetation cover from the texture of the radar signal",
         "Measure the surface temperature of lakes and inland water bodies",
         "Detect groundwater table depth below the surface",
-        "Measure millimeter-scale surface deformation linked to subsidence, earthquakes, or volcanoes"
+        "Track surface displacement from radar phase differences."
       ],
       "c": 3,
       "e": "The phase difference between two SAR images allows ground displacement to be measured at the millimeter scale."
@@ -1087,7 +1087,7 @@ QDB_EN[17] = {
       "opts": [
         "Multispectral images acquired passively in the visible and near-infrared",
         "Surface temperature maps derived from emitted thermal radiation",
-        "A 3D point cloud from which highly precise digital terrain and surface models (DTM, DSM) are generated",
+        "A point cloud used to construct terrain and surface models.",
         "Magnetic susceptibility maps useful for subsurface prospecting"
       ],
       "c": 2,
@@ -1148,7 +1148,7 @@ QDB_EN[17] = {
         "Measure forest biomass from the leaf area index",
         "Map clay minerals from their SWIR absorption bands",
         "Detect recently burned areas by their spectral signature",
-        "Detect water bodies by combining the green and SWIR bands: (Green−SWIR)/(Green+SWIR)"
+        "Highlight surface water using green and shortwave-infrared reflectance."
       ],
       "c": 3,
       "e": "MNDWI amplifies the water signal and suppresses noise from built-up areas, useful for mapping floods and wetlands."
@@ -1281,7 +1281,7 @@ QDB_EN[17] = {
       "q": "Hyperspectral spectroscopy differs from multispectral imaging in that it offers:",
       "opts": [
         "Better spatial resolution, allowing smaller objects to be distinguished",
-        "Hundreds of contiguous bands, allowing minerals to be identified from their full reflectance spectrum",
+        "Many narrow contiguous spectral bands.",
         "Better temporal resolution thanks to more frequent revisits",
         "The use of active sensors such as synthetic aperture radar"
       ],
@@ -1445,7 +1445,7 @@ QDB_EN[17] = {
       "uid": "en-17-032",
       "q": "The concept of a digital twin of the Earth's surface combines:",
       "opts": [
-        "Multi-source satellite data, physical models, and AI, for a continuous, up-to-date representation of the territory",
+        "Observations and models updated to represent a territory.",
         "Only airborne LiDAR data, with no integration of other satellite sources",
         "Archived historical satellite images, with no updating or model integration whatsoever",
         "Static 3D geological models, established once and for all and never updated"
@@ -1873,7 +1873,7 @@ QDB_EN[17] = {
       "opts": [
         "Being limited exclusively to satellite images with very low spatial resolution",
         "Systematically ignoring the texture information present in the processed image",
-        "Segmenting the image into homogeneous objects before classification, exploiting shape, texture, and context",
+        "Classifies segments using their shape, texture and context.",
         "Necessarily requiring SAR radar data in addition to optical data"
       ],
       "c": 2,

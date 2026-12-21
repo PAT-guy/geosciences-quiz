@@ -1109,7 +1109,7 @@ QDB_EN[9] = {
       "q": "The metallurgical recovery of a sulfide copper ore by flotation is optimized by:",
       "opts": [
         "Only the pulp temperature, without adjustment of pH or reagents",
-        "Adjustment of pH, reagents (collector, frother, depressants) and grind fineness according to mineralogy",
+        "Grinding and reagent conditions adapted to the ore.",
         "Only the rotation speed of the flotation cells, without reagent dosing",
         "The water/solid ratio only, independent of the chemistry of the reagents used"
       ],
@@ -1430,7 +1430,7 @@ QDB_EN[9] = {
         "Planned dilution concerns only hard-rock stopes; unplanned dilution applies only to soft-rock mines",
         "Planned dilution is always < 5% in modern mines; unplanned dilution systematically exceeds 20%",
         "Planned dilution increases processing costs; unplanned dilution improves metallurgical recovery",
-        "Planned dilution is built into the resource model (halo, wall rock); unplanned dilution is accidental (poorly controlled blasting)"
+        "Planned dilution is allowed for; unplanned dilution exceeds expectations."
       ],
       "c": 3,
       "e": "Planned dilution: included in the mining model (wall rock, blast leftovers). Unplanned dilution: excessive breakage → overbreak."

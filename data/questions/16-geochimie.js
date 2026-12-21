@@ -431,7 +431,7 @@ QDB[16] = {
         "Ajoutant du Mg²⁺ aux océans par lessivage direct et continu de la croûte océanique altérée",
         "N'influençant que très marginalement le cycle global du magnésium dans les océans modernes",
         "Précipitant du Mg uniquement sous forme de carbonates de magnésium en contexte évaporitique côtier",
-        "Extrayant Mg²⁺ de l'eau de mer dans les systèmes hydrothermaux chauds (T > 200°C) — les fluides émis sont appauvris en Mg²⁺"
+        "Retirant le magnésium de l’eau de mer lors des réactions à haute température."
       ],
       "c": 3,
       "e": "Les systèmes hydrothermaux des dorsales consomment ~2 Tmol Mg/an de l'eau de mer par transformation minérale (chlorite, smectite)."
@@ -452,7 +452,7 @@ QDB[16] = {
       "uid": "fr-16-038",
       "q": "Le facteur d'enrichissement (EF) d'un métal dans les sédiments est calculé par :",
       "opts": [
-        "EF = (Métal/Al)_échantillon / (Métal/Al)_croûte — EF > 10 indique un enrichissement anthropique ou hydrothermal significatif",
+        "Le rapport métal/référence de l’échantillon normalisé au fond choisi.",
         "EF = teneur absolue du métal dans l'échantillon, exprimée directement en parties par million",
         "EF = rapport simple entre la teneur en métal et celle en silicium de l'échantillon analysé",
         "EF = rapport simple entre la teneur en métal et celle en fer total de l'échantillon analysé"
@@ -478,7 +478,7 @@ QDB[16] = {
       "opts": [
         "Un enrichissement en surface, lié directement à l'activité photosynthétique intense du phytoplancton",
         "Une distribution parfaitement uniforme sur toute la colonne d'eau océanique, sans aucun gradient vertical",
-        "Un enrichissement en profondeur (reminéralisation biologique), une anomalie Ce négative et un gradient ETRL/ETRH depuis les marges",
+        "Des variations avec la profondeur et des fractionnements sensibles aux processus redox.",
         "Un profil identique à celui du shale moyen (PAAS), sans fractionnement océanique ni anomalie de cérium"
       ],
       "c": 2,
@@ -598,7 +598,7 @@ QDB[16] = {
       "uid": "fr-16-050",
       "q": "Le seuil de fond géochimique (background threshold) en prospection minière est classiquement estimé statistiquement par :",
       "opts": [
-        "La moyenne (log) plus deux écarts-types, en supposant une distribution log-normale des teneurs de fond",
+        "La moyenne logarithmique augmentée de deux écarts-types, sous l’hypothèse log-normale.",
         "La valeur maximale absolue mesurée sur l'ensemble du jeu de données",
         "La médiane brute, sans aucun traitement statistique de la distribution",
         "La valeur minimale mesurée dans la zone d'étude prospectée"
@@ -685,7 +685,7 @@ QDB[16] = {
         "Uniquement la couleur des sédiments, observée à l'œil nu directement sur la carotte prélevée",
         "La teneur en CaCO₃ uniquement, sans aucune considération des éléments traces redox-sensibles",
         "Les assemblages de foraminifères benthiques uniquement, sans aucune donnée géochimique associée",
-        "Les teneurs en métaux redox-sensibles (Mo, V, U) enrichis en conditions anoxiques et le rapport S/C (pyrite/carbone organique)"
+        "Des éléments sensibles au redox et les relations entre soufre et carbone."
       ],
       "c": 3,
       "e": "Mo et V s'enrichissent en conditions euxiniques (H₂S + anoxique) par 10–1000× vs eaux oxiques — traceurs puissants de l'oxydo-réduction paléo-océanique."
@@ -695,7 +695,7 @@ QDB[16] = {
       "q": "La géothermométrie des inclusions fluides utilise :",
       "opts": [
         "La température de congélation uniquement, sans aucune mesure de la température d'homogénéisation",
-        "La température d'homogénéisation Th (retour à une phase) comme minimum T de piégeage, corrigée de la pression pour obtenir T réelle",
+        "La température d’homogénéisation, interprétée avec les conditions de pression.",
         "Le rapport gaz/liquide de l'inclusion, mesuré visuellement au microscope optique à platine chauffante",
         "La composition isotopique des inclusions, déterminée par spectrométrie de masse à haute résolution"
       ],
@@ -719,7 +719,7 @@ QDB[16] = {
       "q": "Le modèle AFC (Assimilation-Fractional Crystallization) de DePaolo (1981) est modélisé par :",
       "opts": [
         "La seule cristallisation fractionnée du magma, sans aucune considération d'assimilation crustale associée à ce processus",
-        "Les équations couplant la cristallisation fractionnée et l'assimilation de la croûte pour prédire les évolutions isotopiques (Sr, Nd) et géochimiques",
+        "Des bilans couplant assimilation et cristallisation fractionnée.",
         "L'assimilation crustale seule, sans aucun couplage thermique ni chimique avec la cristallisation du magma parent",
         "Les équations de Rayleigh uniquement, appliquées à la cristallisation fractionnée simple, sans terme d'assimilation crustale"
       ],
@@ -806,7 +806,7 @@ QDB[16] = {
       "opts": [
         "Uniquement le transport advectif de l'eau, sans aucune réaction chimique associée",
         "Exclusivement la géophysique de subsurface, sans lien avec la chimie des fluides",
-        "La cinétique des réactions minérales, le transport advectif-dispersif et parfois les processus biologiques couplés",
+        "Le transport des solutés et les réactions couplées dans le milieu.",
         "Uniquement l'équilibre thermodynamique instantané, sans aucune considération cinétique"
       ],
       "c": 2,
@@ -901,7 +901,7 @@ QDB[16] = {
       "q": "La modélisation du cycle géochimique du carbone à long terme (GEOCARB III) est sensible à :",
       "opts": [
         "Uniquement l'activité volcanique globale, sans considération d'aucun autre paramètre géologique",
-        "La paléogéographie (position des continents influençant l'altération), le CO₂ volcanique et le retour des carbonates en subduction",
+        "Les flux volcaniques, l’altération et les échanges entre réservoirs.",
         "Uniquement l'altération silicatée continentale, indépendamment de la paléogéographie et du volcanisme",
         "La seule évolution de la couverture végétale terrestre au cours du Phanérozoïque récent"
       ],
@@ -937,7 +937,7 @@ QDB[16] = {
       "q": "La géochimie des inclusions vitreuses dans les olivines de MORB permet de contraindre :",
       "opts": [
         "Uniquement la température de formation du cristal hôte au moment précis du piégeage",
-        "La composition des magmas primaires avant dégazage, capturant des volatils (H₂O, CO₂, S, Cl) absents des laves dégazées",
+        "Les compositions du liquide et de ses volatils avant une partie du dégazage.",
         "La composition du manteau source sans tenir compte des éléments volatils dissous",
         "L'âge du magma piégé, déterminé à partir des isotopes radiogéniques présents dans l'inclusion"
       ],
@@ -1085,7 +1085,7 @@ QDB_EN[16] = {
       "uid": "en-16-008",
       "q": "Stable sulfur isotopes (δ³⁴S) allow one to distinguish:",
       "opts": [
-        "Meteoritic sulfur (δ³⁴S ≈ 0‰) from reduced biogenic sulfur (δ³⁴S < −10‰) and oxidized modern marine sulfur (δ³⁴S ≈ +20‰)",
+        "Sulfur sources and transformations with distinct isotope fractionation.",
         "Only volcanic sources, with no possible distinction from other terrestrial sulfur reservoirs",
         "Only evaporite deposits, to the exclusion of any other biogenic or magmatic sulfur origin",
         "Sources of dissolved oxygen in water, deduced from associated oxygen isotope fractionation"
@@ -1146,7 +1146,7 @@ QDB_EN[16] = {
       "q": "Trace-element geochemistry distinguishes MORB from OIB by:",
       "opts": [
         "OIB are always richer in SiO₂ than MORB, regardless of geographic location",
-        "OIB have higher Nb/Y and Zr/Y ratios and more enriched rare-earth spectra — a signature of a less depleted mantle source (plume)",
+        "Trace-element patterns reflecting distinct sources and melting histories.",
         "MORB carry more incompatible elements than OIB, contrary to the usual observed data",
         "MORB and OIB are geochemically identical in every respect, the distinction being purely tectonic"
       ],
@@ -1341,7 +1341,7 @@ QDB_EN[16] = {
       "q": "Fluid-inclusion geothermometry uses:",
       "opts": [
         "Only freezing temperature, without any measurement of homogenization temperature",
-        "The homogenization temperature Th (return to a single phase) as a minimum trapping temperature, pressure-corrected to obtain the true T",
+        "Homogenization temperature interpreted with trapping pressure.",
         "The gas/liquid ratio of the inclusion, measured visually under an optical microscope with a heating stage",
         "The isotopic composition of the inclusions, determined by high-resolution mass spectrometry"
       ],
@@ -1355,7 +1355,7 @@ QDB_EN[16] = {
       "uid": "en-16-026",
       "q": "A positive Ce anomaly in Neoproterozoic marine sediments indicates:",
       "opts": [
-        "Oxygen depletion of bottom waters (Ce³⁺ is stable under reducing conditions, unlike Ce⁴⁺, which precipitates under oxic conditions)",
+        "Redox processes that require the analyzed phase to be specified.",
         "Enrichment in light rare earth elements relative to heavy rare earth elements in the spectrum analyzed",
         "A direct volcanic source, with no influence from the redox potential of the water column",
         "A warm paleoclimate, entirely independent of the water column's oxygenation state"
@@ -1372,7 +1372,7 @@ QDB_EN[16] = {
       "opts": [
         "Independent of the total pressure exerted on the magmatic system, unlike other volatiles",
         "Proportional only to magma temperature, with no dependence on pressure",
-        "Proportional to the partial pressure of CO₂ (P_CO₂): at high pressure it remains dissolved, at low pressure it exsolves",
+        "Related to CO₂ pressure under conditions where Henry’s approximation applies.",
         "Controlled only by the overall chemical composition of the magma, independent of pressure"
       ],
       "c": 2,
@@ -1417,7 +1417,7 @@ QDB_EN[16] = {
       "opts": [
         "Surface enrichment, directly linked to intense phytoplankton photosynthetic activity",
         "A perfectly uniform distribution throughout the water column, with no vertical gradient",
-        "Enrichment at depth (biological remineralization), a negative Ce anomaly, and an LREE/HREE gradient away from the margins",
+        "Depth-related enrichment and redox-sensitive fractionation.",
         "A profile identical to average shale (PAAS), with no oceanic fractionation or cerium anomaly"
       ],
       "c": 2,
@@ -1785,7 +1785,7 @@ QDB_EN[16] = {
       "uid": "en-16-058",
       "q": "The dissolved silica geothermometer, used on thermal waters, relies on the principle that:",
       "opts": [
-        "The solubility of silica increases with the temperature of the deep reservoir water",
+        "Temperature-dependent silica solubility.",
         "Silica is totally insoluble in water, at any temperature",
         "The silica content systematically decreases with depth",
         "Silica never reacts with groundwater, at any temperature"
@@ -1884,7 +1884,7 @@ QDB_EN[16] = {
       "q": "In a reactive transport model in porous media, the retardation factor (R) of a metallic contaminant mainly depends on:",
       "opts": [
         "The Darcy velocity of regional groundwater flow only",
-        "The solid-liquid partition coefficient (Kd) and the porosity/bulk density of the medium",
+        "Partitioning and the ratio of solid mass to pore water.",
         "The groundwater temperature measured on site exclusively",
         "The electrical conductivity of the interstitial water only"
       ],
@@ -1984,7 +1984,7 @@ QDB_EN[16] = {
         "Exclusively the deep saturated zone of a regional confined aquifer",
         "Only the subduction zone where deep oceanic crust is recycled",
         "A purely conceptual and theoretical zone with no link to field observatories",
-        "The interface between rock, soil, vegetation and atmosphere, where weathering and hydrology are coupled"
+        "The interacting near-surface system of rock, soil, water, life and air."
       ],
       "c": 3,
       "e": "The \"critical zone\" (a concept formalized by the NRC in 2001) encompasses the entire system from unweathered bedrock to the vegetation canopy: an integrative framework for environmental observatories studying rock-soil-water-life couplings."

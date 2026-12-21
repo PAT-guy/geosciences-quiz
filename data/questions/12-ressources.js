@@ -658,7 +658,7 @@ QDB[12] = {
       "uid": "fr-12-055",
       "q": "Une courbe teneur-tonnage (grade-tonnage curve), construite à partir du modèle de blocs d'un gisement, sert à :",
       "opts": [
-        "Représenter l'évolution du tonnage exploitable et de la teneur moyenne associée selon différentes teneurs de coupure",
+        "L’effet de la teneur de coupure sur tonnage et teneur moyenne.",
         "Calculer directement le prix de vente futur du métal sur les marchés internationaux",
         "Déterminer la durée de vie exacte de la mine indépendamment du rythme de production choisi",
         "Mesurer la variance d'estimation du krigeage utilisé pour construire le modèle de blocs"
@@ -817,7 +817,7 @@ QDB[12] = {
       "q": "La datation Re-Os appliquée à la molybdénite (MoS₂) est particulièrement utile en métallogénie des porphyres car :",
       "opts": [
         "Elle mesure l'âge de la roche encaissante sédimentaire, indépendamment de tout événement hydrothermal",
-        "Elle date directement l'événement de minéralisation lui-même, la molybdénite étant peu sensible à la réouverture thermique ultérieure",
+        "Elle contraint l’âge de cristallisation de la molybdénite.",
         "Elle nécessite un standard de calibration commun avec la méthode K-Ar, rendant les deux méthodes redondantes",
         "Elle s'applique uniquement aux gisements de plus de 2 milliards d'années, comme les BIF précambriens"
       ],
@@ -900,7 +900,7 @@ QDB[12] = {
       "uid": "fr-12-075",
       "q": "La modélisation numérique de la convection hydrothermale dans la croûte, utilisée pour comprendre la formation des gisements, s'appuie notamment sur :",
       "opts": [
-        "Le nombre de Rayleigh, qui exprime le rapport entre forces de flottabilité thermique et effets dissipatifs (viscosité, diffusivité)",
+        "Le rapport entre flottabilité thermique et mécanismes de dissipation.",
         "Le nombre de Reynolds uniquement, décrivant exclusivement les écoulements turbulents en système ouvert",
         "Une hypothèse de perméabilité nulle de la croûte, la convection étant purement conductive dans ces modèles",
         "Le seul gradient géothermique régional, indépendamment de toute propriété hydraulique de la roche"
@@ -1325,7 +1325,7 @@ QDB_EN[12] = {
       "uid": "en-12-024",
       "q": "Extractive metallurgy of a porphyry copper ore typically follows:",
       "opts": [
-        "Crushing/grinding → flotation (Cu concentrate 25–35%) → pyrometallurgical smelting → electrolytic refining (Cu 99.99%)",
+        "Comminution, concentration, smelting and refining for typical sulfide ores.",
         "Direct leaching with sulfuric acid, without any grinding or flotation concentration step",
         "Direct smelting of the raw, unground ore, sent as is into the pyrometallurgical furnace",
         "Gravity separation of dense particles followed by chlorination to extract the copper"
@@ -1603,7 +1603,7 @@ QDB_EN[12] = {
       "uid": "en-12-043",
       "q": "Geologically, a mineral is distinguished from a rock in that:",
       "opts": [
-        "A mineral is a naturally occurring solid with a defined chemical composition, while a rock is an assemblage of minerals",
+        "A mineral is a natural solid constituent; a rock is an aggregate.",
         "A rock is always composed of a single type of mineral, unlike ore, which contains several",
         "A mineral can only exist in a liquid state prior to crystallization, unlike solid rock",
         "Rock refers only to sedimentary formations, while mineral refers to igneous formations"
@@ -1617,7 +1617,7 @@ QDB_EN[12] = {
       "opts": [
         "Crystallize first in early ferromagnesian minerals such as olivine",
         "Are preferentially expelled toward the oceanic crust during submarine volcanism",
-        "Become concentrated in the residual liquid because they are poorly incorporated into the first minerals formed",
+        "Concentrate in the remaining melt.",
         "Precipitate immediately as metal sulfides as soon as crystallization begins"
       ],
       "c": 2,
@@ -2053,7 +2053,7 @@ QDB_EN[12] = {
       "uid": "en-12-080",
       "q": "Numerical modeling of hydrothermal convection in the crust, used to understand deposit formation, notably relies on:",
       "opts": [
-        "The Rayleigh number, which expresses the ratio between thermal buoyancy forces and dissipative effects (viscosity, diffusivity)",
+        "The balance of thermal buoyancy and dissipative processes.",
         "The Reynolds number alone, describing exclusively turbulent flows in an open system",
         "An assumption of zero crustal permeability, with convection being purely conductive in these models",
         "The regional geothermal gradient alone, independent of any hydraulic property of the rock"

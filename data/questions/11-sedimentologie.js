@@ -246,7 +246,7 @@ QDB[11] = {
       "uid": "fr-11-021",
       "q": "Les roches évaporitiques (comme le gypse ou le sel gemme) se forment par :",
       "opts": [
-        "La précipitation de minéraux lors de l'évaporation intense d'une eau confinée sursaturée en sels",
+        "La précipitation de sels lorsque l’évaporation concentre l’eau.",
         "L'accumulation de débris de coquilles dans un lagon peu profond",
         "Le refroidissement d'une lave basaltique au contact de l'eau de mer",
         "La fonte de glaciers continentaux libérant des sédiments fins"
@@ -404,7 +404,7 @@ QDB[11] = {
       "uid": "fr-11-034",
       "q": "Par rapport à un delta, un estuaire se caractérise par :",
       "opts": [
-        "Une domination des processus marins et tidaux sur les apports fluviatiles, sans progradation nette du littoral",
+        "Un embouchure envahie par la mer où se mêlent influences fluviales et marines.",
         "Une absence totale d'eau salée dans le système, quelle que soit la marée observée",
         "Une formation qui n'existe qu'en climat aride et chaud, jamais ailleurs",
         "Un caractère strictement continental, totalement dépourvu de toute influence marine"
@@ -476,7 +476,7 @@ QDB[11] = {
       "uid": "fr-11-040",
       "q": "Les varves lacustres, alternances de lits clairs et sombres, enregistrent typiquement :",
       "opts": [
-        "Des cycles saisonniers annuels : lit clair estival plus grossier, lit sombre hivernal plus fin et organique",
+        "Des cycles annuels de dépôt lorsque l’origine saisonnière est démontrée.",
         "Des cycles de marée bi-journaliers, comparables au rythme d'alternance flot-jusant",
         "Des impacts météoritiques répétés frappant régulièrement le fond du lac",
         "Une phase unique de dépôt, sans aucune répétition cyclique dans le temps"
@@ -623,7 +623,7 @@ QDB[11] = {
       "q": "Une discordance angulaire (angular unconformity) se distingue d'une paraconformité (disconformity) par :",
       "opts": [
         "Une absence totale et vérifiable de toute lacune de temps dans le cas de la discordance angulaire",
-        "Un angle net entre couches basculées sous-jacentes et couches sub-horizontales sus-jacentes, contrairement à la paraconformité (couches parallèles)",
+        "Des orientations différentes des couches de part et d’autre de la surface.",
         "Une paraconformité implique nécessairement un épisode de magmatisme associé, contrairement à la discordance angulaire",
         "Une discordance angulaire ne peut jamais se former en dehors d'un contexte marin profond"
       ],
@@ -671,7 +671,7 @@ QDB[11] = {
       "q": "Le coefficient de Dykstra-Parsons, utilisé en caractérisation de réservoir, quantifie :",
       "opts": [
         "La maturité thermique de la matière organique contenue dans la roche mère associée",
-        "L'hétérogénéité verticale de perméabilité d'un réservoir stratifié, via la distribution statistique des valeurs de k",
+        "La dispersion des valeurs de perméabilité.",
         "La porosité totale moyenne du réservoir, sans tenir compte d'aucune variation spatiale",
         "Le rapport volumétrique eau/huile en place dans le réservoir avant toute exploitation"
       ],
@@ -1130,7 +1130,7 @@ QDB_EN[11] = {
       "uid": "en-11-011",
       "q": "Eogenetic diagenesis differs from mesogenesis in that:",
       "opts": [
-        "Eogenesis operates near the surface under the influence of meteoric waters; mesogenesis operates at depth with formation waters",
+        "Shallow early alteration differs from burial diagenesis.",
         "Mesogenesis is systematically more recent in geological time than eogenesis",
         "Eogenesis involves only mechanical compaction, without any dissolution or cementation",
         "Mesogenesis operates precisely at the water-sediment interface, within the first few centimeters"
@@ -1265,7 +1265,7 @@ QDB_EN[11] = {
       "uid": "en-11-020",
       "q": "Walther's Law states that:",
       "opts": [
-        "Facies superposed vertically correspond to environments that were laterally adjacent at the time of deposition",
+        "Successive conformable facies reflect laterally adjacent environments.",
         "The oldest sediments are always located at the base, regardless of any deformation",
         "Mechanical compaction is strictly proportional to the burial depth reached",
         "Facies of the same color necessarily share the same depositional age"
@@ -1433,7 +1433,7 @@ QDB_EN[11] = {
         "The early Sun was actually hotter than today, explaining the presence of liquid water",
         "Precambrian sedimentary archives simply do not exist prior to 2.5 billion years ago",
         "The Earth was entirely covered in ice during the Precambrian, preventing any stable liquid water",
-        "Despite a Sun ~30% less luminous 4 Gyr ago, sedimentary archives indicate liquid water, requiring a strong greenhouse effect"
+        "Evidence of liquid water under a fainter Sun."
       ],
       "c": 3,
       "e": "High levels of CO₂, CH₄, and N₂ (pressure ~2× the present value) would have kept temperatures above 0°C despite the weaker solar output."
@@ -1848,7 +1848,7 @@ QDB_EN[11] = {
       "q": "The Net-to-Gross (N/G) of a sedimentary reservoir corresponds to the ratio of:",
       "opts": [
         "Total reservoir volume to its pore volume occupied by hydrocarbons",
-        "Cumulative thickness of useful reservoir rock to the total gross thickness of the studied series",
+        "Net reservoir thickness divided by gross interval thickness.",
         "Horizontal permeability to vertical permeability (kv/kh anisotropy)",
         "Total porosity to effective connected porosity of the reservoir"
       ],

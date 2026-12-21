@@ -1132,7 +1132,7 @@ QDB_EN[5] = {
       "opts": [
         "The unconfined water table always crops out near the topographic surface, whereas the confined aquifer is necessarily deep",
         "The unconfined water table cannot be exploited by pumping, unlike the confined aquifer, which can",
-        "The unconfined water table has a free surface in contact with air; the confined aquifer is under pressure, sandwiched between two impermeable layers",
+        "An unconfined aquifer has a water table rather than a fully confined saturated pressure surface.",
         "The unconfined water table always contains freshwater, whereas the confined aquifer would contain saline water"
       ],
       "c": 2,
@@ -2176,7 +2176,7 @@ QDB_EN[5] = {
         "Only the vertical permeability Kz of the semi-permeable layer (aquitard) between the two aquifers",
         "The horizontal hydraulic gradient between the two aquifers, independent of the aquitard's properties",
         "Only the total porosity φ of the aquitard, unrelated to its vertical permeability Kz'",
-        "The hydraulic resistance c = b'/Kz' of the aquitard and the leakage coefficient α = Kz'/(b'S'), which together define the exchanges"
+        "The aquitard’s thickness and vertical hydraulic conductivity."
       ],
       "c": 3,
       "e": "Leaky (semi-confined) model: qz = Δh/c with c = b'/Kz'. Jacob & Hantush (1954). α = Kz'/(S'b')."

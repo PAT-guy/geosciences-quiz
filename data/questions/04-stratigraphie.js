@@ -841,10 +841,10 @@ QDB[4] = {
         "±1 Ma de précision uniforme sur l'ensemble du Phanérozoïque, sans variation",
         "±100 ka de précision, mais uniquement applicable au Pléistocène récent",
         "±500 ka de précision, limitée aux séries sédimentaires du Mésozoïque",
-        "±20 ka sur les 65 derniers Ma, en calibrant les cycles sédimentaires sur les solutions orbitales de Laskar"
+        "Une résolution pouvant atteindre quelques dizaines de milliers d’années dans les séquences favorables."
       ],
       "c": 3,
-      "e": "L'ATS (Pälike, Hilgen, Laskar) combine cyclostratigraphie et radiochronologie U-Pb sur tephra pour créer une échelle de temps flottante ancrée sur les datations radiométriques."
+      "e": "L’astrochronologie identifie des cycles orbitaux dans des archives sédimentaires. Sa précision dépend de la qualité du signal, des hiatus et des solutions orbitales. Une précision uniforme de ±20 ka sur 65 Ma ne peut pas être garantie."
     },
     {
       "uid": "fr-04-071",
@@ -986,11 +986,11 @@ QDB[4] = {
       "opts": [
         "Uniquement l'âge magmatique global du pluton sans résolution des héritages ni surcroissances",
         "L'altération hydrothermale uniquement, via les altérations des zones externes des zircons détritiques",
-        "Les zones de croissance d'un cristal pour distinguer héritages (cœur), croissances métamorphiques (manteau) et magmatiques (bordure)",
+        "Des différences d’âge très fines entre fractions de zircon soigneusement sélectionnées.",
         "L'âge de dépôt du sédiment par datation U-Pb des zircons détritiques dans les grès et arkoses"
       ],
       "c": 2,
-      "e": "La méthode CA-ID-TIMS distingue les zones de croissance d'un zircon (héritages, croissances magmatiques et métamorphiques) avec une précision de ±0,1-0,5 Ma. CA-ID-TIMS : après abrasion chimique, révèle noyaux hérités, croissance magmatique primaire et surcroissances métamorphiques."
+      "e": "La CA-ID-TIMS peut fournir des âges U-Pb très précis sur des grains ou fragments de zircon. Distinguer les domaines de croissance nécessite une caractérisation préalable et un échantillonnage adapté. Ce n’est pas à elle seule une méthode de cartographie spatiale cœur–bordure."
     },
     {
       "uid": "fr-04-083",

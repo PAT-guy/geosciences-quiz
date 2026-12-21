@@ -1688,7 +1688,7 @@ QDB_EN[21] = {
       "q": "Paleomagnetism confirmed plate tectonics thanks to the work of:",
       "opts": [
         "Marie Curie, for her work on the natural radioactivity of rocks and its later use in isotopic dating, contrary to what the currently available data suggest",
-        "Patrick Blackett and Keith Runcorn (paleomagnetic measurements showing polar wander), and then Fred Vine and Drummond Matthews (1963, symmetric magnetic anomalies of mid-ocean ridges)",
+        "Researchers linking apparent polar wander and magnetic seafloor stripes.",
         "Arthur Holmes, for his radiometric dating method applied to the oldest rocks known at the time, a minority view in the historiography of science",
         "Harold Jeffreys, a physicist who firmly opposed continental drift until the very end of his scientific career"
       ],

@@ -548,7 +548,7 @@ QDB[1] = {
       "uid": "fr-01-046",
       "q": "La cristallisation fractionnée d'un magma basaltique produit successivement :",
       "opts": [
-        "Des minéraux précoces mafiques puis un liquide résiduel généralement plus différencié.",
+        "Des cristaux précoces appauvris en éléments incompatibles et un liquide résiduel enrichi.",
         "Granodiorite → diorite → gabbro → dunite, ordre inversé",
         "Rhyolite → dacite → andésite → basalte, ordre inversé",
         "Péridotite → pyroxénite → norite → gabbro, uniquement"
@@ -997,7 +997,7 @@ QDB[1] = {
       "q": "La magnétite (Fe₃O₄) dans les roches magmatiques est utilisée pour :",
       "opts": [
         "La datation U-Pb du minéral hôte, uniquement, sans autre usage",
-        "L’enregistrement d’une aimantation pendant le refroidissement sous la température de Curie.",
+        "Le paléomagnétisme enregistré sous la température de Curie.",
         "La détermination directe de la fugacité d'oxygène ou de CO₂",
         "La reconstitution indirecte des paléo-pressions subies"
       ],
@@ -1195,7 +1195,7 @@ QDB_EN[1] = {
       "opts": [
         "Granite always contains more modal biotite",
         "Granodiorite is always richer in quartz",
-        "The relative abundance of alkali feldspar and plagioclase in the QAPF classification.",
+        "The QAPF ratio of alkali feldspar to total feldspar.",
         "Granite always forms at greater depth"
       ],
       "c": 2,
@@ -1313,7 +1313,7 @@ QDB_EN[1] = {
       "uid": "en-01-020",
       "q": "The amphibolite facies in regional metamorphism corresponds to conditions of:",
       "opts": [
-        "T 500–700°C, P 0.3–1.2 GPa: hornblende + plagioclase, without glaucophane or lawsonite",
+        "Amphibole and plagioclase-bearing assemblages at intermediate to high temperature.",
         "T < 300°C and P < 0.4 GPa, diagenetic-grade conditions",
         "T > 800°C and P > 2 GPa, extreme deep-subduction conditions",
         "T 400–500°C and P 1.5–2.5 GPa, cold subduction gradient"
@@ -1540,7 +1540,7 @@ QDB_EN[1] = {
       "uid": "en-01-035",
       "q": "Partial anatexis of a metagraywacke preferentially produces:",
       "opts": [
-        "A two-mica granitic magma (S-type), from the melting of muscovite, quartz, and plagioclase",
+        "A crust-derived granitic melt enriched in fusible components.",
         "A basaltic magma produced by adiabatic mantle decompression",
         "A dacitic magma produced by partial melting of pyroxenes",
         "A rhyolitic magma, only in a continental rift setting"
@@ -1555,7 +1555,7 @@ QDB_EN[1] = {
       "uid": "en-01-036",
       "q": "Gabbro is distinguished from basalt only by:",
       "opts": [
-        "Texture: gabbro is coarse-grained (plutonic), basalt is microlitic (volcanic)",
+        "Intrusive coarse-grained versus extrusive fine-grained textures.",
         "Chemical composition: gabbro is richer in SiO₂",
         "Gabbro always contains olivine, basalt never does",
         "Gabbro forms only in continental rifts"
@@ -1618,7 +1618,7 @@ QDB_EN[1] = {
         "Only the total silica (SiO₂) content of the rock",
         "Only the respective Fe and Mg contents",
         "Only the observed texture of the volcanic rock",
-        "The (Na₂O+K₂O) sum versus SiO₂, separating alkaline and sub-alkaline series"
+        "Total alkalis plotted against silica."
       ],
       "c": 3,
       "e": "The TAS diagram (Le Bas et al. 1986) is the IUGS standard for naming lavas based on major-element geochemical analyses."
@@ -1737,13 +1737,13 @@ QDB_EN[1] = {
       "uid": "en-01-048",
       "q": "The garnet-pyroxene geobarometer uses:",
       "opts": [
-        "The Fe-Mg exchange between garnet and clinopyroxene, calibrated against pressure (Krogh 1988)",
+        "Pressure-sensitive mineral equilibria involving garnet and pyroxene.",
         "Only the aluminum content of the pyroxene, without the garnet",
         "Only the calcium content of the garnet, without the pyroxene",
         "The simple Mg/Fe ratio of the garnet, independent of the pyroxene"
       ],
       "c": 0,
-      "e": "Geothermobarometers (garnet-biotite for T, garnet-plagioclase-Al₂SiO₅-quartz for P) are the fundamental tools of quantitative metamorphic petrology."
+      "e": "The Fe–Mg exchange between garnet and clinopyroxene is mainly a thermometer. Pressure estimates require pressure-sensitive equilibria or calibrated compositional relationships, with temperature taken into account."
     },
     {
       "tid": 1,
@@ -1814,7 +1814,7 @@ QDB_EN[1] = {
       "opts": [
         "T > 500°C and P < 0.3 GPa, contact-facies conditions",
         "T < 400°C and P > 2 GPa, eclogite-facies conditions",
-        "T > 750°C and P 0.6–1.5 GPa, without biotite or muscovite, with garnet and pyroxene",
+        "High-temperature metamorphism commonly marked by pyroxene-bearing assemblages.",
         "T > 900°C only, regardless of the pressure applied"
       ],
       "c": 2,
@@ -1830,7 +1830,7 @@ QDB_EN[1] = {
         "Only an increase in silica content",
         "A decrease in the ⁸⁷Sr/⁸⁶Sr isotopic ratio",
         "A joint enrichment in nickel and chromium",
-        "An increase in ⁸⁷Sr/⁸⁶Sr, a drop in εNd, and a negative Nb-Ta anomaly"
+        "Isotopic and trace-element shifts toward the assimilated crustal composition."
       ],
       "c": 3,
       "e": "Crustal contamination (AFC, DePaolo 1981) modifies Sr-Nd-Pb isotopes and the Nb/La, Th/Nb, Ce/Pb ratios — a signature identifiable in intracontinental basalts."
