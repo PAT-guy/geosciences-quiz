@@ -6,7 +6,7 @@ QDB[0] = {
       "opts": [
         "5",
         "9",
-        "7",
+        "7 sur l’échelle de Mohs.",
         "3"
       ],
       "c": 2,
@@ -17,7 +17,7 @@ QDB[0] = {
       "q": "Quel minéral est le plus tendre sur l'échelle de Mohs ?",
       "opts": [
         "Le gypse (dureté 2)",
-        "Le talc (dureté 1)",
+        "Le talc.",
         "La calcite (dureté 3)",
         "La fluorite (dureté 4)"
       ],
@@ -30,7 +30,7 @@ QDB[0] = {
       "opts": [
         "Le cuivre (Cu)",
         "Le zinc (Zn)",
-        "Le fer (Fe)",
+        "Le fer.",
         "Le plomb (Pb)"
       ],
       "c": 2,
@@ -43,7 +43,7 @@ QDB[0] = {
         "5",
         "6",
         "8",
-        "7"
+        "Sept systèmes."
       ],
       "c": 3,
       "e": "Il existe 7 systèmes cristallins : cubique, tétragonal, orthorhombique, monoclinique, triclinique, hexagonal et trigonal."
@@ -55,7 +55,7 @@ QDB[0] = {
         "Sa couleur apparente, contrôlée par les impuretés chromophores et les transitions d-d des métaux",
         "Sa résistance à la rayure, quantifiée par l'échelle de Mohs (1=talc à 10=diamant)",
         "Son éclat en surface polie : adamantin (n>2), vitreux (n=1,4-1,9), métallique ou résineux",
-        "Sa tendance à se fracturer selon des plans cristallographiques définis liés au réseau"
+        "La rupture selon des plans cristallographiques privilégiés."
       ],
       "c": 3,
       "e": "Le clivage est la tendance d'un minéral à se fracturer préférentiellement selon des plans cristallographiques définis."
@@ -65,7 +65,7 @@ QDB[0] = {
       "q": "Quelle est la formule chimique de la calcite ?",
       "opts": [
         "Sulfate de calcium (CaSO₄)",
-        "Carbonate de calcium (CaCO₃)",
+        "CaCO₃.",
         "Fluorure de calcium (CaF₂)",
         "Silicate de calcium (CaSiO₃)"
       ],
@@ -78,7 +78,7 @@ QDB[0] = {
       "opts": [
         "Rouge rubis",
         "Bleu azur",
-        "Vert olive",
+        "Une teinte vert olive.",
         "Noir profond"
       ],
       "c": 2,
@@ -91,7 +91,7 @@ QDB[0] = {
         "Le quartz",
         "Le feldspath",
         "La pyrite",
-        "La calcite"
+        "La calcite, un carbonate."
       ],
       "c": 3,
       "e": "La calcite réagit vivement à HCl dilué en libérant du CO₂ gazeux."
@@ -103,7 +103,7 @@ QDB[0] = {
         "9, comme le corindon, rayé uniquement par le diamant",
         "8, comme la topaze, rayée par le corindon",
         "6, comme l'orthose, un feldspath potassique",
-        "10, la valeur maximale de l'échelle, non rayable"
+        "10 sur l’échelle de Mohs."
       ],
       "c": 3,
       "e": "Le diamant a une dureté de 10, le maximum de l'échelle de Mohs."
@@ -113,7 +113,7 @@ QDB[0] = {
       "q": "La malachite est un minéral de couleur :",
       "opts": [
         "Rouge",
-        "Verte",
+        "Une teinte verte.",
         "Bleue",
         "Jaune"
       ],
@@ -128,7 +128,7 @@ QDB[0] = {
       "opts": [
         "Les pyroxènes (inosilicates en chaîne simple)",
         "Les amphiboles (inosilicates en double chaîne)",
-        "Les micas (phyllosilicates en feuillets)",
+        "Les micas.",
         "Les feldspaths (tectosilicates à réseau 3D)"
       ],
       "c": 2,
@@ -141,7 +141,7 @@ QDB[0] = {
         "90°, angle du clivage des pyroxènes",
         "60° et 120°, valeurs arrondies erronées",
         "45° et 135°, angles d'un système orthorhombique",
-        "56° et 124°, angle réel des amphiboles"
+        "Environ 56° et 124°."
       ],
       "c": 3,
       "e": "Les amphiboles ont deux plans de clivage se croisant à 56° et 124°, distinguant des pyroxènes (90°)."
@@ -150,7 +150,7 @@ QDB[0] = {
       "uid": "fr-00-013",
       "q": "La série des plagioclases va de l'albite à :",
       "opts": [
-        "L'anorthite",
+        "L’anorthite, pôle calcique.",
         "L'orthose",
         "La sanidine",
         "L'adulaire"
@@ -163,7 +163,7 @@ QDB[0] = {
       "q": "Le polymorphisme désigne :",
       "opts": [
         "Plusieurs minéraux distincts partageant la même couleur",
-        "Même composition chimique, mais structures cristallines différentes",
+        "Une composition identique avec des structures différentes.",
         "Même structure cristalline, mais compositions chimiques différentes",
         "Minéraux distincts partageant la même dureté sur l'échelle de Mohs"
       ],
@@ -176,7 +176,7 @@ QDB[0] = {
       "opts": [
         "L'albite (plagioclase sodique)",
         "L'anorthite (plagioclase calcique)",
-        "L'orthose (feldspath potassique)",
+        "L’orthose, parmi les feldspaths potassiques.",
         "La jadéite (pyroxène sodique)"
       ],
       "c": 2,
@@ -189,7 +189,7 @@ QDB[0] = {
         "La dispersion selon la longueur d’onde",
         "La déviation à l’interface air–minéral",
         "La moyenne des indices de réfraction",
-        "L’écart entre les indices extrêmes"
+        "L’écart maximal entre indices optiques."
       ],
       "c": 3,
       "e": "La biréfringence δ = n_max - n_min. Elle contrôle les couleurs d'interférence observées en lumière polarisée analysée."
@@ -201,7 +201,7 @@ QDB[0] = {
         "Organisés en feuillets (phyllosilicates)",
         "Organisés en chaînes simples (inosilicates)",
         "Organisés en réseau tridimensionnel (tectosilicates)",
-        "Isolés, non reliés entre eux (nésosilicates)"
+        "Isolés les uns des autres."
       ],
       "c": 3,
       "e": "Les nésosilicates (olivine, grenats) ont des tétraèdres SiO₄ isolés, non connectés entre eux."
@@ -211,7 +211,7 @@ QDB[0] = {
       "q": "La fluorite (dureté 4) peut être rayée par :",
       "opts": [
         "L'ongle humain uniquement (dureté ~2,5)",
-        "Un couteau en acier (dureté ~5,5)",
+        "Un couteau d’acier suffisamment dur.",
         "Le quartz, silice pure de dureté 7",
         "La calcite (dureté 3, plus tendre)"
       ],
@@ -224,7 +224,7 @@ QDB[0] = {
       "opts": [
         "Hexagonaux, comme dans le quartz",
         "Rhomboédriques, comme la calcite",
-        "Cubiques, souvent striés en surface",
+        "De symétrie cubique.",
         "Octaédriques uniquement, jamais en cubes"
       ],
       "c": 2,
@@ -237,7 +237,7 @@ QDB[0] = {
         "Le quartz (SiO₂), système trigonal",
         "La calcite (CaCO₃), système trigonal",
         "Le plagioclase (série albite-anorthite)",
-        "Le feldspath potassique (orthose, sanidine)"
+        "Les feldspaths potassiques."
       ],
       "c": 3,
       "e": "La macle de Carlsbad est une macle de pénétration caractéristique des feldspaths potassiques (orthose, sanidine)."
@@ -250,7 +250,7 @@ QDB[0] = {
       "opts": [
         "Indice de réfraction et angle d'extinction observés en LPA",
         "Biréfringence et longueur d'onde de la lumière incidente",
-        "Espacement réticulaire (d) et angle de diffraction des rayons X",
+        "La distance interréticulaire et l’angle de diffraction.",
         "Dureté minérale et distance interatomique moyenne"
       ],
       "c": 2,
@@ -261,7 +261,7 @@ QDB[0] = {
       "q": "Les smectites se distinguent des illites par :",
       "opts": [
         "Une charge de couche interfoliaire plus élevée",
-        "Leur capacité à gonfler par hydratation interfoliaire",
+        "Le gonflement des espaces interfoliaires.",
         "Une teneur en silicium structurellement plus faible",
         "L'absence totale de substitution isomorphe dans le réseau"
       ],
@@ -274,7 +274,7 @@ QDB[0] = {
       "opts": [
         "Seuls les ions de rayon ionique strictement identique",
         "Seuls les ions de même charge peuvent se substituer",
-        "Une différence de rayon ionique ΔR < 15% et des charges proches",
+        "Des rayons suffisamment voisins et des charges compatibles.",
         "Une substitution impossible entre métaux et non-métaux"
       ],
       "c": 2,
@@ -287,7 +287,7 @@ QDB[0] = {
         "α = β = γ = 90°, trois axes égaux (cubique)",
         "α = β = 90°, γ = 120°, deux axes égaux (hexagonal)",
         "α ≠ β ≠ γ ≠ 90°, sans contrainte angulaire (triclinique)",
-        "α = γ = 90°, β ≠ 90°, un seul axe de symétrie d'ordre 2"
+        "Deux angles droits et un angle généralement oblique."
       ],
       "c": 3,
       "e": "Le système monoclinique : a≠b≠c, α=γ=90° mais β≠90°. Un seul axe de symétrie d'ordre 2."
@@ -296,7 +296,7 @@ QDB[0] = {
       "uid": "fr-00-025",
       "q": "Le NBO/T (Non-Bridging Oxygens per Tetrahedron) mesure :",
       "opts": [
-        "Le degré de polymérisation du liquide silicaté (NBO/T faible = visqueux)",
+        "La proportion d’oxygènes non pontants.",
         "La dureté relative des minéraux silicatés qui cristallisent",
         "La teneur en eau dissoute dans le liquide magmatique",
         "Le rapport atomique Si/Al de la phase silicatée fondue"
@@ -309,7 +309,7 @@ QDB[0] = {
       "q": "Les inclusions fluides L+V permettent de déterminer :",
       "opts": [
         "L'âge absolu de cristallisation du minéral hôte",
-        "Les conditions P-T de piégeage, déduites de Th et des isochores",
+        "Les conditions de piégeage et la composition des fluides.",
         "La composition élémentaire précise du fluide piégé",
         "La vitesse de cristallisation du minéral hôte"
       ],
@@ -322,11 +322,11 @@ QDB[0] = {
       "opts": [
         "La structure cristalline interne du minéral",
         "La biréfringence du minéral observée in situ",
-        "La composition chimique ponctuelle par fluorescence X",
+        "La composition élémentaire locale par rayons X caractéristiques.",
         "Les inclusions fluides par spectroscopie infrarouge"
       ],
       "c": 2,
-      "e": "La microsonde EMPA focalise des électrons sur un point (~µm) et analyse les rayons X émis pour la composition élémentaire."
+      "e": "La microsonde électronique excite des rayons X caractéristiques par un faisceau d’électrons. Leur analyse permet de quantifier localement les éléments présents dans le minéral."
     },
     {
       "uid": "fr-00-028",
@@ -335,7 +335,7 @@ QDB[0] = {
         "L'angle de clivage mesuré entre deux plans cristallins",
         "L'angle d'extinction observé en lumière polarisée analysée",
         "L'angle de rotation optique du plan de polarisation",
-        "L'angle entre les deux axes optiques d'un cristal biaxe"
+        "L’angle des deux axes optiques."
       ],
       "c": 3,
       "e": "2V est l'angle entre les deux axes optiques d'un cristal biaxe. Il permet l'identification des minéraux et varie avec T et P."
@@ -347,7 +347,7 @@ QDB[0] = {
         "L'indice de réfraction rouge est inférieur au violet",
         "La biréfringence du minéral augmente avec la longueur d'onde",
         "Le minéral appartient à la classe des uniaxes positifs",
-        "L'angle 2V est plus grand pour la lumière rouge que pour le violet"
+        "Un angle 2V plus grand en rouge."
       ],
       "c": 3,
       "e": "r > v : l'angle 2V est plus grand pour le rouge que pour le violet. Observable via les teintes anormales en LPA."
@@ -357,7 +357,7 @@ QDB[0] = {
       "q": "La structure spinelle (AB₂O₄) normale : les cations A sont en sites :",
       "opts": [
         "En sites uniquement octaédriques",
-        "En sites tétraédriques (coordinence 4)",
+        "Tétraédriques.",
         "En sites cubiques (coordinence 8)",
         "En sites trigonaux (coordinence 3)"
       ],
@@ -372,7 +372,7 @@ QDB[0] = {
       "opts": [
         "Mesure uniquement la taille moyenne des cristallites présentes",
         "Calcule les indices de Miller de chaque raie de diffraction",
-        "Affine toute la structure cristalline par ajustement du diffractogramme poudre",
+        "Ajuste un modèle structural au diffractogramme entier.",
         "Détermine uniquement la formule chimique brute du minéral"
       ],
       "c": 2,
@@ -385,7 +385,7 @@ QDB[0] = {
         "Reconstructive, avec rupture complète des liaisons Si-O",
         "Par exsolution, comme dans les feldspaths alcalins",
         "Par ordre-désordre Al-Si, comme dans les feldspaths",
-        "Displacive : simple distorsion angulaire, sans rupture de liaison"
+        "Displacive."
       ],
       "c": 3,
       "e": "Transition displacive : passage de P3₁21 (α) à P6₂22 (β) par simple rotation des tétraèdres, sans rupture de liaison Si-O."
@@ -394,7 +394,7 @@ QDB[0] = {
       "uid": "fr-00-033",
       "q": "L'entropie de configuration d'une solution solide idéale est :",
       "opts": [
-        "-R Σᵢ xᵢ ln xᵢ par site cristallographique : entropie de configuration d'une solution solide idéale",
+        "−R Σᵢ xᵢ ln(xᵢ), par mole de sites.",
         "R ln(Ω) avec Ω = nombre de micro-états (Boltzmann) : entropie statistique d'un cristal désordonné",
         "Σᵢ xᵢ ln(γᵢxᵢ) avec γᵢ coefficients d'activité : entropie de mélange non-idéal (Margules)",
         "ΔH_mélange / T (enthalpie de mélange divisée par T) : entropie de Clausius d'une réaction chimique"
@@ -407,7 +407,7 @@ QDB[0] = {
       "q": "De la forstérite (Fo) à la fayalite (Fa) dans l'olivine :",
       "opts": [
         "La densité et les indices de réfraction diminuent tous deux",
-        "La densité et les indices augmentent ; le 2V passe par un minimum vers Fo10",
+        "La densité et les indices optiques augmentent généralement.",
         "Seule la dureté du minéral diminue, sans autre changement",
         "Aucun changement optique n'est observé entre les deux pôles"
       ],
@@ -420,7 +420,7 @@ QDB[0] = {
       "opts": [
         "Mesure la taille moyenne des cristallites analysées",
         "Détermine la teneur en eau structurale du minéral",
-        "Distingue Fe²⁺ de Fe³⁺ par leurs paramètres hyperfins",
+        "Distingue les états du fer par leurs signatures hyperfines.",
         "Identifie les groupes hydroxyles OH présents"
       ],
       "c": 2,
@@ -433,7 +433,7 @@ QDB[0] = {
         "µᵢ = µ°ᵢ uniquement, sans terme d'activité",
         "µᵢ = -RT ln Kéq, à l'équilibre de la réaction",
         "µᵢ = ΔHf°, l'enthalpie standard de formation",
-        "µᵢ = µ°ᵢ + RT ln Xᵢ, pour une solution idéale"
+        "μᵢ = μᵢ° + RT ln(xᵢ)."
       ],
       "c": 3,
       "e": "µᵢ = µ°ᵢ + RT ln aᵢ. Pour solution idéale : aᵢ = Xᵢ (fraction molaire). Pour solution réelle : aᵢ = γᵢXᵢ."
@@ -443,7 +443,7 @@ QDB[0] = {
       "q": "La topotaxie (épitaxie) entre minéraux se produit quand :",
       "opts": [
         "Ils partagent exactement la même composition chimique",
-        "Leurs paramètres de maille compatibles permettent une croissance orientée",
+        "Des relations cristallographiques favorisent une croissance orientée.",
         "Ils partagent exactement la même couleur en lumière naturelle",
         "Ils appartiennent tous deux au même système cristallin"
       ],
@@ -455,7 +455,7 @@ QDB[0] = {
       "q": "La déformation cristalloplastique du quartz procède par :",
       "opts": [
         "La rupture fragile, par dépassement de la résistance en roches froides",
-        "Glissement de dislocations avec montée assistée par diffusion",
+        "Des mouvements de dislocations.",
         "Le maclage mécanique seul, sans glissement de dislocations",
         "La dissolution-recristallisation seule, sans déformation plastique"
       ],
@@ -468,7 +468,7 @@ QDB[0] = {
       "opts": [
         "La composition idéale d'un mélange binaire simple",
         "Le volume molaire partiel de chaque composant du mélange",
-        "Les non-idéalités du mélange (excès d'enthalpie) en solution binaire",
+        "L’écart à l’idéalité d’un mélange.",
         "La structure cristalline détaillée du minéral considéré"
       ],
       "c": 2,
@@ -481,7 +481,7 @@ QDB[0] = {
         "SiO₂ + FeO ⇌ FeSiO₃, un équilibre silicate simplifié sans O₂",
         "2FeO + SiO₂ ⇌ Fe₂SiO₄, une réaction incomplète sans oxygène",
         "Fe₂O₃ ⇌ 2FeO + ½O₂, une réduction simple sans phase silicatée",
-        "3Fe₂SiO₄ + O₂ ⇌ 2Fe₃O₄ + 3SiO₂, l'équilibre fayalite-magnétite-quartz"
+        "3 Fe₂SiO₄ + O₂ ⇌ 2 Fe₃O₄ + 3 SiO₂."
       ],
       "c": 3,
       "e": "FMQ : 3 Fayalite + O₂ = 2 Magnétite + 3 Quartz. Définit une fO₂ en fonction de T et P, référence en pétrologie magmatique."
@@ -494,7 +494,7 @@ QDB[0] = {
       "opts": [
         "Uniquement la température, mesurée par un échange Mg/Ca indépendant de P",
         "Uniquement la pression, via la teneur en Al du clinopyroxène",
-        "L'échange Fe-Mg, sensible à T, et la teneur en jadéite du Cpx, sensible à P",
+        "Des échanges et équilibres sensibles à la température et à la pression.",
         "Uniquement la teneur en calcium du grenat, sans référence au clinopyroxène"
       ],
       "c": 2,
@@ -505,7 +505,7 @@ QDB[0] = {
       "q": "La méthode CA-ID-TIMS sur zircon atteint une précision de :",
       "opts": [
         "±50 Ma, la précision typique du K-Ar conventionnel sur roche totale",
-        "±0,01 à 0,1 % sur les rapports isotopiques ²⁰⁶Pb/²³⁸U",
+        "Une précision relative de quelques centièmes à un dixième de pour cent.",
         "±5 Ma, la précision typique du ⁴⁰Ar/³⁹Ar sur plagioclase volcanique",
         "±10 %, la précision typique du Rb-Sr en roche totale altérée"
       ],
@@ -518,7 +518,7 @@ QDB[0] = {
       "opts": [
         "Une coupe sismique interprétée en profondeur crustale",
         "La densité moyenne des roches traversées par le profil",
-        "Le champ d'assemblage minéralogique stable, pour une composition donnée",
+        "Les assemblages d’équilibre pour une composition fixée.",
         "Les vitesses sismiques mesurées le long du profil considéré"
       ],
       "c": 2,
@@ -529,7 +529,7 @@ QDB[0] = {
       "q": "L'anomalie Eu positive dans les spectres de REE (Rare Earth Elements) indique :",
       "opts": [
         "Une contamination crustale importante du magma parent",
-        "Un cumulat feldspathique : Eu²⁺ substitue Ca²⁺ dans l'anorthite",
+        "Une contribution ou accumulation de feldspath.",
         "La présence significative d'apatite accessoire",
         "Un fractionnement précoce et important de la hornblende"
       ],
@@ -544,7 +544,7 @@ QDB[0] = {
         "Ca en [6] et F en [3]",
         "Ca en [12] et F en [6]",
         "Ca en [4] et F en [8]",
-        "Ca en [8] et F en [4]"
+        "Ca : 8, F : 4."
       ],
       "c": 3,
       "e": "Fluorite : Ca²⁺ en coordinence cubique [8], F⁻ en coordinence tétraédrique [4]."
@@ -553,7 +553,7 @@ QDB[0] = {
       "uid": "fr-00-046",
       "q": "Le 'clumped isotopes' (Δ47) des carbonates mesure :",
       "opts": [
-        "La température absolue de précipitation via les liaisons ¹³C-¹⁸O, indépendamment du δ¹⁸O de l'eau",
+        "La température via l’ordre isotopique des liaisons.",
         "L'âge radiochronologique des carbonates par U-Pb (spéléothèmes) ou ²³⁰Th/²³⁴U (coraux fossiles)",
         "La composition en terres rares (REE) via la spectroscopie de masse couplée au plasma (ICP-MS)",
         "La fugacité d'oxygène (log fO₂) via le couple Fe²⁺/Fe³⁺ dans les carbonates à oxydes associés"
@@ -566,7 +566,7 @@ QDB[0] = {
       "q": "La méthode Hf-W date uniquement :",
       "opts": [
         "Les roches sédimentaires détritiques récentes",
-        "La différenciation métal-silicate précoce des planètes",
+        "La différenciation métal–silicate précoce.",
         "Les sédiments néogènes marins peu profonds",
         "La diagénèse tardive des carbonates marins"
       ],
@@ -579,7 +579,7 @@ QDB[0] = {
       "opts": [
         "C_L = C₀ × D × F, produit direct sans partage",
         "C_L = C₀ × F, simple dilution sans coefficient de partage",
-        "C_L = C₀ / [D + F(1−D)], l'équation exacte du batch melting",
+        "C_L = C₀/[D + F(1 − D)].",
         "C_L = C₀ × e^(−DF), décroissance exponentielle simplifiée"
       ],
       "c": 2,
@@ -592,7 +592,7 @@ QDB[0] = {
         "C_L = C₀(1-F)^D",
         "C_L = C₀ × D × F",
         "C_L = C₀/(D+F)",
-        "C_L/C₀ = F^(D-1)"
+        "C_L/C₀ = F^(D − 1)."
       ],
       "c": 3,
       "e": "Rayleigh : C_L/C₀ = F^(D-1). D<1 (incompatible) : C_L augmente ; D>1 (compatible) : C_L diminue."
@@ -602,7 +602,7 @@ QDB[0] = {
       "q": "Le thermomètre Ti-en-biotite (Henry et al.) repose sur :",
       "opts": [
         "La partition du Ti entre biotite et hornblende coexistantes",
-        "La solubilité du Ti en biotite, calibrée en T à aTiO₂ fixée par le rutile",
+        "La teneur en titane calibrée selon température et assemblage.",
         "La fugacité d'oxygène du système, seule variable considérée",
         "Le simple rapport Ti/Al mesuré dans le site octaédrique de la biotite"
       ],
@@ -623,7 +623,7 @@ QDB_EN[0] = {
       "opts": [
         "5",
         "9",
-        "7",
+        "7 on the Mohs scale.",
         "3"
       ],
       "c": 2,
@@ -637,7 +637,7 @@ QDB_EN[0] = {
       "q": "Which mineral is the softest on the Mohs scale?",
       "opts": [
         "Gypsum (hardness 2)",
-        "Talc (hardness 1)",
+        "Talc.",
         "Calcite (hardness 3)",
         "Fluorite (hardness 4)"
       ],
@@ -653,7 +653,7 @@ QDB_EN[0] = {
       "opts": [
         "Copper (Cu)",
         "Zinc (Zn)",
-        "Iron (Fe)",
+        "Iron.",
         "Lead (Pb)"
       ],
       "c": 2,
@@ -669,7 +669,7 @@ QDB_EN[0] = {
         "5",
         "6",
         "8",
-        "7"
+        "Seven systems."
       ],
       "c": 3,
       "e": "There are 7 crystal systems: cubic, tetragonal, orthorhombic, monoclinic, triclinic, hexagonal, and trigonal."
@@ -684,7 +684,7 @@ QDB_EN[0] = {
         "Its apparent color, controlled by chromophore impurities and metal d-d transitions",
         "Its resistance to scratching, quantified by the Mohs scale (1=talc to 10=diamond)",
         "Its luster on a polished surface: adamantine (n>2), vitreous (n=1.4-1.9), metallic, or resinous",
-        "Its tendency to fracture along defined crystallographic planes related to the lattice"
+        "Breakage along preferred crystallographic planes."
       ],
       "c": 3,
       "e": "Cleavage is a mineral's tendency to fracture preferentially along defined crystallographic planes."
@@ -697,7 +697,7 @@ QDB_EN[0] = {
       "q": "What is the chemical formula of calcite?",
       "opts": [
         "Calcium sulfate (CaSO₄)",
-        "Calcium carbonate (CaCO₃)",
+        "CaCO₃.",
         "Calcium fluoride (CaF₂)",
         "Calcium silicate (CaSiO₃)"
       ],
@@ -713,7 +713,7 @@ QDB_EN[0] = {
       "opts": [
         "Ruby red",
         "Azure blue",
-        "Olive green",
+        "An olive-green colour.",
         "Deep black"
       ],
       "c": 2,
@@ -729,7 +729,7 @@ QDB_EN[0] = {
         "Quartz",
         "Feldspar",
         "Pyrite",
-        "Calcite"
+        "Calcite, a carbonate."
       ],
       "c": 3,
       "e": "Calcite reacts vigorously with dilute HCl, releasing CO₂ gas."
@@ -744,7 +744,7 @@ QDB_EN[0] = {
         "9, like corundum, scratched only by diamond",
         "8, like topaz, scratched by corundum",
         "6, like orthoclase, a potassium feldspar",
-        "10, the maximum value on the scale, unscratchable"
+        "10 on the Mohs scale."
       ],
       "c": 3,
       "e": "Diamond has a hardness of 10, the maximum on the Mohs scale."
@@ -757,7 +757,7 @@ QDB_EN[0] = {
       "q": "Malachite is a mineral of what color?",
       "opts": [
         "Red",
-        "Green",
+        "A green colour.",
         "Blue",
         "Yellow"
       ],
@@ -775,7 +775,7 @@ QDB_EN[0] = {
       "opts": [
         "Pyroxenes (single-chain inosilicates)",
         "Amphiboles (double-chain inosilicates)",
-        "Micas (sheet phyllosilicates)",
+        "Micas.",
         "Feldspars (3D-framework tectosilicates)"
       ],
       "c": 2,
@@ -791,7 +791,7 @@ QDB_EN[0] = {
         "90°, the cleavage angle of pyroxenes",
         "60° and 120°, incorrect rounded values",
         "45° and 135°, angles of an orthorhombic system",
-        "56° and 124°, the true angle for amphiboles"
+        "Approximately 56° and 124°."
       ],
       "c": 3,
       "e": "Amphiboles have two cleavage planes intersecting at 56° and 124°, distinguishing them from pyroxenes (90°)."
@@ -803,7 +803,7 @@ QDB_EN[0] = {
       "uid": "en-00-013",
       "q": "The plagioclase series ranges from albite to:",
       "opts": [
-        "Anorthite",
+        "Anorthite, the calcium end member.",
         "Orthoclase",
         "Sanidine",
         "Adularia"
@@ -819,7 +819,7 @@ QDB_EN[0] = {
       "q": "Polymorphism refers to:",
       "opts": [
         "Several distinct minerals sharing the same color",
-        "Same chemical composition, but different crystal structures",
+        "Identical composition with different structures.",
         "Same crystal structure, but different chemical compositions",
         "Distinct minerals sharing the same Mohs hardness"
       ],
@@ -835,7 +835,7 @@ QDB_EN[0] = {
       "opts": [
         "Albite (sodic plagioclase)",
         "Anorthite (calcic plagioclase)",
-        "Orthoclase (potassium feldspar)",
+        "Orthoclase, a potassium feldspar.",
         "Jadeite (sodic pyroxene)"
       ],
       "c": 2,
@@ -851,7 +851,7 @@ QDB_EN[0] = {
         "Dispersion as a function of wavelength",
         "Deflection at the air–mineral interface",
         "The mean of the refractive indices",
-        "The difference between the extreme indices"
+        "The maximum difference between refractive indices."
       ],
       "c": 3,
       "e": "Birefringence δ = n_max - n_min. It controls the interference colors observed under crossed polarized light."
@@ -866,7 +866,7 @@ QDB_EN[0] = {
         "Arranged in sheets (phyllosilicates)",
         "Arranged in single chains (inosilicates)",
         "Arranged in a three-dimensional framework (tectosilicates)",
-        "Isolated, not linked to one another (nesosilicates)"
+        "Isolated from one another."
       ],
       "c": 3,
       "e": "Nesosilicates (olivine, garnets) have isolated SiO₄ tetrahedra, not connected to one another."
@@ -879,7 +879,7 @@ QDB_EN[0] = {
       "q": "Fluorite (hardness 4) can be scratched by:",
       "opts": [
         "A human fingernail only (hardness ~2.5)",
-        "A steel knife (hardness ~5.5)",
+        "A sufficiently hard steel knife.",
         "Quartz, pure silica of hardness 7",
         "Calcite (hardness 3, softer)"
       ],
@@ -895,7 +895,7 @@ QDB_EN[0] = {
       "opts": [
         "Hexagonal, as in quartz",
         "Rhombohedral, as in calcite",
-        "Cubic, often striated on the surface",
+        "With cubic symmetry.",
         "Octahedral only, never as cubes"
       ],
       "c": 2,
@@ -911,7 +911,7 @@ QDB_EN[0] = {
         "Quartz (SiO₂), trigonal system",
         "Calcite (CaCO₃), trigonal system",
         "Plagioclase (albite-anorthite series)",
-        "Potassium feldspar (orthoclase, sanidine)"
+        "Potassium feldspars."
       ],
       "c": 3,
       "e": "Carlsbad twinning is a penetration twin characteristic of potassium feldspars (orthoclase, sanidine)."
@@ -927,7 +927,7 @@ QDB_EN[0] = {
       "opts": [
         "Refractive index and extinction angle observed under crossed polarized light",
         "Birefringence and the wavelength of incident light",
-        "Lattice spacing (d) and the X-ray diffraction angle",
+        "Lattice-plane spacing and diffraction angle.",
         "Mineral hardness and average interatomic distance"
       ],
       "c": 2,
@@ -941,7 +941,7 @@ QDB_EN[0] = {
       "q": "Smectites are distinguished from illites by:",
       "opts": [
         "A higher interlayer charge",
-        "Their ability to swell through interlayer hydration",
+        "Expansion of interlayer spaces.",
         "A structurally lower silicon content",
         "The total absence of isomorphic substitution in the lattice"
       ],
@@ -957,7 +957,7 @@ QDB_EN[0] = {
       "opts": [
         "Only ions of strictly identical ionic radius",
         "Only ions of the same charge can substitute for one another",
-        "A difference in ionic radius ΔR < 15% and similar charges",
+        "Sufficiently similar radii and compatible charges.",
         "Substitution between metals and non-metals is impossible"
       ],
       "c": 2,
@@ -973,7 +973,7 @@ QDB_EN[0] = {
         "α = β = γ = 90°, three equal axes (cubic)",
         "α = β = 90°, γ = 120°, two equal axes (hexagonal)",
         "α ≠ β ≠ γ ≠ 90°, with no angular constraint (triclinic)",
-        "α = γ = 90°, β ≠ 90°, a single 2-fold symmetry axis"
+        "Two right angles and one generally oblique angle."
       ],
       "c": 3,
       "e": "The monoclinic system: a≠b≠c, α=γ=90° but β≠90°. A single 2-fold symmetry axis."
@@ -985,7 +985,7 @@ QDB_EN[0] = {
       "uid": "en-00-025",
       "q": "NBO/T (Non-Bridging Oxygens per Tetrahedron) measures:",
       "opts": [
-        "The degree of polymerization of the silicate melt (low NBO/T = viscous)",
+        "The proportion of nonbridging oxygens.",
         "The relative hardness of the silicate minerals that crystallize",
         "The dissolved water content in the magmatic liquid",
         "The atomic Si/Al ratio of the molten silicate phase"
@@ -1001,7 +1001,7 @@ QDB_EN[0] = {
       "q": "L+V fluid inclusions allow determination of:",
       "opts": [
         "The absolute crystallization age of the host mineral",
-        "Trapping P-T conditions, deduced from Th and isochores",
+        "Fluid trapping conditions and composition.",
         "The precise elemental composition of the trapped fluid",
         "The crystallization rate of the host mineral"
       ],
@@ -1017,11 +1017,11 @@ QDB_EN[0] = {
       "opts": [
         "The internal crystal structure of the mineral",
         "The birefringence of the mineral observed in situ",
-        "Pointwise chemical composition via X-ray fluorescence",
+        "Local elemental composition from characteristic X-rays.",
         "Fluid inclusions via infrared spectroscopy"
       ],
       "c": 2,
-      "e": "The EMPA microprobe focuses electrons on a point (~µm) and analyzes the emitted X-rays for elemental composition."
+      "e": "An electron microprobe excites characteristic X-rays with an electron beam. Analysis of those X-rays provides local quantitative elemental composition."
     },
     {
       "tid": 0,
@@ -1033,7 +1033,7 @@ QDB_EN[0] = {
         "The cleavage angle measured between two crystal planes",
         "The extinction angle observed under crossed polarized light",
         "The optical rotation angle of the plane of polarization",
-        "The angle between the two optic axes of a biaxial crystal"
+        "The angle between the two optic axes."
       ],
       "c": 3,
       "e": "2V is the angle between the two optic axes of a biaxial crystal. It aids mineral identification and varies with T and P."
@@ -1048,7 +1048,7 @@ QDB_EN[0] = {
         "The refractive index for red is lower than for violet",
         "The mineral's birefringence increases with wavelength",
         "The mineral belongs to the positive uniaxial class",
-        "The 2V angle is larger for red light than for violet light"
+        "A larger 2V angle in red light."
       ],
       "c": 3,
       "e": "r > v: the 2V angle is larger for red than for violet. Observable via anomalous interference colors under crossed polars."
@@ -1061,7 +1061,7 @@ QDB_EN[0] = {
       "q": "In the normal spinel structure (AB₂O₄), the A cations occupy:",
       "opts": [
         "Octahedral sites only",
-        "Tetrahedral sites (coordination 4)",
+        "Tetrahedral.",
         "Cubic sites (coordination 8)",
         "Trigonal sites (coordination 3)"
       ],
@@ -1079,7 +1079,7 @@ QDB_EN[0] = {
       "opts": [
         "Measures only the average crystallite size present",
         "Calculates the Miller indices of each diffraction peak",
-        "Refines the entire crystal structure by fitting the powder diffractogram",
+        "Fits a structural model to the whole diffraction pattern.",
         "Determines only the mineral's bulk chemical formula"
       ],
       "c": 2,
@@ -1095,7 +1095,7 @@ QDB_EN[0] = {
         "Reconstructive, with complete breaking of Si-O bonds",
         "By exsolution, as in alkali feldspars",
         "By Al-Si order-disorder, as in feldspars",
-        "Displacive: simple angular distortion, without bond breaking"
+        "Displacive."
       ],
       "c": 3,
       "e": "Displacive transition: from P3₁31 (α) to P6₂22 (β) by simple rotation of the tetrahedra, without breaking Si-O bonds."
@@ -1107,7 +1107,7 @@ QDB_EN[0] = {
       "uid": "en-00-033",
       "q": "The configurational entropy of an ideal solid solution is:",
       "opts": [
-        "-R Σᵢ xᵢ ln xᵢ per crystallographic site: configurational entropy of an ideal solid solution",
+        "−R Σᵢ xᵢ ln(xᵢ), per mole of sites.",
         "R ln(Ω) with Ω = number of microstates (Boltzmann): statistical entropy of a disordered crystal",
         "Σᵢ xᵢ ln(γᵢxᵢ) with γᵢ activity coefficients: non-ideal mixing entropy (Margules)",
         "ΔH_mixing / T (mixing enthalpy divided by T): Clausius entropy of a chemical reaction"
@@ -1123,7 +1123,7 @@ QDB_EN[0] = {
       "q": "From forsterite (Fo) to fayalite (Fa) in olivine:",
       "opts": [
         "Density and refractive indices both decrease",
-        "Density and indices increase; 2V passes through a minimum near Fo10",
+        "Density and refractive indices generally increase.",
         "Only the mineral's hardness decreases, with no other change",
         "No optical change is observed between the two end-members"
       ],
@@ -1139,7 +1139,7 @@ QDB_EN[0] = {
       "opts": [
         "Measures the average size of the analyzed crystallites",
         "Determines the structural water content of the mineral",
-        "Distinguishes Fe²⁺ from Fe³⁺ via their hyperfine parameters",
+        "Distinguishes iron states through hyperfine signatures.",
         "Identifies the hydroxyl (OH) groups present"
       ],
       "c": 2,
@@ -1155,7 +1155,7 @@ QDB_EN[0] = {
         "µᵢ = µ°ᵢ only, with no activity term",
         "µᵢ = -RT ln Keq, at reaction equilibrium",
         "µᵢ = ΔHf°, the standard enthalpy of formation",
-        "µᵢ = µ°ᵢ + RT ln Xᵢ, for an ideal solution"
+        "μᵢ = μᵢ° + RT ln(xᵢ)."
       ],
       "c": 3,
       "e": "µᵢ = µ°ᵢ + RT ln aᵢ. For an ideal solution: aᵢ = Xᵢ (mole fraction). For a real solution: aᵢ = γᵢXᵢ."
@@ -1168,7 +1168,7 @@ QDB_EN[0] = {
       "q": "Topotaxy (epitaxy) between minerals occurs when:",
       "opts": [
         "They share exactly the same chemical composition",
-        "Their compatible unit-cell parameters allow oriented growth",
+        "Crystallographic relationships favor oriented growth.",
         "They share exactly the same color under natural light",
         "They both belong to the same crystal system"
       ],
@@ -1183,7 +1183,7 @@ QDB_EN[0] = {
       "q": "Crystal-plastic deformation of quartz proceeds by:",
       "opts": [
         "Brittle fracture, once the strength is exceeded in cold rocks",
-        "Dislocation glide with diffusion-assisted climb",
+        "Dislocation motion.",
         "Mechanical twinning alone, without dislocation glide",
         "Dissolution-recrystallization alone, without plastic deformation"
       ],
@@ -1199,7 +1199,7 @@ QDB_EN[0] = {
       "opts": [
         "The ideal composition of a simple binary mixture",
         "The partial molar volume of each component in the mixture",
-        "The non-idealities of the mixture (excess enthalpy) in a binary solution",
+        "Departure from ideal mixing.",
         "The detailed crystal structure of the mineral considered"
       ],
       "c": 2,
@@ -1215,7 +1215,7 @@ QDB_EN[0] = {
         "SiO₂ + FeO ⇌ FeSiO₃, a simplified silicate equilibrium with no O₂",
         "2FeO + SiO₂ ⇌ Fe₂SiO₄, an incomplete reaction with no oxygen",
         "Fe₂O₃ ⇌ 2FeO + ½O₂, a simple reduction with no silicate phase",
-        "3Fe₂SiO₄ + O₂ ⇌ 2Fe₃O₄ + 3SiO₂, the fayalite-magnetite-quartz equilibrium"
+        "3 Fe₂SiO₄ + O₂ ⇌ 2 Fe₃O₄ + 3 SiO₂."
       ],
       "c": 3,
       "e": "FMQ: 3 Fayalite + O₂ = 2 Magnetite + 3 Quartz. Defines fO₂ as a function of T and P, a reference in igneous petrology."
@@ -1231,7 +1231,7 @@ QDB_EN[0] = {
       "opts": [
         "Only temperature, measured via a Mg/Ca exchange independent of P",
         "Only pressure, via the Al content of the clinopyroxene",
-        "The Fe-Mg exchange, sensitive to T, and the jadeite content of Cpx, sensitive to P",
+        "Exchanges and equilibria sensitive to temperature and pressure.",
         "Only the calcium content of garnet, with no reference to clinopyroxene"
       ],
       "c": 2,
@@ -1245,7 +1245,7 @@ QDB_EN[0] = {
       "q": "The CA-ID-TIMS method on zircon achieves a precision of:",
       "opts": [
         "±50 Ma, the typical precision of conventional whole-rock K-Ar",
-        "±0.01 to 0.1% on ²⁰⁶Pb/²³⁸U isotopic ratios",
+        "Relative precision from a few hundredths to a tenth of a percent.",
         "±5 Ma, the typical precision of ⁴⁰Ar/³⁹Ar on volcanic plagioclase",
         "±10%, the typical precision of Rb-Sr on altered whole rock"
       ],
@@ -1261,7 +1261,7 @@ QDB_EN[0] = {
       "opts": [
         "A seismic cross-section interpreted at crustal depth",
         "The average density of the rocks crossed by the profile",
-        "The stable mineral assemblage field, for a given composition",
+        "Equilibrium assemblages for a fixed composition.",
         "The seismic velocities measured along the considered profile"
       ],
       "c": 2,
@@ -1275,7 +1275,7 @@ QDB_EN[0] = {
       "q": "A positive Eu anomaly in REE (Rare Earth Element) spectra indicates:",
       "opts": [
         "Significant crustal contamination of the parent magma",
-        "A feldspathic cumulate: Eu²⁺ substitutes for Ca²⁺ in anorthite",
+        "A feldspar contribution or accumulation.",
         "The significant presence of accessory apatite",
         "Early, substantial fractionation of hornblende"
       ],
@@ -1292,7 +1292,7 @@ QDB_EN[0] = {
         "Ca in [6] and F in [3]",
         "Ca in [12] and F in [6]",
         "Ca in [4] and F in [8]",
-        "Ca in [8] and F in [4]"
+        "Ca: 8, F: 4."
       ],
       "c": 3,
       "e": "Fluorite: Ca²⁺ in cubic coordination [8], F⁻ in tetrahedral coordination [4]."
@@ -1304,7 +1304,7 @@ QDB_EN[0] = {
       "uid": "en-00-046",
       "q": "'Clumped isotopes' (Δ47) in carbonates measure:",
       "opts": [
-        "The absolute precipitation temperature via ¹³C-¹⁸O bonds, independent of the water's δ¹⁸O",
+        "Temperature through isotope ordering in bonds.",
         "The radiochronological age of carbonates via U-Pb (speleothems) or ²³⁰Th/²³⁴U (fossil corals)",
         "The rare earth element (REE) composition via inductively coupled plasma mass spectrometry (ICP-MS)",
         "Oxygen fugacity (log fO₂) via the Fe²⁺/Fe³⁺ pair in carbonates with associated oxides"
@@ -1320,7 +1320,7 @@ QDB_EN[0] = {
       "q": "The Hf-W method dates only:",
       "opts": [
         "Recent detrital sedimentary rocks",
-        "Early metal-silicate differentiation of planets",
+        "Early metal–silicate differentiation.",
         "Shallow marine Neogene sediments",
         "Late diagenesis of marine carbonates"
       ],
@@ -1336,7 +1336,7 @@ QDB_EN[0] = {
       "opts": [
         "C_L = C₀ × D × F, direct product without partitioning",
         "C_L = C₀ × F, simple dilution without partition coefficient",
-        "C_L = C₀ / [D + F(1−D)], the exact batch melting equation",
+        "C_L = C₀/[D + F(1 − D)].",
         "C_L = C₀ × e^(−DF), simplified exponential decay"
       ],
       "c": 2,
@@ -1352,7 +1352,7 @@ QDB_EN[0] = {
         "C_L = C₀(1-F)^D",
         "C_L = C₀ × D × F",
         "C_L = C₀/(D+F)",
-        "C_L/C₀ = F^(D-1)"
+        "C_L/C₀ = F^(D − 1)."
       ],
       "c": 3,
       "e": "Rayleigh: C_L/C₀ = F^(D-1). D<1 (incompatible): C_L increases; D>1 (compatible): C_L decreases."
@@ -1365,7 +1365,7 @@ QDB_EN[0] = {
       "q": "The Ti-in-biotite thermometer (Henry et al.) is based on:",
       "opts": [
         "Ti partitioning between coexisting biotite and hornblende",
-        "Ti solubility in biotite, calibrated against T at aTiO₂ fixed by rutile",
+        "Titanium content calibrated against temperature and assemblage.",
         "The system's oxygen fugacity, the only variable considered",
         "The simple Ti/Al ratio measured in the octahedral site of biotite"
       ],

@@ -5,7 +5,7 @@ QDB[1] = {
       "q": "Le basalte est l'équivalent volcanique de :",
       "opts": [
         "Granite",
-        "Gabbro",
+        "Le gabbro.",
         "Diorite",
         "Rhyolite"
       ],
@@ -17,7 +17,7 @@ QDB[1] = {
       "q": "La texture porphyrique indique :",
       "opts": [
         "Un refroidissement lent et parfaitement homogène",
-        "Deux stades de refroidissement successifs",
+        "Une histoire de croissance cristalline en plusieurs étapes.",
         "Un métamorphisme de contact localisé",
         "Une recristallisation diagénétique tardive"
       ],
@@ -30,7 +30,7 @@ QDB[1] = {
       "opts": [
         "Le pyroxène (>90%)",
         "L'amphibole (>90%)",
-        "L'olivine (>90%)",
+        "L’olivine.",
         "Le grenat (>90%)"
       ],
       "c": 2,
@@ -41,7 +41,7 @@ QDB[1] = {
       "q": "Le marbre est un calcaire transformé par :",
       "opts": [
         "L'érosion mécanique en surface",
-        "Le métamorphisme thermique ou régional",
+        "Le métamorphisme.",
         "La diagénèse superficielle des sédiments",
         "L'altération météorique prolongée"
       ],
@@ -53,7 +53,7 @@ QDB[1] = {
       "q": "Le diagramme TAS classe les roches :",
       "opts": [
         "Les roches sédimentaires selon leur granulométrie",
-        "Les roches volcaniques selon SiO₂ et (Na₂O+K₂O)",
+        "Volcaniques, d’après silice et alcalins.",
         "Les roches métamorphiques selon leur grade",
         "Les roches plutoniques selon leur texture"
       ],
@@ -65,7 +65,7 @@ QDB[1] = {
       "q": "La série métamorphique de Barrow est définie par :",
       "opts": [
         "Uniquement l'apparition généralisée du faciès schiste vert",
-        "Des zones index : chlorite→biotite→grenat→staurotide→kyanite→sillimanite",
+        "La succession de minéraux index avec le grade.",
         "Des grades métamorphiques définis uniquement par la pression",
         "Les types de granites syn-métamorphiques associés à la série"
       ],
@@ -77,12 +77,12 @@ QDB[1] = {
       "q": "Le faciès éclogitique est caractérisé par :",
       "opts": [
         "Chlorite + Albite + Actinote (faciès schiste vert)",
-        "Grenat pyrope + Jadéite ± Coésite (très haute pression)",
+        "Grenat et omphacite.",
         "Sillimanite + Feldspath K (faciès granulite)",
         "Glaucophane + Lawsonite (faciès schiste bleu)"
       ],
       "c": 1,
-      "e": "L'éclogite (grenat pyrope + jadéite/omphacite ± coésite) marque des conditions de très haute pression (>70 km)."
+      "e": "Le faciès éclogitique se caractérise, pour une composition basaltique, par grenat et omphacite sans plagioclase. La coésite signale des pressions encore plus élevées mais n’est pas obligatoire."
     },
     {
       "uid": "fr-01-008",
@@ -90,7 +90,7 @@ QDB[1] = {
       "opts": [
         "Granite métalumineux (A/CNK proche de 1)",
         "Granite subalumineux (légèrement < 1)",
-        "Granite fortement peralumineux (type S)",
+        "Un caractère fortement peralumineux.",
         "Granite alcalin (A/CNK très inférieur à 1)"
       ],
       "c": 2,
@@ -102,7 +102,7 @@ QDB[1] = {
       "opts": [
         "25%",
         "50%",
-        "75%",
+        "Environ trois quarts des surfaces continentales exposées.",
         "90%"
       ],
       "c": 2,
@@ -113,7 +113,7 @@ QDB[1] = {
       "q": "Le grès est composé de :",
       "opts": [
         "Particules d’argile compactées",
-        "Grains de sable cimentés",
+        "Des grains de sable liés par un ciment.",
         "Cristaux de carbonate recristallisés",
         "Cristaux de sel précipités"
       ],
@@ -127,7 +127,7 @@ QDB[1] = {
         "Quartz, feldspath alcalin, plagioclase, clinopyroxène",
         "Quartz, feldspath alcalin, plagioclase, orthopyroxène",
         "Quartz, feldspath alcalin, plagioclase, anthophyllite",
-        "Quartz, feldspath alcalin, plagioclase, feldspathoïde"
+        "Quartz, feldspath alcalin, plagioclase, feldspathoïde."
       ],
       "c": 3,
       "e": "Le diagramme de Streckeisen (QAPF) classe les roches plutoniques selon Q (quartz), A (feldspath alcalin), P (plagioclase), F (feldspathoïde)."
@@ -138,7 +138,7 @@ QDB[1] = {
       "opts": [
         "Le granite contient systématiquement plus de biotite modale",
         "La granodiorite est systématiquement plus riche en quartz",
-        "Le granite a A/(A+P) > 0,35 ; la granodiorite a P/(A+P) > 0,65, P dominant",
+        "Le rapport entre les deux familles de feldspaths.",
         "Le granite se forme systématiquement à plus grande profondeur"
       ],
       "c": 2,
@@ -149,7 +149,7 @@ QDB[1] = {
       "q": "Un basalte est une roche volcanique de composition :",
       "opts": [
         "Felsique (SiO₂ > 65%), à texture grenue typique des granites",
-        "Mafique (SiO₂ < 52%, riche en Fe-Mg), à texture microlithique ou vitreuse",
+        "Mafique.",
         "Intermédiaire (SiO₂ 52–63%), toujours à grands phénocristaux",
         "Ultramafique (SiO₂ < 45%), sans feldspath ni quartz"
       ],
@@ -161,7 +161,7 @@ QDB[1] = {
       "q": "Le métamorphisme de contact se développe :",
       "opts": [
         "Sur de vastes zones régionales, à haute pression et température",
-        "Autour d’une intrusion chaude.",
+        "Près d’une intrusion chaude.",
         "Exclusivement dans les zones de subduction, à grande profondeur",
         "Le long des failles transformantes, sans lien avec le magmatisme"
       ],
@@ -173,7 +173,7 @@ QDB[1] = {
       "q": "L'indice de coloration (M) d'une roche magmatique correspond à :",
       "opts": [
         "La teneur totale en silice (SiO₂) de la roche magmatique",
-        "La proportion volumique de minéraux ferromagnésiens (mafiques) de la roche",
+        "La fraction volumique des minéraux mafiques.",
         "La proportion de feldspath alcalin présent dans la roche",
         "La teneur en eau structurale contenue dans la roche"
       ],
@@ -184,7 +184,7 @@ QDB[1] = {
       "uid": "fr-01-016",
       "q": "La texture porphyrique d'une roche volcanique indique :",
       "opts": [
-        "Une cristallisation en deux temps : phénocristaux en profondeur, puis mésostase en surface",
+        "Une différence de taille liée à l’histoire de cristallisation.",
         "Une cristallisation entièrement réalisée en surface, sans étape profonde",
         "Un refroidissement très lent et homogène en chambre magmatique profonde",
         "Un métamorphisme régional de haute température affectant la roche"
@@ -196,7 +196,7 @@ QDB[1] = {
       "uid": "fr-01-017",
       "q": "La péridotite est principalement composée de :",
       "opts": [
-        "Olivine et pyroxènes.",
+        "Olivine dominante et pyroxènes.",
         "Plagioclase et pyroxène en proportions à peu près égales",
         "Quartz, feldspath et mica en proportions à peu près égales",
         "Amphibole et grenat comme minéraux principaux exclusifs"
@@ -208,7 +208,7 @@ QDB[1] = {
       "uid": "fr-01-018",
       "q": "Le schiste bleu (glaucophane-schiste) est caractéristique de :",
       "opts": [
-        "Haute pression / basse température, typique des zones de subduction froide",
+        "Une subduction relativement froide.",
         "Haute température / basse pression, en contexte de métamorphisme de contact",
         "Un métamorphisme régional de type Barrovien classique",
         "Des zones de dorsale médio-océanique à fort flux thermique"
@@ -221,7 +221,7 @@ QDB[1] = {
       "q": "La série calco-alcaline se distingue de la série tholéiitique par :",
       "opts": [
         "Un enrichissement en fer lors de la différenciation (trend tholéiitique)",
-        "Un enrichissement en K₂O et un appauvrissement relatif en Fe par rapport au Mg",
+        "Un enrichissement en fer moins prononcé pendant la différenciation.",
         "Une absence totale de pyroxène dans les laves différenciées",
         "Une teneur plus élevée en MgO dans les termes basiques initiaux"
       ],
@@ -232,7 +232,7 @@ QDB[1] = {
       "uid": "fr-01-020",
       "q": "Le faciès amphibolite en métamorphisme régional correspond à des conditions de :",
       "opts": [
-        "T° 500–700°C, P° 0,3–1,2 GPa : hornblende + plagioclase, sans glaucophane ni lawsonite",
+        "Un métamorphisme à amphibole et plagioclase.",
         "T° < 300°C et P° < 0,4 GPa, faciès des conditions diagénétiques",
         "T° > 800°C et P° > 2 GPa, conditions extrêmes de subduction profonde",
         "T° 400–500°C et P° 1,5–2,5 GPa, gradient froid de subduction"
@@ -246,7 +246,7 @@ QDB[1] = {
       "uid": "fr-01-021",
       "q": "La série tholéiitique se distingue de la calco-alcaline par :",
       "opts": [
-        "Un enrichissement en Fe lors de la différenciation (trend Fenner)",
+        "Un enrichissement en fer plus prononcé.",
         "Une teneur initiale en silice (SiO₂) nettement plus élevée",
         "Une absence totale d'olivine dans les termes basiques",
         "Une teneur en K₂O nettement plus élevée dès l'origine"
@@ -258,7 +258,7 @@ QDB[1] = {
       "uid": "fr-01-022",
       "q": "Le Mg# d'une roche basique se définit comme :",
       "opts": [
-        "Mg/(Mg+Fe) en moles, ×100",
+        "100 Mg/(Mg + Fe²⁺), en proportions molaires.",
         "Le rapport MgO/SiO₂ en poids",
         "Le rapport Mg/Al en moles",
         "Le rapport MgO/CaO en poids"
@@ -270,7 +270,7 @@ QDB[1] = {
       "uid": "fr-01-023",
       "q": "La texture granoblastique correspond à :",
       "opts": [
-        "Des grains équidimensionnels sans orientation préférentielle",
+        "Une mosaïque de grains approximativement équidimensionnels.",
         "Des micas orientés tous parallèlement les uns aux autres",
         "Des porphyroblastes noyés dans une matrice à grain fin",
         "Des cristaux aciculaires disposés en gerbes rayonnantes"
@@ -283,7 +283,7 @@ QDB[1] = {
       "q": "Le coefficient de partage D > 1 signifie que l'élément est :",
       "opts": [
         "Incompatible (s'enrichit dans le liquide)",
-        "Compatible (préféré par la phase solide)",
+        "Compatible avec la phase solide.",
         "Inerte, sans affinité pour aucune phase",
         "Volatil, s'échappant en phase gazeuse"
       ],
@@ -295,7 +295,7 @@ QDB[1] = {
       "q": "Le faciès schiste vert correspond à :",
       "opts": [
         "T > 700°C et P > 1 GPa, conditions de faciès granulite",
-        "T ≈ 300-450°C, P modérée : chlorite + muscovite + albite + quartz",
+        "Un métamorphisme de bas grade à chlorite et albite.",
         "T < 200°C, conditions typiques de la diagénèse avancée",
         "P > 3 GPa et T < 400°C, subduction très froide"
       ],
@@ -306,7 +306,7 @@ QDB[1] = {
       "uid": "fr-01-026",
       "q": "La texture ophitique des gabbros résulte de :",
       "opts": [
-        "Pyroxène englobant des lattes de plagioclase formées antérieurement",
+        "Des lattes de plagioclase englobées dans le pyroxène.",
         "Une déformation ductile progressive affectant le gabbro",
         "Une recristallisation métamorphique tardive du gabbro",
         "Un refroidissement extrêmement rapide en surface"
@@ -319,7 +319,7 @@ QDB[1] = {
       "q": "Les komatiites archéennes sont remarquables par leur texture :",
       "opts": [
         "Ophitique, comme dans les gabbros",
-        "Spinifex (olivine en lames squelettiques)",
+        "Spinifex.",
         "Porphyrique grossière à gros phénocristaux",
         "Aplitique, à grain très fin et régulier"
       ],
@@ -331,7 +331,7 @@ QDB[1] = {
       "q": "La séquence de Bouma dans les turbidites décrit :",
       "opts": [
         "La composition chimique globale de la turbidite",
-        "Les intervalles Ta-Te, du grossier au fin",
+        "Une succession verticale idéalement granodécroissante.",
         "La coloration de la couche déposée",
         "Le degré de consolidation du dépôt"
       ],
@@ -343,7 +343,7 @@ QDB[1] = {
       "q": "Dans le diagramme QAPF, la monzonite se situe entre :",
       "opts": [
         "Entre le granite et la diorite",
-        "Entre la syénite et le monzogabbro",
+        "La syénite et la monzodiorite ou le monzogabbro.",
         "Entre la granodiorite et la tonalite",
         "Entre le gabbro et la syénite"
       ],
@@ -354,7 +354,7 @@ QDB[1] = {
       "uid": "fr-01-030",
       "q": "La décompression adiabatique du manteau se produit quand :",
       "opts": [
-        "Le géotherme coupe le solidus lors de la remontée asthénosphérique",
+        "Le solidus est franchi pendant la remontée.",
         "Une plaque lithosphérique plonge en profondeur dans le manteau",
         "Le manteau est refroidi par contact prolongé avec la croûte",
         "Une intrusion magmatique recuit le manteau environnant"
@@ -368,7 +368,7 @@ QDB[1] = {
       "opts": [
         "La composition chimique globale (teneur en SiO₂ différente)",
         "La rhyolite contient des phénocristaux de quartz, l'obsidienne non",
-        "La texture : rhyolite microlithique à porphyrique, obsidienne entièrement vitreuse",
+        "Une différence de cristallinité et de texture.",
         "L'obsidienne est une roche métamorphique, la rhyolite volcanique"
       ],
       "c": 2,
@@ -380,7 +380,7 @@ QDB[1] = {
       "opts": [
         "Biotite → Amphibole → Pyroxène → Olivine, en refroidissant",
         "Olivine → Biotite → Amphibole → Pyroxène, ordre inversé",
-        "Olivine, pyroxène, amphibole, biotite.",
+        "Olivine puis pyroxène, amphibole et biotite.",
         "Pyroxène → Olivine → Amphibole → Biotite, ordre inversé"
       ],
       "c": 2,
@@ -390,7 +390,7 @@ QDB[1] = {
       "uid": "fr-01-033",
       "q": "Un xénolithe mantellique dans un basalte alcalin fournit des informations sur :",
       "opts": [
-        "La composition et la rhéologie du manteau lithosphérique échantillonné",
+        "Les propriétés du manteau échantillonné.",
         "La croûte continentale exclusivement, jamais le manteau",
         "Le manteau asthénosphérique profond, jamais le manteau lithosphérique",
         "La composition de la chambre magmatique hôte, pas du manteau"
@@ -404,7 +404,7 @@ QDB[1] = {
       "opts": [
         "La pression dépasse 1 GPa, sans hausse de température associée",
         "La roche est saturée en eau, indépendamment de la température",
-        "Le fluage peut accommoder les contraintes.",
+        "Le fluage accommode la déformation.",
         "La vitesse de déformation appliquée est extrêmement élevée"
       ],
       "c": 2,
@@ -414,7 +414,7 @@ QDB[1] = {
       "uid": "fr-01-035",
       "q": "L'anatexie partielle d'une métagraywacke produit préférentiellement :",
       "opts": [
-        "Un liquide granitique issu de la croûte.",
+        "Un liquide granitique par fusion partielle.",
         "Un magma basaltique produit par décompression mantellique adiabatique",
         "Un magma dacitique produit par fusion partielle des pyroxènes",
         "Un magma rhyolitique, uniquement en contexte de rift continental"
@@ -426,7 +426,7 @@ QDB[1] = {
       "uid": "fr-01-036",
       "q": "Le gabbro se distingue du basalte uniquement par :",
       "opts": [
-        "La texture : gabbro grenu (plutonique), basalte microlithique (volcanique)",
+        "Une texture grenue plutôt que fine ou vitreuse.",
         "La composition chimique : le gabbro est plus riche en SiO₂",
         "Le gabbro contient toujours de l'olivine, jamais le basalte",
         "Le gabbro se forme uniquement dans les rifts continentaux"
@@ -441,7 +441,7 @@ QDB[1] = {
         "Elle contient d'importantes concentrations d'or filonien exploitable",
         "Elle est considérée comme la roche magmatique la plus riche en platine",
         "Elle sert souvent de roche réservoir majeure aux hydrocarbures",
-        "Elle transporte des xénolithes mantelliques dont des diamants, stables au-delà de 150 km"
+        "Elle peut transporter des diamants mantelliques."
       ],
       "c": 3,
       "e": "Le diamant est stable à T > 900°C et P > 4,5-5 GPa (~150 km, base du keel cratonique). Les kimberlites remontent rapidement (~20 m/s) pour préserver les diamants métastables en surface."
@@ -450,7 +450,7 @@ QDB[1] = {
       "uid": "fr-01-038",
       "q": "La loi de partition des éléments traces entre minéral et liquide est contrôlée par :",
       "opts": [
-        "La compatibilité de taille et charge avec les sites du minéral (Goldschmidt)",
+        "La compatibilité avec les sites cristallins.",
         "Uniquement la température de cristallisation du magma parental",
         "La teneur en eau dissoute dans le magma parental initial",
         "Le taux de cristallisation atteint par le magma, uniquement"
@@ -463,7 +463,7 @@ QDB[1] = {
       "q": "Le métamorphisme de haute pression / ultra-haute pression (UHP) est documenté par :",
       "opts": [
         "Uniquement la présence de la texture granoblastique typique",
-        "La coésite (SiO₂ HP) et le diamant microcristallin dans des métasédiments exhumés",
+        "Des minéraux de très haute pression.",
         "La présence conjointe de staurotide et de grenat métamorphique",
         "Une déformation ductile particulièrement extensive et pénétrative"
       ],
@@ -477,7 +477,7 @@ QDB[1] = {
         "Uniquement la teneur totale en silice (SiO₂) de la roche",
         "Uniquement les teneurs respectives en Fe et en Mg",
         "Uniquement la texture observée de la roche volcanique",
-        "La somme (Na₂O+K₂O) selon SiO₂, séparant séries alcaline et sub-alcaline"
+        "Silice et alcalins totaux."
       ],
       "c": 3,
       "e": "Le TAS (Le Bas et al. 1986) est le standard IUGS pour nommer les laves sur la base des analyses géochimiques des éléments majeurs."
@@ -489,7 +489,7 @@ QDB[1] = {
       "q": "Le modèle MASH décrit :",
       "opts": [
         "La simple formation de cumulats mafiques précoces en profondeur",
-        "L'interaction magma basique/croûte en base de croûte, générant des magmas intermédiaires",
+        "La fusion, l’assimilation et l’homogénéisation en base de croûte.",
         "La différenciation par cristallisation fractionnée simple, sans assimilation",
         "La fusion partielle des sédiments océaniques subduits en profondeur"
       ],
@@ -501,7 +501,7 @@ QDB[1] = {
       "q": "Le chemin P-T d'un métamorphisme de subduction est :",
       "opts": [
         "Une T élevée pour une P relativement basse, contexte de rift",
-        "Gradient T/P bas (~5-15°C/km) dans le champ glaucophane-jadéite",
+        "Un rapport température/profondeur relativement faible.",
         "Un gradient T/P élevé, supérieur à 50°C/km, contexte de rift",
         "Une trajectoire rétrograde totalement absente du chemin P-T"
       ],
@@ -513,7 +513,7 @@ QDB[1] = {
       "q": "La saturation en magnétite dans la série tholéiitique provoque :",
       "opts": [
         "Un enrichissement continu en fer du liquide",
-        "Un appauvrissement brutal en fer (inflexion du trend)",
+        "Une diminution de l’enrichissement en fer du liquide.",
         "L'arrêt complet et définitif de la cristallisation",
         "Un net enrichissement en nickel du liquide résiduel"
       ],
@@ -524,7 +524,7 @@ QDB[1] = {
       "uid": "fr-01-044",
       "q": "La réaction de fusion partielle clé des métapélites en granulite est :",
       "opts": [
-        "Ms + Pl + Qtz → liquide + Als + Kfs",
+        "Une fusion par déstabilisation des minéraux hydratés.",
         "Bt → Opx + Kfs + liquide granitique",
         "Grt → Opx + Cpx + liquide résiduel",
         "Qtz → Tridymite + liquide de fusion"
@@ -537,7 +537,7 @@ QDB[1] = {
       "q": "La présence de coésite dans les grenats implique :",
       "opts": [
         "P < 1 GPa, conditions de métamorphisme superficiel",
-        "P > 2,7-3 GPa (> 90 km), subduction continentale profonde (UHP)",
+        "Des pressions de plusieurs gigapascals.",
         "Un métamorphisme de contact classique, à basse pression",
         "Des conditions supercritiques du fluide, sans lien avec P"
       ],
@@ -563,7 +563,7 @@ QDB[1] = {
         "Uniquement la composition chimique des fluides piégés",
         "L'âge de la minéralisation, par radiochronologie directe",
         "La perméabilité de la roche encaissante uniquement",
-        "Les conditions T-P de formation (Th, Tm) et la salinité des fluides"
+        "Les propriétés et conditions de piégeage des fluides."
       ],
       "c": 3,
       "e": "La microthermométrie des inclusions fluides (Th d'homogénéisation, Tf de glace) donne accès aux paléo-conditions PT et à la salinité des fluides hydrothermaux."
@@ -572,13 +572,13 @@ QDB[1] = {
       "uid": "fr-01-048",
       "q": "Le géobaromètre grenat-pyroxène utilise :",
       "opts": [
-        "L'échange Fe-Mg entre grenat et clinopyroxène, calibré en pression (Krogh 1988)",
+        "Des équilibres minéralogiques sensibles à la pression.",
         "La teneur en aluminium du pyroxène, uniquement, sans le grenat",
         "La teneur en calcium du grenat, uniquement, sans le pyroxène",
         "Le simple rapport Mg/Fe du grenat, indépendamment du pyroxène"
       ],
       "c": 0,
-      "e": "Les géothermobaromètres (grenat-biotite pour T, grenat-plagioclase-Al₂SiO₅-quartz pour P) sont les outils fondamentaux de la pétrologie métamorphique quantitative."
+      "e": "Les échanges Fe–Mg entre grenat et clinopyroxène sont surtout utilisés pour estimer la température. La pression doit être contrainte par des équilibres sensibles à P ou des calibrations de composition adaptées."
     },
     {
       "uid": "fr-01-049",
@@ -596,7 +596,7 @@ QDB[1] = {
       "uid": "fr-01-050",
       "q": "La texture symplectitique dans les roches métamorphiques indique :",
       "opts": [
-        "Une décompression-rétrogression formant un intergrowth remplaçant le grenat",
+        "Une réaction produisant une fine association de minéraux.",
         "Une cristallisation primaire très rapide et parfaitement homogène",
         "Un métamorphisme progradant se déroulant à très haute pression",
         "Une contamination crustale directe affectant le magma parent"
@@ -611,7 +611,7 @@ QDB[1] = {
         "Uniquement l'âge de refroidissement tardif de toute la roche encaissante",
         "L'altération hydrothermale tardive ayant affecté localement le zircon",
         "La déformation ductile ayant affecté le cristal de zircon analysé",
-        "La cristallisation magmatique du zircon, précise à ±0,1–1% grâce à sa haute T de fermeture"
+        "La croissance du zircon dans son contexte géologique."
       ],
       "c": 3,
       "e": "Le zircon (ZrSiO₄) incorpore U et exclut Pb à la cristallisation — sa haute Tc préserve le système U-Pb même lors des métamorphismes granulitiques."
@@ -621,7 +621,7 @@ QDB[1] = {
       "q": "La fugacité d'oxygène (fO₂) d'un magma contrôle :",
       "opts": [
         "Uniquement la teneur en silice (SiO₂) totale du magma",
-        "L'oxydation du fer, la stabilité des oxydes et la spéciation du soufre",
+        "Les états d’oxydation et les espèces chimiques stables.",
         "Uniquement la viscosité globale du magma silicaté",
         "Uniquement la solubilité de l'eau dissoute dans le magma"
       ],
@@ -1029,7 +1029,7 @@ QDB_EN[1] = {
       "q": "Basalt is the volcanic equivalent of:",
       "opts": [
         "Granite",
-        "Gabbro",
+        "Gabbro.",
         "Diorite",
         "Rhyolite"
       ],
@@ -1044,7 +1044,7 @@ QDB_EN[1] = {
       "q": "Porphyritic texture indicates:",
       "opts": [
         "Slow, perfectly homogeneous cooling",
-        "Two successive cooling stages",
+        "A multistage crystal-growth history.",
         "Localized contact metamorphism",
         "Late diagenetic recrystallization"
       ],
@@ -1060,7 +1060,7 @@ QDB_EN[1] = {
       "opts": [
         "Pyroxene (>90%)",
         "Amphibole (>90%)",
-        "Olivine (>90%)",
+        "Olivine.",
         "Garnet (>90%)"
       ],
       "c": 2,
@@ -1074,7 +1074,7 @@ QDB_EN[1] = {
       "q": "Marble is limestone transformed by:",
       "opts": [
         "Mechanical erosion at the surface",
-        "Thermal or regional metamorphism",
+        "Metamorphism.",
         "Shallow diagenesis of sediments",
         "Prolonged weathering"
       ],
@@ -1089,7 +1089,7 @@ QDB_EN[1] = {
       "q": "The TAS diagram classifies rocks:",
       "opts": [
         "Sedimentary rocks according to their grain size",
-        "Volcanic rocks according to SiO₂ and (Na₂O+K₂O)",
+        "Volcanic rocks, by silica and alkalis.",
         "Metamorphic rocks according to their grade",
         "Plutonic rocks according to their texture"
       ],
@@ -1104,7 +1104,7 @@ QDB_EN[1] = {
       "q": "Barrow's metamorphic series is defined by:",
       "opts": [
         "Only the widespread appearance of the greenschist facies",
-        "Index zones: chlorite→biotite→garnet→staurolite→kyanite→sillimanite",
+        "Successive index minerals with metamorphic grade.",
         "Metamorphic grades defined solely by pressure",
         "The syn-metamorphic granite types associated with the series"
       ],
@@ -1119,12 +1119,12 @@ QDB_EN[1] = {
       "q": "The eclogite facies is characterized by:",
       "opts": [
         "Chlorite + Albite + Actinolite (greenschist facies)",
-        "Pyrope garnet + Jadeite ± Coesite (very high pressure)",
+        "Garnet and omphacite.",
         "Sillimanite + K-feldspar (granulite facies)",
         "Glaucophane + Lawsonite (blueschist facies)"
       ],
       "c": 1,
-      "e": "Eclogite (pyrope garnet + jadeite/omphacite ± coesite) marks very high-pressure conditions (>70 km)."
+      "e": "For a basaltic composition, eclogite facies is characterized by garnet and omphacite without plagioclase. Coesite indicates still higher pressure but is not required."
     },
     {
       "tid": 1,
@@ -1135,7 +1135,7 @@ QDB_EN[1] = {
       "opts": [
         "Metaluminous granite (A/CNK close to 1)",
         "Subaluminous granite (slightly < 1)",
-        "Strongly peraluminous granite (S-type)",
+        "A strongly peraluminous composition.",
         "Alkaline granite (A/CNK well below 1)"
       ],
       "c": 2,
@@ -1150,7 +1150,7 @@ QDB_EN[1] = {
       "opts": [
         "25%",
         "50%",
-        "75%",
+        "About three quarters of exposed continental surfaces.",
         "90%"
       ],
       "c": 2,
@@ -1164,7 +1164,7 @@ QDB_EN[1] = {
       "q": "Sandstone is composed of:",
       "opts": [
         "Compacted clay particles",
-        "Cemented sand grains",
+        "Sand grains bound by cement.",
         "Recrystallized carbonate crystals",
         "Precipitated salt crystals"
       ],
@@ -1181,7 +1181,7 @@ QDB_EN[1] = {
         "Quartz, alkali feldspar, plagioclase, clinopyroxene",
         "Quartz, alkali feldspar, plagioclase, orthopyroxene",
         "Quartz, alkali feldspar, plagioclase, anthophyllite",
-        "Quartz, alkali feldspar, plagioclase, feldspathoid"
+        "Quartz, alkali feldspar, plagioclase, feldspathoid."
       ],
       "c": 3,
       "e": "The Streckeisen (QAPF) diagram classifies plutonic rocks according to Q (quartz), A (alkali feldspar), P (plagioclase), and F (feldspathoid)."
@@ -1195,7 +1195,7 @@ QDB_EN[1] = {
       "opts": [
         "Granite always contains more modal biotite",
         "Granodiorite is always richer in quartz",
-        "The QAPF ratio of alkali feldspar to total feldspar.",
+        "The ratio between the two feldspar groups.",
         "Granite always forms at greater depth"
       ],
       "c": 2,
@@ -1209,7 +1209,7 @@ QDB_EN[1] = {
       "q": "Basalt is a volcanic rock of composition:",
       "opts": [
         "Felsic (SiO₂ > 65%), with a coarse-grained texture typical of granites",
-        "Mafic (SiO₂ < 52%, Fe-Mg rich), with a microlitic or glassy texture",
+        "Mafic.",
         "Intermediate (SiO₂ 52–63%), always with large phenocrysts",
         "Ultramafic (SiO₂ < 45%), without feldspar or quartz"
       ],
@@ -1224,7 +1224,7 @@ QDB_EN[1] = {
       "q": "Contact metamorphism develops:",
       "opts": [
         "Over vast regional zones, at high pressure and temperature",
-        "Around an intrusion, over a few hundred meters, at high T and low P",
+        "Near a hot intrusion.",
         "Exclusively in subduction zones, at great depth",
         "Along transform faults, unrelated to magmatism"
       ],
@@ -1239,7 +1239,7 @@ QDB_EN[1] = {
       "q": "The color index (M) of an igneous rock corresponds to:",
       "opts": [
         "The total silica (SiO₂) content of the rock",
-        "The volumetric proportion of ferromagnesian (mafic) minerals in the rock",
+        "The volume fraction of mafic minerals.",
         "The proportion of alkali feldspar present in the rock",
         "The structural water content contained in the rock"
       ],
@@ -1253,7 +1253,7 @@ QDB_EN[1] = {
       "uid": "en-01-016",
       "q": "The porphyritic texture of a volcanic rock indicates:",
       "opts": [
-        "Two-stage crystallization: phenocrysts at depth, then groundmass at the surface",
+        "A size contrast related to crystallization history.",
         "Crystallization entirely completed at the surface, with no deep-seated stage",
         "Very slow, homogeneous cooling in a deep magma chamber",
         "High-temperature regional metamorphism affecting the rock"
@@ -1268,7 +1268,7 @@ QDB_EN[1] = {
       "uid": "en-01-017",
       "q": "Peridotite is mainly composed of:",
       "opts": [
-        "Olivine and pyroxenes, with possible accessory phases.",
+        "Dominant olivine and pyroxenes.",
         "Plagioclase and pyroxene in roughly equal proportions",
         "Quartz, feldspar, and mica in roughly equal proportions",
         "Amphibole and garnet as the exclusive main minerals"
@@ -1283,7 +1283,7 @@ QDB_EN[1] = {
       "uid": "en-01-018",
       "q": "Blueschist (glaucophane schist) is characteristic of:",
       "opts": [
-        "High pressure / low temperature, typical of cold subduction zones",
+        "Relatively cold subduction.",
         "High temperature / low pressure, in a contact metamorphism setting",
         "Classic Barrovian-type regional metamorphism",
         "Mid-ocean ridge zones with high heat flow"
@@ -1299,7 +1299,7 @@ QDB_EN[1] = {
       "q": "The calc-alkaline series is distinguished from the tholeiitic series by:",
       "opts": [
         "Iron enrichment during differentiation (tholeiitic trend)",
-        "K₂O enrichment and relative Fe depletion relative to Mg",
+        "Less pronounced iron enrichment during differentiation.",
         "A total absence of pyroxene in the differentiated lavas",
         "A higher MgO content in the initial mafic members"
       ],
@@ -1313,7 +1313,7 @@ QDB_EN[1] = {
       "uid": "en-01-020",
       "q": "The amphibolite facies in regional metamorphism corresponds to conditions of:",
       "opts": [
-        "Amphibole and plagioclase-bearing assemblages at intermediate to high temperature.",
+        "Metamorphism with amphibole and plagioclase.",
         "T < 300°C and P < 0.4 GPa, diagenetic-grade conditions",
         "T > 800°C and P > 2 GPa, extreme deep-subduction conditions",
         "T 400–500°C and P 1.5–2.5 GPa, cold subduction gradient"
@@ -1330,7 +1330,7 @@ QDB_EN[1] = {
       "uid": "en-01-021",
       "q": "The tholeiitic series is distinguished from the calc-alkaline series by:",
       "opts": [
-        "Fe enrichment during differentiation (the Fenner trend)",
+        "More pronounced iron enrichment.",
         "A markedly higher initial silica content",
         "A total absence of olivine in the mafic members",
         "A markedly higher K₂O content from the outset"
@@ -1345,7 +1345,7 @@ QDB_EN[1] = {
       "uid": "en-01-022",
       "q": "The Mg# of a mafic rock is defined as:",
       "opts": [
-        "Mg/(Mg+Fe) in moles, ×100",
+        "100 Mg/(Mg + Fe²⁺), using molar proportions.",
         "The MgO/SiO₂ ratio by weight",
         "The Mg/Al ratio in moles",
         "The MgO/CaO ratio by weight"
@@ -1360,7 +1360,7 @@ QDB_EN[1] = {
       "uid": "en-01-023",
       "q": "Granoblastic texture corresponds to:",
       "opts": [
-        "Equidimensional grains with no preferred orientation",
+        "A mosaic of roughly equidimensional grains.",
         "Micas all oriented parallel to one another",
         "Porphyroblasts set in a fine-grained matrix",
         "Acicular crystals arranged in radiating sheaves"
@@ -1376,7 +1376,7 @@ QDB_EN[1] = {
       "q": "A partition coefficient D > 1 means the element is:",
       "opts": [
         "Incompatible (becomes enriched in the liquid)",
-        "Compatible (preferentially taken up by the solid phase)",
+        "Compatible with the solid phase.",
         "Inert, with no affinity for either phase",
         "Volatile, escaping as a gas phase"
       ],
@@ -1391,7 +1391,7 @@ QDB_EN[1] = {
       "q": "The greenschist facies corresponds to:",
       "opts": [
         "T > 700°C and P > 1 GPa, granulite-facies conditions",
-        "T ≈ 300–450°C, moderate P: chlorite + muscovite + albite + quartz",
+        "Low-grade metamorphism with chlorite and albite.",
         "T < 200°C, advanced diagenetic conditions",
         "P > 3 GPa and T < 400°C, very cold subduction"
       ],
@@ -1405,7 +1405,7 @@ QDB_EN[1] = {
       "uid": "en-01-026",
       "q": "The ophitic texture of gabbros results from:",
       "opts": [
-        "Pyroxene enclosing plagioclase laths that formed earlier",
+        "Plagioclase laths enclosed by pyroxene.",
         "Progressive ductile deformation",
         "Late metamorphic recrystallization",
         "Extremely rapid cooling at the surface"
@@ -1421,7 +1421,7 @@ QDB_EN[1] = {
       "q": "Archean komatiites are notable for their texture:",
       "opts": [
         "Ophitic, as in gabbros",
-        "Spinifex (olivine as skeletal blades)",
+        "Spinifex.",
         "Coarse porphyritic, with large phenocrysts",
         "Aplitic, very fine-grained and even"
       ],
@@ -1436,7 +1436,7 @@ QDB_EN[1] = {
       "q": "The Bouma sequence in turbidites describes:",
       "opts": [
         "The overall chemical composition of the turbidite",
-        "The Ta-Te intervals, from coarse to fine",
+        "An ideally fining-upward vertical succession.",
         "The color of the deposited layer",
         "The degree of consolidation of the deposit"
       ],
@@ -1451,7 +1451,7 @@ QDB_EN[1] = {
       "q": "In the QAPF diagram, monzonite lies between:",
       "opts": [
         "Granite and diorite",
-        "Syenite and monzogabbro",
+        "Syenite and monzodiorite or monzogabbro.",
         "Granodiorite and tonalite",
         "Gabbro and syenite"
       ],
@@ -1465,7 +1465,7 @@ QDB_EN[1] = {
       "uid": "en-01-030",
       "q": "Adiabatic decompression of the mantle occurs when:",
       "opts": [
-        "The geotherm crosses the solidus during asthenospheric upwelling",
+        "The solidus is crossed during ascent.",
         "A lithospheric plate sinks deep into the mantle",
         "The mantle is cooled by prolonged contact with the crust",
         "A magmatic intrusion reheats the surrounding mantle"
@@ -1482,7 +1482,7 @@ QDB_EN[1] = {
       "opts": [
         "Their overall chemical composition (different SiO₂ content)",
         "Rhyolite contains quartz phenocrysts, obsidian does not",
-        "Texture: rhyolite is microlitic to porphyritic, obsidian is entirely glassy",
+        "A difference in crystallinity and texture.",
         "Obsidian is a metamorphic rock, rhyolite is volcanic"
       ],
       "c": 2,
@@ -1497,7 +1497,7 @@ QDB_EN[1] = {
       "opts": [
         "Biotite → Amphibole → Pyroxene → Olivine, upon cooling",
         "Olivine → Biotite → Amphibole → Pyroxene, reversed order",
-        "Olivine → Pyroxene → Amphibole → Biotite, during the cooling of a basalt",
+        "Olivine followed by pyroxene, amphibole and biotite.",
         "Pyroxene → Olivine → Amphibole → Biotite, reversed order"
       ],
       "c": 2,
@@ -1510,7 +1510,7 @@ QDB_EN[1] = {
       "uid": "en-01-033",
       "q": "A mantle xenolith in an alkali basalt provides information about:",
       "opts": [
-        "The composition and rheology of the sampled lithospheric mantle",
+        "Properties of the sampled mantle.",
         "The continental crust exclusively, never the mantle",
         "The deep asthenospheric mantle, never the lithospheric mantle",
         "The composition of the host magma chamber, not of the mantle"
@@ -1527,7 +1527,7 @@ QDB_EN[1] = {
       "opts": [
         "Pressure exceeds 1 GPa, with no associated temperature increase",
         "The rock is water-saturated, regardless of temperature",
-        "Temperature exceeds ~30% of the melting temperature, activating dislocation creep",
+        "Creep accommodates deformation.",
         "The applied strain rate is extremely high"
       ],
       "c": 2,
@@ -1540,7 +1540,7 @@ QDB_EN[1] = {
       "uid": "en-01-035",
       "q": "Partial anatexis of a metagraywacke preferentially produces:",
       "opts": [
-        "A crust-derived granitic melt enriched in fusible components.",
+        "A granitic liquid from partial melting.",
         "A basaltic magma produced by adiabatic mantle decompression",
         "A dacitic magma produced by partial melting of pyroxenes",
         "A rhyolitic magma, only in a continental rift setting"
@@ -1555,7 +1555,7 @@ QDB_EN[1] = {
       "uid": "en-01-036",
       "q": "Gabbro is distinguished from basalt only by:",
       "opts": [
-        "Intrusive coarse-grained versus extrusive fine-grained textures.",
+        "A coarse rather than fine or glassy texture.",
         "Chemical composition: gabbro is richer in SiO₂",
         "Gabbro always contains olivine, basalt never does",
         "Gabbro forms only in continental rifts"
@@ -1573,7 +1573,7 @@ QDB_EN[1] = {
         "It contains significant concentrations of vein gold",
         "It is considered the igneous rock richest in platinum",
         "It often serves as a major hydrocarbon reservoir rock",
-        "It carries mantle xenoliths, including diamonds stable below 150 km depth"
+        "It can transport mantle diamonds."
       ],
       "c": 3,
       "e": "Diamond is stable at T > 900°C and P > 4.5-5 GPa (~150 km, the base of the cratonic keel). Kimberlites ascend rapidly (~20 m/s), preserving metastable diamonds at the surface."
@@ -1585,7 +1585,7 @@ QDB_EN[1] = {
       "uid": "en-01-038",
       "q": "The partitioning of trace elements between mineral and liquid is controlled by:",
       "opts": [
-        "The size and charge compatibility with the mineral's sites (Goldschmidt)",
+        "Compatibility with crystal sites.",
         "Only the crystallization temperature of the parent magma",
         "The dissolved water content of the parent magma",
         "Only the degree of crystallization reached by the magma"
@@ -1601,7 +1601,7 @@ QDB_EN[1] = {
       "q": "High-pressure / ultra-high-pressure (UHP) metamorphism is documented by:",
       "opts": [
         "Only the presence of the typical granoblastic texture",
-        "Coesite (HP SiO₂) and microcrystalline diamond in exhumed metasediments",
+        "Very-high-pressure minerals.",
         "The joint occurrence of staurolite and metamorphic garnet",
         "Particularly extensive, penetrative ductile deformation"
       ],
@@ -1618,7 +1618,7 @@ QDB_EN[1] = {
         "Only the total silica (SiO₂) content of the rock",
         "Only the respective Fe and Mg contents",
         "Only the observed texture of the volcanic rock",
-        "Total alkalis plotted against silica."
+        "Silica and total alkalis."
       ],
       "c": 3,
       "e": "The TAS diagram (Le Bas et al. 1986) is the IUGS standard for naming lavas based on major-element geochemical analyses."
@@ -1633,7 +1633,7 @@ QDB_EN[1] = {
       "q": "The MASH model describes:",
       "opts": [
         "The simple formation of early mafic cumulates",
-        "Melting, assimilation, storage and homogenization near the crustal base.",
+        "Melting, assimilation and homogenization at the crustal base.",
         "Differentiation by simple fractional crystallization, without assimilation",
         "Partial melting of subducted oceanic sediments"
       ],
@@ -1648,7 +1648,7 @@ QDB_EN[1] = {
       "q": "The P-T path of subduction metamorphism is:",
       "opts": [
         "High T for relatively low P, a rift setting",
-        "A low T/P gradient (~5-15°C/km), within the glaucophane-jadeite field",
+        "A relatively low temperature/depth ratio.",
         "A high T/P gradient, greater than 50°C/km, a rift setting",
         "A retrograde trajectory entirely absent from the P-T path"
       ],
@@ -1663,7 +1663,7 @@ QDB_EN[1] = {
       "q": "Magnetite saturation in the tholeiitic series causes:",
       "opts": [
         "Continuous iron enrichment",
-        "An abrupt iron depletion (inflection of the trend)",
+        "Reduced iron enrichment of the liquid.",
         "The complete and permanent halt of crystallization",
         "A marked nickel enrichment of the residual liquid"
       ],
@@ -1677,7 +1677,7 @@ QDB_EN[1] = {
       "uid": "en-01-044",
       "q": "The key partial-melting reaction of metapelites in granulite facies is:",
       "opts": [
-        "Ms + Pl + Qtz → melt + Als + Kfs",
+        "Melting through breakdown of hydrous minerals.",
         "Bt → Opx + Kfs + granitic melt",
         "Grt → Opx + Cpx + residual melt",
         "Qtz → Tridymite + melt"
@@ -1693,7 +1693,7 @@ QDB_EN[1] = {
       "q": "The presence of coesite in garnets implies:",
       "opts": [
         "P < 1 GPa, shallow metamorphic conditions",
-        "P > 2.7-3 GPa (> 90 km), deep continental subduction (UHP)",
+        "Pressures of several gigapascals.",
         "Classic low-pressure contact metamorphism",
         "Supercritical fluid conditions, unrelated to P"
       ],
@@ -1725,7 +1725,7 @@ QDB_EN[1] = {
         "Only the chemical composition of the trapped fluids",
         "The age of mineralization, via direct radiochronology",
         "Only the permeability of the host rock",
-        "The T-P conditions of formation (Th, Tm) and the salinity of the fluids"
+        "Fluid properties and trapping conditions."
       ],
       "c": 3,
       "e": "Microthermometry of fluid inclusions (homogenization temperature Th, ice-melting temperature Tm) gives access to paleo-P-T conditions and the salinity of hydrothermal fluids."
@@ -1737,13 +1737,13 @@ QDB_EN[1] = {
       "uid": "en-01-048",
       "q": "The garnet-pyroxene geobarometer uses:",
       "opts": [
-        "Pressure-sensitive mineral equilibria involving garnet and pyroxene.",
+        "Pressure-sensitive mineral equilibria.",
         "Only the aluminum content of the pyroxene, without the garnet",
         "Only the calcium content of the garnet, without the pyroxene",
         "The simple Mg/Fe ratio of the garnet, independent of the pyroxene"
       ],
       "c": 0,
-      "e": "The Fe–Mg exchange between garnet and clinopyroxene is mainly a thermometer. Pressure estimates require pressure-sensitive equilibria or calibrated compositional relationships, with temperature taken into account."
+      "e": "Fe–Mg exchange between garnet and clinopyroxene mainly constrains temperature. Pressure requires pressure-sensitive equilibria or suitable compositional calibrations."
     },
     {
       "tid": 1,
@@ -1767,7 +1767,7 @@ QDB_EN[1] = {
       "uid": "en-01-050",
       "q": "Symplectitic texture in metamorphic rocks indicates:",
       "opts": [
-        "Decompression-retrogression forming an intergrowth that replaces garnet",
+        "A reaction producing a fine mineral intergrowth.",
         "Very rapid and homogeneous primary crystallization",
         "Prograde metamorphism occurring at very high pressure",
         "Direct crustal contamination affecting the parent magma"
@@ -1785,7 +1785,7 @@ QDB_EN[1] = {
         "Only the late cooling age of the entire host rock",
         "The late hydrothermal alteration that locally affected the zircon",
         "The ductile deformation that affected the zircon crystal",
-        "Zircon crystallization or growth, interpreted in its geological context."
+        "Zircon growth in its geological context."
       ],
       "c": 3,
       "e": "Zircon (ZrSiO₄) incorporates U and excludes Pb at crystallization — its high Tc preserves the U-Pb system even through granulite-facies metamorphism."
@@ -1798,7 +1798,7 @@ QDB_EN[1] = {
       "q": "The oxygen fugacity (fO₂) of a magma controls:",
       "opts": [
         "Only the total silica (SiO₂) content of the magma",
-        "Iron oxidation state, oxide stability, and sulfur speciation",
+        "Oxidation states and stable chemical species.",
         "Only the overall viscosity of the silicate magma",
         "Only the solubility of dissolved water in the magma"
       ],
