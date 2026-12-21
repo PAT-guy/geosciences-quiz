@@ -160,7 +160,7 @@ QDB[21] = {
       "uid": "fr-21-014",
       "q": "Alfred Wegener (1880–1930) proposa en 1912 :",
       "opts": [
-        "L'hypothèse de la dérive des continents (Kontinentalverschiebung) basée sur la correspondance des côtes, des fossiles et des structures géologiques entre continents — rejetée par la plupart de ses contemporains",
+        "La dérive des continents, étayée par la concordance des côtes, fossiles et structures.",
         "La théorie de la subduction, expliquant l'enfoncement progressif des plaques océaniques denses sous les marges continentales actives",
         "La classification des roches métamorphiques selon leur faciès de pression et de température, établie à partir d'associations minérales caractéristiques",
         "La découverte de la croûte océanique par sondage acoustique systématique des fonds marins lors de campagnes hydrographiques"
@@ -451,7 +451,7 @@ QDB[21] = {
       "q": "La « révolution de la tectonique des plaques » en géosciences (1965–1975) désigne :",
       "opts": [
         "Un mouvement écologiste de préservation des géosites remarquables apparu en réaction à l'exploitation minière intensive",
-        "L'acceptation rapide et quasi-universelle de la tectonique des plaques par la communauté géoscientifique, transformant la géologie en une science unifiée par un paradigme global",
+        "L’adoption de la tectonique des plaques comme cadre commun des géosciences.",
         "La révolution de l'analyse chimique des roches rendue possible par la généralisation de la fluorescence X en laboratoire",
         "L'introduction des premiers ordinateurs dans les laboratoires de géologie, facilitant le traitement des données de terrain"
       ],
@@ -633,7 +633,7 @@ QDB[21] = {
       "q": "La cartographie géologique numérique mondiale (OneGeology, GeoMapApp) a transformé la pratique en permettant :",
       "opts": [
         "Le remplacement total des géologues de terrain par des bases de données numériques consultables en ligne en permanence",
-        "L'accès immédiat aux données géologiques mondiales harmonisées, la superposition multi-couches et l'intégration des données de terrain en temps réel dans des modèles 3D collaboratifs",
+        "L’accès à des cartes géologiques harmonisées et leur superposition avec d’autres données.",
         "La datation automatique et fiable de toutes les formations géologiques par intelligence artificielle sans validation humaine",
         "La prédiction fiable des gisements miniers sans aucune campagne d'exploration ni vérification de terrain complémentaire"
       ],
@@ -874,7 +874,7 @@ QDB[21] = {
       "uid": "fr-21-073",
       "q": "L'histoire de la découverte de la biosphère profonde (Deep Biosphere) illustre comment :",
       "opts": [
-        "Une idée hétérodoxe (vie microbienne dans les roches à plusieurs km de profondeur, sans lumière) est devenue un paradigme majeur en 20 ans grâce aux forages IODP et aux analyses ADN",
+        "Des forages et analyses moléculaires ont mis en évidence une vie microbienne profonde.",
         "La biosphère profonde était en réalité bien documentée et largement acceptée par la communauté depuis le XIXe siècle",
         "Toutes les formes de vie connues nécessiteraient absolument un accès direct à la lumière solaire pour subsister durablement",
         "Les micro-organismes ne pourraient en aucun cas survivre au-delà de 100 m de profondeur dans la croûte terrestre continentale"
@@ -899,7 +899,7 @@ QDB[21] = {
       "q": "La découverte de la vie dans les environnements extrêmes (Archaea, thermophiles, psychrophiles) a élargi la géobiologie en montrant :",
       "opts": [
         "Que la vie ne peut exister que dans des conditions de température et de pH proches de celles observées à la surface terrestre tempérée",
-        "Que des organismes vivent dans des conditions (T > 120°C, pH < 1, salinité > 300 g/L, pression > 1000 bars) analogues aux environnements géologiques anciens et potentiellement extraterrestres",
+        "Que la vie peut persister sous des conditions extrêmes de température, d’acidité, de salinité ou de pression.",
         "Que les Archaea constituent un groupe rare et géologiquement sans importance dans les cycles biogéochimiques globaux",
         "Que la vie observée dans les sources hydrothermales n'a aucun intérêt géologique ni implication pour l'origine de la vie"
       ],
@@ -2007,7 +2007,7 @@ QDB_EN[21] = {
         "The observation that the Himalayas have no deep crustal root at all, their mass being compensated by some other still-debated mechanism",
         "The immediate acceptance of isostasy by the scientific community of the time, without the slightest debate or notable controversy among geodesists",
         "An isostasy that was only rigorously demonstrated experimentally during the 20th century, long after the initial observations in India",
-        "Geodetic observations in India (deflection of the vertical near the Himalayas) revealed that mountain ranges have crustal roots compensating their visible mass — a founding principle of crustal geophysics"
+        "Deflections of the vertical near the Himalayas suggest that mountain relief is compensated at depth."
       ],
       "c": 3,
       "e": "Pratt and Airy proposed two different models (variable density vs. variable crustal thickness) to explain the same observation — both mechanisms operate simultaneously depending on the geological context."
@@ -2277,7 +2277,7 @@ QDB_EN[21] = {
       "q": "The discovery of life in extreme environments (Archaea, thermophiles, psychrophiles) has expanded geobiology by showing:",
       "opts": [
         "That life can only exist under temperature and pH conditions close to those observed at the temperate Earth's surface",
-        "That organisms live under conditions (T > 120°C, pH < 1, salinity > 300 g/L, pressure > 1000 bars) analogous to ancient geological environments and potentially extraterrestrial ones",
+        "That organisms can persist under extreme temperature, acidity, salinity or pressure.",
         "That Archaea constitute a rare group with no geological importance in global biogeochemical cycles",
         "That life observed at hydrothermal vents has no geological interest or implication for the origin of life"
       ],
@@ -2309,7 +2309,7 @@ QDB_EN[21] = {
         "Geology would be a science applicable only to studying the Earth, with no possible transposition to other celestial bodies",
         "No other known planetary body in the Solar System has ever undergone the slightest active volcanic or tectonic episode at its surface",
         "Geologists could draw no reliable conclusions from data transmitted remotely by distant space probes",
-        "Terrestrial geological principles (volcanism, impact, sedimentation, tectonics) apply to other planetary bodies with variants related to their composition, size, and distance from the Sun"
+        "Processes known on Earth can operate on other worlds under different physical conditions."
       ],
       "c": 3,
       "e": "Comparative planetary geology (Shoemaker, Hartmann, Carr) showed that the fundamental principles of geology apply universally — Mars, Venus, the Moon, and the moons of the giant planets are now geological laboratories."

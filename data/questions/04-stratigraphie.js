@@ -1107,7 +1107,7 @@ QDB[4] = {
         "Il n'a aucune pertinence pratique pour la géologie appliquée ni pour l'ingénierie moderne",
         "Il n'est utile que pour la paléontologie, sans application en géologie structurale",
         "Il ne s'applique qu'au seul éon Précambrien, sans pertinence pour le Phanérozoïque",
-        "Il permet de concevoir des processus imperceptibles à l'échelle humaine qui produisent des effets géologiques majeurs sur des millions d'années"
+        "Des processus lents peuvent produire des effets majeurs à l’échelle de millions d’années."
       ],
       "c": 3,
       "e": "La compréhension du temps profond (Hutton, 1788 : 'no vestige of a beginning, no prospect of an end') est le cadre conceptuel fondamental de toutes les géosciences."
@@ -1141,7 +1141,7 @@ QDB[4] = {
       "q": "La corrélation entre les LIP et les extinctions de masse est statistiquement robuste mais mécanistiquement incomplète car :",
       "opts": [
         "Toutes les LIP causent systématiquement des extinctions de masse de même ampleur mesurée",
-        "Toutes les LIP ne produisent pas d'extinction (ex. Ontong Java, 125 Ma) — taille, taux d'émission et vulnérabilité des écosystèmes modulent l'impact",
+        "Les effets varient selon le volume et le rythme des émissions et la vulnérabilité des écosystèmes.",
         "Seuls les impacts météoritiques peuvent causer des extinctions de masse documentées",
         "L'activité volcanique de grande ampleur n'a globalement aucun effet mesurable sur le climat"
       ],
@@ -2002,7 +2002,7 @@ QDB_EN[4] = {
       "q": "The principle of lateral continuity of strata (Steno) states that:",
       "opts": [
         "Sedimentary layers are systematically deposited horizontally, with no exception",
-        "A layer is deposited laterally until it naturally thins out or reaches a basin boundary, which allows separate outcrops to be correlated",
+        "A bed extends laterally until it thins out or reaches the edge of the basin.",
         "Layers are deposited exclusively in deep marine basins",
         "Sedimentary layers are continuous across the entire surface of the globe"
       ],
@@ -2591,7 +2591,7 @@ QDB_EN[4] = {
       "q": "The correlation between LIPs and mass extinctions is statistically robust but mechanistically incomplete because:",
       "opts": [
         "All LIPs systematically cause mass extinctions of the same measured magnitude",
-        "Not all LIPs produce an extinction (e.g., Ontong Java, 125 Ma) — size, emission rate, and ecosystem vulnerability modulate the impact",
+        "Effects depend on the scale and rate of emissions and the vulnerability of ecosystems.",
         "Only meteorite impacts can cause documented mass extinctions",
         "Large-scale volcanic activity generally has no measurable effect on climate"
       ],

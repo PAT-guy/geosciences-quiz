@@ -213,7 +213,7 @@ QDB[9] = {
         "Une sélectivité très élevée, permettant d'isoler chaque veine de haute teneur",
         "Une utilisation d'explosifs importante et continue tout au long de l'extraction",
         "Un accès facile et sécurisé aux chantiers, sans aucun risque d'effondrement",
-        "L'effondrement gravitaire contrôlé d'une masse de minerai vers des points de tirage — économique pour de gros tonnages à faible teneur"
+        "L’effondrement gravitaire contrôlé du minerai vers des points de soutirage."
       ],
       "c": 3,
       "e": "Le block caving (Ex. Chuquicamata underground, El Teniente) exploite la fracturation naturelle — la fragmentation dépend de l'Index de cavabilité (MRMR, RMR)."
@@ -722,7 +722,7 @@ QDB[9] = {
       "opts": [
         "Uniquement la variation du prix du métal, sans considérer les coûts d'exploitation",
         "Uniquement les coûts de main-d'œuvre, sans lien avec le prix du métal ni la teneur",
-        "La variation du prix du métal, des coûts d'exploitation (OPEX), du CAPEX et de la teneur de coupure — les deux premiers étant les plus sensibles",
+        "Hypothèses de prix du métal, coûts d’exploitation, investissements et teneur de coupure.",
         "La seule variation des teneurs du gisement, indépendamment des coûts et du prix du métal"
       ],
       "c": 2,
@@ -974,7 +974,7 @@ QDB_EN[9] = {
         "Only the slope angle, without considering the structural geology",
         "The nature of the ore being mined, independent of the mechanical properties of the rock",
         "The depth of the pit alone, without accounting for the presence of water",
-        "The analysis of the factor of safety FS (resisting force/driving force), which accounts for the geology, the mechanical properties, and water"
+        "A factor of safety that compares resistance and driving forces, accounting for rock and water conditions."
       ],
       "c": 3,
       "e": "Slope stability analyses (Bishop, Morgenstern-Price, FEM) are a regulatory requirement — an FS below 1.2 under saturated conditions is dangerous."

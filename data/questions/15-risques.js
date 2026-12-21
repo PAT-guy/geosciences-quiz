@@ -381,7 +381,7 @@ QDB[15] = {
       "q": "La subsidence anthropique par pompage excessif des eaux souterraines s'explique par :",
       "opts": [
         "La dissolution chimique progressive des roches carbonatées constituant l'aquifère pompé",
-        "L'augmentation des contraintes effectives dans les sédiments compressibles lorsque la pression interstitielle diminue, provoquant leur compaction",
+        "L’augmentation de la contrainte effective et la compaction quand la pression interstitielle baisse.",
         "Le retrait thermique du sous-sol consécutif au refroidissement de la nappe phréatique",
         "L'érosion mécanique directe des particules fines par l'écoulement de l'eau pompée"
       ],
@@ -550,7 +550,7 @@ QDB[15] = {
       "uid": "fr-15-046",
       "q": "L'évaluation du potentiel de liquéfaction par la méthode simplifiée de Seed & Idriss compare :",
       "opts": [
-        "La contrainte de cisaillement cyclique induite par le séisme (CSR) à la résistance cyclique du sol (CRR), déterminée par essais in situ (SPT, CPT)",
+        "La sollicitation cyclique due au séisme (CSR) à la résistance cyclique du sol (CRR).",
         "Uniquement la granulométrie du sol, sans aucune prise en compte de la sollicitation sismique",
         "La limite de liquidité d'Atterberg à la teneur en eau naturelle mesurée en laboratoire",
         "La profondeur de la nappe phréatique uniquement, indépendamment de la sollicitation sismique"

@@ -403,7 +403,7 @@ QDB[20] = {
       "q": "L'identification des roches ignées sur le terrain repose sur :",
       "opts": [
         "Uniquement la dureté de la roche testée au choc du marteau sur le terrain, sans considération de sa texture ni de sa minéralogie",
-        "La texture (grenue/microlithique/vitreuse), la couleur (indice de coloration M), les minéraux reconnaissables (quartz, feldspath, pyroxène, olivine) et la structure (massif, en coussins, en feuillets)",
+        "La texture, les minéraux visibles, l’indice de coloration et les structures de la roche.",
         "La seule couleur générale de la roche observée à l'œil nu, indépendamment de sa texture, de sa structure ou de la nature exacte de ses minéraux",
         "La présence éventuelle de fossiles inclus dans la matrice, critère pertinent pour les roches sédimentaires mais inadapté aux roches ignées"
       ],
@@ -840,7 +840,7 @@ QDB[20] = {
       "opts": [
         "La datation directe et absolue des surfaces rocheuses par une méthode d'analyse spectrale embarquée sur le scanner, sans prélèvement d'échantillon",
         "La mesure à distance de la composition chimique élémentaire précise des roches scannées, sans aucun prélèvement ni analyse de laboratoire",
-        "La mesure automatique des orientations de plans de discontinuités (méthode FACETS), la reconstruction 3D des affleurements et la quantification des volumes d'instabilité à une précision millimétriques",
+        "Reconstruire les affleurements en 3D et mesurer discontinuités et volumes instables.",
         "La détection directe des aquifères situés sous les affleurements scannés, sans recours à la géophysique électrique classique ni sondage"
       ],
       "c": 2,
@@ -901,7 +901,7 @@ QDB[20] = {
         "Uniquement calculer les distances à vol d'oiseau entre deux points du terrain, sans lien avec la géologie observée sur le relief",
         "Mesurer uniquement les altitudes précises des affleurements visités, sans en tirer aucune information structurale ni itinéraire optimal",
         "Déterminer directement l'âge absolu des formations géologiques à partir de la seule forme du relief observé, sans donnée biostratigraphique",
-        "Anticiper le pendage apparent des couches sur une pente, identifier les points hauts et les cols depuis lesquels observer, et tracer des itinéraires optimaux évitant les falaises et zones humides"
+        "Relier les structures au relief, prévoir les points d’observation et choisir un itinéraire."
       ],
       "c": 3,
       "e": "La carte topographique IGN 1/25 000 est l'outil de navigation standard du géologue de terrain français — la lecture des courbes de niveau permet d'anticiper la géologie (règle V des rivières, relief en cuesta)."
@@ -937,7 +937,7 @@ QDB[20] = {
         "Mesurer uniquement la profondeur du socle rocheux sous les sédiments, sans information sur la vitesse des ondes",
         "Remplacer intégralement les sondages ERT, quel que soit le contexte géologique ou la nature des sédiments",
         "Identifier directement les aquifères profonds sans recourir à aucun forage ni mesure de résistivité électrique",
-        "Cartographier la variation de Vs30 sur de grandes surfaces à faible coût en analysant le bruit sismique ambiant capté par des capteurs légers répartis sur le terrain"
+        "Estimer les vitesses des ondes de cisaillement en profondeur à partir du bruit ambiant."
       ],
       "c": 3,
       "e": "L'analyse du bruit sismique ambiant en réseau (SPAC, array microtremor, ou H/V en station isolée) est adoptée pour la micro-zonation sismique à l'échelle des villes — elle produit des cartes de Vs30 (paramètre EC8) en quelques jours pour des surfaces de plusieurs km²."
@@ -1118,7 +1118,7 @@ QDB[20] = {
       "opts": [
         "Uniquement des simulations numériques réalisées depuis le bureau, sans aucune sortie de vérification ni mesure de terrain",
         "Des campagnes de forages systématiques réalisées immédiatement après l'événement, avant toute reconnaissance visuelle rapide",
-        "Des classifications visuelles de terrain (RMR simplifié, tableau de classification GSI) combinées à des mesures au marteau de Schmidt pour triage rapide des zones à risque sans matériel lourd",
+        "Des classifications visuelles du massif et des mesures au marteau de Schmidt.",
         "Des relevés sismiques lourds, en pratique impossibles à déployer aussi rapidement que des mesures visuelles simples sur le terrain"
       ],
       "c": 2,
@@ -2060,7 +2060,7 @@ QDB_EN[20] = {
       "opts": [
         "By a description precision and observation density that are strictly identical regardless of the chosen scale",
         "The reconnaissance survey would, by nature, always be chronologically more recent than the detailed survey carried out later",
-        "By a much lower density of observations, generalized geological contacts and a regional-scale interpretation — suited to the regional exploration phase that precedes detailed work",
+        "Reconnaissance mapping uses fewer observations and shows more generalized contacts.",
         "The detailed survey would, unlike the regional reconnaissance survey, require no fieldwork campaign at all"
       ],
       "c": 2,
@@ -2167,7 +2167,7 @@ QDB_EN[20] = {
       "opts": [
         "Rake and plunge would in fact be strictly synonymous terms",
         "Rake would be measured on the map, plunge only in the field",
-        "Rake = the angle within the fault plane between the slickenline and the strike direction; plunge = the angle in 3D space",
+        "Rake is measured from strike within the fault plane, whereas plunge is measured from horizontal.",
         "Rake would apply to normal faults, plunge to strike-slip faults"
       ],
       "c": 2,
@@ -2574,7 +2574,7 @@ QDB_EN[20] = {
       "opts": [
         "Only numerical simulations carried out from the office, with no verification field trip or measurement at all",
         "Systematic drilling campaigns carried out immediately after the event, before any rapid visual reconnaissance",
-        "Visual field classifications (simplified RMR, GSI classification chart) combined with Schmidt hammer measurements, for rapidly triaging at-risk zones without heavy equipment",
+        "Visual rock-mass classifications combined with Schmidt hammer readings.",
         "Heavy seismic surveys, which in practice cannot be deployed as quickly as simple visual field measurements"
       ],
       "c": 2,

@@ -440,7 +440,7 @@ QDB[19] = {
       "uid": "fr-19-037",
       "q": "La structure interne d'Europe (lune de Jupiter) révèle :",
       "opts": [
-        "Un océan liquide global sous la croûte de glace, avec des gradients redox à l'interface eau-roche et une énergie tidale (marées de Jupiter) propices à la chimiosynthèse",
+        "Un océan d’eau liquide global sous la croûte de glace, entretenu en partie par la dissipation de marée.",
         "Un noyau entièrement gazeux entouré d'une fine croûte rocheuse sans aucune glace en surface visible actuellement",
         "Une atmosphère dense d'azote comparable à celle de Titan, retenant la chaleur interne du satellite jovien étudié",
         "Une croûte rocheuse totalement solide jusqu'au noyau métallique, sans aucune couche de glace détectée par Galileo"
@@ -1235,7 +1235,7 @@ QDB_EN[19] = {
       "uid": "en-19-018",
       "q": "The internal structure of Europa (moon of Jupiter) reveals:",
       "opts": [
-        "A global liquid ocean beneath the ice crust, with redox gradients at the water-rock interface and tidal energy (from Jupiter) favorable to chemosynthesis",
+        "A global liquid ocean beneath the ice shell, sustained partly by tidal heating.",
         "An entirely gaseous core surrounded by a thin rocky crust with no ice visible at the surface today",
         "A dense nitrogen atmosphere comparable to Titan's, retaining the internal heat of this Jovian moon",
         "A fully solid rocky crust down to the metallic core, with no ice layer detected by Galileo"
@@ -1358,7 +1358,7 @@ QDB_EN[19] = {
         "Comets are the only plausible source of Earth's water, since asteroids are too dry",
         "The D/H ratio cannot be reliably measured in comets because of their low gas mass",
         "The D/H ratio is constant throughout the Solar System, regardless of the body or region considered",
-        "Cometary D/H (Hartley 2, 67P) close to Earth's but variable; C-type asteroids (Ryugu) have a D/H similar to the ocean — favoring asteroids as a water source"
+        "D/H varies among comets, and some asteroid material has a ratio close to that of Earth’s oceans."
       ],
       "c": 3,
       "e": "Hayabusa2 (Ryugu) measured a D/H similar to Earth's water — suggesting carbonaceous asteroids delivered a significant fraction of Earth's water through late accretion."
