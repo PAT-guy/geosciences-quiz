@@ -1179,7 +1179,7 @@ QDB_EN[10] = {
       "opts": [
         "It applies only to oceanic lithosphere, never to continental margins",
         "It is valid only for the last 100 million years of Earth's history",
-        "It predicts structures according to setting: rifts (normal faults), subduction (accretion), collisions (thrusts), and strike-slip",
+        "It links characteristic structures to settings such as rifts, subduction zones and collisions.",
         "It predicts neither brittle nor ductile deformation of the host rocks"
       ],
       "c": 2,

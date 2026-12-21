@@ -589,7 +589,7 @@ QDB[3] = {
       "q": "En pétrophysique numérique (digital rock physics), la perméabilité est estimée à partir d'images micro-CT en :",
       "opts": [
         "Mesurant directement la porosité totale sans tenir compte de la connectivité des pores",
-        "Segmentant l'espace poral en 3D puis en résolvant les équations de Stokes (écoulement fluide) sur le réseau de pores numérisé pour calculer une perméabilité effective",
+        "Reconstituant les pores en 3D et en y simulant l’écoulement visqueux.",
         "Appliquant uniquement la loi de Darcy macroscopique sans modélisation à l'échelle du pore",
         "Comptant le nombre de grains visibles sur une coupe 2D et en appliquant une corrélation empirique"
       ],

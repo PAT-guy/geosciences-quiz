@@ -854,11 +854,11 @@ QDB[5] = {
       "opts": [
         "La transformée de Laplace de l'équation de diffusivité, pour calculer T et S simultanément",
         "La méthode ERT combinée à la tomographie sismique, pour imager les discontinuités de l'aquifère",
-        "La méthode des images (puits fictifs) : image de recharge pour limite étanche, de pompage pour limite à charge constante",
+        "Un puits image de pompage pour une limite étanche et de recharge pour une limite à charge constante.",
         "L'analyse spectrale de Fourier des fluctuations piézométriques naturelles (marées, barrages)"
       ],
       "c": 2,
-      "e": "Méthode des images : puits image + puits réel → superposition. Limite étanche → image reflet (rabattement doublé)."
+      "e": "Pour un puits réel de pompage, l’image est un pompage de même débit à travers une limite étanche, et une recharge de même débit à travers une limite à charge constante. La superposition annule respectivement le flux normal et la variation de charge sur la limite."
     },
     {
       "uid": "fr-05-072",
@@ -2040,11 +2040,11 @@ QDB_EN[5] = {
       "opts": [
         "The Laplace transform of the diffusivity equation, to compute T and S simultaneously",
         "ERT combined with seismic tomography, to image discontinuities within the aquifer",
-        "The image-well method (fictitious wells): a recharge image well for an impermeable boundary, a discharge image well for a constant-head boundary",
+        "A pumping image well for a no-flow boundary and a recharge image well for a constant-head boundary.",
         "Fourier spectral analysis of natural piezometric fluctuations (tides, dams)"
       ],
       "c": 2,
-      "e": "Image-well method: image well + real well → superposition. Impermeable boundary → mirror image (drawdown doubled)."
+      "e": "For a pumping well, mirror it as an equal pumping well across a no-flow boundary or as an equal injection well across a constant-head boundary. Superposition cancels normal flux or changes in head at the boundary, respectively."
     },
     {
       "tid": 5,

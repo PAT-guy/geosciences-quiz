@@ -611,7 +611,7 @@ QDB[15] = {
       "q": "En ingénierie du risque, la perte maximale probable (PML) désigne :",
       "opts": [
         "La perte moyenne annuelle attendue, intégrée sur toutes les périodes de retour possibles",
-        "La perte financière estimée pour un scénario extrême défini (ex. période de retour 475 ou 1000 ans), utilisée pour le dimensionnement et l'assurance",
+        "La perte financière estimée pour un scénario de référence sévère.",
         "Le coût total et certain de reconstruction après n'importe quelle catastrophe naturelle",
         "La valeur d'assurance minimale légalement exigée pour tout bâtiment en zone à risque"
       ],

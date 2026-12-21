@@ -611,7 +611,7 @@ QDB[21] = {
         "Elle a confirmé sans exception toutes les classifications morphologiques déjà établies par les paléontologues du XXe siècle",
         "Elle a montré que les fossiles sont devenus inutiles pour reconstruire la phylogénie, la génomique suffisant désormais seule",
         "Elle ne s'applique qu'aux invertébrés marins fossilisés en milieu anoxique, faute de matériel génétique préservé ailleurs",
-        "L'aDNA et la paléoprotéomique permettent d'étudier les relations phylogénétiques des espèces éteintes récentes (< 2 Ma) avec une précision impossible par la morphologie seule (Nobel de Pääbo 2022)"
+        "L’ADN ancien et les protéines préservées éclairent la parenté entre espèces disparues."
       ],
       "c": 3,
       "e": "Le Nobel de Médecine 2022 (Svante Pääbo) couronna des décennies de développement de l'aDNA — révélant les hybridations Néandertal/Dénisova/Homo sapiens et transformant notre compréhension de l'évolution humaine."
@@ -622,7 +622,7 @@ QDB[21] = {
       "opts": [
         "Il a prouvé de façon définitive que la Lune est géologiquement morte depuis toujours, sans aucune activité depuis sa formation",
         "Il n'a rapporté que des basaltes jugés sans intérêt scientifique majeur, déjà bien connus grâce aux météorites lunaires",
-        "Les 382 kg d'échantillons lunaires ont permis d'établir l'âge de la Lune (~4,5 Ga), de confirmer l'hypothèse de l'impact géant (Theia) et de calibrer la chronologie du bombardement du système solaire",
+        "Les échantillons lunaires éclairent l’origine de la Lune et datent des épisodes de bombardement.",
         "Il a réfuté la théorie de l'impact géant formateur de la Lune en montrant l'incompatibilité des compositions chimiques"
       ],
       "c": 2,
@@ -683,7 +683,7 @@ QDB[21] = {
         "L'observation selon laquelle l'Himalaya ne possède aucune racine crustale profonde, sa masse étant compensée d'une autre manière encore débattue",
         "L'acceptation immédiate de l'isostasie par la communauté scientifique de l'époque, sans le moindre débat ni controverse notable entre géodésiens",
         "Une isostasie qui ne fut démontrée expérimentalement de façon rigoureuse qu'au cours du XXe siècle, bien après les observations initiales en Inde",
-        "Des observations géodésiques en Inde (déflexion de la verticale près de l'Himalaya) révélèrent que les chaînes de montagnes ont des racines crustales compensant leur masse visible — principe fondateur de la géophysique crustale"
+        "Les anomalies de déviation de la verticale près de l’Himalaya suggèrent une compensation des reliefs en profondeur."
       ],
       "c": 3,
       "e": "Pratt et Airy proposèrent deux modèles différents (densité variable vs épaisseur variable de la croûte) pour expliquer la même observation — les deux mécanismes opèrent simultanément selon les contextes géologiques."
@@ -693,7 +693,7 @@ QDB[21] = {
       "q": "Le rôle des femmes dans l'histoire de la géologie a été longtemps sous-estimé — parmi les pionnières :",
       "opts": [
         "Les femmes n'ont commencé à participer réellement aux géosciences qu'après les années 1970, étant totalement absentes du domaine auparavant selon cette lecture",
-        "Inge Lehmann (noyau interne), Marie Tharp (cartographie des dorsales), Tilly Edinger (paléoneurologie), Florence Bascom (première femme membre GSA) — toutes ayant fait des découvertes majeures malgré des barrières institutionnelles",
+        "Inge Lehmann (noyau interne), Marie Tharp (fonds océaniques), Tilly Edinger (paléoneurologie) et Florence Bascom (pétrographie).",
         "Marie Curie, physicienne et chimiste, considérée à tort comme la seule géoscientifique femme notable de toute l'histoire des sciences de la Terre",
         "Les femmes géologues n'ont historiquement joué qu'un rôle purement administratif, sans jamais publier de résultats scientifiques originaux propres"
       ],
@@ -925,7 +925,7 @@ QDB[21] = {
         "La géologie serait une science uniquement applicable à l'étude de la Terre, sans transposition possible à d'autres corps célestes",
         "Aucun autre corps planétaire connu du Système Solaire n'aurait jamais connu le moindre épisode volcanique ou tectonique actif à sa surface",
         "Les géologues ne pourraient tirer aucune conclusion fiable des données transmises à distance par les sondes spatiales lointaines",
-        "Les principes géologiques terrestres (volcanisme, impact, sédimentation, tectonique) s'appliquent à d'autres corps planétaires avec des variantes liées à leur composition, taille et distance au Soleil"
+        "Les mêmes processus géologiques peuvent agir ailleurs, avec des effets propres à chaque corps."
       ],
       "c": 3,
       "e": "La géologie planétaire comparative (Shoemaker, Hartmann, Carr) a montré que les principes fondamentaux de la géologie s'appliquent universellement — Mars, Venus, la Lune et les lunes des planètes géantes sont maintenant des laboratoires géologiques."
@@ -948,13 +948,13 @@ QDB[21] = {
       "uid": "fr-21-079",
       "q": "La formulation mathématique de la tectonique des plaques (Morgan-McKenzie-Parker, 1967-68) utilise le théorème d'Euler. Qu'implique ce cadre géométrique pour la prédiction des mouvements de plaques ?",
       "opts": [
-        "Tout mouvement d'une plaque rigide sur une sphère est une rotation autour d'un pôle d'Euler — permettant de calculer la vitesse en tout point de la plaque et de prédire l'orientation des failles transformantes",
+        "La rotation autour d’un pôle d’Euler détermine directement vitesse et direction en chaque point.",
         "La rotation impose que toutes les plaques se déplacent nécessairement à la même vitesse angulaire absolue, quel que soit leur pôle d'Euler propre",
         "Le théorème d'Euler impliquerait, en toute rigueur mathématique, qu'aucune plaque rigide ne peut jamais subduire sous une autre plaque",
         "La géométrie sphérique rendrait la vitesse de déplacement uniforme en tout point d'une même plaque, quelle que soit sa distance au pôle de rotation"
       ],
       "c": 0,
-      "e": "V = ω × r × sin(θ) où θ est l'angle au pôle d'Euler. Les failles transformantes sont perpendiculaires aux petits cercles autour du pôle d'Euler — prédit et vérifié avec ~1° de précision."
+      "e": "Connaissant le pôle et la vitesse angulaire relative ω, la vitesse linéaire vaut ωR sin(θ), où θ est la distance angulaire au pôle. Le mouvement est tangent aux petits cercles centrés sur ce pôle, que suivent les failles transformantes entre plaques rigides."
     },
     {
       "uid": "fr-21-080",
@@ -998,7 +998,7 @@ QDB[21] = {
       "opts": [
         "La datation directe des minéraux par une méthode de spectrométrie de masse embarquée dans l'appareil d'analyse portable",
         "La substitution complète et définitive de la pétrographie optique au microscope, désormais jugée obsolète pour l'identification",
-        "L'identification automatique de minéraux à grande échelle à partir de bases de données massives — permettant la cartographie minéralogique planétaire et la découverte prédictive de nouveaux minéraux",
+        "La classification automatique et à grande échelle de spectres associés à des roches ou à des minéraux.",
         "La modélisation thermodynamique complète des assemblages minéraux stables à haute pression et haute température"
       ],
       "c": 2,
@@ -1023,7 +1023,7 @@ QDB[21] = {
         "Il décrit la dérive de façon purement qualitative et descriptive, sans jamais proposer le moindre mécanisme physique quantitatif précis",
         "Sa convection mantellique serait, par construction théorique même, incapable de produire la moindre faille transformante observable en surface",
         "Son modèle ne prédirait le déplacement que de plaques purement continentales, excluant totalement tout mouvement du plancher océanique environnant",
-        "Holmes prédit des zones d'étalement (dorsales, même sans les connaître) en tête de cellule convective et des zones de plongement (zones de subduction) en queue — cohérent avec le modèle slab-pull/ridge-push"
+        "La remontée et l’étalement du manteau, puis sa descente, anticipent divergence et convergence."
       ],
       "c": 3,
       "e": "Holmes décrit des cellules de convection où le courant ascendant sépare les continents et le courant descendant les entraîne — une vision correcte du moteur, même sans connaître les détails sismiques et océaniques révélés 30 ans plus tard."
@@ -1032,7 +1032,7 @@ QDB[21] = {
       "uid": "fr-21-086",
       "q": "La question de l'anthropogéologie (Anthropocene geology) pose le problème philosophique de :",
       "opts": [
-        "Si la géologie peut/doit étudier une période trop courte pour ses méthodes traditionnelles (stratigraphie, radiochronologie) mais dont l'impact sur la Terre est comparable à des événements géologiques majeurs",
+        "Comment étudier une période très courte dont l’impact se lit déjà dans les archives géologiques.",
         "Simplement si l'espèce humaine est réellement capable de modifier durablement et globalement la géologie de la planète entière et de ses cycles",
         "Uniquement si l'Anthropocène doit être formellement reconnu comme une nouvelle époque de l'échelle stratigraphique officielle reconnue par l'ICS",
         "Si les géosciences elles-mêmes portent une part de responsabilité directe dans les dommages environnementaux actuels observés à l'échelle mondiale"
@@ -1081,7 +1081,7 @@ QDB[21] = {
       "q": "La question de l'avenir de la géologie face à l'intelligence artificielle pose le problème de :",
       "opts": [
         "Si l'intelligence artificielle pourrait, dès aujourd'hui, remplacer entièrement et durablement le travail du géologue de terrain",
-        "Si les géologues resteront nécessaires pour l'interprétation, la contextualisation et la décision stratégique dans un monde où l'IA automatise l'observation, la description et la modélisation de routine",
+        "Le rôle du jugement géologique quand l’IA automatise les observations et les modèles de routine.",
         "Si la géologie pourrait désormais être pratiquée uniquement par des non-spécialistes simplement assistés par l'IA générative actuelle",
         "Si les données géologiques de terrain seraient réellement et pleinement compatibles avec l'apprentissage automatique moderne actuel"
       ],
@@ -1104,7 +1104,7 @@ QDB[21] = {
       "uid": "fr-21-092",
       "q": "La question de l'accès ouvert aux données géoscientifiques mondiales pose le problème de :",
       "opts": [
-        "L'équilibre entre le partage de la connaissance (science ouverte, FAIR data) et les intérêts commerciaux de l'industrie minière et pétrolière qui financent une grande partie de l'acquisition de données géologiques",
+        "L’équilibre entre diffusion des connaissances et protection des intérêts commerciaux liés aux données.",
         "L'impossibilité technique persistante, aujourd'hui encore, de partager efficacement de très grands volumes de données géologiques numériques",
         "L'absence totale d'intérêt scientifique que présenteraient, selon cette lecture, les données industrielles de subsurface pour la recherche académique",
         "La supériorité systématique et prétendument incontestée des données industrielles sur celles produites en contexte académique ouvert et collaboratif"
@@ -1355,7 +1355,7 @@ QDB_EN[21] = {
       "uid": "en-21-014",
       "q": "In 1912, Alfred Wegener (1880–1930) proposed:",
       "opts": [
-        "The continental drift hypothesis (Kontinentalverschiebung), based on matching coastlines, fossils and geological structures between continents — rejected by most of his contemporaries",
+        "Continental drift, supported by matching coastlines, fossils and rock formations.",
         "Subduction theory, explaining the progressive sinking of dense oceanic plates beneath active continental margins",
         "The classification of metamorphic rocks by pressure-temperature facies, established from characteristic mineral assemblages",
         "The discovery of oceanic crust through systematic acoustic sounding of the seafloor during hydrographic surveys"
@@ -1705,7 +1705,7 @@ QDB_EN[21] = {
         "Marie Curie alone, for her foundational work on the natural radioactivity of rocks and minerals",
         "Arthur Holmes alone, for his Pb-Pb dating method applied to the oldest known rocks",
         "Ernest Rutherford alone, for his original description of natural radioactive decay",
-        "Harold Urey (D and ¹⁸O, Nobel Prize 1934) and his students, including Cesare Emiliani (marine paleotemperatures from foraminiferal δ¹⁸O, 1955) and Samuel Epstein"
+        "Harold Urey and researchers such as Cesare Emiliani and Samuel Epstein."
       ],
       "c": 3,
       "e": "Urey's isotope laboratory at Chicago (in the postwar years) trained an entire generation of isotope geochemists — Emiliani revolutionized marine paleoclimatology, and Epstein developed carbonate isotopic thermometry."
@@ -1917,7 +1917,7 @@ QDB_EN[21] = {
         "It confirmed without exception all the morphological classifications already established by 20th-century paleontologists",
         "It showed that fossils have become useless for reconstructing phylogeny, since genomics alone is now sufficient",
         "It applies only to marine invertebrates fossilized in anoxic environments, since genetic material is not preserved elsewhere",
-        "aDNA and paleoproteomics allow the phylogenetic relationships of recently extinct species (< 2 Ma) to be studied with a precision impossible through morphology alone (Pääbo's 2022 Nobel Prize)"
+        "Ancient DNA and preserved proteins provide evidence of relationships among extinct species."
       ],
       "c": 3,
       "e": "The 2022 Nobel Prize in Medicine (Svante Pääbo) crowned decades of aDNA development — revealing Neanderthal/Denisovan/Homo sapiens hybridization and transforming our understanding of human evolution."
@@ -1931,7 +1931,7 @@ QDB_EN[21] = {
       "opts": [
         "It definitively proved that the Moon has always been geologically dead, with no activity since its formation",
         "It returned only basalts deemed of little scientific interest, already well known from lunar meteorites",
-        "The 382 kg of lunar samples established the age of the Moon (~4.5 Ga), confirmed the giant impact hypothesis (Theia), and calibrated the chronology of solar system bombardment",
+        "Lunar samples shed light on the Moon’s origin and help date episodes of impact bombardment.",
         "It refuted the giant impact theory of the Moon's formation by showing chemical composition incompatibilities"
       ],
       "c": 2,
@@ -2338,13 +2338,13 @@ QDB_EN[21] = {
       "uid": "en-21-079",
       "q": "The mathematical formulation of plate tectonics (Morgan-McKenzie-Parker, 1967-68) uses Euler's theorem. What does this geometric framework imply for predicting plate motions?",
       "opts": [
-        "Any motion of a rigid plate on a sphere is a rotation about an Euler pole — allowing the velocity at any point of the plate to be calculated and the orientation of transform faults to be predicted",
+        "Rotation about an Euler pole gives the direction and speed of motion at each point.",
         "The rotation requires that all plates necessarily move at the same absolute angular velocity, regardless of their own Euler pole",
         "Euler's theorem would strictly imply, mathematically, that no rigid plate could ever subduct beneath another plate",
         "Spherical geometry would make the velocity of motion uniform at every point of a given plate, regardless of its distance from the rotation pole"
       ],
       "c": 0,
-      "e": "V = ω × r × sin(θ) where θ is the angle at the Euler pole. Transform faults are perpendicular to small circles around the Euler pole — predicted and verified to within ~1° precision."
+      "e": "Given the pole and relative angular speed ω, linear speed is ωR sin(θ), where θ is the angular distance from the pole. Motion is tangent to small circles centered on the pole, which transform faults between rigid plates follow."
     },
     {
       "tid": 21,
@@ -2431,7 +2431,7 @@ QDB_EN[21] = {
         "He describes drift in a purely qualitative and descriptive way, never proposing any precise quantitative physical mechanism",
         "His mantle convection would, by its very theoretical construction, be incapable of producing any observable transform fault at the surface",
         "His model would predict the motion only of purely continental plates, entirely excluding any motion of the surrounding ocean floor",
-        "Holmes predicts spreading zones (ridges, even without knowing them) at the head of a convection cell and sinking zones (subduction zones) at the tail — consistent with the slab-pull/ridge-push model"
+        "Mantle upwelling and spreading, followed by downwelling, anticipated divergence and convergence."
       ],
       "c": 3,
       "e": "Holmes describes convection cells where the rising current separates the continents and the descending current drags them along — a correct vision of the driving mechanism, even without knowing the seismic and oceanic details revealed 30 years later."
@@ -2504,7 +2504,7 @@ QDB_EN[21] = {
       "q": "The question of the future of geology in the face of artificial intelligence raises the problem of:",
       "opts": [
         "Whether artificial intelligence could, as of today, entirely and permanently replace the work of the field geologist",
-        "Whether geologists will remain necessary for interpretation, contextualization, and strategic decision-making in a world where AI automates routine observation, description, and modeling",
+        "The role of geological judgment as AI automates routine observation and modelling.",
         "Whether geology could henceforth be practiced solely by non-specialists simply assisted by current generative AI",
         "Whether field geological data would really and fully be compatible with current modern machine learning"
       ],

@@ -246,7 +246,7 @@ QDB[19] = {
       "uid": "fr-19-021",
       "q": "La différence de densité entre planètes telluriques et planètes géantes s'explique par :",
       "opts": [
-        "La ligne des glaces (frost line) de la nébuleuse solaire : à l'intérieur, seuls les matériaux réfractaires denses (métaux, silicates) ont condensé ; au-delà, glaces et gaz peu denses ont pu s'accréter",
+        "Les planètes rocheuses sont riches en métal et silicates, les géantes contiennent davantage de gaz et de glaces.",
         "La distance au Soleil uniquement, les planètes proches étant systématiquement plus denses sans autre facteur physique impliqué",
         "La masse totale accrétée, les corps les plus massifs étant nécessairement toujours les moins denses par nature physique connue",
         "La vitesse de rotation initiale du disque protoplanétaire, qui aurait trié les matériaux par densité croissante vers le centre"
@@ -512,7 +512,7 @@ QDB[19] = {
       "uid": "fr-19-043",
       "q": "L'habitabilité potentielle d'Europe (lune de Jupiter) dépend principalement de :",
       "opts": [
-        "La présence d'un océan liquide global sous la glace, de gradients chimiques à l'interface eau-roche et d'une source d'énergie tidale (marées joviennes) permettant la chimiosynthèse",
+        "Un océan sous la glace, des échanges possibles avec la roche et un apport d’énergie.",
         "La présence d'une lumière solaire suffisante pour soutenir la photosynthèse sous la croûte de glace en profondeur",
         "Une atmosphère dense et riche en oxygène capable de soutenir une respiration aérobie complète et durable en surface",
         "Sa distance au Soleil, jugée comparable à celle des zones habitables des étoiles naines rouges proches de Jupiter"
@@ -903,7 +903,7 @@ QDB[19] = {
         "Les comètes constituent la seule source plausible de l'eau terrestre, les astéroïdes étant trop secs",
         "Le rapport D/H n'est pas mesurable de façon fiable dans les comètes en raison de leur faible masse gazeuse",
         "Le rapport D/H est constant dans tout le Système Solaire, quel que soit le corps ou la région considérée",
-        "Un D/H cométaire (Hartley 2, 67P) proche du terrestre mais variable ; les astéroïdes de type C (Ryugu) ont un D/H similaire à l'océan — favorisant les astéroïdes comme source d'eau"
+        "Le D/H varie entre comètes et certains matériaux astéroïdaux ont un D/H proche de celui des océans."
       ],
       "c": 3,
       "e": "Hayabusa 2 (Ryugu) a mesuré D/H similaire à l'eau terrestre — suggère que les astéroïdes carbonés ont apporté une fraction significative de l'eau terrestre par accrétion tardive."
@@ -1565,7 +1565,7 @@ QDB_EN[19] = {
       "uid": "en-19-040",
       "q": "The potential habitability of Europa (moon of Jupiter) mainly depends on:",
       "opts": [
-        "The presence of a global liquid ocean beneath the ice, chemical gradients at the water-rock interface, and a tidal energy source (Jovian tides) enabling chemosynthesis",
+        "A subsurface ocean, possible water–rock interaction and an energy source.",
         "The presence of sufficient sunlight to sustain photosynthesis deep beneath the ice crust",
         "A dense, oxygen-rich atmosphere capable of sustaining full, sustained aerobic respiration at the surface",
         "Its distance from the Sun, judged comparable to that of the habitable zones of red dwarf stars near Jupiter"

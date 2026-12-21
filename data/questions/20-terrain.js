@@ -463,7 +463,7 @@ QDB[20] = {
       "q": "La cartographie géologique en terrain végétalisé (jungle, forêt dense) utilise :",
       "opts": [
         "Uniquement l'interprétation des images satellites optiques disponibles, sans vérification de terrain au marteau",
-        "La combinaison de transects systématiques avec le marteau, les coupes de route et cours d'eau, les données de LiDAR et les images radar pour pallier le manque d'affleurements",
+        "Combiner les transects et les affleurements disponibles avec le LiDAR et le radar.",
         "Des forages systématiques réalisés tous les 100 mètres le long des transects, en l'absence d'affleurements naturels",
         "La géophysique aéroportée employée seule, sans vérification au sol ni recours aux coupes de route ou de cours d'eau"
       ],
@@ -852,7 +852,7 @@ QDB[20] = {
       "opts": [
         "Uniquement le port d'un équipement de protection individuelle standard, sans protocole de communication ni plan d'évacuation formalisé avec un observatoire local",
         "Un simple accord verbal donné par le responsable scientifique avant le départ, sans document écrit ni communication avec un observatoire de surveillance",
-        "Un protocole d'évaluation dynamique des risques (Dynamic Risk Assessment), des communications permanentes avec un observatoire, des plans d'évacuation prédéfinis et une formation spécifique aux risques volcanique ou sismique",
+        "Une évaluation continue du risque, une liaison avec l’observatoire et un plan d’évacuation.",
         "Une seule vérification des prévisions météorologiques avant le départ sur le terrain, sans protocole d'évacuation prédéfini ni contact avec un observatoire"
       ],
       "c": 2,
@@ -864,7 +864,7 @@ QDB[20] = {
       "opts": [
         "La suppression progressive et définitive du travail de terrain traditionnel au profit du seul traitement de bureau",
         "La seule visualisation tridimensionnelle de données déjà existantes, sans nouvelle acquisition ni modèle géostatistique",
-        "L'intégration en temps réel des observations terrain dans des modèles 3D géostatistiques qui guident les décisions d'échantillonnage suivantes selon des algorithmes d'optimisation",
+        "Des observations intégrées aux modèles 3D pour guider les prélèvements suivants.",
         "La simple numérisation des carnets de terrain papier, sans amélioration méthodologique ni intégration en temps réel"
       ],
       "c": 2,
@@ -887,7 +887,7 @@ QDB[20] = {
       "q": "L'archivage et la traçabilité des carottes de forage selon les standards internationaux (ICDP, IODP) imposent :",
       "opts": [
         "Uniquement une conservation des carottes en chambre froide, sans exigence de référencement, de photographie ni de politique d'accès",
-        "Une référence unique par carotte (numéro de forage, trou, caisse, section), un log photographique avant et après description, une conservation en conditions contrôlées et un accès ouvert après embargo",
+        "Des identifiants uniques, un registre photographique, un stockage contrôlé et un accès après embargo.",
         "Le seul inventaire numérique des carottes dans une base de données, sans photographie ni conservation en conditions contrôlées après embargo",
         "La destruction systématique des carottes une fois les analyses de laboratoire terminées, sans embargo ni conservation en dépôt scientifique"
       ],
@@ -949,7 +949,7 @@ QDB[20] = {
         "Un simple prélèvement réalisé à l'aide d'une bouteille en plastique quelconque, sans purge ni rinçage préalable du puits de contrôle",
         "L'utilisation de tout récipient disponible sur le terrain, sans précaution de rinçage ni de conditionnement particulier sous atmosphère contrôlée",
         "La seule mesure du pH sur site à l'aide d'un papier indicateur, sans purge des puits ni analyse chimique complémentaire au laboratoire",
-        "Des protocoles de prélèvement stricts (rinçage triple, purge des puits, conditionnement sous azote pour les paramètres sensibles à l'oxydation) pour garantir la représentativité et éviter la contamination"
+        "Des prélèvements représentatifs et préservés de la contamination selon les paramètres analysés."
       ],
       "c": 3,
       "e": "Le guide AFNOR NF X31-615 et les protocoles EPA US définissent les conditions de prélèvement pour garantir la représentativité des échantillons d'eau de nappe — critiques pour les investigations SSP (Sites et Sols Pollués)."
@@ -1057,7 +1057,7 @@ QDB[20] = {
       "q": "La géologie de l'extrême (cryosphère, abysses, zones de conflit) confronte le géologue à :",
       "opts": [
         "Des conditions jugées identiques à celles des terrains tempérés habituels, avec un équipement standard jugé partout suffisant, sans formation polaire spécifique",
-        "Des protocoles de sécurité spécifiques (formation polaire, caissons de décompression, procédures de sécurité en zone de conflit) et des techniques d'observation adaptées qui définissent de nouvelles frontières de la pratique du terrain",
+        "Des protocoles de sécurité et des méthodes d’observation adaptés au terrain.",
         "Une absence quasi totale de risque spécifique dès lors que l'équipe dispose déjà d'une solide expérience de terrain tempéré, sans formation particulière dédiée",
         "Des conditions désormais documentées uniquement par des robots et satellites, sans intervention humaine directe sur le terrain ni protocole de sécurité adapté"
       ],
@@ -1080,7 +1080,7 @@ QDB[20] = {
       "uid": "fr-20-090",
       "q": "L'intelligence artificielle appliquée à la description automatique des carottes de forage permet :",
       "opts": [
-        "La classification lithologique, la détection des fractures et la mesure des pendages sur les images de carottes (CoreScan, Terracore AI) avec une cohérence supérieure à la description humaine sur de grands volumes",
+        "L’identification des lithologies, des fractures et de leur pendage sur les images de carottes.",
         "Remplacer entièrement et sans aucune supervision humaine le géologue chargé de la description quotidienne des forages, sans validation géologique",
         "Obtenir une précision strictement identique à l'œil humain expert, pour toutes les lithologies rencontrées sans exception ni supervision",
         "Dater directement et précisément les formations géologiques par simple analyse d'image automatisée de la carotte, sans datation radiométrique"
@@ -1095,7 +1095,7 @@ QDB[20] = {
         "Le remplacement pur et simple des géologues professionnels sur le terrain par des volontaires non formés à la discipline géologique",
         "La validation finale d'interprétations structurales complexes, tâche normalement réservée aux seuls experts diplômés et confirmés du domaine",
         "La réalisation directe des analyses de laboratoire habituellement confiées aux seuls professionnels certifiés, formés et correctement équipés",
-        "La collecte d'observations géologiques via des applications mobiles (eBird adapté, iNaturalist géologie, QuakeCatcher), enrichissant les bases de données à une échelle inaccessible aux seuls professionnels"
+        "La collecte et le partage d’observations géologiques par le public."
       ],
       "c": 3,
       "e": "Des milliers d'observations citoyennes ont contribué à la cartographie des dépôts de glissements de terrain, des minéraux exposés et des tremblements de terre ressentis — leur intégration critique dans les bases de données professionnelles est un défi méthodologique actif."
@@ -1106,7 +1106,7 @@ QDB[20] = {
       "opts": [
         "Remplacer entièrement le terrain, tout en nécessitant un équipement professionnel spécialisé très coûteux et peu portable",
         "Obtenir exactement la même précision que le TLS professionnel, à moindre coût et sans aucun logiciel spécialisé ni calibration",
-        "Produire un modèle 3D précis (1–5 cm de résolution) de l'affleurement en quelques heures, sur lequel les mesures structurales et les descriptions sont réalisées numériquement en laboratoire",
+        "Créer un modèle 3D de l’affleurement pour mesurer les structures à distance.",
         "Produire uniquement une orthophoto plane du massif rocheux, sans aucune information de relief exploitable en trois dimensions"
       ],
       "c": 2,
@@ -1130,7 +1130,7 @@ QDB[20] = {
       "opts": [
         "Uniquement la numérotation séquentielle de chaque échantillon, sans emballage scellé ni transport tracé jusqu'au laboratoire",
         "La seule signature manuscrite du géologue sur le sac d'échantillonnage, sans numérotation ni transport tracé au laboratoire",
-        "Une chaîne de custody documentée du prélèvement au certificat (numérotation unique, emballage scellé, transport tracé, réception signée) — sans elle, les résultats ne sont pas certifiables",
+        "Une chaîne de traçabilité documentée du prélèvement au résultat d’analyse.",
         "Un enregistrement photographique de l'échantillon prélevé, sans numérotation unique ni chaîne de transport clairement documentée"
       ],
       "c": 2,
@@ -2286,7 +2286,7 @@ QDB_EN[20] = {
       "q": "What do archiving and traceability of drill cores under international standards (ICDP, IODP) require?",
       "opts": [
         "Only storing the cores in a cold room, with no referencing, photography, or access-policy requirements",
-        "A unique reference per core (borehole, hole, box and section number), a photographic log before and after description, storage under controlled conditions, and open access after an embargo period",
+        "Unique core identifiers, photographic records, controlled storage and access after an embargo.",
         "Only a digital inventory of the cores in a database, with no photography or controlled-condition storage after the embargo",
         "Systematically destroying the cores once laboratory analyses are complete, with no embargo or storage in a scientific repository"
       ],
@@ -2589,7 +2589,7 @@ QDB_EN[20] = {
       "opts": [
         "Only sequential numbering of each sample, with no sealed packaging or tracked transport to the laboratory",
         "Only the geologist's handwritten signature on the sample bag, with no numbering or tracked transport to the laboratory",
-        "A documented chain of custody from sampling through to the certificate (unique numbering, sealed packaging, tracked transport, signed receipt) — without it, results cannot be certified",
+        "A documented chain of custody linking each sample to its analytical result.",
         "A photographic record of the collected sample, with no unique numbering or clearly documented transport chain"
       ],
       "c": 2,

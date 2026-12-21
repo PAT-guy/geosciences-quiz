@@ -1346,7 +1346,7 @@ QDB_EN[8] = {
       "q": "The crossed neutron-density log is used to:",
       "opts": [
         "Measure the electrical resistivity of the formations, independent of their porosity",
-        "Calculate porosity (from the independent neutron and density measurements) and identify fluid and lithology from their characteristic separation",
+        "Estimate porosity and use the separation of the logs to help identify fluids and lithology.",
         "Identify faults crossing the reservoir, from a sharp break in the gamma-ray log",
         "Date the formations penetrated, by counting the radioactive isotopes present"
       ],
