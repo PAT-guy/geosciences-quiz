@@ -16,6 +16,10 @@ let _activeCourse = null;
 let _activeLevel = 0;
 let _activeSection = 0;
 let _quizState = { answers: [], done: false };
+// Modules de la langue affichée. Le lot langPack("cours") doit être chargé.
+function courseList() {
+  return state.lang === "en" ? window.COURSES_EN : window.COURSES;
+}
 function renderCourses() {
   const el = document.getElementById("s-courses");
   if (!el) return;
@@ -92,7 +96,7 @@ ${c.modules.map((m) => `<span style="font-size:.65rem;padding:3px 8px;border:1px
 </div>`;
     home.innerHTML = COURSE_GROUPS.map((g, gi) => {
       const courses = g.ids
-        .map((id) => COURSES.find((c) => c.id === id))
+        .map((id) => courseList().find((c) => c.id === id))
         .filter(Boolean);
       if (!courses.length) return "";
       return `
@@ -107,7 +111,7 @@ ${courses.map(renderCard).join("")}
   }
 }
 function openCourse(id) {
-  _activeCourse = COURSES.find((c) => c.id === id);
+  _activeCourse = courseList().find((c) => c.id === id);
   if (!_activeCourse) return;
   _activeLevel = 0;
   _activeSection = 0;

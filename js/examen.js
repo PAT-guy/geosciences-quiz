@@ -145,7 +145,9 @@ function renderExamControls() {
       renderExamControls();
     },
   );
-  button(en ? "Next" : "Suivante", nextQ).disabled = idx === qs.length - 1;
+  const next = button(en ? "Next" : "Suivante", nextQ);
+  next.id = "exam-next";
+  next.disabled = idx === qs.length - 1;
   button(en ? "Submit" : "Terminer", () => {
     const left = qs.length - answers.filter((x) => x != null).length;
     if (
@@ -167,14 +169,15 @@ function gradeExam() {
   review.replaceChildren(grade);
   qs.forEach((q, i) => {
     const chosen = answers[i];
-    if (chosen != null) recordAnswer(q, chosen, chosen === q.c);
+    if (chosen != null) recordAnswer(q, chosen, isCorrect(q, chosen));
     const row = document.createElement("details");
     const title = document.createElement("summary");
-    title.textContent = (chosen === q.c ? "✓ " : "✗ ") + (i + 1) + ". " + q.q;
+    title.textContent = (isCorrect(q, chosen) ? "✓ " : "✗ ") + (i + 1) + ". " + q.q;
     row.append(title);
+    row.insertAdjacentHTML("beforeend", figureHTML(q));
     for (const [label, value] of [
-      [en ? "Your answer" : "Ta réponse", q.opts[chosen] ?? (en ? "Unanswered" : "Sans réponse")],
-      [en ? "Correct answer" : "Bonne réponse", q.opts[q.c]],
+      [en ? "Your answer" : "Ta réponse", answerText(q, chosen) || (en ? "Unanswered" : "Sans réponse")],
+      [en ? "Correct answer" : "Bonne réponse", correctText(q)],
       [en ? "Explanation" : "Explication", q.e],
     ]) {
       const line = document.createElement("p");
@@ -183,6 +186,7 @@ function gradeExam() {
       line.append(heading, value || "");
       row.append(line);
     }
+    if (!isCorrect(q, chosen)) row.append(courseButton(q));
     review.append(row);
   });
   grade.textContent =

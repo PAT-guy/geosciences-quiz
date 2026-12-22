@@ -1,9 +1,14 @@
 (function () {
-  var UI_DICT = window.UI_DICT;
+  // Le dictionnaire fait partie du lot anglais : vide tant qu'il n'est pas chargé.
+  var UI_DICT = {};
   var UI_DICT_REV = {};
-  Object.keys(UI_DICT).forEach(function (fr) {
-    if (UI_DICT_REV[UI_DICT[fr]] === undefined) UI_DICT_REV[UI_DICT[fr]] = fr;
-  });
+  function readDictionary() {
+    if (!window.UI_DICT || UI_DICT === window.UI_DICT) return;
+    UI_DICT = window.UI_DICT;
+    Object.keys(UI_DICT).forEach(function (fr) {
+      if (UI_DICT_REV[UI_DICT[fr]] === undefined) UI_DICT_REV[UI_DICT[fr]] = fr;
+    });
+  }
   function _translateText(trimmed) {
     if (!trimmed) return null;
     if (state.lang === "en") {
@@ -57,9 +62,6 @@
     window.TERRAIN_FR = TERRAIN;
     window.LINKS_FR = LINKS;
     window.ASSOC_FR = ASSOC;
-    window.COURSES_FR = COURSES;
-    window.FICHES_FR = FICHES;
-    window.FICHES_V2_FR = FICHES_V2;
     // Ces variables *_EN sont injectées séparément (bloc de données de traduction).
     // Repli sur les données FR si la traduction n'est pas (encore) disponible,
     // pour ne jamais planter l'appli.
@@ -76,16 +78,36 @@
     window.TERRAIN_EN = window.TERRAIN_EN || TERRAIN;
     window.LINKS_EN = window.LINKS_EN || LINKS;
     window.ASSOC_EN = window.ASSOC_EN || ASSOC;
-    window.COURSES_EN = window.COURSES_EN || COURSES;
-    window.FICHES_EN = window.FICHES_EN || FICHES;
     LANG_DATA_LOADED = true;
   }
   window.loadLangData = loadLangData;
 
   var _langSwitchBusy = false;
+  function loadEnglish() {
+    var btn = document.getElementById("lang-toggle-btn");
+    btn.disabled = true;
+    return loadPack("en")
+      .then(
+        function () {
+          setLanguage("en");
+        },
+        function (error) {
+          console.warn(error);
+          alert(
+            "The English version could not be downloaded. Check your connection.\n" +
+              "La version anglaise n'a pas pu être téléchargée. Vérifiez votre connexion.",
+          );
+        },
+      )
+      .finally(function () {
+        btn.disabled = false;
+      });
+  }
   function setLanguage(lang) {
     if (_langSwitchBusy) return;
+    if (lang === "en" && !packReady("en")) return loadEnglish();
     _langSwitchBusy = true;
+    readDictionary();
     try {
       loadLangData();
       state.lang = lang;
@@ -126,9 +148,6 @@
         TERRAIN = TERRAIN_EN;
         LINKS = LINKS_EN;
         ASSOC = ASSOC_EN;
-        COURSES = COURSES_EN;
-        FICHES = FICHES_EN;
-        FICHES_V2 = window.FICHES_V2_EN || FICHES_V2;
       } else {
         QDB = QDB_FR;
         THEMES = THEMES_FR;
@@ -145,9 +164,6 @@
         TERRAIN = TERRAIN_FR;
         LINKS = LINKS_FR;
         ASSOC = ASSOC_FR;
-        COURSES = COURSES_FR;
-        FICHES = FICHES_FR;
-        FICHES_V2 = FICHES_V2_FR;
       }
       document.documentElement.setAttribute("lang", lang);
       var btn = document.getElementById("lang-toggle-btn");

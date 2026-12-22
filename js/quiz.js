@@ -83,8 +83,11 @@ function renderQ() {
     }
   }
   document.getElementById("q-txt").textContent = q.q;
+  document.getElementById("q-figure").innerHTML = figureHTML(q);
+  document.getElementById("key-hint").hidden = !!q.type;
   const letters = ["A", "B", "C", "D"];
-  document.getElementById("opts").innerHTML = q.opts
+  if (q.type) renderFormat(q, exam);
+  else document.getElementById("opts").innerHTML = q.opts
     .map(
       (o, i) =>
         `<button class="obt" onclick="answer(${i})" data-i="${i}">
@@ -97,7 +100,7 @@ function renderQ() {
   document.getElementById("next-btn").style.display = "none";
   if (exam) return renderExamControls();
   linkifyGlossary(document.getElementById("q-txt"));
-  linkifyGlossary(document.getElementById("opts"));
+  if (!q.type) linkifyGlossary(document.getElementById("opts"));
 }
 function answer(chosen) {
   if (state.cur.done) return;
@@ -111,8 +114,9 @@ function answer(chosen) {
   const q = qs[idx];
   const correct =
     q.c !== undefined ? q.c : q.correct !== undefined ? q.correct : 0;
-  const isRight = chosen === correct;
+  const isRight = isCorrect(q, chosen);
   const en = state.lang === "en";
+  if (q.type) markFormat(q, chosen);
   document.querySelectorAll(".obt").forEach((b, i) => {
     b.disabled = true;
     const oltr = b.querySelector(".oltr");
@@ -146,18 +150,27 @@ function answer(chosen) {
   const expl = document.getElementById("expl");
   const verdict = document.createElement("strong");
   const letter = i => "ABCD"[i];
-  verdict.textContent = isRight
+  if (q.type)
+    verdict.textContent = isRight
+      ? en ? "✓ Correct answer" : "✓ Bonne réponse"
+      : (en ? "✗ Correct answer: " : "✗ Bonne réponse : ") + correctText(q);
+  else verdict.textContent = isRight
     ? (en ? "✓ Correct answer" : "✓ Bonne réponse") + " · " + letter(correct)
     : en
       ? `Your answer ${letter(chosen)} · Correct answer ${letter(correct)}`
       : `Ta réponse ${letter(chosen)} · Bonne réponse ${letter(correct)}`;
   expl.replaceChildren(verdict, document.createTextNode(q.e || q.expl || ""));
   expl.className = "expl show " + (isRight ? "success" : "review");
+  if (!isRight) expl.append(courseButton(q));
   document.getElementById("next-btn").textContent = idx + 1 === qs.length
     ? (en ? "Results →" : "Résultats →")
     : (en ? "Next →" : "Suivante →");
   document.getElementById("next-btn").style.display = "";
+  const previousSM2 = q.uid && state.sm2[q.uid];
   recordAnswer(q, chosen, isRight);
+  if (isRight && state.cur.mode === "errors") removeError(q);
+  if (isRight && previousSM2 && state.cur.mode === "sm2")
+    renderSM2Rating(q, previousSM2);
   document.getElementById("live-sc").textContent = state.cur.score;
   document.getElementById("live-tot").textContent = idx + 1;
   document.getElementById("prog-f").style.width = ((idx + 1) / qs.length) * 100 + "%";

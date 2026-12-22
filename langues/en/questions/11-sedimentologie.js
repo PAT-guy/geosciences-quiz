@@ -1,0 +1,1092 @@
+QDB_EN[11] = {
+  "0": [
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 0,
+      "uid": "en-11-001",
+      "q": "Grain size of clastic sediments is classified according to:",
+      "opts": [
+        "The Mohs scale, which actually classifies the relative hardness of minerals, not their size",
+        "The Folk classification, based on the quartz, feldspar and lithoclast composition",
+        "The Dunham classification, which describes the texture of carbonate rocks, not clastic ones",
+        "The Wentworth scale: clay, silt, sand, then gravel-size material"
+      ],
+      "c": 3,
+      "e": "Pebbles belong to the coarse classes included in gravel-size material; they are not a class larger than all gravel."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 1,
+      "uid": "en-11-002",
+      "q": "Asymmetric ripple marks (bedform structures) indicate:",
+      "opts": [
+        "The absolute age of the rock in which these structures are preserved",
+        "The exact depth of the water column at the time of sediment deposition",
+        "The direction and sense of flow of the current responsible for deposition",
+        "The precise salinity of the water in which the sediment was deposited"
+      ],
+      "c": 2,
+      "e": "The stoss (upstream) side is gentle, the lee (downstream) side is steep — they indicate the flow direction of the current."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 3,
+      "uid": "en-11-004",
+      "q": "A bioclastic sediment is composed mainly of:",
+      "opts": [
+        "Reworked volcanic clasts, derived from the erosion of igneous rocks near the basin",
+        "Fragments of calcareous or siliceous organisms",
+        "Detrital minerals of fluvial origin, transported from the continent to the basin",
+        "Chemical sulfate precipitates, formed by evaporation of gypsum-supersaturated water"
+      ],
+      "c": 1,
+      "e": "Bioclastic rocks (shelly limestones, chalk, radiolarian cherts) form by the accumulation of organism debris. Detail: Fragments of calcareous or siliceous organisms (shells, tests, spicules)."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 4,
+      "uid": "en-11-005",
+      "q": "The deltaic depositional environment is subdivided into:",
+      "opts": [
+        "The delta plain, the delta front, and the prodelta",
+        "The shoreface, the beach, and the coastal dune",
+        "Continental slope, slope apron, and abyssal plain",
+        "Tidal flat, lagoon, and reef, environments characteristic of a tide-dominated carbonate platform"
+      ],
+      "c": 0,
+      "e": "The prodelta (the most distal zone) receives the finest sediments; the delta front is active; the delta plain is subaerial."
+    },
+    {
+      "uid": "en-11-041",
+      "q": "A water current transports detrital particles according to three main modes, classified according to grain size:",
+      "opts": [
+        "Dissolution, precipitation and evaporation",
+        "Bedload transport, saltation and suspension",
+        "Compaction, cementation and dissolution",
+        "Erosion, diagenesis and lithification"
+      ],
+      "c": 1,
+      "e": "Bedload transport (traction) moves coarse grains by rolling/sliding along the bottom, saltation moves them by successive hops, and suspension transports fine particles within the water column."
+    },
+    {
+      "uid": "en-11-042",
+      "q": "A detrital (or clastic) sedimentary rock forms mainly by:",
+      "opts": [
+        "The direct chemical precipitation of minerals dissolved in seawater",
+        "The accumulation and cementation of pre-existing rock fragments",
+        "The crystallization of minerals from a magma cooled at depth",
+        "Recrystallization of minerals under high pressure and temperature"
+      ],
+      "c": 1,
+      "e": "Detrital rocks (sandstones, mudstones, conglomerates) result from the erosion, transport, deposition and cementation of debris from pre-existing rocks."
+    },
+    {
+      "uid": "en-11-043",
+      "q": "According to the principle of superposition stated by Nicolas Steno, in an undeformed sedimentary series:",
+      "opts": [
+        "The oldest layers are found at the base, the youngest at the top",
+        "The youngest layers lie at the base, the oldest at the top",
+        "The thickest layers lie at the base, the thinnest at the top",
+        "All layers in a series were deposited simultaneously"
+      ],
+      "c": 0,
+      "e": "The principle of superposition (Steno, 1669) postulates that in an undisturbed sedimentary series, each layer is younger than the one it rests on."
+    },
+    {
+      "uid": "en-11-047",
+      "q": "Sedimentary rocks are classically divided into three main families according to their origin:",
+      "opts": [
+        "Detrital, biochemical and chemical",
+        "Igneous, metamorphic and detrital",
+        "Volcanic, plutonic and detrital",
+        "Carbonate, silicate and metamorphic"
+      ],
+      "c": 0,
+      "e": "A distinction is made between detrital rocks (rock debris), biochemical rocks (derived from organisms, e.g. shelly limestone) and chemical rocks (direct precipitation, e.g. evaporites)."
+    },
+    {
+      "uid": "en-11-048",
+      "q": "The correct order of the main stages of the sedimentary cycle is:",
+      "opts": [
+        "Diagenesis, transport, erosion, deposition",
+        "Deposition, erosion, transport, diagenesis",
+        "Erosion, transport, deposition, diagenesis",
+        "Transport, diagenesis, erosion, deposition"
+      ],
+      "c": 2,
+      "e": "The sedimentary cycle follows the sequence erosion (weathering and detachment of material), then transport, deposition (sedimentation) and finally diagenesis (transformation into rock)."
+    },
+    {
+      "uid": "en-11-049",
+      "q": "Evaporite rocks (such as gypsum or rock salt) form by:",
+      "opts": [
+        "The precipitation of salts from evaporating water",
+        "The accumulation of shell debris in a shallow, low-salinity lagoon",
+        "The cooling of basaltic lava in direct contact with seawater",
+        "The melting of continental glaciers, releasing fine clay sediments"
+      ],
+      "c": 0,
+      "e": "In a confined basin (lagoon, epicontinental sea) subject to intense evaporation, the concentration of dissolved salts increases up to saturation, causing the sequential precipitation of carbonates, gypsum and then halite."
+    }
+  ],
+  "1": [
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 2,
+      "uid": "en-11-003",
+      "q": "Mechanical compaction of a clay sediment is maximal:",
+      "opts": [
+        "At great depth (>5 km), when chemical compaction by pressure solution takes over",
+        "Even before the sediment is deposited, as soon as it enters suspension in the water column",
+        "During emersion episodes, when the sediment is exposed to weathering",
+        "In the first few hundred meters of burial, where porosity drops from ~70% to ~30%"
+      ],
+      "c": 3,
+      "e": "Fresh clay has a porosity of 70–80%; mechanical compaction reduces it to 30–40% within the first few kilometers."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 5,
+      "uid": "en-11-006",
+      "q": "Turbidites (Bouma sequences) are deposited in:",
+      "opts": [
+        "Shallow-water river deltas, where traction transport dominates over turbidity",
+        "Deep basins, by turbidity currents from the continental slope",
+        "Coral reefs, built by warm, shallow-water reef-building organisms",
+        "Continental alluvial plains, shaped by the lateral migration of river channels"
+      ],
+      "c": 1,
+      "e": "The Bouma sequence (Ta–Te) describes the graded deposition of a decelerating turbidity current in deep basins."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 6,
+      "uid": "en-11-007",
+      "q": "Sedimentation rates in deep ocean basins are typically on the order of:",
+      "opts": [
+        "About 1 m per 1,000 years (margino-littoral basin)",
+        "About 10 m per 1,000 years (active delta)",
+        "About 1 to 10 cm per 1,000 years (pelagic)",
+        "About 0.001 mm per 1,000 years (abyssal desert)"
+      ],
+      "c": 2,
+      "e": "Pelagic sedimentation is very slow (~1–10 cm/kyr); deltas can reach 1–10 m/kyr."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 8,
+      "uid": "en-11-009",
+      "q": "Siliceous cementation in sandstones is mainly caused by:",
+      "opts": [
+        "The precipitation of dissolved silica derived from the dissolution of detrital quartz",
+        "The direct input of silica of volcanic origin, transported in suspension into the basin",
+        "The partial melting of feldspar grains at the contact with an intrusion",
+        "The accumulation of detrital clays carried by bottom currents"
+      ],
+      "c": 0,
+      "e": "Quartz diagenesis (dissolution–precipitation) and the transformation of smectite into illite release silica that cements the sandstone."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 14,
+      "uid": "en-11-015",
+      "q": "Marine transgression (TST) in sequence stratigraphy corresponds to:",
+      "opts": [
+        "A continuous fall in relative sea level, pushing the shoreline seaward",
+        "A maximum flooding marked by the temporary halt of coastal progradation",
+        "A basal regressive deposit, emplaced during a rapid fall in relative sea level",
+        "A rise in relative sea level, moving the shoreline landward"
+      ],
+      "c": 3,
+      "e": "The Transgressive Systems Tract (TST) is bounded at its base by the transgressive surface and at its top by the maximum flooding surface."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 15,
+      "uid": "en-11-016",
+      "q": "Cherts (flint) form mainly by:",
+      "opts": [
+        "The direct precipitation of silica of volcanic origin dissolved in basin waters",
+        "The progressive compaction of clays already rich in fine detrital silica",
+        "The dissolution and reprecipitation of silica from siliceous tests",
+        "The diagenetic transformation of pre-existing carbonates by silica-calcite substitution"
+      ],
+      "c": 2,
+      "e": "The amorphous silica (opal-A) of radiolarians transforms into opal-CT and then into microcrystalline quartz during burial. Detail: The dissolution and reprecipitation of silica from siliceous tests (radiolarians, diatoms)."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 17,
+      "uid": "en-11-018",
+      "q": "Intertidal facies are distinguished by:",
+      "opts": [
+        "A continuous unidirectional current, without alternation between flood and ebb tide",
+        "A constant current direction with large dunes and clay-free deposits",
+        "A bidirectional current pattern with bidirectional ripples and periodic emersion",
+        "A near-total absence of sedimentary structures, bioturbation homogenizing the entire deposit"
+      ],
+      "c": 2,
+      "e": "Intertidal facies display herringbone cross-stratification, desiccation cracks, and alternating emersion/submersion. Detail: A bidirectional current pattern (flood and ebb) with bidirectional ripples and periodic emersion."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 21,
+      "uid": "en-11-022",
+      "q": "The permeability of a clay-matrix sandstone is strongly reduced because:",
+      "opts": [
+        "Late-stage silica cementation, which actually generally increases the total porosity of the sandstone",
+        "Progressive mechanical compaction, which actually increases permeability by tightening the grains",
+        "Intergranular clays clog the pore throats despite an apparently adequate total porosity",
+        "The drop in interstitial fluid pressure, which reduces porosity without affecting flow pathways"
+      ],
+      "c": 2,
+      "e": "Fibrous illite can reduce permeability by several orders of magnitude even with 15–20% total porosity."
+    },
+    {
+      "uid": "en-11-044",
+      "q": "A braided river, as opposed to a meandering river, is characterized by:",
+      "opts": [
+        "A single sinuous channel, with low bedload and well-developed meanders",
+        "A network of unstable channels separated by bars, with a high coarse sediment load",
+        "A single sinuous channel bordered by levees, with a high suspended clay load",
+        "A network of stable channels separated by vegetated islands, with low energy"
+      ],
+      "c": 1,
+      "e": "Braided rivers develop under a steep slope and abundant coarse sediment load, forming a network of diverging and converging channels around sandy or gravelly bars."
+    },
+    {
+      "uid": "en-11-045",
+      "q": "In a typical eolian dune, the windward face and the leeward face show:",
+      "opts": [
+        "A gentle slope on the windward side and a steep slope on the leeward side",
+        "A steep slope on the windward side and a gentle slope on the leeward side",
+        "Two identical, perfectly symmetrical slopes, regardless of wind direction",
+        "Two gentle slopes of equal inclination"
+      ],
+      "c": 0,
+      "e": "Wind erodes and transports sand on the gentle windward slope; sediment accumulates and then avalanches on the steep leeward slope (angle of repose ~30-34°), which progressively causes the dune to migrate."
+    },
+    {
+      "uid": "en-11-046",
+      "q": "Glacial till is distinguished from other detrital sediments by:",
+      "opts": [
+        "Perfect grain-size sorting, with all grains showing a strictly identical size",
+        "A well-sorted mixture of rounded sands, deposited by wind in front of the glacier",
+        "An unsorted mixture of boulders, gravel, sand and clay, deposited directly by ice",
+        "Fine, regular stratification, typical of a calm, deep lacustrine deposit"
+      ],
+      "c": 2,
+      "e": "Till is an unsorted (poorly sorted) diamicton, transported and deposited directly by ice, without any sorting action by water, unlike stratified fluvioglacial deposits."
+    },
+    {
+      "uid": "en-11-050",
+      "q": "Cross-bedding, visible in many sandstones, results from:",
+      "opts": [
+        "The migration of ripples or dunes under the action of a current",
+        "The progressive chemical dissolution of the rock after its deposition",
+        "The mechanical grinding of grains during transport in suspension",
+        "The crystallization of the cement upon cooling of the sediment"
+      ],
+      "c": 0,
+      "e": "The oblique laminae that make up cross-bedding record the migration of bedforms (ripples, dunes) under the action of a unidirectional current. Detail: The migration of ripples or dunes under the action of a current (water or wind)."
+    }
+  ],
+  "2": [
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 7,
+      "uid": "en-11-008",
+      "q": "An olistostrome is:",
+      "opts": [
+        "A fossil reef built of colonial reef-building organisms preserved in life position",
+        "A laminated structure of chemical origin, formed by periodic precipitation of evaporite minerals",
+        "A stratified deposit of volcanic ash, emplaced by airfall during an eruption",
+        "A chaotic deposit of gravitationally slid blocks in a basin"
+      ],
+      "c": 3,
+      "e": "Olistostromes result from massive submarine gravity slides, producing a chaotic mixture of blocks in a fine-grained matrix. Detail: A chaotic deposit of gravitationally slid blocks in a basin (a mixture of blocks and matrix)."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 9,
+      "uid": "en-11-010",
+      "q": "Stokes' law describes the settling velocity of a spherical particle by:",
+      "opts": [
+        "V = g × r × ρs, a simplified linear relation that ignores fluid viscosity",
+        "V = r × µ / ρf, an incorrect expression mixing radius and viscosity without the gravity term",
+        "V = g × (ρs−ρf) / µ, a relation that omits the dependence on the square of the particle radius",
+        "V = 2r²g(ρs−ρf) / 9µ, so settling velocity is proportional to the square of the particle radius"
+      ],
+      "c": 3,
+      "e": "Stokes' law explains why clays (r~1 µm) settle slowly and sands (r~100 µm) settle rapidly."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 10,
+      "uid": "en-11-011",
+      "q": "Eogenetic diagenesis differs from mesogenesis in that:",
+      "opts": [
+        "Shallow early alteration differs from burial diagenesis",
+        "Mesogenesis is systematically more recent in geological time than eogenesis",
+        "Deep, hot diagenesis that predates near-surface diagenesis",
+        "Mesogenesis operates precisely at the water-sediment interface, within the first few centimeters"
+      ],
+      "c": 0,
+      "e": "Eogenesis: 0–2 km, meteoric waters, aragonite → calcite dissolution. Mesogenesis: >2 km, advanced compaction, silica/carbonates."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 13,
+      "uid": "en-11-014",
+      "q": "Thermal maturation of organic matter is assessed by:",
+      "opts": [
+        "Clay grain size and color",
+        "The total sulfur content of the source rock and its associated organic matter",
+        "Vitrinite reflectance and biomarkers",
+        "Source-rock porosity and density"
+      ],
+      "c": 2,
+      "e": "Ro < 0.6% = immature; 0.6–1.3% = oil window; 1.3–2% = wet gas; >2% = dry gas. Detail: Vitrinite reflectance (%Ro) and biomarkers (hopanes, steranes)."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 18,
+      "uid": "en-11-019",
+      "q": "A shallowing-upward parasequence sequence indicates:",
+      "opts": [
+        "A rapid marine transgression, abruptly submerging the continental shelf",
+        "Progressive infilling between two marine flooding surfaces",
+        "Progressive deepening between two fluvial erosion surfaces",
+        "An abrupt change of sediment source, unrelated to relative sea level"
+      ],
+      "c": 1,
+      "e": "Each parasequence (Van Wagoner) represents an episode of coastal progradation up to the next marine flooding event. Detail: Progressive infilling (regression) between two marine flooding surfaces."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 19,
+      "uid": "en-11-020",
+      "q": "Walther's Law states that:",
+      "opts": [
+        "In a conformable succession, vertically stacked facies can represent originally adjacent environments",
+        "In a succession containing an unconformity, superposed facies represent environments that were adjacent",
+        "Mechanical compaction is strictly proportional to the burial depth reached",
+        "Facies of the same color necessarily share the same depositional age"
+      ],
+      "c": 0,
+      "e": "Walther’s law requires a continuous-succession context; it cannot be applied uncritically across an unconformity or major hiatus."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 22,
+      "uid": "en-11-023",
+      "q": "The Folk (1954) classification for sandstones uses:",
+      "opts": [
+        "A binary Na-K diagram to name sandstones by their alkalinity",
+        "A color scale to name sandstones by their oxidation",
+        "A Q-F-L ternary diagram to name sandstones according to their composition",
+        "Carbonate content as the main criterion, in the manner of the Dunham classification"
+      ],
+      "c": 2,
+      "e": "Folk defines arkose (>25% feldspar), litharenite, greywacke, and quartzarenite based on the Q-F-L triangle. Detail: A Q-F-L (Quartz-Feldspar-Lithics) ternary diagram to name sandstones according to their composition."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 24,
+      "uid": "en-11-025",
+      "q": "Milankovitch cycles in marine sediments are identifiable by:",
+      "opts": [
+        "Cyclic variations in %CaCO₃, color, and magnetic susceptibility at 21, 41, and 100 kyr",
+        "Irregular variations in turbidite thickness and pebble size at 1, 5, and 12 Ma",
+        "Repetitive Bouma sequences, identical to those observed in turbiditic deposits",
+        "Stacked turbidite cycles, controlled by the frequency of submarine gravity slides"
+      ],
+      "c": 0,
+      "e": "Spectral analysis of sedimentary parameters reveals orbital cycles, enabling cyclostratigraphy and the calibration of time scales."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 26,
+      "uid": "en-11-027",
+      "q": "Sedimentation in a wave-dominated delta produces:",
+      "opts": [
+        "Multiple fan-shaped distributaries, typical of river-dominated deltas",
+        "Tidal deposits organized into tidal sand ridges, characteristic of tide-dominated deltas",
+        "Prograding morphologies with shoreface bars and deposits parallel to the shoreline",
+        "Deep-water turbidite lobes, fed by channels beyond the continental slope"
+      ],
+      "c": 2,
+      "e": "Wave-dominated deltas (e.g., Nile, Danube) develop cuspate morphologies with sediment dispersed parallel to the shoreline."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 27,
+      "uid": "en-11-028",
+      "q": "Deep-sea manganese nodules form by:",
+      "opts": [
+        "Direct submarine volcanic eruptions, depositing Mn and Fe by immediate fallout",
+        "Active concentration of manganese by specialized filter-feeding benthic organisms",
+        "Simple sedimentary compaction progressively concentrating detrital manganese oxides",
+        "Hydrogenetic precipitation from seawater and/or diagenetic precipitation from pore water"
+      ],
+      "c": 3,
+      "e": "The contribution of each process varies with nodule type and setting."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 28,
+      "uid": "en-11-029",
+      "q": "The source-to-sink concept in basin sedimentology integrates:",
+      "opts": [
+        "The history of a source rock, from its deposition (basin) to the oil window (kitchen), to quantify expulsion",
+        "The path of seismic waves, from the source (shot) to the receiver (geophone), to quantify velocities",
+        "The entire system, from erosion at the source (mountains) to final deposition (basin), to quantify fluxes",
+        "The course of groundwater, from recharge (soil) to the spring (outlet), to quantify aquifer discharge"
+      ],
+      "c": 2,
+      "e": "Source-to-sink analyzes the sediment budget by linking exhumation rates, transported volumes, and deposited thicknesses."
+    },
+    {
+      "uid": "en-11-051",
+      "q": "The secondary porosity of a sedimentary reservoir results from:",
+      "opts": [
+        "Depositional processes such as grain sorting or the initial packing of particles",
+        "Post-depositional processes such as the dissolution of grains or cement, or fracturing",
+        "Cementation processes such as quartz or calcite growth",
+        "Mechanical compaction, which systematically increases the pore volume available after burial"
+      ],
+      "c": 1,
+      "e": "Secondary porosity (dissolution of feldspars, carbonate cement, fracturing) develops after deposition, unlike primary intergranular porosity inherited from deposition."
+    },
+    {
+      "uid": "en-11-052",
+      "q": "The Dunham classification (1962) for carbonate rocks is based on:",
+      "opts": [
+        "The quartz, feldspar and lithoclast composition, as for sandstones",
+        "Depositional fabric and mud versus grain support",
+        "Chemical composition: calcium/magnesium ratio and iron content",
+        "The color of the rock as observed in the field, at outcrop"
+      ],
+      "c": 1,
+      "e": "Dunham classifies carbonates from mudstone (mud only) to wackestone, packstone, grainstone (grain-supported) and then boundstone (organisms bound in place), according to depositional texture."
+    },
+    {
+      "uid": "en-11-053",
+      "q": "Stylolites observed in buried limestones result from:",
+      "opts": [
+        "Pressure dissolution at grain contact points, under high lithostatic stress",
+        "Primary precipitation of calcite during deposition of the carbonate sediment",
+        "Progressive meteoric weathering of the carbonate rock exposed at the subaerial surface",
+        "Intense bioturbation by benthic burrowing organisms on the seafloor"
+      ],
+      "c": 0,
+      "e": "Pressure dissolution concentrates dissolution at intergranular contact points under high stress, creating irregular surfaces (stylolites) often underlined by insoluble residues (clays, oxides)."
+    },
+    {
+      "uid": "en-11-054",
+      "q": "Compared to a delta, an estuary is characterized by:",
+      "opts": [
+        "A dominance of marine and tidal processes over fluvial input",
+        "A total absence of salt water in the system, regardless of the tide observed",
+        "Seaward advance of the shoreline driven by abundant river supply",
+        "An enclosed freshwater body fed by glacier melt"
+      ],
+      "c": 0,
+      "e": "In an estuary, tides and marine currents rework fluvial input, whereas a delta progrades seaward because fluvial input exceeds marine reworking."
+    },
+    {
+      "uid": "en-11-055",
+      "q": "A texturally highly mature sandstone is characterized by:",
+      "opts": [
+        "Angular, poorly sorted grains, with a high proportion of clay matrix",
+        "Well-sorted, rounded grains, with clay matrix almost absent",
+        "A total absence of quartz, dominated by unstable lithoclasts",
+        "Zero porosity due to complete cementation from the time of deposition"
+      ],
+      "c": 1,
+      "e": "Textural maturity (Folk) increases with sorting, grain rounding and the elimination of fine matrix, reflecting prolonged transport and significant reworking (e.g. beach sandstones, eolian dunes)."
+    },
+    {
+      "uid": "en-11-056",
+      "q": "The Lowstand Systems Tract (LST) is deposited:",
+      "opts": [
+        "During a rapid relative sea-level rise, just after the flooding surface",
+        "During lowstand and early relative sea-level rise, after the fall",
+        "During the highstand and the slowing of relative sea-level rise, before the fall",
+        "Independently of sea level, under strictly local tectonic uplift"
+      ],
+      "c": 1,
+      "e": "In a four-tract scheme, forced regression during sea-level fall belongs to the FSST. LST geometry also depends on sediment supply and basin setting."
+    },
+    {
+      "uid": "en-11-057",
+      "q": "A debris flow differs from a turbidity current by:",
+      "opts": [
+        "A mixture with matrix-supported clasts",
+        "A total absence of sediment transported within the flow",
+        "A deposit where grains settle one by one",
+        "A dilute flow supported by turbulence"
+      ],
+      "c": 0,
+      "e": "A debris flow is a cohesive, high sediment concentration flow, supported by matrix strength; a turbidity current, in contrast, is turbulent and dilute, with grain support provided by fluid turbulence."
+    },
+    {
+      "uid": "en-11-058",
+      "q": "A rift-type sedimentary basin forms by:",
+      "opts": [
+        "The collision of two continental plates and the stacking of thrust nappes",
+        "Crustal extension and lithospheric thinning, generating subsidence",
+        "The load of a mountain belt and lithospheric flexure, generating a foreland",
+        "The cooling and subduction of old oceanic crust, generating a trench"
+      ],
+      "c": 1,
+      "e": "Crustal extension thins the lithosphere, creates normal faults and mechanical subsidence (syn-rift phase), followed by post-rift thermal subsidence during cooling."
+    },
+    {
+      "uid": "en-11-059",
+      "q": "In a complete Bouma sequence, the basal Ta interval corresponds to:",
+      "opts": [
+        "A massive or coarse graded interval, corresponding to the initial bedload",
+        "An upper interval of plane-parallel laminations, deposited under upper flow regime",
+        "A terminal pelagic clay interval, deposited after the complete cessation of the turbidity flow",
+        "An interval of oblique laminations or climbing ripples, under lower flow regime"
+      ],
+      "c": 0,
+      "e": "Ta is the coarse massive/graded base, followed by Tb (plane laminations), Tc (ripples/climbing ripples), Td (fine laminations) and Te (pelagic mud drape)."
+    },
+    {
+      "uid": "en-11-060",
+      "q": "Lacustrine varves, alternating light and dark layers, typically record:",
+      "opts": [
+        "Annual deposition where seasonality is established",
+        "Twice-daily tidal cycles, comparable to the flood-ebb alternation rhythm",
+        "Repeated meteorite impacts regularly striking the lake floor",
+        "Semidiurnal deposition where tides are established"
+      ],
+      "c": 0,
+      "e": "Each varve typically represents one year: a light layer (spring-summer input, sometimes biogenic production) and a finer dark layer rich in organic matter (winter deposition under ice cover)."
+    }
+  ],
+  "3": [
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 11,
+      "uid": "en-11-012",
+      "q": "The thermal subsidence of a post-rift passive basin follows:",
+      "opts": [
+        "A linear law of time, with subsidence progressing at a constant rate over the entire life of the basin",
+        "A decreasing exponential law, dominated by the rapid relaxation of tectonic stresses",
+        "A logarithmic law, reflecting a progressive slowdown unrelated to crustal cooling",
+        "Thermal relaxation toward limiting subsidence, often described by exponential terms"
+      ],
+      "c": 3,
+      "e": "In stretched-lithosphere post-rift models, cooling produces asymptotic subsidence. A √t law notably describes half-space cooling and is not a universal post-rift law."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 12,
+      "uid": "en-11-013",
+      "q": "Early carbonate cementation in marine sediments can indicate:",
+      "opts": [
+        "The arrival of acidic brines that favors dissolution of aragonitic shells",
+        "A burial depth greater than 5 km, where lithostatic pressure favors precipitation",
+        "A freshwater fluvial environment, favorable to the rapid precipitation of pedogenic calcite",
+        "The presence of biogenic methane, which favors the precipitation of authigenic carbonates"
+      ],
+      "c": 3,
+      "e": "MDAC (Methane-Derived Authigenic Carbonates) precipitate during the anaerobic oxidation of methane by archaea and sulfate-reducing bacteria."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 23,
+      "uid": "en-11-024",
+      "q": "Deep clay diagenesis (>80°C) mainly converts:",
+      "opts": [
+        "Illite into smectite, absorbing water and silica with decreasing compaction",
+        "Calcite into dolomite by progressive substitution of calcium by magnesium",
+        "Pyrite into marcasite, two polymorphs of iron sulfide with the same chemical composition",
+        "Smectite into illite, releasing water and silica with increased compaction"
+      ],
+      "c": 3,
+      "e": "Illitization (smectite → illite, T > 70–120°C) is irreversible and releases water, K⁺, and SiO₂, controlling the diagenesis of the host sandstones."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 25,
+      "uid": "en-11-026",
+      "q": "Decompaction of a sedimentary borehole consists of:",
+      "opts": [
+        "Measure the present strength of the units after drilling, to design the well casing",
+        "Recovering the original thickness of the units before compaction, to reconstruct basin geometry",
+        "Measuring the propagation velocity of seismic waves through the different layers drilled",
+        "Estimating the thermal maturity of the organic matter contained in the sediments penetrated"
+      ],
+      "c": 1,
+      "e": "Decompaction uses porosity-depth curves to recalculate initial thicknesses and reconstruct the subsidence history."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 29,
+      "uid": "en-11-030",
+      "q": "Sr isotope geochemistry (⁸⁷Sr/⁸⁶Sr) of marine carbonates is used for:",
+      "opts": [
+        "Measuring the paleotemperature of seawater at the time of carbonate precipitation",
+        "The measurement of water temperature, this ratio increasing with depositional depth",
+        "Global marine chemostratigraphy, as this ratio varies monotonically over certain periods",
+        "Specifically identifying fluvial environments, as opposed to marine environments"
+      ],
+      "c": 2,
+      "e": "The LOWESS curve of marine ⁸⁷Sr/⁸⁶Sr allows carbonates to be dated from the Cretaceous to the present with a precision of ±1–5 Myr."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 36,
+      "uid": "en-11-037",
+      "q": "Provenance analysis of sandstones by detrital zircon U-Pb dating allows one to:",
+      "opts": [
+        "Identify source areas and reconstruct paleogeography by comparing age spectra",
+        "Date the depositional age of the sandstone, since zircons record sedimentation",
+        "Measure the thermal maturity of the organic matter contained in the detrital rock",
+        "Calculate the primary porosity of the sandstone from the average size of the detrital zircons"
+      ],
+      "c": 0,
+      "e": "Zircons preserve the U-Pb ages of source rocks — their age spectrum identifies drainage basins and paleodrainage systems."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 38,
+      "uid": "en-11-039",
+      "q": "Secondary dolomitization (reflux dolomite model) requires:",
+      "opts": [
+        "Dense Mg²⁺-rich brines infiltrating gravitationally beneath an evaporitic carbonate platform",
+        "A direct volcanic input of magnesium from the alteration of ash interbedded within the carbonates",
+        "Fresh meteoric waters poor in Mg²⁺, infiltrating beneath an alluvial plain in a humid climate",
+        "Very high-temperature diagenesis (>200°C), typical of deep basin burial"
+      ],
+      "c": 0,
+      "e": "Reflux of brines (high Mg/Ca) from evaporitic lagoons replaces calcite with dolomite — the classic model for massive dolostones (Adams & Rhodes 1960)."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 39,
+      "uid": "en-11-040",
+      "q": "The dolomite problem lies in the fact that:",
+      "opts": [
+        "Dolomite is rare in ancient rocks but precipitates abundantly in modern seas",
+        "Dolomite is more soluble than calcite, which prevents its long-term preservation",
+        "Dolomite is common in old rocks but rarely precipitates in modern seawater",
+        "Dolomite does not exist in metamorphic rocks, unlike recrystallized calcite"
+      ],
+      "c": 2,
+      "e": "The direct precipitation of dolomite is kinetically inhibited at ambient T (SO₄²⁻ poisoning, Mg hydration barrier) — sulfate-reducing bacteria can lift this inhibition."
+    },
+    {
+      "uid": "en-11-061",
+      "q": "In a point bar of a meandering river, grain size typically evolves:",
+      "opts": [
+        "In a coarsening-upward trend, from basal clays to gravel at the top",
+        "In a fining-upward trend, from basal gravel to overlying clays",
+        "In a coarsening-upward trend, from basal clays to overlying coarse sand",
+        "In a regular alternation of sands and gravels, with the same grain size from base to top"
+      ],
+      "c": 1,
+      "e": "Lateral migration of the channel deposits the coarse bedload at the base (lag), followed by cross-bedded sands with decreasing scale, capped by fining-upward levee/floodplain clays."
+    },
+    {
+      "uid": "en-11-062",
+      "q": "A retrogradational parasequence set in sequence stratigraphy indicates that:",
+      "opts": [
+        "The rate of accommodation creation exceeds sediment supply, each parasequence stepping back toward the continent",
+        "The rate of sediment supply systematically and persistently exceeds the available rate of accommodation creation",
+        "Accommodation and sediment supply remain rigorously equal and constant throughout time",
+        "Sediment supply exceeds the rate of accommodation creation, each parasequence stepping basinward"
+      ],
+      "c": 0,
+      "e": "A retrogradational stacking pattern reflects an accommodation/supply ratio greater than 1 (typical of the TST): the shoreline retreats landward and each parasequence is deposited in a more landward position than the previous one."
+    },
+    {
+      "uid": "en-11-063",
+      "q": "The Net-to-Gross (N/G) of a sedimentary reservoir corresponds to the ratio of:",
+      "opts": [
+        "Total reservoir volume to its pore volume occupied by hydrocarbons",
+        "Useful reservoir thickness over total gross thickness",
+        "Horizontal permeability to vertical permeability (kv/kh anisotropy)",
+        "Total porosity to effective connected porosity of the reservoir"
+      ],
+      "c": 1,
+      "e": "Net-to-Gross expresses the proportion of reservoir rock (porous/permeable facies) relative to the total drilled thickness, including non-reservoir intervals (clays, cementation)."
+    },
+    {
+      "uid": "en-11-064",
+      "q": "An angular unconformity differs from a disconformity by:",
+      "opts": [
+        "Parallel layers on either side of an erosion surface",
+        "A clear angle between tilted underlying beds and horizontal overlying beds",
+        "A disconformity that necessarily implies an episode of local magmatism",
+        "Identical fossils on either side of the surface"
+      ],
+      "c": 1,
+      "e": "An angular unconformity records deformation (folding/tilting) followed by erosion before overlying deposition; a disconformity is simply a gap in sedimentation between layers that remain parallel, often difficult to detect without biostratigraphy."
+    },
+    {
+      "uid": "en-11-065",
+      "q": "A turbidity current in supercritical flow regime (Froude number > 1) tends to produce:",
+      "opts": [
+        "Upstream-migrating bedforms through successive hydraulic jumps",
+        "Deposits linked to clay settling",
+        "The immediate and total cessation of the turbidity flow as soon as it is initiated in the channel",
+        "Symmetrical wave ripples, typical of a shallow, agitated environment"
+      ],
+      "c": 0,
+      "e": "In supercritical flow regime, the flow can form repeated hydraulic jumps generating cyclic steps and upstream-migrating depositional structures, observed in turbidite channels and levees. Detail: Upstream-migrating bedforms (chevron-like structures, cyclic steps) through successive hydraulic jumps."
+    },
+    {
+      "uid": "en-11-066",
+      "q": "On a well log, a strong deflection of the Gamma Ray toward low values (\"clean sand\") associated with high resistivity typically indicates:",
+      "opts": [
+        "A compact shale level, rich in potassium and saturated with fresh water",
+        "A relatively clean interval that may contain hydrocarbons",
+        "A friable coal level, rich in uranium and saturated with salt water",
+        "A coal-rich interval rich in organic matter, unconventional as a reservoir"
+      ],
+      "c": 1,
+      "e": "Low Gamma Ray reflects low clay content (low natural radioactivity); high resistivity, in a porous rock, suggests the presence of hydrocarbons (resistive) rather than saline formation water (conductive)."
+    },
+    {
+      "uid": "en-11-067",
+      "q": "A carbonate ramp differs from a rimmed shelf by:",
+      "opts": [
+        "A gentle, continuous slope basinward, with no marked break or reef barrier",
+        "A total absence of carbonate production on the ramp, unlike the rimmed shelf",
+        "A steep seaward slope, with a continuous reef barrier at the margin",
+        "A slope reversed toward the continent, with a deep trough at the shoreline"
+      ],
+      "c": 0,
+      "e": "The ramp shows a gentle, continuous slope profile (inner to outer) with no sharp break, whereas the rimmed shelf has a steep margin (slope) protected by a barrier (reef, oolitic shoal) isolating a calm internal lagoon."
+    },
+    {
+      "uid": "en-11-068",
+      "q": "The Dykstra-Parsons coefficient, used in reservoir characterization, quantifies:",
+      "opts": [
+        "The thermal maturity of the organic matter contained in the associated source rock",
+        "The spread of permeability values",
+        "The mean of porosity values",
+        "The sum of oil volumes in place"
+      ],
+      "c": 1,
+      "e": "The Dykstra-Parsons coefficient (close to 0 = homogeneous, close to 1 = highly heterogeneous) is calculated from the log-normal distribution of permeabilities and is used to predict sweep efficiency during enhanced oil recovery."
+    },
+    {
+      "uid": "en-11-069",
+      "q": "In seismic stratigraphy, steeply dipping prograding clinoforms passing laterally into toplaps typically suggests:",
+      "opts": [
+        "Progradation, whose systems tract requires bounding surfaces and stratigraphic context",
+        "A transgressive systems tract (TST) in a phase of pure landward shoreline retrogradation",
+        "A maximum flooding surface, whose parallel reflectors reflect condensed pelagic deposition",
+        "A salt dome, whose flanks tilt the layers and interrupt the basin reflectors"
+      ],
+      "c": 0,
+      "e": "Prograding clinoforms alone do not identify an HST. Several systems tracts can prograde depending on supply relative to accommodation."
+    },
+    {
+      "uid": "en-11-070",
+      "q": "Capillary pressure in a reservoir controls, among other things:",
+      "opts": [
+        "The height of the water-oil transition zone above the free water-oil contact",
+        "The temperature of water and oil at the free oil-water contact",
+        "The absolute geological age of hydrocarbon emplacement within the trap",
+        "The precise chemical composition of the oil trapped in the reservoir pores"
+      ],
+      "c": 0,
+      "e": "The finer the pore throats (low permeability), the higher the capillary pressure, which increases the height of the transition zone between water and hydrocarbons above the free water-oil contact (Leverett J-function)."
+    }
+  ],
+  "4": [
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 16,
+      "uid": "en-11-017",
+      "q": "Anisotropy of magnetic susceptibility (AMS) in sediments reveals:",
+      "opts": [
+        "A magnetic fabric influenced by deposition, compaction and deformation",
+        "The absolute paleointensity of the Earth's magnetic field at the time of sediment deposition",
+        "The detailed mineralogical composition of the entire assemblage of grains making up the sediment",
+        "The precise paleotemperature of the water in which the sediment was originally deposited"
+      ],
+      "c": 0,
+      "e": "AMS can help reconstruct paleocurrents if magnetic carriers and post-depositional effects are identified. It is not a unique flow-direction indicator."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 20,
+      "uid": "en-11-021",
+      "q": "Culling's (1960) sediment diffusion equation describes:",
+      "opts": [
+        "The compaction of sediments according to Terzaghi's law, relating effective stress and porosity",
+        "The deposition rate of a turbidity current progressively decelerating along the slope",
+        "The grain-size sorting produced by waves on the shore during tidal cycles",
+        "Sediment transport proportional to the slope gradient, according to ∂h/∂t = κ∇²h"
+      ],
+      "c": 3,
+      "e": "κ is the sediment diffusivity. This equation describes the smoothing of relief by diffusive processes (creep, runoff)."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 30,
+      "uid": "en-11-031",
+      "q": "The Faint Young Sun Paradox in Precambrian sedimentology states that:",
+      "opts": [
+        "The early Sun was actually hotter than today, explaining the presence of liquid water",
+        "Precambrian sedimentary archives simply do not exist prior to 2.5 billion years ago",
+        "Thick ice under a brighter Sun",
+        "Evidence of liquid water under a fainter Sun"
+      ],
+      "c": 3,
+      "e": "High levels of CO₂, CH₄, and N₂ (pressure ~2× the present value) would have kept temperatures above 0°C despite the weaker solar output."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 31,
+      "uid": "en-11-032",
+      "q": "Stratigraphic forward modeling (e.g., DIONISOS) simulates:",
+      "opts": [
+        "The 2D evolution of wind speed in response to relief, temperature, and humidity",
+        "The 3D evolution of stratigraphy in response to subsidence, eustasy, and sediment supply",
+        "The migration of hydrocarbons from the source rock to the reservoir through faults",
+        "The late diagenetic alteration of carbonates by meteoric and formation waters"
+      ],
+      "c": 1,
+      "e": "These predictive models compute the geometry and lithology of sedimentary bodies by calibrating transport and production parameters."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 32,
+      "uid": "en-11-033",
+      "q": "Records of the Great Oxidation Event (GOE, ~2.4 Gyr) in sediments include:",
+      "opts": [
+        "The appearance of the very first stromatolites, laminated carbonate microbial structures",
+        "The disappearance of marine carbonates under an oxygenated atmosphere",
+        "The sudden appearance of marine evaporites, linked to global climatic drying",
+        "The increasing scarcity of oxidation-sensitive detrital minerals"
+      ],
+      "c": 3,
+      "e": "BIFs predate the Great Oxidation Event. Evidence includes loss of detrital pyrite and uraninite and disappearance of sulfur mass-independent fractionation."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 33,
+      "uid": "en-11-034",
+      "q": "Stochastic modeling of sedimentary facies uses:",
+      "opts": [
+        "Methods suited to continuous variables, such as linear regression between two wells",
+        "Dating methods suited to cores, such as counting growth bands",
+        "Methods suited to categorical variables, such as sequential indicator simulation",
+        "A purely thermodynamic Monte Carlo simulation, unrelated to facies geostatistics"
+      ],
+      "c": 2,
+      "e": "Facies are categories. Standard SGS simulates a continuous Gaussian variable; SIS and other categorical methods are more directly suited to facies codes."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 34,
+      "uid": "en-11-035",
+      "q": "Intense bioturbation (bioturbation index BI = 5–6) in sediments implies:",
+      "opts": [
+        "Very rapid sedimentation, which prevents organisms from burrowing the seafloor",
+        "High hydrodynamic energy mechanically destroying laminations without biological intervention",
+        "A water depth of less than 10 meters, the usual limit of the benthic photic zone",
+        "Intense bioturbation, without alone establishing continuously oxic conditions"
+      ],
+      "c": 3,
+      "e": "A high bioturbation index describes disruption of sedimentary structures. Interpretation also requires trace-fossil types, substrate and depositional conditions."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 35,
+      "uid": "en-11-036",
+      "q": "Mass transport complexes (MTC) on passive margins represent:",
+      "opts": [
+        "Massive gravity slide deposits, which can reach millions of km³ and threaten infrastructure",
+        "Fine pelagic deposits, which settle grain by grain and record slow changes in ocean chemistry",
+        "Reworked storm deposits in shallow water, near the shoreline and of limited extent",
+        "Evaporites precipitated in closed basins, unrelated to a passive margin setting"
+      ],
+      "c": 0,
+      "e": "MTCs (e.g., the Storegga Slide, 3,500 km³) pose major hazards to submarine cables and can generate tsunamis."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 37,
+      "uid": "en-11-038",
+      "q": "Third-order sequence stratigraphy (0.5–3 Myr) mainly reflects:",
+      "opts": [
+        "Daily tide and coastal-swell variations",
+        "Magnetic-field and mantle-temperature reversals",
+        "Relative sea-level and sediment-supply variations",
+        "Seasonal flood and dry-period alternations"
+      ],
+      "c": 2,
+      "e": "Eustasy is global; tectonics and subsidence modify regional relative sea level. Sequence durations and causes vary."
+    },
+    {
+      "uid": "en-11-071",
+      "q": "A hyperpycnal flow is triggered when:",
+      "opts": [
+        "The density of sediment-laden river water exceeds that of the receiving seawater",
+        "The temperature of the river water is strictly equal to that of the seawater",
+        "The density of river water is lower than that of seawater, despite the sediment",
+        "The salinity of the river water exceeds that of the seawater, independent of sediment load"
+      ],
+      "c": 0,
+      "e": "When the concentration of suspended sediment makes the river water denser than the seawater (often during exceptional floods), the plume plunges and flows along the seafloor as a quasi-continuous turbidity current, unlike classic turbidity currents triggered by gravitational collapse."
+    },
+    {
+      "uid": "en-11-072",
+      "q": "Hummocky cross-stratification (HCS) is interpreted as the signature of:",
+      "opts": [
+        "Desert dunes in an arid climate, combining shifting winds with rain deposits in interdune hollows",
+        "Storms in a shallow marine setting, combining high-amplitude oscillatory swell with a unidirectional current",
+        "Warm-based glaciers, combining abrasion of the bedrock with boulder deposition during melting",
+        "Evaporitic ponds in a sheltered setting, combining gypsum precipitation with desiccation cracks"
+      ],
+      "c": 1,
+      "e": "HCS results from the combination of a long-period storm swell and a geostrophic or return current, producing the characteristic hummocks and swales in curved beds of the lower shoreface, at the limit of storm wave action."
+    },
+    {
+      "uid": "en-11-073",
+      "q": "A rapid, global negative δ¹³C excursion in marine carbonates, associated with a sedimentary interval, is classically interpreted as the signature of:",
+      "opts": [
+        "A massive release of isotopically light carbon into the ocean-atmosphere system",
+        "An increase in marine biological productivity, enriching the reservoir in ¹³C",
+        "Of massive burial of organic carbon in marine sediments",
+        "A simple systematic analytical error affecting all mass spectrometers used"
+      ],
+      "c": 0,
+      "e": "Organic carbon (methane, organic matter) is depleted in ¹³C; its massive release into the ocean-atmosphere system rapidly lowers the δ¹³C of contemporaneous marine carbonates — a classic signature of hyperthermal events (e.g. PETM). OAEs are instead mainly marked by a positive δ¹³C excursion linked to enhanced organic carbon burial, though a brief negative excursion can nonetheless mark their onset. Detail: A massive release of isotopically light carbon (methane or CO₂) into the ocean-atmosphere system."
+    },
+    {
+      "uid": "en-11-074",
+      "q": "Contourites, deep-water sedimentary deposits distinct from turbidites, result from:",
+      "opts": [
+        "The action of persistent geostrophic bottom currents parallel to the isobaths",
+        "The sudden, localized gravitational collapse of a destabilized continental slope",
+        "The direct chemical precipitation of carbonates in very deep, calm water",
+        "The exclusive activity of episodic, high-energy turbidity currents"
+      ],
+      "c": 0,
+      "e": "Contourites are deposited under the sustained action of thermohaline bottom currents following the isobaths; they differ from turbidites in having finer grain size, grading that is often absent or inverse, and generally more intense bioturbation. Detail: The action of persistent geostrophic bottom currents (contour currents) parallel to the isobaths."
+    },
+    {
+      "uid": "en-11-075",
+      "q": "Microbially induced sedimentary structures (MISS) in Precambrian sandstones reflect:",
+      "opts": [
+        "The action of microbial mats that stabilized and cohesionized the sediment surface",
+        "The action of ice crystals that lifted and cracked the sediment surface",
+        "The progressive crystallization of evaporitic gypsum under an extreme, prolonged arid climate",
+        "The direct, repeated impact of meteorites on soft, wet sedimentary surfaces"
+      ],
+      "c": 0,
+      "e": "Microbial mats (notably cyanobacteria) cohesionize and protect the sediment surface, producing characteristic structures (roll-up structures, wrinkle structures) preserved mainly before the development of complex metazoan bioturbation. Detail: The action of microbial mats (biofilms) that stabilized and cohesionized the sediment surface."
+    },
+    {
+      "uid": "en-11-076",
+      "q": "The study of paleosols (fossil soils) interbedded in a continental sedimentary series makes it possible, in particular, to:",
+      "opts": [
+        "Date deposition in years (annual counting) from the number of successive pedological horizons",
+        "Reconstruct paleoclimatic conditions (precipitation, drainage) and prolonged subaerial exposure surfaces",
+        "Measure ancient seawater salinity (chlorides, sulfates) during deposition of the enclosing beds",
+        "Estimate the water depth (bathymetry, pressure) of the marine basin in which the soil formed"
+      ],
+      "c": 1,
+      "e": "The morphology, clay mineralogy and geochemistry (e.g. CIA index) of paleosols provide information on climate and the duration of sedimentation breaks (exposure surfaces), useful in continental sequence stratigraphy."
+    },
+    {
+      "uid": "en-11-077",
+      "q": "Authigenic chlorite rims/coatings around detrital grains in certain deeply buried sandstones can:",
+      "opts": [
+        "Accelerate the growth of authigenic quartz cement, strongly reducing porosity at depth",
+        "Inhibit the growth of authigenic quartz cement, preserving anomalously high porosity at depth",
+        "Dissolve detrital quartz grains, creating large cavities comparable to those of a karst",
+        "Convert feldspars to calcite, increasing sandstone density during burial"
+      ],
+      "c": 1,
+      "e": "A thin, early chlorite coating around grains blocks the nucleation of authigenic quartz overgrowths at depth, which explains the preservation of anomalously porous and permeable deep reservoirs in certain basins."
+    },
+    {
+      "uid": "en-11-078",
+      "q": "In a source-to-sink system, the propagation of a knickpoint along a fluvial profile in response to a base-level fall translates downstream into:",
+      "opts": [
+        "An instantaneous and amplified signal on reaching the receiving basin",
+        "A delayed and damped transient signal before reaching the receiving basin",
+        "A lasting halt in fluvial erosion and a drop in supply to the basin",
+        "A reversal of flow direction with deposition concentrated near the headwaters"
+      ],
+      "c": 1,
+      "e": "Temporary storage and release of sediment in the transfer system (floodplain, piedmont) damp and delay signals — a buffering phenomenon that complicates the direct reading of climatic or tectonic forcing in stratigraphic series. Detail: A delayed and damped (buffered) transient signal before reaching the receiving basin."
+    },
+    {
+      "uid": "en-11-079",
+      "q": "In stratigraphy, so-called \"autogenic\" (autocyclic) sedimentary cyclicity refers to facies variations generated by:",
+      "opts": [
+        "Global sea-level variations of climatic origin",
+        "The depositional system's own internal dynamics",
+        "Periodic variations in Earth's orbit",
+        "A purely analytical artifact from insufficient subsurface data resolution"
+      ],
+      "c": 1,
+      "e": "Unlike allogenic controls (external: eustasy, climate, tectonics), autogenic processes result from the depositional system's own dynamics (e.g. avulsion of deltaic channels, lobe compensation), which can generate cyclicity without any change in external forcing — a major interpretive issue in high-resolution sequence stratigraphy. Detail: The depositional system's own internal dynamics (avulsion, lobe migration)."
+    },
+    {
+      "uid": "en-11-080",
+      "q": "Oceanic anoxic events (OAEs), recorded by organic-matter-rich black shale intervals, are generally attributed to:",
+      "opts": [
+        "Primary productivity and stratification that deprive deep waters of oxygen",
+        "Global climatic cooling leading to increased ocean oxygenation",
+        "A general fall in sea level exposing continental shelves to subaerial erosion",
+        "A major continental glaciation blocking all organic matter input to marine basins"
+      ],
+      "c": 0,
+      "e": "OAEs typically combine high biological productivity (consuming oxygen during organic matter degradation) and/or enhanced thermohaline stratification limiting O₂ renewal in deep waters, favoring the preservation of organic matter as black shales."
+    }
+  ]
+};
