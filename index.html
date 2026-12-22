@@ -103,37 +103,42 @@
     <svg class="geo-landscape" viewBox="0 0 500 300" aria-hidden="true">
       <defs>
         <linearGradient id="sunset" x2="0" y2="1"><stop stop-color="#ffe4a3"/><stop offset="1" stop-color="#eb8d55"/></linearGradient>
-        <clipPath id="outcrop"><path d="M302 261L333 232 340 209 355 203 359 172 372 166 373 140 388 138 392 126 435 122 447 111 500 106V300H302Z"/></clipPath>
+        <!-- Faille normale : le compartiment droit descend le long du plan. -->
+        <clipPath id="footwall"><path d="M92 300L150 230 166 196 186 188 195 159 222 155 228 143 242 141 315 300Z"/></clipPath>
+        <clipPath id="hanging-wall"><path d="M262 185L315 177 326 166 371 159 380 139 412 134 423 116 500 104V300H315Z"/></clipPath>
+        <g id="geo-beds">
+          <path fill="#f3c384" d="M90 45H500V310H90Z"/>
+          <path fill="#9b503d" d="M90 162L500 99V310H90Z"/>
+          <path fill="#df8959" d="M90 171L500 108V310H90Z"/>
+          <path fill="#ffda94" d="M90 192L500 129V310H90Z"/>
+          <path fill="#a9543c" d="M90 201L500 138V310H90Z"/>
+          <path fill="#693b34" d="M90 225L500 162V310H90Z"/>
+          <path fill="#e5945c" d="M90 234L500 171V310H90Z"/>
+          <path fill="#ffce87" d="M90 263L500 200V310H90Z"/>
+          <path fill="#994e39" d="M90 276L500 213V310H90Z"/>
+          <path fill="#623e37" d="M90 303L500 240V310H90Z"/>
+          <path stroke="#ffdfaa" stroke-width="2" d="M90 181L500 118M90 214L500 151M90 253L500 190M90 296L500 233"/>
+        </g>
         <g id="fir"><path d="M0 0L-5 13H-3L-8 22H-5L-10 32H-1V36H1V32H10L5 22H8L3 13H5Z"/></g>
       </defs>
-      <circle cx="319" cy="114" r="77" fill="url(#sunset)"/>
-      <circle cx="319" cy="114" r="87" fill="none" stroke="#ffe0a2" stroke-opacity=".35"/>
+      <g transform="translate(-82 0)">
+      <circle cx="296" cy="114" r="77" fill="url(#sunset)"/>
+      <circle cx="296" cy="114" r="87" fill="none" stroke="#ffe0a2" stroke-opacity=".35"/>
       <!-- Relief lointain, crêtes et versants enneigés -->
       <path fill="#608b89" d="M0 235L126 125 178 165 255 107 299 143 343 96 365 117 406 78 500 157V300H0Z"/>
       <path fill="#97bbb0" d="M0 247L124 147 144 153 197 84 209 92 240 49 267 90 277 96 305 148 327 137 378 195V300H0Z"/>
       <path fill="#305b60" d="M0 251L124 147 108 185 144 153 197 84 172 146 240 49 221 116 238 101 213 157 277 96 264 145 305 148 327 137 320 162 380 194V300H0Z"/>
       <path fill="#fff1d2" d="M165 126L197 84 209 92 240 49 267 90 277 96 292 124 263 104 267 115 246 90 239 70 220 107 226 88 199 119 196 103 184 120 186 110Z"/>
       <path fill="#1c4248" d="M0 248L101 192 147 201 213 154 235 167 252 156 314 191 364 169 418 215V300H0Z"/>
-      <path fill="#427877" d="M0 254Q105 213 210 222T396 190V300H0Z"/>
-      <path fill="#a2c9b9" d="M302 215C224 226 361 226 272 241S198 273 252 300H327C162 252 348 254 308 229Q279 220 302 215Z"/>
-      <!-- Bancs légèrement inclinés, visibles uniquement sur la falaise -->
-      <g clip-path="url(#outcrop)">
-        <path fill="#f3c384" d="M302 100H500V300H302Z"/>
-        <path fill="#ae583e" d="M302 155L500 126V300H302Z"/>
-        <path fill="#713f37" d="M302 171L500 142V300H302Z"/>
-        <path fill="#dc8953" d="M302 176L500 147V300H302Z"/>
-        <path fill="#f9d59b" d="M302 202L500 172V300H302Z"/>
-        <path fill="#984b37" d="M302 211L500 181V300H302Z"/>
-        <path fill="#d77e4b" d="M302 233L500 203V300H302Z"/>
-        <path fill="#743e35" d="M302 247L500 217V300H302Z"/>
-        <path fill="#422e31" opacity=".38" d="M391 126L408 133 402 161 415 171 411 203 384 246 355 260 384 199 391 173 381 166ZM448 109L465 125 455 158 467 184 451 230 440 224 450 177 440 158Z"/>
-        <path fill="none" stroke="#ffe6aa" stroke-width="2" d="M350 159L500 137M340 187L500 163M330 213L500 187M330 222L500 196"/>
       </g>
-      <path fill="#13353b" d="M0 213Q144 201 247 300H0ZM255 300L356 244 378 240 399 227 425 230 500 195V300Z"/>
+      <path fill="#426d6d" d="M248 177L293 136 329 149 401 87 450 112 500 76V300H248Z"/>
+      <g clip-path="url(#footwall)"><use href="#geo-beds"/></g>
+      <g clip-path="url(#hanging-wall)"><use href="#geo-beds" x="20" y="44"/></g>
+      <path stroke="#102b30" stroke-width="7" d="M242 141L315 300"/>
+      <path fill="#13353b" d="M0 207L89 210 147 236 210 300H0ZM361 300L441 263 500 247V300Z"/>
       <g fill="#13353b">
-        <use href="#fir" x="124" y="197"/><use href="#fir" x="145" y="208"/>
-        <use href="#fir" x="164" y="219"/><use href="#fir" x="345" y="220"/>
-        <use href="#fir" x="365" y="208"/><use href="#fir" x="408" y="196"/>
+        <use href="#fir" x="102" y="184"/><use href="#fir" x="123" y="193"/>
+        <use href="#fir" x="143" y="206"/>
       </g>
     </svg>
     <div class="hero-text">
