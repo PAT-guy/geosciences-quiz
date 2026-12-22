@@ -6,6 +6,8 @@ Ouvrir index.html avec ses dossiers voisins ou lancer `python3 -m http.server 80
 
 - `data/questions/` contient un fichier par thème en français, et `langues/en/questions/` son équivalent anglais. Les clés 0 à 4 représentent les niveaux. Chaque entrée possède un identifiant uid unique et permanent, à conserver lors des modifications. Elle contient la question `q`, les propositions `opts`, l'indice de la réponse `c` (0 pour A) et l'explication `e`. Les banques QDB et QDB_EN correspondent au français et à l'anglais.
 - `data/exercices.js` contient les questions sur figure, les calculs, les remises en ordre et les associations, dans les deux langues. `js/formats.js` les ajoute aux banques au chargement : ils passent donc aussi dans les quiz, l'examen, la révision espacée et l'historique. Le format de chaque entrée est décrit en tête de fichier. Un calcul tire ses valeurs dans `jeux` ; la réponse est acceptée dans la tolérance `tol`.
+- Une explication vérifiée se termine par « Source : https://… » (« Source: https://… » en anglais) ; `js/corrige.js` rend l'adresse cliquable et affiche le bouton « Signaler une erreur ».
+- `data/liens_cours.js` et `langues/en/liens_cours.js` relient une section du cours aux questions qu'elle éclaire. Mettre à jour le titre en cas de renommage d'une section ; un titre vide ouvre la fiche entière.
 - `js/figures.js` dessine les figures en SVG. Ce sont des schémas, pas des photographies.
 - `data/` et `langues/en/` regroupent les autres ressources. Conserver les identifiants de thème pour la progression existante.
 - `js/` contient les fonctionnalités. Les scripts classiques sont chargés dans l'ordre indiqué par index.html.

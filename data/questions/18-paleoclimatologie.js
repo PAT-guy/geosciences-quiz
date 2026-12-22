@@ -576,7 +576,7 @@ QDB[18] = {
       "opts": [
         "Un équilibre unique, revenant au même débit après chaque apport d’eau douce",
         "Plusieurs états d'équilibre stables, pouvant basculer entre mode actif et mode arrêté",
-        "Une insensibilité totale aux apports d'eau douce, quelle que soit leur intensité",
+        "Une insensibilité totale aux apports d'eau douce",
         "Une oscillation régulière de 24 heures, commandée par les marées lunaires"
       ],
       "c": 1,
@@ -843,7 +843,7 @@ QDB[18] = {
         "Le forçage orbital fixe le tempo des terminaisons glaciaires sans en être la cause directe",
         "Les cycles orbitaux causent instantanément et linéairement chaque variation du volume des glaces",
         "Le volume des glaces modifie l’orbite terrestre et fixe la durée des saisons",
-        "Les terminaisons glaciaires se produisent à intervalles parfaitement réguliers de 100 000 ans"
+        "Les terminaisons glaciaires se produisent à intervalles réguliers de 100 000 ans"
       ],
       "c": 0,
       "e": "L'hypothèse du pacing suggère que l'insolation orbitale synchronise (rythme) les terminaisons glaciaires sans les déclencher directement, la réponse du système climatique (calottes, CO₂, océan) étant fortement non-linéaire."

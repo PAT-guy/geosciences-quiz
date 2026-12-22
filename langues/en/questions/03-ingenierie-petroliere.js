@@ -114,7 +114,7 @@ QDB_EN[3] = {
       "opts": [
         "Below pore pressure, so that formation fluid enters the well",
         "Slightly above the pore pressure, in order to maintain well control",
-        "Equal to atmospheric pressure at surface, regardless of well depth",
+        "Equal to atmospheric pressure at surface",
         "Above the fracture pressure, which would cause mud losses into the formation"
       ],
       "c": 1,
@@ -432,7 +432,7 @@ QDB_EN[3] = {
       "q": "The PKN hydraulic fracture propagation model assumes:",
       "opts": [
         "A variable fracture height, not constrained by the bounding layers",
-        "A constant fracture width across the entire height, independent of the layer",
+        "A constant fracture width across the entire height of the layer",
         "A fracture height fixed by the bounding layers, with an ellipsoidal width",
         "An unlimited fracture height, with a constant width along its full length"
       ],
@@ -538,7 +538,7 @@ QDB_EN[3] = {
       "uid": "en-03-036",
       "q": "The AICD (Autonomous Inflow Control Device) in a horizontal well:",
       "opts": [
-        "Produces a constant flow regardless of the nature of the fluid entering the well",
+        "Produces a constant flow for oil, water and gas entering the well",
         "Automatically reduces water and gas flow relative to oil flow, without active control",
         "Deliberately maximizes produced water rate to rapidly depressurize the reservoir",
         "Automatically perforates the casing to create new fluid entry points"
@@ -547,19 +547,16 @@ QDB_EN[3] = {
       "e": "The AICD uses a passive geometry that is preferentially restrictive to low-viscosity fluids (water, gas) compared to oil, without requiring active control. It helps level the production profile along a horizontal well."
     },
     {
-      "tid": 3,
-      "lvl": 3,
-      "idx": 6,
-      "uid": "en-03-037",
-      "q": "Primary recovery by solution-gas drive typically gives:",
+      "uid": "en-03-049",
+      "q": "In a reservoir with an active aquifer (water drive), what is generally observed during production?",
       "opts": [
-        "60-80%: typical of a gas field under pure elastic expansion with a strong aquifer",
-        "40-60%: typical of highly efficient waterflooding in a well-swept homogeneous reservoir",
-        "5-15%: typical primary recovery by depressurization and solution gas drive",
-        "1-3%: typical of very heavy oils (bitumens, 8-14°API) without thermal stimulation"
+        "A rapid pressure drop and a continuous rise in the gas-oil ratio",
+        "Fairly well-maintained pressure and a gradual rise in water production",
+        "A pressure increase caused by the oil cooling the reservoir",
+        "Dry gas production followed by solidification of the remaining oil"
       ],
-      "c": 2,
-      "e": "Solution gas drive alone: RF = 5-15% for moderately viscous oils. Hence the importance of pressure maintenance."
+      "c": 1,
+      "e": "The aquifer expands and invades the oil zone. It supports pressure, giving better recovery than solution-gas drive, but wells eventually produce more and more water."
     },
     {
       "tid": 3,
@@ -645,7 +642,7 @@ QDB_EN[3] = {
       "uid": "en-03-043",
       "q": "Optimizing field development maximizes NPV by:",
       "opts": [
-        "Systematically producing at maximum rate, regardless of economic constraints",
+        "Producing at maximum rate from the first year, then shutting in the wells",
         "Drilling as many wells as possible in the first year",
         "Adapting wells and production schedules to technical and economic constraints",
         "Deliberately underestimating STOIIP in order to reduce committed investment"
@@ -706,8 +703,8 @@ QDB_EN[3] = {
       "q": "Machine learning optimization of fracturing wells consists of:",
       "opts": [
         "Apply an analytical fracture solution to a homogeneous reservoir",
-        "Systematically reducing the number of stages to limit overall treatment costs",
-        "Simply increasing the volume of injected fluid, independent of neighboring wells' data",
+        "Reducing the number of stages to limit overall treatment costs",
+        "Simply increasing the volume of injected fluid",
         "Learn relationships in historical data to predict production"
       ],
       "c": 3,

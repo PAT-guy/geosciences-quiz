@@ -151,19 +151,16 @@ QDB_EN[6] = {
       "e": "Cope's rule: a trend toward increasing body size in vertebrate lineages. Advantages: predator protection, thermoregulation."
     },
     {
-      "tid": 6,
-      "lvl": 0,
-      "idx": 10,
-      "uid": "en-06-011",
-      "q": "A stratigraphic fossil (or index fossil) should ideally:",
+      "uid": "en-06-081",
+      "q": "What is a trace fossil?",
       "opts": [
-        "Have a long time range, to span several successive stratigraphic stages",
-        "Have a short time range, a wide geographic distribution, and be easily recognizable",
-        "Have a long time range, a distribution limited to one basin, and variable morphology",
-        "Have a thick shell, a sessile way of life, and a marked preference for one type of seafloor"
+        "A shell filled with sediment after burial",
+        "A mineral crystal shaped like a leaf",
+        "A bone replaced by volcanic glass",
+        "A mark left by the activity of an organism"
       ],
-      "c": 1,
-      "e": "Ammonites, planktonic foraminifera, and graptolites are excellent stratigraphic fossils — they evolve rapidly, are abundant, and have a worldwide distribution."
+      "c": 3,
+      "e": "Burrows, footprints and borings are trace fossils. They record behavior and are often preserved in place, but the maker can rarely be identified to species."
     },
     {
       "tid": 6,
@@ -174,7 +171,7 @@ QDB_EN[6] = {
       "opts": [
         "The radiometric age of lavas, the orientation of faults, and basin heat flow",
         "Magnetic field intensity, rock density, and seismic wave velocity",
-        "The mineralogical composition of the host rock, independent of its fossil content",
+        "The mineralogical composition of the host rock",
         "The study of faunal and floral associations, trace fossils, and shell geochemistry"
       ],
       "c": 3,
@@ -354,7 +351,7 @@ QDB_EN[6] = {
       "uid": "en-06-024",
       "q": "Taphonomic bias favors the preservation of:",
       "opts": [
-        "All species perfectly equally, independent of their anatomy",
+        "All species equally, whatever the nature of their skeleton",
         "Terrestrial organisms just as much as marine and lacustrine organisms",
         "Soft-bodied organisms, in agitated, well-oxygenated environments",
         "Organisms with hard mineralized skeletons, in calm depositional environments"
@@ -416,7 +413,7 @@ QDB_EN[6] = {
       "opts": [
         "Phytoplankton photosynthesis in the surface euphotic zone",
         "The maximum depth of light penetration in the water",
-        "Global marine primary productivity, independent of water depth",
+        "Global marine primary productivity",
         "The preservation of calcareous skeletons according to water depth"
       ],
       "c": 3,
@@ -656,7 +653,7 @@ QDB_EN[6] = {
       "uid": "en-06-044",
       "q": "Bergmann's rule predicts that:",
       "opts": [
-        "Organisms from warm regions are systematically larger in body size",
+        "Organisms from warm regions are larger in body size",
         "Within warm-blooded species, individuals from cold regions are larger in body size",
         "All organisms, without exception, increase in size over geological time",
         "In warm-blooded species, individuals from cold regions have longer limbs"
@@ -945,7 +942,7 @@ QDB_EN[6] = {
       "opts": [
         "A synergistic combination of atmospheric O₂, ocean chemistry, and Hox genes",
         "A succession of meteorite impacts, major regressions, and acid rain",
-        "A single, isolated genetic event, independent of the environmental context",
+        "A single, isolated genetic event",
         "Extreme cooling, the closure of oceans, and the retreat of shelves"
       ],
       "c": 0,
@@ -1110,7 +1107,7 @@ QDB_EN[6] = {
       "uid": "en-06-074",
       "q": "The 'Signor-Lipps' effect (1982) in extinction paleontology biases:",
       "opts": [
-        "Extinctions toward younger ages: the last fossil occurrences are systematically post-mortem",
+        "Extinctions toward younger ages: the last fossil occurrences are post-mortem",
         "Extinctions toward older ages: the last fossil occurrences predate the true extinction date",
         "First occurrences toward more recent ages: fossils appear after the true evolutionary origin",
         "Extinctions toward radiation dates (the Walcott bias), linked to the number of Lagerstätten"

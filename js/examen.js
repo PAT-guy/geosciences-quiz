@@ -183,10 +183,11 @@ function gradeExam() {
       const line = document.createElement("p");
       const heading = document.createElement("strong");
       heading.textContent = label;
-      line.append(heading, value || "");
+      line.append(heading, ...(value === q.e ? explanationNodes(value) : [value || ""]));
       row.append(line);
     }
     if (!isCorrect(q, chosen)) row.append(courseButton(q));
+    if (q.uid) row.append(reportBlock(q));
     review.append(row);
   });
   grade.textContent =

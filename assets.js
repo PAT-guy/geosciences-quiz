@@ -1,4 +1,4 @@
-const version = "bff00a76d88213d3";
+const version = "5a2641cc6c618c06";
 const assets = [
   "index.html",
   "manifest.json",
@@ -35,6 +35,7 @@ const assets = [
   "data/strat.js",
   "data/fiches.js",
   "data/fiches_v2.js",
+  "data/liens_cours.js",
   "data/careers.js",
   "data/courses.js",
   "data/rocks.js",
@@ -67,6 +68,7 @@ const assets = [
   "langues/en/chiffres.js",
   "langues/en/biblio_struct.js",
   "langues/en/fiches_v2.js",
+  "langues/en/liens_cours.js",
   "langues/en/questions/00-mineralogie.js",
   "langues/en/questions/01-petrologie.js",
   "langues/en/questions/02-geologie-petroliere.js",
@@ -96,6 +98,7 @@ const assets = [
   "js/questions.js",
   "js/fiches.js",
   "js/navigation.js",
+  "js/corrige.js",
   "js/quiz.js",
   "js/examen.js",
   "js/clavier.js",

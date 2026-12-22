@@ -65,12 +65,12 @@ QDB[4] = {
       "q": "L'extinction Permien-Trias (252 Ma) :",
       "opts": [
         "Une grande diversification avec l'apparition de nombreux nouveaux phylums marins au début du Permien",
-        "Plus grande extinction connue : >90% des espèces marines disparaissent",
-        "Le début de la vie sur Terre : apparu bien plus tôt, vers 3,5 Ga (stromatolites archéens de Pilbara)",
-        "L'apparition des dinosaures : survenue plus tard, au Trias moyen (~235 Ma), après la P-T"
+        "Plus grande extinction connue : plus de 80 % des espèces marines disparaissent",
+        "L'apparition des premières formes de vie, conservées dans des stromatolites",
+        "L'apparition des premiers dinosaures dans les plaines du sud de la Pangée"
       ],
       "c": 1,
-      "e": "La 'Grande Mort' (252 Ma) : ~90-96% des espèces marines. Liée aux Trapps de Sibérie → réchauffement, désoxygénation."
+      "e": "La « Grande Extinction » (252 Ma) est liée aux trapps de Sibérie, au réchauffement et à la désoxygénation des océans. La part des espèces marines disparues dépend de la méthode : environ 81 % selon Stanley (2016), jusqu'à 96 % selon des travaux plus anciens. Source : https://pmc.ncbi.nlm.nih.gov/articles/PMC5081622"
     },
     {
       "uid": "fr-04-007",
@@ -82,7 +82,7 @@ QDB[4] = {
         "La formation des premiers cratons continentaux stables bien avant le Cambrien"
       ],
       "c": 2,
-      "e": "L'explosion cambrienne voit l'apparition de la quasi-totalité des embranchements animaux actuels."
+      "e": "L'explosion cambrienne voit apparaître dans le registre fossile une grande partie des embranchements animaux actuels. La date de 538,8 Ma est celle de la base du Cambrien ; la diversification s'étale ensuite sur plusieurs millions d'années. Source : https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
     },
     {
       "uid": "fr-04-008",
@@ -90,7 +90,7 @@ QDB[4] = {
       "opts": [
         "Un corps géologique qui en recoupe un autre lui est antérieur, donc plus ancien",
         "Un corps géologique qui en recoupe un autre s’est formé en même temps que lui",
-        "Les roches situées en profondeur sont systématiquement les plus anciennes de la série",
+        "Les roches situées en profondeur sont les plus anciennes, même dans une série renversée",
         "Un corps géologique qui en recoupe un autre lui est nécessairement postérieur, donc plus récent"
       ],
       "c": 3,
@@ -103,7 +103,7 @@ QDB[4] = {
         "La composition chimique des roches",
         "La vitesse des ondes sismiques pour dater les couches",
         "Les fossiles pour dater et corréler les couches",
-        "Les isotopes pour dater absolument"
+        "Les isotopes pour calculer un âge numérique"
       ],
       "c": 2,
       "e": "La biostratigraphie utilise l'évolution des organismes fossiles (fossiles guides) pour dater et corréler les strates."
@@ -121,40 +121,40 @@ QDB[4] = {
       "e": "Stratigraphie séquentielle (Vail et al. 1977) : séquences délimitées par des discordances, organisées en cortèges HST, LST, TST."
     },
     {
-      "uid": "fr-04-011",
-      "q": "Le principe de superposition des couches (Sténon, 1669) stipule que :",
+      "uid": "fr-04-100",
+      "q": "Un galet de granite est inclus dans un conglomérat. Que peut-on en déduire ?",
       "opts": [
-        "Les couches les plus denses se déposent systématiquement à la base de la série sédimentaire",
-        "Dans une série sédimentaire non déformée, les couches les plus récentes se trouvent à la base",
-        "Dans une série sédimentaire non déformée, l’âge des couches augmente vers le sommet",
-        "Dans une série sédimentaire non déformée, les couches les plus récentes se trouvent au sommet"
+        "Le granite est plus ancien que le conglomérat",
+        "Le granite est plus récent que le conglomérat",
+        "Le granite et le conglomérat ont le même âge",
+        "Le granite a recoupé le conglomérat en filon"
       ],
-      "c": 3,
-      "e": "Le principe de superposition est la base de la stratigraphie relative — valable tant que la série n'a pas été retournée par la tectonique."
+      "c": 0,
+      "e": "C'est le principe d'inclusion : un fragment existait avant la roche qui le contient. Il s'applique aussi aux enclaves emportées par un magma."
     },
     {
-      "uid": "fr-04-012",
-      "q": "Le GSSP (Global Boundary Stratotype Section and Point) est :",
+      "uid": "fr-04-098",
+      "q": "Que signifie « ± 0,6 Ma » dans un âge noté 538,8 ± 0,6 Ma ?",
       "opts": [
-        "Une carte géologique mondiale standardisée représentant l'ensemble des unités chronostratigraphiques",
-        "Un code international de nomenclature stratigraphique régissant les noms des unités rocheuses",
-        "Un forage de référence profond utilisé pour les corrélations stratigraphiques à l'échelle mondiale",
-        "Un point de référence dans une coupe définissant une limite chronostratigraphique"
-      ],
-      "c": 3,
-      "e": "Les GSSP ('clous d'or') sont votés par l'ICS et définissent les limites chronostratigraphiques de façon internationale et reproductible dans une coupe stratotypique."
-    },
-    {
-      "uid": "fr-04-013",
-      "q": "La biostratigraphie utilise les fossiles pour :",
-      "opts": [
-        "Mesurer la température de cristallisation des roches grâce à la couleur des coquilles",
-        "Calculer la vitesse de sédimentation à partir de l'abondance fossile",
-        "Corréler les couches et estimer leur âge relatif grâce aux associations de fossiles",
-        "Identifier la composition chimique et minéralogique des roches encaissantes"
+        "La durée totale de la période concernée",
+        "L'épaisseur de la couche datée, en mètres",
+        "L'incertitude associée à l'âge estimé",
+        "Le temps écoulé depuis la dernière mesure"
       ],
       "c": 2,
-      "e": "Les fossiles stratigraphiques (foraminifères, ammonites, pollens) permettent de corréler des niveaux équivalents sur des distances continentales voire mondiales."
+      "e": "Un âge géologique est une mesure, donc il comporte une incertitude. Deux âges dont les intervalles se recouvrent ne peuvent pas être ordonnés avec certitude."
+    },
+    {
+      "uid": "fr-04-101",
+      "q": "Quelle différence y a-t-il entre un âge relatif et un âge numérique ?",
+      "opts": [
+        "Le premier concerne les fossiles marins, le second les fossiles terrestres",
+        "Le premier est mesuré en laboratoire, le second est estimé sur le terrain",
+        "Le premier ordonne les événements, le second donne une valeur en années",
+        "Le premier vaut pour le Quaternaire, le second pour les périodes anciennes"
+      ],
+      "c": 2,
+      "e": "Superposition et recoupement donnent un âge relatif. Les isotopes radioactifs donnent un âge numérique, avec une incertitude. L'échelle des temps combine les deux."
     },
     {
       "uid": "fr-04-014",
@@ -202,7 +202,7 @@ QDB[4] = {
         "L’intensité du champ magnétique actuel, mesurée à l’aplomb de chaque affleurement"
       ],
       "c": 1,
-      "e": "La GPTS (Cande & Kent, 1995) documente les inversions de polarité depuis 160 Ma. Elle permet des corrélations indépendantes de la biostratigraphie."
+      "e": "L'échelle de Cande et Kent (1995) couvre le Crétacé supérieur et le Cénozoïque. Les échelles récentes la prolongent vers des périodes plus anciennes. La succession des polarités fournit un repère indépendant des fossiles, à condition d'avoir au moins un point de calage. Source : https://academiccommons.columbia.edu/doi/10.7916/D8G450SZ"
     },
     {
       "uid": "fr-04-018",
@@ -238,7 +238,7 @@ QDB[4] = {
         "Le début de l'apparition des premières forêts terrestres arborescentes"
       ],
       "c": 0,
-      "e": "L'extinction PT (Great Dying) a éliminé ~96% des espèces marines et ~70% des espèces terrestres en < 60 000 ans. Les trapps de Sibérie (3 Mkm³ de basaltes) en sont la cause principale."
+      "e": "L'extinction de la fin du Permien a éliminé environ 81 à 96 % des espèces marines selon les estimations, en 60 000 ans environ (± 48 000 ans). Les trapps de Sibérie en sont la cause la plus souvent retenue. Source : https://pmc.ncbi.nlm.nih.gov/articles/PMC3948271"
     }
   ],
   "1": [
@@ -252,7 +252,7 @@ QDB[4] = {
         "Les cycles undécennaux des taches solaires"
       ],
       "c": 2,
-      "e": "Cycles de Milankovitch : excentricité (~100 ka et ~405 ka), obliquité (41 ka), précession (26 ka). Les cycles à 100 ka dominent le Quaternaire."
+      "e": "Cycles de Milankovitch : excentricité (~100 ka et ~405 ka), obliquité (~41 ka), précession climatique (~19 et ~23 ka). La période de 26 ka est celle de la précession de l'axe terrestre seule. Le cycle de ~100 ka domine les glaciations depuis environ un million d'années."
     },
     {
       "uid": "fr-04-022",
@@ -288,7 +288,7 @@ QDB[4] = {
         "La fission spontanée de l'Uranium"
       ],
       "c": 1,
-      "e": "K-Ar : ⁴⁰K → ⁴⁰Ar (t½ = 1,25 Ga). L'Ar s'accumule depuis la cristallisation. ⁴⁰Ar/³⁹Ar préféré pour les roches altérées."
+      "e": "K-Ar : ⁴⁰K → ⁴⁰Ar (t½ = 1,25 Ga). L'argon s'accumule depuis le refroidissement. La variante ⁴⁰Ar/³⁹Ar permet de repérer une perte ou un excès d'argon, mais elle ne rend pas fiable une roche altérée : un échantillon frais reste préférable. Source : https://geoinfo.nmt.edu/labs/argon/methods/"
     },
     {
       "uid": "fr-04-025",
@@ -300,7 +300,7 @@ QDB[4] = {
         "Un vote de l'IUGS sans nécessité d'une coupe de référence physique"
       ],
       "c": 2,
-      "e": "Le GSSP (surnommé le « golden spike ») est un point physique dans une section type, caractérisé par des marqueurs multiples (fossiles, géochimie, magnétostratigraphie) et ratifié par l'ICS. Plus de 90 GSSP ont été ratifiés à ce jour."
+      "e": "Le GSSP, surnommé « clou d'or », est un point physique dans une coupe type, caractérisé par plusieurs marqueurs (fossiles, géochimie, magnétostratigraphie). Il est approuvé par l'ICS puis ratifié par l'IUGS. Plusieurs étages n'en ont pas encore ; la liste tenue à jour est en ligne. Source : https://stratigraphy.org/gssps/"
     },
     {
       "uid": "fr-04-026",
@@ -308,7 +308,7 @@ QDB[4] = {
       "opts": [
         "Les variations de couleur des roches comme outils de datation absolue",
         "Les inversions magnétiques comme outils de mesure de la salinité",
-        "La sismique pour corréler les séquences, indépendamment de la géochimie",
+        "La sismique pour corréler les séquences",
         "Les variations isotopiques comme outils de corrélation globale"
       ],
       "c": 3,
@@ -348,7 +348,7 @@ QDB[4] = {
         "La composition minéralogique dominante des grains détritiques composant chaque cortège"
       ],
       "c": 2,
-      "e": "LST se situe sous la surface de transgression (TS) ; TST = entre TS et la surface d'inondation maximale (MFS). Van Wagoner 1988 : LST (bas niveau) → TS → TST (transgression) → MFS → HST (haut niveau) → SU (discordance)."
+      "e": "Ordre des surfaces et cortèges : LST (bas niveau) → surface de transgression (TS) → TST (transgression) → surface d'inondation maximale (MFS) → HST (haut niveau) → limite de séquence (SB, sequence boundary)."
     },
     {
       "uid": "fr-04-030",
@@ -399,16 +399,16 @@ QDB[4] = {
       "e": "Le T-OAE (~183 Ma) est l'un des mieux documentés des événements anoxiques océaniques — il est utilisé comme analogue paléo pour comprendre les crises actuelles d'hypoxie marine."
     },
     {
-      "uid": "fr-04-034",
-      "q": "La limite Cambrien-Précambrien (538,8 Ma) est définie par :",
+      "uid": "fr-04-097",
+      "q": "Qu'est-ce qu'un hiatus stratigraphique ?",
       "opts": [
-        "La toute première extinction de masse répertoriée dans les archives fossiles",
-        "L'apparition des tout premiers vertébrés à squelette osseux minéralisé",
-        "Le tout début de la photosynthèse oxygénique par les cyanobactéries archéennes",
-        "La première apparition de Treptichnus pedum au GSSP de Fortune Head"
+        "Un intervalle de temps non représenté par des couches dans la coupe",
+        "Une couche très épaisse déposée lors d'une crue exceptionnelle",
+        "Un changement de couleur entre deux bancs de même âge",
+        "Une faille qui répète deux fois la même série de couches"
       ],
-      "c": 3,
-      "e": "Le GSSP de Fortune Head, à Terre-Neuve, définit la base du Cambrien par la première apparition de l’ichnofossile Treptichnus pedum dans cette coupe. Cette limite formelle se distingue du processus plus étalé de diversification des animaux au Cambrien."
+      "c": 0,
+      "e": "Un hiatus peut venir d'une absence de dépôt ou d'une érosion. On l'estime en comparant l'âge des couches situées de part et d'autre de la surface."
     },
     {
       "uid": "fr-04-035",
@@ -420,7 +420,7 @@ QDB[4] = {
         "Identifier spécifiquement les éruptions ignimbritiques dans la colonne sédimentaire"
       ],
       "c": 1,
-      "e": "La cyclostratigraphie (Laskar, Shackleton) permet d'atteindre une précision de ±20 ka sur les âges des séries sédimentaires marines entre 65 Ma et l'actuel."
+      "e": "Les solutions orbitales de Laskar sont fiables jusque vers 40 à 50 Ma ; au-delà, le chaos du Système solaire limite le calage, sauf pour le cycle de 405 ka. La précision dépend aussi de la continuité de la série étudiée. Source : https://www.aanda.org/articles/aa/full_html/2011/08/aa16836-11/aa16836-11.html"
     },
     {
       "uid": "fr-04-036",
@@ -494,7 +494,7 @@ QDB[4] = {
         "Une anoxie océanique généralisée"
       ],
       "c": 1,
-      "e": "Le PETM se traduit par un réchauffement rapide (+5-8°C en 20 000 ans) et une excursion négative massive du δ¹³C (-3 à -5‰). PETM : injection massive de C isotopiquement léger en <20 000 ans → réchauffement brutal. Analogue paléoclimatique."
+      "e": "Le PETM se traduit par un réchauffement global d'environ 5 à 7 °C et une forte excursion négative du δ¹³C, dont l'ampleur varie selon l'archive. L'injection de carbone léger a duré quelques milliers à quelques dizaines de milliers d'années : sa durée exacte reste discutée. Source : https://www.whoi.edu/cms/files/mcinerney11arep_288486.pdf"
     },
     {
       "uid": "fr-04-042",
@@ -513,7 +513,7 @@ QDB[4] = {
       "q": "La courbe ⁸⁷Sr/⁸⁶Sr des carbonates marins au Cénozoïque :",
       "opts": [
         "Décroît régulièrement depuis le début du Cénozoïque jusqu'à l'actuel",
-        "Est rigoureusement identique à la courbe δ¹⁸O benthique sur tout le Cénozoïque",
+        "Est identique à la courbe δ¹⁸O benthique sur tout le Cénozoïque",
         "Une baisse régulière depuis 66 Ma, liée à l’arrêt de l’érosion continentale",
         "Une tendance à la hausse au cours d’une grande partie du Cénozoïque récent"
       ],
@@ -542,7 +542,7 @@ QDB[4] = {
         "La géochimie des granites rapakivi indiquant un magmatisme intraplaques intense"
       ],
       "c": 1,
-      "e": "Snowball Earth : (1) tillites marines équatoriales, (2) cap carbonates (δ¹³C=-3 à -5‰), (3) BIF repris, (4) anomalie SHURAM."
+      "e": "Arguments pour la « Terre boule de neige » : tillites marines déposées à basse latitude, carbonates de recouvrement (cap carbonates) à δ¹³C négatif et réapparition de formations de fer rubané. L'excursion de Shuram est plus récente (Édiacarien) et n'en est pas une preuve."
     },
     {
       "uid": "fr-04-046",
@@ -554,7 +554,7 @@ QDB[4] = {
         "Elle correspond à la toute première glaciation majeure connue dans l'histoire de la Terre"
       ],
       "c": 2,
-      "e": "La Great Oxidation Event (GOE, 2,4-2,3 Ga) résulte de la photosynthèse oxygénique des cyanobactéries, qui a fait passer l'atmosphère d'un état réducteur à un état oxydant. Preuves : disparition des formations de fer rubané (BIF), apparition des red beds."
+      "e": "Le GOE (vers 2,4-2,3 Ga) résulte de la photosynthèse oxygénique des cyanobactéries. Sa meilleure signature est la disparition du fractionnement du soufre indépendant de la masse. Les formations de fer rubané, elles, persistent jusque vers 1,85 Ga. Source : https://pubs.usgs.gov/publication/70035961"
     },
     {
       "uid": "fr-04-047",
@@ -566,7 +566,7 @@ QDB[4] = {
         "Des réchauffements rapides du Groenland suivis de refroidissements plus progressifs"
       ],
       "c": 3,
-      "e": "Les événements D-O (environ 25 durant le dernier glaciaire, périodicité moyenne ~1470 ans) se traduisent par des réchauffements abrupts de +10 à +16°C en quelques décennies au Groenland. Ils sont liés aux oscillations de la circulation méridienne atlantique (AMOC)."
+      "e": "Environ 25 événements D-O sont reconnus durant le dernier glaciaire : réchauffement abrupt du Groenland en quelques décennies, puis refroidissement plus lent, en lien avec la circulation atlantique (AMOC). La périodicité de 1 470 ans souvent citée n'est pas statistiquement établie. Source : https://cp.copernicus.org/articles/3/129/2007/"
     },
     {
       "uid": "fr-04-048",
@@ -590,7 +590,7 @@ QDB[4] = {
         "Le GSSP de Meishan"
       ],
       "c": 1,
-      "e": "Le GSSP de la base du Cambrien est fixé à Fortune Head (Terre-Neuve, Canada), au niveau de la première apparition de la trace fossile Treptichnus pedum, datée à 538,8 ± 0,2 Ma (charte ICS 2024, révisée depuis l'ancienne valeur de 541 Ma)."
+      "e": "Le GSSP de la base du Cambrien est fixé à Fortune Head (Terre-Neuve, Canada), avec la trace fossile Treptichnus pedum comme marqueur. La charte ICS 2024 donne 538,8 ± 0,6 Ma, contre 541 Ma auparavant. Source : https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
     },
     {
       "uid": "fr-04-050",
@@ -626,7 +626,7 @@ QDB[4] = {
         "L'apparition des toutes premières plantes terrestres vasculaires sur les continents"
       ],
       "c": 2,
-      "e": "L'extinction de l'Ordovicien-Silurien (2ème en magnitude) a deux pulses — la glaciation (régression, anoxie des eaux froides) et la déglaciation (transgression, anoxie thermique)."
+      "e": "L'extinction de la fin de l'Ordovicien est classiquement décrite en deux phases : la première liée au refroidissement et à la baisse du niveau marin, la seconde à la déglaciation et à l'extension d'eaux pauvres en oxygène. Ce découpage reste discuté. Source : https://pmc.ncbi.nlm.nih.gov/articles/PMC6003337"
     },
     {
       "uid": "fr-04-053",
@@ -650,7 +650,7 @@ QDB[4] = {
         "L'ICS a officiellement ratifié l'Anthropocène comme nouvelle époque en 2023"
       ],
       "c": 1,
-      "e": "L'Anthropocene Working Group a proposé le lac Crawford (Canada) comme GSSP en 2023 — mais l'ICS a voté contre la ratification en mars 2024, maintenant l'Holocène comme époque actuelle."
+      "e": "Le groupe de travail sur l'Anthropocène a proposé le lac Crawford (Canada) comme GSSP en 2023. En mars 2024, la sous-commission de stratigraphie du Quaternaire a rejeté la proposition, et ce vote a été approuvé par l'ICS et l'IUGS. L'Holocène reste l'époque actuelle. Source : https://stratigraphy.org/news/152"
     },
     {
       "uid": "fr-04-055",
@@ -698,7 +698,7 @@ QDB[4] = {
         "Des zircons très anciens et des météorites, en complément des rares archives terrestres"
       ],
       "c": 3,
-      "e": "Le zircon de Jack Hills (4,404 ± 0,008 Ga, Valley et al. 2014) est le plus vieux matériau terrestre connu. L'Hadéen lui-même n'a laissé pratiquement aucune roche crustale."
+      "e": "Un zircon de Jack Hills (Australie) daté à 4,374 ± 0,006 Ga (Valley et al., 2014) est le plus ancien fragment de croûte terrestre daté de façon fiable. Les roches hadéennes conservées sont rarissimes. Source : https://link.springer.com/article/10.1038/ngeo2075"
     },
     {
       "uid": "fr-04-059",
@@ -736,7 +736,7 @@ QDB[4] = {
         "L’ouverture de l’Atlantique central et l’extinction de la fin du Trias"
       ],
       "c": 3,
-      "e": "CAMP (~201 Ma, >2×10⁶ km³) : basaltes lors de la dislocation de la Pangée. Corrélés à l'extinction T/J."
+      "e": "CAMP (~201 Ma, plus de 10 millions de km², au moins 3 millions de km³ de magma) : basaltes mis en place lors de la dislocation de la Pangée, au moment de l'extinction de la fin du Trias. Source : https://link.springer.com/chapter/10.1007/978-3-319-68009-5_4"
     },
     {
       "uid": "fr-04-062",
@@ -772,7 +772,7 @@ QDB[4] = {
         "Mesurer les variations géodésiques de la rotation terrestre"
       ],
       "c": 2,
-      "e": "La méthode U-Th (²³⁰Th/²³⁴U) sur coraux aragonitiques permet de dater 0 à 500 000 ans avec une précision de ±1 m et ±1000 ans en datant des coraux à altitude connue. Elle est la base de la courbe de niveau marin du Quaternaire."
+      "e": "La méthode ²³⁰Th/²³⁴U date les coraux jusque vers 500 000 ans, avec une incertitude de l'ordre de ± 1 000 ans vers 120 000 ans pour un corail bien conservé. L'altitude du corail renseigne sur l'ancien niveau marin, après correction des mouvements verticaux et de la profondeur de vie. Source : https://authors.library.caltech.edu/42026"
     },
     {
       "uid": "fr-04-065",
@@ -814,7 +814,7 @@ QDB[4] = {
       "uid": "fr-04-068",
       "q": "La 'shoreline trajectory' en stratigraphie séquentielle :",
       "opts": [
-        "Mesure la vitesse de sédimentation ",
+        "Mesure la vitesse de sédimentation",
         "Calcule la profondeur d’eau à la fin du dépôt",
         "Reflète le bilan entre accommodation et apports",
         "Date les séquences par biozonation"
@@ -856,7 +856,7 @@ QDB[4] = {
         "Son extension rétroactive jusqu'à 3,6 Ma, englobant l'ensemble du Pliocène supérieur et moyen"
       ],
       "c": 1,
-      "e": "En 2009, l'ICS a abaissé la limite Néogène/Quaternaire à 2,588 Ma (inversion géomagnétique Gauss-Matuyama), coïncidant avec l'intensification de la glaciation de l'hémisphère Nord, et a incorporé le Pléistocène supérieur ainsi que l'Holocène au sein du Quaternaire."
+      "e": "En juin 2009, l'IUGS a ratifié l'abaissement de la base du Quaternaire et du Pléistocène à celle du Gélasien (2,58 Ma), près de l'inversion Gauss-Matuyama. Le Gélasien est ainsi passé du Pliocène au Pléistocène, dont la base était auparavant fixée vers 1,8 Ma. Source : https://quaternary.stratigraphy.org/definitions"
     },
     {
       "uid": "fr-04-072",
@@ -880,7 +880,7 @@ QDB[4] = {
         "Le contenu fossile des cendres pour situer les dépôts dans une biozone"
       ],
       "c": 0,
-      "e": "Les empreintes géochimiques (verre volcanique) des grandes éruptions (Toba, Yellowstone, Campi Flegrei) permettent des corrélations sur des milliers de km avec une précision sub-millénaire."
+      "e": "La composition du verre volcanique permet de relier des sites distants de milliers de kilomètres (Toba, Yellowstone, Campi Flegrei). Le dépôt d'une cendre est quasi instantané à l'échelle géologique, mais son âge garde l'incertitude de la méthode de datation."
     },
     {
       "uid": "fr-04-074",
@@ -892,7 +892,7 @@ QDB[4] = {
         "La fermeture de l’océan Téthys et la formation des calottes polaires"
       ],
       "c": 0,
-      "e": "Les CAMP (~200 Ma, 11 millions de km² de basaltes) sont contemporains de la limite T-J. La corrélation entre LIP et extinction T-J est établie par la datation U-Pb des sills et coulées (Schoene et al. 2010)."
+      "e": "La CAMP (~201 Ma, plus de 10 millions de km²) est contemporaine de l'extinction de la fin du Trias. Le lien temporel repose sur des datations U-Pb de zircons (Schoene et al., 2010 ; Blackburn et al., 2013). Source : https://ui.adsabs.harvard.edu/abs/2013Sci...340..941B"
     },
     {
       "uid": "fr-04-075",
@@ -934,13 +934,13 @@ QDB[4] = {
       "uid": "fr-04-078",
       "q": "L'échelle de temps géologique (GTS 2020, Gradstein et al.) est révisée régulièrement car :",
       "opts": [
-        "Elle est restée définitivement figée et inchangée depuis sa première publication en 2000",
+        "Elle est restée inchangée depuis sa première publication en 2000",
         "Les limites sont déplacées chaque année pour égaliser la durée des périodes",
         "Les nouvelles datations et corrélations améliorent les âges attribués aux limites",
-        "La décroissance radioactive ralentit, ce qui oblige à corriger les âges"
+        "La décroissance radioactive ralentit avec le temps, ce qui oblige à corriger les anciens âges"
       ],
       "c": 2,
-      "e": "GTS 2012 → GTS 2020 a modifié significativement les âges de nombreuses limites (ex. base du Cambrien de 542 à 538,8 Ma). L'édition GTS 2024 (Gradstein et al.) a depuis actualisé plusieurs âges et intégré les GSSP ratifiés depuis 2020."
+      "e": "La base du Cambrien illustre ces révisions : 542 Ma dans l'échelle de 2004, 541 Ma dans celle de 2012, 538,8 Ma dans celle de 2020. La limite n'a pas bougé dans la roche, seule sa datation a changé. L'ICS publie ensuite des chartes actualisées. Source : https://stratigraphy.org/ICSchart/ChangeLog2012-2024.txt"
     },
     {
       "uid": "fr-04-079",
@@ -966,7 +966,7 @@ QDB[4] = {
         "Les cycles sédimentaires ont la même épaisseur dans tous les bassins étudiés"
       ],
       "c": 1,
-      "e": "Astrochronologie (Hinnov, Westerhold) : cycles sédimentaires corrélés aux paramètres de Laskar → précision de 20-40 ka pour le Paléogène."
+      "e": "Les cycles sédimentaires sont corrélés aux solutions orbitales de Laskar, fiables jusque vers 40 à 50 Ma. Pour des séries plus anciennes, on s'appuie surtout sur le cycle d'excentricité de 405 ka, le plus stable. Source : https://www.aanda.org/articles/aa/full_html/2011/08/aa16836-11/aa16836-11.html"
     },
     {
       "uid": "fr-04-081",
@@ -978,7 +978,7 @@ QDB[4] = {
         "Les fossiles de trilobites, abondants dans les séries du Précambrien"
       ],
       "c": 1,
-      "e": "En l'absence de fossiles macroscopiques, l'Archéen est corrélé principalement par la géochronologie U-Pb sur zircon, la géochimie isotopique (Sm-Nd, Lu-Hf) et la magnétostratigraphie."
+      "e": "En l'absence de fossiles utilisables, l'Archéen est corrélé surtout par la géochronologie U-Pb sur zircon et la géochimie isotopique (Sm-Nd, Lu-Hf)."
     },
     {
       "uid": "fr-04-082",
@@ -1005,16 +1005,16 @@ QDB[4] = {
       "e": "δ¹⁸O benthique = f(T°) + f(δ¹⁸O_eau océanique) = f(T°) + f(volume glace). Déconvolution nécessaire (Mg/Ca)."
     },
     {
-      "uid": "fr-04-084",
-      "q": "Le modèle de cycle du carbone GEOCARB prédit des niveaux de CO₂ au Crétacé de :",
+      "uid": "fr-04-099",
+      "q": "En datation U-Pb de zircons détritiques, que donne le plus jeune groupe de grains concordants ?",
       "opts": [
-        "Similaires aux teneurs actuelles, de l'ordre de 420 ppm de CO₂ atmosphérique",
-        "> 10 000 ppm de CO₂ : niveau de l'Archéen (~4 Ga), bien antérieur au Crétacé",
-        "< 100 ppm de CO₂ : niveau des glaciations quaternaires (Würm : 180 ppm), nettement inférieur",
-        "~1000-2000 ppm, soit 2 à 5 fois l'actuel, en accord avec les proxies géochimiques"
+        "Un âge maximal pour le dépôt du sédiment",
+        "Un âge minimal pour la roche source",
+        "La durée exacte du transport fluvial",
+        "La température d'enfouissement du bassin"
       ],
-      "c": 3,
-      "e": "GEOCARB III : Crétacé = ~1000-2000 ppm CO₂. Cohérent avec les températures élevées, l'absence de calottes polaires permanentes."
+      "c": 0,
+      "e": "Le sédiment ne peut pas être plus ancien que les grains qu'il contient. Il peut être beaucoup plus jeune qu'eux si aucun volcanisme contemporain n'a fourni de zircons."
     },
     {
       "uid": "fr-04-085",
@@ -1044,8 +1044,8 @@ QDB[4] = {
       "uid": "fr-04-087",
       "q": "Le problème de l'horloge moléculaire en paléontologie consiste en :",
       "opts": [
-        "Le taux de mutation est rigoureusement identique pour tous les gènes et lignées",
-        "Les fossiles donnent systématiquement des âges plus anciens que les estimations moléculaires",
+        "Le taux de mutation est identique pour tous les gènes et lignées",
+        "Les fossiles donnent des âges plus anciens que les estimations moléculaires",
         "Des vitesses de sédimentation constantes rendant les fossiles inutiles",
         "Des vitesses d’évolution variables exigeant des calibrations indépendantes"
       ],
@@ -1071,7 +1071,7 @@ QDB[4] = {
         "La corrélation d’excursions isotopiques du carbone de grande amplitude",
         "La corrélation de biozones d’ammonites et de foraminifères planctoniques",
         "La comparaison de l’épaisseur des dépôts glaciaires entre bassins",
-        "Des téphras volcaniques préservés, indépendamment de toute donnée isotopique"
+        "Des téphras volcaniques préservés"
       ],
       "c": 0,
       "e": "L'excursion de Shuram (la plus négative du δ¹³C marin connu) précède l'explosion du Cambrien — son origine (oxydation de la matière organique dissoute, diagenèse) est vivement débattue."
@@ -1122,7 +1122,7 @@ QDB[4] = {
         "Que le Silurien est globalement très pauvre en fossiles marins conservés"
       ],
       "c": 0,
-      "e": "La radiation silurienne (Rhuddanien-Aéronien, ~443–440 Ma) est l'une des plus rapides documentées — elle illustre le concept de 'creative destruction' des extinctions dans l'évolution."
+      "e": "Après l'extinction, la reprise silurienne commence au Rhuddanien et à l'Aéronien, soit entre 443,1 et 438,6 Ma selon la charte ICS 2024. Elle montre que les survivants se diversifient dans les niches libérées. Source : https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
     },
     {
       "uid": "fr-04-094",
@@ -1134,13 +1134,13 @@ QDB[4] = {
         "Biostratigraphie, magnétostratigraphie, chimiostratigraphie et cyclostratigraphie"
       ],
       "c": 3,
-      "e": "L'approche intégrée est la norme dans les grands projets IODP et dans la construction de la GTS — elle permet d'atteindre une résolution sub-millénaire sur certains intervalles du Cénozoïque."
+      "e": "Combiner plusieurs méthodes permet de les contrôler l'une par l'autre et de repérer les hiatus. Dans les séries marines cénozoïques favorables, la résolution atteint l'échelle des cycles orbitaux, soit quelques dizaines de milliers d'années."
     },
     {
       "uid": "fr-04-095",
       "q": "La corrélation entre les LIP et les extinctions de masse est statistiquement robuste mais mécanistiquement incomplète car :",
       "opts": [
-        "Toutes les LIP causent systématiquement des extinctions de masse de même ampleur mesurée",
+        "Toutes les LIP causent des extinctions de masse de même ampleur",
         "Les effets varient selon le volume et le rythme des émissions et la vulnérabilité des écosystèmes",
         "Les basaltes sont trop pauvres en gaz pour modifier la composition de l’atmosphère",
         "Les éruptions identifiées sont postérieures de plusieurs dizaines de millions d’années aux crises"

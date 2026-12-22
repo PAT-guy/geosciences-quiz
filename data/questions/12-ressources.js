@@ -7,7 +7,7 @@ QDB[12] = {
         "La teneur minimale en métal pour laquelle l'extraction est économiquement rentable",
         "La teneur moyenne en métal mesurée sur l’ensemble des échantillons du gisement",
         "La teneur moyenne pondérée de l'ensemble du gisement, tous blocs confondus, sans considération économique",
-        "La teneur minimale imposée uniformément par la norme de reporting JORC, quel que soit le contexte"
+        "La teneur minimale imposée uniformément par la norme de reporting JORC"
       ],
       "c": 0,
       "e": "La cut-off dépend du prix du métal, des coûts d'extraction et du taux de récupération métallurgique — elle définit la frontière réserve/stérile."
@@ -115,7 +115,7 @@ QDB[12] = {
         "Un métal extrait et transformé dans le pays même où se trouve le gisement, sans importation",
         "Un métal présent dans la nature sous forme d'élément pur, non combiné chimiquement à d'autres éléments",
         "Un métal purifié en usine jusqu’à plus de 99,9 %, par électrolyse d’un concentré",
-        "Un métal dont la teneur dépasse systématiquement 90% dans la roche encaissante"
+        "Un métal dont la teneur dépasse 90% dans la roche encaissante"
       ],
       "c": 1,
       "e": "L'or et le cuivre natifs se trouvent à l'état d'élément pur (Au, Cu) dans la nature, contrairement à la plupart des métaux qui sont combinés en oxydes, sulfures ou silicates."
@@ -382,7 +382,7 @@ QDB[12] = {
       "opts": [
         "Une anomalie primaire, liée à la roche minéralisée en place, avant toute altération",
         "Une anomalie secondaire, résultant de l'érosion et du transport de matériel issu d'une source amont",
-        "Un artefact de mesure systématiquement lié à une contamination du matériel d'échantillonnage",
+        "Un artefact de mesure lié à une contamination du matériel d'échantillonnage",
         "Une mesure géophysique de résistivité, réalisée par contact direct des électrodes avec le sédiment"
       ],
       "c": 1,
@@ -539,7 +539,7 @@ QDB[12] = {
         "Un accord écrit des actionnaires avec engagement d’achat du métal",
         "Une certification gouvernementale renouvelée chaque année par l'autorité minière nationale",
         "Un rapport technique signé par une Qualified Person accréditée avec méthodologie documentée",
-        "Un audit financier signé par une banque avec garantie de rentabilité"
+        "Un audit financier signé par une banque et un calcul de rentabilité"
       ],
       "c": 2,
       "e": "La QP (géologue ou ingénieur certifié) assume la responsabilité professionnelle de l'exactitude des estimations de ressources/réserves."
@@ -598,7 +598,7 @@ QDB[12] = {
       "uid": "fr-12-050",
       "q": "Les gisements épithermaux « low-sulfidation » et « high-sulfidation » se distinguent principalement par :",
       "opts": [
-        "Leur profondeur de formation, les high-sulfidation se formant systématiquement plus profondément que les low-sulfidation",
+        "Leur profondeur de formation, les high-sulfidation se formant plus profondément que les low-sulfidation",
         "L'acidité et l'état d'oxydation des fluides : adulaire-séricite pour LS contre alunite-kaolinite pour HS",
         "L’âge et la profondeur des intrusions : précambriennes pour LS contre cénozoïques pour HS",
         "La nature du métal et de la roche hôte : or dans les calcaires pour LS contre argent dans les grès pour HS"
@@ -660,7 +660,7 @@ QDB[12] = {
       "opts": [
         "L’effet de la teneur de coupure sur tonnage et teneur moyenne",
         "Calculer le prix de vente futur du métal sur les marchés internationaux",
-        "Déterminer la durée de vie exacte de la mine indépendamment du rythme de production choisi",
+        "Déterminer la durée de vie exacte de la mine",
         "Mesurer la variance d'estimation du krigeage utilisé pour construire le modèle de blocs"
       ],
       "c": 0,
@@ -795,7 +795,7 @@ QDB[12] = {
         "Un état d'oxydation élevé du magma, retardant la saturation en sulfures et préservant le budget en métaux chalcophiles",
         "Une très faible teneur en eau du magma, empêchant la formation d’une phase fluide et maintenant les métaux dans le liquide",
         "Une saturation précoce en sulfures, piégeant les métaux chalcophiles dans les cumulats profonds de la croûte",
-        "Une teneur en silice minimale du magma, les magmas mafiques étant systématiquement les plus fertiles"
+        "Une teneur en silice minimale du magma, les magmas mafiques étant les plus fertiles"
       ],
       "c": 0,
       "e": "Un magma oxydé (fO2 élevée) retient le soufre sous forme de sulfate dissous plutôt que de précipiter des sulfures précoces qui séquestreraient Cu et Au, préservant ainsi ces métaux pour une exsolution efficace en phase fluide."
@@ -912,10 +912,10 @@ QDB[12] = {
       "uid": "fr-12-076",
       "q": "La géostatistique de simulation (SGSIM) versus le krigeage ordinaire diffère en ce que :",
       "opts": [
-        "La simulation géostatistique est systématiquement plus rapide à calculer que le krigeage ordinaire classique",
+        "La simulation géostatistique est plus rapide à calculer que le krigeage ordinaire classique",
         "Les simulations représentent des réalisations possibles de la variabilité conditionnelle, tandis que le krigeage fournit une estimation lissée",
         "Les simulations fournissent une moyenne lissée des teneurs, tandis que le krigeage représente plusieurs réalisations équiprobables de la variabilité",
-        "La simulation stochastique n'honore pas les données de puits, contrairement au krigeage qui les respecte strictement"
+        "La simulation stochastique n'honore pas les données de puits, contrairement au krigeage qui les respecte"
       ],
       "c": 1,
       "e": "Une réalisation géostatistique n’est pas la variabilité réelle connue : elle respecte les données et le modèle probabiliste retenu."

@@ -42,7 +42,7 @@ QDB[9] = {
       "opts": [
         "Découpe le minerai en tranches descendantes, avec foudroyage du toit derrière le front",
         "Laisse des piliers de minerai pour soutenir le toit, créant des chambres d'extraction",
-        "Utilise systématiquement du remblai cimenté pour combler chaque chambre extraite",
+        "Utilise du remblai cimenté pour combler chaque chambre extraite",
         "Dissout le minerai en place, avec pompage de la solution vers la surface"
       ],
       "c": 1,
@@ -153,7 +153,7 @@ QDB[9] = {
         "Les gisements très pendants, exploités à grande profondeur par foudroyage gravitaire",
         "Des gisements peu inclinés exploités en laissant des piliers pour soutenir le toit",
         "Les gisements de type stockwerk, à minéralisation disséminée en réseau de veinules",
-        "L'exploitation de minerais très résistants mécaniquement, quelle que soit leur pendage"
+        "L'exploitation de filons subverticaux étroits, remblayés à l'avancement"
       ],
       "c": 1,
       "e": "La méthode room and pillar laisse 30–50% du minerai en piliers — la récupération est améliorée par le pilier recovery (abattage des piliers en retraite progressive) mais au risque de subsidence."
@@ -201,7 +201,7 @@ QDB[9] = {
         "Le réseau de galeries minimisant la distance de transport entre les chantiers",
         "La limite de fosse maximisant la valeur économique dans les contraintes du modèle",
         "La taille de broyage maximisant la récupération du métal en flottation",
-        "La localisation optimale des rampes d'accès, indépendamment de la valeur du minerai"
+        "L'emplacement des rampes d'accès réduisant la distance parcourue par les camions de la mine"
       ],
       "c": 1,
       "e": "LG (et ses implémentations modernes : Whittle, Datamine) cherche le contenant 3D de valeur maximale sous contrainte de pentes de talus — fondement de tout projet minier à ciel ouvert."
@@ -267,16 +267,16 @@ QDB[9] = {
       "e": "Le cyanure (DL50 = 1 mg/kg chez l'humain) nécessite un confinement total — l'ICMC certifie les mines respectant les meilleures pratiques de gestion, réduisant le risque de déversements accidentels."
     },
     {
-      "uid": "fr-09-023",
-      "q": "La méthode d'exploitation à ciel ouvert (open pit) est préférable à l'exploitation souterraine quand :",
+      "uid": "fr-09-064",
+      "q": "En mine à ciel ouvert, qu'exprime le ratio de découverture (stripping ratio) ?",
       "opts": [
-        "Le gisement est très riche mais situé à grande profondeur sous la surface",
-        "La roche encaissante est très instable, imposant un soutènement lourd et coûteux",
-        "Le minerai extrait présente une radioactivité naturelle nécessitant un confinement",
-        "Le gisement est peu profond et large, avec un ratio découverture/minerai favorable"
+        "La part de métal récupérée dans le concentré final",
+        "La quantité de stérile à déplacer par tonne de minerai extraite",
+        "La profondeur de la fosse rapportée à sa largeur",
+        "Le nombre de camions nécessaires pour chaque pelle en service"
       ],
-      "c": 3,
-      "e": "Le stripping ratio (m³ stérile/t minerai) critique dépend du prix du métal et des coûts d'extraction — au-delà de 5:1 à 10:1, l'exploitation souterraine devient souvent plus économique."
+      "c": 1,
+      "e": "Plus la fosse s'approfondit, plus ce ratio tend à augmenter. Au-delà d'un certain seuil économique, on arrête la fosse ou on passe à une exploitation souterraine."
     },
     {
       "uid": "fr-09-024",
@@ -353,16 +353,16 @@ QDB[9] = {
       "e": "Les méthodes empiriques dépendent du matériau, de la géométrie et de leur domaine de calibration. Une formule simplifiée unique ne couvre pas tous les piliers."
     },
     {
-      "uid": "fr-09-030",
-      "q": "Le drainage minier acide (DMA) est généré par :",
+      "uid": "fr-09-065",
+      "q": "Comment un traitement passif par fossé calcaire peut-il réduire l'acidité d'un drainage minier ?",
       "opts": [
-        "La dissolution de la magnétite et de l'ilménite dans les haldes de stériles riches en oxydes de fer",
-        "La précipitation d'hydroxyde de fer ferrique Fe(OH)₃ colorant les eaux de drainage en ocre",
-        "La réaction acido-basique entre les calcaires encaissants et les sulfures de cuivre dans le minerai",
-        "L'oxydation de la pyrite (FeS₂) par O₂ et bactéries sulfuro-oxydantes → H₂SO₄ + Fe²⁺/³⁺ → pH<4"
+        "La calcite absorbe l'oxygène et refroidit les eaux acides",
+        "Le calcaire transforme les sulfates en quartz stable",
+        "La calcite se dissout et neutralise une partie de l'acide",
+        "Le calcaire retient l'eau et empêche tout écoulement"
       ],
-      "c": 3,
-      "e": "FeS₂ + 7/2 O₂ + H₂O → Fe²⁺ + 2SO₄²⁻ + 2H⁺. Bactéries Acidithiobacillus ferrooxidans accélèrent × 10⁶. DMA = eau acide."
+      "c": 2,
+      "e": "La dissolution de CaCO₃ consomme des ions H⁺. L'efficacité baisse quand des hydroxydes de fer enrobent les grains, d'où l'intérêt de fossés pauvres en oxygène."
     },
     {
       "uid": "fr-09-031",
@@ -465,7 +465,7 @@ QDB[9] = {
       "q": "La stabilité des talus dans une mine à ciel ouvert est évaluée par :",
       "opts": [
         "La teneur moyenne du minerai et la couleur des roches",
-        "La nature du minerai exploité, indépendamment des propriétés mécaniques de la roche",
+        "La nature du minerai exploité et sa teneur, relevées sur chaque gradin de la fosse",
         "La puissance des engins et la largeur des pneus",
         "La stabilité sous l’effet des forces résistantes, motrices et de l’eau"
       ],
@@ -599,7 +599,7 @@ QDB[9] = {
       "q": "La prospective d'un gisement par forages d'exploration suit la règle que :",
       "opts": [
         "Les forages sont espacés uniformément à 50 m, sans analyse géostatistique préalable",
-        "L’espacement est fixé par la loi à 100 m, quel que soit le type de gisement",
+        "L’espacement est fixé par la loi à 100 m",
         "L’espacement augmente lorsque les teneurs deviennent plus irrégulières",
         "L’espacement tient compte de la variabilité spatiale et de la précision recherchée"
       ],
@@ -625,7 +625,7 @@ QDB[9] = {
         "Il minimise la variance d’erreur parmi les estimateurs linéaires non biaisés",
         "Il est nettement plus rapide à calculer que les méthodes d'estimation polygonale",
         "Il ne nécessite pas de données d'échantillonnage, contrairement aux autres méthodes",
-        "Il donne systématiquement des teneurs plus élevées que les autres méthodes d'estimation"
+        "Il donne des teneurs plus élevées que les autres méthodes d'estimation"
       ],
       "c": 0,
       "e": "L’optimalité du krigeage est conditionnelle aux hypothèses, aux données et au modèle de covariance. Elle ne s’étend pas à tous les estimateurs possibles."
@@ -746,7 +746,7 @@ QDB[9] = {
       "opts": [
         "L'eau n'est pas nécessaire au traitement des minerais de cuivre, la flottation étant un procédé sec",
         "L’eau de mer y est plus dense et endommage les broyeurs",
-        "La consommation d'eau par tonne de minerai traité est strictement identique dans toutes les zones climatiques",
+        "La consommation d'eau par tonne de minerai traité est identique dans toutes les zones climatiques",
         "La demande en eau concurrence d’autres usages dans une région peu arrosée"
       ],
       "c": 3,

@@ -138,7 +138,7 @@ QDB[6] = {
       "opts": [
         "L’âge radiométrique des laves, de l’orientation des failles et du flux de chaleur des bassins",
         "L’intensité du champ magnétique, de la densité des roches et de la vitesse des ondes sismiques",
-        "La composition minéralogique de la roche encaissante, indépendamment du contenu fossile",
+        "La composition minéralogique de la roche encaissante",
         "L'étude des associations fauniques et floristiques, des traces fossiles et de la géochimie des coquilles"
       ],
       "c": 3,
@@ -282,7 +282,7 @@ QDB[6] = {
       "uid": "fr-06-024",
       "q": "Le biais taphonomique favorise la préservation de :",
       "opts": [
-        "Toutes les espèces de manière parfaitement égale, indépendamment de leur anatomie",
+        "Toutes les espèces de manière égale, avec ou sans squelette",
         "Les organismes terrestres tout autant que les organismes marins et lacustres",
         "Les organismes à corps mou, dans des milieux agités et bien oxygénés",
         "Les organismes à squelettes minéraux durs, dans des milieux de dépôt calmes"
@@ -331,8 +331,8 @@ QDB[6] = {
       "q": "La zone de compensation calcaire (CCD (Calcite Compensation Depth)) contrôle :",
       "opts": [
         "La photosynthèse du phytoplancton dans la zone euphotique de surface",
-        "La profondeur maximale de pénétration de la lumière dans l’eau",
-        "La productivité marine primaire globale, indépendamment de la profondeur d'eau",
+        "La profondeur maximale de pénétration de la lumière dans l'eau de mer",
+        "La productivité marine primaire globale",
         "La préservation des organismes à squelettes calcaires selon la profondeur d'eau"
       ],
       "c": 3,
@@ -524,7 +524,7 @@ QDB[6] = {
       "uid": "fr-06-044",
       "q": "La règle de Bergmann prévoit que :",
       "opts": [
-        "Les organismes des régions chaudes sont systématiquement de plus grande taille corporelle",
+        "Les organismes des régions chaudes sont de plus grande taille corporelle",
         "Dans les espèces à sang chaud, les individus des régions froides sont de plus grande taille corporelle",
         "Tous les organismes, sans exception, augmentent en taille au cours du temps géologique",
         "Dans les espèces à sang chaud, les individus des régions froides ont des membres plus longs"
@@ -888,7 +888,7 @@ QDB[6] = {
       "uid": "fr-06-074",
       "q": "L'effet 'Signor-Lipps' (1982) en paléontologie de l'extinction biais :",
       "opts": [
-        "Les extinctions vers des âges plus jeunes : les dernières occurrences fossiles sont systématiquement post-mortem",
+        "Les extinctions vers des âges plus jeunes : les dernières occurrences fossiles sont post-mortem",
         "Les extinctions vers des âges plus anciens : les dernières occurrences fossiles précèdent la date réelle d'extinction",
         "Les 1ères occurrences vers des âges plus récents : les fossiles apparaissent après la réelle évolution",
         "Les extinctions vers des dates de radiation (biais de Walcott) liées au nombre de Lagerstätten"

@@ -20,7 +20,7 @@ Les énoncés répétés ont été remplacés par de nouvelles questions, avec d
 
 Un second lot a réécrit les distracteurs restants. Plus aucun distracteur ne contient un des mots absolus surveillés, et plus aucune bonne réponse ne dépasse de 15 % le distracteur le plus long. Environ 3 400 propositions ont changé, dont 509 bonnes réponses, le plus souvent raccourcies. Les commentaires collés à la fin de distracteurs (« ce qui reste débattu parmi les spécialistes »), les distracteurs au conditionnel et les tirets cadratins isolés ont été retirés quand ils étaient repérés. L'explication de la question en-12-065, qui traitait d'un autre sujet, a été réécrite.
 
-Il reste 21 questions françaises et 26 anglaises où seule la bonne réponse contient une parenthèse, le plus souvent une formule. Des tournures catégoriques non surveillées subsistent (« strictement », « systématiquement », « quelle que soit ») : environ 210 distracteurs français et 190 anglais. Les plafonds `CUE_LIMITS` de `scripts/check.mjs` empêchent les indices surveillés de revenir. Les réécritures n'ont pas fait l'objet d'une validation scientifique indépendante.
+Il reste 21 questions françaises et 25 anglaises où seule la bonne réponse contient une parenthèse, le plus souvent une formule. Les plafonds `CUE_LIMITS` de `scripts/check.mjs` empêchent les indices surveillés de revenir. Les réécritures n'ont pas fait l'objet d'une validation scientifique indépendante.
 
 ## Exercices et niveaux (décembre 2026)
 
@@ -28,6 +28,16 @@ Chaque langue compte 86 nouveaux exercices : 24 questions à choix multiples sur
 
 Les thèmes 11 à 19 ont été répartis à nouveau entre les cinq niveaux, sans modifier le texte des questions ni leurs identifiants. La géochimie française passe de 2 à 13 questions au premier niveau, avec quatre nouvelles questions par langue. Tous les niveaux comptent désormais au moins dix questions. Le niveau attribué reste un jugement éditorial.
 
-Le bouton « Revoir le cours » cherche la section du cours la plus proche par mots communs. Il en trouve une pour environ 22 % des questions et ouvre sinon la fiche entière du niveau. Sur l'échantillon relu, environ une section sur dix était hors sujet.
+Le bouton « Revoir le cours » cherche la section du cours la plus proche par mots communs. Seule, cette recherche en trouvait une pour environ 22 % des questions, dont une sur dix environ hors sujet. Elle ne sert plus qu'à défaut d'un lien relu à la main (voir plus bas).
 
 Trois textes par langue contenant un « < » collé à une lettre (« 0<b<1 », « ρ<eau ») étaient tronqués à l'affichage ; ils sont corrigés et le contrôle refuse désormais cette écriture. Les exercices n'ont pas été relus par un géologue.
+
+## Vérification par les sources et qualité (décembre 2026)
+
+Deux thèmes ont servi d'essai : la stratigraphie et les risques. Leurs 175 questions françaises ont été relues, et les valeurs, dates, seuils et règlements les plus risqués confrontés à des sources. Environ 41 corrigés français ont été modifiés, soit près d'un quart. Tous n'étaient pas faux : une partie était imprécise ou invérifiable. Parmi les erreurs nettes figurent la zone rouge du Vésuve (25 communes), l'âge du plus vieux zircon de Jack Hills et la réponse de en-04-082, qui contredisait la version française. Les autres thèmes n'ont pas subi ce contrôle.
+
+Trente-deux explications par langue se terminent par une source cliquable. Les sources ont été consultées surtout par des extraits de recherche, et non lues en entier. Les questions anglaises sans équivalent français ont été moins contrôlées. Ce travail ne remplace pas la relecture d'un géologue : le bouton « Signaler une erreur », sous chaque corrigé, sert à la recueillir.
+
+Les distracteurs catégoriques ont été réécrits : 189 en français et 168 en anglais, puis quelques derniers cas. `scripts/check.mjs` refuse désormais ces tournures. « Identique » n'est pas surveillé, car il énonce souvent une affirmation scientifique précise. Cinquante-neuf questions presque identiques à une autre (28 en français, 31 en anglais) ont été remplacées par de nouvelles, avec un nouvel identifiant.
+
+Les fichiers `liens_cours.js` relient à la main 374 questions françaises et 354 anglaises à une section du cours, ou indiquent qu'aucune section ne convient. Avec la recherche automatique, 43 % des questions françaises à choix multiples et 38 % des anglaises ouvrent une section précise. Les autres ouvrent la fiche entière, parce que le cours, court, ne traite pas leur sujet : seul un cours plus complet améliorerait ce chiffre.

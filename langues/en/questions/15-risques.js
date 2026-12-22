@@ -51,7 +51,7 @@ QDB_EN[15] = {
       "opts": [
         "Magnitude varies with the observer's location, whereas intensity is a single fixed value calculated precisely at the seismic focus",
         "Magnitude quantifies the earthquake's released energy as a single value; intensity describes locally felt effects, varying by place",
-        "The two terms are strictly synonymous and used interchangeably throughout modern seismological literature and textbooks",
+        "The two terms are synonymous and used interchangeably throughout modern seismological literature and textbooks",
         "Magnitude describes damage at a place, intensity the energy at the source"
       ],
       "c": 1,
@@ -127,7 +127,7 @@ QDB_EN[15] = {
         "Combined eruption, ash, and lahars"
       ],
       "c": 1,
-      "e": "The earthquake of November 1, 1755 (estimated magnitude 8.5-9) caused shaking, fires, and a tsunami in Lisbon, notably inspiring Voltaire and Kant on the question of evil and natural disasters."
+      "e": "The earthquake of November 1, 1755 caused shaking, fires and a tsunami in Lisbon and influenced Voltaire and Kant. With no instruments at the time, its magnitude is very uncertain: estimates range from about 7.7 to 9. Source: https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
     }
   ],
   "1": [
@@ -138,7 +138,7 @@ QDB_EN[15] = {
       "uid": "en-15-001",
       "q": "Seismic hazard is distinguished from seismic risk in that:",
       "opts": [
-        "Hazard and risk are strictly synonymous terms, used interchangeably in French seismic building codes",
+        "Hazard and risk are synonymous terms, used interchangeably in French seismic building codes",
         "Hazard describes human and material losses; risk refers to the maximum magnitude of a fault",
         "Hazard describes ground-motion probability; risk also includes exposure and vulnerability",
         "Hazard is calculated after the fact, once earthquake damage has been observed and quantified in the field"
@@ -185,7 +185,7 @@ QDB_EN[15] = {
       "opts": [
         "Changing the tilt of Earth's axis and thus the length of seasons in the Southern Hemisphere",
         "Changing plate velocity and thus the frequency of earthquakes around the Pacific",
-        "Systematically reducing volcanic hazard by lowering pressure on deep magma reservoirs",
+        "Reducing volcanic hazard by lowering pressure on deep magma reservoirs",
         "Changing rainfall and thus some landslide, flood or drought hazards depending on region"
       ],
       "c": 3,
@@ -219,7 +219,7 @@ QDB_EN[15] = {
         "A regulatory natural hazard map, appended to the local land-use plan and enforceable against third parties"
       ],
       "c": 1,
-      "e": "The PCS (mandatory for municipalities with an approved PPRN) defines warning chains, command posts, and evacuation procedures."
+      "e": "The PCS organizes warnings, command posts and evacuation. Mandatory where a PPRN or PPI applies, it was extended by the law of 25 November 2021 to other exposed municipalities, for example those facing volcanic, cyclone, seismic or wildfire hazards. Source: https://www.banquedesterritoires.fr/les-nouveaux-contours-des-plans-communaux-et-intercommunaux-de-sauvegarde-connus"
     },
     {
       "tid": 15,
@@ -246,7 +246,7 @@ QDB_EN[15] = {
         "The maximum mechanical strength of structures against seismic or hydraulic loading",
         "The total absence of vulnerability of a territory to all possible natural hazards",
         "Absorbing shocks, adapting and restoring essential functions",
-        "The zero probability of a natural hazard occurring in a given territory, regardless of the time scale"
+        "The probability of a natural hazard occurring in a given territory and period"
       ],
       "c": 2,
       "e": "Resilience (Holling 1973) goes beyond resistance — it includes absorption, adaptation, and transformation of the system after a disaster (Sendai Framework)."
@@ -259,12 +259,12 @@ QDB_EN[15] = {
       "q": "The paradox of the levee effect refers to:",
       "opts": [
         "The levee accelerates erosion of the coast downstream",
-        "Levees systematically speed up downstream flooding by concentrating discharge in the channelized watercourse",
+        "Levees speed up downstream flooding by concentrating discharge in the channelized watercourse",
         "Protection encourages development while residual failure risk remains",
         "The levee lowers the value of the land behind it"
       ],
       "c": 2,
-      "e": "White (1945) described this paradox: physical protections create a false sense of security that attracts urbanization — when protection is overwhelmed, damage is catastrophic (New Orleans 2005)."
+      "e": "Gilbert White (1945) showed that relying on structures can increase damage: protection attracts building, and losses grow when it is overwhelmed (New Orleans, 2005). Tobin (1995) popularized the term 'levee effect'. Source: https://biotech.law.lsu.edu/climate/docs/Human_Adj_Floods_White.pdf"
     },
     {
       "uid": "en-15-043",
@@ -377,7 +377,7 @@ QDB_EN[15] = {
         "Inclinometers, differential GPS, extensometers, and InSAR to detect early signs of failure"
       ],
       "c": 3,
-      "e": "The Grand Ilet landslide (Réunion Island) is monitored by over 50 GPS sensors and InSAR — displacements of 1–20 cm/month precede faster deformation crises. Detail: Inclinometers, differential GPS, extensometers, and InSAR (PSInSAR) to detect early signs of failure."
+      "e": "The Grand Îlet landslide on Réunion Island is one of the largest active landslides monitored by GNSS: measured velocities range from about 2 cm/yr inside the mass to 52 cm/yr at its toe. Acceleration can signal approaching failure. Source: https://meetingorganizer.copernicus.org/EGU2014/EGU2014-9822.pdf"
     },
     {
       "tid": 15,
@@ -392,7 +392,7 @@ QDB_EN[15] = {
         "Wind, pressure, and swell measurements"
       ],
       "c": 0,
-      "e": "After the 2004 tsunami (228,000 deaths), the IOC-UNESCO warning system was deployed — models compute arrival times and wave heights in under 10 minutes."
+      "e": "The 2004 tsunami killed more than 227,000 people. The Indian Ocean warning system, coordinated by IOC-UNESCO, was launched in 2005. Precomputed scenarios allow first information to be issued within minutes. Source: https://reliefweb.int/report/world/unesco-builds-global-tsunami-resilience-20-years-progress-early-warning-systems"
     },
     {
       "tid": 15,
@@ -479,7 +479,7 @@ QDB_EN[15] = {
         "Hazards stop at municipal boundaries and call for separate rules in each town (Kyoto Protocol 1997-2012)",
         "Hazards extend beyond administrative boundaries",
         "Hazards belong to a single scientific discipline and call for one national laboratory (Basel Convention 1989)",
-        "Hazards have the same intensity in each region and call for identical measures (Montreal Protocol 1987)"
+        "Hazards have the same intensity in each region and call for the same measures"
       ],
       "c": 1,
       "e": "The Sendai Framework for Disaster Risk Reduction (2015) establishes 4 priorities (understanding, governance, investment, preparedness) with distinct roles at each level."
@@ -497,7 +497,7 @@ QDB_EN[15] = {
         "A protection plan based on physical barriers built upslope of the active volcanic massif"
       ],
       "c": 0,
-      "e": "Italy's Piano Nazionale per la Gestione dell'Emergenza Vesuvio (INGV) coordinates evacuation of the red zone (18 municipalities, roughly 700,000 people) — the largest volcanic evacuation plan in the world."
+      "e": "The Italian Civil Protection national plan provides for precautionary evacuation of the Vesuvius red zone: 25 municipalities and nearly 700,000 people, up from 18 municipalities in the 2001 plan. INGV monitors the volcano. Source: https://www.protezionecivile.gov.it/en/approfondimento/national-civil-protection-plan-volcanic-risk-vesuvius/"
     },
     {
       "uid": "en-15-050",
@@ -515,7 +515,7 @@ QDB_EN[15] = {
       "uid": "en-15-051",
       "q": "On the magnitude scale, an increase of one unit corresponds approximately to:",
       "opts": [
-        "Energy released multiplied by 10, regardless of the magnitude considered",
+        "Energy released multiplied by 10",
         "Energy released multiplied by about 31.6",
         "Energy released simply doubled, following a linear relationship",
         "Wave amplitude multiplied by 31.6, unrelated to the energy released"
@@ -617,7 +617,7 @@ QDB_EN[15] = {
         "Ten zones based on the boundaries of former regions"
       ],
       "c": 1,
-      "e": "The zoning distinguishes 5 levels (from 1, very low, to 5, high, notably in the French West Indies), governing the application of Eurocode 8 rules according to the building's importance category."
+      "e": "The zoning distinguishes five levels, from 1 (very low) to 5 (high, in the French West Indies). Together with the building's importance category, it determines which seismic rules apply. Source: https://www.ecologie.gouv.fr/politiques-publiques/tremblements-terre-seismes-france"
     }
   ],
   "3": [
@@ -676,10 +676,10 @@ QDB_EN[15] = {
         "Differences in elevation and temperature",
         "Water saturation of alluvium, causing widespread subsurface liquefaction",
         "The trapping and amplification of surface waves in soft alluvial basins",
-        "Widespread liquefaction of loose saturated sands, regardless of basin geometry"
+        "Widespread liquefaction of loose saturated sands"
       ],
       "c": 2,
-      "e": "Mexico City (M8.1, 1985): 8–14 story buildings resonated with the natural period of former Lake Texcoco (~2 s) — 9,000 deaths. The archetypal case of basin amplification."
+      "e": "Mexico City (Mw 8.0, 1985): clays of the former Lake Texcoco amplified waves with a period near 2 s, more than 350 km from the source. Mid-rise buildings with similar periods suffered most. Death toll figures differ widely between sources. Source: https://earthquake.usgs.gov/earthquakes/eventpage/usp0002jwe/impact"
     },
     {
       "tid": 15,
@@ -724,7 +724,7 @@ QDB_EN[15] = {
         "Determine the age of ancient landslides with an accuracy of a few years"
       ],
       "c": 0,
-      "e": "SBAS applied to hundreds of Sentinel-1 images has enabled inventories of thousands of previously unknown active landslides worldwide."
+      "e": "SBAS combines many radar images, such as Sentinel-1, to track slow movements. It performs poorly under dense vegetation, on slopes poorly oriented relative to the satellite or during fast movements."
     },
     {
       "tid": 15,
@@ -739,7 +739,7 @@ QDB_EN[15] = {
         "Radon measurements in the gallery, vegetation surveys on the facing, and traffic studies nearby"
       ],
       "c": 2,
-      "e": "CTPB regulations require a post-earthquake inspection procedure based on measured PGA — piezometers detect any rise in pore pressure."
+      "e": "Accelerometers record the shaking experienced by the structure, piezometers any rise in pore pressure. These measurements guide the inspection that follows an earthquake."
     },
     {
       "tid": 15,
@@ -774,11 +774,11 @@ QDB_EN[15] = {
       "opts": [
         "Determine the maximum magnitude expected on active faults near the site",
         "Adjust design motion for ground properties",
-        "Set the regulatory service life of structures, independent of their use",
+        "Set the regulatory service life of structures",
         "Set building height according to year of construction"
       ],
       "c": 1,
-      "e": "The soil category, defined notably via the average shear-wave velocity Vs30, modulates the amplitude and shape of the design response spectrum (site effect)."
+      "e": "The average shear-wave velocity over 30 m (Vs30) is the main criterion. The ground type changes the amplitude and shape of the design spectrum. The special types S1 and S2 in EN 1998-1 require a site-specific study. Source: https://rapidn.jrc.ec.europa.eu/property/ec8-ground-type"
     },
     {
       "uid": "en-15-062",
@@ -891,7 +891,7 @@ QDB_EN[15] = {
         "The spectral response of the soil as a function of incident seismic wave frequency"
       ],
       "c": 0,
-      "e": "Newmark's analysis double-integrates the portion of the accelerogram exceeding Ac to compute permanent displacements — useful for dams and seismically designed embankments."
+      "e": "Newmark's analysis integrates twice the part of the accelerogram that exceeds the critical acceleration Ac, giving a permanent displacement. It is mainly used for dams and embankments."
     },
     {
       "tid": 15,
@@ -906,7 +906,7 @@ QDB_EN[15] = {
         "Some gaps slip aseismically and will not produce a large earthquake"
       ],
       "c": 3,
-      "e": "Gap-based forecasting has failed (Parkfield: 1988 prediction → M6 in 2004). Aseismic behavior and variability of seismic cycles complicate forecasting."
+      "e": "At Parkfield (California), the USGS forecast in 1985 an earthquake of about magnitude 6 before 1993; it struck in September 2004. Aseismic slip and irregular cycles complicate this kind of forecast. Source: https://earthquake.usgs.gov/learn/parkfield/"
     },
     {
       "tid": 15,
@@ -917,7 +917,7 @@ QDB_EN[15] = {
       "opts": [
         "A wave height calculated for an extreme scenario, with a source whose parameters are fixed",
         "Exceedance probabilities accounting for sources and uncertainties represented in the model",
-        "Systematically ignoring tsunamis of non-seismic origin, such as submarine landslides or volcanic eruptions",
+        "Ignoring tsunamis of non-seismic origin, such as submarine landslides or volcanic eruptions",
         "Arrival times calculated from tides, with bathymetry assumed to be flat and horizontal"
       ],
       "c": 1,
@@ -959,7 +959,7 @@ QDB_EN[15] = {
       "opts": [
         "The temporal decay of the aftershock rate after a mainshock, according to n(t) = K/(t+c)^p",
         "The relationship between the magnitude of the mainshock and the total number of expected aftershocks",
-        "The spatial distribution of aftershocks around the epicenter, independent of time",
+        "The spatial distribution of aftershocks around the epicenter",
         "The probability that a mainshock is preceded by identifiable foreshocks"
       ],
       "c": 0,
@@ -1019,7 +1019,7 @@ QDB_EN[15] = {
       "opts": [
         "An earthquake can alter the stress state on neighboring faults, advancing or delaying their future rupture",
         "An earthquake can change the composition of fault rocks, increasing their density and magnetization",
-        "Seismic waves systematically transfer their entire energy to surrounding built structures",
+        "Seismic waves transfer their entire energy to surrounding built structures",
         "The depth of the focus determines the friction coefficient of the ruptured fault"
       ],
       "c": 0,

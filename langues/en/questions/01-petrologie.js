@@ -22,7 +22,7 @@ QDB_EN[1] = {
       "uid": "en-01-002",
       "q": "Porphyritic texture indicates:",
       "opts": [
-        "Slow, perfectly homogeneous cooling",
+        "Slow, homogeneous cooling",
         "A multistage crystal-growth history",
         "Localized contact metamorphism",
         "Late diagenetic recrystallization at low temperature"
@@ -303,19 +303,16 @@ QDB_EN[1] = {
   ],
   "1": [
     {
-      "tid": 1,
-      "lvl": 1,
-      "idx": 0,
-      "uid": "en-01-021",
-      "q": "The tholeiitic series is distinguished from the calc-alkaline series by:",
+      "uid": "en-01-087",
+      "q": "Why is andesite common in volcanic arcs?",
       "opts": [
-        "More pronounced iron enrichment",
-        "A markedly higher initial silica content",
-        "A total absence of olivine in the mafic members",
-        "A markedly higher K₂O content from the outset"
+        "Marine sediments turn into lava by simple drying at the surface",
+        "Dry mantle melts by decompression beneath a fast-spreading ridge",
+        "Oceanic crust rises in the solid state and cools within the volcanic crater",
+        "Magmas from the hydrated mantle wedge evolve by crystallization and contamination"
       ],
-      "c": 0,
-      "e": "The tholeiitic series shows Fe enrichment (the 'Fenner trend') absent from the calc-alkaline series."
+      "c": 3,
+      "e": "Water released by the downgoing plate lowers the melting point of the mantle. The resulting basaltic magmas then evolve in the crust toward intermediate compositions."
     },
     {
       "tid": 1,
@@ -505,7 +502,7 @@ QDB_EN[1] = {
       "q": "Ductile deformation of rocks (mylonites) occurs when:",
       "opts": [
         "Cataclastic fracturing dominates",
-        "The rock is water-saturated, regardless of temperature",
+        "The rock is water-saturated",
         "Creep accommodates deformation",
         "The applied strain rate is extremely high"
       ],
@@ -719,7 +716,7 @@ QDB_EN[1] = {
         "Pressure-sensitive mineral equilibria",
         "The color of the pyroxene in thin section",
         "The lead isotope ratio of the garnet",
-        "The simple Mg/Fe ratio of the garnet, independent of the pyroxene"
+        "The simple Mg/Fe ratio of the garnet"
       ],
       "c": 0,
       "e": "Fe–Mg exchange between garnet and clinopyroxene mainly constrains temperature. Pressure requires pressure-sensitive equilibria or suitable compositional calibrations."
@@ -960,7 +957,7 @@ QDB_EN[1] = {
       "opts": [
         "Equilibrated textures, a uniform composition, and homogeneous isotopes",
         "Disequilibrium textures, hybrid compositions, and mixed isotopic signatures",
-        "A perfectly homogeneous and stable geochemical composition",
+        "A homogeneous and stable geochemical composition",
         "Metamorphic minerals, a foliation, and sedimentary isotopes"
       ],
       "c": 1,
@@ -990,7 +987,7 @@ QDB_EN[1] = {
       "opts": [
         "An anorthositic crust, mafic cumulates and an enriched residual liquid",
         "A granitic crust, a basaltic mantle and a sulfur core",
-        "The lunar mantle is identical in every respect to Earth's present-day mantle",
+        "The lunar mantle has the same composition as Earth's present-day mantle",
         "A basaltic crust over the whole surface and a quartz mantle"
       ],
       "c": 0,
@@ -1188,7 +1185,7 @@ QDB_EN[1] = {
         "~0.1 wt% H₂O, a value typical of a degassed magma at the surface",
         "~20 wt% H₂O, exsolution starting as soon as the source melts",
         "~6 wt% H₂O, with exsolution on decompression forming bubbles",
-        "~2 wt% H₂O, considered independent of pressure"
+        "~2 wt% H₂O, the same value as at atmospheric pressure"
       ],
       "c": 2,
       "e": "The solubility of H₂O in rhyolites follows ~0.3 × P^0.5 (MPa). At 200 MPa: ~6%. Exsolution below ~30 MPa triggers fragmentation if decompression is rapid."

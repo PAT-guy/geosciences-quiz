@@ -83,8 +83,8 @@ QDB_EN[5] = {
       "q": "An artesian well is a well where:",
       "opts": [
         "Water does not rise as far as the top of the aquifer layer, even under confined conditions",
-        "The water is necessarily saline owing to the prolonged confinement of the aquifer",
-        "Water must systematically be pumped to reach the surface, since head is insufficient",
+        "The water is saline owing to the prolonged confinement of the aquifer",
+        "Water must be pumped to reach the surface, since head is insufficient",
         "Water rises spontaneously because the pressure of the confined aquifer exceeds atmospheric pressure"
       ],
       "c": 3,
@@ -226,19 +226,16 @@ QDB_EN[5] = {
       "e": "Recharge (effective infiltration) depends on precipitation, evapotranspiration, soil permeability, and the geology of the unsaturated zone."
     },
     {
-      "tid": 5,
-      "lvl": 0,
-      "idx": 15,
-      "uid": "en-05-016",
-      "q": "The unsaturated (vadose) zone is characterized by:",
+      "uid": "en-05-085",
+      "q": "What is the surface where water pressure equals atmospheric pressure in an unconfined aquifer called?",
       "opts": [
-        "Water-saturated pores, with a water pressure above atmospheric",
-        "Pores partially filled with water and air, with a negative water pressure",
-        "A total absence of water flow, with water remaining immobile within the pores",
-        "Pores filled with pressurized gas, with water present as ice"
+        "The top of the aquitard",
+        "The water table",
+        "The weathering front",
+        "The maximum flooding surface"
       ],
       "c": 1,
-      "e": "The vadose zone is the site of infiltration, evapotranspiration, and capillary retention — it filters pollutants before they reach the water table. Detail: Pores partially filled with water and air, with a negative water pressure (suction)."
+      "e": "Above it lies the unsaturated zone, below it the saturated zone. In a shallow well open to an unconfined aquifer, the water level shows the position of this surface."
     },
     {
       "tid": 5,
@@ -453,19 +450,16 @@ QDB_EN[5] = {
       "e": "A Na–Cl facies alone does not establish old age: saline intrusion, evaporite dissolution and mixing can also produce it."
     },
     {
-      "tid": 5,
-      "lvl": 1,
-      "idx": 10,
-      "uid": "en-05-031",
-      "q": "The transmissivity T of an aquifer is defined by:",
+      "uid": "en-05-082",
+      "q": "What is the cone of depression around a well?",
       "opts": [
-        "T = K / b, where K is the hydraulic conductivity and b the saturated thickness of the aquifer",
-        "T = K × i × b, where K is the hydraulic conductivity, i the hydraulic gradient, and b the saturated thickness",
-        "T = K × b, the product of hydraulic conductivity K and saturated thickness b (in m²/s)",
-        "T = Q / (b × i), where Q is the discharge, b the saturated thickness, and i the hydraulic gradient"
+        "The slotted section of casing facing the aquifer",
+        "The sand that builds up at the bottom of the well after commissioning",
+        "The rise of the water table after an episode of heavy rain",
+        "The zone where pumping lowers the water level"
       ],
-      "c": 2,
-      "e": "T governs the yield exploitable by a well: Q = T × 2π × Δh / ln(R/r) (Thiem's steady-state formula)."
+      "c": 3,
+      "e": "Drawdown is greatest at the well and decreases with distance. It spreads until recharge balances pumping, and it can affect neighboring wells."
     },
     {
       "tid": 5,
@@ -580,9 +574,9 @@ QDB_EN[5] = {
       "q": "What role can wetlands play in groundwater exchange?",
       "opts": [
         "Groundwater exchange: recharge or discharge depending on hydraulic conditions",
-        "They systematically increase surface runoff toward streams",
+        "They increase surface runoff toward streams",
         "Blocked exchange: their watertight bed isolates groundwater from surface water",
-        "They systematically reduce the recharge of underlying aquifers by sealing the soils"
+        "They store rainwater without hydraulic contact with the aquifers"
       ],
       "c": 0,
       "e": "A wetland may receive groundwater, recharge an aquifer, or alternate between these functions depending on gradients and season."
@@ -732,7 +726,7 @@ QDB_EN[5] = {
       "q": "Contamination by LNAPLs (hydrocarbons) in an aquifer:",
       "opts": [
         "LNAPLs, denser than water, sink down to the impermeable substratum",
-        "LNAPLs are immediately biodegraded as soon as they infiltrate the soil",
+        "LNAPLs dissolve in the soil water and disappear before reaching the water table",
         "LNAPLs, less dense than water, float on the surface of the water table",
         "LNAPLs, denser than water, accumulate at the base of the aquifer"
       ],
@@ -785,19 +779,16 @@ QDB_EN[5] = {
       "e": "Diffusivity D = T/S (m²/s) determines a well's radius of influence over time: r = √(4Dt)."
     },
     {
-      "tid": 5,
-      "lvl": 2,
-      "idx": 12,
-      "uid": "en-05-053",
-      "q": "The transport of contaminants in porous media is described by the ADE (advection-dispersion-reaction) equation, which integrates:",
+      "uid": "en-05-086",
+      "q": "What does a retardation factor R = 5 mean for a contaminant in an aquifer?",
       "opts": [
-        "Runoff, infiltration and evaporation",
-        "Compaction, uplift and erosion",
-        "Conduction, convection and radiation",
-        "Advection, dispersion and reactions"
+        "The contaminant degrades five times faster than in a river",
+        "The contaminant front moves five times slower than the water",
+        "The contaminant is five times more concentrated than at the source",
+        "The contaminant reaches the well five days after pumping starts"
       ],
-      "c": 3,
-      "e": "The ADE (Advection-Dispersion Equation) is the basis of every contaminant transport code (MT3D, FEFLOW) — dispersion is characterized by the dispersivity α (m) and the coefficient D (m²/s)."
+      "c": 1,
+      "e": "Retardation comes from sorption on grains: R = 1 + (ρb/n) Kd, where ρb is dry bulk density, n porosity and Kd the partition coefficient. A nonreactive tracer has R = 1."
     },
     {
       "tid": 5,
@@ -881,7 +872,7 @@ QDB_EN[5] = {
       "uid": "en-05-059",
       "q": "Remediating an aquifer contaminated by DNAPLs (Dense Non-Aqueous Phase Liquids) is difficult because:",
       "opts": [
-        "DNAPLs are fully soluble in water, regardless of their initial concentration",
+        "DNAPLs dissolve readily in water and are flushed out of the aquifer within days",
         "Highly soluble compounds dilute quickly and become undetectable",
         "Solid particles clog the soil surface and block infiltration",
         "Dense liquids penetrate to depth and act as persistent contamination sources"
@@ -890,19 +881,16 @@ QDB_EN[5] = {
       "e": "DNAPLs form residual reservoirs in low-permeability zones — their slow dissolution feeds the aquifer for decades. Remediation techniques (ISCO, biostimulation) have limited effectiveness."
     },
     {
-      "tid": 5,
-      "lvl": 2,
-      "idx": 19,
-      "uid": "en-05-060",
-      "q": "ERT (Electrical Resistivity Tomography) is used in hydrogeology to:",
+      "uid": "en-05-084",
+      "q": "In a karst tracer test, what does the tracer breakthrough curve show?",
       "opts": [
-        "Measure the intrinsic permeability of each geologic level traversed",
-        "Precisely date groundwater from its own electrical signature",
-        "Calculate the complete water balance of a catchment from the data obtained",
-        "Image resistivity contrasts associated with geological formations and groundwater"
+        "The geologic age of the limestone crossed by the flow",
+        "The isotopic composition of the rain falling on the catchment area",
+        "The mechanical strength of the karst conduit walls",
+        "Transit time and dispersion between the injection point and the spring"
       ],
       "c": 3,
-      "e": "ERT gives 2D/3D images of resistivity — freshwater-saturated aquifers have resistivities of 10-100 Ω·m, saline waters <1 Ω·m, and clays 1-10 Ω·m."
+      "e": "The curve gives tracer concentration at the spring over time. Combined with discharge, it also gives the recovered mass and thus the quality of the connection."
     },
     {
       "tid": 5,
@@ -922,19 +910,16 @@ QDB_EN[5] = {
   ],
   "3": [
     {
-      "tid": 5,
-      "lvl": 3,
-      "idx": 0,
-      "uid": "en-05-062",
-      "q": "The transmissivity T of an aquifer is defined as:",
+      "uid": "en-05-083",
+      "q": "In a confined-aquifer pumping test, what does the Cooper-Jacob method make it possible to do?",
       "opts": [
-        "T = K/b: hydraulic conductivity divided by the saturated thickness b",
-        "T = K / b: hydraulic conductivity K (m/s) ÷ saturated thickness b (m) = s⁻¹",
-        "T = K × b: hydraulic conductivity K (m/s) × saturated thickness b (m) = m²/s",
-        "T = φ × K: effective porosity × conductivity, giving the fluid mobility"
+        "Estimate salinity from the slope of temperature versus depth in the well",
+        "Estimate transmissivity from the slope of drawdown versus the logarithm of time",
+        "Estimate water age from the tritium decay measured during pumping",
+        "Estimate total porosity from the mass of sand extracted during the test"
       ],
-      "c": 2,
-      "e": "T (m²/s) = K×b. Theis equation: s = Q/(4πT) × W(u), where u = r²S/(4Tt)."
+      "c": 1,
+      "e": "At sufficiently long times, the Theis solution simplifies to a straight line on a semi-log plot: T = 2.3 Q / (4π Δs), where Δs is the drawdown per log cycle."
     },
     {
       "tid": 5,
@@ -975,7 +960,7 @@ QDB_EN[5] = {
       "opts": [
         "Proportional to the observation scale L: αL ≈ 0.01-0.1 × L (the Gelhar scale effect)",
         "Equal to the permeability k in darcys: αL = k, an intrinsic property of the medium",
-        "Constant at 1 m regardless of scale: a standard IEA value used in models",
+        "Constant, close to 1 m, from laboratory columns up to whole basins",
         "Equal to the effective porosity ne: αL = ne, an empirical relation from Bear (1972)"
       ],
       "c": 0,
@@ -1012,19 +997,16 @@ QDB_EN[5] = {
       "e": "Ghyben-Herzberg relation: z_s = 40×h (freshwater ρ=1.000, seawater ρ=1.025: 1/0.025 = 40)."
     },
     {
-      "tid": 5,
-      "lvl": 3,
-      "idx": 6,
-      "uid": "en-05-068",
-      "q": "The vulnerability of an aquifer to contamination is assessed by the DRASTIC method via:",
+      "uid": "en-05-087",
+      "q": "In coastal areas, what can excessive pumping cause in fresh groundwater lying above saltwater?",
       "opts": [
-        "Discharge, Rainfall intensity, Age of water, Salinity, Temperature, Iron, Chloride (7 measurements in the well)",
-        "Density of population, Roads, Agriculture, Service stations, Tourism, Industry, Canals (7 pollution sources)",
-        "The electrical resistivity ρ (Ω·m) of the unsaturated zone, measured by a surface ERT profile",
-        "Seven weighted hydrogeological criteria"
+        "Cooling of the aquifer to the temperature of the sea",
+        "A local rise of saltwater beneath the well (upconing)",
+        "Rapid dissolution of the quartz sand in the aquifer",
+        "A drop in salinity in the deepest wells"
       ],
-      "c": 3,
-      "e": "DRASTIC (Aller et al., 1987): index I = Σ(Dᵢ×Rᵢ×Wᵢ) over 7 factors. Widely used in vulnerability mapping."
+      "c": 1,
+      "e": "Drawdown lowers the freshwater head and the interface rises beneath the well. By the Ghijben-Herzberg relation, 1 m of lost head corresponds to about 40 m of rise at equilibrium."
     },
     {
       "tid": 5,
@@ -1201,7 +1183,7 @@ QDB_EN[5] = {
       "q": "Hydraulic connectivity between stacked aquifers is controlled by:",
       "opts": [
         "The mechanical strength of the aquitard, especially its cohesion and friction angle",
-        "The horizontal hydraulic gradient between the two aquifers, independent of the aquitard's properties",
+        "The horizontal hydraulic gradient between the two aquifers",
         "The temperature of the aquitard, especially its geothermal gradient and heat flow",
         "Aquitard hydraulic resistance, notably thickness and vertical conductivity"
       ],

@@ -121,28 +121,28 @@ QDB[2] = {
       "e": "Système pétrolier (Magoon & Dow 1994) : 5 éléments + timing crucial."
     },
     {
-      "uid": "fr-02-011",
-      "q": "Un système pétrolier comprend obligatoirement :",
+      "uid": "fr-02-096",
+      "q": "Pourquoi le moment de formation d'un piège est-il décisif dans un système pétrolier ?",
       "opts": [
-        "Une roche mère, une intrusion magmatique, un aquifère et une faille normale",
-        "Un piège structural et une couverture évaporitique",
-        "Une roche mère, une roche réservoir, une roche couverture et un piège",
-        "Une source biologique et un conduit de migration"
+        "Le piège doit exister avant la fin de la migration des hydrocarbures",
+        "Le piège doit se former après l'érosion de la roche couverture",
+        "Le piège doit avoir le même âge que la roche mère",
+        "Le piège doit se former pendant le forage du premier puits"
       ],
-      "c": 2,
-      "e": "Le système pétrolier (Magoon & Dow 1994) intègre roche mère (génération), migration, réservoir (accumulation), couverture (scellement) et piège (géométrie)."
+      "c": 0,
+      "e": "Si le piège apparaît après le passage des hydrocarbures, il reste vide. La chronologie entre génération, migration et piégeage compte autant que la présence de chaque élément."
     },
     {
-      "uid": "fr-02-012",
-      "q": "Le kérogène est défini comme :",
+      "uid": "fr-02-098",
+      "q": "Quel milieu favorise le mieux la préservation de la matière organique dans une future roche mère ?",
       "opts": [
-        "Le pétrole brut, déjà extrait du réservoir producteur",
-        "Le gaz naturel, dissous dans l'eau de formation associée",
-        "La matière organique sédimentaire soluble dans les solvants organiques usuels",
-        "La matière organique sédimentaire insoluble, précurseur des hydrocarbures"
+        "Une plage battue par les vagues, avec des sables bien triés",
+        "Un désert sec, avec des dunes mobiles et oxydées",
+        "Un fond calme, pauvre en oxygène, avec des sédiments fins",
+        "Un torrent de montagne, avec des galets et des blocs"
       ],
-      "c": 3,
-      "e": "Le kérogène (Types I, II, III, IV) se transforme en hydrocarbures par catagenèse thermique lors de l'enfouissement."
+      "c": 2,
+      "e": "Le manque d'oxygène limite la dégradation par les organismes. Les argiles fines, peu perméables, ralentissent aussi l'arrivée d'oxygène dans le sédiment."
     },
     {
       "uid": "fr-02-013",
@@ -181,16 +181,16 @@ QDB[2] = {
       "e": "La porosité primaire (intergranulaire) est réduite par la compaction et la cimentation diagénétique. La porosité secondaire (dissolut., fractures) peut la compenser."
     },
     {
-      "uid": "fr-02-016",
-      "q": "La migration primaire des hydrocarbures désigne :",
+      "uid": "fr-02-099",
+      "q": "Qu'est-ce qu'une roche couverture efficace ?",
       "opts": [
-        "Le déplacement des HC dans le réservoir",
-        "La remontée des HC vers la surface",
-        "La migration des hydrocarbures d’un piège vers un autre, plus élevé",
-        "L’expulsion des hydrocarbures de la roche mère vers un milieu de migration"
+        "Une roche très poreuse qui stocke de grands volumes de pétrole",
+        "Une roche riche en carbone organique chauffée en profondeur",
+        "Une roche à pores très fins qui freine le passage des hydrocarbures",
+        "Une roche fracturée qui conduit les fluides vers la surface"
       ],
-      "c": 3,
-      "e": "La migration secondaire transporte ensuite les hydrocarbures vers les accumulations ; le premier milieu atteint n’est pas nécessairement le réservoir final."
+      "c": 2,
+      "e": "Le sel, l'anhydrite et les argiles sont de bonnes couvertures. L'efficacité dépend de la taille des pores et de l'absence de fractures ouvertes, plus que de l'épaisseur."
     },
     {
       "uid": "fr-02-017",
@@ -593,16 +593,16 @@ QDB[2] = {
       "e": "CCS : injectivité, couverture étanche sur 1000+ ans, capacité de stockage, monitoring, risque géomécanique."
     },
     {
-      "uid": "fr-02-050",
-      "q": "La modélisation de bassin (basin modelling) intègre :",
+      "uid": "fr-02-097",
+      "q": "En modélisation de bassin, à quoi sert la réflectance de la vitrinite mesurée en laboratoire ?",
       "opts": [
-        "La forme des grains, la couleur des roches et leur âge isotopique",
-        "La composition minéralogique déterminée par diffractométrie X",
-        "L'histoire thermique, la maturité et le timing de génération-migration",
-        "La résistivité électrique mesurée par outil d'induction"
+        "À caler l'histoire thermique simulée sur une mesure de maturité",
+        "À fixer la profondeur d'eau au moment du dépôt des sédiments",
+        "À mesurer la perméabilité de la roche couverture en place",
+        "À identifier le champ magnétique lors de l'enfouissement"
       ],
-      "c": 2,
-      "e": "Petromod, TEMIS : subsidence, T° (TTI, EASY%Ro), génération HC (cinétique kérogène), expulsion et migration."
+      "c": 0,
+      "e": "La réflectance (%Ro) augmente de façon irréversible avec la température et le temps. On ajuste le flux de chaleur et l'érosion du modèle jusqu'à reproduire les valeurs mesurées dans les puits."
     },
     {
       "uid": "fr-02-051",
@@ -646,7 +646,7 @@ QDB[2] = {
       "opts": [
         "Il fixe la composition chimique de l’huile, donc sa densité en surface",
         "Il mesure la vitesse de migration de l’huile depuis la roche mère",
-        "Il est parfaitement identique pour tous les types de réservoirs",
+        "Il a la même valeur pour tous les types de réservoirs",
         "Il contrôle la déflation poro-élastique, crucial pour la subsidence de surface"
       ],
       "c": 3,
@@ -805,7 +805,7 @@ QDB[2] = {
         "Quand le réservoir contient une huile morte dont la composition reste constante pendant la production",
         "Quand les échanges entre composants et le comportement de phase doivent être explicitement représentés",
         "Le réservoir présente une géométrie particulièrement simple",
-        "Le GOR mesuré demeure parfaitement constant dans le temps"
+        "Le GOR mesuré demeure constant dans le temps"
       ],
       "c": 1,
       "e": "La complexité de composition seule ne suffit pas à imposer un modèle compositionnel. Les phénomènes étudiés et la précision recherchée guident le choix."

@@ -16,7 +16,7 @@ QDB[1] = {
       "uid": "fr-01-002",
       "q": "La texture porphyrique indique :",
       "opts": [
-        "Un refroidissement lent et parfaitement homogène",
+        "Un refroidissement lent et homogène",
         "Une histoire de croissance cristalline en plusieurs étapes",
         "Un métamorphisme de contact localisé",
         "Une recristallisation diagénétique tardive, à basse température"
@@ -136,10 +136,10 @@ QDB[1] = {
       "uid": "fr-01-012",
       "q": "Le granite se distingue de la granodiorite par :",
       "opts": [
-        "Le granite contient systématiquement plus de biotite modale",
-        "La granodiorite est systématiquement plus riche en quartz",
+        "Le granite contient plus de biotite modale",
+        "La granodiorite est plus riche en quartz",
         "Le rapport entre les deux familles de feldspaths",
-        "Le granite se forme systématiquement à plus grande profondeur"
+        "Le granite se forme à plus grande profondeur dans la croûte"
       ],
       "c": 2,
       "e": "La frontière granite/granodiorite est fixée à 65% de plagioclase dans le total des feldspaths, soit A/(A+P)=0,35 (QAPF) — c'est la plagioclase, non le feldspath alcalin, qui définit ce seuil."
@@ -243,16 +243,16 @@ QDB[1] = {
   ],
   "1": [
     {
-      "uid": "fr-01-021",
-      "q": "La série tholéiitique se distingue de la calco-alcaline par :",
+      "uid": "fr-01-087",
+      "q": "Pourquoi l'andésite est-elle fréquente dans les arcs volcaniques ?",
       "opts": [
-        "Un enrichissement en fer plus prononcé",
-        "Une teneur initiale en silice (SiO₂) nettement plus élevée",
-        "Une absence totale d'olivine dans les termes basiques",
-        "Une teneur en K₂O nettement plus élevée dès l'origine"
+        "Les sédiments marins se transforment en lave par simple dessiccation en surface",
+        "Le manteau sec fond par décompression sous une dorsale à expansion rapide",
+        "Les magmas issus du coin mantellique hydraté évoluent par cristallisation et contamination",
+        "La croûte océanique remonte à l'état solide et refroidit dans le cratère"
       ],
-      "c": 0,
-      "e": "La série tholéiitique montre un enrichissement en Fe ('trend de Fenner') absent dans la série calco-alcaline."
+      "c": 2,
+      "e": "L'eau libérée par la plaque plongeante abaisse le point de fusion du manteau. Les magmas basaltiques formés évoluent ensuite dans la croûte vers des compositions intermédiaires."
     },
     {
       "uid": "fr-01-022",
@@ -403,7 +403,7 @@ QDB[1] = {
       "q": "La déformation ductile des roches (mylonites) se produit quand :",
       "opts": [
         "La fracturation cataclastique domine",
-        "La roche est saturée en eau, indépendamment de la température",
+        "La roche est saturée en eau",
         "Le fluage accommode la déformation",
         "La vitesse de déformation appliquée est extrêmement élevée"
       ],
@@ -575,7 +575,7 @@ QDB[1] = {
         "Des équilibres minéralogiques sensibles à la pression",
         "La couleur du pyroxène en lame mince",
         "Le rapport isotopique du plomb du grenat",
-        "Le simple rapport Mg/Fe du grenat, indépendamment du pyroxène"
+        "Le rapport Mg/Fe du grenat, sans analyse du pyroxène voisin"
       ],
       "c": 0,
       "e": "Les échanges Fe–Mg entre grenat et clinopyroxène sont surtout utilisés pour estimer la température. La pression doit être contrainte par des équilibres sensibles à P ou des calibrations de composition adaptées."
@@ -597,7 +597,7 @@ QDB[1] = {
       "q": "La texture symplectitique dans les roches métamorphiques indique :",
       "opts": [
         "Une réaction produisant une fine association de minéraux",
-        "Une cristallisation primaire très rapide et parfaitement homogène",
+        "Une cristallisation primaire très rapide et homogène",
         "Un métamorphisme progradant se déroulant à très haute pression",
         "Une contamination crustale directe affectant le magma parent"
       ],
@@ -768,7 +768,7 @@ QDB[1] = {
       "opts": [
         "Des textures équilibrées, une composition uniforme et des isotopes homogènes",
         "Des textures de déséquilibre, des compositions hybrides et des isotopes mixtes",
-        "Une composition géochimique parfaitement homogène et stable",
+        "Une composition géochimique homogène et stable",
         "Des minéraux métamorphiques, une foliation et des isotopes sédimentaires"
       ],
       "c": 1,
@@ -792,7 +792,7 @@ QDB[1] = {
       "opts": [
         "Une croûte anorthositique, des cumulats mafiques et un résidu enrichi",
         "Une croûte de granites, un manteau de basaltes et un noyau de soufre",
-        "Le manteau lunaire est en tout point identique à celui de la Terre actuelle",
+        "Un manteau lunaire de même composition que le manteau terrestre actuel",
         "Une croûte basaltique sur l’ensemble de la surface et un manteau de quartz"
       ],
       "c": 0,
@@ -927,7 +927,7 @@ QDB[1] = {
         "Il est présent uniformément dans toutes les roches mantelliques",
         "Stable à P < 2,5 GPa, remplacé par le grenat au-delà de ce seuil",
         "Stable à P > 5 GPa, remplacé par le plagioclase en deçà de ce seuil",
-        "Stable quelle que soit P, avec une teneur en chrome constante"
+        "Stable à toutes les pressions du manteau, avec une teneur en chrome constante"
       ],
       "c": 1,
       "e": "La péridotite à spinelle (< 80 km) vs à grenat (> 80 km) — les basaltes alcalins (fusion profonde, faible F) échantillonnent la source à grenat."

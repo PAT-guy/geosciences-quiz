@@ -344,7 +344,7 @@ QDB[14] = {
       "uid": "fr-14-014",
       "q": "La vitesse d'expansion des dorsales médio-océaniques varie de :",
       "opts": [
-        "2–4 cm/an pour toutes les dorsales, quelle que soit leur position géographique",
+        "2–4 cm/an pour toutes les dorsales",
         "De quelques dixièmes de millimètre à un millimètre par an",
         "< 1 cm/an pour toutes les dorsales, un taux jugé négligeable à l'échelle géologique",
         "De quelques centimètres à plus de dix centimètres par an"
@@ -394,7 +394,7 @@ QDB[14] = {
       "opts": [
         "Le dépôt par des courants de fond suivant les contours bathymétriques",
         "Le dépôt par des avalanches de débris au pied des volcans",
-        "Une granulométrie systématiquement plus grossière que celle des turbidites",
+        "Une granulométrie plus grossière que celle des turbidites de la même marge",
         "Le dépôt par la fonte des icebergs loin des côtes"
       ],
       "c": 0,
@@ -443,7 +443,7 @@ QDB[14] = {
         "L’érosion au niveau marin suivie de subsidence",
         "Un dépôt sédimentaire ininterrompu qui aplanit tous les reliefs volcaniques sous-marins",
         "Une érosion glaciaire, identique à celle qui façonne les fjords continentaux",
-        "Une explosion volcanique qui arase systématiquement le sommet de l'édifice"
+        "Une explosion volcanique qui arase le sommet de l'édifice"
       ],
       "c": 0,
       "e": "Les guyots sont d'anciens volcans dont le sommet, aplani par l'érosion marine près de la surface, s'est ensuite enfoncé sous le niveau de la mer par subsidence thermique de la lithosphère océanique vieillissante."
@@ -600,8 +600,8 @@ QDB[14] = {
       "opts": [
         "De l’or près de la surface froide et davantage de fer dans les sédiments des plaines abyssales",
         "Du cuivre près des évents chauds et davantage de zinc dans les zones périphériques plus froides",
-        "Une absence totale de zinc dans l'ensemble du gisement, quelle que soit la distance à l'évent",
-        "Une concentration uniforme de tous les métaux, indépendamment du gradient thermique"
+        "Une absence totale de zinc dans l'ensemble du gisement",
+        "Une concentration uniforme de tous les métaux"
       ],
       "c": 1,
       "e": "Le gradient thermique décroissant depuis l'évent contrôle la précipitation successive des sulfures : chalcopyrite (Cu) à haute température près du conduit, sphalérite (Zn) et galène à plus basse température en périphérie."
@@ -730,7 +730,7 @@ QDB[14] = {
       "uid": "fr-14-061",
       "q": "La dispersion granulométrique des sédiments en eau profonde suit souvent une loi :",
       "opts": [
-        "Gaussienne parfaite, avec une moyenne et un écart-type constants quel que soit le milieu",
+        "Gaussienne parfaite, avec une moyenne et un écart-type constants",
         "Uniforme pour les sédiments bien triés et linéaire pour les mélanges turbidite-hémipélagique",
         "Log-normale pour les sédiments bien triés et bimodale pour les mélanges turbidite-hémipélagique",
         "Uniforme, chaque classe granulométrique étant représentée dans les mêmes proportions"
@@ -780,7 +780,7 @@ QDB[14] = {
       "uid": "fr-14-065",
       "q": "L'érosion tectonique aux marges convergentes affamées en sédiments (ex. marge péruvienne), comparée à l'accrétion sédimentaire des marges bien alimentées (ex. Nankai), illustre :",
       "opts": [
-        "Que toutes les marges convergentes accrètent systématiquement la totalité des sédiments entrants, sans exception",
+        "Que les marges convergentes accrètent la totalité des sédiments entrants, même quand la fosse est vide",
         "Que le régime tectonique du forearc dépend fortement du flux sédimentaire disponible à la fosse",
         "Que l’érosion de la plaque supérieure augmente avec l’épaisseur des sédiments dans la fosse",
         "Que le volcanisme d'arc est l'unique facteur contrôlant le régime du prisme d'accrétion"
@@ -865,7 +865,7 @@ QDB[14] = {
       "q": "Le débat historique sur l'origine des guyots (sommets plats de volcans sous-marins), tranché par les forages du milieu du XXe siècle, opposait principalement :",
       "opts": [
         "L’érosion d’une île suivie de son enfoncement, face à une hypothèse d’aplanissement sédimentaire",
-        "Une origine glaciaire à une origine strictement biogénique, sans lien avec le volcanisme",
+        "Une origine glaciaire à une origine biogénique, sans lien avec le volcanisme",
         "Une origine purement tectonique par faille normale à une origine purement magmatique sans érosion",
         "L’érosion par un glacier suivie d’un soulèvement, face à une hypothèse de creusement par les marées"
       ],

@@ -416,7 +416,7 @@ QDB_EN[14] = {
       "uid": "en-14-019",
       "q": "The spreading rate of mid-ocean ridges ranges from:",
       "opts": [
-        "2–4 cm/yr for all ridges, regardless of their geographic position",
+        "2–4 cm/yr for all ridges",
         "From a few tenths of a millimeter to one millimeter per year",
         "<1 cm/yr for all ridges, a rate considered negligible on a geological time scale",
         "Slow to fast, with distinct morphologies"
@@ -495,8 +495,8 @@ QDB_EN[14] = {
       "q": "Contourite deposits are distinguished from turbidites by:",
       "opts": [
         "Deposition by bottom currents parallel to the isobaths, not by gravity flow",
-        "Deposition by debris avalanches at the foot of volcanoes",
-        "A grain size that is systematically much coarser than typical turbidites",
+        "Deposition by debris avalanches at the foot of volcanic islands and seamounts",
+        "A grain size that is much coarser than that of typical turbidites",
         "Deposition by melting icebergs far from the coast"
       ],
       "c": 0,
@@ -519,7 +519,7 @@ QDB_EN[14] = {
       "q": "Volcanism in island arcs associated with subduction results mainly from:",
       "opts": [
         "Partial melting of the overlying mantle wedge, hydrated by fluids",
-        "The direct rise of a deep mantle plume independent of subduction",
+        "The rise of a deep mantle plume from the core-mantle boundary",
         "The accretion of new oceanic crust at the trench axis",
         "Decompression of the mantle beneath a spreading ridge"
       ],
@@ -545,7 +545,7 @@ QDB_EN[14] = {
         "Erosion at sea level followed by subsidence",
         "Uninterrupted sedimentary deposition that flattens all submarine volcanic relief",
         "Glacial erosion, identical to that which shapes continental fjords",
-        "A volcanic explosion that systematically flattens the summit of the edifice"
+        "A volcanic explosion that flattens the summit of the edifice"
       ],
       "c": 0,
       "e": "Guyots are former volcanoes whose summit, planed off by marine erosion near the surface, subsequently sank below sea level through thermal subsidence of the aging oceanic lithosphere."
@@ -643,7 +643,7 @@ QDB_EN[14] = {
       "uid": "en-14-026",
       "q": "Grain-size dispersion of deep-water sediments often follows a:",
       "opts": [
-        "Perfect Gaussian distribution, with a constant mean and standard deviation regardless of setting",
+        "Perfect Gaussian distribution, with the same mean and standard deviation in every basin",
         "Uniform for well-sorted sediments and linear for turbidite-hemipelagite mixtures",
         "Log-normal for well-sorted sediments and bimodal for turbidite-hemipelagic mixtures",
         "Uniform distribution, with each grain-size class represented in equal proportions"
@@ -756,8 +756,8 @@ QDB_EN[14] = {
       "opts": [
         "Gold near the cold surface and more iron in abyssal-plain sediments",
         "Copper near hotter vents and more zinc in cooler peripheral zones",
-        "A total absence of zinc throughout the deposit, regardless of distance from the vent",
-        "A uniform concentration of all metals, independent of the thermal gradient"
+        "A total absence of zinc throughout the deposit",
+        "A uniform concentration of all metals"
       ],
       "c": 1,
       "e": "The thermal gradient decreasing away from the vent controls the successive precipitation of sulfides: chalcopyrite (Cu) at high temperature near the conduit, sphalerite (Zn) and galena at lower temperature in peripheral zones."
@@ -972,7 +972,7 @@ QDB_EN[14] = {
       "uid": "en-14-071",
       "q": "Tectonic erosion at sediment-starved convergent margins (e.g., the Peruvian margin), compared with sedimentary accretion at well-fed margins (e.g., Nankai), illustrates that:",
       "opts": [
-        "All convergent margins systematically accrete the entirety of incoming sediment, without exception",
+        "Convergent margins accrete the entirety of incoming sediment, even where the trench is empty",
         "The forearc tectonic regime depends strongly on the sediment flux available at the trench",
         "That erosion of the upper plate increases with sediment thickness in the trench",
         "Arc volcanism is the sole factor controlling the regime of the accretionary wedge"
@@ -1057,7 +1057,7 @@ QDB_EN[14] = {
       "q": "The historical debate over the origin of guyots (flat-topped submarine volcanoes), settled by mid-20th-century drilling, mainly pitted:",
       "opts": [
         "Erosion followed by sinking versus sedimentary flattening",
-        "A glacial origin against a strictly biogenic origin, unrelated to volcanism",
+        "A glacial origin against a biogenic origin, unrelated to volcanism",
         "A purely tectonic origin by normal faulting against a purely magmatic origin without erosion",
         "Erosion by a glacier followed by uplift, versus a hypothesis of scouring by tides"
       ],

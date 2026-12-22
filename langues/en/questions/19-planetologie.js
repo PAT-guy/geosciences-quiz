@@ -118,7 +118,7 @@ QDB_EN[19] = {
       "uid": "en-19-050",
       "q": "Which statement correctly distinguishes a meteoroid, a meteor, and a meteorite?",
       "opts": [
-        "These are three strictly synonymous terms designating exactly the same object, regardless of the stage of its path",
+        "These are three names for the same object, used according to its size and composition",
         "A meteor is an object still in orbit, a meteorite an object currently falling, a meteoroid a fragment already on the ground",
         "A meteoroid is the luminous streak in the atmosphere, a meteor is the fragment on the ground, a meteorite is the solid body in space",
         "A meteoroid is the solid body in space, a meteor is the luminous streak of its atmospheric entry, a meteorite is the fragment on the ground"
@@ -327,7 +327,7 @@ QDB_EN[19] = {
       "q": "Classifying asteroids by spectral type (C, S, M) reflects:",
       "opts": [
         "Spectral differences related to mineralogy and surface properties",
-        "Their absolute size, with C types systematically denoting the largest bodies and M types the smallest observed",
+        "Their absolute size, with C types denoting the largest bodies and M types the smallest observed",
         "Their orbital velocity around the Sun, classified into three categories of increasing period as measured by Kepler",
         "Their presumed origin, with C types being former captured comets and S types being recent planetary debris"
       ],
@@ -341,8 +341,8 @@ QDB_EN[19] = {
       "uid": "en-19-013",
       "q": "Geochemical analysis of SNC meteorites shows that they come from Mars because:",
       "opts": [
-        "Radiometric dating systematically gives an age of 4.5 Ga, identical to the oldest chondrites",
-        "Their mineralogical and isotopic composition is strictly identical to lunar meteorites returned by the Apollo missions",
+        "Radiometric dating gives an age of 4.5 Ga, identical to the oldest chondrites",
+        "Their mineralogical and isotopic composition is identical to lunar meteorites returned by the Apollo missions",
         "Microbial fossil traces have been confirmed by several independent teams using high-resolution electron microscopy",
         "Trapped gases with signatures matching the Martian atmosphere"
       ],
@@ -402,7 +402,7 @@ QDB_EN[19] = {
       "q": "Comparative geomorphology of terrestrial and Martian volcanoes reveals that:",
       "opts": [
         "Plate movement over a hot spot produces island chains on Earth, whereas the lack of tectonics on Mars let a single hot spot continuously feed one giant volcano",
-        "Terrestrial and Martian volcanoes share an identical maximum size, limited by the same universal physical constraint, contradicting direct data reported by probes",
+        "Terrestrial and Martian volcanoes reach the same maximum size, limited by the strength of basalt, which makes edifices collapse above about ten kilometers high",
         "Smaller Martian edifices because of stronger gravity",
         "Martian edifices aligned along subduction zones"
       ],
@@ -537,9 +537,9 @@ QDB_EN[19] = {
       "q": "Beyond a certain diameter, impact craters change from a simple (bowl-shaped) form to a complex form, characterized by:",
       "opts": [
         "A central peak and terraced walls, caused by elastic rebound of the crater floor after excavation",
-        "A total disappearance of relief, the crater floor becoming perfectly flat and featureless with time",
+        "A total disappearance of relief, the crater floor becoming flat and featureless within a few hours",
         "A flat floor and inverted terraced walls",
-        "A systematically darker coloration than simple craters, caused by fine dark ejecta blanketing the rim"
+        "A darker coloration than simple craters, caused by fine dark ejecta blanketing the rim"
       ],
       "c": 0,
       "e": "Beyond a threshold diameter (which varies with gravity and rock type), the crater floor rebounds elastically after excavation, forming a central peak, and the walls collapse into terraces: this is a complex crater."
@@ -705,7 +705,7 @@ QDB_EN[19] = {
       "opts": [
         "D/H is identical in comets and half that of Earth's oceans",
         "The D/H ratio cannot be reliably measured in comets because of their low gas mass",
-        "The D/H ratio is constant throughout the Solar System, regardless of the body or region considered",
+        "The D/H ratio is constant throughout the Solar System, from the inner planets to the outer comets",
         "D/H varies among comets, and some asteroid material has a ratio close to that of Earth’s oceans"
       ],
       "c": 3,
@@ -749,7 +749,7 @@ QDB_EN[19] = {
       "q": "The debate over the giant-impact origin of the Moon (Theia hypothesis) is challenged by:",
       "opts": [
         "The near-perfect isotopic match between Earth and the Moon, hard to explain if Theia had a different composition",
-        "The Moon's relatively large size, judged perfectly compatible with all published oblique-impact simulations, an idea now abandoned in light of probe data",
+        "The size of the Moon, too large to have formed from a debris disk left in orbit around the early Earth after impact",
         "The lack of a date for the impact, for want of lunar samples returned to Earth by space missions",
         "The very large size of the lunar metallic core, greater than impact simulations predict"
       ],
@@ -901,7 +901,7 @@ QDB_EN[19] = {
         "A smooth circular floor without relief, produced by infilling with lake sediments",
         "A vast caldera surrounded by flows, produced by the emptying of a magma chamber",
         "Several concentric rings of faults, resulting from the collapse of a vast transient cavity",
-        "A size systematically smaller than 10 km in diameter, like a simple crater"
+        "A size smaller than 10 km in diameter, like a simple crater"
       ],
       "c": 2,
       "e": "Multi-ring basins such as Orientale (Moon) result from the gravitational collapse of a very large transient cavity, generating several concentric rings of normal faults and ridges, a mechanism distinct from that of smaller complex craters."
@@ -1047,7 +1047,7 @@ QDB_EN[19] = {
         "Asteroid capture or accretion from impact debris",
         "Fission of the Martian core or condensation of its atmosphere",
         "A certain cometary origin, confirmed by the ice-rich composition observed in 2015",
-        "A formation strictly identical to that of Earth's Moon, by a single well-constrained giant impact"
+        "Formation by a single giant impact, like the one proposed for the Moon"
       ],
       "c": 0,
       "e": "The two main hypotheses for Phobos and Deimos remain in competition: capture of nearby (C-type) asteroids by Mars, or accretion from a debris disk generated by a giant impact on Mars — their low density and composition fuel this unresolved debate."

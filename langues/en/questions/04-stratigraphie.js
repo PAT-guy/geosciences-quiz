@@ -83,12 +83,12 @@ QDB_EN[4] = {
       "q": "The Permian-Triassic extinction (252 Ma):",
       "opts": [
         "A major diversification, with the appearance of many new marine phyla at the start of the Permian",
-        "The largest known extinction: >90% of marine species disappear",
-        "The beginning of life on Earth, which actually appeared much earlier, around 3.5 Ga (Archean stromatolites of the Pilbara)",
-        "The appearance of dinosaurs, which occurred later, in the Middle Triassic (~235 Ma), after the P-T event"
+        "The largest known extinction: more than 80% of marine species disappear",
+        "The appearance of the first life forms, preserved in stromatolites",
+        "The appearance of the first dinosaurs on the plains of southern Pangea"
       ],
       "c": 1,
-      "e": "The 'Great Dying' (252 Ma): ~90-96% of marine species. Linked to the Siberian Traps → warming, deoxygenation."
+      "e": "The 'Great Dying' (252 Ma) is linked to the Siberian Traps, warming and ocean deoxygenation. The share of marine species lost depends on the method: about 81% according to Stanley (2016), up to 96% in older work. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5081622"
     },
     {
       "tid": 4,
@@ -103,7 +103,7 @@ QDB_EN[4] = {
         "The formation of the first stable continental cratons, long before the Cambrian"
       ],
       "c": 2,
-      "e": "The Cambrian explosion saw the appearance of nearly all present-day animal phyla."
+      "e": "During the Cambrian explosion, many present-day animal phyla first appear in the fossil record. The 538.8 Ma date marks the base of the Cambrian; diversification then spans several million years. Source: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
     },
     {
       "tid": 4,
@@ -114,7 +114,7 @@ QDB_EN[4] = {
       "opts": [
         "A cross-cutting feature is older than what it cuts",
         "A cross-cutting feature is the same age as what it cuts",
-        "Rocks located at depth are systematically the oldest in the sequence",
+        "Rocks located at depth are the oldest in the sequence",
         "A cross-cutting feature is younger than what it cuts"
       ],
       "c": 3,
@@ -151,49 +151,40 @@ QDB_EN[4] = {
       "e": "Sequence stratigraphy (Vail et al., 1977): sequences bounded by unconformities, organized into HST, LST, and TST systems tracts."
     },
     {
-      "tid": 4,
-      "lvl": 0,
-      "idx": 10,
-      "uid": "en-04-011",
-      "q": "The principle of superposition of strata (Steno, 1669) states that:",
+      "uid": "en-04-100",
+      "q": "A granite pebble is included in a conglomerate. What can be deduced?",
       "opts": [
-        "The densest layers are systematically deposited at the base of the sedimentary sequence",
-        "In an undeformed sedimentary series, the youngest layers lie at the base",
-        "In an undeformed sedimentary series, layer age increases upward",
-        "In an undeformed sedimentary sequence, the youngest layers are found at the top"
+        "The granite is younger than the conglomerate",
+        "The granite is older than the conglomerate",
+        "The granite and conglomerate are the same age",
+        "The granite cut the conglomerate as a dike"
       ],
-      "c": 3,
-      "e": "The principle of superposition is the foundation of relative stratigraphy — valid as long as the sequence has not been overturned by tectonics."
+      "c": 1,
+      "e": "This is the principle of inclusions: a fragment existed before the rock that contains it. It also applies to xenoliths carried by a magma."
     },
     {
-      "tid": 4,
-      "lvl": 0,
-      "idx": 11,
-      "uid": "en-04-012",
-      "q": "The GSSP (Global Boundary Stratotype Section and Point) is:",
+      "uid": "en-04-098",
+      "q": "What does \"± 0.6 Ma\" mean in an age written 538.8 ± 0.6 Ma?",
       "opts": [
-        "A standardized world geologic map representing all chronostratigraphic units",
-        "An international code of stratigraphic nomenclature governing the names of rock units",
-        "A deep reference borehole used for worldwide stratigraphic correlations",
-        "A reference point in a section defining a chronostratigraphic boundary"
+        "The total duration of the period concerned",
+        "The thickness of the dated layer, in meters",
+        "The time elapsed since the last measurement",
+        "The uncertainty attached to the estimated age"
       ],
       "c": 3,
-      "e": "GSSPs ('golden spikes') are ratified by the ICS and define chronostratigraphic boundaries in an internationally reproducible way within a stratotype section."
+      "e": "A geologic age is a measurement, so it carries an uncertainty. Two ages whose intervals overlap cannot be ordered with confidence."
     },
     {
-      "tid": 4,
-      "lvl": 0,
-      "idx": 12,
-      "uid": "en-04-013",
-      "q": "Biostratigraphy uses fossils to:",
+      "uid": "en-04-101",
+      "q": "What is the difference between a relative age and a numerical age?",
       "opts": [
-        "Measure the crystallization temperature of rocks from shell color",
-        "Calculate the sedimentation rate from fossil abundance",
-        "Correlate strata and estimate relative ages using fossil assemblages",
-        "Identify the chemical and mineralogical composition of the host rocks"
+        "The first concerns marine fossils, the second land fossils",
+        "The first is measured in the laboratory, the second estimated in the field",
+        "The first applies to the Quaternary, the second to older periods",
+        "The first orders events, the second gives a value in years"
       ],
-      "c": 2,
-      "e": "Stratigraphic fossils (foraminifera, ammonites, pollen) make it possible to correlate equivalent levels over continental or even global distances."
+      "c": 3,
+      "e": "Superposition and cross-cutting give relative ages. Radioactive isotopes give numerical ages, with an uncertainty. The geologic timescale combines both."
     },
     {
       "tid": 4,
@@ -253,7 +244,7 @@ QDB_EN[4] = {
         "The intensity of the present magnetic field, measured above each outcrop"
       ],
       "c": 1,
-      "e": "The GPTS (Cande & Kent, 1995) documents polarity reversals over the past 160 Myr. It allows correlations independent of biostratigraphy."
+      "e": "The Cande and Kent (1995) timescale covers the Late Cretaceous and Cenozoic. More recent timescales extend it further back. The polarity sequence is independent of fossils, provided at least one tie point is available. Source: https://academiccommons.columbia.edu/doi/10.7916/D8G450SZ"
     },
     {
       "tid": 4,
@@ -298,7 +289,7 @@ QDB_EN[4] = {
         "The onset of the first arborescent (tree-forming) terrestrial forests"
       ],
       "c": 0,
-      "e": "The P-T extinction (Great Dying) eliminated ~96% of marine species and ~70% of terrestrial species in <60,000 years. The Siberian Traps (3 million km³ of basalt) are its main cause."
+      "e": "The end-Permian extinction eliminated about 81 to 96% of marine species depending on the estimate, within roughly 60,000 years (± 48,000 years). The Siberian Traps are the most widely accepted cause. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3948271"
     }
   ],
   "1": [
@@ -315,7 +306,7 @@ QDB_EN[4] = {
         "The eleven-year sunspot cycles"
       ],
       "c": 2,
-      "e": "Milankovitch cycles: eccentricity (~100 kyr and ~405 kyr), obliquity (41 kyr), precession (26 kyr). The 100-kyr cycle dominates the Quaternary."
+      "e": "Milankovitch cycles: eccentricity (~100 kyr and ~405 kyr), obliquity (~41 kyr), climatic precession (~19 and ~23 kyr). The 26-kyr period is that of axial precession alone. The ~100-kyr cycle has dominated glaciations for about the last million years."
     },
     {
       "tid": 4,
@@ -360,7 +351,7 @@ QDB_EN[4] = {
         "The spontaneous fission of uranium"
       ],
       "c": 1,
-      "e": "K-Ar: ⁴⁰K → ⁴⁰Ar (t½ = 1.25 Gyr). Ar accumulates since crystallization. ⁴⁰Ar/³⁹Ar is preferred for altered rocks."
+      "e": "K-Ar: ⁴⁰K → ⁴⁰Ar (t½ = 1.25 Gyr). Argon accumulates after cooling. The ⁴⁰Ar/³⁹Ar variant can reveal argon loss or excess, but it does not make an altered rock reliable: a fresh sample remains preferable. Source: https://geoinfo.nmt.edu/labs/argon/methods/"
     },
     {
       "tid": 4,
@@ -375,7 +366,7 @@ QDB_EN[4] = {
         "A regional unconformity on seismic profiles, defined by reflector terminations compiled by the USGS"
       ],
       "c": 2,
-      "e": "The GSSP (nicknamed the \"golden spike\") is a physical point within a type section, characterized by multiple markers (fossils, geochemistry, magnetostratigraphy) and ratified by the ICS. More than 90 GSSPs have been ratified to date."
+      "e": "The GSSP, nicknamed the \"golden spike\", is a physical point within a type section, characterized by several markers (fossils, geochemistry, magnetostratigraphy). It is approved by the ICS and then ratified by the IUGS. Several stages still lack one; an up-to-date list is available online. Source: https://stratigraphy.org/gssps/"
     },
     {
       "tid": 4,
@@ -435,7 +426,7 @@ QDB_EN[4] = {
         "The dominant mineralogical composition of the detrital grains making up each systems tract"
       ],
       "c": 2,
-      "e": "The LST lies below the transgressive surface (TS); the TST lies between the TS and the maximum flooding surface (MFS). Van Wagoner, 1988: LST (lowstand) → TS → TST (transgressive) → MFS → HST (highstand) → SU (unconformity)."
+      "e": "Order of surfaces and systems tracts: LST (lowstand) → transgressive surface (TS) → TST (transgressive) → maximum flooding surface (MFS) → HST (highstand) → sequence boundary (SB)."
     },
     {
       "tid": 4,
@@ -498,19 +489,16 @@ QDB_EN[4] = {
       "e": "The T-OAE (~183 Ma) is one of the best-documented oceanic anoxic events — it is used as a paleo-analog for understanding present-day marine hypoxia crises."
     },
     {
-      "tid": 4,
-      "lvl": 1,
-      "idx": 13,
-      "uid": "en-04-034",
-      "q": "The Cambrian-Precambrian boundary (538.8 Ma) is defined by:",
+      "uid": "en-04-097",
+      "q": "What is a stratigraphic hiatus?",
       "opts": [
-        "The very first mass extinction recorded in the fossil archive",
-        "The appearance of the very first vertebrates with a mineralized bony skeleton",
-        "The very onset of oxygenic photosynthesis by Archean cyanobacteria",
-        "The first appearance of Treptichnus pedum at the Fortune Head GSSP"
+        "A very thick bed deposited during an exceptional flood",
+        "A time interval not represented by strata in the section",
+        "A color change between two beds of the same age",
+        "A fault that repeats the same series of beds twice"
       ],
-      "c": 3,
-      "e": "The Fortune Head GSSP in Newfoundland defines the base of the Cambrian at the first appearance of the trace fossil Treptichnus pedum in that section. This formal boundary is distinct from the more extended Cambrian diversification of animals."
+      "c": 1,
+      "e": "A hiatus can result from non-deposition or erosion. It is estimated by comparing the ages of the strata on either side of the surface."
     },
     {
       "tid": 4,
@@ -525,7 +513,7 @@ QDB_EN[4] = {
         "Specifically identify ignimbrite eruptions within the sedimentary column"
       ],
       "c": 1,
-      "e": "Cyclostratigraphy (Laskar, Shackleton) makes it possible to achieve a precision of ±20 kyr on the ages of marine sedimentary series between 65 Ma and the present."
+      "e": "Laskar's orbital solutions are reliable back to about 40 to 50 Ma; beyond that, chaos in the Solar System limits tuning, except for the 405-kyr cycle. Precision also depends on how continuous the studied section is. Source: https://www.aanda.org/articles/aa/full_html/2011/08/aa16836-11/aa16836-11.html"
     },
     {
       "tid": 4,
@@ -617,7 +605,7 @@ QDB_EN[4] = {
         "Widespread oceanic anoxia"
       ],
       "c": 1,
-      "e": "The PETM manifests as rapid warming (+5-8°C in 20,000 years) and a massive negative δ¹³C excursion (-3 to -5‰). PETM: massive injection of isotopically light carbon in <20,000 years → abrupt warming. A key paleoclimatic analog."
+      "e": "The PETM involved about 5 to 7 °C of global warming and a strong negative δ¹³C excursion whose size varies between archives. The injection of light carbon lasted from a few thousand to a few tens of thousands of years: its exact duration remains debated. Source: https://www.whoi.edu/cms/files/mcinerney11arep_288486.pdf"
     },
     {
       "tid": 4,
@@ -642,7 +630,7 @@ QDB_EN[4] = {
       "q": "The ⁸⁷Sr/⁸⁶Sr curve of marine carbonates during the Cenozoic:",
       "opts": [
         "Decreases steadily from the start of the Cenozoic to the present",
-        "Is strictly identical to the benthic δ¹⁸O curve throughout the Cenozoic",
+        "Is identical to the benthic δ¹⁸O curve throughout the Cenozoic",
         "A steady fall since 66 Ma, linked to the end of continental erosion",
         "A rising trend through much of the later Cenozoic"
       ],
@@ -677,7 +665,7 @@ QDB_EN[4] = {
         "The geochemistry of rapakivi granites indicating intense intraplate magmatism"
       ],
       "c": 1,
-      "e": "Snowball Earth: (1) equatorial marine tillites, (2) cap carbonates (δ¹³C=-3 to -5‰), (3) recurrence of banded iron formations, (4) the SHURAM anomaly."
+      "e": "Evidence for Snowball Earth: marine tillites deposited at low latitudes, cap carbonates with negative δ¹³C and the return of banded iron formations. The Shuram excursion is younger (Ediacaran) and is not evidence for it."
     },
     {
       "tid": 4,
@@ -692,7 +680,7 @@ QDB_EN[4] = {
         "It corresponds to the very first major glaciation known in Earth's history"
       ],
       "c": 2,
-      "e": "The Great Oxidation Event (GOE, 2.4-2.3 Ga) resulted from oxygenic photosynthesis by cyanobacteria, which shifted the atmosphere from a reducing to an oxidizing state. Evidence: the disappearance of banded iron formations (BIF) and the appearance of red beds."
+      "e": "The GOE (around 2.4-2.3 Ga) resulted from oxygenic photosynthesis by cyanobacteria. Its best signature is the disappearance of mass-independent sulfur isotope fractionation. Banded iron formations, by contrast, persist until about 1.85 Ga. Source: https://pubs.usgs.gov/publication/70035961"
     },
     {
       "tid": 4,
@@ -707,7 +695,7 @@ QDB_EN[4] = {
         "Rapid Greenland warming episodes followed by more gradual cooling"
       ],
       "c": 3,
-      "e": "D-O events (about 25 during the last glacial period, mean periodicity ~1470 years) manifest as abrupt warmings of +10 to +16°C within a few decades in Greenland. They are linked to oscillations in the Atlantic Meridional Overturning Circulation (AMOC)."
+      "e": "About 25 D-O events are recognized in the last glacial period: abrupt Greenland warming within decades, then slower cooling, linked to the Atlantic overturning circulation (AMOC). The often-quoted 1,470-year periodicity is not statistically established. Source: https://cp.copernicus.org/articles/3/129/2007/"
     },
     {
       "tid": 4,
@@ -737,7 +725,7 @@ QDB_EN[4] = {
         "The Meishan GSSP"
       ],
       "c": 1,
-      "e": "The GSSP for the base of the Cambrian is fixed at Fortune Head (Newfoundland, Canada), at the first appearance of the trace fossil Treptichnus pedum, dated at 538.8 ± 0.2 Ma (ICS 2024 chart, revised from the former value of 541 Ma)."
+      "e": "The GSSP for the base of the Cambrian is fixed at Fortune Head (Newfoundland, Canada), with the trace fossil Treptichnus pedum as its marker. The ICS 2024 chart gives 538.8 ± 0.6 Ma, revised from 541 Ma. Source: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
     },
     {
       "tid": 4,
@@ -782,7 +770,7 @@ QDB_EN[4] = {
         "The appearance of the very first vascular land plants on the continents"
       ],
       "c": 2,
-      "e": "The Ordovician-Silurian extinction (second-largest in magnitude) had two pulses — glaciation (regression, cold-water anoxia) and deglaciation (transgression, thermal anoxia)."
+      "e": "The end-Ordovician extinction is classically described in two phases: the first linked to cooling and falling sea level, the second to deglaciation and the spread of oxygen-poor waters. This division remains debated. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6003337"
     },
     {
       "tid": 4,
@@ -812,7 +800,7 @@ QDB_EN[4] = {
         "The ICS officially ratified the Anthropocene as a new epoch in 2023"
       ],
       "c": 1,
-      "e": "The Anthropocene Working Group proposed Crawford Lake (Canada) as the GSSP in 2023 — but the ICS voted against ratification in March 2024, keeping the Holocene as the current epoch."
+      "e": "The Anthropocene Working Group proposed Crawford Lake (Canada) as the GSSP in 2023. In March 2024 the Subcommission on Quaternary Stratigraphy rejected the proposal, and the ICS and IUGS approved that vote. The Holocene remains the current epoch. Source: https://stratigraphy.org/news/152"
     },
     {
       "tid": 4,
@@ -872,7 +860,7 @@ QDB_EN[4] = {
         "Very ancient zircons and meteorites supplementing the sparse terrestrial record"
       ],
       "c": 3,
-      "e": "The Jack Hills zircon (4.404 ± 0.008 Ga, Valley et al., 2014) is the oldest known terrestrial material. The Hadean itself left behind practically no crustal rock."
+      "e": "A Jack Hills zircon (Australia) dated at 4.374 ± 0.006 Ga (Valley et al., 2014) is the oldest reliably dated piece of Earth's crust. Preserved Hadean rocks are extremely rare. Source: https://link.springer.com/article/10.1038/ngeo2075"
     },
     {
       "tid": 4,
@@ -919,7 +907,7 @@ QDB_EN[4] = {
         "The opening of the central Atlantic and the end-Triassic extinction"
       ],
       "c": 3,
-      "e": "CAMP (~201 Ma, >2×10⁶ km³): basalts emplaced during the breakup of Pangea. Correlated with the T/J extinction."
+      "e": "CAMP (~201 Ma, more than 10 million km², at least 3 million km³ of magma): basalts emplaced during the breakup of Pangea, at the time of the end-Triassic extinction. Source: https://link.springer.com/chapter/10.1007/978-3-319-68009-5_4"
     },
     {
       "tid": 4,
@@ -964,7 +952,7 @@ QDB_EN[4] = {
         "Measure geodetic variations in Earth's rotation"
       ],
       "c": 2,
-      "e": "The U-Th method (²³⁰Th/²³⁴U) on aragonitic corals dates 0 to 500,000 years with a precision of ±1 m and ±1000 years, by dating corals of known elevation. It is the basis of the Quaternary sea-level curve."
+      "e": "The ²³⁰Th/²³⁴U method dates corals back to about 500,000 years, with an uncertainty of around ± 1,000 years at 120,000 years for a well-preserved coral. The coral's elevation then indicates past sea level, once corrected for vertical motion and living depth. Source: https://authors.library.caltech.edu/42026"
     },
     {
       "tid": 4,
@@ -1069,7 +1057,7 @@ QDB_EN[4] = {
         "Its retroactive extension back to 3.6 Ma, encompassing the entire late and middle Pliocene"
       ],
       "c": 1,
-      "e": "In 2009, the ICS lowered the Neogene/Quaternary boundary to 2.588 Ma (the Gauss-Matuyama geomagnetic reversal), coinciding with the intensification of Northern Hemisphere glaciation, and incorporated the upper Pleistocene as well as the Holocene within the Quaternary."
+      "e": "In June 2009 the IUGS ratified lowering the base of the Quaternary and Pleistocene to that of the Gelasian (2.58 Ma), close to the Gauss-Matuyama reversal. The Gelasian thus moved from the Pliocene to the Pleistocene, whose base had been set at about 1.8 Ma. Source: https://quaternary.stratigraphy.org/definitions"
     },
     {
       "tid": 4,
@@ -1099,7 +1087,7 @@ QDB_EN[4] = {
         "The fossil content of volcanic ash to assign deposits to a biozone"
       ],
       "c": 0,
-      "e": "The geochemical fingerprints (volcanic glass) of major eruptions (Toba, Yellowstone, Campi Flegrei) allow correlations over thousands of km with sub-millennial precision."
+      "e": "Volcanic glass composition can link sites thousands of kilometers apart (Toba, Yellowstone, Campi Flegrei). Ash deposition is nearly instantaneous on geologic timescales, but its age keeps the uncertainty of the dating method."
     },
     {
       "tid": 4,
@@ -1114,7 +1102,7 @@ QDB_EN[4] = {
         "The closure of the Tethys Ocean and the formation of polar ice caps"
       ],
       "c": 0,
-      "e": "The CAMP (~200 Ma, 11 million km² of basalt) are contemporaneous with the T-J boundary. The correlation between the LIP and the T-J extinction is established by U-Pb dating of sills and flows (Schoene et al., 2010)."
+      "e": "The CAMP (~201 Ma, more than 10 million km²) was contemporaneous with the end-Triassic extinction. The link in time rests on U-Pb zircon dating (Schoene et al., 2010; Blackburn et al., 2013). Source: https://ui.adsabs.harvard.edu/abs/2013Sci...340..941B"
     },
     {
       "tid": 4,
@@ -1174,7 +1162,7 @@ QDB_EN[4] = {
         "Radioactive decay is slowing, which requires ages to be corrected"
       ],
       "c": 2,
-      "e": "GTS 2012 → GTS 2020 significantly modified the ages of many boundaries (e.g., the base of the Cambrian, from 542 to 538.8 Ma). The GTS 2024 edition (Gradstein et al.) has since updated several ages and incorporated GSSPs ratified since 2020."
+      "e": "The base of the Cambrian illustrates these revisions: 542 Ma in the 2004 timescale, 541 Ma in 2012 and 538.8 Ma in 2020. The boundary has not moved in the rock; only its dating changed. The ICS then publishes updated charts. Source: https://stratigraphy.org/ICSchart/ChangeLog2012-2024.txt"
     },
     {
       "tid": 4,
@@ -1200,13 +1188,13 @@ QDB_EN[4] = {
       "uid": "en-04-080",
       "q": "Astronomical cyclostratigraphy makes it possible to calibrate geologic time scales because:",
       "opts": [
-        "The sedimentation rate is strictly constant throughout the studied column",
+        "The sedimentation rate is constant throughout the studied column",
         "Sedimentary cycles can be matched to calculated variations in Earth’s orbit",
         "Sedimentary cycles follow magnetic reversals, which have a constant period",
         "Sedimentary cycles have the same thickness in all basins studied"
       ],
       "c": 1,
-      "e": "Astrochronology (Hinnov, Westerhold): sedimentary cycles correlated with Laskar's parameters → precision of 20-40 kyr for the Paleogene."
+      "e": "Sedimentary cycles are correlated with Laskar's orbital solutions, reliable back to about 40 to 50 Ma. For older sections, the most stable cycle, the 405-kyr eccentricity cycle, is mainly used. Source: https://www.aanda.org/articles/aa/full_html/2011/08/aa16836-11/aa16836-11.html"
     },
     {
       "tid": 4,
@@ -1221,7 +1209,7 @@ QDB_EN[4] = {
         "Trilobite fossils, abundant in Precambrian series"
       ],
       "c": 1,
-      "e": "In the absence of macroscopic fossils, the Archean is correlated mainly by U-Pb zircon geochronology, isotopic geochemistry (Sm-Nd, Lu-Hf), and magnetostratigraphy."
+      "e": "In the absence of usable fossils, the Archean is correlated mainly by U-Pb zircon geochronology and isotopic geochemistry (Sm-Nd, Lu-Hf)."
     },
     {
       "tid": 4,
@@ -1232,11 +1220,11 @@ QDB_EN[4] = {
       "opts": [
         "The melting temperature of the pluton from the outer shape of the zircons",
         "The burial depth of the sediment from the color of the zircons",
-        "The growth zones of a crystal, distinguishing inherited cores, metamorphic overgrowths, and magmatic rims",
+        "Very small age differences between carefully selected zircon fractions",
         "The depositional age of the sediment via U-Pb dating of detrital zircons in sandstones and arkoses"
       ],
       "c": 2,
-      "e": "The CA-ID-TIMS method distinguishes the growth zones of a zircon (inherited cores, magmatic and metamorphic growth) with a precision of ±0.1-0.5 Myr. CA-ID-TIMS: after chemical abrasion, reveals inherited cores, primary magmatic growth, and metamorphic overgrowths. Detail: The growth zones of a crystal, distinguishing inherited cores, metamorphic overgrowths (mantle), and magmatic rims."
+      "e": "CA-ID-TIMS can provide very precise U-Pb ages on zircon grains or fragments. Distinguishing growth zones requires prior imaging and suitable sampling. On its own it is not a method for mapping cores and rims."
     },
     {
       "tid": 4,
@@ -1254,19 +1242,16 @@ QDB_EN[4] = {
       "e": "Benthic δ¹⁸O = f(T°) + f(δ¹⁸O_seawater) = f(T°) + f(ice volume). Deconvolution required (Mg/Ca)."
     },
     {
-      "tid": 4,
-      "lvl": 4,
-      "idx": 4,
-      "uid": "en-04-084",
-      "q": "The GEOCARB carbon-cycle model predicts CO₂ levels during the Cretaceous of:",
+      "uid": "en-04-099",
+      "q": "In U-Pb dating of detrital zircons, what does the youngest cluster of concordant grains give?",
       "opts": [
-        "Similar to present-day levels, around 420 ppm of atmospheric CO₂",
-        ">10,000 ppm CO₂: an Archean-level (~4 Ga) concentration, far predating the Cretaceous",
-        "<100 ppm CO₂: a level comparable to the Quaternary glaciations (Würm: 180 ppm), markedly lower",
-        "~1000-2000 ppm, i.e., 2 to 5 times present-day levels, consistent with geochemical proxies"
+        "A minimum age for the source rock",
+        "A maximum age for sediment deposition",
+        "The exact duration of river transport",
+        "The burial temperature of the basin"
       ],
-      "c": 3,
-      "e": "GEOCARB III: Cretaceous = ~1000-2000 ppm CO₂. Consistent with the elevated temperatures and the absence of permanent polar ice caps."
+      "c": 1,
+      "e": "A sediment cannot be older than the grains it contains. It can be much younger than them if no contemporaneous volcanism supplied zircons."
     },
     {
       "tid": 4,
@@ -1305,8 +1290,8 @@ QDB_EN[4] = {
       "uid": "en-04-087",
       "q": "The molecular clock problem in paleontology consists of:",
       "opts": [
-        "The mutation rate is strictly identical for all genes and lineages",
-        "Fossils systematically give older ages than molecular estimates",
+        "The mutation rate is identical for all genes and lineages",
+        "Fossil ages that are older than most of the molecular estimates",
         "Constant sedimentation rates making fossils unnecessary",
         "Variable evolutionary rates requiring independent calibrations"
       ],
@@ -1401,7 +1386,7 @@ QDB_EN[4] = {
         "That the Silurian is generally very poor in preserved marine fossils"
       ],
       "c": 0,
-      "e": "The Silurian radiation (Rhuddanian-Aeronian, ~443-440 Ma) is one of the fastest documented — it illustrates the concept of the 'creative destruction' of extinctions in evolution."
+      "e": "After the extinction, the Silurian recovery began in the Rhuddanian and Aeronian, between 443.1 and 438.6 Ma on the ICS 2024 chart. It shows survivors diversifying into vacated niches. Source: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
     },
     {
       "tid": 4,
@@ -1416,7 +1401,7 @@ QDB_EN[4] = {
         "Biostratigraphy, magnetostratigraphy, chemostratigraphy and cyclostratigraphy"
       ],
       "c": 3,
-      "e": "The integrated approach is the norm in major IODP projects and in constructing the GTS — it makes it possible to achieve sub-millennial resolution over certain intervals of the Cenozoic."
+      "e": "Combining several methods allows cross-checking and helps reveal gaps. In favorable Cenozoic marine sections, resolution reaches the scale of orbital cycles, a few tens of thousands of years."
     },
     {
       "tid": 4,
@@ -1425,7 +1410,7 @@ QDB_EN[4] = {
       "uid": "en-04-095",
       "q": "The correlation between LIPs and mass extinctions is statistically robust but mechanistically incomplete because:",
       "opts": [
-        "All LIPs systematically cause mass extinctions of the same measured magnitude",
+        "All LIPs cause mass extinctions of the same magnitude",
         "Effects depend on the scale and rate of emissions and the vulnerability of ecosystems",
         "Basalts are too gas-poor to change the composition of the atmosphere",
         "The identified eruptions occurred tens of millions of years after the crises"

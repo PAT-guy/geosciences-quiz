@@ -42,7 +42,7 @@ QDB[15] = {
       "opts": [
         "La magnitude varie selon le lieu d'observation, alors que l'intensité est une valeur unique calculée au foyer",
         "La magnitude caractérise la source, l’intensité les effets en un lieu donné",
-        "Les deux termes sont strictement synonymes et interchangeables dans la littérature sismologique",
+        "Les deux termes sont synonymes et interchangeables dans la littérature sismologique",
         "La magnitude décrit les dégâts en un lieu, l’intensité l’énergie à la source"
       ],
       "c": 1,
@@ -118,7 +118,7 @@ QDB[15] = {
         "Associé éruption, cendres et lahars"
       ],
       "c": 1,
-      "e": "Le séisme du 1er novembre 1755 (magnitude estimée 8,5-9) a provoqué secousses, incendies et tsunami à Lisbonne, inspirant notamment Voltaire et Kant sur la question du mal et des catastrophes naturelles."
+      "e": "Le séisme du 1er novembre 1755 a provoqué secousses, incendies et tsunami à Lisbonne, et nourri la réflexion de Voltaire et de Kant. Faute d'instruments, sa magnitude reste très incertaine : les estimations vont d'environ 7,7 à 9. Source : https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
     }
   ],
   "1": [
@@ -126,7 +126,7 @@ QDB[15] = {
       "uid": "fr-15-001",
       "q": "L'aléa sismique se distingue du risque sismique car :",
       "opts": [
-        "Aléa et risque sont deux termes strictement synonymes, employés indifféremment dans la réglementation parasismique française",
+        "Aléa et risque sont deux termes synonymes, employés indifféremment dans la réglementation parasismique française",
         "L’aléa décrit les pertes humaines et matérielles ; le risque désigne la magnitude maximale d’une faille",
         "L’aléa décrit la probabilité d’un mouvement du sol ; le risque intègre aussi l’exposition et la vulnérabilité",
         "L'aléa est calculé a posteriori, une fois les dégâts du séisme observés et quantifiés sur le terrain"
@@ -164,7 +164,7 @@ QDB[15] = {
       "opts": [
         "Modifiant l’inclinaison de l’axe terrestre et donc la durée des saisons dans l’hémisphère sud",
         "Modifiant la vitesse des plaques et donc la fréquence des séismes autour du Pacifique",
-        "Réduisant systématiquement le risque volcanique en abaissant la pression sur les réservoirs magmatiques profonds",
+        "Modifiant la pression sur les réservoirs magmatiques profonds, ce qui réduit le risque volcanique mondial",
         "Modifiant les précipitations et donc certains risques de glissement, crue ou sécheresse selon la région"
       ],
       "c": 3,
@@ -180,7 +180,7 @@ QDB[15] = {
         "Une carte d'aléa naturel réglementaire, annexée au plan local d'urbanisme et opposable aux tiers"
       ],
       "c": 1,
-      "e": "Le PCS (obligatoire pour les communes avec PPRN approuvé) définit les chaînes d'alerte, les postes de commandement et les modalités d'évacuation."
+      "e": "Le PCS organise l'alerte, les postes de commandement et l'évacuation. Obligatoire dans les communes dotées d'un PPRN ou d'un PPI, il a été étendu par la loi du 25 novembre 2021 à d'autres communes exposées, par exemple au risque volcanique, cyclonique, sismique ou d'incendie de forêt. Source : https://www.banquedesterritoires.fr/les-nouveaux-contours-des-plans-communaux-et-intercommunaux-de-sauvegarde-connus"
     },
     {
       "uid": "fr-15-011",
@@ -188,7 +188,7 @@ QDB[15] = {
       "opts": [
         "Des cartes géologiques et pédologiques, puis des plans de gestion des forêts",
         "Des cartes d’aléa et de risque d’inondation, puis des plans de gestion des risques",
-        "L'interdiction totale et systématique de toute construction nouvelle en plaine inondable, quelle que soit la zone",
+        "L'interdiction de toute construction nouvelle dans l'ensemble des plaines inondables",
         "Des relevés de qualité de l’eau, puis des plans de réduction des nitrates"
       ],
       "c": 1,
@@ -273,7 +273,7 @@ QDB[15] = {
         "La résistance mécanique maximale des structures face aux sollicitations sismiques ou hydrauliques",
         "L'absence totale de vulnérabilité d'un territoire face à l'ensemble des aléas naturels possibles",
         "Absorber un choc, s’adapter et rétablir les fonctions essentielles",
-        "La probabilité nulle d'occurrence d'un aléa naturel sur un territoire donné, quelle que soit l'échelle de temps"
+        "La probabilité d'occurrence d'un aléa naturel sur un territoire et une durée donnés"
       ],
       "c": 2,
       "e": "La résilience (Holling 1973) va au-delà de la résistance — elle inclut l'absorption, l'adaptation et la transformation du système post-catastrophe (Sendai Framework)."
@@ -295,12 +295,12 @@ QDB[15] = {
       "q": "Le paradoxe de l'effet des digues (levee effect) désigne :",
       "opts": [
         "La digue accélère l’érosion du littoral situé en aval",
-        "Les digues accélèrent systématiquement les crues en aval en concentrant le débit du cours d'eau canalisé",
+        "Les digues accélèrent les crues en aval en concentrant le débit du cours d'eau canalisé",
         "La protection favorise l’installation d’enjeux exposés à un risque résiduel",
         "La digue réduit la valeur des terrains situés derrière elle"
       ],
       "c": 2,
-      "e": "White (1945) a décrit ce paradoxe : les protections physiques créent un sentiment de sécurité qui attire l'urbanisation — quand la protection est dépassée, les dommages sont catastrophiques (Nouvelle-Orléans 2005)."
+      "e": "Gilbert White (1945) a montré que la confiance dans les ouvrages peut accroître les dommages : la protection attire les constructions, et le bilan s'aggrave quand elle est dépassée (Nouvelle-Orléans, 2005). Tobin (1995) a popularisé l'expression « levee effect ». Source : https://biotech.law.lsu.edu/climate/docs/Human_Adj_Floods_White.pdf"
     },
     {
       "uid": "fr-15-028",
@@ -338,7 +338,7 @@ QDB[15] = {
         "Des mesures de vent, de pression et de houle"
       ],
       "c": 0,
-      "e": "Après le tsunami de 2004 (228 000 morts), le système d'alerte IOC-UNESCO a été déployé — les modèles calculent les temps d'arrivée et hauteurs en <10 minutes."
+      "e": "Le tsunami de 2004 a fait plus de 227 000 morts. Le système d'alerte de l'océan Indien, coordonné par la COI-UNESCO, a été lancé en 2005. Les scénarios calculés à l'avance permettent de diffuser une première information en quelques minutes. Source : https://reliefweb.int/report/world/unesco-builds-global-tsunami-resilience-20-years-progress-early-warning-systems"
     },
     {
       "uid": "fr-15-029",
@@ -356,7 +356,7 @@ QDB[15] = {
       "uid": "fr-15-030",
       "q": "Sur l'échelle de magnitude, une augmentation d'une unité correspond approximativement à :",
       "opts": [
-        "Une énergie libérée multipliée par 10, quelle que soit la magnitude considérée",
+        "Une énergie libérée multipliée par 10",
         "Une énergie libérée multipliée par environ 31,6",
         "Une énergie libérée simplement doublée, selon une relation linéaire",
         "Une amplitude d'onde multipliée par 31,6, sans lien avec l'énergie libérée"
@@ -458,7 +458,7 @@ QDB[15] = {
         "Dix zones fondées sur le découpage des anciennes régions"
       ],
       "c": 1,
-      "e": "Le zonage distingue 5 niveaux (de 1, très faible, à 5, forte, notamment aux Antilles), conditionnant l'application des règles Eurocode 8 selon la catégorie d'importance du bâtiment."
+      "e": "Le zonage distingue cinq niveaux, de 1 (très faible) à 5 (forte, aux Antilles). Il détermine, avec la catégorie d'importance du bâtiment, les règles parasismiques applicables. Source : https://www.ecologie.gouv.fr/politiques-publiques/tremblements-terre-seismes-france"
     },
     {
       "uid": "fr-15-039",
@@ -518,7 +518,7 @@ QDB[15] = {
         "Les inclinomètres, le GPS différentiel, l'extensomètre et l'InSAR pour détecter les prémices de rupture"
       ],
       "c": 3,
-      "e": "Le glissement de Grand Ilet (La Réunion) est suivi par >50 capteurs GPS et InSAR — les déplacements de 1–20 cm/mois précèdent les crises de déformation plus rapides. Précision : Les inclinomètres, le GPS différentiel, l'extensomètre et l'InSAR (PSInSAR) pour détecter les prémices de rupture."
+      "e": "Le glissement de Grand Îlet, à La Réunion, est l'un des plus grands glissements actifs suivis par GNSS : les vitesses mesurées vont d'environ 2 cm/an à l'intérieur de la masse à 52 cm/an à son pied. Une accélération peut annoncer une phase de rupture. Source : https://meetingorganizer.copernicus.org/EGU2014/EGU2014-9822.pdf"
     },
     {
       "uid": "fr-15-044",
@@ -527,10 +527,10 @@ QDB[15] = {
         "Des différences d’altitude et de température",
         "La saturation en eau des alluvions, provoquant une liquéfaction généralisée du sous-sol",
         "Des contrastes de vitesse et des résonances",
-        "La liquéfaction généralisée des sables lâches saturés, indépendamment de la géométrie du bassin"
+        "La liquéfaction généralisée des sables lâches saturés"
       ],
       "c": 2,
-      "e": "Mexico (M8,1, 1985) : les immeubles de 8–14 étages ont résonné avec la période naturelle du lac Texcoco (~2 s) — 9 000 morts. Prototype de l'amplification de bassin."
+      "e": "Mexico (Mw 8,0, 1985) : les argiles de l'ancien lac de Texcoco ont amplifié des ondes de période proche de 2 s, à plus de 350 km de la source. Les immeubles de hauteur moyenne, de période voisine, ont le plus souffert. Le bilan humain varie fortement selon les sources. Source : https://earthquake.usgs.gov/earthquakes/eventpage/usp0002jwe/impact"
     },
     {
       "uid": "fr-15-045",
@@ -564,11 +564,11 @@ QDB[15] = {
       "opts": [
         "Déterminer la magnitude maximale attendue sur les failles actives proches du site",
         "Adapter le mouvement de calcul aux propriétés du terrain",
-        "Fixer la durée de vie réglementaire des ouvrages, indépendamment de leur usage",
+        "Fixer la durée de vie réglementaire des ouvrages",
         "Fixer la hauteur des bâtiments selon leur année de construction"
       ],
       "c": 1,
-      "e": "La catégorie de sol, définie notamment via la vitesse moyenne des ondes de cisaillement Vs30, module l'amplitude et la forme du spectre de réponse de dimensionnement (effet de site)."
+      "e": "La vitesse moyenne des ondes de cisaillement sur 30 m (Vs30) est le principal critère. La classe de sol modifie l'amplitude et la forme du spectre de calcul. Les classes spéciales S1 et S2 de l'EN 1998-1 exigent une étude propre au site. Source : https://rapidn.jrc.ec.europa.eu/property/ec8-ground-type"
     },
     {
       "uid": "fr-15-048",
@@ -671,7 +671,7 @@ QDB[15] = {
       "q": "Le facteur de sécurité FS d'une pente par la méthode de Bishop simplifiée indique :",
       "opts": [
         "FS < 1 = stable, FS = 1 = stabilité maximale, FS > 1,3–1,5 = rupture (selon la pluie et la saison)",
-        "FS < 2 indique systématiquement la rupture imminente de la pente étudiée",
+        "FS < 2 indique la rupture imminente de la pente étudiée",
         "FS est une grandeur adimensionnelle, dépourvue de tout seuil de référence normatif",
         "FS < 1 = rupture, FS = 1 = état limite, FS > 1,3–1,5 = stable (selon usage et importance de l'ouvrage)"
       ],
@@ -712,7 +712,7 @@ QDB[15] = {
         "La réponse spectrale du sol en fonction de la fréquence des ondes sismiques incidentes"
       ],
       "c": 0,
-      "e": "L'analyse de Newmark intègre le double de l'accélérogramme sismique > Ac pour calculer les déplacements permanents — utile pour les barrages et remblais parasismiques."
+      "e": "L'analyse de Newmark intègre deux fois la part de l'accélérogramme qui dépasse l'accélération critique Ac, ce qui donne un déplacement permanent. Elle sert surtout pour les barrages et les remblais."
     },
     {
       "uid": "fr-15-060",
@@ -736,7 +736,7 @@ QDB[15] = {
         "Suivre à la seconde près les chutes de blocs avec une précision de quelques centimètres"
       ],
       "c": 0,
-      "e": "SBAS sur des centaines d'images Sentinel-1 a permis d'inventorier des milliers de glissements actifs inconnus à l'échelle mondiale."
+      "e": "La méthode SBAS combine de nombreuses images radar, par exemple Sentinel-1, pour suivre des mouvements lents. Elle fonctionne mal sous une végétation dense, sur des pentes mal orientées par rapport au satellite ou lors de mouvements rapides."
     },
     {
       "uid": "fr-15-062",
@@ -748,7 +748,7 @@ QDB[15] = {
         "Des mesures de radon dans la galerie, des relevés de végétation sur le parement et une étude du trafic voisin"
       ],
       "c": 2,
-      "e": "La réglementation CTPB impose une procédure d'inspection post-séisme en fonction des PGA mesurés — les piézomètres détectent une éventuelle montée des pressions interstitielles."
+      "e": "Les accéléromètres renseignent sur la secousse subie par l'ouvrage, les piézomètres sur une éventuelle montée des pressions interstitielles. Ces mesures orientent l'inspection qui suit un séisme."
     },
     {
       "uid": "fr-15-063",
@@ -770,7 +770,7 @@ QDB[15] = {
       "opts": [
         "La décroissance temporelle du taux de répliques après un séisme principal, selon n(t) = K/(t+c)^p",
         "La relation entre la magnitude du choc principal et le nombre total de répliques attendues",
-        "La distribution spatiale des répliques autour de l'épicentre, indépendamment du temps",
+        "La distribution spatiale des répliques autour de l'épicentre",
         "La probabilité qu'un séisme principal soit précédé par des chocs précurseurs identifiables"
       ],
       "c": 0,
@@ -830,7 +830,7 @@ QDB[15] = {
       "opts": [
         "Un séisme peut modifier l'état de contrainte sur des failles voisines, avançant ou retardant leur rupture future",
         "Un séisme peut modifier la composition des roches de la faille, augmentant leur densité et leur aimantation",
-        "Les ondes sismiques transfèrent systématiquement leur énergie totale aux structures bâties environnantes",
+        "Les ondes sismiques transfèrent leur énergie totale aux structures bâties environnantes",
         "La profondeur du foyer détermine le coefficient de frottement de la faille rompue"
       ],
       "c": 0,
@@ -906,7 +906,7 @@ QDB[15] = {
         "Le silence sismique ne prouve pas une accumulation de contrainte"
       ],
       "c": 3,
-      "e": "La prévision basée sur les lacunes a échoué (Parkfield : prévision 1988 → M6 en 2004). Le comportement asismique et la variabilité des cycles sismiques compliquent la prévision."
+      "e": "À Parkfield (Californie), l'USGS avait annoncé en 1985 un séisme de magnitude 6 environ avant 1993 ; il s'est produit en septembre 2004. Le glissement asismique et l'irrégularité des cycles compliquent ce type de prévision. Source : https://earthquake.usgs.gov/learn/parkfield/"
     },
     {
       "uid": "fr-15-076",
@@ -914,7 +914,7 @@ QDB[15] = {
       "opts": [
         "Une hauteur de vague calculée pour un scénario extrême, avec une source dont les paramètres sont fixés",
         "Des probabilités de dépassement tenant compte des sources et des incertitudes représentées dans le modèle",
-        "Ignorant systématiquement les tsunamis d'origine non sismique, comme les glissements sous-marins ou les éruptions volcaniques",
+        "Ignorant les tsunamis d'origine non sismique, comme les glissements sous-marins ou les éruptions volcaniques",
         "Des heures d’arrivée calculées à partir des marées, avec une bathymétrie supposée plane et horizontale"
       ],
       "c": 1,
@@ -939,7 +939,7 @@ QDB[15] = {
         "Le changement climatique n'affecte que la fréquence et l'intensité des épisodes de sécheresse, sans lien avec les autres aléas",
         "Le climat modifie certains aléas et les conditions d’exposition",
         "Le climat modifie la vitesse des plaques et l’âge des failles",
-        "L'amplification des aléas naturels par le réchauffement est parfaitement uniforme à l'échelle mondiale, sans variation régionale"
+        "L'amplification des aléas naturels par le réchauffement est uniforme à l'échelle mondiale"
       ],
       "c": 1,
       "e": "La déglaciation modifie les contraintes isostatiques et peut réactiver des failles (Islande, Scandinavie). Les inondations et glissements sont clairement amplifiés par l'intensification du cycle hydrologique."
@@ -954,7 +954,7 @@ QDB[15] = {
         "Un plan de protection reposant sur des barrières physiques construites en amont du massif volcanique actif"
       ],
       "c": 0,
-      "e": "Le Piano Nazionale per la Gestione dell'Emergenza Vesuvio (INGV) coordonne l'évacuation de la zone rouge (18 communes, environ 700 000 personnes) — le plus grand plan d'évacuation volcanique au monde."
+      "e": "Le plan national de la Protection civile italienne prévoit l'évacuation préventive de la zone rouge du Vésuve : 25 communes et près de 700 000 habitants, contre 18 communes dans le plan de 2001. L'INGV assure la surveillance du volcan. Source : https://www.protezionecivile.gov.it/en/approfondimento/national-civil-protection-plan-volcanic-risk-vesuvius/"
     }
   ]
 };

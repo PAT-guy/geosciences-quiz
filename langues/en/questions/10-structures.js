@@ -145,40 +145,34 @@ QDB_EN[10] = {
         "The direction perpendicular to stretching, parallel to the foliation plane",
         "The direction of maximum stretching recorded by the rock",
         "The direction of the intermediate stress σ2, neither maximum σ1 nor minimum σ3",
-        "The orientation of the main foliation, regardless of the sense of shear"
+        "The orientation of the main foliation"
       ],
       "c": 1,
       "e": "A lineation alone does not give movement sense. Its relationship to transport and the finite-strain X axis depends on deformation mechanism and history."
     },
     {
-      "tid": 10,
-      "lvl": 0,
-      "idx": 10,
-      "uid": "en-10-011",
-      "q": "A normal fault results from a tectonic regime:",
+      "uid": "en-10-063",
+      "q": "How does a strike-slip fault move?",
       "opts": [
-        "In compression, where blocks converge and the crust thickens locally",
-        "Extension, with the hanging wall moving down relative to the footwall",
-        "In strike-slip, where blocks slide horizontally along a vertical plane",
-        "In continental collision, where blocks shorten and thicken"
+        "The blocks slide horizontally past each other",
+        "The hanging wall drops along a steep plane",
+        "The hanging wall climbs over the footwall",
+        "The two blocks move apart, leaving a gap"
       ],
-      "c": 1,
-      "e": "In an extensional regime (rift, ridge), σ1 is vertical (rock overburden weight) and σ3 is horizontal — normal faults dip at ~60° and accommodate lithospheric thinning."
+      "c": 0,
+      "e": "The movement is parallel to the strike of the fault. The San Andreas Fault is a right-lateral example: seen from one side, the opposite block moves to the right."
     },
     {
-      "tid": 10,
-      "lvl": 0,
-      "idx": 11,
-      "uid": "en-10-012",
-      "q": "An anticlinal fold is defined by:",
+      "uid": "en-10-064",
+      "q": "What is the hinge of a fold?",
       "opts": [
-        "A downward convex curvature of the beds, with the youngest in the core (syncline)",
-        "Strictly horizontal beds, unaffected by tectonic deformation",
-        "Beds tilted to vertical, without curvature or periclinal closure",
-        "An upward convex curvature of the beds, with the oldest beds found in the core"
+        "The flat part between two neighboring folds",
+        "The line of maximum curvature of a folded surface",
+        "The fault that cuts the fold into two halves",
+        "The angle between the fold and the north"
       ],
-      "c": 3,
-      "e": "The anticline has its core (hinge) arched upward — the oldest beds are at the center (anticline axis = core of the oldest strata)."
+      "c": 1,
+      "e": "The hinge joins the two limbs. The surface connecting the hinges of successive beds is the axial surface, whose dip helps classify the fold."
     },
     {
       "tid": 10,
@@ -220,7 +214,7 @@ QDB_EN[10] = {
         "Rocks are in partial melting, forming a magma capable of flowing without rupture",
         "Loading exceeds rock strength under conditions favoring brittle failure",
         "The local temperature exceeds the solidus, resulting in viscous behavior",
-        "Pressure exceeds 2 GPa, regardless of temperature or strain rate"
+        "Pressure exceeds 2 GPa"
       ],
       "c": 1,
       "e": "The brittle-ductile transition (seismogenic zone) corresponds to ~300-350°C for granitic rocks — above this, deformation is accommodated by plastic flow."
@@ -325,8 +319,8 @@ QDB_EN[10] = {
       "q": "What does a balanced cross-section check when length- and area-conservation assumptions apply?",
       "opts": [
         "Bed lengths and section areas stay constant before and after deformation",
-        "The section remains strictly planar and vertical throughout its construction",
-        "The beds remain horizontal in the section, regardless of the deformation",
+        "The section remains planar and vertical throughout its construction on paper",
+        "The beds remain horizontal in the section",
         "Layer thickness and dip remain identical before and after deformation"
       ],
       "c": 0,
@@ -408,19 +402,16 @@ QDB_EN[10] = {
       "e": "Tectonic inversion (e.g., Paris Basin, Pyrenees, North Sea under compression) reactivates normal faults as reverse faults — inversion anticline axes host numerous petroleum traps."
     },
     {
-      "tid": 10,
-      "lvl": 1,
-      "idx": 7,
-      "uid": "en-10-028",
-      "q": "Stretching lineation in a shear zone indicates:",
+      "uid": "en-10-061",
+      "q": "In a ductile shear zone, what are S-C structures used for?",
       "opts": [
-        "The direction of maximum stretching recorded by the rock",
-        "The direction of maximum compression, perpendicular to the shear plane",
-        "The orientation of the main foliation, regardless of the transport direction",
-        "The direction perpendicular to the main shear plane of the ductile zone"
+        "Measuring the depth of the Moho",
+        "Dating the onset of sedimentation",
+        "Calculating the porosity of the rock",
+        "Determining the sense of shear"
       ],
-      "c": 0,
-      "e": "A lineation alone does not give movement sense. Its relationship to transport and the finite-strain X axis depends on deformation mechanism and history."
+      "c": 3,
+      "e": "S planes (schistosity) are oblique to C planes (shear). The direction of this obliquity gives the sense of movement, provided the section is parallel to the lineation and perpendicular to the foliation."
     },
     {
       "tid": 10,
@@ -494,7 +485,7 @@ QDB_EN[10] = {
         "The apparent bed thickness constant, but modifies the true thickness through differential stretching",
         "By relative slip along bedding planes",
         "The apparent thickness of the beds, measured in the direction of maximum fold shortening",
-        "A perfectly elliptical profile shape for all competent and incompetent levels of the fold"
+        "An elliptical profile shape for all competent and incompetent levels of the fold"
       ],
       "c": 1,
       "e": "Flexural-slip folding involves interbed displacement, primarily along bedding surfaces."
@@ -515,19 +506,16 @@ QDB_EN[10] = {
       "e": "A lineation alone does not give movement sense. Its relationship to transport and the finite-strain X axis depends on deformation mechanism and history."
     },
     {
-      "tid": 10,
-      "lvl": 2,
-      "idx": 4,
-      "uid": "en-10-035",
-      "q": "Pseudotachylytes are rocks formed by:",
+      "uid": "en-10-062",
+      "q": "In a fault zone, what distinguishes a cataclasite from a mylonite?",
       "opts": [
-        "Hydrothermal recrystallization along faults at high P-T in deep subduction zones",
-        "Contact metamorphism around a basaltic intrusion crossing a pre-existing fault zone",
-        "Pressure solution along stylolite joints in compacted limestones",
-        "Frictional melting during an earthquake, producing a glassy vein on the fault plane"
+        "Cataclasite results from deposition, mylonite from evaporation",
+        "Cataclasite forms in seawater, mylonite in a lake",
+        "Cataclasite contains fossils, mylonite gas bubbles",
+        "Cataclasite results mainly from fracturing, mylonite from creep"
       ],
       "c": 3,
-      "e": "Pseudotachylytes: seismic friction → local T° > 1000°C → melting → glass → vein injection. Indicator of paleoearthquakes."
+      "e": "Cataclasite forms in the brittle upper crust. Mylonite forms deeper, where minerals such as quartz deform in a ductile way and recrystallize."
     },
     {
       "tid": 10,
@@ -676,7 +664,7 @@ QDB_EN[10] = {
         "The temperature T of the crust according to an exponential law: W ∝ exp(−T/T₀) (T₀ ≈ 300°C)",
         "The rupture length of the last major earthquake on the fault according to Wells & Coppersmith (1994)",
         "The cumulative displacement D on the fault following a power law: W ∝ D^n (n ≈ 0.5-1)",
-        "The age of the fault: older faults have wider zones of influence regardless of displacement"
+        "The age of the fault: older faults have wider zones of influence"
       ],
       "c": 2,
       "e": "Damage zone width W ∝ D^n (Faulkner 2011). For D = 10 km → W ≈ 1 km. Includes secondary fractures, veins, breccias."
@@ -885,7 +873,7 @@ QDB_EN[10] = {
       "uid": "en-10-059",
       "q": "Active fault segmentation is important for seismic hazard because:",
       "opts": [
-        "Each segment systematically produces earthquakes of identical, predictable magnitude",
+        "Each segment produces earthquakes of identical, predictable magnitude",
         "Segment length sets the recurrence interval, which is identical for faults in the same region",
         "Boundaries between segments produce the earthquakes, while the segments slip without shaking",
         "Rupture size depends on which segments break together"

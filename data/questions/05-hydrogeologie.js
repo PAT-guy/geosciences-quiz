@@ -65,8 +65,8 @@ QDB[5] = {
       "q": "Un puits artésien est un puits où :",
       "opts": [
         "L'eau ne remonte pas jusqu'au toit de la couche aquifère, même en régime captif",
-        "L'eau y est nécessairement salée en raison du confinement prolongé de la nappe",
-        "L'eau doit systématiquement être pompée pour atteindre la surface, la charge n'étant pas suffisante",
+        "L'eau y est salée en raison du confinement prolongé de la nappe",
+        "L'eau doit être pompée pour atteindre la surface, car la charge de l'aquifère captif est insuffisante",
         "L'eau remonte spontanément car la pression de l'aquifère captif dépasse la pression atmosphérique"
       ],
       "c": 3,
@@ -181,16 +181,16 @@ QDB[5] = {
       "e": "La recharge (infiltration efficace) dépend des précipitations, de l'évapotranspiration, de la perméabilité des sols et de la géologie de la zone non saturée."
     },
     {
-      "uid": "fr-05-016",
-      "q": "La zone non saturée (vadose zone) se caractérise par :",
+      "uid": "fr-05-085",
+      "q": "Comment appelle-t-on la surface où la pression de l'eau est égale à la pression atmosphérique dans une nappe libre ?",
       "opts": [
-        "Des pores saturés en eau, avec une pression d’eau supérieure à l’atmosphère",
-        "Des pores partiellement remplis d'eau et d'air, avec une pression d'eau négative",
-        "Une absence totale d'écoulement de l'eau, celle-ci restant immobile dans les pores",
-        "Des pores remplis de gaz sous pression, avec une eau présente sous forme de glace"
+        "La surface libre de la nappe",
+        "Le toit de l'aquifère captif",
+        "La base de la zone altérée",
+        "La surface d'inondation maximale"
       ],
-      "c": 1,
-      "e": "La zone vadose est le siège des processus d'infiltration, d'évapotranspiration et de rétention capillaire — elle filtre les polluants avant qu'ils n'atteignent la nappe. Précision : Des pores partiellement remplis d'eau et d'air, avec une pression d'eau négative (succion)."
+      "c": 0,
+      "e": "Au-dessus se trouve la zone non saturée, au-dessous la zone saturée. Dans un puits peu profond ouvert dans une nappe libre, le niveau de l'eau indique la position de cette surface."
     },
     {
       "uid": "fr-05-017",
@@ -363,16 +363,16 @@ QDB[5] = {
       "e": "Un faciès Na–Cl ne suffit pas à démontrer un âge élevé : intrusion saline, dissolution d’évaporites et mélanges peuvent aussi le produire."
     },
     {
-      "uid": "fr-05-031",
-      "q": "La transmissivité T d'un aquifère est définie par :",
+      "uid": "fr-05-082",
+      "q": "Qu'est-ce que le cône de rabattement autour d'un puits ?",
       "opts": [
-        "T = K / b, avec K la conductivité hydraulique et b l'épaisseur saturée de l'aquifère",
-        "T = K × i × b, avec K la conductivité hydraulique, i le gradient hydraulique et b l'épaisseur saturée",
-        "T = K × b, le produit de la conductivité hydraulique K par l'épaisseur saturée b (en m²/s)",
-        "T = Q / (b × i), avec Q le débit, b l'épaisseur saturée et i le gradient hydraulique"
+        "La partie du tubage percée de fentes en face de l'aquifère",
+        "Le dépôt de sable accumulé au fond du puits après sa mise en service",
+        "La zone où le niveau de la nappe est abaissé par le pompage",
+        "La montée du niveau de la nappe après un épisode pluvieux intense"
       ],
       "c": 2,
-      "e": "T conditionne le débit exploitable par un puits : Q = T × 2π × Δh / ln(R/r) (formule de Thiem à l'état stationnaire)."
+      "e": "Le rabattement est maximal au puits et décroît avec la distance. Il s'étend tant que le pompage n'est pas équilibré par une alimentation, et peut affecter des puits voisins."
     },
     {
       "uid": "fr-05-032",
@@ -463,9 +463,9 @@ QDB[5] = {
       "q": "Quel rôle les zones humides peuvent-elles jouer dans les échanges avec les nappes ?",
       "opts": [
         "Des échanges avec la nappe : alimentation ou drainage selon le contexte hydraulique",
-        "Elles augmentent systématiquement le ruissellement de surface vers les cours d'eau",
+        "Elles augmentent le ruissellement de surface vers les cours d'eau",
         "Un blocage des échanges : leur fond étanche isole la nappe des eaux de surface",
-        "Elles réduisent systématiquement la recharge des aquifères sous-jacents en imperméabilisant les sols"
+        "Un simple stockage de l'eau de pluie, sans contact hydraulique avec les aquifères voisins"
       ],
       "c": 0,
       "e": "Une zone humide peut recevoir l’eau souterraine, alimenter la nappe ou alterner entre ces fonctions selon les gradients et la saison."
@@ -585,7 +585,7 @@ QDB[5] = {
       "q": "La contamination par les LNAPL (hydrocarbures) dans un aquifère :",
       "opts": [
         "Les LNAPL, plus denses que l'eau, s'enfoncent jusqu'au substratum imperméable",
-        "Les LNAPL sont immédiatement biodégradés dès leur infiltration dans le sol",
+        "Les LNAPL sont biodégradés dès leur infiltration dans le sol",
         "Les LNAPL, moins denses que l'eau, flottent à la surface de la nappe phréatique",
         "Les LNAPL, plus denses que l’eau, s’accumulent à la base de l’aquifère"
       ],
@@ -598,7 +598,7 @@ QDB[5] = {
       "opts": [
         "La porosité totale à la perméabilité intrinsèque de la formation rocheuse : k = φ³/(1−φ)²",
         "Le gradient hydraulique à la vitesse d’écoulement dans le milieu poreux : q = −K×dh/dl",
-        "La transmissivité à l'épaisseur saturée, indépendamment de toute élasticité du milieu",
+        "La transmissivité à l'épaisseur saturée",
         "La variation de charge hydraulique à la compressibilité du milieu et de l'eau : Ss = ρg(α + nβ)"
       ],
       "c": 3,
@@ -629,16 +629,16 @@ QDB[5] = {
       "e": "La diffusivité D = T/S (m²/s) détermine le rayon d'influence d'un puits avec le temps : r = √(4Dt)."
     },
     {
-      "uid": "fr-05-053",
-      "q": "Le transport de contaminants en milieu poreux est décrit par l'équation ADE (advection-dispersion-réaction) qui intègre :",
+      "uid": "fr-05-086",
+      "q": "Que traduit un facteur de retard R = 5 pour un polluant dans un aquifère ?",
       "opts": [
-        "Le ruissellement, l’infiltration (verticale et latérale) et l’évapotranspiration (sol nu, végétation)",
-        "La compressibilité de l’eau, celle du squelette (élastique et plastique) et la charge des terrains",
-        "La conduction thermique, la convection naturelle (libre et forcée) et le rayonnement (solaire, terrestre)",
-        "L'advection, la dispersion hydrodynamique (mécanique et diffusive) et les réactions chimiques (sorption, biodégradation)"
+        "Le front du polluant avance cinq fois moins vite que l'eau",
+        "Le polluant se dégrade cinq fois plus vite que dans une rivière",
+        "Le polluant est cinq fois plus concentré que dans la source",
+        "Le polluant atteint le puits cinq jours après le début du pompage"
       ],
-      "c": 3,
-      "e": "L'ADE (Advection-Dispersion Equation) est la base de tout code de transport de contaminants (MT3D, FEFLOW) — la dispersion est caractérisée par la dispersivité α (m) et le coefficient D (m²/s)."
+      "c": 0,
+      "e": "Le retard vient de l'adsorption sur les grains : R = 1 + (ρb/n) Kd, où ρb est la masse volumique sèche, n la porosité et Kd le coefficient de partage. Un traceur non réactif a R = 1."
     },
     {
       "uid": "fr-05-054",
@@ -646,7 +646,7 @@ QDB[5] = {
       "opts": [
         "Mixtes : laminaires dans la matrice, turbulents dans les conduits karstiques",
         "Turbulents dans la matrice, laminaires dans les grands conduits karstiques",
-        "Laminaires dans la matrice comme dans les conduits, quel que soit le débit",
+        "Laminaires dans la matrice comme dans les conduits",
         "Identiques en tout point à ceux observés dans un aquifère gréseux homogène classique"
       ],
       "c": 0,
@@ -713,16 +713,16 @@ QDB[5] = {
       "e": "Les DNAPL forment des réservoirs résiduels dans les zones de faible perméabilité — leur dissolution lente alimente la nappe pendant des décennies. Les techniques d'assainissement (ISCO, biostimulation) sont limitées en efficacité."
     },
     {
-      "uid": "fr-05-060",
-      "q": "La méthode ERT (Electrical Resistivity Tomography) est utilisée en hydrogéologie pour :",
+      "uid": "fr-05-084",
+      "q": "Dans un essai de traçage en milieu karstique, que renseigne la courbe de restitution du traceur ?",
       "opts": [
-        "Mesurer la perméabilité intrinsèque de chaque niveau géologique traversé",
-        "Dater précisément les eaux souterraines à partir de leur signature électrique propre",
-        "Calculer le bilan hydrique complet d'un bassin versant à partir des données obtenues",
-        "Représenter les contrastes de résistivité liés aux formations et aux eaux"
+        "L'âge géologique du calcaire traversé par les écoulements",
+        "La composition isotopique des pluies tombées sur le bassin versant",
+        "Le temps de transit et la dispersion entre l'injection et la source",
+        "La résistance mécanique des parois du conduit karstique"
       ],
-      "c": 3,
-      "e": "L'ERT donne des images 2D/3D de la résistivité — les aquifères saturés en eau douce ont des résistivités de 10–100 Ω·m, les eaux salines < 1 Ω·m, les argiles 1–10 Ω·m."
+      "c": 2,
+      "e": "La courbe donne la concentration du traceur à la source en fonction du temps. Avec le débit, elle permet aussi de calculer la masse restituée, donc la qualité de la connexion."
     },
     {
       "uid": "fr-05-061",
@@ -739,16 +739,16 @@ QDB[5] = {
   ],
   "3": [
     {
-      "uid": "fr-05-062",
-      "q": "La transmissivité T d'un aquifère est définie comme :",
+      "uid": "fr-05-083",
+      "q": "Dans un essai de pompage en nappe captive, que permet la méthode de Cooper-Jacob ?",
       "opts": [
-        "T = K/b : conductivité hydraulique divisée par l'épaisseur saturée b",
-        "T = K / b : conductivité hydraulique K (m/s) ÷ épaisseur saturée b (m) = s⁻¹",
-        "T = K × b : conductivité hydraulique K (m/s) × épaisseur saturée b (m) = m²/s",
-        "T = φ × K : porosité efficace × conductivité, donnant la mobilité du fluide"
+        "Estimer la transmissivité avec la pente du rabattement en fonction du logarithme du temps",
+        "Estimer la salinité avec la pente de la température en fonction de la profondeur",
+        "Estimer l'âge de l'eau avec la décroissance du tritium mesurée pendant le pompage",
+        "Estimer la porosité totale avec la masse de sable extraite au cours de l'essai"
       ],
-      "c": 2,
-      "e": "T (m²/s) = K×b. Theis : s = Q/(4πT) × W(u) avec u = r²S/(4Tt)."
+      "c": 0,
+      "e": "Pour des temps assez longs, la solution de Theis se simplifie en une droite sur un graphe semi-logarithmique : T = 2,3 Q / (4π Δs), où Δs est le rabattement par cycle logarithmique."
     },
     {
       "uid": "fr-05-063",
@@ -780,7 +780,7 @@ QDB[5] = {
       "opts": [
         "Proportionnelle à l'échelle d'observation L : αL ≈ 0,01-0,1 × L (effet d'échelle de Gelhar)",
         "Égale à la perméabilité k en Darcy : αL = k est une propriété intrinsèque du milieu",
-        "Constante à 1 m quelle que soit l'échelle : valeur standard de l'IEA pour les modèles",
+        "Constante, proche de 1 m, de l'éprouvette de laboratoire jusqu'au bassin",
         "Égale à la porosité efficace ne : αL = ne, relation empirique de Bear (1972)"
       ],
       "c": 0,
@@ -799,16 +799,16 @@ QDB[5] = {
       "e": "Traçage fluorescéine : t_max → vitesse, courbe BTC → dispersion αL, surface sous BTC → récupération."
     },
     {
-      "uid": "fr-05-067",
-      "q": "L'interface eau douce/eau salée (Ghijben-Herzberg) se situe à :",
+      "uid": "fr-05-087",
+      "q": "En zone côtière, que provoque un pompage excessif dans une nappe d'eau douce en contact avec l'eau salée ?",
       "opts": [
-        "La profondeur égale à la hauteur du niveau d'eau douce au-dessus de la mer",
-        "La profondeur égale à la conductivité hydraulique K divisée par la densité de l'eau salée",
-        "z_s = ρf/(ρs-ρf) × h ≈ 40×h sous le niveau de la mer pour un aquifère côtier",
-        "La profondeur du niveau piézométrique de l'aquifère captif côtier adjacent"
+        "Un refroidissement de la nappe jusqu'à la température de la mer",
+        "Une dissolution rapide des sables quartzeux de l'aquifère",
+        "Une baisse de la salinité dans les puits les plus profonds",
+        "Une remontée locale de l'eau salée sous le puits (upconing)"
       ],
-      "c": 2,
-      "e": "Ghijben-Herzberg : z_s = 40×h (eau douce ρ=1,000, eau salée ρ=1,025 : 1/0,025 = 40)."
+      "c": 3,
+      "e": "Le rabattement réduit la charge d'eau douce, et l'interface remonte sous le puits. Selon Ghijben-Herzberg, 1 m de charge perdue correspond à environ 40 m de remontée à l'équilibre."
     },
     {
       "uid": "fr-05-068",
@@ -961,7 +961,7 @@ QDB[5] = {
       "q": "La connectivité hydraulique entre aquifères superposés est contrôlée par :",
       "opts": [
         "La résistance mécanique de l’aquitard, en particulier sa cohésion et son angle de frottement",
-        "Le gradient hydraulique horizontal entre les deux aquifères, indépendamment des propriétés de l'aquitard",
+        "Le gradient hydraulique horizontal entre les deux aquifères",
         "La température de l’aquitard, en particulier son gradient géothermique et son flux de chaleur",
         "La résistance hydraulique de l’aquitard, notamment son épaisseur et sa conductivité verticale"
       ],

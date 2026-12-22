@@ -28,7 +28,7 @@ QDB[7] = {
       "uid": "fr-07-003",
       "q": "La cimentation diagénétique :",
       "opts": [
-        "Augmente systématiquement la porosité en dissolvant les grains détritiques",
+        "Augmente la porosité en dissolvant les grains détritiques",
         "Augmente la porosité et la perméabilité en écartant les grains",
         "Réduit la porosité et la perméabilité en comblant les espaces poreux",
         "Crée de nouvelles fractures ouvertes, augmentant la perméabilité de fissure"
@@ -52,7 +52,7 @@ QDB[7] = {
       "uid": "fr-07-005",
       "q": "La dolomitisation peut :",
       "opts": [
-        "Réduire systématiquement la porosité, quel que soit le contexte diagénétique",
+        "Transformer la calcite en argile, ce qui colmate progressivement les pores",
         "Créer de la porosité inter-cristalline, améliorant significativement la perméabilité",
         "Réduire la densité des grains, en remplaçant la dolomite par de la calcite",
         "Transformer les argiles en quartz, augmentant fortement la radioactivité"
@@ -172,7 +172,7 @@ QDB[7] = {
       "uid": "fr-07-015",
       "q": "Un réservoir carbonaté est différent d'un réservoir gréseux car :",
       "opts": [
-        "Sa porosité primaire est systématiquement plus élevée que celle d'un grès équivalent",
+        "Sa porosité primaire est plus élevée que celle d'un grès équivalent",
         "Sa porosité est primaire et très homogène à l’échelle du gisement",
         "Sa porosité est souvent secondaire et très hétérogène spatialement",
         "Sa perméabilité dépend de la teneur en quartz détritique"
@@ -282,7 +282,7 @@ QDB[7] = {
       "uid": "fr-07-024",
       "q": "La perméabilité relative (kr) dépend principalement de :",
       "opts": [
-        "La pression absolue régnant dans le réservoir, indépendamment de la saturation",
+        "La pression absolue régnant dans le réservoir",
         "La saturation en fluides, la géométrie des pores et la mouillabilité de la roche",
         "L’âge du réservoir, la profondeur du puits et le gradient géothermique",
         "La densité des grains, la couleur de la roche et sa radioactivité"
@@ -306,7 +306,7 @@ QDB[7] = {
       "uid": "fr-07-026",
       "q": "La pression de déplacement Pd d'une couverture contrôle :",
       "opts": [
-        "La viscosité de l'huile en place, indépendamment des propriétés de la couverture",
+        "La viscosité de l'huile en place",
         "La perméabilité intrinsèque du réservoir, sans lien avec la couverture imperméable",
         "Le débit maximal de production du réservoir par le puits : q_max = Pd×k/µ",
         "La hauteur maximale de colonne d'HC retenue par le seal : h_max = Pd/[(ρeau-ρHC)g]"
@@ -453,7 +453,7 @@ QDB[7] = {
         "Elle fixe la température du réservoir et la vitesse de maturation de l’huile",
         "Elle influence la distribution des fluides et leurs déplacements dans les pores",
         "Elle détermine l’âge du réservoir et la profondeur maximale d’enfouissement",
-        "Elle est rigoureusement identique pour tous les réservoirs pétroliers exploités"
+        "Elle fixe la porosité totale de la roche, donc le volume d'huile en place au départ"
       ],
       "c": 1,
       "e": "Les réservoirs oil-wet ou à mouillabilité mixte (après contact prolongé avec l'huile) ont une saturation en huile résiduelle plus élevée et nécessitent des stratégies EOR différentes des réservoirs water-wet."
@@ -491,7 +491,7 @@ QDB[7] = {
         "L’hystérésis due à la compaction des grains et à la dilatation thermique des fluides du réservoir",
         "L'hystérésis due à la mouillabilité de la roche et à la géométrie complexe du réseau de pores",
         "La viscosité des fluides en place, qui contrôle la mobilité mais pas la forme des courbes Pc",
-        "La compressibilité de la roche sèche (cₘ = 1/M_dry), indépendamment de l'état de saturation"
+        "La compressibilité de la roche sèche (cₘ = 1/M_dry)"
       ],
       "c": 1,
       "e": "Hystérésis Pc : drainage → Swi (eau irréductible), imbibition → Sor (huile résiduelle). L'écart reflète le piégeage des fluides."
@@ -557,16 +557,16 @@ QDB[7] = {
       "e": "Contrainte effective : σ' = σ - αPp. Une pression de pore élevée (surpression) maintient la porosité en réduisant la compaction effective."
     },
     {
-      "uid": "fr-07-047",
-      "q": "La modélisation géologique statique d'un réservoir intègre :",
+      "uid": "fr-07-083",
+      "q": "Dans un modèle de réservoir, que décrit la portée d'un variogramme de porosité ?",
       "opts": [
-        "Les débits et pressions historiques dans un calcul d’écoulement au cours du temps",
-        "Les coûts des puits et les recettes attendues dans un échéancier économique",
-        "Les contraintes et déformations dans un calcul de stabilité des forages",
-        "Les données de puits et la sismique dans un modèle géologique 3D"
+        "La distance au-delà de laquelle les valeurs ne sont plus corrélées",
+        "La profondeur à laquelle la porosité devient nulle par compaction",
+        "La valeur moyenne de la porosité mesurée sur les carottes",
+        "Le nombre de puits nécessaires pour couvrir le gisement"
       ],
-      "c": 3,
-      "e": "Le modèle statique (geocellular model) combine l'interprétation sismique (géométrie, faciès), les diagraphies (lithologie, porosité, saturation), les carottes (pétrographie) et la géostatistique (krigeage, simulation séquentielle gaussienne) pour produire une distribution spatiale 3D des propriétés du réservoir."
+      "c": 0,
+      "e": "Le variogramme mesure la variabilité en fonction de la distance entre deux points. La portée guide l'interpolation et diffère souvent selon la direction, par exemple le long d'un chenal."
     },
     {
       "uid": "fr-07-048",
@@ -644,7 +644,7 @@ QDB[7] = {
       "uid": "fr-07-054",
       "q": "Le concept de Dykstra-Parsons coefficient Vdp mesure :",
       "opts": [
-        "La variation spatiale de la porosité totale, indépendamment de la distribution de perméabilité",
+        "La variation spatiale de la porosité totale",
         "La distribution latérale des fluides dans le réservoir, mesurée par diagraphies de résistivité",
         "La tortuosité des gorges de pores, déduite de la courbe de pression capillaire (MICP)",
         "L'hétérogénéité de la perméabilité verticale : Vdp = (k50−k84)/k50, de 0 (homogène) à 1 (très hétérogène)"
@@ -669,9 +669,9 @@ QDB[7] = {
       "q": "L'analyse Decline Curve Analysis (DCA) par la méthode de Arps est limitée car :",
       "opts": [
         "Extrapoler un régime transitoire comme un déclin stabilisé peut surestimer la récupération",
-        "Elle sous-estime systématiquement les réserves, quel que soit le régime d'écoulement observé",
+        "Elle sous-estime les réserves",
         "Prolonger un déclin stabilisé avec une loi exponentielle conduit à une récupération infinie",
-        "Elle donne une précision garantie de ±1 % sur les réserves, quelle que soit la maturité du puits"
+        "Elle exige une mesure de porosité sur carotte à chaque pas de temps du calcul"
       ],
       "c": 0,
       "e": "Pour les puits de tight oil/shale, la DCA standard d'Arps (b=1 à 2 transitoire puis b→0) ne converge pas — des modèles adaptés (SEPD, Duong) ou des simulations numériques sont nécessaires."
@@ -707,7 +707,7 @@ QDB[7] = {
         "Les fractures en traction s’ouvrent parallèlement à la contrainte principale minimale",
         "Les fractures en traction s’ouvrent perpendiculairement à la contrainte principale minimale",
         "Les fractures en traction se propagent vers la température la plus élevée",
-        "Les fractures se propagent systématiquement selon les plans de stratification sédimentaire"
+        "Les fractures se propagent selon les plans de stratification sédimentaire"
       ],
       "c": 1,
       "e": "L'orientation des fractures hydrauliques est contrôlée par le régime de contraintes in situ — dans les bassins sédimentaires à régime normal, les fractures verticales se propagent selon SHmax, orientant la complétion des puits horizontaux."
@@ -901,7 +901,7 @@ QDB[7] = {
       "q": "La méthode IMPES (IMplicit Pressure Explicit Saturation) en simulation de réservoir :",
       "opts": [
         "Résout toutes les inconnues (P, S) implicitement simultanément : inconditionnellement stable, coûteuse",
-        "Résout P explicitement (local) et S implicitement (global) : stable quel que soit le pas de temps Δt",
+        "Résout P explicitement (local) et S implicitement (global) : stable pour tout pas de temps Δt",
         "Résout P explicitement (analytique) et S implicitement : méthode de Todd-Longstaff pour WAG",
         "Résout P implicitement (global) et S explicitement (local) : conditionnellement stable (critère CFL sur Δt)"
       ],
@@ -957,16 +957,16 @@ QDB[7] = {
       "e": "RTA (Blasingame, Agarwal-Gardner) : q/ΔP vs tca (temps matériel) → extraire k, xf, OGIP/OOIP."
     },
     {
-      "uid": "fr-07-080",
-      "q": "La méthode SAGD (Steam Assisted Gravity Drainage) est adaptée aux huiles lourdes car :",
+      "uid": "fr-07-084",
+      "q": "Pourquoi l'injection d'eau peut-elle réduire la perméabilité d'un grès argileux ?",
       "opts": [
-        "La vapeur haute pression fracture le réservoir de bitume créant des conduits de perméabilité permanents",
-        "La vapeur chauffe le bitume → il draine par gravité vers le puits horizontal inférieur",
-        "La vapeur injectée miscible avec le bitume forme une phase unique de moindre viscosité mobile",
-        "La vapeur génère une surpression horizontale déplaçant le bitume vers le puits horizontal collecteur"
+        "Une eau peu salée peut faire gonfler ou migrer les argiles dans les pores",
+        "Une eau très salée dissout les grains de quartz et élargit les pores",
+        "Une eau froide transforme la calcite en dolomite en quelques jours",
+        "Une eau désaérée augmente la taille des seuils entre les grains"
       ],
-      "c": 1,
-      "e": "Butler (1985) : chambre vapeur → T° ↑ → µ_bitume 10⁶→10 cP → drainage gravitaire vers le puits producteur inférieur. Précision : La vapeur chauffe le bitume (µ : 10⁶→10 cP) → il draine par gravité vers le puits horizontal inférieur."
+      "c": 0,
+      "e": "Le contraste de salinité modifie l'équilibre des argiles. Des particules se détachent et bouchent les seuils de pores. On teste donc la compatibilité de l'eau avec la roche avant d'injecter."
     },
     {
       "uid": "fr-07-081",

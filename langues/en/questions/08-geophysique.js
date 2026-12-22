@@ -166,19 +166,16 @@ QDB_EN[8] = {
       "e": "The reflection coefficient R = (Z2-Z1)/(Z2+Z1) applies at each interface — it is positive if Z2 > Z1 (no phase shift) and negative otherwise."
     },
     {
-      "tid": 8,
-      "lvl": 0,
-      "idx": 11,
-      "uid": "en-08-012",
-      "q": "Gravimetry measures variations in:",
+      "uid": "en-08-074",
+      "q": "Why is a free-air correction applied to a gravity measurement?",
       "opts": [
-        "The gravitational acceleration g at the surface, related to subsurface density contrasts",
-        "The elemental chemical composition of the rocks, determined by spectrometry on samples",
-        "The natural radioactivity of the formations, emitted by the K, U, and Th isotopes in the subsurface",
-        "The permeability of reservoir rocks, which controls subsurface fluid flow"
+        "Air pressure changes the mass of the instrument",
+        "Wind makes the gravimeter vibrate during readings",
+        "Gravity decreases with elevation above the reference level",
+        "The temperature of the rock changes with the season"
       ],
-      "c": 0,
-      "e": "The Bouguer anomaly (after terrain, elevation, and tidal corrections) reveals density contrasts — sedimentary basins (low density) produce negative anomalies."
+      "c": 2,
+      "e": "The correction is about 0.3086 mGal per meter of elevation. It accounts for distance from Earth's center, not for the mass of rock between the station and the reference level."
     },
     {
       "tid": 8,
@@ -324,7 +321,7 @@ QDB_EN[8] = {
       "uid": "en-08-022",
       "q": "Seismic (Wiener) deconvolution aims to:",
       "opts": [
-        "Uniformly amplify all seismic reflectors, regardless of their depth",
+        "Uniformly amplify all seismic reflectors",
         "Compress the source wavelet to improve temporal resolution",
         "Convert travel times to depths from velocities measured in wells",
         "Convert travel time into depth, using an external velocity model"
@@ -393,19 +390,16 @@ QDB_EN[8] = {
       "e": "Gassmann (1951) predicts how K_sat changes when the saturating fluid changes (water → gas), from K_dry, K_fluid, and porosity: it is the basis of fluid substitution in seismic work (AVO, 4D seismic)."
     },
     {
-      "tid": 8,
-      "lvl": 1,
-      "idx": 6,
-      "uid": "en-08-027",
-      "q": "Magnetotellurics (MT) measures:",
+      "uid": "en-08-071",
+      "q": "In seismic refraction, under what condition does a head wave form at an interface?",
       "opts": [
-        "The local geothermal gradient, measured by direct thermometry in a deep borehole",
-        "The Earth's gravity field, related to density contrasts in deep formations",
-        "The natural fluctuations of surface EM fields, used to image deep resistivity through the skin depth",
-        "The P- and S-wave velocities in a saturated medium, a domain reserved for active seismics"
+        "The lower layer is slower than the upper layer",
+        "The lower layer is faster than the upper layer",
+        "Both layers have the same velocity and density",
+        "The source is placed vertically above the last geophone"
       ],
-      "c": 2,
-      "e": "MT: natural EM fields (lightning, the ionosphere) induce currents within the Earth. The E/H ratio (impedance) yields a deep resistivity profile."
+      "c": 1,
+      "e": "Beyond the critical angle, the wave travels along the top of the fast layer and sends energy back to the surface. A slow layer beneath a fast one is therefore not detected by this method."
     },
     {
       "tid": 8,
@@ -461,7 +455,7 @@ QDB_EN[8] = {
       "opts": [
         "The attraction of the slab of rock between the measurement point and the datum",
         "The attraction of the Moon and Sun at the measurement point, in addition to gravimeter drift",
-        "The gravitational attraction of dense bodies at depth, independent of the elevation of the point",
+        "The gravitational attraction of dense bodies at depth",
         "The variation of g with latitude, due to the Earth's flattening and rotation"
       ],
       "c": 0,
@@ -504,7 +498,7 @@ QDB_EN[8] = {
       "uid": "en-08-034",
       "q": "The crossed neutron-density log is used to:",
       "opts": [
-        "Measure the electrical resistivity of the formations, independent of their porosity",
+        "Measure the electrical resistivity of the formations and the salinity of their water",
         "Estimate porosity and interpret differences between neutron and density responses",
         "Identify faults crossing the reservoir, from a sharp break in the gamma-ray log",
         "Date the formations penetrated, by counting the radioactive isotopes present"
@@ -710,34 +704,28 @@ QDB_EN[8] = {
       "e": "Love waves have horizontal transverse polarization. Their guiding structure typically includes a slower shear-wave layer above a faster substrate."
     },
     {
-      "tid": 8,
-      "lvl": 2,
-      "idx": 7,
-      "uid": "en-08-048",
-      "q": "The MASW (Multichannel Analysis of Surface Waves) method in geotechnical engineering measures:",
+      "uid": "en-08-072",
+      "q": "What does the H/V method (horizontal-to-vertical spectral ratio) measure from ambient noise?",
       "opts": [
-        "The apparent resistivity ρa (Ω.m) by current injection and multi-electrode potential measurement",
-        "The acoustic impedance Z=ρVp of near-surface layers by high-frequency reflection (>100 Hz)",
-        "The hydraulic permeability K (m/s) by a multi-level pumping test in a geotechnical borehole",
-        "The Rayleigh wave dispersion curve Vs(f), used to compute the Vs(z) profile by inversion"
+        "The exact water content of saturated clays",
+        "The focal depth of regional earthquakes",
+        "The P-wave velocity in the upper mantle",
+        "The resonance frequency of the soft ground"
       ],
       "c": 3,
-      "e": "MASW: multichannel record → dispersion curve (Vr vs. f) → inversion → Vs(z). Eurocode 8 soil class: Vs30."
+      "e": "The H/V peak lies close to the site's fundamental frequency when the impedance contrast with bedrock is strong. Peak amplitude does not directly give the amplification factor."
     },
     {
-      "tid": 8,
-      "lvl": 2,
-      "idx": 8,
-      "uid": "en-08-049",
-      "q": "Wiener-Levinson seismic deconvolution aims to:",
+      "uid": "en-08-073",
+      "q": "In seismic processing, what is migration used for?",
       "opts": [
-        "Amplify the low frequencies to improve the vertical resolution of deep reflectors",
-        "Compress the seismic wavelet toward a spike by minimizing the squared error: W⁻¹ × d = r",
-        "Eliminate inter-layer multiple reflections by adaptive subtraction in the τ-p domain",
-        "Convert the seismic data from offset space to intercept-gradient space (AVO analysis)"
+        "Converting P-waves to S-waves before stacking",
+        "Removing wind noise during acquisition",
+        "Measuring the density of the rocks crossed by the well",
+        "Repositioning dipping reflectors and focusing diffractions"
       ],
-      "c": 1,
-      "e": "Wiener deconvolution: the optimal filter W_opt = R_sd/R_dd minimizes ||d_obs - W*r_desired||². It compresses the wavelet."
+      "c": 3,
+      "e": "Without migration, a dipping reflector appears shifted and less steep, and a diffracting point draws a hyperbola. The result depends on the quality of the velocity model."
     },
     {
       "tid": 8,

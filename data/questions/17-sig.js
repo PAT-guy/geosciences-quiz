@@ -90,7 +90,7 @@ QDB[17] = {
       "opts": [
         "Une unité de longueur fixe imposée par le format d'export de l'image",
         "La plus petite unité de l’image, portant une valeur radiométrique",
-        "Une zone urbaine reconnue automatiquement par un algorithme de classification d'image",
+        "Une zone urbaine reconnue par un algorithme de classification d'image",
         "Le contour numérisé d'un objet géologique tracé sur la carte topographique"
       ],
       "c": 1,
@@ -210,7 +210,7 @@ QDB[17] = {
       "uid": "fr-17-010",
       "q": "Le MNS diffère du MNT par :",
       "opts": [
-        "Le MNS est systématiquement plus précis en altitude que le MNT",
+        "Le MNS est plus précis en altitude que le MNT",
         "Le MNS exclut la végétation et les bâtiments",
         "Le MNS représente le fond des océans",
         "Le MNS inclut les objets au-dessus du sol"
@@ -419,7 +419,7 @@ QDB[17] = {
         "Calcule une moyenne pondérée des 16 pixels voisins les plus proches du pixel visé",
         "Interpole une valeur lissée à partir des 4 pixels environnants les plus proches",
         "Attribue à chaque pixel la valeur exacte du pixel source le plus proche, sans interpolation",
-        "Nécessite obligatoirement un modèle numérique de terrain associé pour fonctionner correctement"
+        "Calcule la valeur de chaque pixel à partir d'un modèle numérique de terrain de même emprise"
       ],
       "c": 2,
       "e": "Le plus proche voisin ne crée pas de nouvelles valeurs (contrairement au bilinéaire ou au cubique), ce qui est préférable pour les données catégorielles (classification, occupation du sol)."
@@ -452,9 +452,9 @@ QDB[17] = {
       "uid": "fr-17-038",
       "q": "En analyse spatiale SIG, une opération de zone tampon (buffer) autour d'une rivière permet de :",
       "opts": [
-        "Classifier automatiquement l'occupation du sol dans une bande proche du cours d'eau",
+        "Classifier l'occupation du sol dans une bande proche du cours d'eau",
         "Générer un polygone à distance constante autour de la rivière",
-        "Corriger automatiquement la géométrie topologique de la rivière mal numérisée",
+        "Corriger la géométrie topologique de la rivière mal numérisée",
         "Convertir la donnée vectorielle de la rivière en donnée raster équivalente"
       ],
       "c": 1,
@@ -477,7 +477,7 @@ QDB[17] = {
       "q": "Géoréférencer une carte scannée dans un logiciel SIG consiste à :",
       "opts": [
         "Modifier la résolution radiométrique native de l'image scannée avant son intégration",
-        "Appliquer automatiquement une correction atmosphérique standard à l'image scannée",
+        "Appliquer une correction atmosphérique standard à l'image scannée",
         "Reclasser toutes les couleurs de l'image selon une palette de couleurs normalisée",
         "Lui attribuer un système de coordonnées en la calant sur des points de contrôle connus"
       ],
@@ -539,7 +539,7 @@ QDB[17] = {
         "Le NDVI ne fonctionne pas correctement sur les surfaces enneigées",
         "Une correction de l’influence du sol sur l’indice de végétation",
         "Le NDVI est invalide dans le domaine de l'infrarouge thermique",
-        "Le NDVI confond systématiquement la végétation et les surfaces d'eau"
+        "Le NDVI confond la végétation et les surfaces d'eau"
       ],
       "c": 1,
       "e": "Sur sol nu, le NDVI est biaisé par la réflectance du sol. Le SAVI (L=0,5 standard) corrige cet effet pour les zones arides."
@@ -573,7 +573,7 @@ QDB[17] = {
       "q": "La calibration absolue des capteurs satellites est critique car :",
       "opts": [
         "Elle affine la taille des pixels",
-        "Les algorithmes de correction atmosphérique compensent automatiquement toute erreur radiométrique",
+        "Les algorithmes de correction atmosphérique compensent toute erreur radiométrique",
         "Elle rend les mesures comparables",
         "La calibration n'est nécessaire que pour les capteurs thermiques, pas pour l'optique"
       ],
@@ -637,7 +637,7 @@ QDB[17] = {
         "Le spectre de chaque pixel est le produit de la température et de l’altitude du terrain observé",
         "Le spectre de chaque pixel est une combinaison linéaire de quelques spectres purs qu'il contient",
         "Le spectre de chaque pixel correspond à un matériau pur, choisi au hasard parmi les spectres voisins",
-        "Les endmembers doivent obligatoirement être mesurés en laboratoire avant tout traitement d'image"
+        "Les endmembers doivent être mesurés en laboratoire avant tout traitement d'image"
       ],
       "c": 1,
       "e": "Le modèle de mélange linéaire estime les fractions surfaciques de matériaux purs (endmembers) composant chaque pixel « mixte », utile pour cartographier des minéraux en proportions sub-pixellaires."
@@ -647,9 +647,9 @@ QDB[17] = {
       "q": "L'analyse orientée objet (OBIA), par rapport à une classification pixel par pixel, présente l'avantage de :",
       "opts": [
         "Classer chaque pixel d’après sa valeur isolée, sans tenir compte de la forme ni du voisinage",
-        "Ignorer systématiquement l'information de texture présente dans l'image traitée",
+        "Ignorer l'information de texture présente dans l'image traitée",
         "Segmenter l'image en objets homogènes avant classification, en exploitant forme, texture et contexte",
-        "Nécessiter obligatoirement des données radar SAR en complément des données optiques"
+        "Nécessiter des données radar SAR en complément des données optiques"
       ],
       "c": 2,
       "e": "L'OBIA regroupe d'abord les pixels en objets (segmentation), puis classe ces objets à partir de critères spectraux, texturaux, géométriques et contextuels, réduisant l'effet de « sel et poivre » de la classification pixel par pixel sur les images à très haute résolution."
@@ -707,8 +707,8 @@ QDB[17] = {
       "q": "Comparé au LiDAR aéroporté classique, le LiDAR embarqué sur drone (UAV) offre généralement :",
       "opts": [
         "Une couverture spatiale beaucoup plus étendue par vol, pour un coût équivalent",
-        "Une pénétration de la végétation strictement impossible, contrairement au LiDAR aéroporté",
-        "Une résolution altimétrique systématiquement inférieure à celle du LiDAR aéroporté",
+        "Une pénétration de la végétation impossible, contrairement au LiDAR aéroporté",
+        "Une résolution altimétrique inférieure à celle du LiDAR aéroporté",
         "Une densité de points plus forte, mais une couverture par vol plus limitée"
       ],
       "c": 3,
@@ -718,7 +718,7 @@ QDB[17] = {
       "uid": "fr-17-060",
       "q": "L'analyse de composantes principales (ACP) en télédétection permet de :",
       "opts": [
-        "Classifier automatiquement les images sans données d'entraînement",
+        "Classifier les images sans données d'entraînement",
         "Corriger les effets topographiques liés au relief accidenté",
         "Fusionner les données LiDAR et les images optiques multispectrales",
         "Réduire les corrélations entre bandes spectrales"
@@ -757,7 +757,7 @@ QDB[17] = {
         "Les températures associées aux couleurs de la cible",
         "Cartographier les températures de surface à partir du signal radar",
         "Les mécanismes de diffusion associés aux propriétés de la cible",
-        "Fusionner automatiquement des images optiques et des images radar acquises séparément"
+        "Fusionner des images optiques et des images radar acquises séparément"
       ],
       "c": 2,
       "e": "La décomposition polarimétriques (Pauli, Freeman-Durden) distingue les cibles artificielles (double rebond) des zones boisées (volumique) et des surfaces lisses."
@@ -779,7 +779,7 @@ QDB[17] = {
       "q": "La technique de data fusion SAR-optique est avantageuse car :",
       "opts": [
         "Des longueurs d’onde identiques et des géométries de visée semblables",
-        "La fusion n'est réellement utile que pour cartographier les milieux strictement urbains",
+        "Des images radar en couleurs naturelles, lisibles sans traitement ni étalonnage préalable",
         "Des sensibilités complémentaires aux structures et aux signatures spectrales",
         "Des mesures directes de la profondeur et de l’âge des roches"
       ],
@@ -828,7 +828,7 @@ QDB[17] = {
       "uid": "fr-17-069",
       "q": "Les algorithmes N-FINDR et Pixel Purity Index (PPI), utilisés en traitement hyperspectral, ont pour objectif de :",
       "opts": [
-        "Corriger automatiquement les effets atmosphériques résiduels sur l'ensemble des bandes spectrales",
+        "Corriger les effets atmosphériques résiduels sur l'ensemble des bandes spectrales de l'image",
         "Calculer précisément la résolution radiométrique optimale du capteur hyperspectral utilisé",
         "Reclasser toutes les bandes spectrales par ordre de longueur d'onde croissante",
         "Identifier les pixels les plus « purs » de l'image, représentant les spectres des endmembers"
@@ -841,7 +841,7 @@ QDB[17] = {
       "q": "Par rapport aux réseaux convolutifs (CNN) classiques, les architectures de type Transformer (ex. Vision Transformer) appliquées à la segmentation sémantique d'images satellites présentent l'intérêt de :",
       "opts": [
         "Les relations spatiales lointaines modélisées par l’attention",
-        "Se limiter obligatoirement à des images en niveaux de gris, sans traitement multispectral possible",
+        "La limitation à des images en niveaux de gris, sans traitement multispectral",
         "Les pixels voisins comparés par un filtre de taille fixe",
         "Les images traitées sans données d’entraînement"
       ],
@@ -891,7 +891,7 @@ QDB[17] = {
         "Fournir, en plus de la classe prédite, une mesure de confiance guidant la validation terrain",
         "Améliorer artificiellement la résolution spatiale des cartes géologiques produites par le modèle",
         "Fournir, à la place de la classe prédite, une carte des altitudes guidant le survol",
-        "Réduire systématiquement à zéro le taux d'erreur global du modèle final"
+        "Ramener à zéro le taux d'erreur global du modèle final"
       ],
       "c": 0,
       "e": "L'estimation d'incertitude (probabilités de classe, intervalles de confiance) permet de distinguer les zones bien contraintes des zones ambiguës, orientant les campagnes de vérification terrain vers les secteurs les moins fiables."
@@ -925,7 +925,7 @@ QDB[17] = {
       "q": "La décomposition polarimétrique à quatre composantes de Yamaguchi, qui étend la décomposition de Freeman-Durden, ajoute un mécanisme de diffusion supplémentaire correspondant à :",
       "opts": [
         "La diffusion thermique émise par les surfaces artificielles chauffées",
-        "La réflexion spéculaire pure caractéristique des plans d'eau parfaitement calmes",
+        "La réflexion spéculaire pure, caractéristique des plans d'eau calmes et des routes",
         "L'absorption atmosphérique du signal radar causée par la vapeur d'eau",
         "La diffusion hélicitaire, propre aux zones urbaines à réflexion asymétrique"
       ],
