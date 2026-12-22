@@ -2433,3 +2433,6 @@ header, .hero { background: #112f36; }
 .drill-score { color:var(--muted); font-weight:600; }
 .drill-review { display:grid; gap:8px; margin:12px 0; }
 .drill-review button { text-align:left; }
+.equipment-details { margin: 0 16px 16px; border-top: 1px solid var(--lt-border); }
+.equipment-details dl { grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); }
+.equipment-details dd { font-size:.92rem; line-height:1.6; }

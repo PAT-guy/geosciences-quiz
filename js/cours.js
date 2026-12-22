@@ -61,5 +61,5 @@ function guideBody(tid) {
     : ["Matériel", "Méthode", "Exemple", "Point de vigilance"];
   return `<h3>${goal}</h3><div class="practice-layout">${practicalFigure(tid)}<dl>${fields.map((field, i) =>
     `<div><dt>${labels[i]}</dt><dd>${field}</dd></div>`
-  ).join("")}</dl></div>`;
+  ).join("")}</dl></div>${EQUIPMENT_DETAILS[tid] ? `<details class="equipment-details"><summary>${en ? "Choose equipment and interpret measurements" : "Choisir le matériel et interpréter les mesures"}</summary><dl>${EQUIPMENT_DETAILS[tid][en ? "en" : "fr"].map(([title, text]) => `<div><dt>${title}</dt><dd>${text}</dd></div>`).join("")}</dl></details>` : ""}`;
 }

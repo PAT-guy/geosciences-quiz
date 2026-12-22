@@ -89,3 +89,48 @@ const PRACTICAL_GUIDES = [
     en: ["Revisit a historical geological map", "Scanned map with legend, modern map and QGIS georeferencer.", "Match persistent landmarks across the sheet and check alignment at independent points. Compare original legends.", "If several boundaries shift together near an edge, check for paper distortion before inferring reinterpretation.", "Formation names and colour conventions change. Check notes, date and scale for each edition."]
   }
 ];
+
+const EQUIPMENT_DETAILS = {
+  1: {
+    fr: [
+      ["Choisir l’observation", "Une loupe révèle les grains d’une roche grenue. Une lame mince d’environ 30 µm au microscope polarisant permet de comparer relief, clivages, macles et propriétés optiques des minéraux."],
+      ["Passer de LPNA à LPA", "En lumière polarisée non analysée (LPNA), observer couleur, relief et pléochroïsme. Avec l’analyseur croisé (LPA), examiner les teintes d’interférence et l’extinction pendant la rotation de la platine."],
+      ["Lire les indices", "Un grain incolore, à faible relief, sans clivage et présentant une extinction parfois ondulante est compatible avec du quartz. Des bandes alternant clair et sombre en LPA suggèrent des macles polysynthétiques de plagioclase."],
+      ["Éviter une confusion", "La teinte d’interférence dépend de l’épaisseur, de l’orientation et de la biréfringence. Observer plusieurs grains et plusieurs critères avant d’attribuer un nom."]
+    ],
+    en: [
+      ["Choose the observation", "A hand lens reveals grains in coarse-grained rock. A roughly 30 µm thin section under a polarizing microscope allows comparison of relief, cleavage, twinning and optical properties."],
+      ["Switch between PPL and XPL", "In plane-polarized light (PPL), examine colour, relief and pleochroism. Under crossed polars (XPL), examine interference colours and extinction while rotating the stage."],
+      ["Read the clues", "A colourless grain with low relief, no cleavage and sometimes undulose extinction is consistent with quartz. Alternating bright and dark bands in XPL suggest polysynthetic plagioclase twins."],
+      ["Avoid a common confusion", "Interference colour depends on thickness, orientation and birefringence. Observe multiple grains and criteria before assigning a name."]
+    ]
+  },
+  5: {
+    fr: [
+      ["Choisir l’instrument", "Une sonde électrique à ruban mesure ponctuellement la profondeur de l’eau sous un repère. Un capteur de pression enregistre les variations dans le temps. Un nivellement ou un levé GNSS adapté rattache les repères à un même référentiel altimétrique."],
+      ["Transformer la lecture", "Si le repère est à 108,40 m et l’eau à 6,25 m sous ce repère, la charge est 102,15 m. Noter le repère utilisé, la date et l’état du pompage."],
+      ["Contrôler un enregistreur", "Vérifier la profondeur d’installation et comparer le résultat avec une mesure manuelle. Pour un capteur absolu, corriger la pression atmosphérique. Convertir la pression en hauteur avec une densité d’eau adaptée."],
+      ["Interpréter l’incertitude", "Avec une incertitude de ±2 cm sur chaque charge, l’erreur maximale sur leur différence est ±4 cm. Sur 400 m, cela représente ±0,0001 sur le gradient, en négligeant l’erreur de distance."]
+    ],
+    en: [
+      ["Choose the instrument", "An electric water-level tape measures depth below a reference point at a particular time. A pressure logger records changes over time. Levelling or a suitable GNSS survey ties reference points to one elevation datum."],
+      ["Convert the reading", "If the reference elevation is 108.40 m and water is 6.25 m below it, hydraulic head is 102.15 m. Record the reference point, time and pumping conditions."],
+      ["Check a logger", "Verify installation depth and compare against a manual measurement. Correct an absolute pressure sensor for atmospheric pressure. Convert pressure to water height using appropriate density."],
+      ["Interpret uncertainty", "With ±2 cm uncertainty in each head, the maximum difference error is ±4 cm. Over 400 m this contributes ±0.0001 to gradient, neglecting distance error."]
+    ]
+  },
+  13: {
+    fr: [
+      ["Choisir l’essai", "L’œdomètre mesure la compressibilité et la consolidation sous chargement vertical avec déformation latérale bloquée. Un essai triaxial examine la résistance au cisaillement avec des conditions de drainage définies."],
+      ["Préparer la lecture", "Mesurer la hauteur initiale et consigner les charges, déplacements et durées. Une éprouvette de 20 mm qui perd 0,4 mm présente 2 % de déformation verticale. Vérifier la déformation propre de l’appareil."],
+      ["Lire une courbe temporelle", "À chaque palier, tracer le déplacement en fonction du temps. Avec une méthode d’interprétation appropriée, le temps caractéristique renseigne sur la vitesse de consolidation et le coefficient cv."],
+      ["Passer au terrain", "À titre illustratif, 2 % de déformation uniforme sur 3 m donnent 6 cm de tassement. Ce transfert suppose des conditions de contraintes comparables. L’hétérogénéité, l’historique des charges et les chemins de drainage doivent être évalués."]
+    ],
+    en: [
+      ["Choose the test", "An oedometer measures compressibility and consolidation under vertical loading with lateral strain restrained. A triaxial test examines shear strength under specified drainage conditions."],
+      ["Prepare the reading", "Measure initial height and record loads, displacements and durations. A 20 mm specimen losing 0.4 mm has 2% vertical strain. Check apparatus deformation."],
+      ["Read a time curve", "At each load step, plot displacement against time. With an appropriate interpretation method, characteristic time informs consolidation rate and coefficient cv."],
+      ["Scale to the field", "For illustration, uniform 2% strain over 3 m gives 6 cm settlement. This transfer assumes comparable stress conditions. Heterogeneity, loading history and drainage paths require assessment."]
+    ]
+  }
+};
