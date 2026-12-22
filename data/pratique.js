@@ -588,5 +588,119 @@ const EQUIPMENT_DETAILS = {
         "Count craters per area above a common minimum diameter. Examine secondary craters and resurfacing episodes. Converting to absolute age requires a chronology calibrated for the body being studied."
       ]
     ]
+  },
+  "4": {
+    "fr": [
+      [
+        "Préparer un relevé de coupe",
+        "Utiliser un mètre ruban ou une perche de Jacob, une boussole-clinomètre, un carnet et des photographies repérées. Choisir un parcours permettant de reconnaître les limites de banc et les interruptions de l’affleurement."
+      ],
+      [
+        "Corriger une épaisseur",
+        "Pour deux limites planes parallèles, si une ligne de mesure de 10 m forme un angle de 30° avec le plan du banc, l’épaisseur vraie est 10 × sin(30°) = 5 m. Décrire la géométrie utilisée et relever les variations de pendage."
+      ],
+      [
+        "Corréler plusieurs indices",
+        "Reporter lithologie, structures, fossiles et repères datés sur une colonne commune. Un lit de cendres caractérisé peut fournir un repère de corrélation. Vérifier son caractère primaire et les éventuels remaniements."
+      ],
+      [
+        "Évaluer la résolution",
+        "Une première ou dernière occurrence fossile peut être affectée par l’échantillonnage, le milieu et la conservation. Comparer plusieurs taxons et les contraintes indépendantes avant d’attribuer un âge précis à une limite."
+      ]
+    ],
+    "en": [
+      [
+        "Prepare a measured section",
+        "Use a tape or Jacob staff, compass-clinometer, notebook and referenced photographs. Choose a route exposing bed boundaries and gaps in exposure."
+      ],
+      [
+        "Correct thickness",
+        "For parallel planar boundaries, a 10 m measurement line making 30° with bedding gives true thickness of 10 × sin(30°) = 5 m. Describe the geometry used and record dip changes."
+      ],
+      [
+        "Correlate several clues",
+        "Plot lithology, structures, fossils and dated markers on a common log. A characterized ash bed can provide a correlation marker. Check for primary deposition and reworking."
+      ],
+      [
+        "Assess resolution",
+        "A fossil first or last occurrence can be affected by sampling, environment and preservation. Compare multiple taxa and independent constraints before assigning a precise boundary age."
+      ]
+    ]
+  },
+  "6": {
+    "fr": [
+      [
+        "Choisir la préparation",
+        "Une loupe binoculaire facilite le tri de petits fossiles et l’observation des détails. Le tamisage peut concentrer certaines fractions. Choisir une préparation adaptée à la matrice et à la fragilité des spécimens, après documentation de l’échantillon initial."
+      ],
+      [
+        "Décrire avant d’identifier",
+        "Noter taille, symétrie, nombre de valves ou de loges, ornementation et état de conservation. Photographier plusieurs faces avec une échelle dans le même plan. Comparer à une collection ou à des descriptions de référence."
+      ],
+      [
+        "Comparer des comptages",
+        "Dans une fraction préparée identiquement, 24 spécimens d’un taxon sur 120 représentent 20 % du comptage. Consigner le nombre total, les fragments exclus et la règle de comptage pour permettre une comparaison reproductible."
+      ],
+      [
+        "Reconnaître les biais",
+        "Tri hydraulique, dissolution et remaniement peuvent modifier un assemblage. Des fossiles plus anciens peuvent être redéposés dans un sédiment plus récent. Confronter la conservation, la matrice et les autres éléments de l’assemblage."
+      ]
+    ],
+    "en": [
+      [
+        "Choose preparation",
+        "A stereo microscope supports picking small fossils and observing detail. Sieving can concentrate selected fractions. Match preparation to matrix and specimen fragility after documenting the original sample."
+      ],
+      [
+        "Describe before identifying",
+        "Record size, symmetry, valve or chamber count, ornament and preservation. Photograph multiple views with a scale in the same plane. Compare with reference collections or descriptions."
+      ],
+      [
+        "Compare counts",
+        "In an identically prepared fraction, 24 specimens of one taxon out of 120 represent 20% of the count. Record total count, excluded fragments and counting rules for reproducible comparison."
+      ],
+      [
+        "Recognize bias",
+        "Hydraulic sorting, dissolution and reworking can alter an assemblage. Older fossils can be redeposited in younger sediment. Compare preservation, matrix and other assemblage components."
+      ]
+    ]
+  },
+  "21": {
+    "fr": [
+      [
+        "Choisir les documents",
+        "Rassembler la carte, sa légende, sa notice et la date d’édition. Rechercher aussi les carnets, coupes et descriptions originales. Identifier l’auteur, le contexte de production et les modifications entre éditions."
+      ],
+      [
+        "Numériser et référencer",
+        "Conserver une numérisation lisible et ses métadonnées. Avec le géoréférenceur d’un SIG, utiliser des repères durables répartis sur la feuille et préciser le système de coordonnées de destination."
+      ],
+      [
+        "Contrôler le recalage",
+        "Examiner les résidus sur les points utilisés puis vérifier des points indépendants. Un faible résidu sur les seuls points de calage peut masquer une déformation ailleurs. La déformation du papier et les levés anciens limitent la précision."
+      ],
+      [
+        "Comparer des interprétations",
+        "Relier les anciennes unités aux définitions de leur époque et comparer les observations décrites. Une limite déplacée peut refléter un nouveau levé, un changement de classification ou un recalage cartographique différent. Documenter les sources pour chaque conclusion."
+      ]
+    ],
+    "en": [
+      [
+        "Choose documents",
+        "Collect the map, legend, accompanying notes and edition date. Seek original notebooks, sections and descriptions. Identify authorship, production context and changes between editions."
+      ],
+      [
+        "Digitize and reference",
+        "Keep a readable scan and its metadata. In a GIS georeferencer, use persistent landmarks distributed across the sheet and specify the destination coordinate system."
+      ],
+      [
+        "Check alignment",
+        "Inspect residuals at control points and test independent points. Low residuals at fitted points can conceal distortion elsewhere. Paper deformation and historical surveying limit accuracy."
+      ],
+      [
+        "Compare interpretations",
+        "Relate historical units to their contemporary definitions and compare the reported observations. A shifted boundary can reflect a new survey, changed classification or different map alignment. Document sources for each conclusion."
+      ]
+    ]
   }
 };
