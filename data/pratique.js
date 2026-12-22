@@ -474,5 +474,119 @@ const EQUIPMENT_DETAILS = {
         "Verify labels against notes and photographs before analytical preparation. Back up data, keep original files and flag remotely interpreted locations and their uncertainty."
       ]
     ]
+  },
+  "14": {
+    "fr": [
+      [
+        "Choisir les instruments",
+        "Un sondeur multifaisceaux cartographie la bathymétrie. Une sonde CTD mesure conductivité, température et pression pour décrire la colonne d’eau. Un carottier prélève les sédiments du fond. Choisir selon la géométrie ou le matériau à étudier."
+      ],
+      [
+        "Corriger une profondeur",
+        "Pour une célérité constante de 1 500 m/s et un temps aller-retour vertical de 0,10 s, la distance sous le capteur est 75 m. La cote finale demande les corrections de niveau d’eau, d’immersion et de mouvement du navire."
+      ],
+      [
+        "Vérifier la célérité",
+        "La célérité varie avec température, salinité et pression. Un profil de célérité aide à corriger la réfraction des faisceaux obliques. Des recouvrements entre lignes permettent de repérer des décalages et de contrôler la cohérence du levé."
+      ],
+      [
+        "Lire une carotte",
+        "Consigner la profondeur récupérée, le taux de récupération et les perturbations. Décrire les contacts, structures et granulométries avant de sous-échantillonner. Une longueur récupérée inférieure à la pénétration peut traduire pertes ou déformation."
+      ]
+    ],
+    "en": [
+      [
+        "Choose instruments",
+        "A multibeam echo sounder maps bathymetry. A CTD measures conductivity, temperature and pressure to describe the water column. A corer samples seabed sediment. Choose according to the geometry or material of interest."
+      ],
+      [
+        "Correct a depth",
+        "At constant sound speed of 1,500 m/s and vertical two-way time of 0.10 s, the distance below the transducer is 75 m. Final elevations require corrections for water level, transducer draft and vessel motion."
+      ],
+      [
+        "Check sound speed",
+        "Sound speed varies with temperature, salinity and pressure. A sound-speed profile supports refraction correction for oblique beams. Overlapping survey lines help identify offsets and assess survey consistency."
+      ],
+      [
+        "Read a core",
+        "Record penetration, recovery and disturbance. Describe contacts, structures and grain sizes before subsampling. A recovered length shorter than penetration may reflect loss or deformation."
+      ]
+    ]
+  },
+  "18": {
+    "fr": [
+      [
+        "Choisir une archive",
+        "Une carotte marine, un spéléothème ou une carotte de glace enregistre des processus différents. Choisir les prélèvements selon la période, la résolution temporelle et la conservation des indicateurs recherchés."
+      ],
+      [
+        "Mesurer un indicateur",
+        "Un spectromètre de masse isotopique mesure des rapports comme ¹⁸O/¹⁶O. Le résultat δ¹⁸O s’exprime en ‰ par rapport à un étalon spécifié. Contrôler dérive instrumentale, répétabilité et préparation à l’aide de matériaux de référence."
+      ],
+      [
+        "Construire la chronologie",
+        "Relier les profondeurs à des repères datés et expliciter l’interpolation. Deux repères séparés de 100 cm et de 10 000 ans donnent une accumulation moyenne de 0,01 cm/an. Cette moyenne peut masquer des variations ou des hiatus."
+      ],
+      [
+        "Interpréter plusieurs signaux",
+        "Le δ¹⁸O des carbonates dépend notamment de la température et de la composition isotopique de l’eau. Croiser un indicateur thermique indépendant et les observations sédimentaires. Évaluer l’incertitude chronologique avant de comparer deux archives."
+      ]
+    ],
+    "en": [
+      [
+        "Choose an archive",
+        "Marine cores, speleothems and ice cores record different processes. Choose samples according to time interval, temporal resolution and preservation of the target proxies."
+      ],
+      [
+        "Measure a proxy",
+        "An isotope ratio mass spectrometer measures ratios such as ¹⁸O/¹⁶O. Report δ¹⁸O in ‰ relative to a specified standard. Check instrumental drift, repeatability and preparation with reference materials."
+      ],
+      [
+        "Build chronology",
+        "Tie depth to dated markers and specify interpolation. Markers separated by 100 cm and 10,000 years give mean accumulation of 0.01 cm/year. This average can mask variation or hiatuses."
+      ],
+      [
+        "Combine signals",
+        "Carbonate δ¹⁸O depends notably on temperature and water isotope composition. Combine an independent temperature proxy and sedimentary observations. Assess chronological uncertainty before comparing archives."
+      ]
+    ]
+  },
+  "19": {
+    "fr": [
+      [
+        "Choisir les observations",
+        "Les caméras orbitales décrivent les formes de surface. Un altimètre mesure le relief. Les spectromètres examinent les signatures spectrales et peuvent contraindre la composition. Les analyses d’un rover fournissent des mesures locales complémentaires."
+      ],
+      [
+        "Mesurer une forme",
+        "Sur une image orthorectifiée à 5 m par pixel, un diamètre de 40 pixels correspond à environ 200 m. Vérifier la projection, la résolution effective et la délimitation du bord avant de comparer des cratères."
+      ],
+      [
+        "Lire un spectre",
+        "Des absorptions infrarouges peuvent indiquer certaines familles de minéraux. Comparer les bandes à des références et tenir compte du mélange des matériaux, de la poussière, de l’éclairage et de la qualité du signal."
+      ],
+      [
+        "Estimer un âge de surface",
+        "Compter les cratères par unité de surface au-dessus d’un diamètre minimal commun. Examiner les cratères secondaires et les épisodes de resurfaçage. Une conversion en âge absolu nécessite une chronologie calibrée pour l’astre étudié."
+      ]
+    ],
+    "en": [
+      [
+        "Choose observations",
+        "Orbital cameras describe surface forms. Altimeters measure relief. Spectrometers examine spectral signatures and can constrain composition. Rover analyses provide complementary local measurements."
+      ],
+      [
+        "Measure a feature",
+        "On an orthorectified image with 5 m pixels, a 40-pixel diameter corresponds to about 200 m. Check projection, effective resolution and rim delineation before comparing craters."
+      ],
+      [
+        "Read a spectrum",
+        "Infrared absorption features can indicate mineral families. Compare bands with references and account for material mixing, dust, illumination and signal quality."
+      ],
+      [
+        "Estimate surface age",
+        "Count craters per area above a common minimum diameter. Examine secondary craters and resurfacing episodes. Converting to absolute age requires a chronology calibrated for the body being studied."
+      ]
+    ]
   }
 };
