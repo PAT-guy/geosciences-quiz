@@ -7,7 +7,7 @@
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1e1a14">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzFlMWExNCIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjUyIiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iLjg1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI2NCIgcj0iMzMiIHN0cm9rZT0iI2I4OTMzYSIgc3Ryb2tlLXdpZHRoPSIzLjUiIGZpbGw9Im5vbmUiIG9wYWNpdHk9Ii42NSIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjE2IiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iMy41IiBmaWxsPSJub25lIiBvcGFjaXR5PSIuNTUiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI2IiBmaWxsPSIjYjg5MzNhIi8+PC9zdmc+">
-<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzFlMWExNCIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjUyIiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iLjg1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI2NCIgcj0iMzMiIHN0cm9rZT0iI2I4OTMzYSIgc3Ryb2tlLXdpZHRoPSIzLjUiIGZpbGw9Im5vbmUiIG9wYWNpdHk9Ii42NSIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjE2IiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iMy41IiBmaWxsPSJub25lIiBvcGFjaXR5PSIuNTUiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI2IiBmaWxsPSIjYjg5MzNhIi8+PC9zdmc+">
+<link rel="apple-touch-icon" href="icones/iphone-180.png">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -312,6 +312,7 @@
     <div class="qbox"><div class="qtxt" id="q-txt"></div></div>
     <div id="q-figure"></div>
     <div class="opts" id="opts"></div>
+    <p class="key-hint" id="key-hint">Clavier : A à D pour répondre, Entrée pour continuer</p>
     <div class="expl" id="expl" role="status" aria-live="polite"></div>
     <div id="exam-controls" hidden></div>
     <div class="qactions">
@@ -621,10 +622,10 @@
 <script src="data/glossary.js"></script>
 <script src="data/minerals.js"></script>
 <script src="data/strat.js"></script>
-<script src="data/fiches.js"></script>
-<script src="data/fiches_v2.js"></script>
+<script type="text/plain" data-pack="fiches-fr" data-src="data/fiches.js"></script>
+<script type="text/plain" data-pack="fiches-fr" data-src="data/fiches_v2.js"></script>
 <script src="data/careers.js"></script>
-<script src="data/courses.js"></script>
+<script type="text/plain" data-pack="cours-fr" data-src="data/courses.js"></script>
 <script src="data/rocks.js"></script>
 <script src="data/fossils.js"></script>
 <script src="data/history.js"></script>
@@ -633,36 +634,60 @@
 <script src="data/assoc.js"></script>
 <script src="data/terrain.js"></script>
 <script src="data/economy.js"></script>
-<script src="langues/en/ui_dict.js"></script>
-<script src="langues/en/gisements.js"></script>
-<script src="langues/en/themes.js"></script>
-<script src="langues/en/levels.js"></script>
-<script src="langues/en/glossary.js"></script>
-<script src="langues/en/minerals.js"></script>
-<script src="langues/en/rocks.js"></script>
-<script src="langues/en/fossils.js"></script>
-<script src="langues/en/timeline.js"></script>
-<script src="langues/en/strat.js"></script>
-<script src="langues/en/history.js"></script>
-<script src="langues/en/careers.js"></script>
-<script src="langues/en/terrain.js"></script>
-<script src="langues/en/courses.js"></script>
-<script src="langues/en/links.js"></script>
-<script src="langues/en/assoc.js"></script>
-<script src="langues/en/fiches.js"></script>
-<script src="langues/en/tools.js"></script>
-<script src="langues/en/sectors.js"></script>
-<script src="langues/en/chiffres.js"></script>
-<script src="langues/en/biblio_struct.js"></script>
-<script src="langues/en/fiches_v2.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/ui_dict.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/gisements.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/themes.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/levels.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/glossary.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/minerals.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/rocks.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/fossils.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/timeline.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/strat.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/history.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/careers.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/terrain.js"></script>
+<script type="text/plain" data-pack="cours-en" data-src="langues/en/courses.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/links.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/assoc.js"></script>
+<script type="text/plain" data-pack="fiches-en" data-src="langues/en/fiches.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/tools.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/sectors.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/chiffres.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/biblio_struct.js"></script>
+<script type="text/plain" data-pack="fiches-en" data-src="langues/en/fiches_v2.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/00-mineralogie.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/01-petrologie.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/02-geologie-petroliere.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/03-ingenierie-petroliere.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/04-stratigraphie.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/05-hydrogeologie.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/06-paleontologie.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/07-reservoirs.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/08-geophysique.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/09-mines.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/10-structures.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/11-sedimentologie.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/12-ressources.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/13-geotechnique.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/14-marine.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/15-risques.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/16-geochimie.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/17-sig.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/18-paleoclimatologie.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/19-planetologie.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/20-terrain.js"></script>
+<script type="text/plain" data-pack="en" data-src="langues/en/questions/21-histoire.js"></script>
 <script src="data/exercices.js"></script>
 <script src="js/figures.js"></script>
 <script src="js/formats.js"></script>
+<script src="js/chargement.js"></script>
 <script src="js/questions.js"></script>
 <script src="js/fiches.js"></script>
 <script src="js/navigation.js"></script>
 <script src="js/quiz.js"></script>
 <script src="js/examen.js"></script>
+<script src="js/clavier.js"></script>
 <script src="js/defi.js"></script>
 <script src="js/revision.js"></script>
 <script src="data/pratique.js"></script>
@@ -682,7 +707,7 @@
 <script src="js/collections.js"></script>
 <script src="js/outils.js"></script>
 <script src="js/bibliographie.js"></script>
-<script src="js/carte.js"></script>
+<script type="text/plain" data-pack="carte" data-src="js/carte.js"></script>
 <script src="js/ressources.js"></script>
 <script src="js/profil.js"></script>
 <script src="js/interface.js"></script>

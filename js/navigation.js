@@ -5,6 +5,8 @@ let state = {
   fc: { cards: [], idx: 0, flipped: false },
   progress: {},
   errors: [],
+  // Erreurs faites en anglais, tant que la banque anglaise n'est pas chargée.
+  waitingErrors: [],
   sm2: {},
   stats: { total: 0, correct: 0, streak: 0, bestStreak: 0 },
   daily: { date: "", tid: 0, done: false, streak: 0 },
@@ -18,7 +20,7 @@ function save() {
       "geo_state",
       JSON.stringify({
         progress: state.progress,
-        errors: state.errors.map(compactError),
+        errors: savedErrors(),
         sm2: state.sm2,
         stats: state.stats,
         daily: state.daily,
@@ -61,7 +63,10 @@ function applySavedData(data) {
       );
   for (const key of ["stats", "daily"])
     if (isRecord(data[key])) state[key] = data[key];
-  if (Array.isArray(data.errors)) state.errors = data.errors.filter(isRecord);
+  if (Array.isArray(data.errors)) {
+    state.errors = data.errors.filter(isRecord);
+    state.waitingErrors = [];
+  }
   if (typeof data.goal === "string") state.goal = data.goal;
   restoreQuestionHistory();
 }
@@ -178,7 +183,12 @@ function go(sec) {
     if (_qa) startCareerQuiz();
   }
   if (sec === "economy") renderEconomy();
-  if (sec === "courses") renderCourses();
+  if (sec === "courses") {
+    document.getElementById("courses-module").style.display = "none";
+    const home = document.getElementById("courses-home");
+    home.style.display = "";
+    withPack(langPack("cours"), home, renderCourses);
+  }
   if (sec === "minerals") renderMinerals();
 
   if (sec === "dashboard") buildDashboard();
@@ -186,7 +196,8 @@ function go(sec) {
   if (sec === "strat") buildStratChart();
   if (sec === "about") {
   }
-  if (sec === "geomap") renderGeoMap();
+  if (sec === "geomap")
+    withPack("carte", document.getElementById("geomap-content"), () => renderGeoMap());
   if (window._origShowResults) {
     window.showResults = window._origShowResults;
     window._origShowResults = null;
@@ -235,10 +246,6 @@ function buildHome() {
     var gEl = document.getElementById("glossary-count-home");
     if (gEl && typeof GLOSSARY !== "undefined") {
       gEl.textContent = GLOSSARY.length;
-    }
-    var geoEl = document.getElementById("geomap-count-home");
-    if (geoEl && typeof GISEMENTS_FR !== "undefined") {
-      geoEl.textContent = GISEMENTS_FR.length;
     }
   })();
   buildThemeGrid("themes-grid");

@@ -11,8 +11,9 @@ self.addEventListener("install", (event) => {
     caches
       .open(cacheName)
       .then((cache) =>
+        // no-cache : revalider auprès du serveur sans retélécharger l'inchangé.
         cache.addAll(
-          [...paths].map((url) => new Request(url, { cache: "reload" })),
+          [...paths].map((url) => new Request(url, { cache: "no-cache" })),
         ),
       ),
   );

@@ -84,6 +84,7 @@ function renderQ() {
   }
   document.getElementById("q-txt").textContent = q.q;
   document.getElementById("q-figure").innerHTML = figureHTML(q);
+  document.getElementById("key-hint").hidden = !!q.type;
   const letters = ["A", "B", "C", "D"];
   if (q.type) renderFormat(q, exam);
   else document.getElementById("opts").innerHTML = q.opts

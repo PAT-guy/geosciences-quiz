@@ -6,7 +6,7 @@ import vm from 'node:vm';
 const source = readFileSync(new URL('../js/revision.js', import.meta.url), 'utf8');
 function load(state = { errors: [], sm2: {} }, question) {
   const bank = { 0: { 0: question ? [question] : [] } };
-  const context = vm.createContext({ state, QDB: bank, QDB_EN: {}, window: {}, btoa });
+  const context = vm.createContext({ state, QDB: bank, QDB_EN: {}, window: {}, btoa, packReady: () => true });
   vm.runInContext(source, context);
   return context;
 }

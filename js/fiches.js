@@ -1,4 +1,11 @@
+// Cours de la langue affichée. Le lot langPack("fiches") doit être chargé.
+function ficheData() {
+  return state.lang === "en"
+    ? { v1: window.FICHES_EN, v2: window.FICHES_V2_EN }
+    : { v1: window.FICHES, v2: window.FICHES_V2 };
+}
 function getFicheContent(tid, lvl) {
+  const { v1: FICHES, v2: FICHES_V2 } = ficheData();
   tid = +tid;
   lvl = lvl === undefined || lvl === null || lvl === "" ? 0 : +lvl;
   if (FICHES_V2[tid] && FICHES_V2[tid][lvl]) return FICHES_V2[tid][lvl];
@@ -8,7 +15,7 @@ function getFicheContent(tid, lvl) {
       if (FICHES_V2[tid][lvl + d]) return FICHES_V2[tid][lvl + d];
     }
   }
-  if (typeof FICHES !== "undefined" && FICHES[String(tid)])
+  if (FICHES[String(tid)])
     return FICHES[String(tid)];
   return state.lang === "en"
     ? `<p style="color:var(--muted);font-style:italic">Course sheet coming soon for this theme and level. In the meantime, practice with the quiz!</p>`
@@ -17,7 +24,7 @@ function getFicheContent(tid, lvl) {
 // Section de cours la plus proche d'une question : mots communs entre la question
 // corrigée et chaque section du thème, pondérés par leur rareté dans le thème.
 function courseSections(tid) {
-  return Object.entries(FICHES_V2[tid] || {}).flatMap(([lvl, html]) =>
+  return Object.entries(ficheData().v2[tid] || {}).flatMap(([lvl, html]) =>
     String(html).split(/(?=<h4>)/).flatMap((section) => {
       const title = section.match(/^<h4>(.*?)<\/h4>/)?.[1];
       if (!title || /retenir|key points|takeaway/i.test(title)) return [];
@@ -77,7 +84,6 @@ function openCourseDialog(q) {
   const heading = document.getElementById("course-title");
   const more = document.getElementById("course-more");
   const close = document.getElementById("course-close");
-  const section = findCourseSection(q);
   const show = (lvl, html, whole) => {
     heading.textContent = `${THEMES[q.tid].icon} ${THEMES[q.tid].name} · ${LEVELS[lvl].name}`;
     body.innerHTML = html;
@@ -86,12 +92,16 @@ function openCourseDialog(q) {
   };
   more.textContent = en ? "Show the full sheet" : "Voir toute la fiche";
   close.textContent = en ? "Close" : "Fermer";
-  if (section) {
-    show(section.lvl, section.html, false);
-    more.onclick = () => show(section.lvl, getFicheContent(q.tid, section.lvl), true);
-  } else show(q.lvl, getFicheContent(q.tid, q.lvl), true);
+  heading.textContent = `${THEMES[q.tid].icon} ${THEMES[q.tid].name}`;
+  more.hidden = true;
   close.onclick = () => dialog.close();
   dialog.showModal();
+  withPack(langPack("fiches"), body, () => {
+    const section = findCourseSection(q);
+    if (!section) return show(q.lvl, getFicheContent(q.tid, q.lvl), true);
+    show(section.lvl, section.html, false);
+    more.onclick = () => show(section.lvl, getFicheContent(q.tid, section.lvl), true);
+  });
 }
 function makeFlashCards(tid, lvl) {
   const qs = getQ(tid, lvl, 20);

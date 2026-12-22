@@ -231,6 +231,136 @@ describe('exercices', { concurrency: 4 }, () => {
   });
 });
 
+describe('chargement à la demande', { concurrency: 4 }, () => {
+  const requested = (page) => page.evaluate(() => performance.getEntriesByType('resource').map((e) => new URL(e.name).pathname));
+
+  test('en français, ni l’anglais ni les cours ne sont téléchargés au démarrage', async (t) => {
+    const { page } = await open(t);
+    const early = await requested(page);
+    assert.deepEqual(early.filter((f) => /langues\/en|courses|fiches_v2|carte\.js/.test(f)), []);
+    await page.evaluate(() => go('courses'));
+    await page.getByRole('button', { name: /^Ouvrir le cours/ }).first().click();
+    assert.ok(await page.locator('#courses-module').isVisible());
+    await page.evaluate(() => go('geomap'));
+    await page.locator('#geomap-content svg').first().waitFor();
+    await page.evaluate(() => go('fiches'));
+    await page.locator('#fiches-list .fiche-card').waitFor();
+    const later = await requested(page);
+    assert.deepEqual(later.filter((f) => f.includes('langues/en')), []);
+    assert.equal(new Set(later).size, later.length, 'fichier téléchargé deux fois');
+  });
+
+  test('le passage en anglais puis le retour affichent la bonne langue partout', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => go('courses'));
+    const card = page.getByRole('button', { name: /^Ouvrir le cours/ }).first();
+    const french = await card.textContent();
+    await page.locator('#lang-toggle-btn').click();
+    await page.waitForFunction(() => state.lang === 'en');
+    assert.equal(await page.evaluate(() => questionList(QDB).every((q) => q.uid.startsWith('en-'))), true);
+    await page.waitForFunction((french) => document.querySelector('#courses-home [role=button]')?.textContent !== french, french);
+    await page.evaluate(() => go('fiches'));
+    await page.locator('#fiches-list .fiche-card').waitFor();
+    const english = await page.locator('#fiches-list .fiche-body').first().textContent();
+    await page.locator('#lang-toggle-btn').click();
+    await page.waitForFunction((english) => { const b = document.querySelector('#fiches-list .fiche-body'); return b && b.textContent !== english; }, english);
+    await page.evaluate(() => go('courses'));
+    await card.waitFor();
+    assert.equal(await card.textContent(), french);
+  });
+
+  test('un téléchargement impossible est signalé et peut être relancé', async (t) => {
+    const { page, context, dialogs } = await open(t);
+    await context.route(/courses\.js|langues\/en/, (route) => route.abort());
+    await page.evaluate(() => go('courses'));
+    const retry = page.getByRole('button', { name: 'Réessayer' });
+    await retry.waitFor();
+    await page.locator('#lang-toggle-btn').click();
+    await page.waitForFunction(() => !document.getElementById('lang-toggle-btn').disabled);
+    assert.match(dialogs.at(-1), /anglaise n'a pas pu/);
+    assert.equal(await page.evaluate(() => state.lang), 'fr');
+    await context.unroute(/courses\.js|langues\/en/);
+    await retry.click();
+    await page.getByRole('button', { name: /^Ouvrir le cours/ }).first().waitFor();
+    await page.locator('#lang-toggle-btn').click();
+    await page.waitForFunction(() => state.lang === 'en');
+  });
+
+  test('les erreurs faites en anglais survivent quand la banque anglaise manque', async (t) => {
+    const errors = [{ uid: 'fr-00-001', wrongText: 'x', tid: 0, lvl: 0, ts: 3, n: 1 }, { uid: 'en-00-001', wrongText: 'y', tid: 0, lvl: 0, ts: 5, n: 2 }];
+    const { page, context } = await open(t, { saved: { errors } });
+    await page.waitForFunction(() => state.errors.length === 2);
+    assert.deepEqual(await page.evaluate(() => state.errors.map((e) => [e.uid, e.n, !!e.q])), [['en-00-001', 2, true], ['fr-00-001', 1, true]]);
+    await context.route(/langues\/en/, (route) => route.abort());
+    await page.reload();
+    await page.evaluate(() => { save(); go('errors'); });
+    assert.equal(await page.locator('.err-item').count(), 1);
+    assert.deepEqual((await stored(page)).errors.map((e) => e.uid).sort(), ['en-00-001', 'fr-00-001']);
+    await context.unroute(/langues\/en/);
+    await page.reload();
+    await page.waitForFunction(() => state.errors.length === 2);
+  });
+
+  test('le site reste complet hors ligne après la première visite', async (t) => {
+    const context = await browser.newContext();
+    t.after(() => context.close());
+    const page = await context.newPage();
+    await page.goto(site);
+    await page.evaluate(() => navigator.serviceWorker.ready);
+    await context.setOffline(true);
+    await page.reload();
+    await page.evaluate(() => { go('courses'); setLanguage('en'); });
+    await page.waitForFunction(() => state.lang === 'en' && document.querySelector('#courses-home [role=button]'), null, { timeout: 10000 });
+  });
+});
+
+describe('clavier', { concurrency: 4 }, () => {
+  test('un quiz se joue avec les lettres et Entrée', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => startQuizWith(questionList(QDB).filter((q) => !q.type).slice(0, 4), 'express', 'Test'));
+    await page.keyboard.press('Enter');
+    assert.equal(await page.evaluate(() => state.cur.idx), 0, 'Entrée ne saute pas une question sans réponse');
+    for (let i = 0; i < 4; i++) {
+      const c = await page.evaluate(() => state.cur.qs[state.cur.idx].c);
+      await page.keyboard.press('Control+a');
+      await page.keyboard.press(i % 2 ? '1234'[c] : 'abcd'[c]);
+      await page.keyboard.press('a');
+      await page.keyboard.press('Enter');
+    }
+    assert.equal(await page.locator('#r-score').textContent(), '4/4');
+    assert.equal((await stored(page)).stats.total, 4);
+  });
+
+  test('un calcul se valide puis se passe avec Entrée, sans sauter le corrigé', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => startQuizWith(questionList(QDB).filter((q) => q.type === 'num').slice(0, 2), 'express', 'Test'));
+    assert.ok(await page.locator('#key-hint').isHidden());
+    await page.locator('#format-number').fill('1');
+    await page.keyboard.press('Enter');
+    assert.ok(await page.locator('#expl').isVisible());
+    assert.equal(await page.evaluate(() => state.cur.idx), 0);
+    await page.keyboard.press('Enter');
+    assert.equal(await page.evaluate(() => state.cur.idx), 1);
+  });
+
+  test('en examen, Entrée avance sans jamais rendre la copie', async (t) => {
+    const { page, dialogs } = await open(t);
+    await page.evaluate(() => {
+      go('exam');
+      startExam();
+      state.cur.qs = questionList(QDB).filter((q) => !q.type).slice(0, 2);
+      renderQ();
+    });
+    await page.keyboard.press('b');
+    await page.keyboard.press('c');
+    await page.keyboard.press('Enter');
+    await page.keyboard.press('d');
+    await page.keyboard.press('Enter');
+    assert.deepEqual(await page.evaluate(() => [state.cur.idx, state.cur.done, ...state.cur.answers.slice(0, 2)]), [1, false, 2, 3]);
+    assert.equal(dialogs.length, 0);
+  });
+});
+
 describe('examen', { concurrency: 4 }, () => {
   test('la copie rendue est notée, avec les questions sans réponse', async (t) => {
     const { page, dialogs } = await open(t);

@@ -145,7 +145,9 @@ function renderExamControls() {
       renderExamControls();
     },
   );
-  button(en ? "Next" : "Suivante", nextQ).disabled = idx === qs.length - 1;
+  const next = button(en ? "Next" : "Suivante", nextQ);
+  next.id = "exam-next";
+  next.disabled = idx === qs.length - 1;
   button(en ? "Submit" : "Terminer", () => {
     const left = qs.length - answers.filter((x) => x != null).length;
     if (

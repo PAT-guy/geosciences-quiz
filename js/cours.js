@@ -18,6 +18,9 @@ function showFiche() {
     return;
   }
   const container = document.getElementById("fiches-list");
+  withPack(langPack("fiches"), container, () => renderFiche(container, tid, lvl));
+}
+function renderFiche(container, tid, lvl) {
   const t = THEMES[+tid];
   const content = getFicheContent(tid, lvl);
   container.innerHTML = `
@@ -34,21 +37,6 @@ ${content}</div>
     linkifyGlossary(container);
   }, 50);
 }
-function exportAllCours() {
-  let txt = "GéoSciences Quiz — Fiches de cours\n" + "=".repeat(40) + "\n\n";
-  THEMES.forEach((t) => {
-    txt += `\n## ${t.icon} ${t.name}\n${(getFicheContent(t.id) + " " + guideBody(t.id))
-      .replace(/<[^>]+>/g, " ")
-      .replace(/\s+/g, " ")
-      .trim()}\n`;
-  });
-  const blob = new Blob([txt], { type: "text/plain" });
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = "fiches_cours_geo.txt";
-  a.click();
-}
-
 function guideTitle() {
   return state.lang === "en" ? "Techniques and equipment" : "Techniques et matériel";
 }

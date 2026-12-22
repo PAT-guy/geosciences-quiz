@@ -34,12 +34,25 @@ function compactError(error) {
 function escapeText(text) {
   return String(text).replace(/[&<>"]/g, (ch) => `&#${ch.charCodeAt(0)};`);
 }
+function savedErrors() {
+  return [...state.errors, ...(state.waitingErrors || [])].map(compactError);
+}
 const ERRORS_PAGE = 50;
 function buildErrors(limit = ERRORS_PAGE) {
   const el = document.getElementById("err-list");
   const em = document.getElementById("err-empty");
   const eb = document.getElementById("err-btns");
   const en = state.lang === "en";
+  const waiting = state.waitingErrors?.length;
+  if (!state.errors.length && waiting) {
+    em.style.display = "none";
+    eb.style.display = "none";
+    withPack("en", el, () => {
+      restoreQuestionHistory();
+      buildErrors();
+    });
+    return;
+  }
   if (!state.errors.length) {
     el.innerHTML = "";
     em.style.display = "block";
@@ -87,6 +100,7 @@ function startErrorQuiz() {
 function clearErrors() {
   if (confirm("Effacer tout l'historique des erreurs ?")) {
     state.errors = [];
+    state.waitingErrors = [];
     save();
     buildErrors();
   }
@@ -107,7 +121,37 @@ function sameOption(a, b) {
   return plain(a) === plain(b);
 }
 
+// La banque anglaise n'est chargée que si l'historique y fait référence : question
+// anglaise, ou ancienne sauvegarde sans identifiant ni langue.
+function historyNeedsEnglish() {
+  return (
+    state.waitingErrors?.length > 0 ||
+    state.errors.some((error) => !error.uid) ||
+    Object.keys(state.sm2).some((key) => !/^(fr|en)-\d/.test(key))
+  );
+}
 function restoreQuestionHistory() {
+  const english = packReady("en");
+  if (english && state.waitingErrors?.length)
+    state.errors = [...state.errors, ...state.waitingErrors].sort((a, b) => (b.ts || 0) - (a.ts || 0));
+  state.waitingErrors = [];
+  if (!english) {
+    const isEnglish = (error) => String(error.uid).startsWith("en-");
+    state.waitingErrors = state.errors.filter(isEnglish);
+    state.errors = state.errors.filter((error) => !isEnglish(error));
+  }
+  matchQuestionHistory();
+  if (!english && historyNeedsEnglish())
+    loadPack("en").then(
+      () => {
+        restoreQuestionHistory();
+        if (document.getElementById("s-errors").style.display !== "none") buildErrors();
+      },
+      // Rien n'est perdu : ces erreurs restent dans la sauvegarde.
+      (error) => console.warn("Historique anglais non chargé :", error),
+    );
+}
+function matchQuestionHistory() {
   const questions = [
     ...questionList(window.QDB_FR || QDB),
     ...questionList(QDB_EN),
@@ -117,6 +161,7 @@ function restoreQuestionHistory() {
     const match = questions.find(
       (q) => q.q === error.q && q.opts?.every((o, i) => o === error.opts?.[i]),
     );
+    if (match) delete error.orphan;
     if (match)
       Object.assign(error, { uid: match.uid, tid: match.tid, lvl: match.lvl });
   }
@@ -150,6 +195,8 @@ function restoreQuestionHistory() {
     else if (error.uid) kept.set(error.uid, error);
     return !first;
   });
+  // Attendre les deux langues : une même clé peut désigner une question de chacune.
+  if (!packReady("en")) return;
   // Les anciennes clés tronquées peuvent désigner plusieurs questions.
   // Garder leur échéance, sans attribuer une réussite à la mauvaise question.
   const groups = new Map();

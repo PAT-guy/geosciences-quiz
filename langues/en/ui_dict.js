@@ -1,4 +1,5 @@
 window.UI_DICT = {
+  "Clavier : A à D pour répondre, Entrée pour continuer": "Keyboard: A to D to answer, Enter to continue",
   "Quiz par thème": "Quiz by theme",
   "Express": "Express",
   "Défi du jour": "Daily challenge",

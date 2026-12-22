@@ -24,21 +24,21 @@ function frenchSpaces(value) {
   if (typeof value === "string") return value.replace(/ (?=[%:;?!])/g, "\u00a0");
   return Array.isArray(value) ? value.map(frenchSpaces) : value;
 }
-// Ajoute les exercices de data/exercices.js aux banques des deux langues.
-function addExercises(exercises, banks) {
-  for (const { id, tid, lvl, fr, en, unit, jeux, ...common } of exercises)
-    FORMAT_LANGS.forEach((lang, i) => {
-      const [q, ...rest] = lang === "fr" ? frenchSpaces(fr) : en;
-      let entry = { uid: `${lang}-${String(tid).padStart(2, "0")}-${id}`, ...common, q };
-      if (common.type === "num")
-        entry = instantiate({ ...entry, unit: Array.isArray(unit) ? unit[i] : unit, jeux, tpl: [q, rest[0]] }, jeux[0]);
-      else if (common.type === "ordre") Object.assign(entry, { items: rest[0], e: rest[1] });
-      else if (common.type === "assoc") Object.assign(entry, { pairs: rest[0], e: rest[1] });
-      else Object.assign(entry, { opts: rest[0], c: rest[1], e: rest[2] });
-      banks[i][tid][lvl].push(entry);
-    });
+// Ajoute les exercices de data/exercices.js à la banque d'une langue.
+function addExercises(exercises, lang, bank) {
+  const i = FORMAT_LANGS.indexOf(lang);
+  for (const { id, tid, lvl, fr, en, unit, jeux, ...common } of exercises) {
+    const [q, ...rest] = lang === "fr" ? frenchSpaces(fr) : en;
+    let entry = { uid: `${lang}-${String(tid).padStart(2, "0")}-${id}`, ...common, q };
+    if (common.type === "num")
+      entry = instantiate({ ...entry, unit: Array.isArray(unit) ? unit[i] : unit, jeux, tpl: [q, rest[0]] }, jeux[0]);
+    else if (common.type === "ordre") Object.assign(entry, { items: rest[0], e: rest[1] });
+    else if (common.type === "assoc") Object.assign(entry, { pairs: rest[0], e: rest[1] });
+    else Object.assign(entry, { opts: rest[0], c: rest[1], e: rest[2] });
+    bank[tid][lvl].push(entry);
+  }
 }
-if (typeof EXERCICES !== "undefined") addExercises(EXERCICES, [QDB, QDB_EN]);
+if (typeof EXERCICES !== "undefined") addExercises(EXERCICES, "fr", QDB);
 
 function exerciseKind(q) {
   return q.type || (q.fig ? "image" : "qcm");
@@ -126,7 +126,10 @@ function renderFormat(q, exam) {
     input.value = value;
     input.oninput = () => change(input.value);
     input.onkeydown = (event) => {
-      if (event.key === "Enter" && !exam && !submit.disabled) submit.click();
+      if (event.key !== "Enter" || exam || submit.disabled) return;
+      // Le même appui ne doit pas aussi passer à la question suivante.
+      event.preventDefault();
+      submit.click();
     };
     const name = document.createElement("span");
     name.textContent = en ? "Your result" : "Votre résultat";

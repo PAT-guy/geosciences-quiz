@@ -167,16 +167,18 @@ export function checkProject() {
     }
   }
   const levelIds = Array.from(themes.LEVELS, (_, i) => i);
-  const files = readdirSync(path.join(root, 'data/questions')).filter((f) => f.endsWith('.js')).sort();
+  // Une langue par dossier : la banque anglaise n'est chargée qu'à la demande.
+  const files = ['data/questions', 'langues/en/questions'].flatMap((folder) =>
+    readdirSync(path.join(root, folder)).filter((f) => f.endsWith('.js')).sort().map((f) => `${folder}/${f}`));
   if (!files.length) throw Error('Aucun fichier de questions');
   if (scripts.indexOf('data/themes.js') < 0) throw Error('data/themes.js non chargé');
   const banks = { fr: {}, en: {} };
-  for (const file of files) {
-    const source = `data/questions/${file}`;
+  for (const source of files) {
     if (!scripts.includes(source)) throw Error(`${source}: non chargé dans index.html`);
     if (scripts.indexOf(source) < scripts.indexOf('data/themes.js')) throw Error(`${source}: chargé avant les thèmes`);
     const context = vm.createContext({ QDB: {}, QDB_EN: {} });
     vm.runInContext(read(source), context, { filename: source, timeout: 1000 });
+    if (Object.keys(source.startsWith('data/') ? context.QDB_EN : context.QDB).length) throw Error(`${source}: questions de l'autre langue`);
     for (const [language, bank] of [['fr', context.QDB], ['en', context.QDB_EN]]) {
       for (const [tid, levels] of Object.entries(bank)) {
         if (Object.hasOwn(banks[language], tid)) throw Error(`${source}: thème ${language}/${tid} défini dans plusieurs fichiers`);
@@ -190,6 +192,7 @@ export function checkProject() {
     if (!scripts.includes(file)) throw Error(`${file}: non chargé dans index.html`);
     vm.runInContext(read(file), exercises, { filename: file, timeout: 1000 });
   }
+  vm.runInContext('addExercises(EXERCICES, "en", QDB_EN)', exercises);
   const figures = vm.runInContext('Object.keys(FIGURES)', exercises);
   const result = validateBanks(banks, themeIds, levelIds, { minimum: MIN_PER_LEVEL, figures: Array.from(figures) });
   for (const [language, limits] of Object.entries(CUE_LIMITS)) {
@@ -199,8 +202,12 @@ export function checkProject() {
     }
   }
   if (result.errors.length) throw Error(result.errors.join('\n'));
+  // iOS n'affiche ni une icône SVG ni une icône transparente.
+  const icons = [html.match(/rel="apple-touch-icon" href="([^"]+)"/)?.[1], ...JSON.parse(read('manifest.json')).icons.map((i) => i.src)];
+  for (const icon of icons)
+    if (!icon?.endsWith('.png') || readFileSync(path.join(root, icon)).toString('latin1', 1, 4) !== 'PNG') throw Error(`Icône absente ou d'un autre format que PNG : ${icon}`);
   const standalone = read('dist/geosciences-quiz.html');
-  if (/<script\b[^>]*\bsrc\s*=/i.test(standalone) || /<link\b[^>]*\brel="stylesheet"/i.test(standalone)) {
+  if (/<script\b[^>]*\bsrc\s*=/i.test(standalone) || /icones\//.test(standalone) || /<link\b[^>]*\brel="stylesheet"/i.test(standalone)) {
     throw Error('La version autonome dépend encore de scripts ou feuilles de style externes');
   }
   for (const [index, match] of [...standalone.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].entries()) {
