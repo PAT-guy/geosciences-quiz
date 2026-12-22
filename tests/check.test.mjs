@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { validateBanks } from '../scripts/check.mjs';
+import { answerCues, validateBanks } from '../scripts/check.mjs';
 
 function fixture() {
   return Object.fromEntries(['fr', 'en'].map((lang) => [lang, { 0: { 0: [{
@@ -11,8 +11,9 @@ const check = (banks) => validateBanks(banks, [0], [0]);
 
 test('accepte une banque valide sans imposer des effectifs bilingues égaux', () => {
   const banks = fixture();
-  banks.fr[0][0].push({ ...banks.fr[0][0][0], uid: 'fr-00-002' });
-  assert.deepEqual(check(banks), { errors: [], counts: { fr: 2, en: 1 } });
+  banks.fr[0][0].push({ ...banks.fr[0][0][0], uid: 'fr-00-002', q: 'Une autre question ?' });
+  const { errors, counts } = check(banks);
+  assert.deepEqual({ errors, counts }, { errors: [], counts: { fr: 2, en: 1 } });
 });
 test('détecte les identifiants dupliqués et incohérents', () => {
   const banks = fixture();
@@ -45,4 +46,23 @@ test('détecte une banque, un thème, un niveau absent ou une question invalide'
   ]) {
     const banks = fixture(); mutate(banks); assert.ok(check(banks).errors.length);
   }
+});
+test('détecte un énoncé répété dans une même langue', () => {
+  const banks = fixture();
+  banks.fr[0][0].push({ ...banks.fr[0][0][0], uid: 'fr-00-002' });
+  assert.match(check(banks).errors.join(), /identique à fr-00-001/);
+});
+test('détecte une ponctuation ou des mots absolus qui trahissent la réponse', () => {
+  for (const opts of [
+    ['A.', 'B', 'C', 'D'], ['A', 'B.', 'C.', 'D.'],
+    ['A', 'Uniquement B', 'Jamais C', 'Sans aucun D'],
+  ]) {
+    const banks = fixture(); banks.fr[0][0][0].opts = opts;
+    assert.equal(check(banks).errors.length, 1);
+  }
+});
+test('mesure les indices de longueur et de parenthèses', () => {
+  const cues = answerCues({ opts: ['Une réponse bien plus longue (détail)', 'B', 'C', 'D'], c: 0 }, 'fr');
+  assert.equal(cues.longueur, 1);
+  assert.equal(cues.parenthèses, 1);
 });

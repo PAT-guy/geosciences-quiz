@@ -31,7 +31,7 @@ QDB[3] = {
         "Production, intermédiaire, surface, conducteur",
         "Surface, conducteur, intermédiaire, production",
         "Intermédiaire, surface, production, conducteur",
-        "Conducteur, surface, intermédiaire, production (liner)"
+        "Conducteur, surface, intermédiaire, production"
       ],
       "c": 3,
       "e": "De l'extérieur vers l'intérieur : conducteur → surface casing → intermédiaire → production casing → liner de production."
@@ -54,7 +54,7 @@ QDB[3] = {
       "opts": [
         "La résistivité électrique de la formation, mesurée par outil d'induction ou de latérolog",
         "La porosité neutron de la formation, sensible à la teneur en hydrogène des fluides",
-        "La radioactivité naturelle de la formation (K, U, Th) : les argiles donnent un GR élevé",
+        "La radioactivité naturelle de la formation : les argiles donnent un GR élevé",
         "La vitesse sonique de propagation des ondes P dans la formation traversée"
       ],
       "c": 2,
@@ -150,10 +150,10 @@ QDB[3] = {
       "uid": "fr-03-013",
       "q": "Le DST (Drill Stem Test) mesure :",
       "opts": [
-        "L'inclinaison du puits (déviation, °) mesurée par gyroscope ou accéléromètre dans le BHA",
-        "La composition de la boue de forage (rhéologie, filtrat) analysée par le mudlogger en surface",
+        "L'inclinaison du puits mesurée par gyroscope ou accéléromètre dans le BHA",
+        "La composition de la boue de forage analysée par le mudlogger en surface",
         "La productivité d'une zone en la faisant produire temporairement via la garniture de forage",
-        "La cimentation du casing mesurée par Cement Bond Log (CBL) ou Segmented Bond Tool (SBT)"
+        "La cimentation du casing mesurée par Cement Bond Log ou Segmented Bond Tool"
       ],
       "c": 2,
       "e": "DST : isolation d'un intervalle et production temporaire via la garniture. Mesure P_pore, perméabilité, indice de productivité."
@@ -165,10 +165,10 @@ QDB[3] = {
         "Les puits en roche dure et consolidée, où le risque de production de sable est négligeable",
         "Les puits offshore profonds uniquement, indépendamment de la consolidation du réservoir",
         "Les puits à gaz uniquement, quelle que soit la nature du réservoir traversé",
-        "Les réservoirs non-consolidés (sables) afin de prévenir la production de sable dans le puits"
+        "Les réservoirs non-consolidés afin de prévenir la production de sable dans le puits"
       ],
       "c": 3,
-      "e": "Gravel pack : écran (screen) + gravier calibré filtre le sable de formation non-consolidé."
+      "e": "Gravel pack : écran (screen) + gravier calibré filtre le sable de formation non-consolidé. Précision : Les réservoirs non-consolidés (sables) afin de prévenir la production de sable dans le puits."
     },
     {
       "uid": "fr-03-015",
@@ -186,10 +186,10 @@ QDB[3] = {
       "uid": "fr-03-016",
       "q": "La complétion multistage en puits horizontal :",
       "opts": [
-        "Perfore tout le puits horizontal en une seule fois, sans isolation entre les zones traitées",
+        "Injecte la fracturation en une passe sur tout le drain, pour réduire le nombre de bouchons et de tirs",
         "Divise le puits horizontal en plusieurs stages isolés, chacun fracturé séparément pour maximiser le SRV",
-        "Cimente uniquement le puits, sans isolation ni fracturation séquencée par stage",
-        "Utilise un seul BOP pour l'ensemble des opérations de complétion du puits horizontal"
+        "Superpose plusieurs drains horizontaux depuis un même puits vertical pour atteindre des réservoirs distincts",
+        "Alterne injection d’eau et de gaz dans le drain horizontal pour maintenir la pression du réservoir"
       ],
       "c": 1,
       "e": "Multistage frac : isolation des stages par packers/plugs → frac séquentiels → SRV maximum dans le shale/tight."
@@ -222,10 +222,10 @@ QDB[3] = {
       "uid": "fr-03-019",
       "q": "Le facteur volumétrique de formation (Bo) des huiles est :",
       "opts": [
-        "Toujours égal à 1 : serait le cas d'un pétrole mort désaturé en gaz à la surface (pas in situ)",
-        "Toujours < 1 : ce serait le cas d'une huile dégazée à la surface avec FVF < 1 (expansion de l'eau)",
+        "Toujours égal à 1 : serait le cas d'un pétrole mort désaturé en gaz à la surface",
+        "Toujours < 1 : ce serait le cas d'une huile dégazée à la surface avec FVF < 1",
         "Le rapport du volume d’huile aux conditions du réservoir au volume d’huile aux conditions de référence",
-        "Variable mais généralement < 0,9 : c'est le FVF de l'eau de formation (Bw ≈ 1,00-1,05, rarement < 1)"
+        "Variable mais généralement < 0,9 : c'est le FVF de l'eau de formation"
       ],
       "c": 2,
       "e": "Bo dépend de la pression, de la température et du gaz dissous. Une valeur supérieure à 1 est fréquente, mais ne constitue pas sa définition."
@@ -234,10 +234,10 @@ QDB[3] = {
       "uid": "fr-03-020",
       "q": "La législation pétrolière internationale comprend :",
       "opts": [
-        "Uniquement les normes API, sans aucun autre cadre contractuel ou fiscal",
-        "Les contrats de partage de production (PSC), les concessions, les joint-ventures et les régimes fiscaux",
-        "Les tarifs douaniers uniquement, indépendamment de tout régime contractuel amont",
-        "Les normes de transport uniquement, sans lien avec les régimes contractuels d'exploration-production"
+        "Les normes API de tubage, les certificats de forage, les fiches de boue et les codes de soudure",
+        "Les contrats de partage de production, les concessions, les joint-ventures et les régimes fiscaux",
+        "Les conventions sur le climat, les brevets sismiques, les droits d’auteur et les labels ISO",
+        "Les tarifs douaniers, les contrats de fret, les assurances maritimes et les taxes portuaires"
       ],
       "c": 1,
       "e": "Les régimes légaux de l'exploration-production incluent les contrats de partage de production (PSC), les concessions, les joint-ventures avec les compagnies nationales (NOC) et les régimes fiscaux propres à chaque État. Les normes HSE sont, elles, réglementées par chaque État."
@@ -285,7 +285,7 @@ QDB[3] = {
       "q": "La stabilité mécanique d'un puits est évaluée par :",
       "opts": [
         "La densité de la boue uniquement, sans tenir compte du champ de contraintes in situ",
-        "L'analyse des contraintes in situ et l'application de critères de rupture (Mohr-Coulomb)",
+        "L'analyse des contraintes in situ et l'application de critères de rupture",
         "La viscosité de la boue, qui conditionne le transport des cuttings mais pas la stabilité mécanique",
         "Le débit de circulation de la boue en surface, mesuré au niveau des pompes"
       ],
@@ -323,7 +323,7 @@ QDB[3] = {
         "Mesure directement la perméabilité de la formation le long du puits, en continu",
         "Mesure la résistivité électrique de la formation traversée par le puits horizontal",
         "Donne une image des fractures naturelles ouvertes recoupées par le drain horizontal",
-        "Mesure la température répartie le long du puits pour suivre les entrées de fluide."
+        "Mesure la température répartie le long du puits pour suivre les entrées de fluide"
       ],
       "c": 3,
       "e": "DTS (diffusion Raman/Brillouin) : T° tous les 1-2m en temps réel. Identifie les entrées de fluides et zones productrices actives."
@@ -418,10 +418,10 @@ QDB[3] = {
       "uid": "fr-03-035",
       "q": "La géostatistique SGS (Sequential Gaussian Simulation) génère :",
       "opts": [
-        "La perméabilité de la formation, calculée directement par la loi d'Archie à partir des logs",
-        "Uniquement les réserves P50 médianes, sans quantifier l'incertitude entre P10 et P90",
+        "Une carte lissée par krigeage qui donne la meilleure estimation locale des propriétés pétrophysiques",
+        "Des profils de perméabilité calculés par la loi d’Archie à partir des diagraphies de résistivité",
         "De multiples réalisations équiprobables qui reproduisent la variabilité spatiale des propriétés pétrophysiques",
-        "Un seul modèle déterministe unique, sans variabilité entre plusieurs réalisations possibles"
+        "Des corps sédimentaires à géométrie paramétrée, placés au hasard dans la grille du réservoir"
       ],
       "c": 2,
       "e": "SGS : N réalisations équiprobables reproduisant les données de puits et le variogramme."
@@ -454,10 +454,10 @@ QDB[3] = {
       "uid": "fr-03-038",
       "q": "Le critère de Riedel pour les fractures associées aux zones de cisaillement prédit :",
       "opts": [
-        "Un ensemble de fractures dont les orientations dépendent du cisaillement.",
-        "Des fractures orientées uniquement parallèlement au plan de cisaillement principal, sans famille secondaire",
-        "Des fractures orientées uniquement perpendiculairement à la direction de transport, sans système R ni T",
-        "Des fractures réparties de façon aléatoire, sans aucune relation géométrique avec le cisaillement"
+        "Un ensemble de fractures dont les orientations dépendent du cisaillement",
+        "Une famille de fractures perpendiculaires à la direction de transport",
+        "Un réseau polygonal de fentes dû au retrait de la roche",
+        "Des fractures d’orientation aléatoire par rapport au cisaillement"
       ],
       "c": 0,
       "e": "Les fractures de Riedel se développent en séquence lors du cisaillement progressif — les R se forment en premier, puis X, P et Y au fur et à mesure que la déformation se localise sur la zone principale."
@@ -481,7 +481,7 @@ QDB[3] = {
         "La faille préexiste toujours entièrement au pli, sans lien de propagation progressive entre les deux structures",
         "Le pli se forme totalement indépendamment de toute faille inverse sous-jacente, par simple flexure",
         "La faille recoupe systématiquement le pli déjà formé au préalable, sans relation de propagation synchrone",
-        "Le pli se développe au voisinage de la terminaison d’une faille inverse en propagation."
+        "Le pli se développe au voisinage de la terminaison d’une faille inverse en propagation"
       ],
       "c": 3,
       "e": "Les fault-propagation folds (Suppe & Medwedeff 1990) montrent une asymétrie caractéristique — le flanc raide du pli coïncide avec la trace de faille. Modèle dominant dans les chaînes plissées du Jura, des Appalaches et du Zagros."
@@ -518,7 +518,7 @@ QDB[3] = {
       "opts": [
         "Produisant systématiquement à débit maximal, sans tenir compte des contraintes économiques",
         "En ne forant que des puits verticaux, quelle que soit la géométrie du réservoir",
-        "Adaptant les puits et le calendrier aux contraintes techniques et économiques.",
+        "Adaptant les puits et le calendrier aux contraintes techniques et économiques",
         "En minimisant volontairement l'estimation du STOIIP pour réduire les investissements engagés"
       ],
       "c": 2,
@@ -528,10 +528,10 @@ QDB[3] = {
       "uid": "fr-03-044",
       "q": "La géostatistique SGS génère :",
       "opts": [
-        "Un seul modèle déterministe unique, sans variabilité entre plusieurs réalisations possibles",
-        "La perméabilité de la formation, calculée directement par la loi d'Archie à partir des logs",
-        "Uniquement les réserves P50 médianes, sans quantifier l'incertitude entre P10 et P90",
-        "Des réalisations conditionnelles pour explorer l’incertitude spatiale."
+        "Une estimation lissée qui minimise la variance en chaque point",
+        "Des perméabilités calculées par la loi d’Archie à partir des logs",
+        "Des surfaces de failles tracées à partir de la sismique",
+        "Des réalisations conditionnelles pour explorer l’incertitude spatiale"
       ],
       "c": 3,
       "e": "SGS : N réalisations équiprobables reproduisant données de puits et variogramme. Dispersion des réponses → quantification de l'incertitude."
@@ -541,7 +541,7 @@ QDB[3] = {
       "q": "La déconvolution multi-puits permet :",
       "opts": [
         "L'analyse d'un seul test de pression sur un seul puits, sans données croisées",
-        "Estimer la réponse du réservoir à partir de plusieurs historiques de débit et de pression.",
+        "Estimer la réponse du réservoir à partir de plusieurs historiques de débit et de pression",
         "De déterminer uniquement le facteur skin S de la zone endommagée proche du puits, sans autre paramètre",
         "De déterminer la composition détaillée du fluide (C₁ à C₁₀+) par chromatographie en phase gazeuse"
       ],
@@ -552,10 +552,10 @@ QDB[3] = {
       "uid": "fr-03-046",
       "q": "Le SAGD (Steam Assisted Gravity Drainage) thermique (simulation) résout :",
       "opts": [
-        "Uniquement la conservation de masse en écoulement monophasique, sans couplage thermique ni chimique",
-        "Uniquement la perméabilité relative des trois phases, sans bilan d'énergie thermique associé",
-        "Les bilans de masse et d’énergie couplés aux propriétés thermiques des fluides.",
-        "Uniquement l'équation d'état (EOS) des gaz, sans transfert de chaleur ni écoulement liquide associé"
+        "Les équations d’un écoulement monophasique à température constante",
+        "Les bilans de contraintes et de déformations autour d’un puits foré à froid",
+        "Les bilans de masse et d’énergie couplés aux propriétés thermiques des fluides",
+        "Les équations de propagation des ondes dans un milieu saturé en bitume"
       ],
       "c": 2,
       "e": "Les simulateurs thermiques (type STARS) résolvent simultanément la conservation de masse multiphase (Darcy), la conservation d'énergie (vapeur, conduction dans la roche, pertes vers les couches adjacentes) et la viscosité du bitume, fortement dépendante de la température."
@@ -567,7 +567,7 @@ QDB[3] = {
         "Choisir les paramètres de fracturation entièrement au hasard, sans tenir compte des données historiques disponibles",
         "Réduire systématiquement le nombre de stages afin de limiter les coûts globaux du traitement",
         "Simplement augmenter le volume de fluide injecté, indépendamment des données des puits voisins",
-        "Apprendre des relations dans les données historiques pour prédire la production."
+        "Apprendre des relations dans les données historiques pour prédire la production"
       ],
       "c": 3,
       "e": "Le machine learning en ingénierie pétrolière entraîne des modèles (random forest, XGBoost, réseaux de neurones) sur des données historiques de fracturation pour optimiser le design (volume, pression, proppant) et maximiser la production, à la place d'un choix arbitraire des paramètres."
@@ -578,7 +578,7 @@ QDB[3] = {
       "opts": [
         "San Andreas est en réalité une faille normale à très haute résistance mécanique, cohérente avec les valeurs de friction de laboratoire (~0,6)",
         "Le coefficient de friction (~0,6, valeur de laboratoire) est identique sur toutes les failles actives de la Terre, sans exception connue",
-        "La faille paraît mécaniquement faible, possiblement à cause de la pression des fluides ou de minéraux peu frictionnels.",
+        "La faille paraît mécaniquement faible, possiblement à cause de la pression des fluides ou de minéraux peu frictionnels",
         "La faiblesse apparente de San Andreas s'explique uniquement par sa grande profondeur d'enracinement dans la croûte continentale"
       ],
       "c": 2,
@@ -589,7 +589,7 @@ QDB[3] = {
       "q": "En pétrophysique numérique (digital rock physics), la perméabilité est estimée à partir d'images micro-CT en :",
       "opts": [
         "Mesurant directement la porosité totale sans tenir compte de la connectivité des pores",
-        "Reconstituant les pores en 3D et en y simulant l’écoulement visqueux.",
+        "Reconstituant les pores en 3D et en y simulant l’écoulement visqueux",
         "Appliquant uniquement la loi de Darcy macroscopique sans modélisation à l'échelle du pore",
         "Comptant le nombre de grains visibles sur une coupe 2D et en appliquant une corrélation empirique"
       ],
@@ -601,7 +601,7 @@ QDB[3] = {
       "q": "Le forage à pression contrôlée (MPD, Managed Pressure Drilling) est privilégié quand :",
       "opts": [
         "La fenêtre entre pression de pore et pression de fracturation est large, sans risque de kick ni de pertes",
-        "La pression de pore et la pression de fracturation sont proches.",
+        "La pression de pore et la pression de fracturation sont proches",
         "Le puits est vertical et peu profond, sans contrainte de pression particulière",
         "Aucun équipement de contrôle de pression en surface n'est disponible sur site"
       ],
@@ -653,7 +653,7 @@ QDB_EN[3] = {
         "Production, intermediate, surface, conductor",
         "Surface, conductor, intermediate, production",
         "Intermediate, surface, production, conductor",
-        "Conductor, surface, intermediate, production (liner)"
+        "Conductor, surface, intermediate, production"
       ],
       "c": 3,
       "e": "From outermost to innermost: conductor → surface casing → intermediate → production casing → production liner."
@@ -682,7 +682,7 @@ QDB_EN[3] = {
       "opts": [
         "The electrical resistivity of the formation, measured by an induction or laterolog tool",
         "The neutron porosity of the formation, sensitive to the hydrogen content of the fluids",
-        "The natural radioactivity of the formation (K, U, Th): shales give a high GR reading",
+        "The natural radioactivity of the formation: shales give a high GR reading",
         "The sonic velocity of P-wave propagation through the penetrated formation"
       ],
       "c": 2,
@@ -802,10 +802,10 @@ QDB_EN[3] = {
       "uid": "en-03-013",
       "q": "The DST (Drill Stem Test) measures:",
       "opts": [
-        "Well inclination (deviation, °) measured by a gyroscope or accelerometer in the BHA",
-        "The composition of the drilling mud (rheology, filtrate) analyzed by the mudlogger at surface",
+        "Well inclination measured by a gyroscope or accelerometer in the BHA",
+        "The composition of the drilling mud analyzed by the mudlogger at surface",
         "The productivity of a zone by producing it temporarily through the drill string",
-        "Casing cementation measured by Cement Bond Log (CBL) or Segmented Bond Tool (SBT)"
+        "Casing cementation measured by Cement Bond Log or Segmented Bond Tool"
       ],
       "c": 2,
       "e": "DST: isolation of an interval and temporary production through the drill string. Measures pore pressure, permeability, and productivity index."
@@ -820,10 +820,10 @@ QDB_EN[3] = {
         "Wells in hard, consolidated rock, where the risk of sand production is negligible",
         "Deep offshore wells only, regardless of reservoir consolidation",
         "Gas wells only, regardless of the nature of the penetrated reservoir",
-        "Unconsolidated reservoirs (sands) to prevent sand production in the well"
+        "Unconsolidated reservoirs to prevent sand production in the well"
       ],
       "c": 3,
-      "e": "Gravel pack: screen + sized gravel filters out unconsolidated formation sand."
+      "e": "Gravel pack: screen + sized gravel filters out unconsolidated formation sand. Detail: Unconsolidated reservoirs (sands) to prevent sand production in the well."
     },
     {
       "tid": 3,
@@ -892,10 +892,10 @@ QDB_EN[3] = {
       "uid": "en-03-019",
       "q": "The oil formation volume factor (Bo) is:",
       "opts": [
-        "Always equal to 1: this would be the case for dead oil degassed at surface (not in situ)",
-        "Always < 1: this would be the case for oil degassed at surface with FVF < 1 (water expansion)",
+        "Always equal to 1: this would be the case for dead oil degassed at surface",
+        "Always < 1: this would be the case for oil degassed at surface with FVF < 1",
         "The ratio of oil volume at reservoir conditions to oil volume at reference conditions",
-        "Variable but generally < 0.9: this is the FVF of formation water (Bw ≈ 1.00-1.05, rarely < 1)"
+        "Variable but generally < 0.9: this is the FVF of formation water"
       ],
       "c": 2,
       "e": "Bo depends on pressure, temperature and dissolved gas. Values above 1 are common, but do not define the factor."
@@ -907,10 +907,10 @@ QDB_EN[3] = {
       "uid": "en-03-020",
       "q": "International petroleum legislation includes:",
       "opts": [
-        "Only API standards, without any other contractual or fiscal framework",
-        "Production sharing contracts (PSC), concessions, joint ventures, and tax regimes",
-        "Customs tariffs only, independent of any upstream contractual regime",
-        "Transport standards only, unrelated to exploration-production contractual regimes"
+        "API casing standards, drilling certificates, mud reports, and welding codes",
+        "Production sharing contracts, concessions, joint ventures, and tax regimes",
+        "Climate conventions, seismic patents, copyrights, and ISO labels",
+        "Customs tariffs, freight contracts, marine insurance, and port fees"
       ],
       "c": 1,
       "e": "Legal regimes for exploration and production include production sharing contracts (PSC), concessions, joint ventures with national oil companies (NOC), and fiscal regimes specific to each state. HSE standards, meanwhile, are regulated by each state."
@@ -970,7 +970,7 @@ QDB_EN[3] = {
       "q": "Wellbore mechanical stability is evaluated by:",
       "opts": [
         "Mud density alone, without accounting for the in situ stress field",
-        "Analysis of in situ stresses and application of failure criteria (Mohr-Coulomb)",
+        "Analysis of in situ stresses and application of failure criteria",
         "Mud viscosity, which governs cuttings transport but not mechanical stability",
         "The mud circulation flow rate at surface, measured at the pumps"
       ],
@@ -1017,7 +1017,7 @@ QDB_EN[3] = {
         "Directly measures formation permeability along the wellbore, continuously",
         "Measures the electrical resistivity of the formation penetrated by the horizontal well",
         "Provides an image of the open natural fractures intersected by the horizontal drain",
-        "Measures temperature along the well to track fluid entry zones."
+        "Measures temperature along the well to track fluid entry zones"
       ],
       "c": 3,
       "e": "DTS (Raman/Brillouin scattering): temperature every 1-2 m in real time. Identifies fluid entries and active producing zones."
@@ -1136,10 +1136,10 @@ QDB_EN[3] = {
       "uid": "en-03-035",
       "q": "SGS (Sequential Gaussian Simulation) geostatistics generates:",
       "opts": [
-        "Formation permeability, calculated directly from Archie's law using logs",
-        "Only the median P50 reserves, without quantifying uncertainty between P10 and P90",
+        "A smooth kriged map that gives the best local estimate of petrophysical properties",
+        "Permeability profiles calculated with Archie's law from resistivity logs",
         "Multiple equiprobable realizations that reproduce the spatial variability of petrophysical properties",
-        "A single deterministic model, with no variability among several possible realizations"
+        "Sedimentary bodies of parameterized geometry placed at random in the reservoir grid"
       ],
       "c": 2,
       "e": "SGS: N equiprobable realizations reproducing well data and the variogram."
@@ -1181,10 +1181,10 @@ QDB_EN[3] = {
       "uid": "en-03-038",
       "q": "The Riedel criterion for fractures associated with shear zones predicts:",
       "opts": [
-        "A set of fractures with orientations related to the shear direction.",
-        "Fractures oriented only parallel to the principal shear plane, with no secondary set",
-        "Fractures oriented only perpendicular to the transport direction, with no R or T system",
-        "Randomly distributed fractures, with no geometric relation to the shear"
+        "A set of fractures with orientations related to the shear direction",
+        "A set of fractures perpendicular to the transport direction",
+        "A polygonal network of cracks caused by rock shrinkage",
+        "Randomly oriented fractures unrelated to the shear direction"
       ],
       "c": 0,
       "e": "Riedel fractures develop in sequence during progressive shear — the R fractures form first, then X, P, and Y as deformation localizes onto the principal zone."
@@ -1211,10 +1211,10 @@ QDB_EN[3] = {
       "uid": "en-03-040",
       "q": "The fault-propagation fold model predicts that:",
       "opts": [
-        "The fault always pre-exists the fold entirely, with no progressive propagation link between the two structures",
-        "The fold forms totally independently of any underlying reverse fault, through simple flexure",
-        "The fault systematically cuts across the already-formed fold, with no synchronous propagation relationship",
-        "The fold develops near the tip of a propagating reverse fault."
+        "The fold develops above a flat, ramp and flat already crossed by the fault",
+        "The fold develops by rock flexure above a rising salt diapir",
+        "The fold develops first and is later cut by an unrelated normal fault",
+        "The fold develops near the tip of a propagating reverse fault"
       ],
       "c": 3,
       "e": "Fault-propagation folds (Suppe & Medwedeff 1990) show a characteristic asymmetry — the fold's steep limb coincides with the fault trace. This model dominates in the fold belts of the Jura, the Appalachians, and the Zagros."
@@ -1260,7 +1260,7 @@ QDB_EN[3] = {
       "opts": [
         "Systematically producing at maximum rate, regardless of economic constraints",
         "Drilling only vertical wells, regardless of reservoir geometry",
-        "Adapting wells and production schedules to technical and economic constraints.",
+        "Adapting wells and production schedules to technical and economic constraints",
         "Deliberately underestimating STOIIP in order to reduce committed investment"
       ],
       "c": 2,
@@ -1273,9 +1273,9 @@ QDB_EN[3] = {
       "uid": "en-03-044",
       "q": "SGS geostatistics generates:",
       "opts": [
-        "A single deterministic model, with no variability among several possible realizations",
-        "Formation permeability, calculated directly from Archie's law using logs",
-        "Only the median P50 reserves, without quantifying uncertainty between P10 and P90",
+        "A smoothed estimate minimizing the variance at each point, used to draw a reference map",
+        "Permeability values calculated with Archie's law from logs, used to correct well tests",
+        "Fault surfaces picked on seismic sections, used to define reservoir compartments",
         "Multiple equiprobable realizations allowing uncertainty in production forecasts to be quantified"
       ],
       "c": 3,
@@ -1289,7 +1289,7 @@ QDB_EN[3] = {
       "q": "Multi-well deconvolution allows:",
       "opts": [
         "Analysis of a single pressure test on a single well, without cross-referenced data",
-        "Estimate reservoir response from multiple production-rate and pressure histories.",
+        "Estimate reservoir response from multiple production-rate and pressure histories",
         "Determination of only the skin factor S of the near-wellbore damaged zone, with no other parameter",
         "Determination of detailed fluid composition (C1 to C10+) by gas chromatography"
       ],
@@ -1303,10 +1303,10 @@ QDB_EN[3] = {
       "uid": "en-03-046",
       "q": "Thermal SAGD (Steam Assisted Gravity Drainage) simulation solves:",
       "opts": [
-        "Only single-phase mass conservation, with no thermal or chemical coupling",
-        "Only the relative permeability of the three phases, with no associated thermal energy balance",
-        "Mass and energy balances coupled to fluid thermal properties.",
-        "Only the equation of state (EOS) for gases, with no heat transfer or associated liquid flow"
+        "Single-phase flow equations at constant temperature",
+        "Stress and strain balances around a cold-drilled well",
+        "Mass and energy balances coupled to fluid thermal properties",
+        "Wave-propagation equations in a bitumen-saturated medium"
       ],
       "c": 2,
       "e": "Thermal simulators (such as STARS) simultaneously solve multiphase mass conservation (Darcy), energy conservation (steam, conduction in the rock, losses to adjacent layers), and bitumen viscosity, which is strongly temperature-dependent."
@@ -1321,7 +1321,7 @@ QDB_EN[3] = {
         "Choosing fracturing parameters entirely at random, without regard to available historical data",
         "Systematically reducing the number of stages to limit overall treatment costs",
         "Simply increasing the volume of injected fluid, independent of neighboring wells' data",
-        "Learn relationships in historical data to predict production."
+        "Learn relationships in historical data to predict production"
       ],
       "c": 3,
       "e": "Machine learning in petroleum engineering trains models (random forest, XGBoost, neural networks) on historical fracturing data to optimize the design (volume, pressure, proppant) and maximize production, replacing an arbitrary choice of parameters."
@@ -1335,7 +1335,7 @@ QDB_EN[3] = {
       "opts": [
         "San Andreas is in fact a normal fault of very high mechanical strength, consistent with laboratory friction values (~0.6)",
         "The coefficient of friction (~0.6, laboratory value) is identical on every active fault on Earth, with no known exception",
-        "The fault appears mechanically weak, possibly due to fluid pressure or low-friction minerals.",
+        "The fault appears mechanically weak, possibly due to fluid pressure or low-friction minerals",
         "The apparent weakness of San Andreas is explained solely by its great depth of rooting within the continental crust"
       ],
       "c": 2,

@@ -27,7 +27,7 @@ const GISEMENTS_FR = [
     lat: 47.3,
     lon: 53.1,
     prod: "0,7 Mb/j",
-    desc: "Gisement supergéant dans les carbonates du Précambrien au bord de la mer Caspienne. Réserves de 6–9 Gb.",
+    desc: "Gisement supergéant dans les carbonates du Dévonien supérieur au Carbonifère au bord de la mer Caspienne. Réserves de 6–9 Gb.",
   },
   {
     id: "g04",
@@ -37,7 +37,7 @@ const GISEMENTS_FR = [
     lat: -22.5,
     lon: -40.5,
     prod: "1,5 Mb/j",
-    desc: "Bassin offshore du Brésil. Gisements pré-sal (Lula, Búzios) dans les carbonates sous 2 km de sel — révolution technologique de forage.",
+    desc: "Bassin offshore du Brésil. Gisements turbiditiques en eau profonde (Marlim, Roncador) et réservoirs carbonatés antésalifères (Jubarte). Les géants antésalifères Tupi et Búzios se trouvent dans le bassin voisin de Santos.",
   },
   {
     id: "g05",
@@ -97,7 +97,7 @@ const GISEMENTS_FR = [
     lat: 40.2,
     lon: 58.4,
     prod: "Réserves: 17 700 Gm³",
-    desc: "Quatrième réserve mondiale de gaz. Gisements dans les grès du Jurassique de la mer Caspienne.",
+    desc: "Quatrième réserve mondiale de gaz. Gisements majeurs (dont Galkynych) dans les carbonates du Jurassique supérieur du bassin de l’Amou-Daria.",
   },
   {
     id: "g11",
@@ -147,7 +147,7 @@ const GISEMENTS_FR = [
     lat: -24.3,
     lon: -69,
     prod: "1,2 Mt Cu/an — plus grande mine mondiale",
-    desc: "Porphyre cuprifère andin géant. Cuivre hypogène et supergène dans un stock tonalitique miocène.",
+    desc: "Porphyre cuprifère andin géant. Cuivre hypogène et supergène dans un complexe porphyrique de l’Éocène supérieur à l’Oligocène.",
   },
   {
     id: "g16",
@@ -287,7 +287,7 @@ const GISEMENTS_FR = [
     lat: 41.8,
     lon: 110,
     prod: "60% de la production mondiale",
-    desc: "Carbonatite géante — gisement de terres rares le plus grand au monde. Bastnaesite et monazite dans des carbonatites cambriennes.",
+    desc: "Carbonatite géante — gisement de terres rares le plus grand au monde. Bastnaesite et monazite dans des roches dolomitiques liées à des carbonatites mésoprotérozoïques.",
   },
   {
     id: "g30",
@@ -487,7 +487,7 @@ const GISEMENTS_FR = [
     lat: 54.6,
     lon: -0.8,
     prod: "1,5 Mt KCl/an (UK)",
-    desc: "Évaporites du Permien (Zechstein). La potasse est l'engrais azoté de base — ressource stratégique agricole.",
+    desc: "Évaporites du Permien (Zechstein). La potasse est la principale source de potassium des engrais — ressource stratégique agricole.",
   },
   {
     id: "g50",
@@ -517,7 +517,7 @@ const GISEMENTS_FR = [
     lat: 56,
     lon: 101,
     prod: "6 Mt/an",
-    desc: "Évaporites cambrienne de la plateforme sibérienne. Gisements associés à des stocks de potasse (Verkhnekamskoye).",
+    desc: "Évaporites cambriennes de la plateforme sibérienne. À distinguer du gisement de potasse permien de Verkhnekamskoïé, situé dans l’avant-pays de l’Oural.",
   },
   {
     id: "g53",
@@ -747,7 +747,7 @@ const GISEMENTS_FR = [
     lat: 6.7,
     lon: -1.6,
     prod: "Le Ghana est le 1er producteur d'or d'Afrique",
-    desc: "Gisements d'or orogénique archéens de la ceinture de roches vertes d'Ashanti, exploités depuis des siècles et toujours au coeur de l'économie ghanéenne.",
+    desc: "Gisements d'or orogénique paléoprotérozoïques (Birimien) de la ceinture de roches vertes d'Ashanti, exploités depuis des siècles et toujours au coeur de l'économie ghanéenne.",
   },
   {
     id: "g76",
@@ -1537,7 +1537,7 @@ const GISEMENTS_FR = [
     lat: -18.7,
     lon: 30.3,
     prod: "2e plus grande réserve mondiale de PGM après le Bushveld",
-    desc: "Intrusion linéaire archéenne de 550 km de long traversant le Zimbabwe du nord au sud. Les horizons chromitifères (Main Sulphide Zone) concentrent platine, palladium et rhodium dans des complexes lités comparables au Bushveld.",
+    desc: "Intrusion linéaire archéenne de 550 km de long traversant le Zimbabwe du nord au sud. L’horizon sulfuré de la Main Sulphide Zone concentre platine, palladium et rhodium dans des complexes lités comparables au Bushveld.",
   },
   {
     id: "g155",
@@ -1547,7 +1547,7 @@ const GISEMENTS_FR = [
     lat: 49.25,
     lon: -86.35,
     prod: "~200 000 oz Pd/an",
-    desc: "Intrusion alcaline mésoprotérozoïque de l'Ontario, l'un des rares gisements de PGM à dominance palladium exploités hors de Russie et d'Afrique du Sud. Le palladium y dépasse largement le platine en abondance.",
+    desc: "Complexe mafique-ultramafique néoarchéen de l'Ontario, l'un des rares gisements de PGM à dominance palladium exploités hors de Russie et d'Afrique du Sud. Le palladium y dépasse largement le platine en abondance.",
   },
   {
     id: "g156",
@@ -1587,7 +1587,7 @@ const GISEMENTS_FR = [
     lat: -24.6,
     lon: 24.7,
     prod: "Mine de diamants la plus riche au monde en valeur",
-    desc: "Trois pipes kimberlitiques crétacées du craton du Kalahari, exploitées à ciel ouvert depuis 1982 par Debswana. Malgré une teneur modeste, la qualité gemme exceptionnelle en fait la mine la plus rentable au monde.",
+    desc: "Trois pipes kimberlitiques triasiques du craton du Kalahari, exploitées à ciel ouvert depuis 1982 par Debswana. Malgré une teneur modeste, la qualité gemme exceptionnelle en fait la mine la plus rentable au monde.",
   },
   {
     id: "g160",
@@ -1767,7 +1767,7 @@ const GISEMENTS_FR = [
     lat: 67.9,
     lon: 34.6,
     prod: "Un des plus grands complexes alcalins au monde, exploité depuis 1950",
-    desc: "Massif alcalin (loparite-néphéline syénite) de la péninsule de Kola, mis en place il y a environ 2,7 milliards d'années. Le minéral loparite qui y est extrait est riche en terres rares légères, niobium et titane. Avec le massif voisin de Khibiny, il fait de la Russie l'un des grands acteurs historiques du marché des terres rares.",
+    desc: "Massif alcalin (loparite-néphéline syénite) de la péninsule de Kola, mis en place il y a environ 370 millions d'années. Le minéral loparite qui y est extrait est riche en terres rares légères, niobium et titane. Avec le massif voisin de Khibiny, il fait de la Russie l'un des grands acteurs historiques du marché des terres rares.",
   },
   {
     id: "g178",
@@ -1987,7 +1987,7 @@ const GISEMENTS_FR = [
     lat: -22.5,
     lon: 29.3,
     prod: "Plus grande mine de diamants d'Afrique du Sud",
-    desc: "Pipes kimberlitiques multiples du nord de l'Afrique du Sud, near la frontière avec le Botswana et le Zimbabwe. Principale source de diamants sud-africains depuis le déclin des mines historiques de Kimberley.",
+    desc: "Pipes kimberlitiques multiples du nord de l'Afrique du Sud, près de la frontière avec le Botswana et le Zimbabwe. Principale source de diamants sud-africains depuis le déclin des mines historiques de Kimberley.",
   },
   {
     id: "g200",

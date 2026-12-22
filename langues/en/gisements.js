@@ -27,7 +27,7 @@ window.GISEMENTS_EN = [
     "lat": 47.3,
     "lon": 53.1,
     "prod": "0.7 Mb/d",
-    "desc": "Supergiant field in Precambrian carbonates on the shore of the Caspian Sea. Reserves of 6–9 Gb."
+    "desc": "Supergiant field in Upper Devonian to Carboniferous carbonates on the shore of the Caspian Sea. Reserves of 6–9 Gb."
   },
   {
     "id": "g04",
@@ -37,7 +37,7 @@ window.GISEMENTS_EN = [
     "lat": -22.5,
     "lon": -40.5,
     "prod": "1.5 Mb/d",
-    "desc": "Offshore basin off Brazil. Pre-salt fields (Lula, Búzios) in carbonates under 2 km of salt — a drilling-technology revolution."
+    "desc": "Offshore basin off Brazil. Deep-water turbidite fields (Marlim, Roncador) and pre-salt carbonate reservoirs (Jubarte). The giant pre-salt fields Tupi and Búzios lie in the neighboring Santos Basin."
   },
   {
     "id": "g05",
@@ -97,7 +97,7 @@ window.GISEMENTS_EN = [
     "lat": 40.2,
     "lon": 58.4,
     "prod": "Reserves: 17,700 Gm³",
-    "desc": "Fourth-largest gas reserve in the world. Fields in Jurassic sandstones of the Caspian Sea."
+    "desc": "Fourth-largest gas reserve in the world. Major fields (including Galkynysh) in Upper Jurassic carbonates of the Amu Darya Basin."
   },
   {
     "id": "g11",
@@ -147,7 +147,7 @@ window.GISEMENTS_EN = [
     "lat": -24.3,
     "lon": -69,
     "prod": "1.2 Mt Cu/yr — world's largest mine",
-    "desc": "Giant Andean porphyry copper deposit. Hypogene and supergene copper in a Miocene tonalite stock."
+    "desc": "Giant Andean porphyry copper deposit. Hypogene and supergene copper in a late Eocene to Oligocene porphyry complex."
   },
   {
     "id": "g16",
@@ -287,7 +287,7 @@ window.GISEMENTS_EN = [
     "lat": 41.8,
     "lon": 110,
     "prod": "60% of world production",
-    "desc": "Giant carbonatite — the largest rare-earth deposit in the world. Bastnäsite and monazite in Cambrian carbonatites."
+    "desc": "Giant carbonatite — the largest rare-earth deposit in the world. Bastnäsite and monazite in dolomitic rocks linked to Mesoproterozoic carbonatites."
   },
   {
     "id": "g30",
@@ -487,7 +487,7 @@ window.GISEMENTS_EN = [
     "lat": 54.6,
     "lon": -0.8,
     "prod": "1.5 Mt KCl/yr (UK)",
-    "desc": "Permian (Zechstein) evaporites. Potash is a base nitrogen fertilizer — a strategic agricultural resource."
+    "desc": "Permian (Zechstein) evaporites. Potash is the main source of potassium in fertilizers — a strategic agricultural resource."
   },
   {
     "id": "g50",
@@ -517,7 +517,7 @@ window.GISEMENTS_EN = [
     "lat": 56,
     "lon": 101,
     "prod": "6 Mt/yr",
-    "desc": "Cambrian evaporites of the Siberian Platform. Deposits associated with potash stocks (Verkhnekamskoye)."
+    "desc": "Cambrian evaporites of the Siberian Platform. Not to be confused with the Permian Verkhnekamskoye potash deposit in the Ural foreland."
   },
   {
     "id": "g53",
@@ -747,7 +747,7 @@ window.GISEMENTS_EN = [
     "lat": 6.7,
     "lon": -1.6,
     "prod": "Ghana is Africa's #1 gold producer",
-    "desc": "Archean orogenic gold deposits of the Ashanti greenstone belt, mined for centuries and still central to Ghana's economy."
+    "desc": "Paleoproterozoic (Birimian) orogenic gold deposits of the Ashanti greenstone belt, mined for centuries and still central to Ghana's economy."
   },
   {
     "id": "g76",
@@ -1537,7 +1537,7 @@ window.GISEMENTS_EN = [
     "lat": -18.7,
     "lon": 30.3,
     "prod": "World's 2nd-largest PGM reserve after the Bushveld",
-    "desc": "A 550 km-long Archean linear intrusion running north-south across Zimbabwe. Chromitite-bearing horizons (Main Sulphide Zone) concentrate platinum, palladium and rhodium in layered complexes comparable to the Bushveld."
+    "desc": "A 550 km-long Archean linear intrusion running north-south across Zimbabwe. The sulfide-bearing Main Sulphide Zone concentrates platinum, palladium and rhodium in layered complexes comparable to the Bushveld."
   },
   {
     "id": "g155",
@@ -1547,7 +1547,7 @@ window.GISEMENTS_EN = [
     "lat": 49.25,
     "lon": -86.35,
     "prod": "~200,000 oz Pd/year",
-    "desc": "Mesoproterozoic alkalic intrusion in Ontario, one of the few palladium-dominant PGM deposits mined outside Russia and South Africa. Palladium here far outweighs platinum in abundance."
+    "desc": "Neoarchean mafic-ultramafic complex in Ontario, one of the few palladium-dominant PGM deposits mined outside Russia and South Africa. Palladium here far outweighs platinum in abundance."
   },
   {
     "id": "g156",
@@ -1587,7 +1587,7 @@ window.GISEMENTS_EN = [
     "lat": -24.6,
     "lon": 24.7,
     "prod": "World's richest diamond mine by value",
-    "desc": "Three Cretaceous kimberlite pipes of the Kalahari Craton, open-pit mined since 1982 by Debswana. Despite modest grade, exceptional gem quality makes it the world's most profitable diamond mine."
+    "desc": "Three Triassic kimberlite pipes of the Kalahari Craton, open-pit mined since 1982 by Debswana. Despite modest grade, exceptional gem quality makes it the world's most profitable diamond mine."
   },
   {
     "id": "g160",
@@ -1767,7 +1767,7 @@ window.GISEMENTS_EN = [
     "lat": 67.9,
     "lon": 34.6,
     "prod": "One of the largest alkaline complexes in the world, mined since 1950",
-    "desc": "Alkaline complex (loparite-nepheline syenite) on the Kola Peninsula, emplaced about 2.7 billion years ago. The loparite mined here is rich in light rare earths, niobium and titanium. Together with the neighboring Khibiny massif, it makes Russia one of the historic major players in the rare earth market."
+    "desc": "Alkaline complex (loparite-nepheline syenite) on the Kola Peninsula, emplaced about 370 million years ago. The loparite mined here is rich in light rare earths, niobium and titanium. Together with the neighboring Khibiny massif, it makes Russia one of the historic major players in the rare earth market."
   },
   {
     "id": "g178",

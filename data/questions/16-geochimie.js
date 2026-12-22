@@ -6,11 +6,11 @@ QDB[16] = {
       "opts": [
         "~1 million d'années, grâce à la sensibilité des spectromètres de masse modernes",
         "~10 000 ans uniquement, limite imposée par la précision des compteurs à scintillation",
-        "~50 000 ans (après, la teneur en ¹⁴C est trop faible pour être mesurée précisément)",
+        "~50 000 ans",
         "~500 000 ans, en utilisant des techniques d'enrichissement isotopique préalable"
       ],
       "c": 2,
-      "e": "La demi-vie du ¹⁴C est ~5 730 ans — après 8–10 demi-vies (~50 ka), le signal est inférieur à la limite de détection des spectromètres AMS."
+      "e": "La demi-vie du ¹⁴C est ~5 730 ans — après 8–10 demi-vies (~50 ka), le signal est inférieur à la limite de détection des spectromètres AMS. Précision : ~50 000 ans (après, la teneur en ¹⁴C est trop faible pour être mesurée précisément)."
     },
     {
       "uid": "fr-16-002",
@@ -115,9 +115,9 @@ QDB[16] = {
       "q": "La dureté d'une eau (eau \"dure\" versus eau \"douce\") est principalement liée à sa teneur en :",
       "opts": [
         "Ions calcium (Ca2+) et magnésium (Mg2+) dissous",
-        "Ions chlorure (Cl-) et sulfate (SO4) dissous uniquement",
-        "Matière organique dissoute exclusivement",
-        "Nitrates (NO3-) et phosphates dissous uniquement"
+        "Ions chlorure (Cl⁻) et sodium (Na⁺) dissous",
+        "Ions nitrate (NO₃⁻) et phosphate (PO₄³⁻) dissous",
+        "Matières organiques (acides humiques et fulviques) dissoutes"
       ],
       "c": 0,
       "e": "Une eau dure est riche en Ca2+ et Mg2+, souvent issus de la dissolution de calcaires ou de dolomies traversés par l'eau souterraine."
@@ -127,7 +127,7 @@ QDB[16] = {
       "q": "Un métal lourd comme le plomb (Pb) est considéré toxique pour les organismes vivants principalement car il :",
       "opts": [
         "Favorise la photosynthèse des organismes exposés",
-        "Perturbe des mécanismes biologiques essentiels.",
+        "Perturbe des mécanismes biologiques essentiels",
         "Est totalement insoluble dans l'eau, donc chimiquement inerte",
         "Se dégrade rapidement en composés totalement non toxiques"
       ],
@@ -176,11 +176,11 @@ QDB[16] = {
       "opts": [
         "Calculer la perméabilité de l'aquifère à partir d'essais de pompage réalisés directement sur le terrain",
         "Dater les eaux souterraines à partir de leur teneur résiduelle en isotopes radioactifs dissous",
-        "Représenter la composition ionique des eaux (Ca²⁺, Mg²⁺, Na⁺, HCO₃⁻, SO₄²⁻, Cl⁻) et identifier les faciès hydrochimiques",
+        "Représenter la composition ionique des eaux et identifier les faciès hydrochimiques",
         "Mesurer la contamination anthropique par comparaison à des seuils réglementaires de potabilité définis"
       ],
       "c": 2,
-      "e": "Le diagramme de Piper permet de grouper les eaux selon leur faciès (bicarbonaté calcique, chloruré sodique...) et de tracer les mélanges et évolutions chimiques."
+      "e": "Le diagramme de Piper permet de grouper les eaux selon leur faciès (bicarbonaté calcique, chloruré sodique...) et de tracer les mélanges et évolutions chimiques. Précision : Représenter la composition ionique des eaux (Ca²⁺, Mg²⁺, Na⁺, HCO₃⁻, SO₄²⁻, Cl⁻) et identifier les faciès hydrochimiques."
     },
     {
       "uid": "fr-16-016",
@@ -198,7 +198,7 @@ QDB[16] = {
       "uid": "fr-16-017",
       "q": "La spectrométrie de masse à plasma inductif (ICP-MS) permet de mesurer :",
       "opts": [
-        "Des concentrations d’éléments traces.",
+        "Des concentrations d’éléments traces",
         "Uniquement les éléments majeurs, à des concentrations supérieures au pourcent en poids",
         "La radioactivité intrinsèque des minéraux, exprimée en coups par seconde au compteur",
         "Les spectres de diffraction X caractéristiques de la structure cristalline du minéral analysé"
@@ -224,7 +224,7 @@ QDB[16] = {
       "opts": [
         "Une propriété exclusive et unique aux plagioclases, sans équivalent dans les autres minéraux",
         "Un défaut cristallin anormal, résultant d'un déséquilibre thermodynamique lors de la cristallisation",
-        "Le maintien de l’équilibre des charges.",
+        "Le maintien de l’équilibre des charges",
         "Un phénomène de diffusion post-cristallisation, indépendant de la structure cristalline initiale"
       ],
       "c": 2,
@@ -284,13 +284,13 @@ QDB[16] = {
       "uid": "fr-16-024",
       "q": "Le rapport isotopique δ13C de la matière organique sédimentaire permet notamment de distinguer :",
       "opts": [
-        "Les plantes en C3 (δ13C ≈ -27‰) des plantes en C4 (δ13C ≈ -13‰)",
+        "Les plantes en C3 des plantes en C4",
         "Uniquement l'âge de dépôt du sédiment organique analysé",
         "La salinité du milieu de dépôt exclusivement",
         "La température de formation de la roche mère"
       ],
       "c": 0,
-      "e": "Les plantes en C3 (blé, riz, arbres) et en C4 (maïs, canne à sucre) utilisent des voies photosynthétiques différentes qui fractionnent différemment le carbone, marquant durablement le δ13C de la matière organique."
+      "e": "Les plantes en C3 (blé, riz, arbres) et en C4 (maïs, canne à sucre) utilisent des voies photosynthétiques différentes qui fractionnent différemment le carbone, marquant durablement le δ13C de la matière organique. Précision : Les plantes en C3 (δ13C ≈ -27‰) des plantes en C4 (δ13C ≈ -13‰)."
     },
     {
       "uid": "fr-16-025",
@@ -310,7 +310,7 @@ QDB[16] = {
       "opts": [
         "Elle ne dépend que de la roche directement sous le point de prélèvement",
         "Elle mesure exclusivement les éléments majeurs, jamais les éléments traces",
-        "Les sédiments intègrent des apports du bassin versant amont.",
+        "Les sédiments intègrent des apports du bassin versant amont",
         "Elle nécessite un forage profond pour chaque échantillon prélevé"
       ],
       "c": 2,
@@ -333,12 +333,12 @@ QDB[16] = {
       "q": "Une teneur en nitrates supérieure à 50 mg/L dans une eau souterraine, au-delà du seuil réglementaire de potabilité, provient le plus souvent :",
       "opts": [
         "De la dissolution naturelle de roches silicatées profondes",
-        "Des apports agricoles (engrais azotés, effluents d'élevage) lessivés vers la nappe",
+        "Des apports agricoles lessivés vers la nappe",
         "De l'altération météorique naturelle des carbonates affleurant en surface",
         "Du dégazage naturel profond du manteau terrestre sous-jacent"
       ],
       "c": 1,
-      "e": "Les nitrates dans les eaux souterraines sont un traceur classique de pollution diffuse agricole (engrais, élevage), avec un seuil de potabilité fixé à 50 mg/L en Europe."
+      "e": "Les nitrates dans les eaux souterraines sont un traceur classique de pollution diffuse agricole (engrais, élevage), avec un seuil de potabilité fixé à 50 mg/L en Europe. Précision : Des apports agricoles (engrais azotés, effluents d'élevage) lessivés vers la nappe."
     },
     {
       "uid": "fr-16-029",
@@ -369,21 +369,21 @@ QDB[16] = {
       "q": "Le rapport Rb/Sr est utilisé en géochronologie car :",
       "opts": [
         "Rb et Sr sont tous deux des isotopes parfaitement stables, non radiogéniques et non radioactifs dans le temps",
-        "⁸⁷Rb se désintègre en ⁸⁷Sr avec une période de ~49 Ga, permettant de dater les roches riches en Rb (granites, pegmatites, micas)",
+        "⁸⁷Rb se désintègre en ⁸⁷Sr avec une période de ~49 Ga, permettant de dater les roches riches en Rb",
         "Le rapport Rb/Sr mesure directement la température de formation du magma parent à l'équilibre",
         "Rb est un élément incompatible uniquement dans les minéraux ferromagnésiens comme l'olivine et le pyroxène"
       ],
       "c": 1,
-      "e": "La géochronologie Rb-Sr (isochrone) date les roches de quelques millions à >4 Ga — elle donne aussi des informations sur l'évolution du manteau via ⁸⁷Sr/⁸⁶Sr."
+      "e": "La géochronologie Rb-Sr (isochrone) date les roches de quelques millions à >4 Ga — elle donne aussi des informations sur l'évolution du manteau via ⁸⁷Sr/⁸⁶Sr. Précision : ⁸⁷Rb se désintègre en ⁸⁷Sr avec une période de ~49 Ga, permettant de dater les roches riches en Rb (granites, pegmatites, micas)."
     },
     {
       "uid": "fr-16-032",
       "q": "L'indice de saturation (IS) en géochimie des eaux est calculé par :",
       "opts": [
-        "La conductivité électrique seule, mesurée directement dans l'échantillon d'eau prélevé sur site",
+        "IS = log₁₀(Ksp/IAP) ; un indice positif indique une sous-saturation thermodynamique",
         "IS = log₁₀(IAP/Ksp) ; un indice positif indique une sursaturation thermodynamique",
-        "La température uniquement, sans aucune considération de la composition chimique de l'eau analysée",
-        "Le pH seul, mesuré à l'électrode de verre directement sur le terrain lors de l'échantillonnage"
+        "IS = IAP + Ksp ; un indice supérieur à 7 indique une eau basique",
+        "IS = pH − log₁₀(conductivité) ; un indice nul indique une eau pure"
       ],
       "c": 1,
       "e": "La sursaturation rend la précipitation thermodynamiquement possible, sans la garantir : la cinétique et la nucléation interviennent. Un indice négatif indique une sous-saturation."
@@ -406,7 +406,7 @@ QDB[16] = {
       "opts": [
         "Les concentrations absolues des ions en solution, exprimées en moles par litre d'eau analysée",
         "La perméabilité du milieu poreux traversé par les fluides souterrains circulants",
-        "Les domaines de stabilité des espèces chimiques en fonction du potentiel redox (Eh) et de l'acidité (pH)",
+        "Les domaines de stabilité des espèces chimiques en fonction du potentiel redox et de l'acidité",
         "La solubilité des minéraux en fonction de la température du système hydrothermal considéré"
       ],
       "c": 2,
@@ -417,7 +417,7 @@ QDB[16] = {
       "q": "La géochimie des éléments en trace distingue les MORB des OIB par :",
       "opts": [
         "Les OIB sont systématiquement plus riches en SiO₂ que les MORB, quelle que soit la localisation géographique",
-        "Des signatures en éléments traces reflétant des sources et des processus différents.",
+        "Des signatures en éléments traces reflétant des sources et des processus différents",
         "Les MORB possèdent davantage d'éléments incompatibles que les OIB, contrairement à l'observation habituelle des données",
         "MORB et OIB sont géochimiquement identiques en tous points, la distinction n'étant que d'ordre purement tectonique"
       ],
@@ -431,7 +431,7 @@ QDB[16] = {
         "Ajoutant du Mg²⁺ aux océans par lessivage direct et continu de la croûte océanique altérée",
         "N'influençant que très marginalement le cycle global du magnésium dans les océans modernes",
         "Précipitant du Mg uniquement sous forme de carbonates de magnésium en contexte évaporitique côtier",
-        "Retirant le magnésium de l’eau de mer lors des réactions à haute température."
+        "Retirant le magnésium de l’eau de mer lors des réactions à haute température"
       ],
       "c": 3,
       "e": "Les systèmes hydrothermaux des dorsales consomment ~2 Tmol Mg/an de l'eau de mer par transformation minérale (chlorite, smectite)."
@@ -440,10 +440,10 @@ QDB[16] = {
       "uid": "fr-16-037",
       "q": "La géochimie isotopique de l'oxygène δ¹⁸O des roches métamorphiques révèle :",
       "opts": [
-        "Uniquement la température de métamorphisme, sans aucune information sur l'origine des fluides circulants",
-        "Uniquement l'âge de la roche, déterminé indépendamment de toute interaction fluide-roche antérieure",
-        "Les échanges entre fluides et roches et leurs conditions.",
-        "La pression de formation seulement, sans aucune indication sur la nature ou l'origine des fluides"
+        "L’intensité du champ magnétique et sa polarité au moment du pic",
+        "La vitesse des plaques et leur direction lors de la collision",
+        "Les échanges entre fluides et roches et leurs conditions",
+        "La teneur en fossiles du protolithe et leur milieu de vie"
       ],
       "c": 2,
       "e": "Les variations δ¹⁸O dans les ceintures métamorphiques tracent la circulation des fluides et la T de métamorphisme via les fractionnements eau-minéral calibrés expérimentalement."
@@ -452,7 +452,7 @@ QDB[16] = {
       "uid": "fr-16-038",
       "q": "Le facteur d'enrichissement (EF) d'un métal dans les sédiments est calculé par :",
       "opts": [
-        "Le rapport métal/référence de l’échantillon normalisé au fond choisi.",
+        "Le rapport métal/référence de l’échantillon normalisé au fond choisi",
         "EF = teneur absolue du métal dans l'échantillon, exprimée directement en parties par million",
         "EF = rapport simple entre la teneur en métal et celle en silicium de l'échantillon analysé",
         "EF = rapport simple entre la teneur en métal et celle en fer total de l'échantillon analysé"
@@ -466,7 +466,7 @@ QDB[16] = {
       "opts": [
         "Indépendante de la pression totale exercée sur le système magmatique, contrairement aux autres volatils",
         "Proportionnelle uniquement à la température du magma, sans aucune dépendance à la pression",
-        "Proportionnelle à la pression partielle de CO₂ (P_CO₂) : à haute pression il reste dissous, à faible pression il exsolve",
+        "Proportionnelle à la pression partielle de CO₂ : à haute pression il reste dissous, à faible pression il exsolve",
         "Contrôlée uniquement par la composition chimique globale du magma, indépendamment de la pression"
       ],
       "c": 2,
@@ -478,7 +478,7 @@ QDB[16] = {
       "opts": [
         "Un enrichissement en surface, lié directement à l'activité photosynthétique intense du phytoplancton",
         "Une distribution parfaitement uniforme sur toute la colonne d'eau océanique, sans aucun gradient vertical",
-        "Des variations avec la profondeur et des fractionnements sensibles aux processus redox.",
+        "Des variations avec la profondeur et des fractionnements sensibles aux processus redox",
         "Un profil identique à celui du shale moyen (PAAS), sans fractionnement océanique ni anomalie de cérium"
       ],
       "c": 2,
@@ -514,7 +514,7 @@ QDB[16] = {
       "uid": "fr-16-043",
       "q": "En hydrogéochimie, l'estimation du temps de résidence moyen d'un aquifère par traceurs environnementaux (³H/³He, CFC, SF6) est limitée par :",
       "opts": [
-        "Le mélange d’eaux de plusieurs âges et les hypothèses du modèle.",
+        "Le mélange d’eaux de plusieurs âges et les hypothèses du modèle",
         "L'impossibilité totale de mesurer le tritium dans les eaux souterraines modernes",
         "L'absence de toute production atmosphérique connue pour ces traceurs",
         "La stabilité chimique infinie de ces composés en tout contexte redox"
@@ -541,7 +541,7 @@ QDB[16] = {
         "Mesurer directement la perméabilité de l'aquifère concerné",
         "Dater précisément l'âge de recharge de l'eau souterraine étudiée",
         "Déterminer uniquement la température de l'eau au moment du prélèvement",
-        "Contraindre les sources et transformations des nitrates."
+        "Contraindre les sources et transformations des nitrates"
       ],
       "c": 3,
       "e": "Le couplage δ15N-δ18O(NO3-) est un outil diagnostique majeur : les engrais synthétiques (δ15N proche de 0‰), les effluents organiques (δ15N élevé) et la dénitrification (enrichissement covariant des deux isotopes) ont des signatures distinctes."
@@ -550,10 +550,10 @@ QDB[16] = {
       "uid": "fr-16-046",
       "q": "Dans un modèle de transport réactif en milieu poreux, le facteur de retard (retardation factor, R) d'un contaminant métallique dépend principalement de :",
       "opts": [
-        "La vitesse de Darcy de l'écoulement souterrain régional uniquement",
-        "De la sorption et du rapport solide/eau.",
-        "La température de l'eau souterraine mesurée sur site exclusivement",
-        "La conductivité électrique de l'eau interstitielle uniquement"
+        "La vitesse du son et la densité de l’eau",
+        "La sorption et le rapport solide/eau",
+        "La couleur du métal et sa dureté",
+        "L’altitude du site et la pression de l’air"
       ],
       "c": 1,
       "e": "R = 1 + (ρb×Kd)/n, où ρb est la densité apparente, Kd le coefficient de partition (sorption) et n la porosité : plus Kd est élevé, plus le contaminant est retardé par rapport au front d'eau."
@@ -562,7 +562,7 @@ QDB[16] = {
       "uid": "fr-16-047",
       "q": "Dans les sols latéritiques, le fractionnement du rapport terres rares légères/lourdes (ETRL/ETRH) reflète principalement :",
       "opts": [
-        "La mobilité relative des éléments pendant l’altération.",
+        "La mobilité relative des éléments pendant l’altération",
         "Une homogénéisation totale de toutes les terres rares en contexte supergène",
         "L'âge absolu de la latérite, déterminé directement par ce rapport",
         "La seule composition de la roche mère, sans influence de l'altération"
@@ -598,7 +598,7 @@ QDB[16] = {
       "uid": "fr-16-050",
       "q": "Le seuil de fond géochimique (background threshold) en prospection minière est classiquement estimé statistiquement par :",
       "opts": [
-        "La moyenne logarithmique augmentée de deux écarts-types, sous l’hypothèse log-normale.",
+        "La moyenne logarithmique augmentée de deux écarts-types, sous l’hypothèse log-normale",
         "La valeur maximale absolue mesurée sur l'ensemble du jeu de données",
         "La médiane brute, sans aucun traitement statistique de la distribution",
         "La valeur minimale mesurée dans la zone d'étude prospectée"
@@ -612,7 +612,7 @@ QDB[16] = {
       "opts": [
         "Le zircon est un minéral commun présent dans la quasi-totalité des types de roches magmatiques",
         "Le plomb est totalement immobile dans le zircon, quelle que soit la température atteinte lors du métamorphisme",
-        "Le zircon incorpore l’uranium et peu de plomb initial.",
+        "Le zircon incorpore l’uranium et peu de plomb initial",
         "La demi-vie de ²³⁸U est extrêmement courte comparée à l'âge des plus anciennes roches terrestres connues"
       ],
       "c": 2,
@@ -624,7 +624,7 @@ QDB[16] = {
       "opts": [
         "εNd mesure directement la température de dépôt des sédiments au moment de leur formation",
         "εNd ne varie pas de façon significative d'une source géologique à l'autre, quelle qu'elle soit",
-        "La signature des sources crustales ou mantelliques.",
+        "La signature des sources crustales ou mantelliques",
         "εNd indique uniquement la provenance des métaux lourds dissous dans les sédiments analysés"
       ],
       "c": 2,
@@ -647,12 +647,12 @@ QDB[16] = {
       "q": "La thermodynamique des solutions solides en minéralogie est décrite par :",
       "opts": [
         "La loi de Henry uniquement, considérée comme applicable à toutes les solutions solides silicatées",
-        "Le modèle de Margules (interactions non idéales) ou le modèle idéal de Raoult, selon le degré de substitution",
+        "Le modèle de Margules ou le modèle idéal de Raoult, selon le degré de substitution",
         "La loi de Raoult pour toutes les solutions, qu'elles soient parfaitement idéales ou non idéales",
         "Le modèle de Debye-Hückel, initialement développé pour les électrolytes en solution aqueuse diluée"
       ],
       "c": 1,
-      "e": "Les solutions solides pyroxène (Mg-Fe), plagioclase (An-Ab), grenat (Pyr-Alm-Grs) nécessitent des modèles thermodynamiques calibrés pour la géothermobarométrie."
+      "e": "Les solutions solides pyroxène (Mg-Fe), plagioclase (An-Ab), grenat (Pyr-Alm-Grs) nécessitent des modèles thermodynamiques calibrés pour la géothermobarométrie. Précision : Le modèle de Margules (interactions non idéales) ou le modèle idéal de Raoult, selon le degré de substitution."
     },
     {
       "uid": "fr-16-055",
@@ -670,7 +670,7 @@ QDB[16] = {
       "uid": "fr-16-056",
       "q": "Le modèle de spéciation chimique PHREEQC permet de calculer :",
       "opts": [
-        "La spéciation et les équilibres eau–minéraux selon la composition et les conditions.",
+        "La spéciation et les équilibres eau–minéraux selon la composition et les conditions",
         "Uniquement les concentrations totales mesurées directement par le laboratoire d'analyse chimique",
         "La perméabilité des aquifères, déterminée à partir d'essais de pompage réalisés sur le terrain",
         "Les isotopes stables présents dans les eaux, sans considération de leur spéciation chimique associée"
@@ -682,10 +682,10 @@ QDB[16] = {
       "uid": "fr-16-057",
       "q": "La géochimie des sédiments marins révèle les paléo-oxygénations via :",
       "opts": [
-        "Uniquement la couleur des sédiments, observée à l'œil nu directement sur la carotte prélevée",
-        "La teneur en CaCO₃ uniquement, sans aucune considération des éléments traces redox-sensibles",
-        "Les assemblages de foraminifères benthiques uniquement, sans aucune donnée géochimique associée",
-        "Des éléments sensibles au redox et les relations entre soufre et carbone."
+        "Des rapports isotopiques du plomb et les âges des zircons détritiques",
+        "La taille des grains de quartz et leur degré d’arrondi",
+        "La susceptibilité magnétique et la vitesse de propagation des ondes",
+        "Des éléments sensibles au redox et les relations entre soufre et carbone"
       ],
       "c": 3,
       "e": "Mo et V s'enrichissent en conditions euxiniques (H₂S + anoxique) par 10–1000× vs eaux oxiques — traceurs puissants de l'oxydo-réduction paléo-océanique."
@@ -695,7 +695,7 @@ QDB[16] = {
       "q": "La géothermométrie des inclusions fluides utilise :",
       "opts": [
         "La température de congélation uniquement, sans aucune mesure de la température d'homogénéisation",
-        "La température d’homogénéisation, interprétée avec les conditions de pression.",
+        "La température d’homogénéisation, interprétée avec les conditions de pression",
         "Le rapport gaz/liquide de l'inclusion, mesuré visuellement au microscope optique à platine chauffante",
         "La composition isotopique des inclusions, déterminée par spectrométrie de masse à haute résolution"
       ],
@@ -709,7 +709,7 @@ QDB[16] = {
         "Les granites peralumineux riches en éléments incompatibles comme le lithium, le béryllium et l'étain",
         "Les basaltes MORB normaux, formés par fusion partielle d'un manteau appauvri en éléments incompatibles",
         "Les carbonatites, roches magmatiques riches en carbonates primaires issues directement du manteau",
-        "Certains gisements magmatiques et horizons enrichis d’origine météoritique."
+        "Certains gisements magmatiques et horizons enrichis d’origine météoritique"
       ],
       "c": 3,
       "e": "Les PGE sont fortement sidérophiles — enrichis dans le noyau terrestre. Leur concentration dans les intrusions laminées (Bushveld = 80% des réserves mondiales de Pt) est fondamentale."
@@ -718,10 +718,10 @@ QDB[16] = {
       "uid": "fr-16-060",
       "q": "Le modèle AFC (Assimilation-Fractional Crystallization) de DePaolo (1981) est modélisé par :",
       "opts": [
-        "La seule cristallisation fractionnée du magma, sans aucune considération d'assimilation crustale associée à ce processus",
-        "Des bilans couplant assimilation et cristallisation fractionnée.",
-        "L'assimilation crustale seule, sans aucun couplage thermique ni chimique avec la cristallisation du magma parent",
-        "Les équations de Rayleigh uniquement, appliquées à la cristallisation fractionnée simple, sans terme d'assimilation crustale"
+        "Des bilans couplant fusion partielle du manteau et dégazage",
+        "Des bilans couplant assimilation et cristallisation fractionnée",
+        "Des équations couplant diffusion thermique et fracturation",
+        "Des lois couplant sédimentation et compaction des cristaux"
       ],
       "c": 1,
       "e": "L'AFC (DePaolo 1981) explique l'hybridation des magmas : les granites anormaux (δ¹⁸O élevé, εNd négatif) révèlent une contamination crustale lors de la remontée."
@@ -804,10 +804,10 @@ QDB[16] = {
       "uid": "fr-16-067",
       "q": "Les codes de transport réactif couplés (ex. CrunchFlow, TOUGHREACT) en géochimie de la zone critique intègrent simultanément :",
       "opts": [
-        "Uniquement le transport advectif de l'eau, sans aucune réaction chimique associée",
-        "Exclusivement la géophysique de subsurface, sans lien avec la chimie des fluides",
-        "Le transport des solutés et les réactions couplées dans le milieu.",
-        "Uniquement l'équilibre thermodynamique instantané, sans aucune considération cinétique"
+        "La propagation des ondes sismiques et l’atténuation dans le sol",
+        "La croissance des plantes et la demande en eau des cultures",
+        "Le transport des solutés et les réactions couplées dans le milieu",
+        "Les mouvements des plaques et la flexion de la lithosphère"
       ],
       "c": 2,
       "e": "Les codes de transport réactif couplent l'hydrodynamique (advection-dispersion) et la géochimie cinétique/thermodynamique pour simuler l'évolution spatio-temporelle de systèmes complexes (altération, contamination, stockage géologique de CO2)."
@@ -816,10 +816,10 @@ QDB[16] = {
       "uid": "fr-16-068",
       "q": "Les isotopes stables du zinc (δ66Zn) et du cuivre (δ65Cu) en géochimie environnementale des sols pollués permettent notamment de :",
       "opts": [
-        "Mesurer directement l'âge de la pollution métallique, comme une horloge radioactive",
+        "Dater le dépôt de la pollution, et calculer son âge par décroissance radioactive",
         "Distinguer une origine anthropique d'une origine naturelle, et tracer les processus biogéochimiques",
-        "Déterminer uniquement le pH du sol contaminé étudié, sans autre paramètre",
-        "Remplacer entièrement les analyses de concentration totale en éléments traces mesurées"
+        "Mesurer le pH du sol, et prévoir son évolution après apport de calcaire",
+        "Déterminer la granulométrie du sol, et estimer sa capacité portante"
       ],
       "c": 1,
       "e": "Les isotopes stables des métaux de transition (Zn, Cu, Fe) sont fractionnés par les processus redox et de sorption/complexation : une signature complémentaire aux facteurs d'enrichissement classiques pour discriminer sources anthropiques et processus biogéochimiques."
@@ -841,7 +841,7 @@ QDB[16] = {
       "q": "Les \"clumped isotopes\" du carbonate (Δ47) présentent un avantage majeur en paléothermométrie car :",
       "opts": [
         "Ils dépendent uniquement de la composition isotopique de l'eau de précipitation",
-        "Une température sans connaître le δ¹⁸O de l’eau.",
+        "Une température sans connaître le δ¹⁸O de l’eau",
         "Ils ne peuvent être mesurés que sur des carbonates très récents",
         "Ils remplacent totalement la nécessité de connaître la minéralogie du carbonate"
       ],
@@ -852,7 +852,7 @@ QDB[16] = {
       "uid": "fr-16-071",
       "q": "L'hypothèse du \"thermostat d'altération\" à rétroaction négative sur le climat (Walker, Hays & Kasting, 1981) prédit que :",
       "opts": [
-        "Un réchauffement peut stimuler une altération consommatrice de CO₂.",
+        "Un réchauffement peut stimuler une altération consommatrice de CO₂",
         "L'altération silicatée est totalement indépendante de la température et du CO2 atmosphérique",
         "Une baisse du CO2 atmosphérique accélère systématiquement l'altération silicatée continentale",
         "Le thermostat géologique agit uniquement sur des échelles de temps inférieures au siècle"
@@ -864,7 +864,7 @@ QDB[16] = {
       "uid": "fr-16-072",
       "q": "L'anomalie positive de Ce dans les sédiments marins néoprotérozoïques indique :",
       "opts": [
-        "Des processus redox affectant le cérium, à interpréter selon la phase analysée.",
+        "Des processus redox affectant le cérium, à interpréter selon la phase analysée",
         "Un enrichissement en terres rares légères par rapport aux terres rares lourdes du spectre analysé",
         "Une source volcanique directe, sans aucune influence du potentiel redox de la colonne d'eau",
         "Un paléoclimat chaud, totalement indépendant des conditions d'oxygénation de la colonne d'eau"
@@ -878,7 +878,7 @@ QDB[16] = {
       "opts": [
         "Si la Terre a totalement perdu ses éléments volatils dès sa formation initiale, avant même l'accrétion planétaire",
         "Si les PGE sont exclusivement d'origine mantellique primordiale, sans aucun apport tardif d'origine externe",
-        "L’origine et la quantité des éléments sidérophiles apportés après la formation du noyau.",
+        "L’origine et la quantité des éléments sidérophiles apportés après la formation du noyau",
         "Si la composition de la late veneer est strictement identique à celle du manteau lunaire échantillonné par Apollo"
       ],
       "c": 2,
@@ -890,7 +890,7 @@ QDB[16] = {
       "opts": [
         "L'âge de cristallisation des zircons présents dans les roches crustales les plus anciennes connues",
         "La composition chimique actuelle du manteau, déterminée à partir des basaltes de point chaud",
-        "La séparation précoce des métaux et des silicates.",
+        "La séparation précoce des métaux et des silicates",
         "L'âge d'épanchement des grands plateaux basaltiques continentaux et océaniques majeurs"
       ],
       "c": 2,
@@ -900,10 +900,10 @@ QDB[16] = {
       "uid": "fr-16-075",
       "q": "La modélisation du cycle géochimique du carbone à long terme (GEOCARB III) est sensible à :",
       "opts": [
-        "Uniquement l'activité volcanique globale, sans considération d'aucun autre paramètre géologique",
-        "Les flux volcaniques, l’altération et les échanges entre réservoirs.",
-        "Uniquement l'altération silicatée continentale, indépendamment de la paléogéographie et du volcanisme",
-        "La seule évolution de la couverture végétale terrestre au cours du Phanérozoïque récent"
+        "Les marées, la houle et les échanges entre lagunes",
+        "Les flux volcaniques, l’altération et les échanges entre réservoirs",
+        "Les inversions magnétiques, le vent solaire et l’activité aurorale",
+        "Les cycles saisonniers, la météo et les échanges entre villes"
       ],
       "c": 1,
       "e": "GEOCARB III intègre l'altération silicatée, le volcanisme, l'évolution végétale et la tectonique — chaque paramètre génère des incertitudes majeures sur les reconstructions de CO₂."
@@ -913,9 +913,9 @@ QDB[16] = {
       "q": "L'incertitude fondamentale en géochimie isotopique de haute précision réside dans :",
       "opts": [
         "Le fractionnement isotopique instrumental et naturel, les blancs de procédure et les standards de référence",
-        "Uniquement la calibration régulière des spectromètres de masse utilisés en laboratoire d'analyse",
-        "L'instabilité des standards de référence uniquement, sans aucune autre source d'incertitude identifiée",
-        "La diffusion des isotopes dans les minéraux uniquement, postérieure à leur cristallisation initiale"
+        "La granulométrie des poudres, leur couleur et leur densité apparente mesurées avant dissolution",
+        "La latitude du laboratoire, la pression atmosphérique et la saison de l’échantillonnage",
+        "Le nombre de minéraux de la roche, leur dureté et leur ordre de cristallisation"
       ],
       "c": 0,
       "e": "Les analyses TIMS/MC-ICP-MS à haute précision nécessitent des corrections rigoureuses du fractionnement instrumental, des blancs < 1 pg pour Re-Os, et des standards internationaux tracés."
@@ -937,7 +937,7 @@ QDB[16] = {
       "q": "La géochimie des inclusions vitreuses dans les olivines de MORB permet de contraindre :",
       "opts": [
         "Uniquement la température de formation du cristal hôte au moment précis du piégeage",
-        "Les compositions du liquide et de ses volatils avant une partie du dégazage.",
+        "Les compositions du liquide et de ses volatils avant une partie du dégazage",
         "La composition du manteau source sans tenir compte des éléments volatils dissous",
         "L'âge du magma piégé, déterminé à partir des isotopes radiogéniques présents dans l'inclusion"
       ],
@@ -951,7 +951,7 @@ QDB[16] = {
         "L'absence totale de variation mesurable du rapport ¹⁴⁷Sm/¹⁴⁴Nd entre les échantillons analysés",
         "La demi-vie anormalement courte de l'isotope ¹⁴⁷Sm par rapport aux autres chronomètres isotopiques",
         "La trop grande similitude géochimique entre le samarium et le néodyme dans les minéraux silicatés",
-        "La réouverture possible du système."
+        "La réouverture possible du système"
       ],
       "c": 3,
       "e": "Les isochrones Sm-Nd peuvent être perturbées par l'altération, le métamorphisme et les biais d'échantillonnage — à interpréter avec précaution en contexte fortement métamorphisé."
@@ -961,7 +961,7 @@ QDB[16] = {
       "q": "Le paradoxe de la composition des MORB versus la composition du manteau primitif indique :",
       "opts": [
         "Que le manteau est parfaitement homogène sur l'ensemble de son volume, sans domaine géochimique distinct",
-        "Une hétérogénéité chimique et des réservoirs mantelliques distincts.",
+        "Une hétérogénéité chimique et des réservoirs mantelliques distincts",
         "Que les MORB sont systématiquement contaminés par assimilation de la croûte continentale qu'ils traversent",
         "Que les OIB et les MORB partagent tous deux une seule et même source mantellique parfaitement commune"
       ],
@@ -997,11 +997,11 @@ QDB_EN[16] = {
       "opts": [
         "~1 million years, thanks to the sensitivity of modern mass spectrometers",
         "~10,000 years only, a limit set by the precision of scintillation counters",
-        "~50,000 years (beyond which the ¹⁴C content is too low to measure precisely)",
+        "~50,000 years",
         "~500,000 years, using prior isotopic enrichment techniques"
       ],
       "c": 2,
-      "e": "The half-life of ¹⁴C is ~5,730 years — after 8–10 half-lives (~50 ka), the signal falls below the detection limit of AMS spectrometers."
+      "e": "The half-life of ¹⁴C is ~5,730 years — after 8–10 half-lives (~50 ka), the signal falls below the detection limit of AMS spectrometers. Detail: ~50,000 years (beyond which the ¹⁴C content is too low to measure precisely)."
     },
     {
       "tid": 16,
@@ -1041,12 +1041,12 @@ QDB_EN[16] = {
       "q": "The Rb/Sr ratio is used in geochronology because:",
       "opts": [
         "Rb and Sr are both perfectly stable isotopes, neither radiogenic nor radioactive over time",
-        "⁸⁷Rb decays to ⁸⁷Sr with a half-life of ~49 Ga, allowing Rb-rich rocks (granites, pegmatites, micas) to be dated",
+        "⁸⁷Rb decays to ⁸⁷Sr with a half-life of ~49 Ga, allowing Rb-rich rocks to be dated",
         "The Rb/Sr ratio directly measures the equilibrium formation temperature of the parent magma",
         "Rb is an incompatible element only in ferromagnesian minerals such as olivine and pyroxene"
       ],
       "c": 1,
-      "e": "Rb-Sr geochronology (isochrons) dates rocks from a few million years to > 4 Ga — it also informs on mantle evolution via ⁸⁷Sr/⁸⁶Sr."
+      "e": "Rb-Sr geochronology (isochrons) dates rocks from a few million years to > 4 Ga — it also informs on mantle evolution via ⁸⁷Sr/⁸⁶Sr. Detail: ⁸⁷Rb decays to ⁸⁷Sr with a half-life of ~49 Ga, allowing Rb-rich rocks (granites, pegmatites, micas) to be dated."
     },
     {
       "tid": 16,
@@ -1057,11 +1057,11 @@ QDB_EN[16] = {
       "opts": [
         "Calculate aquifer permeability from pumping tests carried out directly in the field",
         "Date groundwater from its residual content of dissolved radioactive isotopes",
-        "Plot the ionic composition of water (Ca²⁺, Mg²⁺, Na⁺, HCO₃⁻, SO₄²⁻, Cl⁻) and identify hydrochemical facies",
+        "Plot the ionic composition of water and identify hydrochemical facies",
         "Measure anthropogenic contamination by comparison with regulatory drinking-water thresholds"
       ],
       "c": 2,
-      "e": "The Piper diagram groups waters by facies (calcium bicarbonate, sodium chloride, etc.) and traces chemical mixing and evolution."
+      "e": "The Piper diagram groups waters by facies (calcium bicarbonate, sodium chloride, etc.) and traces chemical mixing and evolution. Detail: Plot the ionic composition of water (Ca²⁺, Mg²⁺, Na⁺, HCO₃⁻, SO₄²⁻, Cl⁻) and identify hydrochemical facies."
     },
     {
       "tid": 16,
@@ -1070,10 +1070,10 @@ QDB_EN[16] = {
       "uid": "en-16-007",
       "q": "The saturation index (SI) in water geochemistry is calculated as:",
       "opts": [
-        "Electrical conductivity alone, measured directly in the water sample collected on site",
+        "SI = log₁₀(Ksp/IAP); a positive index indicates thermodynamic undersaturation",
         "SI = log₁₀(IAP/Ksp); a positive index indicates thermodynamic supersaturation",
-        "Temperature alone, without any consideration of the water's chemical composition",
-        "pH alone, measured with a glass electrode directly in the field during sampling"
+        "SI = IAP + Ksp; an index above 7 indicates alkaline water",
+        "SI = pH − log₁₀(conductivity); a zero index indicates pure water"
       ],
       "c": 1,
       "e": "Supersaturation makes precipitation thermodynamically possible without guaranteeing it: kinetics and nucleation matter. A negative index indicates undersaturation."
@@ -1132,7 +1132,7 @@ QDB_EN[16] = {
       "opts": [
         "Absolute ion concentrations in solution, expressed in moles per liter of water analyzed",
         "The permeability of the porous medium through which groundwater flows",
-        "The stability fields of chemical species as a function of redox potential (Eh) and acidity (pH)",
+        "The stability fields of chemical species as a function of redox potential and acidity",
         "Mineral solubility as a function of temperature in the hydrothermal system considered"
       ],
       "c": 2,
@@ -1146,7 +1146,7 @@ QDB_EN[16] = {
       "q": "Trace-element geochemistry distinguishes MORB from OIB by:",
       "opts": [
         "OIB are always richer in SiO₂ than MORB, regardless of geographic location",
-        "Trace-element patterns reflecting distinct sources and melting histories.",
+        "Trace-element patterns reflecting distinct sources and melting histories",
         "MORB carry more incompatible elements than OIB, contrary to the usual observed data",
         "MORB and OIB are geochemically identical in every respect, the distinction being purely tectonic"
       ],
@@ -1160,13 +1160,13 @@ QDB_EN[16] = {
       "uid": "en-16-013",
       "q": "Inductively coupled plasma mass spectrometry (ICP-MS) can measure:",
       "opts": [
-        "Trace elements at concentrations from ppb (µg/L) down to ppt (ng/L), with high mass resolution",
+        "Trace elements at concentrations from ppb down to ppt, with high mass resolution",
         "Only major elements, at concentrations above the percent-by-weight level",
         "The intrinsic radioactivity of minerals, expressed in counts per second",
         "The X-ray diffraction spectra characteristic of a mineral's crystal structure"
       ],
       "c": 0,
-      "e": "ICP-MS (with laser ablation for minerals) is the standard tool for multi-element analysis of rare earths, transition metals, and isotopes in geosciences."
+      "e": "ICP-MS (with laser ablation for minerals) is the standard tool for multi-element analysis of rare earths, transition metals, and isotopes in geosciences. Detail: Trace elements at concentrations from ppb (µg/L) down to ppt (ng/L), with high mass resolution."
     },
     {
       "tid": 16,
@@ -1177,7 +1177,7 @@ QDB_EN[16] = {
       "opts": [
         "Zircon is a common mineral present in nearly all types of igneous rocks",
         "Lead is totally immobile in zircon, regardless of the temperature reached during metamorphism",
-        "Zircon takes up uranium with little initial lead.",
+        "Zircon takes up uranium with little initial lead",
         "The half-life of ²³⁸U is extremely short compared to the age of the oldest known terrestrial rocks"
       ],
       "c": 2,
@@ -1192,7 +1192,7 @@ QDB_EN[16] = {
       "opts": [
         "εNd directly measures the depositional temperature of the sediments at the time of formation",
         "εNd does not vary significantly from one geological source to another",
-        "Contrasting isotope signatures of crustal and mantle-derived sources.",
+        "Contrasting isotope signatures of crustal and mantle-derived sources",
         "εNd indicates only the provenance of dissolved heavy metals in the sediments analyzed"
       ],
       "c": 2,
@@ -1223,7 +1223,7 @@ QDB_EN[16] = {
         "Adding Mg²⁺ to the oceans through direct, continuous leaching of altered oceanic crust",
         "Having only a marginal influence on the global magnesium cycle in modern oceans",
         "Precipitating Mg only as magnesium carbonates in coastal evaporitic settings",
-        "Removing magnesium during high-temperature water–rock reactions."
+        "Removing magnesium during high-temperature water–rock reactions"
       ],
       "c": 3,
       "e": "Ridge hydrothermal systems consume ~2 Tmol Mg/year from seawater through mineral transformation (chlorite, smectite)."
@@ -1235,10 +1235,10 @@ QDB_EN[16] = {
       "uid": "en-16-018",
       "q": "Oxygen isotope geochemistry (δ¹⁸O) of metamorphic rocks reveals:",
       "opts": [
-        "Only metamorphic temperature, with no information on the origin of circulating fluids",
-        "Only the age of the rock, determined independently of any prior fluid-rock interaction",
-        "Fluid–rock interaction, temperature and source mixing.",
-        "Only formation pressure, with no indication of the nature or origin of the fluids"
+        "Magnetic-field strength, polarity and paleolatitude",
+        "Plate velocity, direction and collision angle",
+        "Fluid–rock interaction, temperature and source mixing",
+        "Protolith fossils, their habitat and diet"
       ],
       "c": 2,
       "e": "δ¹⁸O variations across metamorphic belts trace fluid circulation and metamorphic temperature via experimentally calibrated water-mineral fractionations."
@@ -1281,7 +1281,7 @@ QDB_EN[16] = {
       "q": "The thermodynamics of solid solutions in mineralogy is described by:",
       "opts": [
         "Henry's law alone, regarded as applicable to all silicate solid solutions",
-        "Ideal mixing and nonideal interactions.",
+        "Ideal mixing and nonideal interactions",
         "Raoult's law for all solutions, whether perfectly ideal or non-ideal",
         "The Debye-Hückel model, originally developed for dilute aqueous electrolyte solutions"
       ],
@@ -1310,7 +1310,7 @@ QDB_EN[16] = {
       "uid": "en-16-023",
       "q": "The PHREEQC chemical speciation model can calculate:",
       "opts": [
-        "Speciation and water–mineral equilibria under given conditions.",
+        "Speciation and water–mineral equilibria under given conditions",
         "Only total concentrations measured directly by the analytical laboratory",
         "Aquifer permeability, determined from pumping tests carried out in the field",
         "Stable isotopes present in water, without considering their chemical speciation"
@@ -1325,10 +1325,10 @@ QDB_EN[16] = {
       "uid": "en-16-024",
       "q": "Marine sediment geochemistry reveals paleo-oxygenation via:",
       "opts": [
-        "Only sediment color, observed with the naked eye directly on the recovered core",
-        "CaCO₃ content alone, without considering any redox-sensitive trace elements",
-        "Benthic foraminiferal assemblages alone, without any associated geochemical data",
-        "Redox-sensitive elements and sedimentary geochemical indicators."
+        "Lead-isotope ratios and detrital zircon ages",
+        "Quartz grain size and degree of rounding",
+        "Magnetic susceptibility and seismic wave velocity",
+        "Redox-sensitive elements and sedimentary geochemical indicators"
       ],
       "c": 3,
       "e": "Mo and V become enriched 10–1000× relative to oxic waters under euxinic (H₂S + anoxic) conditions — powerful tracers of paleo-oceanic redox state."
@@ -1341,7 +1341,7 @@ QDB_EN[16] = {
       "q": "Fluid-inclusion geothermometry uses:",
       "opts": [
         "Only freezing temperature, without any measurement of homogenization temperature",
-        "Homogenization temperature interpreted with trapping pressure.",
+        "Homogenization temperature interpreted with trapping pressure",
         "The gas/liquid ratio of the inclusion, measured visually under an optical microscope with a heating stage",
         "The isotopic composition of the inclusions, determined by high-resolution mass spectrometry"
       ],
@@ -1355,7 +1355,7 @@ QDB_EN[16] = {
       "uid": "en-16-026",
       "q": "A positive Ce anomaly in Neoproterozoic marine sediments indicates:",
       "opts": [
-        "Redox processes that require the analyzed phase to be specified.",
+        "Redox processes that require the analyzed phase to be specified",
         "Enrichment in light rare earth elements relative to heavy rare earth elements in the spectrum analyzed",
         "A direct volcanic source, with no influence from the redox potential of the water column",
         "A warm paleoclimate, entirely independent of the water column's oxygenation state"
@@ -1372,7 +1372,7 @@ QDB_EN[16] = {
       "opts": [
         "Independent of the total pressure exerted on the magmatic system, unlike other volatiles",
         "Proportional only to magma temperature, with no dependence on pressure",
-        "Related to CO₂ pressure under conditions where Henry’s approximation applies.",
+        "Related to CO₂ pressure under conditions where Henry’s approximation applies",
         "Controlled only by the overall chemical composition of the magma, independent of pressure"
       ],
       "c": 2,
@@ -1388,10 +1388,10 @@ QDB_EN[16] = {
         "Peraluminous granites rich in incompatible elements such as lithium, beryllium, and tin",
         "Normal MORB basalts, formed by partial melting of a mantle depleted in incompatible elements",
         "Carbonatites, magmatic rocks rich in primary carbonates derived directly from the mantle",
-        "Reef-type mineralization in layered intrusions (Bushveld, Great Dyke) and at K-Pg (meteoritic) anomalies"
+        "Reef-type mineralization in layered intrusions and at K-Pg anomalies"
       ],
       "c": 3,
-      "e": "PGE are strongly siderophile — enriched in Earth's core. Their concentration in layered intrusions (Bushveld = 80% of world Pt reserves) is fundamental."
+      "e": "PGE are strongly siderophile — enriched in Earth's core. Their concentration in layered intrusions (Bushveld = 80% of world Pt reserves) is fundamental. Detail: Reef-type mineralization in layered intrusions (Bushveld, Great Dyke) and at K-Pg (meteoritic) anomalies."
     },
     {
       "tid": 16,
@@ -1400,10 +1400,10 @@ QDB_EN[16] = {
       "uid": "en-16-029",
       "q": "The AFC (Assimilation-Fractional Crystallization) model of DePaolo (1981) is modeled through:",
       "opts": [
-        "Fractional crystallization of the magma alone, without any consideration of associated crustal assimilation",
+        "Equations coupling partial melting and mantle degassing to predict volcanic plume height (ash, SO₂) and duration",
         "Equations coupling fractional crystallization and crustal assimilation to predict isotopic (Sr, Nd) and geochemical evolution",
-        "Crustal assimilation alone, without any thermal or chemical coupling to crystallization of the parent magma",
-        "Rayleigh equations only, applied to simple fractional crystallization, with no crustal-assimilation term"
+        "Equations coupling thermal diffusion and fracturing to predict dike orientation (strike, dip) and spacing",
+        "Equations coupling crystal settling and compaction to predict rock density (g/cm³) and seismic velocity"
       ],
       "c": 1,
       "e": "AFC (DePaolo 1981) explains magma hybridization: anomalous granites (high δ¹⁸O, negative εNd) reveal crustal contamination during ascent."
@@ -1415,10 +1415,10 @@ QDB_EN[16] = {
       "uid": "en-16-030",
       "q": "Rare-earth-element geochemistry in modern ocean water shows:",
       "opts": [
-        "Surface enrichment, directly linked to intense phytoplankton photosynthetic activity",
-        "A perfectly uniform distribution throughout the water column, with no vertical gradient",
-        "Depth-related enrichment and redox-sensitive fractionation.",
-        "A profile identical to average shale (PAAS), with no oceanic fractionation or cerium anomaly"
+        "Surface-related enrichment driven by photosynthesis",
+        "Uniform concentrations from the surface to the seafloor",
+        "Depth-related enrichment and redox-sensitive fractionation",
+        "Patterns identical to those of average shale (PAAS)"
       ],
       "c": 2,
       "e": "REE in seawater trace sources (terrigenous, hydrothermal), biogeochemical processes (scavenging), and water-sediment exchange — tracers of paleocirculation."
@@ -1432,7 +1432,7 @@ QDB_EN[16] = {
       "opts": [
         "Whether Earth totally lost its volatile elements from the very start, before planetary accretion even began",
         "Whether PGE are exclusively of primordial mantle origin, with no late external addition whatsoever",
-        "The origin and amount of siderophile material added after core formation.",
+        "The origin and amount of siderophile material added after core formation",
         "Whether the composition of the late veneer is strictly identical to that of the lunar mantle sampled by Apollo"
       ],
       "c": 2,
@@ -1447,7 +1447,7 @@ QDB_EN[16] = {
       "opts": [
         "The crystallization age of zircons found in the oldest known crustal rocks",
         "The present-day chemical composition of the mantle, determined from hot-spot basalts",
-        "The chronology of core-mantle segregation (core formation) within the first 30–50 Ma of Earth's history",
+        "The chronology of core-mantle segregation within the first 30–50 Ma of Earth's history",
         "The eruption age of the major continental and oceanic large igneous provinces"
       ],
       "c": 2,
@@ -1460,10 +1460,10 @@ QDB_EN[16] = {
       "uid": "en-16-033",
       "q": "Modeling the long-term geochemical carbon cycle (GEOCARB III) is sensitive to:",
       "opts": [
-        "Only global volcanic activity, with no consideration of any other geological parameter",
-        "Degassing, weathering and reservoir exchanges.",
-        "Only continental silicate weathering, independent of paleogeography and volcanism",
-        "Only the evolution of terrestrial plant cover during the recent Phanerozoic"
+        "Tides, swell and lagoon exchanges",
+        "Degassing, weathering and reservoir exchanges",
+        "Magnetic reversals, solar wind and auroras",
+        "Seasonal cycles, weather and urban exchanges"
       ],
       "c": 1,
       "e": "GEOCARB III integrates silicate weathering, volcanism, vegetation evolution, and tectonics — each parameter introduces major uncertainty into CO₂ reconstructions."
@@ -1491,9 +1491,9 @@ QDB_EN[16] = {
       "q": "The fundamental uncertainty in high-precision isotope geochemistry lies in:",
       "opts": [
         "Instrumental and natural isotopic fractionation, procedural blanks, and reference standards",
-        "Only the routine calibration of the mass spectrometers used in the laboratory",
-        "The instability of reference standards alone, with no other identified source of uncertainty",
-        "Isotope diffusion within minerals alone, occurring after their initial crystallization"
+        "The grain size of powders, their color, and their apparent density before dissolution",
+        "The latitude of the laboratory, atmospheric pressure, and the sampling season",
+        "The number of minerals in the rock, their hardness, and crystallization order"
       ],
       "c": 0,
       "e": "High-precision TIMS/MC-ICP-MS analyses require rigorous corrections for instrumental fractionation, blanks < 1 pg for Re-Os, and traceable international standards."
@@ -1521,7 +1521,7 @@ QDB_EN[16] = {
       "q": "The geochemistry of glass inclusions in MORB olivine allows constraints on:",
       "opts": [
         "Only the formation temperature of the host crystal at the exact moment of trapping",
-        "Melt compositions and volatiles before part of the degassing.",
+        "Melt compositions and volatiles before part of the degassing",
         "The composition of the mantle source without accounting for dissolved volatile elements",
         "The age of the trapped magma, determined from radiogenic isotopes present in the inclusion"
       ],
@@ -1552,7 +1552,7 @@ QDB_EN[16] = {
       "opts": [
         "A property exclusive and unique to plagioclase, with no equivalent in other minerals",
         "An abnormal crystal defect resulting from thermodynamic disequilibrium during crystallization",
-        "Preservation of electrical charge balance.",
+        "Preservation of electrical charge balance",
         "A post-crystallization diffusion phenomenon, independent of the initial crystal structure"
       ],
       "c": 2,
@@ -1566,7 +1566,7 @@ QDB_EN[16] = {
       "q": "The paradox between MORB composition and primitive mantle composition indicates:",
       "opts": [
         "That the mantle is perfectly homogeneous throughout its entire volume, with no distinct geochemical domains",
-        "Mantle heterogeneity and chemically distinct source regions.",
+        "Mantle heterogeneity and chemically distinct source regions",
         "That MORB is systematically contaminated by assimilation of the continental crust it passes through",
         "That OIB and MORB both share one single, perfectly common mantle source"
       ],
@@ -1581,7 +1581,7 @@ QDB_EN[16] = {
       "opts": [
         "An atom with a different number of protons",
         "A molecule containing several different elements",
-        "An atom sharing the proton number but differing in neutron number.",
+        "An atom sharing the proton number but differing in neutron number",
         "An ion that has lost or gained an electron"
       ],
       "c": 2,
@@ -1664,9 +1664,9 @@ QDB_EN[16] = {
       "q": "The hardness of water (\"hard\" water versus \"soft\" water) is mainly related to its content of:",
       "opts": [
         "Dissolved calcium (Ca2+) and magnesium (Mg2+) ions",
-        "Dissolved chloride (Cl-) and sulfate (SO4) ions only",
-        "Dissolved organic matter exclusively",
-        "Nitrate (NO3-) and phosphate ions only"
+        "Dissolved chloride (Cl⁻) and sodium (Na⁺) ions",
+        "Dissolved nitrate (NO₃⁻) and phosphate (PO₄³⁻) ions",
+        "Dissolved organic matter (humic and fulvic acids)"
       ],
       "c": 0,
       "e": "Hard water is rich in Ca2+ and Mg2+, often derived from the dissolution of limestones or dolomites traversed by groundwater."
@@ -1749,13 +1749,13 @@ QDB_EN[16] = {
       "uid": "en-16-055",
       "q": "The δ13C isotopic ratio of sedimentary organic matter notably allows the distinction between:",
       "opts": [
-        "C3 plants (δ13C ≈ -27‰) and C4 plants (δ13C ≈ -13‰)",
+        "C3 plants and C4 plants",
         "Only the deposition age of the analyzed organic sediment",
         "The salinity of the depositional environment exclusively",
         "The formation temperature of the source rock"
       ],
       "c": 0,
-      "e": "C3 plants (wheat, rice, trees) and C4 plants (corn, sugarcane) use different photosynthetic pathways that fractionate carbon differently, durably marking the δ13C of organic matter."
+      "e": "C3 plants (wheat, rice, trees) and C4 plants (corn, sugarcane) use different photosynthetic pathways that fractionate carbon differently, durably marking the δ13C of organic matter. Detail: C3 plants (δ13C ≈ -27‰) and C4 plants (δ13C ≈ -13‰)."
     },
     {
       "uid": "en-16-056",
@@ -1785,7 +1785,7 @@ QDB_EN[16] = {
       "uid": "en-16-058",
       "q": "The dissolved silica geothermometer, used on thermal waters, relies on the principle that:",
       "opts": [
-        "Temperature-dependent silica solubility.",
+        "Temperature-dependent silica solubility",
         "Silica is totally insoluble in water, at any temperature",
         "The silica content systematically decreases with depth",
         "Silica never reacts with groundwater, at any temperature"
@@ -1798,12 +1798,12 @@ QDB_EN[16] = {
       "q": "A nitrate content exceeding 50 mg/L in groundwater, above the regulatory drinking water threshold, most often originates from:",
       "opts": [
         "The natural dissolution of deep silicate rocks lying far below the local water table",
-        "Agricultural inputs (nitrogen fertilizers, livestock effluents) leached toward the aquifer",
+        "Agricultural inputs leached toward the aquifer",
         "Natural meteoric weathering of carbonate rocks outcropping at the ground surface nearby",
         "Natural deep degassing of nitrogen-bearing gases from the underlying Earth's mantle"
       ],
       "c": 1,
-      "e": "Nitrates in groundwater are a classic tracer of diffuse agricultural pollution (fertilizers, livestock farming), with a drinking water threshold set at 50 mg/L in Europe."
+      "e": "Nitrates in groundwater are a classic tracer of diffuse agricultural pollution (fertilizers, livestock farming), with a drinking water threshold set at 50 mg/L in Europe. Detail: Agricultural inputs (nitrogen fertilizers, livestock effluents) leached toward the aquifer."
     },
     {
       "uid": "en-16-060",
@@ -1824,7 +1824,7 @@ QDB_EN[16] = {
       "q": "A conservative two-end-member mixing model, applied to a hydrogeological system, assumes that:",
       "opts": [
         "The tracer elements behave non-conservatively and systematically precipitate",
-        "Nonreactive tracer mixing between two end members.",
+        "Nonreactive tracer mixing between two end members",
         "The temperature of the two mixing end members is necessarily identical",
         "The flow rate of the two mixed components is always strictly equal"
       ],
@@ -1859,10 +1859,10 @@ QDB_EN[16] = {
       "uid": "en-16-064",
       "q": "The Na-K-Ca geothermometer applied to deep geothermal waters requires a correction for Mg because:",
       "opts": [
-        "Magnesium has no influence on the thermodynamic equilibrium of the system",
+        "An excess of Mg indicates equilibration above 350°C, confirming the calculated T",
         "An excess of Mg indicates re-equilibration at low temperature, biasing the calculated T",
-        "Mg is totally absent from natural geothermal waters",
-        "Mg precipitates instantaneously at the surface, with no effect on the analysis"
+        "A lack of Mg indicates mixing with seawater, raising the salinity of the fluid",
+        "A lack of Mg indicates boiling at depth, invalidating the measured pH"
       ],
       "c": 1,
       "e": "The Fournier-Potter Mg correction corrects biases in the Na-K-Ca geothermometer when the water has interacted with shallow cold waters, giving a more realistic estimate of the deep reservoir temperature."
@@ -1883,10 +1883,10 @@ QDB_EN[16] = {
       "uid": "en-16-066",
       "q": "In a reactive transport model in porous media, the retardation factor (R) of a metallic contaminant mainly depends on:",
       "opts": [
-        "The Darcy velocity of regional groundwater flow only",
-        "Partitioning and the ratio of solid mass to pore water.",
-        "The groundwater temperature measured on site exclusively",
-        "The electrical conductivity of the interstitial water only"
+        "The speed of sound and the density of the pore water",
+        "Partitioning and the ratio of solid mass to pore water",
+        "The color of the metal and its hardness",
+        "The site altitude and the ambient air pressure"
       ],
       "c": 1,
       "e": "R = 1 + (ρb×Kd)/n, where ρb is the bulk density, Kd the partition (sorption) coefficient and n the porosity: the higher the Kd, the more the contaminant is retarded relative to the water front."
@@ -1895,7 +1895,7 @@ QDB_EN[16] = {
       "uid": "en-16-067",
       "q": "In lateritic soils, the fractionation of the light/heavy rare earth element ratio (LREE/HREE) mainly reflects:",
       "opts": [
-        "Differential mobility during weathering.",
+        "Differential mobility during weathering",
         "A total homogenization of all rare earth elements in a supergene context",
         "The absolute age of the laterite, directly determined by this ratio",
         "The composition of the parent rock alone, with no influence from weathering"
@@ -1931,7 +1931,7 @@ QDB_EN[16] = {
       "uid": "en-16-070",
       "q": "The geochemical background threshold in mineral exploration is classically estimated statistically by:",
       "opts": [
-        "The (log) mean plus two standard deviations of the background population",
+        "The mean plus two standard deviations of the background population",
         "The absolute maximum value measured anywhere across the entire exploration dataset",
         "The raw median value, with no statistical treatment applied to the distribution",
         "The single minimum value measured anywhere within the surveyed study area"
@@ -1957,10 +1957,10 @@ QDB_EN[16] = {
       "uid": "en-16-072",
       "q": "The study of mercury isotopes (δ202Hg and Δ199Hg, mass-independent fractionation) in sediments allows:",
       "opts": [
-        "Directly dating the age of sediment deposition via the radioactive decay of mercury",
-        "Measuring only the deposition temperature of the studied sediment",
+        "Dating sediment deposition through mass-dependent radioactive decay of the lightest mercury isotope",
+        "Measuring ancient air pressure through mass-independent fractionation induced by compaction",
         "Distinguishing mercury sources through mass-independent fractionation induced by photochemistry",
-        "Determining the salinity of the depositional water with no other complementary data"
+        "Determining water salinity through mass-dependent fractionation induced by chloride"
       ],
       "c": 2,
       "e": "Mercury MIF (Δ199Hg), generated by photochemical reactions in the water column or atmosphere, is a source and process tracer distinct from mass-dependent fractionation, used in tracing historical pollution."
@@ -1981,10 +1981,10 @@ QDB_EN[16] = {
       "uid": "en-16-074",
       "q": "The concept of the \"critical zone\" in environmental geochemistry refers to:",
       "opts": [
-        "Exclusively the deep saturated zone of a regional confined aquifer",
-        "Only the subduction zone where deep oceanic crust is recycled",
-        "A purely conceptual and theoretical zone with no link to field observatories",
-        "The interacting near-surface system of rock, soil, water, life and air."
+        "The deep zone where subducted oceanic crust is recycled",
+        "The saturated part of a regional confined aquifer",
+        "The stratospheric layer in which ozone absorbs ultraviolet light",
+        "The interacting near-surface system of rock, soil, water, life and air"
       ],
       "c": 3,
       "e": "The \"critical zone\" (a concept formalized by the NRC in 2001) encompasses the entire system from unweathered bedrock to the vegetation canopy: an integrative framework for environmental observatories studying rock-soil-water-life couplings."
@@ -2005,10 +2005,10 @@ QDB_EN[16] = {
       "uid": "en-16-076",
       "q": "Coupled reactive transport codes (e.g. CrunchFlow, TOUGHREACT) in critical zone geochemistry simultaneously integrate:",
       "opts": [
-        "Only advective water transport, with no associated chemical reaction",
-        "Exclusively subsurface geophysics, with no link to fluid chemistry",
-        "Solute transport and coupled reactions.",
-        "Only instantaneous thermodynamic equilibrium, with no kinetic consideration"
+        "Seismic wave propagation and soil attenuation",
+        "Plant growth and crop water demand",
+        "Solute transport and coupled reactions",
+        "Plate motion and lithospheric flexure"
       ],
       "c": 2,
       "e": "Reactive transport codes couple hydrodynamics (advection-dispersion) with kinetic/thermodynamic geochemistry to simulate the spatiotemporal evolution of complex systems (weathering, contamination, geological CO2 storage)."
@@ -2041,10 +2041,10 @@ QDB_EN[16] = {
       "uid": "en-16-079",
       "q": "\"Clumped isotopes\" of carbonate (Δ47) present a major advantage in paleothermometry because:",
       "opts": [
-        "They depend solely on the isotopic composition of the precipitating parent water",
+        "They give a depositional age independent of the sediment's burial history",
         "They give a formation temperature independent of the parent water's isotopic composition",
-        "They can only be measured reliably on very recent, geologically young carbonate samples",
-        "They completely remove the need to know the mineralogy of the carbonate being analyzed"
+        "They give a water salinity independent of the carbonate's trace-element content",
+        "They give an atmospheric pressure independent of the sample's altitude"
       ],
       "c": 1,
       "e": "Δ47 thermometry is based on the statistical distribution of heavy isotopes bonded to each other (¹³C-¹⁸O) within the carbonate molecule, controlled solely by temperature: it is free from the uncertainty regarding the isotopic composition of the parent water, unlike δ18O alone."

@@ -157,7 +157,10 @@ function answer(chosen) {
     ? (en ? "Results →" : "Résultats →")
     : (en ? "Next →" : "Suivante →");
   document.getElementById("next-btn").style.display = "";
+  const previousSM2 = q.uid && state.sm2[q.uid];
   recordAnswer(q, chosen, isRight);
+  if (isRight && previousSM2 && state.cur.mode === "sm2")
+    renderSM2Rating(q, previousSM2);
   document.getElementById("live-sc").textContent = state.cur.score;
   document.getElementById("live-tot").textContent = idx + 1;
   document.getElementById("prog-f").style.width = ((idx + 1) / qs.length) * 100 + "%";

@@ -6,13 +6,45 @@ import vm from 'node:vm';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const nonempty = (value) => typeof value === 'string' && value.trim().length > 0;
 
+const absolute = {
+  fr: /(?<!\p{L})(uniquement|seule?s?|seulement|exclusivement|toujours|jamais|aucune?|totalement|entièrement|directement)(?!\p{L})/iu,
+  en: /\b(only|solely|exclusively|always|never|no|none|any|entirely|completely|totally|directly|alone)\b/i,
+};
+// Indices de forme encore présents dans la banque. Ces plafonds ne doivent que
+// baisser : les réduire après chaque lot de réécriture.
+export const CUE_LIMITS = {
+  fr: { absolus: 1126, parenthèses: 31, longueur: 206 },
+  en: { absolus: 1173, parenthèses: 29, longueur: 247 },
+};
+
+// Repère ce qui permet de deviner la bonne réponse sans connaître le sujet.
+export function answerCues(question, language) {
+  const { opts, c } = question;
+  const alone = (test) => {
+    const flags = opts.map(test);
+    return flags.every((flag, i) => i === c || flag !== flags[c]);
+  };
+  const others = opts.filter((_, i) => i !== c);
+  const longest = Math.max(...others.map((o) => o.length));
+  return {
+    point: alone((o) => /[.;:]\s*$/.test(o)),
+    troisAbsolus: !absolute[language].test(opts[c]) && others.every((o) => absolute[language].test(o)),
+    absolus: others.filter((o) => absolute[language].test(o)).length,
+    parenthèses: alone((o) => o.includes('(')) ? 1 : 0,
+    longueur: opts[c].length > longest * 1.15 && opts[c].length - longest > 5 ? 1 : 0,
+  };
+}
+
 export function validateBanks(banks, themeIds, levelIds) {
   const errors = [];
   const seen = new Set();
   const counts = {};
+  const cues = {};
   for (const language of ['fr', 'en']) {
     const bank = banks[language];
     counts[language] = 0;
+    cues[language] = { absolus: 0, parenthèses: 0, longueur: 0 };
+    const stems = new Map();
     if (!bank || typeof bank !== 'object' || Array.isArray(bank)) {
       errors.push(`${language}: banque absente ou invalide`);
       continue;
@@ -57,11 +89,22 @@ export function validateBanks(banks, themeIds, levelIds) {
             if (new Set(normalized).size !== 4) errors.push(`${label}: propositions dupliquées`);
           }
           if (!Number.isInteger(q.c) || q.c < 0 || q.c > 3) errors.push(`${label}: indice correct invalide (0 à 3)`);
+          else if (Array.isArray(q.opts) && q.opts.length === 4 && q.opts.every(nonempty)) {
+            const found = answerCues(q, language);
+            if (found.point) errors.push(`${label}: la ponctuation finale trahit la bonne réponse`);
+            if (found.troisAbsolus) errors.push(`${label}: les trois distracteurs contiennent un mot absolu`);
+            for (const cue of Object.keys(cues[language])) cues[language][cue] += found[cue];
+          }
+          if (nonempty(q.q)) {
+            const stem = q.q.normalize('NFKC').trim().replace(/\s+/gu, ' ').toLowerCase();
+            if (stems.has(stem)) errors.push(`${label}: énoncé identique à ${stems.get(stem)}`);
+            else stems.set(stem, q.uid);
+          }
         });
       }
     }
   }
-  return { errors, counts };
+  return { errors, counts, cues };
 }
 
 export function checkProject() {
@@ -110,6 +153,12 @@ export function checkProject() {
     }
   }
   const result = validateBanks(banks, themeIds, levelIds);
+  for (const [language, limits] of Object.entries(CUE_LIMITS)) {
+    for (const [cue, limit] of Object.entries(limits)) {
+      const count = result.cues[language][cue];
+      if (count > limit) result.errors.push(`${language}: indice de forme « ${cue} » en hausse (${count}, plafond ${limit})`);
+    }
+  }
   if (result.errors.length) throw Error(result.errors.join('\n'));
   const standalone = read('dist/geosciences-quiz.html');
   if (/<script\b[^>]*\bsrc\s*=/i.test(standalone) || /<link\b[^>]*\brel="stylesheet"/i.test(standalone)) {
@@ -119,6 +168,7 @@ export function checkProject() {
     new vm.Script(match[1], { filename: `autonome-script-${index}` });
   }
   console.log(`Contrôles réussis : ${result.counts.fr} FR + ${result.counts.en} EN ; syntaxe JavaScript et version autonome valides.`);
+  console.log('Indices de forme restants :', JSON.stringify(result.cues));
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

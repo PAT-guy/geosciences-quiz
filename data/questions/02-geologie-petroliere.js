@@ -31,7 +31,7 @@ QDB[2] = {
         "Les hydrocarbures y sont toujours particulièrement denses",
         "La porosité de la roche réservoir y est toujours maximale",
         "Les failles y sont généralement absentes de la structure",
-        "La migration ascendante des hydrocarbures sous la couverture du pli."
+        "La migration ascendante des hydrocarbures sous la couverture du pli"
       ],
       "c": 3,
       "e": "Les HC (moins denses que l'eau) migrent vers le haut et s'accumulent sous la couverture imperméable de l'anticlinal."
@@ -196,10 +196,10 @@ QDB[2] = {
       "uid": "fr-02-017",
       "q": "Les hydrocarbures non conventionnels incluent :",
       "opts": [
-        "Uniquement les sables bitumineux de l'Alberta canadien",
-        "Uniquement le gaz de schiste des bassins américains",
+        "Pétrole léger des grès conventionnels et gaz des dômes de sel",
+        "Condensats de gisements offshore et gaz associé au pétrole",
         "Huiles et gaz de schiste, sables bitumineux et hydrates de méthane",
-        "Uniquement les gisements situés en eau profonde"
+        "Huiles des récifs carbonatés et gaz des anticlinaux gréseux"
       ],
       "c": 2,
       "e": "Les non-conventionnels nécessitent des techniques spéciales (fracturation hydraulique, SAGD) car la perméabilité est très faible (< 0,1 mD pour les shales)."
@@ -234,7 +234,7 @@ QDB[2] = {
       "opts": [
         "Roches fracturées, présentant une très haute perméabilité",
         "Roches calcaires poreuses, bien perméables aux fluides",
-        "De terrains à faible perméabilité et forte pression d’entrée capillaire.",
+        "De terrains à faible perméabilité et forte pression d’entrée capillaire",
         "Grès à haute porosité, offrant une forte perméabilité"
       ],
       "c": 2,
@@ -246,9 +246,9 @@ QDB[2] = {
       "uid": "fr-02-021",
       "q": "Le kérogène de type II génère préférentiellement :",
       "opts": [
-        "Du charbon uniquement, signature du type III (humique)",
-        "Aucun HC : signature du type IV (inertinite), inerte",
-        "Du gaz sec uniquement, signature du type III (humique)",
+        "Du charbon et du gaz sec, comme le type III humique",
+        "Très peu d’hydrocarbures, comme le type IV inerte",
+        "Du gaz biogénique, produit avant tout enfouissement",
         "Du pétrole et du gaz selon le degré de maturité atteint"
       ],
       "c": 3,
@@ -345,7 +345,7 @@ QDB[2] = {
         "Eau à moins de 200 m, T > 20°C : conditions tropicales",
         "Uniquement en milieu polaire, jamais en mer profonde",
         "Surface à moins de 100 m, zones hydrothermales tièdes",
-        "Eau profonde (>300-500m), T froide (0-15°C), haute pression"
+        "Eau profonde, T froide, haute pression"
       ],
       "c": 3,
       "e": "Hydrates stables à basse T (0-15°C) et haute P (>5-10 MPa) → fonds marins profonds (>300-500m) ou pergélisol."
@@ -357,7 +357,7 @@ QDB[2] = {
         "Le CO₂ augmente directement la perméabilité du réservoir",
         "Le CO₂ génère de nouveaux hydrocarbures in situ, chimiquement",
         "Le CO₂ refroidit notablement le fluide de réservoir en place",
-        "Le CO₂ modifie viscosité et tensions interfaciales."
+        "Le CO₂ modifie viscosité et tensions interfaciales"
       ],
       "c": 3,
       "e": "CO₂ miscible : viscosité huile ↓, FVF ↑, IFT → 0 → déplacement piston. Récupération jusqu'à 70-90%."
@@ -368,7 +368,7 @@ QDB[2] = {
       "opts": [
         "La pression d'entrée capillaire de la couverture",
         "La pression hydrostatique à la profondeur du réservoir",
-        "La pression d’apparition de la première bulle de gaz.",
+        "La pression d’apparition de la première bulle de gaz",
         "La pression de saturation en eau de formation associée"
       ],
       "c": 2,
@@ -378,10 +378,10 @@ QDB[2] = {
       "uid": "fr-02-032",
       "q": "La sismique réflexion identifie les pièges pétroliers car :",
       "opts": [
-        "Elle mesure directement la teneur en hydrocarbures en place",
-        "Elle détecte directement la pression des fluides de réservoir",
-        "Elle identifie directement la composition chimique des roches",
-        "Les réflexions dessinent la géométrie des interfaces du sous-sol."
+        "Les amplitudes donnent la teneur en hydrocarbures de chaque couche",
+        "Les temps de trajet donnent la pression des fluides du réservoir",
+        "Les fréquences reçues donnent la composition chimique des roches",
+        "Les réflexions dessinent la géométrie des interfaces du sous-sol"
       ],
       "c": 3,
       "e": "L'impédance acoustique Z = ρ × Vp. Les réflexions aux interfaces permettent d'imager les anticlinaux, les failles et les discordances qui constituent les pièges."
@@ -427,9 +427,9 @@ QDB[2] = {
       "q": "Le facteur de récupération d'un réservoir pétrolier dépend de :",
       "opts": [
         "La viscosité, la perméabilité, l'hétérogénéité, le drive et l'EOR",
-        "Uniquement de la porosité totale mesurée du réservoir",
-        "Uniquement de la pression initiale mesurée du réservoir",
-        "Uniquement de la profondeur d'enfouissement du réservoir"
+        "L’âge du réservoir, la couleur de l’huile, le climat et la latitude",
+        "La salinité de la mer, le relief, la sismicité et l’épaisseur du sol",
+        "La teneur en soufre, le diamètre du derrick et la profondeur d’eau"
       ],
       "c": 0,
       "e": "Les facteurs de récupération varient de 5–15% (huile lourde, faible perméabilité) à 50–70% (huile légère, aquifère actif). L'EOR (injection eau, gaz, polymères) améliore la récupération."
@@ -477,10 +477,10 @@ QDB[2] = {
         "Le gaz en huile, par un mécanisme de polymérisation",
         "Les carbonates en roches siliciclastiques équivalentes",
         "L'eau en vapeur, directement au sein du réservoir",
-        "L'huile (C₁₅+) en gaz condensat et gaz sec (C₁-C₄) à T > 150–180°C"
+        "L'huile en gaz condensat et gaz sec à T > 150–180°C"
       ],
       "c": 3,
-      "e": "Au-delà de la fenêtre à huile (>1,3 %Ro, T > 150°C), les chaînes carbonées longues se fragmentent thermiquement en molécules plus légères — gaz condensat puis gaz sec."
+      "e": "Au-delà de la fenêtre à huile (>1,3 %Ro, T > 150°C), les chaînes carbonées longues se fragmentent thermiquement en molécules plus légères — gaz condensat puis gaz sec. Précision : L'huile (C₁₅+) en gaz condensat et gaz sec (C₁-C₄) à T > 150–180°C."
     }
   ],
   "2": [
@@ -536,10 +536,10 @@ QDB[2] = {
       "uid": "fr-02-045",
       "q": "Le charge risk en exploration évalue :",
       "opts": [
-        "Uniquement la présence effective de roche mère mature",
+        "La probabilité que la porosité du réservoir dépasse le seuil économique",
         "La probabilité combinée maturité, migration efficace et bon timing",
-        "La qualité du réservoir cible, seule variable considérée",
-        "La profondeur de forage prévue, uniquement, sans autre facteur"
+        "La probabilité qu’un forage rencontre une surpression dangereuse",
+        "Le risque financier lié aux variations du prix du baril"
       ],
       "c": 1,
       "e": "Charge risk = P(maturité) × P(migration efficace) × P(timing). Facteur du POS global."
@@ -550,7 +550,7 @@ QDB[2] = {
       "opts": [
         "La perméabilité moyenne globale du réservoir",
         "L'épaisseur nette totale du réservoir producteur",
-        "La dispersion (hétérogénéité) de la perméabilité verticale",
+        "La dispersion de la perméabilité verticale",
         "La saturation en eau initiale du réservoir cible"
       ],
       "c": 2,
@@ -575,7 +575,7 @@ QDB[2] = {
         "La vitesse sismique Vp mesurée en forage",
         "La fréquence dominante du signal sismique",
         "L'amplitude sismique interprétée pour la lithologie",
-        "Les terminaisons de réflecteurs (onlap, offlap, truncation)"
+        "Les terminaisons de réflecteurs"
       ],
       "c": 3,
       "e": "Les terminaisons de réflecteurs (onlap, offlap, truncation) permettent de définir des séquences et d'identifier les discordances — un onlap marque par exemple une transgression."
@@ -584,10 +584,10 @@ QDB[2] = {
       "uid": "fr-02-049",
       "q": "La CCUS dans les réservoirs nécessite d'évaluer :",
       "opts": [
-        "Uniquement la porosité totale φ (%) : sous-évalue la capacité réelle de stockage",
+        "Le contenu fossilifère, la couleur des argiles, l’âge du bassin et son relief",
         "L'injectivité, l'intégrité de la couverture, la capacité et les risques géomécaniques",
-        "Uniquement la température T (mesurée par thermomètre Mg/Ca ou δ¹⁸O) sans la composante volume de glace",
-        "La salinité (TDS) uniquement : risque de précipitation de sels lors de l'injection de CO₂"
+        "La maturité de la roche mère, le type de kérogène et la qualité de l’huile",
+        "La vitesse de sédimentation actuelle, la bathymétrie et la teneur en or"
       ],
       "c": 1,
       "e": "CCS : injectivité, couverture étanche sur 1000+ ans, capacité de stockage, monitoring, risque géomécanique."
@@ -621,21 +621,21 @@ QDB[2] = {
       "q": "Le modèle de maturité thermique EASY%Ro de Sweeney & Burnham (1990) prédit :",
       "opts": [
         "L'âge de la roche mère, déterminé par radiochronologie",
-        "La réflectance de la vitrinite selon l'histoire T-t (cinétique parallèle)",
+        "La réflectance de la vitrinite selon l'histoire T-t",
         "La porosité du réservoir selon son enfouissement progressif",
         "La composition isotopique du gaz naturel produit"
       ],
       "c": 1,
-      "e": "EASY%Ro intègre l'histoire T-t par 20 réactions parallèles calibrées — il remplace les modèles simples (TTI de Waples) et est implémenté dans tous les logiciels de modélisation de bassin."
+      "e": "EASY%Ro intègre l'histoire T-t par 20 réactions parallèles calibrées — il remplace les modèles simples (TTI de Waples) et est implémenté dans tous les logiciels de modélisation de bassin. Précision : La réflectance de la vitrinite selon l'histoire T-t (cinétique parallèle)."
     },
     {
       "uid": "fr-02-053",
       "q": "La simulation de bassin sédimentaire (PetroMod, Temis) modélise :",
       "opts": [
-        "Uniquement la stratigraphie observée du bassin étudié",
+        "La trajectoire des forages, la pression des boues et l’usure des outils",
         "L'histoire de subsidence, le flux thermique et la migration des HC",
-        "La sismique réflexion du bassin sédimentaire, uniquement",
-        "La production historique des puits forés, uniquement"
+        "Le débit des puits, le taux d’eau produite et le prix du brut",
+        "La houle, les marées et le transport du sable sur la plateforme"
       ],
       "c": 1,
       "e": "La modélisation de bassin intègre la décompaction, la subsidence thermique, les fluides (migration, pression de pore) pour prédire les risques d'exploration."
@@ -694,7 +694,7 @@ QDB[2] = {
       "opts": [
         "Dissoudre chimiquement la cimentation diagénétique existante",
         "Augmenter durablement la pression globale du réservoir",
-        "Améliorer la connexion hydraulique entre la roche peu perméable et le puits.",
+        "Améliorer la connexion hydraulique entre la roche peu perméable et le puits",
         "Créer des pièges pétroliers additionnels dans la formation"
       ],
       "c": 2,
@@ -707,7 +707,7 @@ QDB[2] = {
         "Uniquement de la profondeur d'enfouissement atteinte",
         "La seule présence d'hydrocarbures déjà en place",
         "L'absence totale de couverture imperméable efficace",
-        "Une production de pression plus rapide que sa dissipation."
+        "Une production de pression plus rapide que sa dissipation"
       ],
       "c": 3,
       "e": "Les surpressions (pression pore > hydrostatique) sont des risques majeurs en forage (kick, blowout). Elles se détectent par sismique (D-exponent, vitesse Vp anormalement basse)."
@@ -716,10 +716,10 @@ QDB[2] = {
       "uid": "fr-02-060",
       "q": "La tomographie sismique de vitesse (Full Waveform Inversion) améliore l'imagerie des réservoirs car :",
       "opts": [
-        "Elle remplace entièrement tous les logs de puits",
+        "Elle convertit les temps d’arrivée en cartes de saturation en huile",
         "Elle inverse la forme d'onde pour un modèle de vitesse haute résolution",
-        "Elle mesure directement la saturation en hydrocarbures",
-        "Elle supprime totalement le besoin de sismique 3D"
+        "Elle moyenne les traces voisines pour atténuer le bruit de surface",
+        "Elle remplace les sources actives par le bruit des microséismes"
       ],
       "c": 1,
       "e": "La FWI (algorithme gradient, code SEISCOPE) produit des modèles de vitesse à résolution décamétrique — révolution pour l'imagerie sub-salifère et les réservoirs fracturés."
@@ -778,9 +778,9 @@ QDB[2] = {
       "uid": "fr-02-065",
       "q": "La modélisation géomécanique du réservoir prédit :",
       "opts": [
-        "Uniquement les calculs de réserves en place du champ",
-        "La sismique de surveillance du champ, uniquement",
-        "Le comportement thermique du réservoir en production, uniquement",
+        "La maturation du kérogène, l’expulsion et la migration secondaire",
+        "La composition du gaz, son pouvoir calorifique et sa teneur en CO₂",
+        "L’âge des dépôts, leur milieu de formation et leur contenu fossile",
         "La compaction sous déplétion, la subsidence et la réactivation de failles"
       ],
       "c": 3,
@@ -814,10 +814,10 @@ QDB[2] = {
       "uid": "fr-02-068",
       "q": "L'history matching d'un simulateur consiste à :",
       "opts": [
-        "Estimer les réserves du champ, sans aucune donnée de production",
-        "Calculer uniquement le STOIIP initial déjà connu du champ",
+        "Dater les événements de remplissage du réservoir à partir des inclusions fluides",
+        "Choisir l’emplacement des futurs puits à partir de la carte structurale régionale",
         "Ajuster des paramètres incertains pour reproduire les pressions et productions observées",
-        "Optimiser uniquement la position future des nouveaux puits"
+        "Comparer les réserves du champ à celles de gisements voisins de même âge"
       ],
       "c": 2,
       "e": "Le calage historique peut admettre plusieurs modèles compatibles avec les données. Un bon ajustement ne garantit pas une prévision unique."
@@ -829,7 +829,7 @@ QDB[2] = {
         "La densité de forage observée dans la région étudiée",
         "La température mesurée de l'aquifère profond ciblé",
         "La viscosité dynamique µ du fluide injecté en profondeur",
-        "La réduction de la contrainte effective par la pression des fluides."
+        "La réduction de la contrainte effective par la pression des fluides"
       ],
       "c": 3,
       "e": "ΔPp réduit (σn-Pp) → glissement si τ >= C + σn_eff×tan(φ). Risque évalué par volume/débit injectés."
@@ -850,7 +850,7 @@ QDB[2] = {
       "uid": "fr-02-071",
       "q": "Le concept de petroleum system risk factor (chance of success) décompose le risque d'exploration en :",
       "opts": [
-        "La charge, le réservoir, le piège et la couverture.",
+        "La charge, le réservoir, le piège et la couverture",
         "Uniquement la probabilité globale de trouver du pétrole",
         "La profondeur et la taille estimées du réservoir cible",
         "L'âge de la roche mère, uniquement, sans autre critère"
@@ -862,10 +862,10 @@ QDB[2] = {
       "uid": "fr-02-072",
       "q": "La modélisation géomécanique 4D des réservoirs en production permet de :",
       "opts": [
-        "Uniquement calculer la subsidence de surface déjà observée",
-        "Prévoir les déformations et l’évolution mécanique pendant la production.",
-        "Remplacer entièrement la sismique 4D déjà existante",
-        "Mesurer directement la saturation résiduelle en huile"
+        "Reconstituer les températures subies par la roche mère depuis son dépôt",
+        "Prévoir les déformations et l’évolution mécanique pendant la production",
+        "Mesurer la composition isotopique du gaz au cours de la production",
+        "Établir la biostratigraphie des niveaux traversés par les puits"
       ],
       "c": 1,
       "e": "La géomécanique de réservoir (logiciels VISAGE, ECLIPSE Geomechanics) est critique pour prévenir les pertes d'intégrité du puits et les réactivations de failles lors de la production ou du stockage CO₂."
@@ -874,25 +874,25 @@ QDB[2] = {
       "uid": "fr-02-073",
       "q": "La caractérisation des réservoirs carbonatés est plus complexe que les grès car :",
       "opts": [
-        "Les carbonates sont toujours totalement imperméables aux fluides",
-        "Porosité multi-échelle (matrice, vugues, fractures), relation non-unique avec k",
-        "La porosité des carbonates est toujours nettement plus élevée",
-        "Les carbonates ne contiennent jamais d'hydrocarbures en place"
+        "Porosité intergranulaire régulière, relation simple et linéaire avec k",
+        "Porosité multi-échelle, relation non-unique avec k",
+        "Minéralogie riche en argiles gonflantes, forte radioactivité naturelle",
+        "Grains de quartz mal cimentés, production de sable fréquente en puits"
       ],
       "c": 1,
-      "e": "Les réservoirs carbonatés (ex. Moyen-Orient : ~70% des réserves mondiales) nécessitent une modélisation double-porosité/double-perméabilité (matrice + fractures)."
+      "e": "Les réservoirs carbonatés (ex. Moyen-Orient : ~70% des réserves mondiales) nécessitent une modélisation double-porosité/double-perméabilité (matrice + fractures). Précision : Porosité multi-échelle (matrice, vugues, fractures), relation non-unique avec k."
     },
     {
       "uid": "fr-02-074",
       "q": "Le stockage géologique de CO₂ (CCS) utilise préférentiellement :",
       "opts": [
         "Des réservoirs superficiels, situés à moins de 200 m",
-        "Des aquifères salins profonds (>800 m), avec couverture imperméable",
+        "Des aquifères salins profonds, avec couverture imperméable",
         "Des aquifères d'eau douce, peu profonds et accessibles",
         "Des formations volcaniques fracturées, uniquement"
       ],
       "c": 1,
-      "e": "À P > 7,4 MPa et T > 31°C (conditions du CO₂ supercritique), le CO₂ a une densité proche de l'eau, limitant sa flottabilité et améliorant la sécurité du stockage à long terme."
+      "e": "À P > 7,4 MPa et T > 31°C (conditions du CO₂ supercritique), le CO₂ a une densité proche de l'eau, limitant sa flottabilité et améliorant la sécurité du stockage à long terme. Précision : Des aquifères salins profonds (>800 m), avec couverture imperméable."
     },
     {
       "uid": "fr-02-075",
@@ -1008,10 +1008,10 @@ QDB[2] = {
       "uid": "fr-02-084",
       "q": "La méthode IMPES vs fully implicit en simulation de réservoir :",
       "opts": [
-        "IMPES est toujours plus précis que le fully implicit",
-        "Le fully implicit est toujours instable numériquement",
+        "IMPES résout implicitement la saturation S et explicitement la pression P",
+        "IMPES résout implicitement la pression P et la saturation S ensemble",
         "IMPES résout implicitement la pression P et explicitement la saturation S",
-        "IMPES est le seul schéma numérique réellement disponible"
+        "IMPES résout explicitement la pression P et la saturation S ensemble"
       ],
       "c": 2,
       "e": "limite CFL, rapide) ; FI résout tout implicitement (inconditionnellement stable, plus coûteux). IMPES : rapide mais condition CFL sur Δt. Fully Implicit : stable mais Jacobien coûteux. FI préféré pour réservoirs complexes."
@@ -1033,9 +1033,9 @@ QDB[2] = {
       "q": "L'inversion sismique stratigraphique (model-based, sparse-spike) transforme les données sismiques en :",
       "opts": [
         "Des modèles d'impédance acoustique interpolant les propriétés entre puits",
-        "Des logs de résistivité, directement obtenus en forage",
-        "Des cartes de saturation en HC, directement calculées",
-        "Des mesures de pression de réservoir, directement acquises"
+        "Des cartes de saturation en eau déduites de la résistivité des formations",
+        "Des profils de température calés sur la maturité de la matière organique",
+        "Des mesures de pression de pore interpolées entre les tests de puits"
       ],
       "c": 0,
       "e": "L'inversion sismique (Roger Connolly, 1999) convertit les réflectivités en impédances absolues — corrélées aux logs pour prédire porosité et lithologie inter-puits."
@@ -1057,20 +1057,20 @@ QDB[2] = {
       "q": "La caractérisation de l'hétérogénéité du réservoir à l'échelle du champ utilise :",
       "opts": [
         "Uniquement l'interpolation linéaire simple entre les puits",
-        "La modélisation géostatistique (variogrammes) propageant les propriétés",
+        "La modélisation géostatistique propageant les propriétés",
         "La simulation Monte-Carlo, sans contrainte géologique",
         "Les données sismiques, sans calibration pétrophysique"
       ],
       "c": 1,
-      "e": "Le workflow intégré géologie-géophysique-ingénierie de réservoir passe par la modélisation géostatistique 3D (Petrel, RMS) comme étape centrale de la caractérisation."
+      "e": "Le workflow intégré géologie-géophysique-ingénierie de réservoir passe par la modélisation géostatistique 3D (Petrel, RMS) comme étape centrale de la caractérisation. Précision : La modélisation géostatistique (variogrammes) propageant les propriétés."
     },
     {
       "uid": "fr-02-089",
       "q": "Les facteurs contrôlant la surpression dans les bassins passifs incluent :",
       "opts": [
-        "Uniquement la profondeur d'enfouissement atteinte",
-        "La tectonique compressive régionale, uniquement",
-        "La présence d'un aquifère actif proche, uniquement",
+        "Érosion lente, fracturation ouverte et drainage latéral efficace",
+        "Sédimentation faible, grès bien connectés et nappe affleurante",
+        "Refroidissement du bassin, soulèvement et fuite des fluides",
         "Sédimentation rapide, transfert de pression et génération de HC"
       ],
       "c": 3,
@@ -1082,7 +1082,7 @@ QDB[2] = {
       "opts": [
         "Il ne stocke jamais le CO₂ de façon permanente",
         "Il ne fonctionne que dans les réservoirs carbonatés",
-        "Il peut accroître la récupération et retenir une partie du CO₂ injecté.",
+        "Il peut accroître la récupération et retenir une partie du CO₂ injecté",
         "Il est nettement moins efficace que l'injection d'eau"
       ],
       "c": 2,
@@ -1107,10 +1107,10 @@ QDB[2] = {
         "Uniquement la viscosité mesurée du brut, à P et T fixées",
         "La composition élémentaire précise du brut échantillonné",
         "La teneur en soufre du brut, échantillonné en surface",
-        "Le comportement de phase (bulle, rosée) pour la simulation"
+        "Le comportement de phase pour la simulation"
       ],
       "c": 3,
-      "e": "L'équation d'état (Peng-Robinson, SRK) calée sur les données PVT du laboratoire est le moteur de la simulation de réservoir — indispensable pour prédire le comportement de production."
+      "e": "L'équation d'état (Peng-Robinson, SRK) calée sur les données PVT du laboratoire est le moteur de la simulation de réservoir — indispensable pour prédire le comportement de production. Précision : Le comportement de phase (bulle, rosée) pour la simulation."
     },
     {
       "uid": "fr-02-093",
@@ -1193,7 +1193,7 @@ QDB_EN[2] = {
         "Hydrocarbons trapped there are always particularly dense",
         "The reservoir rock's porosity is always at a maximum there",
         "Faults are generally absent from this type of structure",
-        "Hydrocarbons rise and accumulate at the crest beneath a sealing layer."
+        "Hydrocarbons rise and accumulate at the crest beneath a sealing layer"
       ],
       "c": 3,
       "e": "Hydrocarbons (less dense than water) migrate upward and accumulate beneath the impermeable seal of the anticline."
@@ -1295,10 +1295,10 @@ QDB_EN[2] = {
       "uid": "en-02-010",
       "q": "A petroleum system comprises:",
       "opts": [
-        "A mature source rock alone, with no other associated element",
-        "Porous carbonates only, with no associated source rock",
+        "A metamorphic basement, a fault, an aquifer, a soil, and a spring, in synchrony",
+        "A coal seam, a dike, a lava flow, a moraine, and a delta, in sequence",
         "A mature source rock, migration, reservoir, seal, and trap, in synchrony",
-        "An isolated salt diapir, with no associated source rock or reservoir"
+        "A salt diapir, a reef, a volcano, a canyon, and a ridge, in alignment"
       ],
       "c": 2,
       "e": "The petroleum system (Magoon & Dow 1994): 5 elements plus critical timing."
@@ -1373,7 +1373,7 @@ QDB_EN[2] = {
         "Porosity created by diagenetic dissolution",
         "Porosity created by late fracturing",
         "Porosity measured directly from well logs",
-        "Original pore space created during deposition."
+        "Original pore space created during deposition"
       ],
       "c": 3,
       "e": "Primary (intergranular) porosity is reduced by compaction and diagenetic cementation. Secondary porosity (dissolution, fractures) can offset this loss."
@@ -1382,16 +1382,16 @@ QDB_EN[2] = {
       "tid": 2,
       "lvl": 0,
       "idx": 15,
-      "uid": "en-02-016",
-      "q": "Primary hydrocarbon migration refers to:",
+      "uid": "en-02-096",
+      "q": "What is the main driving force of secondary hydrocarbon migration?",
       "opts": [
-        "The movement of hydrocarbons within the reservoir",
-        "The direct rise of hydrocarbons toward the surface",
-        "The migration of hydrocarbons between two distinct reservoirs",
-        "Expulsion of hydrocarbons from source rock into a migration pathway"
+        "The surface tension of the source rock",
+        "The chemical attraction of the cap rock",
+        "The solubility of oil in formation water",
+        "The buoyancy of hydrocarbons in formation water"
       ],
       "c": 3,
-      "e": "Secondary migration then transports hydrocarbons toward accumulations; the first medium reached need not be the final reservoir."
+      "e": "Oil and gas are less dense than formation water and rise through permeable rocks until capillary pressure in a seal stops them."
     },
     {
       "tid": 2,
@@ -1400,10 +1400,10 @@ QDB_EN[2] = {
       "uid": "en-02-017",
       "q": "Unconventional hydrocarbons include:",
       "opts": [
-        "Only the oil sands of Canadian Alberta",
-        "Only shale gas from American basins",
+        "Light oil in conventional sandstones and gas around salt domes",
+        "Offshore condensates and gas associated with conventional oil",
         "Shale oil and gas, oil sands, and methane hydrates",
-        "Only fields located in deep water"
+        "Oil in carbonate reefs and gas in sandstone anticlines"
       ],
       "c": 2,
       "e": "Unconventional resources require special techniques (hydraulic fracturing, SAGD) because permeability is very low (< 0.1 mD for shales)."
@@ -1447,7 +1447,7 @@ QDB_EN[2] = {
       "opts": [
         "Fractured rocks, with very high permeability",
         "Porous limestones, quite permeable to fluids",
-        "Low-permeability material with sufficient capillary entry pressure.",
+        "Low-permeability material with sufficient capillary entry pressure",
         "High-porosity sandstones, offering high permeability"
       ],
       "c": 2,
@@ -1462,9 +1462,9 @@ QDB_EN[2] = {
       "uid": "en-02-021",
       "q": "Type II kerogen preferentially generates:",
       "opts": [
-        "Coal only, a signature of type III (humic) kerogen",
-        "No hydrocarbons at all: a signature of type IV (inertinite) kerogen, inert",
-        "Dry gas only, a signature of type III (humic) kerogen",
+        "Coal and dry gas, as humic type III kerogen does",
+        "Very little hydrocarbon, as inert type IV kerogen does",
+        "Biogenic gas, produced before any burial takes place",
         "Oil and gas, depending on the degree of maturity reached"
       ],
       "c": 3,
@@ -1585,7 +1585,7 @@ QDB_EN[2] = {
         "Water shallower than 200 m, T > 20°C: tropical conditions",
         "Only in polar settings, never in the deep sea",
         "Surface waters shallower than 100 m, warm hydrothermal zones",
-        "Deep water (>300-500m), cold T (0-15°C), high pressure"
+        "Deep water, cold T, high pressure"
       ],
       "c": 3,
       "e": "Hydrates are stable at low T (0-15°C) and high P (>5-10 MPa) → deep seafloors (>300-500m) or permafrost."
@@ -1627,10 +1627,10 @@ QDB_EN[2] = {
       "uid": "en-02-032",
       "q": "Reflection seismics identifies petroleum traps because:",
       "opts": [
-        "It directly measures the in-place hydrocarbon content",
-        "It directly detects reservoir fluid pressure",
-        "It directly identifies the chemical composition of the rocks",
-        "Reflections outline the geometry of subsurface interfaces."
+        "Amplitudes give the hydrocarbon content of each layer",
+        "Travel times give the fluid pressure of the reservoir",
+        "Frequencies give the chemical composition of the rocks",
+        "Reflections outline the geometry of subsurface interfaces"
       ],
       "c": 3,
       "e": "Acoustic impedance Z = ρ × Vp. Reflections at interfaces allow imaging of anticlines, faults, and unconformities that form traps."
@@ -1688,9 +1688,9 @@ QDB_EN[2] = {
       "q": "The recovery factor of a petroleum reservoir depends on:",
       "opts": [
         "Viscosity, permeability, heterogeneity, drive mechanism, and EOR",
-        "Only the total measured porosity of the reservoir",
-        "Only the initial measured pressure of the reservoir",
-        "Only the burial depth of the reservoir"
+        "Reservoir age, oil color, climate, and latitude",
+        "Seawater salinity, relief, seismicity, and soil thickness",
+        "Sulfur content, derrick diameter, and water depth"
       ],
       "c": 0,
       "e": "Recovery factors range from 5-15% (heavy oil, low permeability) to 50-70% (light oil, active aquifer). EOR (water, gas, or polymer injection) improves recovery."
@@ -1750,7 +1750,7 @@ QDB_EN[2] = {
         "Gas into oil, through a polymerization mechanism",
         "Carbonates into equivalent siliciclastic rocks",
         "Water into steam, directly within the reservoir",
-        "Oil into smaller hydrocarbon molecules."
+        "Oil into smaller hydrocarbon molecules"
       ],
       "c": 3,
       "e": "Beyond the oil window (>1.3 %Ro, T > 150°C), long carbon chains fragment thermally into lighter molecules — wet gas/condensate, then dry gas."
@@ -1812,7 +1812,7 @@ QDB_EN[2] = {
         "Only the progressive mechanical compaction of the sediments",
         "A regional sea-level fall during deposition",
         "Erosion of the seal overlying the target reservoir",
-        "Pressure generation faster than drainage can dissipate it."
+        "Pressure generation faster than drainage can dissipate it"
       ],
       "c": 3,
       "e": "Overpressure: rapid compaction, S→I transformation, thermal cracking. A major drilling hazard (blowout risk)."
@@ -1824,10 +1824,10 @@ QDB_EN[2] = {
       "uid": "en-02-045",
       "q": "Charge risk in exploration evaluates:",
       "opts": [
-        "Only the actual presence of a mature source rock",
+        "The probability that reservoir porosity exceeds the economic threshold",
         "The combined probability of maturity, effective migration, and good timing",
-        "The quality of the target reservoir, the only variable considered",
-        "The planned drilling depth, only, with no other factor"
+        "The probability that a well encounters dangerous overpressure",
+        "The financial risk linked to changes in the oil price"
       ],
       "c": 1,
       "e": "Charge risk = P(maturity) × P(effective migration) × P(timing). A component of the overall chance of success (POS)."
@@ -1841,7 +1841,7 @@ QDB_EN[2] = {
       "opts": [
         "The overall average permeability of the reservoir",
         "The total net thickness of the producing reservoir",
-        "The dispersion (heterogeneity) of vertical permeability",
+        "The dispersion of vertical permeability",
         "The initial water saturation of the target reservoir"
       ],
       "c": 2,
@@ -1872,7 +1872,7 @@ QDB_EN[2] = {
         "The seismic P-wave velocity Vp measured in wells",
         "The dominant frequency of the seismic signal",
         "The seismic amplitude interpreted for lithology",
-        "Reflector terminations (onlap, offlap, truncation)"
+        "Reflector terminations"
       ],
       "c": 3,
       "e": "Reflector terminations (onlap, offlap, truncation) define sequences and identify unconformities — an onlap, for example, marks a transgression."
@@ -1884,10 +1884,10 @@ QDB_EN[2] = {
       "uid": "en-02-049",
       "q": "CCUS in reservoirs requires evaluating:",
       "opts": [
-        "Only total porosity φ (%): this underestimates actual storage capacity",
+        "Fossil content, clay color, basin age, and surface relief",
         "Injectivity, seal integrity, storage capacity, and geomechanical risks",
-        "Only temperature T (measured by Mg/Ca or δ¹⁸O thermometry), without the ice-volume component",
-        "Only salinity (TDS): the risk of salt precipitation during CO₂ injection"
+        "Source-rock maturity, kerogen type, oil quality, and migration",
+        "Present sedimentation rate, bathymetry, waves, and gold content"
       ],
       "c": 1,
       "e": "CCS: injectivity, a seal that stays intact over 1000+ years, storage capacity, monitoring, geomechanical risk."
@@ -1930,12 +1930,12 @@ QDB_EN[2] = {
       "q": "The EASY%Ro thermal maturity model of Sweeney & Burnham (1990) predicts:",
       "opts": [
         "The age of the source rock, determined by radiochronology",
-        "Vitrinite reflectance based on the T-t history (parallel-reaction kinetics)",
+        "Vitrinite reflectance based on the T-t history",
         "Reservoir porosity as a function of its progressive burial",
         "The isotopic composition of the produced natural gas"
       ],
       "c": 1,
-      "e": "EASY%Ro integrates the T-t history through 20 calibrated parallel reactions — it supersedes simpler models (Waples' TTI) and is implemented in every basin-modeling software package."
+      "e": "EASY%Ro integrates the T-t history through 20 calibrated parallel reactions — it supersedes simpler models (Waples' TTI) and is implemented in every basin-modeling software package. Detail: Vitrinite reflectance based on the T-t history (parallel-reaction kinetics)."
     },
     {
       "tid": 2,
@@ -1944,10 +1944,10 @@ QDB_EN[2] = {
       "uid": "en-02-053",
       "q": "Sedimentary basin simulation (PetroMod, Temis) models:",
       "opts": [
-        "Only the observed stratigraphy of the studied basin",
+        "The well trajectory, mud pressure, and tool wear",
         "The subsidence history, heat flow, and hydrocarbon migration",
-        "Reflection seismics of the sedimentary basin, only",
-        "Only the historical production of the wells drilled"
+        "The well flow rate, water cut, and oil price",
+        "The swell, tides, and sand transport on the shelf"
       ],
       "c": 1,
       "e": "Basin modeling integrates decompaction, thermal subsidence, and fluid processes (migration, pore pressure) to predict exploration risk."
@@ -2021,7 +2021,7 @@ QDB_EN[2] = {
       "opts": [
         "Chemically dissolve the existing diagenetic cementation",
         "Durably increase the reservoir's overall pressure",
-        "Improve hydraulic connection between low-permeability rock and the well.",
+        "Improve hydraulic connection between low-permeability rock and the well",
         "Create additional petroleum traps within the formation"
       ],
       "c": 2,
@@ -2037,7 +2037,7 @@ QDB_EN[2] = {
         "Only the burial depth reached",
         "The mere presence of hydrocarbons already in place",
         "The total absence of an effective impermeable seal",
-        "Undrained compaction, fluid generation or tectonic loading."
+        "Undrained compaction, fluid generation or tectonic loading"
       ],
       "c": 3,
       "e": "Overpressures (pore pressure > hydrostatic) are major drilling hazards (kick, blowout). They are detected via seismics (D-exponent, anomalously low Vp)."
@@ -2049,10 +2049,10 @@ QDB_EN[2] = {
       "uid": "en-02-060",
       "q": "Full Waveform Inversion (FWI) seismic velocity tomography improves reservoir imaging because:",
       "opts": [
-        "It entirely replaces all well logs",
-        "It uses waveforms to refine subsurface velocity.",
-        "It directly measures hydrocarbon saturation",
-        "It completely removes the need for 3D seismics"
+        "It converts arrival times into oil-saturation maps",
+        "It uses waveforms to refine subsurface velocity",
+        "It averages nearby traces to reduce surface noise",
+        "It replaces active sources with microseismic noise"
       ],
       "c": 1,
       "e": "FWI (gradient algorithm, SEISCOPE code) produces velocity models at decameter resolution — a breakthrough for sub-salt imaging and fractured reservoirs."
@@ -2126,9 +2126,9 @@ QDB_EN[2] = {
       "uid": "en-02-065",
       "q": "Reservoir geomechanical modeling predicts:",
       "opts": [
-        "Only the calculation of the field's reserves in place",
-        "Only the monitoring seismics of the field",
-        "Only the reservoir's thermal behavior during production",
+        "Kerogen maturation, expulsion, and secondary migration",
+        "Gas composition, heating value, and CO₂ content",
+        "Deposit age, depositional setting, and fossil content",
         "Compaction under depletion, subsidence, and fault reactivation"
       ],
       "c": 3,
@@ -2171,10 +2171,10 @@ QDB_EN[2] = {
       "uid": "en-02-068",
       "q": "History matching a simulator consists of:",
       "opts": [
-        "Estimating the field's reserves, without any production data",
-        "Calculating only the field's already-known initial STOIIP",
+        "Date reservoir filling events from fluid inclusions in the cement",
+        "Choose future well locations from the regional structural map",
         "Adjust uncertain parameters to reproduce observed pressures and production",
-        "Optimizing only the future position of the new wells"
+        "Compare the field's reserves with those of neighboring fields"
       ],
       "c": 2,
       "e": "Several models may fit historical data. A good match does not guarantee a unique forecast."
@@ -2189,7 +2189,7 @@ QDB_EN[2] = {
         "The drilling density observed in the studied region",
         "The measured temperature of the targeted deep aquifer",
         "The dynamic viscosity µ of the fluid injected at depth",
-        "Rising pore pressure reduces effective normal stress on faults."
+        "Rising pore pressure reduces effective normal stress on faults"
       ],
       "c": 3,
       "e": "ΔPp reduces (σn-Pp) → slip occurs if τ ≥ C + σn_eff×tan(φ). Risk is assessed from the injected volume/rate."
@@ -2216,7 +2216,7 @@ QDB_EN[2] = {
       "uid": "en-02-071",
       "q": "The petroleum system risk factor (chance of success) decomposes exploration risk into:",
       "opts": [
-        "Charge, reservoir, trap and seal.",
+        "Charge, reservoir, trap and seal",
         "Only the overall probability of finding petroleum",
         "The estimated depth and size of the target reservoir",
         "The age of the source rock, only, with no other criterion"
@@ -2231,10 +2231,10 @@ QDB_EN[2] = {
       "uid": "en-02-072",
       "q": "4D geomechanical modeling of producing reservoirs allows one to:",
       "opts": [
-        "Only calculate the surface subsidence already observed",
-        "Predict deformation and mechanical changes during production.",
-        "Entirely replace existing 4D seismics",
-        "Directly measure residual oil saturation"
+        "Reconstruct the temperatures undergone by the source rock",
+        "Predict deformation and mechanical changes during production",
+        "Measure the isotopic composition of the gas being produced",
+        "Establish the biostratigraphy of the layers crossed by wells"
       ],
       "c": 1,
       "e": "Reservoir geomechanics (VISAGE, ECLIPSE Geomechanics software) is critical to prevent well integrity loss and fault reactivation during production or CO₂ storage."
@@ -2246,10 +2246,10 @@ QDB_EN[2] = {
       "uid": "en-02-073",
       "q": "Characterizing carbonate reservoirs is more complex than sandstones because:",
       "opts": [
-        "Carbonates are always completely impermeable to fluids",
-        "Several pore types with different connections and flow properties.",
-        "Carbonate porosity is always markedly higher",
-        "Carbonates never contain in-place hydrocarbons"
+        "Regular intergranular porosity, simply and linearly related to permeability",
+        "Several pore types with different connections and flow properties",
+        "A mineralogy rich in swelling clays with strong natural radioactivity",
+        "Poorly cemented quartz grains that release sand into the well"
       ],
       "c": 1,
       "e": "Carbonate reservoirs (e.g., Middle East: ~70% of world reserves) require dual-porosity/dual-permeability modeling (matrix + fractures)."
@@ -2262,12 +2262,12 @@ QDB_EN[2] = {
       "q": "Geological CO₂ storage (CCS) preferentially uses:",
       "opts": [
         "Shallow reservoirs, located less than 200 m deep",
-        "Deep saline aquifers (>800 m), with an impermeable seal",
+        "Deep saline aquifers, with an impermeable seal",
         "Shallow, accessible freshwater aquifers",
         "Fractured volcanic formations, only"
       ],
       "c": 1,
-      "e": "At P > 7.4 MPa and T > 31°C (supercritical CO₂ conditions), CO₂ has a density close to water, limiting its buoyancy and improving the safety of long-term storage."
+      "e": "At P > 7.4 MPa and T > 31°C (supercritical CO₂ conditions), CO₂ has a density close to water, limiting its buoyancy and improving the safety of long-term storage. Detail: Deep saline aquifers (>800 m), with an impermeable seal."
     },
     {
       "tid": 2,
@@ -2353,7 +2353,7 @@ QDB_EN[2] = {
       "opts": [
         "Only the precise detection of deep reservoirs",
         "The lack of geological data in very deep water",
-        "High costs, deep-water operations and demanding pressure control.",
+        "High costs, deep-water operations and demanding pressure control",
         "Strict environmental regulation, only"
       ],
       "c": 2,
@@ -2413,10 +2413,10 @@ QDB_EN[2] = {
       "uid": "en-02-084",
       "q": "The IMPES versus fully implicit method in reservoir simulation:",
       "opts": [
-        "IMPES is always more accurate than the fully implicit method",
-        "The fully implicit method is always numerically unstable",
+        "IMPES solves saturation S implicitly and pressure P explicitly",
+        "IMPES solves pressure P and saturation S implicitly together",
         "IMPES solves pressure P implicitly and saturation S explicitly",
-        "IMPES is the only numerical scheme actually available"
+        "IMPES solves pressure P and saturation S explicitly together"
       ],
       "c": 2,
       "e": "IMPES: fast, but subject to a CFL condition limiting Δt. Fully Implicit: unconditionally stable, but with a costly Jacobian. FI is preferred for complex reservoirs."
@@ -2429,7 +2429,7 @@ QDB_EN[2] = {
       "q": "The SAGD (Steam Assisted Gravity Drainage) process uses:",
       "opts": [
         "The injection of supercritical CO₂ into the reservoir",
-        "Steam injection above a producing horizontal well.",
+        "Steam injection above a producing horizontal well",
         "Hydraulic fracturing of the bitumen reservoir",
         "Gravity alone, with no steam injection whatsoever"
       ],
@@ -2444,9 +2444,9 @@ QDB_EN[2] = {
       "q": "Stratigraphic seismic inversion (model-based, sparse-spike) transforms seismic data into:",
       "opts": [
         "Acoustic impedance models, interpolating properties between wells",
-        "Resistivity logs, directly obtained from drilling",
-        "Hydrocarbon saturation maps, directly calculated",
-        "Reservoir pressure measurements, directly acquired"
+        "Water-saturation maps, derived from formation resistivity",
+        "Temperature profiles, calibrated on organic-matter maturity",
+        "Pore-pressure measurements, interpolated between well tests"
       ],
       "c": 0,
       "e": "Seismic inversion (Roger Connolly, 1999) converts reflectivities into absolute impedances — correlated with logs to predict porosity and lithology between wells."
@@ -2474,7 +2474,7 @@ QDB_EN[2] = {
       "q": "Characterizing field-scale reservoir heterogeneity uses:",
       "opts": [
         "Only simple linear interpolation between wells",
-        "Spatial models conditioned by observations.",
+        "Spatial models conditioned by observations",
         "Monte Carlo simulation, with no geological constraint",
         "Seismic data, without petrophysical calibration"
       ],
@@ -2488,10 +2488,10 @@ QDB_EN[2] = {
       "uid": "en-02-089",
       "q": "The factors controlling overpressure in passive-margin basins include:",
       "opts": [
-        "Only the burial depth reached",
-        "Regional compressive tectonics, only",
-        "The presence of a nearby active aquifer, only",
-        "Pressure generation faster than drainage."
+        "Drainage faster than sediment loading",
+        "Uplift and erosion of a permeable basin",
+        "Free connection of sands to the surface",
+        "Pressure generation faster than drainage"
       ],
       "c": 3,
       "e": "Deltaic basins with rapid sedimentation (Niger, Mississippi, Australian NW Shelf) are particularly prone to overpressure — mapped via seismics and the D-exponent."
@@ -2518,7 +2518,7 @@ QDB_EN[2] = {
       "uid": "en-02-091",
       "q": "The transition challenge for the petroleum industry toward low-carbon energy involves:",
       "opts": [
-        "Applying subsurface expertise to lower-carbon energy and storage.",
+        "Applying subsurface expertise to lower-carbon energy and storage",
         "The total, immediate abandonment of every geoscience profession",
         "The immediate and total disappearance of hydrocarbons",
         "No notable change at all for current petroleum geologists"
@@ -2536,10 +2536,10 @@ QDB_EN[2] = {
         "Only the measured viscosity of the crude, at fixed P and T",
         "The precise elemental composition of the sampled crude",
         "The sulfur content of the crude, sampled at the surface",
-        "The phase behavior (bubble point, dew point) for simulation"
+        "The phase behavior for simulation"
       ],
       "c": 3,
-      "e": "The equation of state (Peng-Robinson, SRK), calibrated against laboratory PVT data, is the engine of reservoir simulation — essential for predicting production behavior."
+      "e": "The equation of state (Peng-Robinson, SRK), calibrated against laboratory PVT data, is the engine of reservoir simulation — essential for predicting production behavior. Detail: The phase behavior (bubble point, dew point) for simulation."
     },
     {
       "tid": 2,

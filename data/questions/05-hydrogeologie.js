@@ -19,7 +19,7 @@ QDB[5] = {
         "La vitesse des ondes sismiques P et S dans un milieu saturé : domaine de la sismique active",
         "La concentration d'un soluté transporté par advection-dispersion, modélisée par l'équation EAD",
         "La pression capillaire (Pc = 2σcosθ/r) régissant la rétention de l'eau dans les pores fins",
-        "Le flux de Darcy est proportionnel au gradient de charge hydraulique."
+        "Le flux de Darcy est proportionnel au gradient de charge hydraulique"
       ],
       "c": 3,
       "e": "Loi de Darcy (1856) : q = -K × i. Valable pour l'écoulement laminaire (Re < 1-10)."
@@ -185,19 +185,19 @@ QDB[5] = {
       "q": "La zone non saturée (vadose zone) se caractérise par :",
       "opts": [
         "Des pores entièrement saturés en eau, comme dans la zone noyée de l'aquifère",
-        "Des pores partiellement remplis d'eau et d'air, avec une pression d'eau négative (succion)",
+        "Des pores partiellement remplis d'eau et d'air, avec une pression d'eau négative",
         "Une absence totale d'écoulement de l'eau, celle-ci restant immobile dans les pores",
         "Une pression d'eau toujours positive, identique à celle régnant sous la nappe"
       ],
       "c": 1,
-      "e": "La zone vadose est le siège des processus d'infiltration, d'évapotranspiration et de rétention capillaire — elle filtre les polluants avant qu'ils n'atteignent la nappe."
+      "e": "La zone vadose est le siège des processus d'infiltration, d'évapotranspiration et de rétention capillaire — elle filtre les polluants avant qu'ils n'atteignent la nappe. Précision : Des pores partiellement remplis d'eau et d'air, avec une pression d'eau négative (succion)."
     },
     {
       "uid": "fr-05-017",
       "q": "La piézométrie d'une nappe est représentée par :",
       "opts": [
         "Une carte de l'épaisseur saturée de l'aquifère, obtenue par interpolation des données de forage",
-        "Une carte des niveaux piézométriques (isopièzes) indiquant la direction et le sens d'écoulement souterrain",
+        "Une carte des niveaux piézométriques indiquant la direction et le sens d'écoulement souterrain",
         "Une carte de la conductivité hydraulique K, obtenue par interprétation des essais de pompage",
         "Une carte de la qualité chimique de l'eau, établie à partir d'analyses physico-chimiques"
       ],
@@ -209,9 +209,9 @@ QDB[5] = {
       "q": "L'aquifère de la craie est particulièrement important en France car :",
       "opts": [
         "Il s'étend sur des dizaines de milliers de km² dans le Bassin Parisien et alimente en eau potable des millions de personnes",
-        "Il constitue le seul grand aquifère français à toujours rester libre, jamais en charge captive",
-        "Il est considéré comme totalement à l'abri de toute pollution, qu'elle soit agricole ou industrielle",
-        "Il est alimenté presque exclusivement par des eaux fossiles anciennes, piégées depuis le Crétacé supérieur"
+        "Il occupe les massifs cristallins de Bretagne et du Massif central, où il alimente la plupart des villes en eau potable",
+        "Il se recharge depuis les glaciers alpins et garantit un débit stable aux grands fleuves du sud du pays",
+        "Il renferme une eau fossile du Crétacé, protégée des nitrates et exploitée comme réserve de secours nationale"
       ],
       "c": 0,
       "e": "La craie (Crétacé supérieur) est un aquifère majeur du Bassin Parisien — sa perméabilité de fracture le rend productif mais vulnérable aux nitrates et pesticides agricoles."
@@ -270,13 +270,13 @@ QDB[5] = {
       "uid": "fr-05-023",
       "q": "Le transport des polluants dans les aquifères est décrit par l'équation d'advection-dispersion (EAD) qui combine :",
       "opts": [
-        "Uniquement la diffusion moléculaire du soluté, indépendamment de tout écoulement",
-        "Uniquement la conductivité hydraulique K du milieu poreux considéré",
-        "L'advection (flux de Darcy), la dispersion hydrodynamique et les réactions chimiques",
-        "Le flux gravitaire uniquement, sans prise en compte du gradient de charge hydraulique"
+        "La capillarité, l’évapotranspiration et le ruissellement de surface",
+        "La compaction du sol, la remontée capillaire et la recharge naturelle",
+        "L'advection, la dispersion hydrodynamique et les réactions chimiques",
+        "La conduction thermique, la convection de l’air et le rayonnement"
       ],
       "c": 2,
-      "e": "EAD : ∂C/∂t = -v×∂C/∂x + D×∂²C/∂x² ± R(C). Combine transport convectif, étalement et réactions."
+      "e": "EAD : ∂C/∂t = -v×∂C/∂x + D×∂²C/∂x² ± R(C). Combine transport convectif, étalement et réactions. Précision : L'advection (flux de Darcy), la dispersion hydrodynamique et les réactions chimiques."
     },
     {
       "uid": "fr-05-024",
@@ -306,10 +306,10 @@ QDB[5] = {
       "uid": "fr-05-026",
       "q": "La vulnérabilité d'un aquifère (méthode DRASTIC) combine :",
       "opts": [
-        "Sa profondeur seule jusqu'au toit de la nappe, sans les six autres critères DRASTIC",
-        "Sept critères pondérés décrivant la protection et les propriétés du système aquifère.",
-        "Sa teneur actuelle en nitrates, mesurée directement dans les eaux de la nappe captée",
-        "Sa transmissivité seule, sans tenir compte de la recharge ni du type de sol sus-jacent"
+        "Trois mesures de concentration en nitrates effectuées au captage",
+        "Sept critères pondérés décrivant la protection et les propriétés du système aquifère",
+        "Le débit d’exploitation et le nombre d’habitants desservis",
+        "L’âge isotopique de l’eau et la durée de vie des forages"
       ],
       "c": 1,
       "e": "DRASTIC est l'acronyme de ses 7 facteurs (Depth, Recharge, Aquifer, Soil, Topography, Impact, Conductivity) : méthode d'évaluation de la vulnérabilité intrinsèque des aquifères combinant 7 facteurs hydrogéologiques pondérés."
@@ -402,22 +402,22 @@ QDB[5] = {
       "uid": "fr-05-034",
       "q": "La vulnérabilité d'un aquifère à la pollution est évaluée par :",
       "opts": [
-        "Uniquement la profondeur de la nappe sous la surface topographique du terrain",
-        "La seule conductivité hydraulique K mesurée par essais de perméabilité en laboratoire",
-        "La seule distance séparant l'aquifère des sources potentielles de pollution identifiées",
-        "Des méthodes multicritères (DRASTIC, GOD) intégrant profondeur, recharge, lithologie et type d'aquifère"
+        "Des analyses chimiques répétées de l’eau captée, comparées aux seuils de potabilité en vigueur",
+        "Des essais de pompage de longue durée donnant la transmissivité et le débit critique du forage",
+        "Des modèles de demande en eau intégrant population, irrigation, industrie et climat",
+        "Des méthodes multicritères intégrant profondeur, recharge, lithologie et type d'aquifère"
       ],
       "c": 3,
-      "e": "DRASTIC (Depth, Recharge, Aquifer, Soil, Topography, Impact vadose, Conductivity) produit un indice de vulnérabilité intrinsèque — utilisé dans les périmètres de protection des captages AEP."
+      "e": "DRASTIC (Depth, Recharge, Aquifer, Soil, Topography, Impact vadose, Conductivity) produit un indice de vulnérabilité intrinsèque — utilisé dans les périmètres de protection des captages AEP. Précision : Des méthodes multicritères (DRASTIC, GOD) intégrant profondeur, recharge, lithologie et type d'aquifère."
     },
     {
       "uid": "fr-05-035",
       "q": "Que permet principalement le tritium dans l’étude des eaux souterraines ?",
       "opts": [
         "L’identification d’une composante de recharge récente, avec une demi-vie d’environ 12,3 ans",
-        "Les eaux de plus de 10 000 ans, où le tritium initial est totalement désintégré",
-        "Les eaux marines uniquement, en raison de leur forte teneur en tritium naturel",
-        "Les eaux issues exclusivement de la fonte des neiges de montagne récentes"
+        "La datation d’eaux fossiles âgées de plus de 10 000 ans, avec une demi-vie de 5 730 ans",
+        "La mesure de la salinité d’origine marine, grâce à sa concentration dans les embruns",
+        "L’identification des carbonates dissous, grâce à son affinité pour le calcium"
       ],
       "c": 0,
       "e": "Le tritium existe naturellement ; les essais nucléaires ont modifié son signal atmosphérique. Une concentration seule ne donne pas un âge unique, notamment en cas de mélange."
@@ -427,9 +427,9 @@ QDB[5] = {
       "q": "Le modèle d'écoulement MODFLOW (USGS) résout :",
       "opts": [
         "L'équation aux dérivées partielles des écoulements souterrains en 3D par différences finies",
-        "Uniquement les écoulements unidimensionnels le long d'un axe vertical unique",
-        "Uniquement les équations de transport de polluants, sans résoudre l'écoulement lui-même",
-        "Uniquement l'écoulement dans les milieux non saturés, en excluant la zone noyée"
+        "Les équations de Saint-Venant des écoulements en rivière, en 1D, par volumes finis",
+        "Les équations de Navier-Stokes à l’échelle des pores, en 3D, par éléments finis",
+        "L’équation de transport des solutés dans la zone non saturée, par une solution analytique"
       ],
       "c": 0,
       "e": "MODFLOW (1984, révisé régulièrement) est le code de simulation d'écoulement souterrain le plus utilisé mondialement — il peut être couplé à MT3D pour le transport de soluté."
@@ -453,10 +453,10 @@ QDB[5] = {
         "Mesurer directement la perméabilité intrinsèque de la formation aquifère traversée",
         "Dater les eaux anciennes à partir de leur teneur en isotopes radioactifs dissous",
         "Identifier précisément la nature des polluants organiques présents dans l'eau",
-        "Estimer la minéralisation totale (TDS), repérer les intrusions salines et tracer les mélanges d'eaux"
+        "Estimer la minéralisation totale, repérer les intrusions salines et tracer les mélanges d'eaux"
       ],
       "c": 3,
-      "e": "La CE (µS/cm) varie de <100 (eaux météoriques pures) à >50 000 (saumures). Un seuil de 2500 µS/cm est la limite OMS pour l'eau potable."
+      "e": "La CE (µS/cm) varie de <100 (eaux météoriques pures) à >50 000 (saumures). Un seuil de 2500 µS/cm est la limite OMS pour l'eau potable. Précision : Estimer la minéralisation totale (TDS), repérer les intrusions salines et tracer les mélanges d'eaux."
     },
     {
       "uid": "fr-05-039",
@@ -500,25 +500,25 @@ QDB[5] = {
       "uid": "fr-05-042",
       "q": "La modélisation numérique des écoulements souterrains utilise :",
       "opts": [
-        "Des simulations de Monte Carlo uniquement, pour propager l'incertitude des paramètres",
-        "La méthode des caractéristiques uniquement, adaptée aux équations hyperboliques de transport",
-        "Des modèles analytiques uniquement, basés sur des solutions exactes en géométrie simple",
-        "La méthode des éléments finis (ou des différences finies), pour discrétiser l'aquifère en mailles"
+        "La méthode des tranches, qui découpe le versant pour calculer un coefficient de sécurité",
+        "La méthode du krigeage, qui interpole les charges mesurées sans résoudre l’écoulement",
+        "La méthode des traces de fission, qui reconstitue l’histoire thermique de l’aquifère",
+        "La méthode des éléments finis, pour discrétiser l'aquifère en mailles"
       ],
       "c": 3,
-      "e": "La modélisation discrétise l'aquifère par éléments finis (FEM) ou par différences finies (FD) sur des grilles 2D/3D représentant l'aquifère. Codes numériques : MODFLOW (différences finies, USGS), FEFLOW, TOUGH2 (éléments finis). Résolvent l'équation de diffusivité hydraulique."
+      "e": "La modélisation discrétise l'aquifère par éléments finis (FEM) ou par différences finies (FD) sur des grilles 2D/3D représentant l'aquifère. Codes numériques : MODFLOW (différences finies, USGS), FEFLOW, TOUGH2 (éléments finis). Résolvent l'équation de diffusivité hydraulique. Précision : La méthode des éléments finis (ou des différences finies), pour discrétiser l'aquifère en mailles."
     },
     {
       "uid": "fr-05-043",
       "q": "La double porosité dans les aquifères fracturés décrit :",
       "opts": [
         "La superposition de deux nappes indépendantes séparées par une couche imperméable",
-        "La coexistence de la porosité de matrice (stockage) et de la porosité de fracture (écoulement)",
+        "La coexistence de la porosité de matrice et de la porosité de fracture",
         "La présence simultanée de deux familles de minéraux argileux dans la matrice rocheuse",
         "La distinction entre une frange d'eau douce et une frange d'eau salée dans l'aquifère"
       ],
       "c": 1,
-      "e": "Double porosité (Barenblatt, Warren-Root) : matrice (faible perméabilité, fort stockage) et fractures (haute perméabilité, faible stockage). Le transfert matrice-fracture contrôle la réponse à long terme."
+      "e": "Double porosité (Barenblatt, Warren-Root) : matrice (faible perméabilité, fort stockage) et fractures (haute perméabilité, faible stockage). Le transfert matrice-fracture contrôle la réponse à long terme. Précision : La coexistence de la porosité de matrice (stockage) et de la porosité de fracture (écoulement)."
     },
     {
       "uid": "fr-05-044",
@@ -536,10 +536,10 @@ QDB[5] = {
       "uid": "fr-05-045",
       "q": "La séquestration géologique de CO₂ dans les aquifères salins profonds nécessite d'évaluer :",
       "opts": [
-        "Uniquement la porosité totale de la roche réservoir, ce qui sous-évalue la capacité réelle de stockage",
-        "Uniquement la profondeur du réservoir, sans considérer la nature de la couverture imperméable",
-        "La capacité de stockage, les mécanismes de piégeage (structural, résiduel, dissolution) et l'intégrité de la couverture",
-        "La salinité (TDS) uniquement, en raison du risque de précipitation de sels lors de l'injection de CO₂"
+        "La potabilité de l’eau, le débit des sources, la vulnérabilité aux nitrates et la recharge annuelle",
+        "Le potentiel pétroligène, le type de kérogène, la réflectance de la vitrinite et la migration",
+        "La capacité de stockage, les mécanismes de piégeage et l'intégrité de la couverture",
+        "La température de surface, l’occupation du sol, la pente du terrain et la densité du réseau routier"
       ],
       "c": 2,
       "e": "L'évaluation porte sur la capacité de stockage, les mécanismes de piégeage (structural, résiduel, dissolution, minéral), l'injectivité et l'intégrité de la couverture. CCS aquifère salin : piégeage structural, résiduel, dissolution, minéral (carbonates sur 1000+ ans). Monitoring indispensable."
@@ -609,9 +609,9 @@ QDB[5] = {
       "q": "Le transport réactif en milieu poreux couple :",
       "opts": [
         "L'advection-dispersion avec les réactions géochimiques (dissolution, sorption, redox, biodégradation)",
-        "Uniquement l'advection et la diffusion moléculaire, sans dispersion mécanique",
-        "Uniquement les réactions chimiques, indépendamment de tout transport par l'écoulement",
-        "Uniquement les échanges cationiques, sans considérer les autres réactions redox"
+        "L’écoulement des rivières avec le transport solide (charriage, suspension, dépôt, érosion)",
+        "La propagation des ondes avec les déformations du squelette (compression, cisaillement)",
+        "Le transfert de chaleur avec les changements de phase de la glace (gel, dégel, sublimation)"
       ],
       "c": 0,
       "e": "Transport réactif : équation d'advection-dispersion couplée à la cinétique géochimique (dissolution/précipitation, sorption, redox, biodégradation), simulé par des codes comme PHREEQC, TOUGHREACT ou CrunchFlow."
@@ -632,9 +632,9 @@ QDB[5] = {
       "uid": "fr-05-053",
       "q": "Le transport de contaminants en milieu poreux est décrit par l'équation ADE (advection-dispersion-réaction) qui intègre :",
       "opts": [
-        "Uniquement l'advection et la diffusion moléculaire, en négligeant toute réaction chimique du soluté",
-        "Uniquement les réactions chimiques (sorption, biodégradation), indépendamment de tout mécanisme de transport",
-        "La seule dispersion longitudinale, en excluant la dispersion transversale et le terme d'advection",
+        "Le ruissellement, l’infiltration (verticale et latérale) et l’évapotranspiration (sol nu, végétation)",
+        "La compressibilité de l’eau, celle du squelette (élastique et plastique) et la charge des terrains",
+        "La conduction thermique, la convection naturelle (libre et forcée) et le rayonnement (solaire, terrestre)",
         "L'advection, la dispersion hydrodynamique (mécanique et diffusive) et les réactions chimiques (sorption, biodégradation)"
       ],
       "c": 3,
@@ -644,13 +644,13 @@ QDB[5] = {
       "uid": "fr-05-054",
       "q": "La zone saturée d'un aquifère karstique présente des écoulements :",
       "opts": [
-        "Mixtes : laminaires (Darcy) dans la matrice, turbulents (non-Darcy) dans les conduits karstiques",
+        "Mixtes : laminaires dans la matrice, turbulents dans les conduits karstiques",
         "Toujours laminaires et conformes à la loi de Darcy, quel que soit le type de conduit",
         "Toujours turbulents dans l'ensemble de la zone saturée, y compris dans la matrice",
         "Identiques en tout point à ceux observés dans un aquifère gréseux homogène classique"
       ],
       "c": 0,
-      "e": "L'hydrogéologie karstique nécessite des modèles double-porosité (matrice + conduits) ou des modèles d'écoulement en conduits (SWMM, KARSIM) distincts des modèles Darcéens classiques."
+      "e": "L'hydrogéologie karstique nécessite des modèles double-porosité (matrice + conduits) ou des modèles d'écoulement en conduits (SWMM, KARSIM) distincts des modèles Darcéens classiques. Précision : Mixtes : laminaires (Darcy) dans la matrice, turbulents (non-Darcy) dans les conduits karstiques."
     },
     {
       "uid": "fr-05-055",
@@ -658,7 +658,7 @@ QDB[5] = {
       "opts": [
         "Dater directement les eaux souterraines à partir de leur rapport isotopique δ²H/δ¹⁸O",
         "Mesurer la perméabilité de l'aquifère à partir des mêmes échantillons isotopiques",
-        "Comparer les signatures isotopiques pour contraindre l’origine et l’histoire des eaux.",
+        "Comparer les signatures isotopiques pour contraindre l’origine et l’histoire des eaux",
         "Identifier précisément les contaminants organiques dissous dans les eaux prélevées"
       ],
       "c": 2,
@@ -669,7 +669,7 @@ QDB[5] = {
       "q": "Le phénomène de subsidence induite par le pompage intensif des aquifères est dû à :",
       "opts": [
         "L'augmentation progressive de la densité de l'eau souterraine sous l'effet du pompage intensif",
-        "La baisse de pression interstitielle augmente les contraintes et compacte les niveaux compressibles.",
+        "La baisse de pression interstitielle augmente les contraintes et compacte les niveaux compressibles",
         "L'érosion mécanique progressive du substratum rocheux par les courants d'eau souterraine",
         "La dissolution progressive et continue des niveaux carbonatés par l'eau pompée en profondeur"
       ],
@@ -704,10 +704,10 @@ QDB[5] = {
       "uid": "fr-05-059",
       "q": "La dépollution d'une nappe contaminée par des DNAPL (Dense Non-Aqueous Phase Liquids) est difficile car :",
       "opts": [
-        "Les DNAPL sont totalement solubles dans l'eau, quelle que soit leur concentration initiale",
-        "Les DNAPL remontent toujours spontanément vers la surface sous l'effet de leur flottabilité",
-        "Les DNAPL ne migrent jamais en profondeur dans les aquifères, restant confinés en surface",
-        "Des liquides denses pénètrent en profondeur et entretiennent durablement la contamination."
+        "Des liquides légers flottent sur la nappe et s’évaporent avant le pompage",
+        "Des composés très solubles se diluent vite et deviennent indétectables",
+        "Des particules solides colmatent la surface du sol et bloquent l’infiltration",
+        "Des liquides denses pénètrent en profondeur et entretiennent durablement la contamination"
       ],
       "c": 3,
       "e": "Les DNAPL forment des réservoirs résiduels dans les zones de faible perméabilité — leur dissolution lente alimente la nappe pendant des décennies. Les techniques d'assainissement (ISCO, biostimulation) sont limitées en efficacité."
@@ -719,7 +719,7 @@ QDB[5] = {
         "Mesurer directement la perméabilité intrinsèque de chaque niveau géologique traversé",
         "Dater précisément les eaux souterraines à partir de leur signature électrique propre",
         "Calculer le bilan hydrique complet d'un bassin versant à partir des données obtenues",
-        "Représenter les contrastes de résistivité liés aux formations et aux eaux."
+        "Représenter les contrastes de résistivité liés aux formations et aux eaux"
       ],
       "c": 3,
       "e": "L'ERT donne des images 2D/3D de la résistivité — les aquifères saturés en eau douce ont des résistivités de 10–100 Ω·m, les eaux salines < 1 Ω·m, les argiles 1–10 Ω·m."
@@ -835,16 +835,16 @@ QDB[5] = {
       "e": "MODFLOW (USGS) : différences finies, éq. diffusivité hydraulique 3D, zone saturée. MT3D pour transport."
     },
     {
-      "uid": "fr-05-070",
-      "q": "Que représente la porosité drainable d’un aquifère ?",
+      "uid": "fr-05-081",
+      "q": "Un aquifère libre a une porosité totale de 30 % et une porosité drainable de 20 %. Quelle est sa rétention spécifique ?",
       "opts": [
-        "ne = φ × K : produit de la porosité par la conductivité hydraulique, donnant la mobilité",
-        "La fraction du volume total qui libère de l’eau par drainage gravitaire",
-        "ne = φ/Ss : porosité divisée par le coefficient d'emmagasinement spécifique Ss de la roche",
-        "ne = φ × (1-Sr) : la saturation résiduelle Sr inclut uniquement l'eau structurale des argiles"
+        "6 %",
+        "10 %",
+        "50 %",
+        "67 %"
       ],
       "c": 1,
-      "e": "La porosité drainable, ou rendement spécifique, distingue l’eau drainée de l’eau retenue. La porosité efficace de transport désigne les pores participant à l’écoulement et n’est pas nécessairement identique."
+      "e": "La porosité totale est la somme de la porosité drainable et de la rétention spécifique : 30 % − 20 % = 10 %. Cette eau reste retenue par capillarité et adsorption après drainage gravitaire."
     }
   ],
   "4": [
@@ -854,7 +854,7 @@ QDB[5] = {
       "opts": [
         "La transformée de Laplace de l'équation de diffusivité, pour calculer T et S simultanément",
         "La méthode ERT combinée à la tomographie sismique, pour imager les discontinuités de l'aquifère",
-        "Un puits image de pompage pour une limite étanche et de recharge pour une limite à charge constante.",
+        "Un puits image de pompage pour une limite étanche et de recharge pour une limite à charge constante",
         "L'analyse spectrale de Fourier des fluctuations piézométriques naturelles (marées, barrages)"
       ],
       "c": 2,
@@ -915,7 +915,7 @@ QDB[5] = {
         "Les eaux de plus de 10 000 ans car ³H est produit par spallation cosmique continue",
         "Les eaux marines uniquement car ³He est dissous dans les eaux océaniques profondes",
         "Les eaux de 100 à 1000 ans car ³He s'accumule lentement dans les aquifères profonds",
-        "Les eaux de 0 à 40 ans car ³H (tritium bombique) a une demi-vie de 12,32 ans"
+        "Les eaux de 0 à 40 ans car ³H a une demi-vie de 12,32 ans"
       ],
       "c": 3,
       "e": "³H (t½=12,32 a) → ³He. Pic tritium bombique 1963. Méthode idéale pour eaux récentes (<60 ans)."
@@ -998,7 +998,7 @@ QDB_EN[5] = {
         "The velocity of P- and S-seismic waves in a saturated medium: the domain of active seismics",
         "The concentration of a solute transported by advection-dispersion, modeled by the ADE",
         "The capillary pressure (Pc = 2σcosθ/r) governing water retention in fine pores",
-        "Darcy flux is proportional to the hydraulic-head gradient."
+        "Darcy flux is proportional to the hydraulic-head gradient"
       ],
       "c": 3,
       "e": "Darcy's law (1856): q = -K × i. Valid for laminar flow (Re < 1-10)."
@@ -1132,7 +1132,7 @@ QDB_EN[5] = {
       "opts": [
         "The unconfined water table always crops out near the topographic surface, whereas the confined aquifer is necessarily deep",
         "The unconfined water table cannot be exploited by pumping, unlike the confined aquifer, which can",
-        "An unconfined aquifer has a water table rather than a fully confined saturated pressure surface.",
+        "An unconfined aquifer has a water table rather than a fully confined saturated pressure surface",
         "The unconfined water table always contains freshwater, whereas the confined aquifer would contain saline water"
       ],
       "c": 2,
@@ -1206,12 +1206,12 @@ QDB_EN[5] = {
       "q": "The unsaturated (vadose) zone is characterized by:",
       "opts": [
         "Pores fully saturated with water, as in the saturated zone of the aquifer",
-        "Pores partially filled with water and air, with a negative water pressure (suction)",
+        "Pores partially filled with water and air, with a negative water pressure",
         "A total absence of water flow, with water remaining immobile within the pores",
         "A water pressure that is always positive, identical to that prevailing below the water table"
       ],
       "c": 1,
-      "e": "The vadose zone is the site of infiltration, evapotranspiration, and capillary retention — it filters pollutants before they reach the water table."
+      "e": "The vadose zone is the site of infiltration, evapotranspiration, and capillary retention — it filters pollutants before they reach the water table. Detail: Pores partially filled with water and air, with a negative water pressure (suction)."
     },
     {
       "tid": 5,
@@ -1221,7 +1221,7 @@ QDB_EN[5] = {
       "q": "The piezometry of a water table is represented by:",
       "opts": [
         "A map of the aquifer's saturated thickness, obtained by interpolating borehole data",
-        "Contours of equal hydraulic head.",
+        "Contours of equal hydraulic head",
         "A map of hydraulic conductivity K, obtained by interpreting pumping tests",
         "A map of the chemical quality of the water, established from physicochemical analyses"
       ],
@@ -1236,9 +1236,9 @@ QDB_EN[5] = {
       "q": "The chalk aquifer is particularly important in France because:",
       "opts": [
         "It extends over tens of thousands of km² in the Paris Basin and supplies drinking water to millions of people",
-        "It is the only major French aquifer that always remains unconfined, never under confined pressure",
-        "It is considered entirely sheltered from any pollution, whether agricultural or industrial",
-        "It is supplied almost exclusively by ancient fossil waters, trapped since the Late Cretaceous"
+        "It occupies the crystalline massifs of Brittany and central France and supplies most large cities with drinking water",
+        "It is recharged by Alpine glaciers and guarantees a steady flow to the major rivers of southern France",
+        "It holds Cretaceous fossil water, protected from nitrates and managed as a national emergency reserve"
       ],
       "c": 0,
       "e": "Chalk (Late Cretaceous) is a major aquifer of the Paris Basin — its fracture permeability makes it productive but vulnerable to agricultural nitrates and pesticides."
@@ -1312,13 +1312,13 @@ QDB_EN[5] = {
       "uid": "en-05-023",
       "q": "The transport of pollutants in aquifers is described by the advection-dispersion equation (ADE), which combines:",
       "opts": [
-        "Only the molecular diffusion of the solute, independent of any flow",
-        "Only the hydraulic conductivity K of the porous medium in question",
-        "Advection (Darcy flux), hydrodynamic dispersion, and chemical reactions",
-        "Gravitational flux alone, without accounting for the hydraulic head gradient"
+        "Capillarity, evapotranspiration, and surface runoff",
+        "Soil compaction, capillary rise, and natural recharge",
+        "Advection, hydrodynamic dispersion, and chemical reactions",
+        "Thermal conduction, air convection, and radiation"
       ],
       "c": 2,
-      "e": "ADE: ∂C/∂t = -v×∂C/∂x + D×∂²C/∂x² ± R(C). Combines convective transport, spreading, and reactions."
+      "e": "ADE: ∂C/∂t = -v×∂C/∂x + D×∂²C/∂x² ± R(C). Combines convective transport, spreading, and reactions. Detail: Advection (Darcy flux), hydrodynamic dispersion, and chemical reactions."
     },
     {
       "tid": 5,
@@ -1357,10 +1357,10 @@ QDB_EN[5] = {
       "uid": "en-05-026",
       "q": "The vulnerability of an aquifer (DRASTIC method) combines:",
       "opts": [
-        "Its depth alone, down to the top of the water table, without the other six DRASTIC criteria",
-        "Seven weighted criteria describing aquifer protection and hydrogeological properties.",
-        "Its current nitrate content, measured directly in the water of the tapped aquifer",
-        "Its transmissivity alone, without accounting for recharge or the type of overlying soil"
+        "Three measurements of nitrate concentration made at the pumping well",
+        "Seven weighted criteria describing aquifer protection and hydrogeological properties",
+        "The pumping rate and the number of inhabitants supplied by the well",
+        "The isotopic age of the water and the service life of the boreholes"
       ],
       "c": 1,
       "e": "DRASTIC is the acronym for its 7 factors (Depth, Recharge, Aquifer, Soil, Topography, Impact, Conductivity): a method for assessing the intrinsic vulnerability of aquifers that combines 7 weighted hydrogeological factors."
@@ -1477,13 +1477,13 @@ QDB_EN[5] = {
       "uid": "en-05-034",
       "q": "The vulnerability of an aquifer to pollution is assessed by:",
       "opts": [
-        "Only the depth of the water table below the topographic ground surface",
-        "The hydraulic conductivity K alone, measured by laboratory permeability tests",
-        "The distance separating the aquifer from identified potential pollution sources alone",
-        "Multicriteria methods (DRASTIC, GOD) integrating depth, recharge, lithology, and aquifer type"
+        "Repeated chemical analyses of pumped water, compared with drinking-water standards",
+        "Long-duration pumping tests giving transmissivity and the critical yield of the well",
+        "Water-demand models integrating population, irrigation, industry, and climate",
+        "Multicriteria methods integrating depth, recharge, lithology, and aquifer type"
       ],
       "c": 3,
-      "e": "DRASTIC (Depth, Recharge, Aquifer, Soil, Topography, Impact vadose, Conductivity) produces an intrinsic vulnerability index — used in the protection perimeters of public drinking-water intakes."
+      "e": "DRASTIC (Depth, Recharge, Aquifer, Soil, Topography, Impact vadose, Conductivity) produces an intrinsic vulnerability index — used in the protection perimeters of public drinking-water intakes. Detail: Multicriteria methods (DRASTIC, GOD) integrating depth, recharge, lithology, and aquifer type."
     },
     {
       "tid": 5,
@@ -1508,9 +1508,9 @@ QDB_EN[5] = {
       "q": "The MODFLOW (USGS) flow model solves:",
       "opts": [
         "The partial differential equation of groundwater flow in 3D by finite differences",
-        "Only one-dimensional flows along a single vertical axis",
-        "Only pollutant transport equations, without solving the flow itself",
-        "Only flow in unsaturated media, excluding the saturated zone"
+        "The Saint-Venant equations of river flow in 1D by finite volumes",
+        "The Navier-Stokes equations at pore scale in 3D by finite elements",
+        "The solute-transport equation of the vadose zone by an analytical solution"
       ],
       "c": 0,
       "e": "MODFLOW (1984, regularly updated) is the most widely used groundwater flow simulation code worldwide — it can be coupled with MT3D for solute transport."
@@ -1540,10 +1540,10 @@ QDB_EN[5] = {
         "Directly measure the intrinsic permeability of the aquifer formation traversed",
         "Date ancient waters from their content of dissolved radioactive isotopes",
         "Precisely identify the nature of organic pollutants present in the water",
-        "Estimate total mineralization (TDS), detect saline intrusions, and trace water mixing"
+        "Estimate total mineralization, detect saline intrusions, and trace water mixing"
       ],
       "c": 3,
-      "e": "EC (µS/cm) ranges from <100 (pure meteoric waters) to >50,000 (brines). A threshold of 2500 µS/cm is the WHO limit for drinking water."
+      "e": "EC (µS/cm) ranges from <100 (pure meteoric waters) to >50,000 (brines). A threshold of 2500 µS/cm is the WHO limit for drinking water. Detail: Estimate total mineralization (TDS), detect saline intrusions, and trace water mixing."
     },
     {
       "tid": 5,
@@ -1599,13 +1599,13 @@ QDB_EN[5] = {
       "uid": "en-05-042",
       "q": "Numerical modeling of groundwater flow uses:",
       "opts": [
-        "Monte Carlo simulations only, to propagate parameter uncertainty",
-        "The method of characteristics only, suited to hyperbolic transport equations",
-        "Analytical models only, based on exact solutions in simple geometries",
-        "The finite-element method (or finite-difference method), to discretize the aquifer into a grid"
+        "The method of slices, to divide a slope and calculate its factor of safety",
+        "The kriging method, to interpolate measured heads without solving the flow",
+        "The fission-track method, to reconstruct the thermal history of the aquifer",
+        "The finite-element method, to discretize the aquifer into a grid"
       ],
       "c": 3,
-      "e": "Modeling discretizes the aquifer using finite elements (FEM) or finite differences (FD) on 2D/3D grids representing the aquifer. Numerical codes: MODFLOW (finite differences, USGS), FEFLOW, TOUGH2 (finite elements). They solve the hydraulic diffusivity equation."
+      "e": "Modeling discretizes the aquifer using finite elements (FEM) or finite differences (FD) on 2D/3D grids representing the aquifer. Numerical codes: MODFLOW (finite differences, USGS), FEFLOW, TOUGH2 (finite elements). They solve the hydraulic diffusivity equation. Detail: The finite-element method (or finite-difference method), to discretize the aquifer into a grid."
     },
     {
       "tid": 5,
@@ -1615,12 +1615,12 @@ QDB_EN[5] = {
       "q": "Dual porosity in fractured aquifers describes:",
       "opts": [
         "The stacking of two independent water tables separated by an impermeable layer",
-        "The coexistence of matrix porosity (storage) and fracture porosity (flow)",
+        "The coexistence of matrix porosity and fracture porosity",
         "The simultaneous presence of two families of clay minerals within the rock matrix",
         "The distinction between a freshwater fringe and a saltwater fringe within the aquifer"
       ],
       "c": 1,
-      "e": "Dual porosity (Barenblatt, Warren-Root): matrix (low permeability, high storage) and fractures (high permeability, low storage). Matrix-fracture transfer controls the long-term response."
+      "e": "Dual porosity (Barenblatt, Warren-Root): matrix (low permeability, high storage) and fractures (high permeability, low storage). Matrix-fracture transfer controls the long-term response. Detail: The coexistence of matrix porosity (storage) and fracture porosity (flow)."
     },
     {
       "tid": 5,
@@ -1644,10 +1644,10 @@ QDB_EN[5] = {
       "uid": "en-05-045",
       "q": "The geological sequestration of CO₂ in deep saline aquifers requires evaluating:",
       "opts": [
-        "Only the total porosity of the reservoir rock, which underestimates the actual storage capacity",
-        "Only the depth of the reservoir, without considering the nature of the impermeable caprock",
+        "Water potability, spring discharge, nitrate vulnerability, and annual recharge",
+        "Petroleum potential, kerogen type (I, II, III), vitrinite reflectance, and migration",
         "Storage capacity, trapping mechanisms (structural, residual, dissolution), and caprock integrity",
-        "Salinity (TDS) alone, owing to the risk of salt precipitation during CO₂ injection"
+        "Surface temperature, land use, ground slope, and road-network density"
       ],
       "c": 2,
       "e": "The assessment covers storage capacity, trapping mechanisms (structural, residual, dissolution, mineral), injectivity, and caprock integrity. Saline-aquifer CCS: structural, residual, dissolution, and mineral trapping (carbonates over 1000+ years). Monitoring is essential."
@@ -1719,9 +1719,9 @@ QDB_EN[5] = {
       "uid": "en-05-050",
       "q": "The storage equation of an elastic confined aquifer (Biot) relates:",
       "opts": [
-        "Only total porosity to the intrinsic permeability of the rock formation",
-        "The hydraulic gradient to the Darcy velocity, with no compressibility term",
-        "Transmissivity to saturated thickness, independent of any elasticity of the medium",
+        "The variation in salinity to the density of the medium and of the air: Ss = ρ(1 − n)/g",
+        "The variation in temperature to the conductivity of the medium: Ss = K·i/(nβ)",
+        "The variation in flow rate to the thickness of the aquifer: Ss = T/(b·α)",
         "The variation in hydraulic head to the compressibility of the medium and of the water: Ss = ρg(α + nβ)"
       ],
       "c": 3,
@@ -1734,10 +1734,10 @@ QDB_EN[5] = {
       "uid": "en-05-051",
       "q": "Reactive transport in porous media couples:",
       "opts": [
-        "Fluid transport and chemical transformations.",
-        "Only advection and molecular diffusion, without mechanical dispersion",
-        "Only chemical reactions, independent of any transport by flow",
-        "Only cation exchange, without considering other redox reactions"
+        "Fluid transport and chemical transformations",
+        "River flow and bedload movement",
+        "Wave propagation and rock deformation",
+        "Heat transfer and ice formation"
       ],
       "c": 0,
       "e": "Reactive transport: the advection-dispersion equation coupled with geochemical kinetics (dissolution/precipitation, sorption, redox, biodegradation), simulated by codes such as PHREEQC, TOUGHREACT, or CrunchFlow."
@@ -1764,10 +1764,10 @@ QDB_EN[5] = {
       "uid": "en-05-053",
       "q": "The transport of contaminants in porous media is described by the ADE (advection-dispersion-reaction) equation, which integrates:",
       "opts": [
-        "Only advection and molecular diffusion, neglecting any chemical reaction of the solute",
-        "Only chemical reactions (sorption, biodegradation), independent of any transport mechanism",
-        "Longitudinal dispersion alone, excluding transverse dispersion and the advection term",
-        "Advection, dispersion and reactions."
+        "Runoff, infiltration and evaporation",
+        "Compaction, uplift and erosion",
+        "Conduction, convection and radiation",
+        "Advection, dispersion and reactions"
       ],
       "c": 3,
       "e": "The ADE (Advection-Dispersion Equation) is the basis of every contaminant transport code (MT3D, FEFLOW) — dispersion is characterized by the dispersivity α (m) and the coefficient D (m²/s)."
@@ -1779,13 +1779,13 @@ QDB_EN[5] = {
       "uid": "en-05-054",
       "q": "The saturated zone of a karstic aquifer exhibits flows that are:",
       "opts": [
-        "Mixed: laminar (Darcian) in the matrix, turbulent (non-Darcian) in the karstic conduits",
+        "Mixed: laminar in the matrix, turbulent in the karstic conduits",
         "Always laminar and consistent with Darcy's law, regardless of the type of conduit",
         "Always turbulent throughout the entire saturated zone, including within the matrix",
         "Identical at every point to those observed in a typical homogeneous sandstone aquifer"
       ],
       "c": 0,
-      "e": "Karst hydrogeology requires dual-porosity models (matrix + conduits) or conduit-flow models (SWMM, KARSIM), distinct from classical Darcian models."
+      "e": "Karst hydrogeology requires dual-porosity models (matrix + conduits) or conduit-flow models (SWMM, KARSIM), distinct from classical Darcian models. Detail: Mixed: laminar (Darcian) in the matrix, turbulent (non-Darcian) in the karstic conduits."
     },
     {
       "tid": 5,
@@ -1796,7 +1796,7 @@ QDB_EN[5] = {
       "opts": [
         "Directly date groundwater from its δ²H/δ¹⁸O isotopic ratio",
         "Measure the aquifer's permeability from the same isotopic samples",
-        "Compare isotope signatures to constrain water sources and history.",
+        "Compare isotope signatures to constrain water sources and history",
         "Precisely identify the dissolved organic contaminants in the sampled waters"
       ],
       "c": 2,
@@ -1810,7 +1810,7 @@ QDB_EN[5] = {
       "q": "The phenomenon of subsidence induced by intensive aquifer pumping is due to:",
       "opts": [
         "The progressive increase in groundwater density under the effect of intensive pumping",
-        "Lower pore pressure increases effective stress and compacts compressible layers.",
+        "Lower pore pressure increases effective stress and compacts compressible layers",
         "The progressive mechanical erosion of the rock substratum by groundwater currents",
         "The progressive, continuous dissolution of carbonate horizons by deeply pumped water"
       ],
@@ -1839,10 +1839,10 @@ QDB_EN[5] = {
       "uid": "en-05-058",
       "q": "Climate change affects groundwater resources through:",
       "opts": [
-        "Only through the progressive rise in sea level, with no effect on continental recharge",
+        "Changes in rock porosity, increased mineral hardness, and faulting driven by warmer air",
         "Changes in precipitation, increased evapotranspiration, and saline intrusion driven by rising sea level",
-        "Only through the general increase in precipitation, independent of evapotranspiration",
-        "A total absence of direct impact on groundwater resources, at any scale"
+        "Changes in magnetic field, reduced gravity, and compaction driven by stronger winds",
+        "Changes in aquifer age, reduced water density, and uplift driven by falling sea level"
       ],
       "c": 1,
       "e": "Aquifer recharge in Mediterranean zones could decrease by 30-70% by 2100 under SSP5-8.5 scenarios — threatening the drinking-water supply of tens of millions of people."
@@ -1857,7 +1857,7 @@ QDB_EN[5] = {
         "DNAPLs are fully soluble in water, regardless of their initial concentration",
         "DNAPLs always rise spontaneously toward the surface owing to their buoyancy",
         "DNAPLs never migrate to depth within aquifers, remaining confined at the surface",
-        "Dense liquids penetrate to depth and act as persistent contamination sources."
+        "Dense liquids penetrate to depth and act as persistent contamination sources"
       ],
       "c": 3,
       "e": "DNAPLs form residual reservoirs in low-permeability zones — their slow dissolution feeds the aquifer for decades. Remediation techniques (ISCO, biostimulation) have limited effectiveness."
@@ -1872,7 +1872,7 @@ QDB_EN[5] = {
         "Directly measure the intrinsic permeability of each geologic level traversed",
         "Precisely date groundwater from its own electrical signature",
         "Calculate the complete water balance of a catchment from the data obtained",
-        "Image resistivity contrasts associated with geological formations and groundwater."
+        "Image resistivity contrasts associated with geological formations and groundwater"
       ],
       "c": 3,
       "e": "ERT gives 2D/3D images of resistivity — freshwater-saturated aquifers have resistivities of 10-100 Ω·m, saline waters <1 Ω·m, and clays 1-10 Ω·m."
@@ -1994,7 +1994,7 @@ QDB_EN[5] = {
         "Only the depth to the piezometric level and the hydraulic conductivity K measured by pumping test",
         "The thickness of the clay cover alone, taken as the main criterion for aquifer protection",
         "The electrical resistivity ρ (Ω·m) of the unsaturated zone, measured by a surface ERT profile",
-        "Seven weighted hydrogeological criteria."
+        "Seven weighted hydrogeological criteria"
       ],
       "c": 3,
       "e": "DRASTIC (Aller et al., 1987): index I = Σ(Dᵢ×Rᵢ×Wᵢ) over 7 factors. Widely used in vulnerability mapping."
@@ -2018,16 +2018,16 @@ QDB_EN[5] = {
       "tid": 5,
       "lvl": 3,
       "idx": 8,
-      "uid": "en-05-070",
-      "q": "What does an aquifer’s drainable porosity represent?",
+      "uid": "en-05-081",
+      "q": "An unconfined aquifer has a total porosity of 30% and a specific yield of 20%. What is its specific retention?",
       "opts": [
-        "ne = φ × K: the product of porosity and hydraulic conductivity, giving the fluid mobility",
-        "The fraction of bulk volume that releases water by gravity drainage",
-        "ne = φ/Ss: porosity divided by the specific storage coefficient Ss of the rock",
-        "ne = φ × (1-Sr): the residual saturation Sr includes only the structural water bound in clays"
+        "6%",
+        "10%",
+        "50%",
+        "67%"
       ],
       "c": 1,
-      "e": "Drainable porosity, or specific yield, distinguishes drained water from retained water. Effective transport porosity denotes pores participating in flow and is not necessarily identical."
+      "e": "Total porosity is the sum of specific yield and specific retention: 30% − 20% = 10%. This water is held by capillarity and adsorption after gravity drainage."
     }
   ],
   "4": [
@@ -2040,7 +2040,7 @@ QDB_EN[5] = {
       "opts": [
         "The Laplace transform of the diffusivity equation, to compute T and S simultaneously",
         "ERT combined with seismic tomography, to image discontinuities within the aquifer",
-        "A pumping image well for a no-flow boundary and a recharge image well for a constant-head boundary.",
+        "A pumping image well for a no-flow boundary and a recharge image well for a constant-head boundary",
         "Fourier spectral analysis of natural piezometric fluctuations (tides, dams)"
       ],
       "c": 2,
@@ -2116,7 +2116,7 @@ QDB_EN[5] = {
         "Water older than 10,000 years, since ³H is continuously produced by cosmic-ray spallation",
         "Marine waters only, since ³He is dissolved in deep ocean waters",
         "Water 100 to 1000 years old, since ³He accumulates slowly in deep aquifers",
-        "Water 0 to 40 years old, since bomb-derived ³H (tritium) has a half-life of 12.32 years"
+        "Water 0 to 40 years old, since bomb-derived ³H has a half-life of 12.32 years"
       ],
       "c": 3,
       "e": "³H (t½=12.32 yr) decays to ³He. Bomb-tritium peak in 1963. Ideal method for recent waters (<60 years)."

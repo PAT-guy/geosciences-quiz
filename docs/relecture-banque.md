@@ -11,3 +11,11 @@ L'historique des erreurs est resynchronisé avec la banque par identifiant et te
 Les contrôles automatiques vérifient les 3 435 identifiants uniques, quatre choix distincts par entrée, la présence d'un énoncé et d'une explication et la validité de l'indice correct. Les parcours fonctionnels sont vérifiés dans la version modulaire et la version HTML autonome : progression après rechargement, révision des erreurs, répétition espacée, navigation et correction différée de l'examen, expiration et annulation de son chronomètre.
 
 Ces contrôles techniques ne constituent pas une certification scientifique indépendante. La révision n'impose pas des réponses de longueur égale : une différence de longueur peut être justifiée par le contenu. Certains seuils, classifications et interprétations scientifiques nécessitent toujours leur contexte et leurs sources.
+
+## Indices de forme (décembre 2026)
+
+Dans 689 questions françaises et 625 anglaises, seule la bonne réponse portait un point final. Ce signal a été supprimé. Les 183 questions françaises et 252 anglaises dont les trois distracteurs contenaient un mot absolu ont reçu de nouveaux distracteurs, et les parenthèses isolées ont été retirées des propositions ; le détail correspondant figure dans l'explication.
+
+Les énoncés répétés ont été remplacés par de nouvelles questions, avec de nouveaux identifiants. Treize fiches de la carte des gisements ont été corrigées, sans que la carte entière ait été vérifiée source par source.
+
+Il reste des mots absolus dans un ou deux distracteurs par question, ainsi que des bonnes réponses nettement plus longues. Les plafonds `CUE_LIMITS` de `scripts/check.mjs` empêchent leur nombre d'augmenter. Les réécritures n'ont pas fait l'objet d'une validation scientifique indépendante.
