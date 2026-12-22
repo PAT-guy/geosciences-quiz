@@ -132,5 +132,119 @@ const EQUIPMENT_DETAILS = {
       ["Read a time curve", "At each load step, plot displacement against time. With an appropriate interpretation method, characteristic time informs consolidation rate and coefficient cv."],
       ["Scale to the field", "For illustration, uniform 2% strain over 3 m gives 6 cm settlement. This transfer assumes comparable stress conditions. Heterogeneity, loading history and drainage paths require assessment."]
     ]
+  },
+  "8": {
+    "fr": [
+      [
+        "Choisir la méthode",
+        "Une ligne de géophones enregistre les vibrations du sol pour la réfraction sismique. Une tomographie électrique utilise des électrodes et un résistivimètre pour examiner les contrastes de résistivité. Choisir selon la propriété recherchée et les conditions du terrain."
+      ],
+      [
+        "Vérifier l’acquisition",
+        "Pour la sismique, vérifier le couplage des géophones, les distances et la synchronisation du déclenchement. Répéter des tirs et comparer les profils dans les deux sens pour évaluer la qualité des premières arrivées."
+      ],
+      [
+        "Lire une pente",
+        "Sur une branche rectiligne du graphe temps-distance, 0,020 s pour 40 m supplémentaires donnent une vitesse apparente de 2 000 m/s. Le calcul utilise une différence entre deux points de la même branche."
+      ],
+      [
+        "Contrôler l’interprétation",
+        "Un changement de vitesse peut traduire la lithologie, la fracturation ou la saturation. Confronter les modèles aux observations géologiques et aux sondages disponibles. Une couche lente sous une couche rapide peut être mal détectée en réfraction."
+      ]
+    ],
+    "en": [
+      [
+        "Choose a method",
+        "A geophone array records ground vibrations for seismic refraction. Electrical tomography uses electrodes and a resistivity meter to investigate resistivity contrasts. Choose according to the target property and ground conditions."
+      ],
+      [
+        "Check acquisition",
+        "For seismic work, check geophone coupling, distances and trigger timing. Repeat shots and compare forward and reverse profiles to assess first-arrival quality."
+      ],
+      [
+        "Read a slope",
+        "On a straight time-distance branch, an extra 40 m over 0.020 s gives an apparent velocity of 2,000 m/s. Use differences between two points on the same branch."
+      ],
+      [
+        "Check interpretation",
+        "Velocity changes can reflect lithology, fractures or saturation. Compare models against geological observations and available boreholes. Refraction may poorly detect a low-velocity layer below a faster one."
+      ]
+    ]
+  },
+  "16": {
+    "fr": [
+      [
+        "Choisir la mesure",
+        "Un pH-mètre mesure une activité ionique via une électrode étalonnée. Un conductimètre mesure la capacité de l’eau à conduire le courant. Pour quantifier des éléments traces, le laboratoire peut employer une ICP-MS avec une préparation adaptée."
+      ],
+      [
+        "Préparer les contrôles",
+        "Étalonner le pH-mètre avec des tampons encadrant la valeur attendue et vérifier la stabilité. Pour les analyses chimiques, inclure des blancs, des duplicatas et un matériau de référence adapté à la matrice."
+      ],
+      [
+        "Lire une dilution",
+        "Si une solution diluée dix fois contient 12 µg/L de cuivre, la concentration dans la solution initiale est 120 µg/L, sous réserve d’une correction de blanc appropriée. Pour une roche, intégrer aussi la masse prélevée et le volume de mise en solution."
+      ],
+      [
+        "Interpréter une faible teneur",
+        "Une valeur sous la limite de quantification doit être signalée comme telle. Examiner les limites de détection et de quantification, les blancs et la récupération des étalons avant de comparer deux faibles concentrations."
+      ]
+    ],
+    "en": [
+      [
+        "Choose the measurement",
+        "A calibrated pH electrode responds to ion activity. A conductivity meter measures the ability of water to conduct current. For trace-element quantification, laboratories may use ICP-MS with suitable sample preparation."
+      ],
+      [
+        "Prepare controls",
+        "Calibrate the pH meter with bracketing buffers and check stability. For chemical analysis, include blanks, duplicates and a matrix-appropriate reference material."
+      ],
+      [
+        "Read a dilution",
+        "If a tenfold diluted solution contains 12 µg/L copper, the original solution contains 120 µg/L, subject to appropriate blank correction. For rock samples, also account for sample mass and final solution volume."
+      ],
+      [
+        "Interpret low concentrations",
+        "Flag results below the quantification limit accordingly. Review detection and quantification limits, blanks and standard recovery before comparing two low concentrations."
+      ]
+    ]
+  },
+  "17": {
+    "fr": [
+      [
+        "Choisir le capteur",
+        "Une image optique multispectrale compare la réflectance dans plusieurs bandes. Un radar mesure une réponse sensible à la géométrie, à la rugosité et à l’humidité. Le lidar mesure des distances pour reconstruire la géométrie des surfaces."
+      ],
+      [
+        "Préparer les images",
+        "Utiliser des données calibrées, appliquer les facteurs d’échelle du produit et vérifier le système de coordonnées. Aligner les bandes et masquer nuages et ombres avant de calculer des indices optiques."
+      ],
+      [
+        "Lire un indice",
+        "Avec une réflectance de 0,40 en proche infrarouge et de 0,20 en rouge, le NDVI vaut (0,40 − 0,20) / (0,40 + 0,20) = 0,33 environ. Vérifier les valeurs manquantes et les dénominateurs nuls."
+      ],
+      [
+        "Contrôler une carte",
+        "Évaluer une classification sur des points indépendants des données d’apprentissage. Examiner les erreurs par classe et les décalages de position. La taille du pixel renseigne sur l’échantillonnage spatial, tandis que la précision de la carte demande une validation."
+      ]
+    ],
+    "en": [
+      [
+        "Choose a sensor",
+        "Multispectral optical imagery compares reflectance across bands. Radar response depends on geometry, roughness and moisture. Lidar measures distances to reconstruct surface geometry."
+      ],
+      [
+        "Prepare imagery",
+        "Use calibrated data, apply product scale factors and verify the coordinate system. Align bands and mask clouds and shadows before calculating optical indices."
+      ],
+      [
+        "Read an index",
+        "With near-infrared reflectance of 0.40 and red reflectance of 0.20, NDVI is (0.40 − 0.20) / (0.40 + 0.20), approximately 0.33. Check missing values and zero denominators."
+      ],
+      [
+        "Validate a map",
+        "Evaluate classification with points independent of training data. Examine errors by class and positional offsets. Pixel size describes spatial sampling, while map accuracy requires validation."
+      ]
+    ]
   }
 };
