@@ -77,8 +77,14 @@ export function checkProject() {
   const guideFile = 'data/pratique.js';
   if (!scripts.includes(guideFile)) throw Error('Guide pratique non chargé');
   const guides = vm.runInNewContext(read(guideFile) + '\nPRACTICAL_GUIDES', {}, { timeout: 1000 });
+  const equipment = vm.runInNewContext(read(guideFile) + '\nEQUIPMENT_DETAILS', {}, { timeout: 1000 });
   for (const id of themeIds) {
     for (const lang of ['fr', 'en']) {
+      const details = equipment[id]?.[lang];
+      if (!Array.isArray(details) || details.length !== 4 ||
+          !Array.from(details).every(pair => Array.isArray(pair) && pair.length === 2 && Array.from(pair).every(nonempty))) {
+        throw Error(`Complément matériel incomplet pour le thème ${id} en ${lang}`);
+      }
       const fields = guides[id]?.[lang];
       if (!Array.isArray(fields) || fields.length !== 5 || !Array.from(fields).every(nonempty)) {
         throw Error(`Guide pratique incomplet pour le thème ${id} en ${lang}`);

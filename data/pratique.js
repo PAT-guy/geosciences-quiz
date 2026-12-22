@@ -702,5 +702,157 @@ const EQUIPMENT_DETAILS = {
         "Relate historical units to their contemporary definitions and compare the reported observations. A shifted boundary can reflect a new survey, changed classification or different map alignment. Document sources for each conclusion."
       ]
     ]
+  },
+  "2": {
+    "fr": [
+      [
+        "Croiser les observations",
+        "Les descriptions de carottes et déblais renseignent sur la lithologie. Les diagraphies gamma, résistivité, densité et neutron apportent des réponses physiques complémentaires. Relier ces mesures aux profondeurs et aux observations pétrographiques."
+      ],
+      [
+        "Mesurer une roche mère",
+        "La pyrolyse Rock-Eval et le carbone organique total décrivent quantité, potentiel et maturité de la matière organique. Vérifier les unités et les corrections instrumentales avec des matériaux de référence."
+      ],
+      [
+        "Lire un indice",
+        "Pour S2 = 4 mg d’hydrocarbures/g de roche et COT = 2 %, l’indice d’hydrogène vaut 100 × 4 / 2 = 200 mg/g de COT. Confronter la valeur à la maturité et au contexte de dépôt."
+      ],
+      [
+        "Interpréter une anomalie",
+        "Une forte résistivité peut refléter les fluides, une faible porosité ou une lithologie particulière. Un gamma élevé peut avoir plusieurs origines minéralogiques. Caler les interprétations sur les prélèvements et comparer plusieurs outils."
+      ]
+    ],
+    "en": [
+      [
+        "Combine observations",
+        "Core and cuttings descriptions constrain lithology. Gamma-ray, resistivity, density and neutron logs provide complementary physical responses. Tie measurements to depth and petrographic observations."
+      ],
+      [
+        "Measure source rock",
+        "Rock-Eval pyrolysis and total organic carbon describe organic matter quantity, potential and maturity. Check units and instrumental corrections with reference materials."
+      ],
+      [
+        "Read an index",
+        "For S2 of 4 mg hydrocarbons/g rock and 2% TOC, hydrogen index is 100 × 4 / 2 = 200 mg/g TOC. Compare with maturity and depositional setting."
+      ],
+      [
+        "Interpret an anomaly",
+        "High resistivity may reflect fluids, low porosity or a particular lithology. High gamma response can have several mineralogical causes. Calibrate interpretation against samples and compare multiple tools."
+      ]
+    ]
+  },
+  "3": {
+    "fr": [
+      [
+        "Choisir les mesures",
+        "Associer pression de fond, débit et propriétés des fluides pour suivre le comportement d’un puits. Un séparateur de test aide à mesurer les phases produites. Les essais PVT caractérisent les propriétés des fluides aux conditions pertinentes."
+      ],
+      [
+        "Comparer des références",
+        "Préciser les conditions de référence des volumes et le niveau de référence des pressions. Un volume mesuré au réservoir et un volume de surface nécessitent une conversion adaptée avant comparaison."
+      ],
+      [
+        "Calculer une productivité",
+        "Pour une pression moyenne de réservoir de 250 bar, une pression de fond en débit de 230 bar et 80 m³/j, l’indice de productivité vaut 80 / (250 − 230) = 4 m³/j/bar, dans les conditions de l’essai."
+      ],
+      [
+        "Contrôler le calage",
+        "Comparer simultanément les historiques de pression et de production. Plusieurs modèles peuvent reproduire les mêmes observations. Évaluer les incertitudes sur les fluides, les limites du réservoir et les propriétés de la roche avant de prévoir un débit."
+      ]
+    ],
+    "en": [
+      [
+        "Choose measurements",
+        "Combine bottomhole pressure, flow rate and fluid properties to track well behaviour. A test separator helps measure produced phases. PVT tests characterize fluids at relevant conditions."
+      ],
+      [
+        "Compare reference conditions",
+        "Specify reference conditions for volumes and reference datum for pressures. Reservoir and surface volumes require an appropriate conversion before comparison."
+      ],
+      [
+        "Calculate productivity",
+        "For average reservoir pressure of 250 bar, flowing bottomhole pressure of 230 bar and 80 m³/day, productivity index is 80 / (250 − 230) = 4 m³/day/bar under test conditions."
+      ],
+      [
+        "Check history matching",
+        "Compare pressure and production histories together. Several models may reproduce the same observations. Assess uncertainties in fluids, boundaries and rock properties before forecasting rates."
+      ]
+    ]
+  },
+  "7": {
+    "fr": [
+      [
+        "Choisir les essais sur carotte",
+        "Un porosimètre à hélium estime le volume de pores accessibles au gaz. Un perméamètre mesure la capacité d’écoulement. Des mesures capillaires renseignent sur les restrictions d’accès aux pores. Documenter l’orientation et la préparation des éprouvettes."
+      ],
+      [
+        "Lire une porosité",
+        "Pour 15 cm³ de pores accessibles dans une éprouvette de volume extérieur 75 cm³, la porosité accessible vaut 20 %. La présence de pores isolés et la méthode utilisée influencent la comparaison avec une porosité totale."
+      ],
+      [
+        "Contrôler la perméabilité",
+        "Consigner le fluide, la température, le gradient de pression et la contrainte de confinement. Les mesures au gaz peuvent nécessiter une correction de glissement. La fracturation et l’orientation des prélèvements affectent les résultats."
+      ],
+      [
+        "Changer d’échelle",
+        "Comparer carottes, diagraphies et essais de puits. Une petite éprouvette peut manquer une fracture ou une hétérogénéité importante. Les règles de changement d’échelle doivent représenter les chemins d’écoulement et le volume étudié."
+      ]
+    ],
+    "en": [
+      [
+        "Choose core tests",
+        "Helium porosimetry estimates gas-accessible pore volume. Permeametry measures flow capacity. Capillary measurements constrain pore-entry restrictions. Document plug orientation and preparation."
+      ],
+      [
+        "Read porosity",
+        "With 15 cm³ accessible pore volume in a 75 cm³ bulk specimen, accessible porosity is 20%. Isolated pores and measurement method affect comparison with total porosity."
+      ],
+      [
+        "Check permeability",
+        "Record fluid, temperature, pressure gradient and confining stress. Gas measurements may need slip correction. Fracturing and sampling orientation affect results."
+      ],
+      [
+        "Change scale",
+        "Compare cores, logs and well tests. A small plug may miss important fractures or heterogeneity. Upscaling rules must represent flow paths and the volume studied."
+      ]
+    ]
+  },
+  "9": {
+    "fr": [
+      [
+        "Choisir le suivi",
+        "Une station totale et des prismes suivent la convergence de galeries. Des extensomètres renseignent sur les déplacements internes du massif. Des capteurs de vibration documentent les sollicitations. Adapter implantation et fréquence au modèle géotechnique du site."
+      ],
+      [
+        "Lire un déplacement",
+        "Une distance entre deux cibles passant de 4,000 à 3,994 m indique 6 mm de fermeture apparente. Vérifier les repères et l’incertitude instrumentale avant de relier cette variation au comportement du massif."
+      ],
+      [
+        "Relier teneur et tonnage",
+        "Un bloc de 100 m³ et de masse volumique 2,7 t/m³ représente 270 t de roche. À une teneur moyenne hypothétique de 1 % en métal, il contient 2,7 t de métal. La récupération et les pertes interviennent ensuite dans l’estimation de la production."
+      ],
+      [
+        "Contrôler les décisions",
+        "Confronter mesures de terrain, cartographie des discontinuités et calculs géotechniques. Les seuils de surveillance, le soutènement et les conditions d’accès sont définis par les responsables compétents selon les conditions du site."
+      ]
+    ],
+    "en": [
+      [
+        "Choose monitoring",
+        "Total stations and prisms track tunnel convergence. Extensometers constrain internal rock-mass displacement. Vibration sensors document loading. Adapt installation and sampling frequency to the site geotechnical model."
+      ],
+      [
+        "Read displacement",
+        "A target spacing decreasing from 4.000 to 3.994 m indicates 6 mm apparent closure. Check reference stability and instrument uncertainty before relating this change to rock-mass behaviour."
+      ],
+      [
+        "Link grade and tonnage",
+        "A 100 m³ block with density 2.7 t/m³ represents 270 t rock. At a hypothetical average metal grade of 1%, it contains 2.7 t metal. Recovery and losses subsequently affect production estimates."
+      ],
+      [
+        "Check decisions",
+        "Combine field measurements, discontinuity mapping and geotechnical calculations. Monitoring thresholds, support and access conditions are defined by competent personnel for site conditions."
+      ]
+    ]
   }
 };
