@@ -220,7 +220,7 @@ describe('exercices', { concurrency: 4 }, () => {
     await page.evaluate(() => startQuizWith([{ ...questionList(QDB).find((q) => q.uid === 'fr-05-801') }], 'express', 'Test'));
     await reply(page, false);
     await page.getByRole('button', { name: '📖 Revoir le cours' }).click();
-    assert.match(await page.locator('#course-body').textContent(), /Darcy/);
+    await page.locator('#course-body', { hasText: 'Darcy' }).waitFor();
     await page.getByRole('button', { name: 'Voir toute la fiche' }).click();
     assert.ok(await page.locator('#course-body h4').count() > 1);
     await page.keyboard.press('Escape');
