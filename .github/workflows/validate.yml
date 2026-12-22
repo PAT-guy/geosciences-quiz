@@ -29,3 +29,24 @@ jobs:
         run: node scripts/check.mjs
       - name: Vérifier que le cache versionné est à jour
         run: git diff --exit-code -- assets.js
+
+  navigateur:
+    name: Comportement dans le navigateur
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer Playwright et Chromium
+        run: |
+          npm install --no-save playwright@1.63.0
+          npx playwright install --with-deps --only-shell chromium
+      - name: Construire le fichier autonome
+        run: python3 build.py
+      - name: Tester le quiz, l'examen et la sauvegarde
+        run: node --test tests/navigateur/*.test.mjs

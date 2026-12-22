@@ -116,7 +116,7 @@ window.UI_DICT = {
   "AFFICHER MA PROGRESSION": "SHOW MY PROGRESS",
   "Questions piochées aléatoirement dans toute la base de données": "Questions randomly drawn from the whole database",
   "Questions chronométrées · Bilan détaillé à la fin": "Timed questions · Detailed report at the end",
-  "Vos 30 dernières questions ratées — avec la bonne réponse affichée": "Your last 30 missed questions — with the correct answer shown",
+  "Vos questions ratées, avec la bonne réponse. Une question quitte la liste quand vous y répondez juste dans « Réviser mes erreurs ».": "Your missed questions, with the correct answer. A question leaves the list once you get it right in “Review my mistakes”.",
   "Questions dues aujourd'hui selon l'algorithme d'Ebbinghaus": "Questions due today per the Ebbinghaus algorithm",
   "Résumés structurés · Sauvegardés automatiquement": "Structured summaries · Auto-saved",
   "14 modules · Débutant à Avancé · Interactif": "14 modules · Beginner to Advanced · Interactive",

@@ -11,13 +11,22 @@ Ouvrir index.html avec ses dossiers voisins ou lancer `python3 -m http.server 80
 
 ## Préparer une publication
 
-Depuis la racine, lancer `python3 build.py` après chaque modification. Inclure le fichier généré assets.js dans le commit pour actualiser le cache hors ligne. Le fichier autonome dist/geosciences-quiz.html peut être distribué seul. Le navigateur conserve la progression par origine. Utiliser l'export et l'import pour changer d'adresse ou d'appareil.
+Depuis la racine, lancer `python3 build.py` après chaque modification. Inclure le fichier généré assets.js dans le commit pour actualiser le cache hors ligne. Le fichier autonome dist/geosciences-quiz.html peut être distribué seul. Le navigateur conserve la progression par origine. Utiliser l'export et l'import pour changer d'adresse ou d'appareil. Si le navigateur refuse l'enregistrement, une alerte propose l'export. L'historique des erreurs enregistre l'uid et la réponse choisie ; l'énoncé et le corrigé viennent de la banque.
 
 ## Contrôles automatiques
 
 GitHub Actions lance le workflow **Vérifier le quiz** à chaque push et pull request, ainsi que manuellement depuis l’onglet Actions. Il vérifie la banque française et anglaise, les identifiants uniques, les quatre propositions distinctes et non vides, l’indice correct, les énoncés et explications, les thèmes et niveaux, le chargement des fichiers de questions, la syntaxe des scripts et la construction du fichier autonome. Il refuse aussi un énoncé répété dans une langue et les indices de forme qui trahissent la bonne réponse : ponctuation finale isolée ou mots absolus (« uniquement », « jamais »…) dans les trois distracteurs. Un distracteur contenant un mot absolu et une bonne réponse nettement plus longue que les distracteurs sont refusés ; les parenthèses isolées sont plafonnées par `CUE_LIMITS` dans `scripts/check.mjs`, à abaisser après chaque lot de réécriture. Il échoue également si `assets.js` n’a pas été régénéré après une modification.
 
-Pour lancer les mêmes contrôles localement avec Node.js 22 ou plus récent et Python 3.12 :
+Une seconde tâche ouvre le site dans Chromium et teste le quiz, l’examen, l’historique des erreurs et la sauvegarde (`tests/navigateur/`). Ces tests utilisent Playwright, qui n’est pas une dépendance du site :
+
+```sh
+npm install --no-save playwright@1.63.0
+npx playwright install chromium
+python3 build.py
+node --test tests/navigateur/*.test.mjs
+```
+
+Pour lancer les autres contrôles localement avec Node.js 22 ou plus récent et Python 3.12 :
 
 ```sh
 node --test tests/*.test.mjs

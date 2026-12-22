@@ -1,0 +1,310 @@
+// Tests du comportement dans un vrai navigateur. Ils utilisent Playwright, qui
+// n'est pas une dépendance du site : voir README.md pour l'installer.
+import { after, before, describe, test } from 'node:test';
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+const { chromium } = createRequire(import.meta.url)('playwright');
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
+
+let browser, server, site;
+before(async () => {
+  server = createServer(async (request, response) => {
+    const name = decodeURIComponent(new URL(request.url, 'http://x').pathname);
+    const file = path.join(root, name === '/' ? 'index.html' : name);
+    try {
+      if (!file.startsWith(root + path.sep)) throw new Error('hors du site');
+      const body = await readFile(file);
+      response.writeHead(200, { 'content-type': types[path.extname(file)] || 'application/octet-stream' });
+      response.end(body);
+    } catch {
+      response.writeHead(404).end();
+    }
+  });
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  site = `http://127.0.0.1:${server.address().port}/`;
+  browser = await chromium.launch();
+});
+after(async () => {
+  await browser?.close();
+  server?.close();
+});
+
+// Ouvre une page isolée, avec une sauvegarde éventuelle, et échoue si la page
+// lève une erreur JavaScript pendant le test.
+async function open(t, { saved, raw, lang, url = site, init, clock } = {}) {
+  const context = await browser.newContext({ serviceWorkers: 'block' });
+  context.setDefaultTimeout(10000);
+  const page = await context.newPage();
+  const crashes = [];
+  page.on('pageerror', (error) => crashes.push(error.message));
+  const dialogs = [];
+  page.on('dialog', (dialog) => {
+    dialogs.push(dialog.message());
+    dialog.accept();
+  });
+  if (clock) await page.clock.install();
+  const storage = raw ?? (saved && JSON.stringify(saved));
+  await page.addInitScript(({ storage, lang }) => {
+    // Une seule fois : un rechargement doit relire ce que le site a enregistré.
+    if (sessionStorage.getItem('prêt')) return;
+    sessionStorage.setItem('prêt', '1');
+    if (storage) localStorage.setItem('geo_state', storage);
+    if (lang) localStorage.setItem('lang', lang);
+  }, { storage, lang });
+  if (init) await page.addInitScript(init);
+  await page.goto(url);
+  t.after(async () => {
+    await context.close();
+    assert.deepEqual(crashes, [], 'erreur JavaScript dans la page');
+  });
+  return { page, context, dialogs };
+}
+const stored = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('geo_state')));
+// Clique sur la bonne réponse ou sur un distracteur de la question affichée.
+async function reply(page, right = true) {
+  const index = await page.evaluate((right) => {
+    const { qs, idx } = state.cur;
+    return right ? qs[idx].c : (qs[idx].c + 1) % 4;
+  }, right);
+  await page.locator('#opts .obt').nth(index).click();
+}
+const refuseStorage = () => {
+  const write = Storage.prototype.setItem;
+  window.refuser = true;
+  Storage.prototype.setItem = function (key, value) {
+    if (window.refuser && key === 'geo_state') throw new DOMException('plein', 'QuotaExceededError');
+    return write.call(this, key, value);
+  };
+};
+
+describe('quiz', { concurrency: 4 }, () => {
+  for (const [name, options] of [
+    ['site en français', {}],
+    ['site en anglais', { lang: 'en' }],
+    ['version autonome', { url: pathToFileURL(path.join(root, 'dist/geosciences-quiz.html')).href }],
+  ])
+    test(`${name} : un niveau réussi est validé et survit au rechargement`, async (t) => {
+      const { page } = await open(t, options);
+      if (options.lang) await page.waitForFunction(() => state.lang === 'en');
+      await page.evaluate(() => go('themes'));
+      await page.locator('#themes-grid2 .tc').first().click();
+      for (let i = 0; i < 10; i++) {
+        await reply(page);
+        await page.locator('#next-btn').click();
+      }
+      assert.equal(await page.locator('#r-score').textContent(), '10/10');
+      await page.reload();
+      assert.equal(await page.locator('#gs-score').textContent(), '10');
+      assert.equal(await page.locator('#gs-levels').textContent(), '1');
+      const data = await stored(page);
+      assert.equal(data.progress['0_0'].done, true);
+      assert.equal(Object.keys(data.sm2).length, 10);
+      assert.equal(data.errors.length, 0);
+    });
+
+  test('le corrigé affiché désigne la bonne réponse et bloque un second clic', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => startTheme(3));
+    await reply(page, false);
+    const right = await page.evaluate(() => state.cur.qs[0].opts[state.cur.qs[0].c]);
+    assert.ok((await page.locator('.obt.correct').textContent()).includes(right));
+    assert.equal(await page.locator('.obt.wrong').count(), 1);
+    assert.equal(await page.locator('.obt:enabled').count(), 0);
+    assert.ok(await page.locator('#expl').isVisible());
+    assert.equal((await stored(page)).stats.total, 1);
+  });
+
+  test('une révision espacée due propose trois notes qui changent l’échéance', async (t) => {
+    const { page } = await open(t, { saved: { sm2: { 'fr-00-002': { ef: 2, interval: 6, reps: 2, due: 1 } } } });
+    await page.evaluate(() => { go('sm2'); startSM2Quiz(); });
+    await reply(page);
+    const good = (await stored(page)).sm2['fr-00-002'];
+    await page.locator('.sm2-rating button').first().click();
+    const hard = (await stored(page)).sm2['fr-00-002'];
+    assert.ok(hard.interval < good.interval);
+  });
+});
+
+describe('examen', { concurrency: 4 }, () => {
+  test('la copie rendue est notée, avec les questions sans réponse', async (t) => {
+    const { page, dialogs } = await open(t);
+    await page.evaluate(() => go('exam'));
+    await page.selectOption('#exam-n', '10');
+    await page.getByRole('button', { name: '📋 Commencer' }).click();
+    for (let i = 0; i < 6; i++) {
+      await reply(page, i < 4);
+      assert.equal(await page.locator('.obt.correct').count(), 0, 'corrigé visible pendant l’examen');
+      await page.getByRole('button', { name: 'Suivante', exact: true }).click();
+    }
+    // Rien n'est compté avant la remise de la copie.
+    assert.equal(await page.evaluate(() => state.stats.total), 0);
+    await page.getByRole('button', { name: 'Terminer' }).click();
+    assert.match(dialogs.at(-1), /sans réponse : 4/);
+    assert.equal(await page.locator('#r-score').textContent(), '4/10');
+    assert.match(await page.locator('#exam-review h3').textContent(), /8\.0\/20/);
+    assert.equal(await page.locator('#exam-review details').count(), 10);
+    const data = await stored(page);
+    assert.equal(data.stats.total, 6);
+    assert.equal(data.errors.length, 2);
+  });
+
+  test('la fin du temps rend la copie', async (t) => {
+    const { page } = await open(t, { clock: true });
+    await page.evaluate(() => go('exam'));
+    await page.selectOption('#exam-t', '20');
+    await page.getByRole('button', { name: '📋 Commencer' }).click();
+    assert.equal(await page.locator('#exam-timer').textContent(), '20:00');
+    await reply(page);
+    await page.clock.fastForward('19:00');
+    assert.ok(await page.locator('#q-area').isVisible());
+    await page.clock.fastForward('01:01');
+    assert.equal(await page.locator('#r-score').textContent(), '1/20');
+    assert.ok(await page.locator('#res-box').isVisible());
+  });
+});
+
+describe('historique des erreurs', { concurrency: 4 }, () => {
+  test('plus de 30 erreurs sont conservées et s’affichent par tranches', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => {
+      const all = questionList(QDB).slice(0, 120);
+      all.forEach((q) => recordAnswer(q, (q.c + 1) % 4, false));
+      save();
+    });
+    await page.reload();
+    await page.evaluate(() => go('errors'));
+    assert.equal(await page.evaluate(() => state.errors.length), 120);
+    assert.equal(await page.locator('.err-item').count(), 50);
+    await page.locator('#err-more').click();
+    await page.locator('#err-more').click();
+    assert.equal(await page.locator('.err-item').count(), 120);
+    assert.equal(await page.locator('#err-more').count(), 0);
+    assert.ok(!(await page.locator('#err-list').textContent()).includes('undefined'));
+  });
+
+  test('toute la banque ratée tient dans le stockage du navigateur', async (t) => {
+    const { page } = await open(t);
+    const [saved, size] = await page.evaluate(() => {
+      for (const bank of [QDB, QDB_EN])
+        questionList(bank).forEach((q) => recordAnswer(q, (q.c + 1) % 4, false));
+      return [save(), localStorage.getItem('geo_state').length];
+    });
+    assert.equal(saved, true);
+    assert.ok(size < 2_500_000, `${size} caractères`);
+  });
+
+  test('une question ratée deux fois compte une fois et sort après une révision juste', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => startQuizWith([{ ...QDB[0][0][0], tid: 0, lvl: 0 }], 'express', 'Test'));
+    await reply(page, false);
+    await page.reload();
+    await page.evaluate(() => { go('errors'); startErrorQuiz(); });
+    await reply(page, false);
+    await page.reload();
+    await page.evaluate(() => go('errors'));
+    assert.equal(await page.locator('.err-item').count(), 1);
+    assert.equal(await page.locator('.ei-count').textContent(), 'ratée 2 fois');
+    await page.getByRole('button', { name: 'Réviser mes erreurs →' }).click();
+    await reply(page);
+    await page.reload();
+    await page.evaluate(() => go('errors'));
+    assert.ok(await page.locator('#err-empty').isVisible());
+    assert.equal(Object.keys((await stored(page)).sm2).length, 1);
+  });
+
+  test('un ancien historique avec doublons est repris', async (t) => {
+    const old = (wrong) => ({ uid: 'fr-01-040', q: 'x', opts: ['Ancien', 'b', 'c', 'd'], c: 1, wrong, tid: 1, lvl: 2, ts: 1 });
+    const { page } = await open(t, { saved: { errors: [old(0), old(0)] } });
+    await page.evaluate(() => go('errors'));
+    assert.equal(await page.locator('.err-item').count(), 1);
+    assert.match(await page.locator('.err-item').textContent(), /Votre réponse : Ancien/);
+  });
+});
+
+describe('sauvegarde', { concurrency: 4 }, () => {
+  test('un refus d’enregistrement est signalé, puis l’alerte disparaît', async (t) => {
+    const { page } = await open(t, { init: refuseStorage });
+    const notice = page.locator('#save-notice');
+    assert.ok(await notice.isHidden());
+    await page.evaluate(() => startTheme(0));
+    await reply(page);
+    assert.match(await notice.textContent(), /refuse d'enregistrer/);
+    // L'alerte doit rester visible quelle que soit la position dans la page.
+    await page.evaluate(() => scrollTo(0, document.body.scrollHeight));
+    const box = await notice.boundingBox();
+    assert.ok(box.y > 0 && box.y + box.height <= page.viewportSize().height);
+    const [download] = await Promise.all([
+      page.waitForEvent('download'),
+      page.getByRole('button', { name: 'Exporter ma progression' }).click(),
+    ]);
+    const exported = JSON.parse(await readFile(await download.path(), 'utf8'));
+    assert.equal(exported.stats.total, 1);
+    await page.evaluate(() => { window.refuser = false; });
+    await page.locator('#next-btn').click();
+    await reply(page);
+    assert.ok(await notice.isHidden());
+    assert.equal((await stored(page)).stats.total, 2);
+  });
+
+  test('une alerte fermée ne revient pas à chaque réponse', async (t) => {
+    const { page } = await open(t, { init: refuseStorage });
+    await page.evaluate(() => startTheme(0));
+    await reply(page);
+    await page.getByRole('button', { name: 'Fermer', exact: true }).click();
+    await page.locator('#next-btn').click();
+    await reply(page);
+    assert.ok(await page.locator('#save-notice').isHidden());
+  });
+
+  test('des données illisibles sont mises de côté au lieu d’être écrasées', async (t) => {
+    const { page } = await open(t, { raw: '{"stats":{"total":42' });
+    assert.match(await page.locator('#save-notice').textContent(), /n'a pas pu être lue/);
+    await page.evaluate(() => startTheme(0));
+    await reply(page);
+    assert.equal(await page.evaluate(() => localStorage.getItem('geo_state_illisible')), '{"stats":{"total":42');
+  });
+
+  test('un champ abîmé n’efface pas les autres', async (t) => {
+    const { page } = await open(t, {
+      saved: { errors: { mauvais: 1 }, progress: { '0_0': null, '0_1': { tid: 0, lvl: 1, score: 8, total: 10, done: true } }, stats: { total: 42, correct: 30 }, goal: 'Licence' },
+    });
+    await page.evaluate(() => startTheme(0));
+    await reply(page);
+    const data = await stored(page);
+    assert.equal(data.stats.total, 43);
+    assert.equal(data.progress['0_1'].done, true);
+    assert.equal(data.goal, 'Licence');
+  });
+
+  test('l’export puis l’import restituent la progression', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => { startTheme(0); state.goal = 'Réussir'; });
+    await reply(page, false);
+    const before = await stored(page);
+    const [download] = await Promise.all([page.waitForEvent('download'), page.evaluate(() => exportData())]);
+    const other = await open(t);
+    await other.page.evaluate(() => go('dashboard'));
+    await other.page.setInputFiles('#import-file-input', await download.path());
+    await other.page.waitForFunction(() => localStorage.getItem('geo_state'));
+    assert.deepEqual(await stored(other.page), before);
+    assert.match(other.dialogs.at(-1), /importée avec succès/);
+  });
+
+  test('deux onglets ne s’effacent pas l’un l’autre', async (t) => {
+    const { page, context } = await open(t);
+    const second = await context.newPage();
+    await second.goto(site);
+    await page.evaluate(() => startTheme(0));
+    await reply(page);
+    await second.waitForFunction(() => state.stats.total === 1);
+    await second.evaluate(() => startTheme(1));
+    await reply(second);
+    assert.equal((await stored(page)).stats.total, 2);
+  });
+});

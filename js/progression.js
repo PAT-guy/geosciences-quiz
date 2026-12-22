@@ -260,11 +260,6 @@ function exportData() {
     daily: state.daily,
     goal: state.goal,
   };
-  const blob = new Blob([JSON.stringify(data, null, 2)], {
-    type: "application/json",
-  });
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
   const d = new Date();
   const stamp =
     d.getFullYear() +
@@ -272,8 +267,18 @@ function exportData() {
     String(d.getMonth() + 1).padStart(2, "0") +
     "-" +
     String(d.getDate()).padStart(2, "0");
-  a.download = "geosciences_progression_" + stamp + ".json";
+  downloadText(
+    JSON.stringify(data, null, 2),
+    "geosciences_progression_" + stamp + ".json",
+    "application/json",
+  );
+}
+function downloadText(text, name, type = "text/plain") {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type }));
+  a.download = name;
   a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 60000);
 }
 function importData(file) {
   if (!file) return;
@@ -313,16 +318,21 @@ function importData(file) {
       )
     )
       return;
-    if (data.progress) state.progress = data.progress;
-    if (data.stats) state.stats = data.stats;
-    if (data.errors) state.errors = data.errors;
-    if (data.sm2) state.sm2 = data.sm2;
-    restoreQuestionHistory();
-    if (data.daily) state.daily = data.daily;
-    if (data.goal) state.goal = data.goal;
-    save();
+    try {
+      applySavedData(data);
+    } catch (err) {
+      alert("❌ Ce fichier est abîmé : l'import n'est pas complet.");
+      return;
+    }
+    const saved = save();
     updateHdrStats();
     buildDashboard();
+    if (!saved) {
+      alert(
+        "⚠️ Sauvegarde lue, mais le navigateur refuse de l'enregistrer. Elle sera perdue à la fermeture de la page.",
+      );
+      return;
+    }
     alert(
       "✅ Sauvegarde importée avec succès" +
         (data.exportDate

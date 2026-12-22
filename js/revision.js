@@ -1,22 +1,42 @@
+// Une question figure une seule fois dans l'historique : la rater de nouveau la
+// remet en tête et augmente son compteur.
 function addError(q, wrong, tid, lvl) {
-  const e = {
+  const same = (e) => (q.uid ? e.uid === q.uid : e.q === q.q);
+  const previous = state.errors.find(same);
+  state.errors = state.errors.filter((e) => !same(e));
+  state.errors.unshift({
     uid: q.uid,
     q: q.q,
     opts: q.opts,
     c: q.c !== undefined ? q.c : q.correct,
     e: q.e || q.expl || "",
     wrong,
+    wrongText: q.opts[wrong],
     tid,
     lvl,
     ts: Date.now(),
-  };
-  state.errors.unshift(e);
-  if (state.errors.length > 30) state.errors = state.errors.slice(0, 30);
+    n: (previous?.n || (previous ? 1 : 0)) + 1,
+  });
 }
-function buildErrors() {
+function removeError(q) {
+  state.errors = state.errors.filter((e) =>
+    q.uid ? e.uid !== q.uid : e.q !== q.q,
+  );
+}
+// L'énoncé, les propositions et l'explication se retrouvent dans la banque grâce
+// à l'uid. Ne pas les enregistrer permet un historique sans limite de nombre.
+function compactError(error) {
+  if (!error.uid || error.orphan) return error;
+  const { uid, tid, lvl, ts, n } = error;
+  const wrongText = error.wrongText ?? error.opts?.[error.wrong];
+  return { uid, wrongText, tid, lvl, ts, n };
+}
+const ERRORS_PAGE = 50;
+function buildErrors(limit = ERRORS_PAGE) {
   const el = document.getElementById("err-list");
   const em = document.getElementById("err-empty");
   const eb = document.getElementById("err-btns");
+  const en = state.lang === "en";
   if (!state.errors.length) {
     el.innerHTML = "";
     em.style.display = "block";
@@ -26,20 +46,30 @@ function buildErrors() {
   em.style.display = "none";
   eb.style.display = "flex";
   el.innerHTML = state.errors
+    .slice(0, limit)
     .map(
-      (e, i) => `
+      (e) => `
 <div class="err-item">
 <div class="ei-q">
-<strong>${THEMES[e.tid]?.icon || ""} ${THEMES[e.tid]?.name || "Thème " + e.tid}</strong><br>
+<strong>${THEMES[e.tid]?.icon || ""} ${THEMES[e.tid]?.name || (en ? "Topic " : "Thème ") + e.tid}</strong><br>
 ${e.q}<br>
-<span style="color:var(--wrong);font-size:.72rem">✗ Votre réponse : ${e.opts[e.wrong] || e.wrongText || "?"}</span><br>
-<span style="color:var(--correct);font-size:.72rem">✓ Bonne réponse : ${e.opts[e.c] || "?"}</span>
+<span style="color:var(--wrong);font-size:.72rem">✗ ${en ? "Your answer: " : "Votre réponse : "}${e.opts[e.wrong] || e.wrongText || "?"}</span><br>
+<span style="color:var(--correct);font-size:.72rem">✓ ${en ? "Correct answer: " : "Bonne réponse : "}${e.opts[e.c] || "?"}</span>
 ${e.e ? `<br><span style="font-size:.71rem;color:var(--muted);font-style:italic">${e.e}</span>` : ""}
 </div>
-<div class="ei-meta">${LEVELS[e.lvl]?.name || "?"}<br><span style="font-size:.58rem">${new Date(e.ts).toLocaleDateString("fr-FR")}</span></div>
+<div class="ei-meta">${LEVELS[e.lvl]?.name || "?"}<br><span style="font-size:.58rem">${new Date(e.ts).toLocaleDateString(en ? "en-GB" : "fr-FR")}</span>${e.n > 1 ? `<br><span class="ei-count">${en ? `missed ${e.n} times` : `ratée ${e.n} fois`}</span>` : ""}</div>
 </div>`,
     )
     .join("");
+  const left = state.errors.length - limit;
+  if (left > 0) {
+    const more = document.createElement("button");
+    more.id = "err-more";
+    more.className = "btn-s";
+    more.textContent = en ? `Show more (${left})` : `Afficher la suite (${left})`;
+    more.onclick = () => buildErrors(limit + ERRORS_PAGE);
+    el.append(more);
+  }
 }
 function startErrorQuiz() {
   if (!state.errors.length) {
@@ -100,7 +130,9 @@ function restoreQuestionHistory() {
   const byUid = new Map(questions.map((q) => [q.uid, q]));
   state.errors = state.errors.flatMap((error) => {
     const current = byUid.get(error.uid);
-    if (!current) return [error];
+    // Question retirée de la banque : la garder si son texte a été enregistré.
+    if (!current)
+      return Array.isArray(error.opts) ? [{ ...error, orphan: true }] : [];
     const chosen = error.wrongText ?? error.opts?.[error.wrong];
     if (!chosen) return [];
     const wrong = current.opts.findIndex((o) => sameOption(o, chosen));
@@ -109,6 +141,15 @@ function restoreQuestionHistory() {
     if (wrong >= 0) return [{ ...error, ...current, wrong, wrongText: chosen }];
     // Choix reformulé depuis : garder la question à revoir et le texte choisi.
     return [{ ...error, ...current, wrong: -1, wrongText: chosen }];
+  });
+  // Les anciens historiques peuvent contenir plusieurs fois la même question.
+  // Le plus récent est en tête : le garder et cumuler les compteurs.
+  const kept = new Map();
+  state.errors = state.errors.filter((error) => {
+    const first = error.uid && kept.get(error.uid);
+    if (first) first.n = (first.n || 1) + (error.n || 1);
+    else if (error.uid) kept.set(error.uid, error);
+    return !first;
   });
   // Les anciennes clés tronquées peuvent désigner plusieurs questions.
   // Garder leur échéance, sans attribuer une réussite à la mauvaise question.

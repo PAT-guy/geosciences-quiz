@@ -10,32 +10,114 @@ let state = {
   daily: { date: "", tid: 0, done: false, streak: 0 },
   goal: "",
 };
+// Renvoie false quand le navigateur refuse l'enregistrement (stockage bloqué ou
+// plein) : l'utilisateur est alors prévenu et peut exporter sa progression.
 function save() {
   try {
     localStorage.setItem(
       "geo_state",
       JSON.stringify({
         progress: state.progress,
-        errors: state.errors,
+        errors: state.errors.map(compactError),
         sm2: state.sm2,
         stats: state.stats,
         daily: state.daily,
         goal: state.goal,
       }),
     );
-  } catch (e) {}
+  } catch (e) {
+    showSaveNotice("refus");
+    return false;
+  }
+  hideSaveNotice("refus");
+  return true;
 }
 function load() {
+  let raw = null;
   try {
-    const d = JSON.parse(localStorage.getItem("geo_state") || "{}");
-    if (d.progress) state.progress = d.progress;
-    if (d.errors) state.errors = d.errors;
-    if (d.sm2) state.sm2 = d.sm2;
-    restoreQuestionHistory();
-    if (d.stats) state.stats = d.stats;
-    if (d.daily) state.daily = d.daily;
-    if (d.goal) state.goal = d.goal;
+    raw = localStorage.getItem("geo_state");
   } catch (e) {}
+  if (!raw) return;
+  try {
+    applySavedData(JSON.parse(raw));
+  } catch (e) {
+    // Le prochain enregistrement écraserait ces données : en garder une copie.
+    console.error("Sauvegarde illisible :", e);
+    try {
+      localStorage.setItem("geo_state_illisible", raw);
+    } catch (e2) {}
+    showSaveNotice("illisible", raw);
+  }
+}
+// Chaque champ est contrôlé séparément, pour qu'un champ abîmé n'entraîne pas la
+// perte des autres. Sert au chargement, à l'import et aux onglets multiples.
+function applySavedData(data) {
+  const isRecord = (v) => !!v && typeof v === "object" && !Array.isArray(v);
+  if (!isRecord(data)) throw new TypeError("sauvegarde sans objet racine");
+  for (const key of ["progress", "sm2"])
+    if (isRecord(data[key]))
+      state[key] = Object.fromEntries(
+        Object.entries(data[key]).filter(([, value]) => isRecord(value)),
+      );
+  for (const key of ["stats", "daily"])
+    if (isRecord(data[key])) state[key] = data[key];
+  if (Array.isArray(data.errors)) state.errors = data.errors.filter(isRecord);
+  if (typeof data.goal === "string") state.goal = data.goal;
+  restoreQuestionHistory();
+}
+// Un autre onglet a enregistré : reprendre ses données, sinon le prochain
+// enregistrement de cet onglet effacerait la progression faite là-bas.
+window.addEventListener("storage", (event) => {
+  if (event.key !== "geo_state" || !event.newValue) return;
+  try {
+    applySavedData(JSON.parse(event.newValue));
+    updateHdrStats();
+  } catch (e) {
+    console.error("Synchronisation entre onglets impossible :", e);
+  }
+});
+
+let saveNotice = { kind: null, dismissed: false };
+function showSaveNotice(kind, raw) {
+  if (saveNotice.kind === kind || (kind === "refus" && saveNotice.dismissed))
+    return;
+  let en = state.lang === "en";
+  try {
+    // Au chargement, la langue choisie n'est pas encore appliquée.
+    en = en || localStorage.getItem("lang") === "en";
+  } catch (e) {}
+  saveNotice.kind = kind;
+  const refused = kind === "refus";
+  document.getElementById("save-notice-text").textContent = refused
+    ? en
+      ? "Your browser is refusing to save your progress. It will be lost when you close this page: export it to keep it."
+      : "Votre navigateur refuse d'enregistrer votre progression. Elle sera perdue à la fermeture de la page : exportez-la pour la conserver."
+    : en
+      ? "Your saved progress could not be read in full. Download the original data before it is replaced, or import a backup from the dashboard."
+      : "Votre progression enregistrée n'a pas pu être lue en entier. Téléchargez les données d'origine, ou importez une sauvegarde depuis le tableau de bord.";
+  const action = document.getElementById("save-notice-action");
+  action.textContent = refused
+    ? en
+      ? "Export my progress"
+      : "Exporter ma progression"
+    : en
+      ? "Download the data"
+      : "Télécharger les données";
+  action.onclick = refused
+    ? exportData
+    : () => downloadText(raw, "geosciences_donnees_illisibles.txt");
+  const close = document.getElementById("save-notice-close");
+  close.textContent = en ? "Close" : "Fermer";
+  close.onclick = () => {
+    if (refused) saveNotice.dismissed = true;
+    hideSaveNotice(kind);
+  };
+  document.getElementById("save-notice").hidden = false;
+}
+function hideSaveNotice(kind) {
+  if (saveNotice.kind !== kind) return;
+  saveNotice.kind = null;
+  document.getElementById("save-notice").hidden = true;
 }
 function go(sec) {
   stopExamTimer();

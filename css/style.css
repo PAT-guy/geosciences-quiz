@@ -2460,3 +2460,26 @@ header, .hero { background: #112f36; }
 .equipment-details { margin: 0 16px 16px; border-top: 1px solid var(--lt-border); }
 .equipment-details dl { grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); }
 .equipment-details dd { font-size:.92rem; line-height:1.6; }
+
+.save-notice {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  z-index: 450;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 12px 14px;
+  border: 2px solid var(--wrong);
+  border-radius: 8px;
+  background: var(--card-bg);
+  color: var(--ink);
+}
+.save-notice[hidden] { display: none; }
+.save-notice p { flex: 1 1 260px; margin: 0; font-size: .9rem; line-height: 1.4; }
+.ei-count { font-size: .62rem; color: var(--wrong); }
+#err-more { display: block; margin: 12px auto 0; }

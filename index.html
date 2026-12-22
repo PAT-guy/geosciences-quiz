@@ -92,6 +92,11 @@
 <div id="sb-overlay" onclick="closeSB()"></div>
 <div class="content-area" id="content-area-top" tabindex="-1">
 
+<div id="save-notice" class="save-notice" role="alert" hidden>
+  <p id="save-notice-text"></p>
+  <button class="btn-s" id="save-notice-action"></button>
+  <button class="btn-s" id="save-notice-close"></button>
+</div>
 <main id="main-content">
 
 <!-- HOME -->
@@ -371,7 +376,7 @@
 <div id="s-errors" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
   <p class="sec-hdr">📜 Historique des erreurs</p>
-  <p class="sec-sub">Vos 30 dernières questions ratées — avec la bonne réponse affichée</p>
+  <p class="sec-sub">Vos questions ratées, avec la bonne réponse. Une question quitte la liste quand vous y répondez juste dans « Réviser mes erreurs ».</p>
   <div id="err-list"></div>
   <div id="err-empty" style="display:none;text-align:center;padding:32px;color:var(--muted);font-style:italic">Aucune erreur enregistrée. Continuez à pratiquer !</div>
   <div id="err-btns" style="margin-top:12px;display:none;gap:9px;flex-wrap:wrap">
