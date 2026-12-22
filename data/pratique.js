@@ -360,5 +360,119 @@ const EQUIPMENT_DETAILS = {
         "Insert blanks to monitor contamination, reference materials to check accuracy and duplicates to assess repeatability. Review these results before interpolating grades into a deposit model."
       ]
     ]
+  },
+  "10": {
+    "fr": [
+      [
+        "Choisir le relevé",
+        "Une boussole-clinomètre mesure l’orientation d’un plan ou d’une ligne. Une station totale, un scanner laser ou une acquisition photogrammétrique peuvent documenter une géométrie plus vaste, à condition de disposer de repères de contrôle."
+      ],
+      [
+        "Noter une convention",
+        "En notation direction de pendage / pendage, 120°/35° décrit une surface inclinée de 35° vers l’azimut 120°. Sa direction horizontale, ou direction du banc, est 030°–210°. Consigner le nord utilisé et la correction éventuelle de déclinaison."
+      ],
+      [
+        "Contrôler la mesure",
+        "Poser une plaquette sur une surface représentative et mesurer plusieurs fois. Éloigner le matériel métallique et comparer les lectures. Une différence locale peut traduire la rugosité, un pli ou une perturbation magnétique."
+      ],
+      [
+        "Passer à l’interprétation",
+        "Reporter les plans et les linéations sur un canevas stéréographique avec une convention de projection explicitée. Des stries donnent une direction de glissement. Le sens nécessite des indicateurs cinématiques complémentaires."
+      ]
+    ],
+    "en": [
+      [
+        "Choose a survey",
+        "A compass-clinometer measures plane or line orientation. A total station, laser scanner or photogrammetric survey can document larger geometries when suitable control points are available."
+      ],
+      [
+        "Record a convention",
+        "In dip direction / dip notation, 120°/35° describes a surface inclined 35° toward azimuth 120°. Its horizontal strike is 030°–210°. Record the north reference and any declination correction."
+      ],
+      [
+        "Check the measurement",
+        "Place a flat board against a representative surface and repeat readings. Keep metal away and compare results. Local differences may reflect roughness, folding or magnetic interference."
+      ],
+      [
+        "Interpret the survey",
+        "Plot planes and lineations on a stereonet using an explicit projection convention. Striations give a slip direction. Movement sense requires additional kinematic indicators."
+      ]
+    ]
+  },
+  "15": {
+    "fr": [
+      [
+        "Choisir les capteurs",
+        "Un extensomètre suit l’ouverture entre deux points. Une station totale ou un GNSS de suivi mesure des positions. Un inclinomètre localise des déplacements en profondeur. Associer les capteurs à un modèle géologique du mouvement."
+      ],
+      [
+        "Calculer une vitesse moyenne",
+        "Un repère passant de 12 à 18 mm de déplacement en trois jours présente une vitesse moyenne de 2 mm/j sur cet intervalle. Conserver les dates, les unités et le référentiel commun avant de comparer plusieurs séries."
+      ],
+      [
+        "Contrôler une accélération apparente",
+        "Vérifier la stabilité des repères, la précision, les changements d’instrument et la fréquence des acquisitions. Une vitesse calculée sur un intervalle court peut amplifier le bruit. Croiser les déplacements avec les pressions d’eau et les observations de terrain."
+      ],
+      [
+        "Relier mesure et décision",
+        "Les seuils d’alerte et les actions associées sont définis pour le site par les responsables compétents. Une interprétation prend en compte l’évolution, les mécanismes possibles et l’exposition des personnes et des infrastructures."
+      ]
+    ],
+    "en": [
+      [
+        "Choose sensors",
+        "An extensometer tracks separation between two points. Monitoring total stations or GNSS measure positions. Inclinometers locate displacement at depth. Match sensors to a geological model of movement."
+      ],
+      [
+        "Calculate average velocity",
+        "A marker moving from 12 to 18 mm displacement over three days has an average velocity of 2 mm/day for that interval. Keep dates, units and a common reference frame before comparing time series."
+      ],
+      [
+        "Check apparent acceleration",
+        "Verify reference stability, precision, instrument changes and acquisition frequency. Velocities calculated over short intervals can amplify noise. Compare displacement with water pressures and field observations."
+      ],
+      [
+        "Link measurements to decisions",
+        "Alert thresholds and associated actions are defined for the site by competent responsible personnel. Interpretation considers trends, possible mechanisms and exposure of people and infrastructure."
+      ]
+    ]
+  },
+  "20": {
+    "fr": [
+      [
+        "Préparer la collecte",
+        "Associer carte hors ligne, récepteur GNSS, carnet, appareil photo et matériel adapté aux observations prévues. Prévoir des identifiants uniques pour relier station, photographie, mesure et prélèvement autorisé."
+      ],
+      [
+        "Lire une position",
+        "Noter les coordonnées avec leur système de référence et le type de hauteur utilisé. Une hauteur GNSS ellipsoïdale demande un modèle de géoïde approprié pour être convertie en altitude orthométrique. Vérifier les unités et la qualité annoncée du positionnement."
+      ],
+      [
+        "Documenter un échantillon",
+        "Consigner la lithologie, le contexte, l’altération et l’orientation si elle intervient dans l’analyse. Photographier l’emplacement puis le détail avec une échelle dans le plan observé. Marquer l’orientation avant le prélèvement lorsque le protocole le demande."
+      ],
+      [
+        "Contrôler au retour",
+        "Vérifier la correspondance des étiquettes, du carnet et des photographies avant de préparer les analyses. Sauvegarder les données, conserver les fichiers originaux et signaler les positions interprétées à distance ainsi que leur incertitude."
+      ]
+    ],
+    "en": [
+      [
+        "Prepare collection",
+        "Combine an offline map, GNSS receiver, notebook, camera and equipment suited to planned observations. Use unique identifiers linking station, photograph, measurement and authorized sample."
+      ],
+      [
+        "Read a position",
+        "Record coordinates with their reference system and height type. A GNSS ellipsoidal height requires an appropriate geoid model for conversion to orthometric elevation. Check units and reported positioning quality."
+      ],
+      [
+        "Document a sample",
+        "Record lithology, context, alteration and orientation where relevant to analysis. Photograph the location and then detail with a scale in the observed plane. Mark orientation before sampling when required by the protocol."
+      ],
+      [
+        "Check after fieldwork",
+        "Verify labels against notes and photographs before analytical preparation. Back up data, keep original files and flag remotely interpreted locations and their uncertainty."
+      ]
+    ]
   }
 };
