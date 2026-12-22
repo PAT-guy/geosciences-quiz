@@ -53,7 +53,7 @@ QDB[11] = {
       "q": "L'environnement de dépôt deltaïque se subdivise en :",
       "opts": [
         "La plaine deltaïque, le front deltaïque et le prodelta",
-        "Foreshore, shoreface et offshore, subdivisions typiques d'une plage sans influence fluviatile",
+        "L’avant-plage, la plage et la dune littorale",
         "Talus continental, pied de talus et plaine abyssale",
         "Tidal flat, lagune et récif, environnements caractéristiques d'une plateforme carbonatée à marée"
       ],
@@ -78,8 +78,8 @@ QDB[11] = {
       "opts": [
         "Environ 1 m par 1 000 ans (bassin margino-littoral)",
         "Environ 10 m par 1 000 ans (delta actif)",
-        "Généralement 1 à 10 cm par 1 000 ans (sédimentation pélagique)",
-        "Environ 1 mm par 1 000 ans (désert abyssal aride)"
+        "Environ 1 à 10 cm par 1 000 ans (pélagique)",
+        "Environ 0,001 mm par 1 000 ans (désert abyssal)"
       ],
       "c": 2,
       "e": "La sédimentation pélagique est très lente (~1–10 cm/ka) ; les deltas peuvent atteindre 1–10 m/ka."
@@ -90,8 +90,8 @@ QDB[11] = {
       "opts": [
         "La précipitation de silice dissoute provenant de la dissolution du quartz détritique",
         "L'apport direct de silice d'origine volcanique, transportée en suspension jusque dans le bassin",
-        "La compaction mécanique uniquement, resserrant les grains sans aucune précipitation chimique",
-        "La précipitation primaire de silice marine, directement lors du dépôt du sédiment détritique"
+        "La fusion partielle des grains de feldspath au contact d’une intrusion",
+        "L’accumulation d’argiles détritiques transportées par les courants de fond"
       ],
       "c": 0,
       "e": "La diagenèse de quartz (dissolution–précipitation) et la transformation des smectites en illites libèrent de la silice qui cimente les grès."
@@ -113,7 +113,7 @@ QDB[11] = {
       "q": "Les faciès d'estran (intertidal) se distinguent par :",
       "opts": [
         "Un courant unidirectionnel continu, sans alternance entre marée montante et marée descendante",
-        "Des dépôts exclusivement fins, argileux, sans jamais de sable ni de structures de courant",
+        "Une direction de courant constante avec grandes dunes et dépôts sans argile",
         "Une double direction de courant avec rides bidirectionnelles et émersions périodiques",
         "Une absence quasi totale de structures sédimentaires, la bioturbation homogénéisant tout le dépôt"
       ],
@@ -164,7 +164,7 @@ QDB[11] = {
       "opts": [
         "La précipitation chimique directe de minéraux dissous dans l'eau de mer",
         "L'accumulation et la cimentation de fragments de roches ou minéraux préexistants",
-        "Le refroidissement lent d'un magma en profondeur",
+        "La cristallisation des minéraux d’un magma refroidi en profondeur",
         "La recristallisation sous pression et température élevées"
       ],
       "c": 1,
@@ -175,8 +175,8 @@ QDB[11] = {
       "q": "Selon le principe de superposition énoncé par Nicolas Sténon, dans une série sédimentaire non déformée :",
       "opts": [
         "Les couches les plus anciennes se trouvent à la base, les plus récentes au sommet",
-        "Les couches les plus anciennes se trouvent toujours au sommet de la série",
-        "L'âge des couches ne peut être déterminé qu'avec des isotopes radioactifs",
+        "Les couches les plus récentes se trouvent à la base, les plus anciennes au sommet",
+        "Les couches les plus épaisses se trouvent à la base, les plus minces au sommet",
         "Toutes les couches d'une série se sont déposées simultanément"
       ],
       "c": 0,
@@ -188,8 +188,8 @@ QDB[11] = {
       "opts": [
         "Un unique chenal sinueux, à faible charge de fond et méandres bien développés",
         "Un réseau de chenaux instables séparés par des barres, à forte charge sédimentaire grossière",
-        "Une plaine totalement dépourvue de charge sédimentaire transportée par le courant",
-        "Un cours d'eau souterrain, sans aucune expression morphologique de surface"
+        "Un chenal unique et sinueux bordé de levées, à forte charge argileuse en suspension",
+        "Un réseau de chenaux stables séparés par des îles végétalisées, à faible énergie"
       ],
       "c": 1,
       "e": "Les rivières tressées se développent avec une forte pente et une charge grossière abondante, formant un réseau de chenaux divergents et convergents autour de barres sableuses ou graveleuses."
@@ -201,7 +201,7 @@ QDB[11] = {
         "Une pente douce au vent et une pente raide sous le vent",
         "Une pente raide au vent et une pente douce sous le vent",
         "Deux pentes identiques et parfaitement symétriques, quelle que soit la direction du vent",
-        "Aucune pente mesurable, la dune formant une surface parfaitement plane et horizontale"
+        "Deux pentes douces de même inclinaison"
       ],
       "c": 0,
       "e": "Le vent érode et transporte le sable sur la pente douce au vent ; le sédiment s'accumule puis avalanche sur la pente raide sous le vent (angle de repos ~30-34°), ce qui fait migrer progressivement la dune."
@@ -211,7 +211,7 @@ QDB[11] = {
       "q": "Un till glaciaire se distingue des autres sédiments détritiques par :",
       "opts": [
         "Un tri granulométrique parfait, tous les grains présentant une taille strictement identique",
-        "Une absence totale de sédiment, la glace occupant seule tout le volume observé",
+        "Un mélange bien trié de sables arrondis, déposé par le vent en avant du glacier",
         "Un mélange non trié de blocs, graviers, sables et argiles, déposé directement par la glace",
         "Une stratification fine et régulière, typique d'un dépôt lacustre calme et profond"
       ],
@@ -246,7 +246,7 @@ QDB[11] = {
       "uid": "fr-11-021",
       "q": "Les roches évaporitiques (comme le gypse ou le sel gemme) se forment par :",
       "opts": [
-        "La précipitation de sels lorsque l’évaporation concentre l’eau",
+        "La précipitation de sels dans une eau qui s’évapore",
         "L'accumulation de débris de coquilles dans un lagon peu profond",
         "Le refroidissement d'une lave basaltique au contact de l'eau de mer",
         "La fonte de glaciers continentaux libérant des sédiments fins"
@@ -296,7 +296,7 @@ QDB[11] = {
       "opts": [
         "Une transgression marine rapide, submergeant brutalement la plateforme continentale",
         "Un comblement progressif entre deux surfaces d'inondation marine",
-        "Un maximum d'inondation marquant l'arrêt de toute progradation côtière significative",
+        "Un approfondissement progressif entre deux surfaces d’érosion fluviatile",
         "Un changement brutal de source sédimentaire, sans rapport avec le niveau marin relatif"
       ],
       "c": 1,
@@ -307,7 +307,7 @@ QDB[11] = {
       "q": "La loi de Walther stipule que :",
       "opts": [
         "Dans une succession concordante sans hiatus majeur, des faciès superposés peuvent représenter des milieux initialement adjacents",
-        "Les sédiments les plus anciens sont toujours situés à la base, indépendamment de toute déformation",
+        "Dans une succession marquée par une discordance, des faciès superposés représentent des milieux qui étaient voisins",
         "La compaction mécanique est strictement proportionnelle à la profondeur d'enfouissement atteinte",
         "Les faciès présentant la même couleur partagent nécessairement le même âge de dépôt"
       ],
@@ -342,7 +342,7 @@ QDB[11] = {
       "uid": "fr-11-029",
       "q": "La bioturbation intensive (indice BI = 5–6) dans les sédiments implique :",
       "opts": [
-        "Un environnement anoxique dépourvu de toute vie benthique, empêchant toute bioturbation",
+        "Une sédimentation très rapide, qui empêche les organismes de fouir le fond",
         "Une haute énergie hydrodynamique détruisant mécaniquement les laminations sans intervention biologique",
         "Une profondeur d'eau inférieure à 10 mètres, limite habituelle de la zone photique benthique",
         "Une bioturbation intense, sans démontrer à elle seule une oxygénation permanente"
@@ -368,9 +368,9 @@ QDB[11] = {
       "uid": "fr-11-031",
       "q": "La porosité secondaire d'un réservoir sédimentaire résulte de :",
       "opts": [
-        "L'espace intergranulaire initial, hérité directement du dépôt du sédiment sans transformation",
+        "Des processus de dépôt comme le tri des grains ou l’arrangement initial des particules",
         "Des processus post-dépôt comme la dissolution de grains ou de ciment, ou la fracturation",
-        "La taille moyenne des grains du sédiment, indépendamment de tout processus diagénétique ultérieur",
+        "Des processus de cimentation comme la croissance du quartz ou de la calcite",
         "La compaction mécanique, qui augmente systématiquement le volume poreux disponible après enfouissement"
       ],
       "c": 1,
@@ -382,7 +382,7 @@ QDB[11] = {
       "opts": [
         "La composition en quartz, feldspath et lithoclastes, comme pour les grès",
         "La texture de dépôt : présence de boue carbonatée et jointure des grains",
-        "La teneur en argile uniquement, indépendamment de la texture des grains carbonatés",
+        "La composition chimique : rapport calcium/magnésium et teneur en fer",
         "La couleur de la roche telle qu'elle est observée sur le terrain, en affleurement"
       ],
       "c": 1,
@@ -406,8 +406,8 @@ QDB[11] = {
       "opts": [
         "Un embouchure envahie par la mer où se mêlent influences fluviales et marines",
         "Une absence totale d'eau salée dans le système, quelle que soit la marée observée",
-        "Une formation qui n'existe qu'en climat aride et chaud, jamais ailleurs",
-        "Un caractère strictement continental, totalement dépourvu de toute influence marine"
+        "Une avancée du littoral vers le large sous l’effet d’apports fluviaux abondants",
+        "Une étendue d’eau douce fermée, alimentée par la fonte d’un glacier"
       ],
       "c": 0,
       "e": "Dans un estuaire, la marée et les courants marins remanient les apports fluviatiles, alors qu'un delta prograde vers le large car les apports fluviatiles excèdent le remaniement marin."
@@ -430,7 +430,7 @@ QDB[11] = {
       "opts": [
         "Lors d'une remontée rapide du niveau marin relatif, juste après la surface d'inondation maximale",
         "Pendant le bas niveau et le début de la remontée du niveau relatif, après la chute",
-        "Uniquement lors des périodes de niveau marin haut et parfaitement stable dans le temps",
+        "Pendant le haut niveau et le ralentissement de la montée du niveau relatif, avant la chute",
         "Indépendamment de toute variation du niveau marin, sous un contrôle strictement tectonique local"
       ],
       "c": 1,
@@ -442,8 +442,8 @@ QDB[11] = {
       "opts": [
         "Un mélange où la matrice soutient les éléments",
         "Une absence totale de sédiment transporté au sein de l'écoulement",
-        "Un dépôt limité aux seuls contextes continentaux arides, jamais marins",
-        "Une vitesse d'écoulement toujours supérieure à celle d'un courant de turbidité"
+        "Un dépôt où les grains retombent un à un",
+        "Un écoulement dilué soutenu par la turbulence"
       ],
       "c": 0,
       "e": "Le debris flow est un écoulement cohésif à haute concentration en sédiment, soutenu par la résistance de la matrice ; le courant de turbidité, lui, est turbulent et dilué, le support des grains étant assuré par la turbulence du fluide."
@@ -454,8 +454,8 @@ QDB[11] = {
       "opts": [
         "La collision de deux plaques continentales et l'empilement de nappes de charriage",
         "L'extension crustale et l'amincissement lithosphérique, générant subsidence et dépôt syn-rift",
-        "La subduction d'une plaque océanique sous une plaque continentale, sans aucune extension",
-        "Le déplacement décrochant pur le long d'une faille transformante, sans subsidence associée"
+        "Le poids d’une chaîne de montagnes et la flexion lithosphérique, générant un avant-pays",
+        "Le refroidissement d’une croûte océanique ancienne et sa subduction, générant une fosse"
       ],
       "c": 1,
       "e": "L'extension crustale amincit la lithosphère, crée des failles normales et une subsidence mécanique (phase syn-rift), suivie d'une subsidence thermique post-rift lors du refroidissement."
@@ -479,7 +479,7 @@ QDB[11] = {
         "Des cycles annuels de dépôt lorsque l’origine saisonnière est démontrée",
         "Des cycles de marée bi-journaliers, comparables au rythme d'alternance flot-jusant",
         "Des impacts météoritiques répétés frappant régulièrement le fond du lac",
-        "Une phase unique de dépôt, sans aucune répétition cyclique dans le temps"
+        "Des cycles de marée semi-diurnes lorsque l’influence marine est démontrée"
       ],
       "c": 0,
       "e": "Chaque varve représente typiquement une année : un lit clair (apport printemps-été, parfois production biogène) et un lit sombre plus fin et riche en matière organique (dépôt hivernal sous couvert de glace)."
@@ -491,7 +491,7 @@ QDB[11] = {
         "V = g × r × ρs, une relation linéaire simplifiée ignorant la viscosité du fluide",
         "V = r × µ / ρf, une expression incorrecte mêlant rayon et viscosité sans le terme de gravité",
         "V = g × (ρs−ρf) / µ, une relation qui omet la dépendance au carré du rayon de la particule",
-        "V = 2r²g(ρs−ρf) / 9µ — la vitesse de chute est proportionnelle au carré du rayon de la particule"
+        "V = 2r²g(ρs−ρf) / 9µ, soit une vitesse proportionnelle au carré du rayon de la particule"
       ],
       "c": 3,
       "e": "La loi de Stokes explique pourquoi les argiles (r~1 µm) sédimentent lentement et les sables (r~100 µm) rapidement."
@@ -502,7 +502,7 @@ QDB[11] = {
       "opts": [
         "Une diagenèse superficielle précoce, distincte de celle d’enfouissement",
         "La mésogénèse est systématiquement plus récente dans le temps géologique que l'éogénèse",
-        "L'éogénèse implique uniquement la compaction mécanique, sans aucune dissolution ni cimentation",
+        "Une diagenèse profonde et chaude, antérieure à celle de surface",
         "La mésogénèse opère précisément à l'interface eau-sédiment, dès les tout premiers centimètres"
       ],
       "c": 0,
@@ -512,7 +512,7 @@ QDB[11] = {
       "uid": "fr-11-043",
       "q": "La cimentation carbonatée précoce dans les sédiments marins peut indiquer :",
       "opts": [
-        "Une température élevée uniquement, typique d'un enfouissement profond en contexte orogénique",
+        "L’arrivée de saumures acides qui favorise la dissolution des coquilles aragonitiques",
         "Une profondeur d'enfouissement supérieure à 5 km, où la pression lithostatique favorise la précipitation",
         "Un environnement fluviatile d'eau douce, favorable à la précipitation rapide de calcite pédogénétique",
         "La présence de méthane biogène qui favorise la précipitation de carbonates authigènes"
@@ -524,8 +524,8 @@ QDB[11] = {
       "uid": "fr-11-044",
       "q": "La classification de Folk (1954) pour les grès utilise :",
       "opts": [
-        "Un diagramme de Pettijohn uniquement, fondé sur la maturité texturale et non la composition",
-        "La taille des grains comme seul critère, indépendamment de la composition minéralogique du grès",
+        "Un diagramme binaire Na-K pour nommer les grès selon leur alcalinité",
+        "Une échelle de couleurs pour nommer les grès selon leur oxydation",
         "Un diagramme ternaire Q-F-L pour nommer les grès selon leur composition",
         "La teneur en carbonate comme critère principal, à la manière de la classification de Dunham"
       ],
@@ -536,7 +536,7 @@ QDB[11] = {
       "uid": "fr-11-045",
       "q": "La diagenèse des argiles en profondeur (>80°C) convertit principalement :",
       "opts": [
-        "La kaolinite en chlorite uniquement, sans transformation notable des minéraux gonflants",
+        "L’illite en smectite, absorbant de l’eau et de la silice avec diminution de la compaction",
         "La calcite en dolomite par substitution progressive du calcium par le magnésium",
         "La pyrite en marcasite, deux polymorphes de sulfure de fer de même composition chimique",
         "La smectite en illite, libérant de l'eau et de la silice avec augmentation de la compaction"
@@ -549,7 +549,7 @@ QDB[11] = {
       "q": "Les cycles de Milankovitch dans les sédiments marins sont identifiables par :",
       "opts": [
         "Des variations cycliques du %CaCO₃, de la couleur et de la susceptibilité magnétique à 21, 41 et 100 ka",
-        "Des variations cycliques de la porosité uniquement, sans expression dans la composition chimique",
+        "Des variations irrégulières de l’épaisseur des turbidites et de la taille des galets à 1, 5 et 12 Ma",
         "Des séquences de Bouma répétitives, identiques à celles observées dans les dépôts turbiditiques",
         "Des cycles de turbidites empilées, contrôlés par la fréquence des glissements gravitaires sous-marins"
       ],
@@ -562,7 +562,7 @@ QDB[11] = {
       "opts": [
         "Des saumures denses riches en Mg²⁺, s'infiltrant gravitairement sous une plateforme carbonatée évaporitique",
         "Un apport volcanique direct de magnésium par altération de cendres interstratifiées dans les carbonates",
-        "Une précipitation directe de dolomite depuis l'eau de mer normale, sans étape diagénétique tardive",
+        "Des eaux météoriques douces pauvres en Mg²⁺, s’infiltrant sous une plaine alluviale en climat humide",
         "Une diagenèse à très haute température (>200°C), typique de l'enfouissement profond en bassin"
       ],
       "c": 0,
@@ -572,7 +572,7 @@ QDB[11] = {
       "uid": "fr-11-048",
       "q": "Le paradoxe de la dolomie (dolomite problem) réside dans le fait que :",
       "opts": [
-        "La dolomite ne se forme qu'en zone profonde, sous forte pression et température élevée",
+        "La dolomite est rare dans les roches anciennes mais précipite en abondance dans les mers actuelles",
         "La dolomite est plus soluble que la calcite, ce qui empêcherait sa préservation à long terme",
         "La dolomite est courante dans les roches anciennes mais précipite rarement dans les mers actuelles",
         "La dolomite n'existe pas dans les roches métamorphiques, contrairement à la calcite recristallisée"
@@ -586,10 +586,10 @@ QDB[11] = {
       "uid": "fr-11-049",
       "q": "Dans un point bar de rivière méandriforme, la granulométrie évolue typiquement :",
       "opts": [
-        "De façon totalement aléatoire, sans aucune tendance granulométrique verticale identifiable dans la série",
+        "En un granoclassement croissant vers le sommet (coarsening-upward), des argiles basales au gravier sommital",
         "En un granoclassement décroissant vers le sommet (fining-upward), du gravier basal aux argiles sommitales",
         "En un granoclassement croissant vers le sommet (coarsening-upward), des argiles basales au sable grossier sommital",
-        "Uniquement en sable homogène et bien trié, sans variation verticale ni latérale notable"
+        "En une alternance régulière de sables et de graviers (rythmique), sans tendance de la base au sommet"
       ],
       "c": 1,
       "e": "La migration latérale du chenal dépose la charge de fond grossière à la base (lag) puis des sables à stratification entrecroisée décroissante, coiffés par des argiles de levée/plaine d'inondation en fining-upward."
@@ -599,9 +599,9 @@ QDB[11] = {
       "q": "Un empilement rétrogradant (retrogradational parasequence set) en stratigraphie séquentielle indique que :",
       "opts": [
         "Le taux de création d'accommodation excède l'apport sédimentaire, chaque paraséquence reculant vers le continent",
-        "Le taux d'apport sédimentaire excède systématiquement et durablement le taux de création d'accommodation disponible",
+        "Le taux d’apport sédimentaire excède la création d’accommodation, chaque paraséquence avançant vers le bassin",
         "L'accommodation et l'apport sédimentaire restent rigoureusement égaux et constants tout au long du temps",
-        "Il n'existe aucune relation causale entre l'accommodation disponible et l'empilement des paraséquences observées"
+        "L’apport sédimentaire excède la création d’accommodation, chaque paraséquence avançant vers le bassin"
       ],
       "c": 0,
       "e": "Un empilement rétrogradant traduit un rapport accommodation/apport supérieur à 1 (typique du TST) : la ligne de rivage recule vers le continent et chaque paraséquence se dépose en position plus interne que la précédente."
@@ -611,7 +611,7 @@ QDB[11] = {
       "q": "Le Net-to-Gross (N/G) d'un réservoir sédimentaire correspond au rapport :",
       "opts": [
         "Volume total du réservoir sur son volume poreux occupé par les hydrocarbures",
-        "Épaisseur cumulée de roche réservoir utile sur l'épaisseur brute totale de la série étudiée",
+        "Épaisseur de roche réservoir utile sur épaisseur brute totale",
         "Perméabilité horizontale sur perméabilité verticale (anisotropie kv/kh)",
         "Porosité totale sur porosité effective connectée du réservoir"
       ],
@@ -622,10 +622,10 @@ QDB[11] = {
       "uid": "fr-11-052",
       "q": "Une discordance angulaire (angular unconformity) se distingue d'une paraconformité (disconformity) par :",
       "opts": [
-        "Une absence totale et vérifiable de toute lacune de temps dans le cas de la discordance angulaire",
+        "Des couches parallèles de part et d’autre d’une surface d’érosion",
         "Des orientations différentes des couches de part et d’autre de la surface",
         "Une paraconformité implique nécessairement un épisode de magmatisme associé, contrairement à la discordance angulaire",
-        "Une discordance angulaire ne peut jamais se former en dehors d'un contexte marin profond"
+        "Des fossiles identiques de part et d’autre de la surface"
       ],
       "c": 1,
       "e": "La discordance angulaire enregistre une déformation (plissement/basculement) puis érosion avant le dépôt sus-jacent ; la paraconformité est une simple lacune de sédimentation entre couches restées parallèles, souvent difficile à détecter sans biostratigraphie."
@@ -635,7 +635,7 @@ QDB[11] = {
       "q": "Un courant de turbidité en régime supercritique (nombre de Froude > 1) tend à produire :",
       "opts": [
         "Des formes de fond liées aux transitions hydrauliques",
-        "Uniquement des dépôts massifs et homogènes, sans aucune structure sédimentaire interne visible",
+        "Des dépôts liés à la décantation des argiles",
         "L'arrêt immédiat et total de l'écoulement turbide dès son initiation dans le chenal",
         "Des rides symétriques de vagues, typiques d'un milieu peu profond agité"
       ],
@@ -646,9 +646,9 @@ QDB[11] = {
       "uid": "fr-11-054",
       "q": "Sur un log diagraphique, une déflexion importante du Gamma Ray vers de faibles valeurs («clean sand») associée à une forte résistivité indique typiquement :",
       "opts": [
-        "Un niveau argileux compact et peu poreux, sans intérêt réservoir significatif",
-        "Un niveau gréseux propre, potentiellement poreux et saturé en hydrocarbures plutôt qu'en eau salée",
-        "Un niveau de sel massif, totalement imperméable et dépourvu de porosité",
+        "Un niveau argileux compact, riche en potassium et saturé en eau douce",
+        "Un niveau gréseux propre, potentiellement poreux et chargé en hydrocarbures",
+        "Un niveau de charbon friable, riche en uranium et saturé en eau salée",
         "Un niveau charbonneux riche en matière organique, non conventionnel comme réservoir"
       ],
       "c": 1,
@@ -660,8 +660,8 @@ QDB[11] = {
       "opts": [
         "Une pente douce et continue vers le large, sans rupture ni barrière récifale marquée",
         "L'absence totale de production carbonatée sur la rampe, contrairement à la plateforme bordée",
-        "Une rampe carbonatée se développe uniquement en contexte glaciaire polaire",
-        "Une plateforme bordée n'a jamais de lagon interne, contrairement à la rampe"
+        "Une pente abrupte vers le large, avec une barrière récifale continue en bordure",
+        "Une pente inversée vers le continent, avec un sillon profond au pied du littoral"
       ],
       "c": 0,
       "e": "La rampe présente un profil de pente faible et continu (interne à externe) sans rupture nette, alors que la plateforme bordée possède une marge abrupte (talus) protégée par une barrière (récif, banc oolitique) isolant un lagon interne calme."
@@ -672,8 +672,8 @@ QDB[11] = {
       "opts": [
         "La maturité thermique de la matière organique contenue dans la roche mère associée",
         "La dispersion des valeurs de perméabilité",
-        "La porosité totale moyenne du réservoir, sans tenir compte d'aucune variation spatiale",
-        "Le rapport volumétrique eau/huile en place dans le réservoir avant toute exploitation"
+        "La moyenne des valeurs de porosité",
+        "La somme des volumes d’huile en place"
       ],
       "c": 1,
       "e": "Le coefficient de Dykstra-Parsons (proche de 0 = homogène, proche de 1 = très hétérogène) est calculé à partir de la distribution log-normale des perméabilités et sert à prédire l'efficacité du balayage lors de la récupération assistée."
@@ -684,8 +684,8 @@ QDB[11] = {
       "opts": [
         "Une progradation, dont le cortège doit être déterminé avec les surfaces et le contexte stratigraphiques",
         "Un cortège transgressif (TST) en phase de rétrogradation pure du littoral vers l'intérieur",
-        "Une surface d'inondation maximale isolée, sans aucune progradation sédimentaire associée observable",
-        "Un intervalle purement pélagique et condensé, sans apport détritique ni progradation notable"
+        "Une surface d’inondation maximale, dont les réflecteurs parallèles traduisent un dépôt pélagique condensé",
+        "Un dôme de sel, dont les flancs relèvent les couches et interrompent les réflecteurs du bassin"
       ],
       "c": 0,
       "e": "Des clinoformes progradants ne suffisent pas à identifier un HST. Plusieurs cortèges peuvent être progradants selon le rapport entre apports et accommodation."
@@ -695,7 +695,7 @@ QDB[11] = {
       "q": "La pression capillaire dans un réservoir contrôle notamment :",
       "opts": [
         "La hauteur de la zone de transition eau-huile au-dessus du contact eau-huile libre",
-        "La température exacte de formation du réservoir, indépendamment de toute propriété pétrophysique locale",
+        "La température de l’eau et de l’huile au niveau du contact eau-huile libre",
         "L'âge géologique absolu de mise en place des hydrocarbures au sein du piège",
         "La composition chimique précise du pétrole piégé dans les pores du réservoir"
       ],
@@ -718,10 +718,10 @@ QDB[11] = {
       "uid": "fr-11-060",
       "q": "La maturation thermique de la matière organique est évaluée par :",
       "opts": [
-        "Uniquement la couleur visuelle du kérogène observée en lame mince sous microscope optique",
+        "La granulométrie des argiles et leur couleur",
         "La teneur en soufre total contenue dans la roche mère et sa matière organique associée",
         "La réflectance de la vitrinite et les biomarqueurs",
-        "La porosité totale de la roche mère, mesurée indépendamment de tout indicateur thermique"
+        "La porosité de la roche mère et sa densité"
       ],
       "c": 2,
       "e": "Ro < 0,6% = immature ; 0,6–1,3% = fenêtre à huile ; 1,3–2% = gaz humide ; >2% = gaz sec. Précision : La réflectance de la vitrinite (%Ro) et les biomarqueurs (hopanes, stéranes)."
@@ -742,7 +742,7 @@ QDB[11] = {
       "uid": "fr-11-062",
       "q": "La décompaction d'un forage sédimentaire consiste à :",
       "opts": [
-        "Calculer uniquement la porosité actuelle des sédiments, sans reconstituer leur état initial",
+        "Mesurer la résistance actuelle des unités après forage, pour dimensionner le tubage du puits",
         "Retrouver l'épaisseur originelle des unités avant compaction, pour reconstituer la géométrie du bassin",
         "Mesurer la vitesse de propagation des ondes sismiques à travers les différentes couches forées",
         "Estimer la maturité thermique de la matière organique contenue dans les sédiments traversés"
@@ -754,8 +754,8 @@ QDB[11] = {
       "uid": "fr-11-063",
       "q": "La géochimie isotopique Sr (⁸⁷Sr/⁸⁶Sr) des carbonates marins est utilisée pour :",
       "opts": [
-        "Mesurer directement la paléotempérature de l'eau de mer au moment de la précipitation du carbonate",
-        "Dater de façon absolue les sédiments, indépendamment de toute courbe de référence globale",
+        "Mesurer la paléotempérature de l'eau de mer au moment de la précipitation du carbonate",
+        "La mesure de la température de l’eau, ce ratio augmentant avec la profondeur de dépôt",
         "La chimiostratigraphie marine globale, ce ratio variant de façon monotone sur certaines périodes",
         "Identifier spécifiquement les environnements fluviaux, par opposition aux environnements marins"
       ],
@@ -766,8 +766,8 @@ QDB[11] = {
       "uid": "fr-11-064",
       "q": "La modélisation stochastique des faciès sédimentaires utilise :",
       "opts": [
-        "Uniquement des interpolations linéaires simples entre les points de données de puits",
-        "Des modèles déterministes uniquement, sans intégrer aucune composante stochastique ni statistique",
+        "Des méthodes adaptées aux variables continues, comme la régression linéaire entre deux puits",
+        "Des méthodes de datation adaptées aux carottes, comme le comptage des bandes de croissance",
         "Des méthodes adaptées aux variables catégorielles, comme la simulation séquentielle d’indicatrices",
         "Une simulation Monte-Carlo purement thermodynamique, sans lien avec la géostatistique des faciès"
       ],
@@ -794,7 +794,7 @@ QDB[11] = {
       "opts": [
         "La densité de l'eau fluviale chargée en sédiments dépasse celle de l'eau marine réceptrice",
         "La température de l'eau fluviale est strictement égale à celle de l'eau marine",
-        "Le débit fluvial devient nul, empêchant tout apport sédimentaire vers le bassin marin",
+        "La densité de l’eau fluviale est inférieure à celle de l’eau marine, malgré les sédiments",
         "La salinité de l'eau fluviale dépasse celle de l'eau marine, indépendamment de la charge sédimentaire"
       ],
       "c": 0,
@@ -818,7 +818,7 @@ QDB[11] = {
       "opts": [
         "D'un relargage massif de carbone isotopiquement léger dans le système océan-atmosphère",
         "D'une augmentation de la productivité biologique marine, enrichissant le réservoir en ¹³C",
-        "D'un refroidissement climatique global sans aucun lien avec le cycle du carbone",
+        "D’un enfouissement massif de carbone organique dans les sédiments marins",
         "D'une simple erreur analytique systématique affectant tous les spectromètres de masse utilisés"
       ],
       "c": 0,
@@ -841,7 +841,7 @@ QDB[11] = {
       "q": "Les structures sédimentaires induites par les microbes (MISS, microbially induced sedimentary structures) dans les grès précambriens témoignent de :",
       "opts": [
         "L'action de tapis microbiens qui stabilisaient et cohésionnaient la surface du sédiment",
-        "L'action exclusive de courants de turbidité très profonds, sans aucune composante biologique associée",
+        "L’action de cristaux de glace qui soulevaient et craquelaient la surface du sédiment",
         "La cristallisation progressive de gypse évaporitique sous un climat aride extrême et prolongé",
         "L'impact direct et répété de météorites sur des surfaces sédimentaires meubles et humides"
       ],
@@ -888,9 +888,9 @@ QDB[11] = {
       "uid": "fr-11-074",
       "q": "En stratigraphie, une cyclicité sédimentaire dite « autogénique » (autocyclique) désigne des variations de faciès générées par :",
       "opts": [
-        "Des forçages externes uniquement, tels que l'eustatisme ou la tectonique régionale",
+        "Les variations du niveau marin mondial, d’origine climatique",
         "La dynamique interne du système de dépôt, sans forçage externe",
-        "Les seules variations orbitales de Milankovitch, à l'exclusion de tout autre processus",
+        "Les variations périodiques de l’orbite terrestre",
         "Un artefact purement analytique lié à la résolution insuffisante des données de subsurface"
       ],
       "c": 1,
@@ -900,7 +900,7 @@ QDB[11] = {
       "uid": "fr-11-075",
       "q": "Les événements anoxiques océaniques (OAE), enregistrés par des niveaux de black shales riches en matière organique, sont généralement attribués à :",
       "opts": [
-        "Une forte productivité primaire et/ou une stratification accrue limitant la ventilation en oxygène des eaux profondes",
+        "Une productivité primaire et une stratification qui privent d’oxygène les eaux profondes",
         "Un refroidissement climatique global entraînant une oxygénation accrue des océans",
         "Une baisse générale du niveau marin exposant les plateformes continentales à l'érosion subaérienne",
         "Une glaciation continentale majeure bloquant tout apport de matière organique aux bassins marins"
@@ -926,7 +926,7 @@ QDB[11] = {
       "opts": [
         "Le Soleil primitif était en réalité plus chaud qu'aujourd'hui, expliquant la présence d'eau liquide",
         "Les archives sédimentaires précambriennes n'existent tout simplement pas avant 2,5 milliards d'années",
-        "La Terre était entièrement recouverte de glace au Précambrien, empêchant toute eau liquide stable",
+        "De la glace épaisse sous un Soleil plus lumineux",
         "De l’eau liquide sous un Soleil moins lumineux"
       ],
       "c": 3,
@@ -936,7 +936,7 @@ QDB[11] = {
       "uid": "fr-11-078",
       "q": "Le stratigraphic forward modeling (ex. DIONISOS) simule :",
       "opts": [
-        "Uniquement la compaction diagénétique des sédiments après leur enfouissement dans le bassin",
+        "L’évolution 2D de la vitesse du vent en réponse au relief, à la température et à l’humidité",
         "L'évolution 3D de la stratigraphie en réponse à la subsidence, l'eustatisme et les apports sédimentaires",
         "La migration des hydrocarbures depuis la roche mère jusqu'au réservoir à travers les failles",
         "L'altération diagénétique tardive des carbonates par les eaux météoriques et de formation"
@@ -949,9 +949,9 @@ QDB[11] = {
       "q": "Les enregistrements de la Grande Oxydation (GOE, ~2,4 Ga) dans les sédiments incluent :",
       "opts": [
         "L'apparition des toutes premières stromatolites, structures microbiennes laminées carbonatées",
-        "La disparition totale des carbonates marins, incompatibles avec une atmosphère oxygénée",
+        "La disparition des carbonates marins sous une atmosphère oxygénée",
         "L'apparition soudaine des évaporites marines, liée à un assèchement climatique global",
-        "La disparition de minéraux détritiques sensibles à l’oxydation et la modification des signatures isotopiques du soufre"
+        "La raréfaction des minéraux détritiques sensibles à l’oxydation"
       ],
       "c": 3,
       "e": "Les BIF existent avant la Grande Oxydation. Les indices incluent la raréfaction de pyrite et uraninite détritiques et la disparition du fractionnement indépendant de la masse du soufre."
@@ -961,7 +961,7 @@ QDB[11] = {
       "q": "L'analyse de provenance des grès par zircons détritiques U-Pb permet de :",
       "opts": [
         "Identifier les aires sources et reconstituer la paléogéographie par comparaison des spectres d'âge",
-        "Dater directement l'âge de dépôt du grès, puisque les zircons enregistrent la sédimentation",
+        "Dater l'âge de dépôt du grès, puisque les zircons enregistrent la sédimentation",
         "Mesurer la maturité thermique de la matière organique contenue dans la roche détritique",
         "Calculer la porosité primaire du grès à partir de la taille moyenne des zircons détritiques"
       ],
@@ -1041,7 +1041,7 @@ QDB_EN[11] = {
       "q": "The deltaic depositional environment is subdivided into:",
       "opts": [
         "The delta plain, the delta front, and the prodelta",
-        "Foreshore, shoreface, and offshore, subdivisions typical of a beach with no fluvial influence",
+        "The shoreface, the beach, and the coastal dune",
         "Continental slope, slope apron, and abyssal plain",
         "Tidal flat, lagoon, and reef, environments characteristic of a tide-dominated carbonate platform"
       ],
@@ -1072,8 +1072,8 @@ QDB_EN[11] = {
       "opts": [
         "About 1 m per 1,000 years (margino-littoral basin)",
         "About 10 m per 1,000 years (active delta)",
-        "Generally 1 to 10 cm per 1,000 years (pelagic sedimentation)",
-        "About 1 mm per 1,000 years (arid abyssal desert)"
+        "About 1 to 10 cm per 1,000 years (pelagic)",
+        "About 0.001 mm per 1,000 years (abyssal desert)"
       ],
       "c": 2,
       "e": "Pelagic sedimentation is very slow (~1–10 cm/kyr); deltas can reach 1–10 m/kyr."
@@ -1102,8 +1102,8 @@ QDB_EN[11] = {
       "opts": [
         "The precipitation of dissolved silica derived from the dissolution of detrital quartz",
         "The direct input of silica of volcanic origin, transported in suspension into the basin",
-        "Mechanical compaction alone, tightening the grains without any chemical precipitation",
-        "The primary precipitation of marine silica, directly at the time the detrital sediment is deposited"
+        "The partial melting of feldspar grains at the contact with an intrusion",
+        "The accumulation of detrital clays carried by bottom currents"
       ],
       "c": 0,
       "e": "Quartz diagenesis (dissolution–precipitation) and the transformation of smectite into illite release silica that cements the sandstone."
@@ -1118,7 +1118,7 @@ QDB_EN[11] = {
         "V = g × r × ρs, a simplified linear relation that ignores fluid viscosity",
         "V = r × µ / ρf, an incorrect expression mixing radius and viscosity without the gravity term",
         "V = g × (ρs−ρf) / µ, a relation that omits the dependence on the square of the particle radius",
-        "V = 2r²g(ρs−ρf) / 9µ — settling velocity is proportional to the square of the particle radius"
+        "V = 2r²g(ρs−ρf) / 9µ, so settling velocity is proportional to the square of the particle radius"
       ],
       "c": 3,
       "e": "Stokes' law explains why clays (r~1 µm) settle slowly and sands (r~100 µm) settle rapidly."
@@ -1132,7 +1132,7 @@ QDB_EN[11] = {
       "opts": [
         "Shallow early alteration differs from burial diagenesis",
         "Mesogenesis is systematically more recent in geological time than eogenesis",
-        "Eogenesis involves only mechanical compaction, without any dissolution or cementation",
+        "Deep, hot diagenesis that predates near-surface diagenesis",
         "Mesogenesis operates precisely at the water-sediment interface, within the first few centimeters"
       ],
       "c": 0,
@@ -1160,7 +1160,7 @@ QDB_EN[11] = {
       "uid": "en-11-013",
       "q": "Early carbonate cementation in marine sediments can indicate:",
       "opts": [
-        "A high temperature only, typical of deep burial in an orogenic setting",
+        "The arrival of acidic brines that favors dissolution of aragonitic shells",
         "A burial depth greater than 5 km, where lithostatic pressure favors precipitation",
         "A freshwater fluvial environment, favorable to the rapid precipitation of pedogenic calcite",
         "The presence of biogenic methane, which favors the precipitation of authigenic carbonates"
@@ -1175,10 +1175,10 @@ QDB_EN[11] = {
       "uid": "en-11-014",
       "q": "Thermal maturation of organic matter is assessed by:",
       "opts": [
-        "Only the visual color of kerogen observed in thin section under an optical microscope",
+        "Clay grain size and color",
         "The total sulfur content of the source rock and its associated organic matter",
         "Vitrinite reflectance and biomarkers",
-        "The total porosity of the source rock, measured independently of any thermal indicator"
+        "Source-rock porosity and density"
       ],
       "c": 2,
       "e": "Ro < 0.6% = immature; 0.6–1.3% = oil window; 1.3–2% = wet gas; >2% = dry gas. Detail: Vitrinite reflectance (%Ro) and biomarkers (hopanes, steranes)."
@@ -1236,7 +1236,7 @@ QDB_EN[11] = {
       "q": "Intertidal facies are distinguished by:",
       "opts": [
         "A continuous unidirectional current, without alternation between flood and ebb tide",
-        "Deposits that are exclusively fine-grained and clayey, never containing sand or current structures",
+        "A constant current direction with large dunes and clay-free deposits",
         "A bidirectional current pattern with bidirectional ripples and periodic emersion",
         "A near-total absence of sedimentary structures, bioturbation homogenizing the entire deposit"
       ],
@@ -1252,7 +1252,7 @@ QDB_EN[11] = {
       "opts": [
         "A rapid marine transgression, abruptly submerging the continental shelf",
         "Progressive infilling between two marine flooding surfaces",
-        "A maximum flooding marking the halt of any significant coastal progradation",
+        "Progressive deepening between two fluvial erosion surfaces",
         "An abrupt change of sediment source, unrelated to relative sea level"
       ],
       "c": 1,
@@ -1265,8 +1265,8 @@ QDB_EN[11] = {
       "uid": "en-11-020",
       "q": "Walther's Law states that:",
       "opts": [
-        "In a conformable succession without a major hiatus, vertically successive facies can represent originally adjacent environments",
-        "The oldest sediments are always located at the base, regardless of any deformation",
+        "In a conformable succession, vertically stacked facies can represent originally adjacent environments",
+        "In a succession containing an unconformity, superposed facies represent environments that were adjacent",
         "Mechanical compaction is strictly proportional to the burial depth reached",
         "Facies of the same color necessarily share the same depositional age"
       ],
@@ -1310,8 +1310,8 @@ QDB_EN[11] = {
       "uid": "en-11-023",
       "q": "The Folk (1954) classification for sandstones uses:",
       "opts": [
-        "Only a Pettijohn diagram, based on textural maturity rather than composition",
-        "Grain size as the sole criterion, independent of the sandstone's mineralogical composition",
+        "A binary Na-K diagram to name sandstones by their alkalinity",
+        "A color scale to name sandstones by their oxidation",
         "A Q-F-L ternary diagram to name sandstones according to their composition",
         "Carbonate content as the main criterion, in the manner of the Dunham classification"
       ],
@@ -1325,7 +1325,7 @@ QDB_EN[11] = {
       "uid": "en-11-024",
       "q": "Deep clay diagenesis (>80°C) mainly converts:",
       "opts": [
-        "Kaolinite into chlorite only, without notable transformation of swelling minerals",
+        "Illite into smectite, absorbing water and silica with decreasing compaction",
         "Calcite into dolomite by progressive substitution of calcium by magnesium",
         "Pyrite into marcasite, two polymorphs of iron sulfide with the same chemical composition",
         "Smectite into illite, releasing water and silica with increased compaction"
@@ -1341,7 +1341,7 @@ QDB_EN[11] = {
       "q": "Milankovitch cycles in marine sediments are identifiable by:",
       "opts": [
         "Cyclic variations in %CaCO₃, color, and magnetic susceptibility at 21, 41, and 100 kyr",
-        "Cyclic variations in porosity only, without expression in chemical composition",
+        "Irregular variations in turbidite thickness and pebble size at 1, 5, and 12 Ma",
         "Repetitive Bouma sequences, identical to those observed in turbiditic deposits",
         "Stacked turbidite cycles, controlled by the frequency of submarine gravity slides"
       ],
@@ -1355,7 +1355,7 @@ QDB_EN[11] = {
       "uid": "en-11-026",
       "q": "Decompaction of a sedimentary borehole consists of:",
       "opts": [
-        "Calculating only the current porosity of the sediments, without reconstructing their initial state",
+        "Measure the present strength of the units after drilling, to design the well casing",
         "Recovering the original thickness of the units before compaction, to reconstruct basin geometry",
         "Measuring the propagation velocity of seismic waves through the different layers drilled",
         "Estimating the thermal maturity of the organic matter contained in the sediments penetrated"
@@ -1415,8 +1415,8 @@ QDB_EN[11] = {
       "uid": "en-11-030",
       "q": "Sr isotope geochemistry (⁸⁷Sr/⁸⁶Sr) of marine carbonates is used for:",
       "opts": [
-        "Directly measuring the paleotemperature of seawater at the time of carbonate precipitation",
-        "Absolute dating of sediments, independent of any global reference curve",
+        "Measuring the paleotemperature of seawater at the time of carbonate precipitation",
+        "The measurement of water temperature, this ratio increasing with depositional depth",
         "Global marine chemostratigraphy, as this ratio varies monotonically over certain periods",
         "Specifically identifying fluvial environments, as opposed to marine environments"
       ],
@@ -1432,7 +1432,7 @@ QDB_EN[11] = {
       "opts": [
         "The early Sun was actually hotter than today, explaining the presence of liquid water",
         "Precambrian sedimentary archives simply do not exist prior to 2.5 billion years ago",
-        "The Earth was entirely covered in ice during the Precambrian, preventing any stable liquid water",
+        "Thick ice under a brighter Sun",
         "Evidence of liquid water under a fainter Sun"
       ],
       "c": 3,
@@ -1445,7 +1445,7 @@ QDB_EN[11] = {
       "uid": "en-11-032",
       "q": "Stratigraphic forward modeling (e.g., DIONISOS) simulates:",
       "opts": [
-        "Only the diagenetic compaction of sediments after their burial in the basin",
+        "The 2D evolution of wind speed in response to relief, temperature, and humidity",
         "The 3D evolution of stratigraphy in response to subsidence, eustasy, and sediment supply",
         "The migration of hydrocarbons from the source rock to the reservoir through faults",
         "The late diagenetic alteration of carbonates by meteoric and formation waters"
@@ -1461,9 +1461,9 @@ QDB_EN[11] = {
       "q": "Records of the Great Oxidation Event (GOE, ~2.4 Gyr) in sediments include:",
       "opts": [
         "The appearance of the very first stromatolites, laminated carbonate microbial structures",
-        "The total disappearance of marine carbonates, incompatible with an oxygenated atmosphere",
+        "The disappearance of marine carbonates under an oxygenated atmosphere",
         "The sudden appearance of marine evaporites, linked to global climatic drying",
-        "Loss of oxidation-sensitive detrital minerals and changes in sulfur isotope signatures"
+        "The increasing scarcity of oxidation-sensitive detrital minerals"
       ],
       "c": 3,
       "e": "BIFs predate the Great Oxidation Event. Evidence includes loss of detrital pyrite and uraninite and disappearance of sulfur mass-independent fractionation."
@@ -1475,8 +1475,8 @@ QDB_EN[11] = {
       "uid": "en-11-034",
       "q": "Stochastic modeling of sedimentary facies uses:",
       "opts": [
-        "Only simple linear interpolations between well data points",
-        "Deterministic models only, without integrating any stochastic or statistical component",
+        "Methods suited to continuous variables, such as linear regression between two wells",
+        "Dating methods suited to cores, such as counting growth bands",
         "Methods suited to categorical variables, such as sequential indicator simulation",
         "A purely thermodynamic Monte Carlo simulation, unrelated to facies geostatistics"
       ],
@@ -1490,7 +1490,7 @@ QDB_EN[11] = {
       "uid": "en-11-035",
       "q": "Intense bioturbation (bioturbation index BI = 5–6) in sediments implies:",
       "opts": [
-        "An anoxic environment devoid of any benthic life, preventing any bioturbation",
+        "Very rapid sedimentation, which prevents organisms from burrowing the seafloor",
         "High hydrodynamic energy mechanically destroying laminations without biological intervention",
         "A water depth of less than 10 meters, the usual limit of the benthic photic zone",
         "Intense bioturbation, without alone establishing continuously oxic conditions"
@@ -1506,7 +1506,7 @@ QDB_EN[11] = {
       "q": "Mass transport complexes (MTC) on passive margins represent:",
       "opts": [
         "Massive gravity slide deposits, which can reach millions of km³ and threaten infrastructure",
-        "Simple deep-water turbidites, without any associated mass-slide mechanism",
+        "Fine pelagic deposits, which settle grain by grain and record slow changes in ocean chemistry",
         "Reworked storm deposits in shallow water, near the shoreline and of limited extent",
         "Evaporites precipitated in closed basins, unrelated to a passive margin setting"
       ],
@@ -1521,7 +1521,7 @@ QDB_EN[11] = {
       "q": "Provenance analysis of sandstones by detrital zircon U-Pb dating allows one to:",
       "opts": [
         "Identify source areas and reconstruct paleogeography by comparing age spectra",
-        "Directly date the depositional age of the sandstone, since zircons record sedimentation",
+        "Date the depositional age of the sandstone, since zircons record sedimentation",
         "Measure the thermal maturity of the organic matter contained in the detrital rock",
         "Calculate the primary porosity of the sandstone from the average size of the detrital zircons"
       ],
@@ -1552,7 +1552,7 @@ QDB_EN[11] = {
       "opts": [
         "Dense Mg²⁺-rich brines infiltrating gravitationally beneath an evaporitic carbonate platform",
         "A direct volcanic input of magnesium from the alteration of ash interbedded within the carbonates",
-        "Direct precipitation of dolomite from normal seawater, without any late diagenetic stage",
+        "Fresh meteoric waters poor in Mg²⁺, infiltrating beneath an alluvial plain in a humid climate",
         "Very high-temperature diagenesis (>200°C), typical of deep basin burial"
       ],
       "c": 0,
@@ -1565,8 +1565,8 @@ QDB_EN[11] = {
       "uid": "en-11-040",
       "q": "The dolomite problem lies in the fact that:",
       "opts": [
-        "Dolomite only forms at depth, under high pressure and elevated temperature",
-        "Dolomite is more soluble than calcite, which would prevent its long-term preservation",
+        "Dolomite is rare in ancient rocks but precipitates abundantly in modern seas",
+        "Dolomite is more soluble than calcite, which prevents its long-term preservation",
         "Dolomite is common in old rocks but rarely precipitates in modern seawater",
         "Dolomite does not exist in metamorphic rocks, unlike recrystallized calcite"
       ],
@@ -1593,7 +1593,7 @@ QDB_EN[11] = {
       "opts": [
         "The direct chemical precipitation of minerals dissolved in seawater",
         "The accumulation and cementation of pre-existing rock fragments",
-        "The slow cooling of magma at depth, without any fragment transport",
+        "The crystallization of minerals from a magma cooled at depth",
         "Recrystallization of minerals under high pressure and temperature"
       ],
       "c": 1,
@@ -1604,8 +1604,8 @@ QDB_EN[11] = {
       "q": "According to the principle of superposition stated by Nicolas Steno, in an undeformed sedimentary series:",
       "opts": [
         "The oldest layers are found at the base, the youngest at the top",
-        "The oldest layers are always found at the top of the series",
-        "The age of the layers can only be determined using radioactive isotopes",
+        "The youngest layers lie at the base, the oldest at the top",
+        "The thickest layers lie at the base, the thinnest at the top",
         "All layers in a series were deposited simultaneously"
       ],
       "c": 0,
@@ -1617,8 +1617,8 @@ QDB_EN[11] = {
       "opts": [
         "A single sinuous channel, with low bedload and well-developed meanders",
         "A network of unstable channels separated by bars, with a high coarse sediment load",
-        "A plain completely devoid of sediment load transported by the current",
-        "An underground watercourse, with no surface morphological expression"
+        "A single sinuous channel bordered by levees, with a high suspended clay load",
+        "A network of stable channels separated by vegetated islands, with low energy"
       ],
       "c": 1,
       "e": "Braided rivers develop under a steep slope and abundant coarse sediment load, forming a network of diverging and converging channels around sandy or gravelly bars."
@@ -1630,7 +1630,7 @@ QDB_EN[11] = {
         "A gentle slope on the windward side and a steep slope on the leeward side",
         "A steep slope on the windward side and a gentle slope on the leeward side",
         "Two identical, perfectly symmetrical slopes, regardless of wind direction",
-        "No measurable slope, the dune forming a perfectly flat and horizontal surface"
+        "Two gentle slopes of equal inclination"
       ],
       "c": 0,
       "e": "Wind erodes and transports sand on the gentle windward slope; sediment accumulates and then avalanches on the steep leeward slope (angle of repose ~30-34°), which progressively causes the dune to migrate."
@@ -1640,7 +1640,7 @@ QDB_EN[11] = {
       "q": "Glacial till is distinguished from other detrital sediments by:",
       "opts": [
         "Perfect grain-size sorting, with all grains showing a strictly identical size",
-        "A total absence of sediment, ice alone occupying the entire observed volume",
+        "A well-sorted mixture of rounded sands, deposited by wind in front of the glacier",
         "An unsorted mixture of boulders, gravel, sand and clay, deposited directly by ice",
         "Fine, regular stratification, typical of a calm, deep lacustrine deposit"
       ],
@@ -1675,7 +1675,7 @@ QDB_EN[11] = {
       "uid": "en-11-049",
       "q": "Evaporite rocks (such as gypsum or rock salt) form by:",
       "opts": [
-        "The precipitation of minerals during evaporation of salt-supersaturated confined water",
+        "The precipitation of salts from evaporating water",
         "The accumulation of shell debris in a shallow, low-salinity lagoon",
         "The cooling of basaltic lava in direct contact with seawater",
         "The melting of continental glaciers, releasing fine clay sediments"
@@ -1701,9 +1701,9 @@ QDB_EN[11] = {
       "uid": "en-11-051",
       "q": "The secondary porosity of a sedimentary reservoir results from:",
       "opts": [
-        "The initial intergranular space, inherited directly from sediment deposition without any transformation",
+        "Depositional processes such as grain sorting or the initial packing of particles",
         "Post-depositional processes such as the dissolution of grains or cement, or fracturing",
-        "The average grain size of the sediment, independent of any subsequent diagenetic process",
+        "Cementation processes such as quartz or calcite growth",
         "Mechanical compaction, which systematically increases the pore volume available after burial"
       ],
       "c": 1,
@@ -1715,7 +1715,7 @@ QDB_EN[11] = {
       "opts": [
         "The quartz, feldspar and lithoclast composition, as for sandstones",
         "Depositional fabric and mud versus grain support",
-        "Clay content alone, independent of carbonate grain texture",
+        "Chemical composition: calcium/magnesium ratio and iron content",
         "The color of the rock as observed in the field, at outcrop"
       ],
       "c": 1,
@@ -1737,10 +1737,10 @@ QDB_EN[11] = {
       "uid": "en-11-054",
       "q": "Compared to a delta, an estuary is characterized by:",
       "opts": [
-        "A dominance of marine and tidal processes over fluvial input, without net shoreline progradation",
+        "A dominance of marine and tidal processes over fluvial input",
         "A total absence of salt water in the system, regardless of the tide observed",
-        "A formation that exists only in a hot, arid climate, never elsewhere",
-        "A strictly continental character, entirely devoid of any marine influence"
+        "Seaward advance of the shoreline driven by abundant river supply",
+        "An enclosed freshwater body fed by glacier melt"
       ],
       "c": 0,
       "e": "In an estuary, tides and marine currents rework fluvial input, whereas a delta progrades seaward because fluvial input exceeds marine reworking."
@@ -1763,7 +1763,7 @@ QDB_EN[11] = {
       "opts": [
         "During a rapid relative sea-level rise, just after the flooding surface",
         "During lowstand and early relative sea-level rise, after the fall",
-        "Only during periods of high and perfectly stable sea level worldwide",
+        "During the highstand and the slowing of relative sea-level rise, before the fall",
         "Independently of sea level, under strictly local tectonic uplift"
       ],
       "c": 1,
@@ -1775,8 +1775,8 @@ QDB_EN[11] = {
       "opts": [
         "A mixture with matrix-supported clasts",
         "A total absence of sediment transported within the flow",
-        "Deposition limited to arid continental settings only, never marine",
-        "A flow velocity always greater than that of a turbidity current"
+        "A deposit where grains settle one by one",
+        "A dilute flow supported by turbulence"
       ],
       "c": 0,
       "e": "A debris flow is a cohesive, high sediment concentration flow, supported by matrix strength; a turbidity current, in contrast, is turbulent and dilute, with grain support provided by fluid turbulence."
@@ -1786,9 +1786,9 @@ QDB_EN[11] = {
       "q": "A rift-type sedimentary basin forms by:",
       "opts": [
         "The collision of two continental plates and the stacking of thrust nappes",
-        "Crustal extension and lithospheric thinning, generating subsidence and syn-rift deposition",
-        "The subduction of an oceanic plate beneath a continental plate, without any extension",
-        "Pure strike-slip displacement along a transform fault, with no associated subsidence"
+        "Crustal extension and lithospheric thinning, generating subsidence",
+        "The load of a mountain belt and lithospheric flexure, generating a foreland",
+        "The cooling and subduction of old oceanic crust, generating a trench"
       ],
       "c": 1,
       "e": "Crustal extension thins the lithosphere, creates normal faults and mechanical subsidence (syn-rift phase), followed by post-rift thermal subsidence during cooling."
@@ -1812,7 +1812,7 @@ QDB_EN[11] = {
         "Annual deposition where seasonality is established",
         "Twice-daily tidal cycles, comparable to the flood-ebb alternation rhythm",
         "Repeated meteorite impacts regularly striking the lake floor",
-        "A single depositional phase, with no cyclic repetition over time"
+        "Semidiurnal deposition where tides are established"
       ],
       "c": 0,
       "e": "Each varve typically represents one year: a light layer (spring-summer input, sometimes biogenic production) and a finer dark layer rich in organic matter (winter deposition under ice cover)."
@@ -1823,10 +1823,10 @@ QDB_EN[11] = {
       "uid": "en-11-061",
       "q": "In a point bar of a meandering river, grain size typically evolves:",
       "opts": [
-        "In a totally random manner, with no identifiable vertical grain-size trend in the series",
+        "In a coarsening-upward trend, from basal clays to gravel at the top",
         "In a fining-upward trend, from basal gravel to overlying clays",
         "In a coarsening-upward trend, from basal clays to overlying coarse sand",
-        "Only as homogeneous, well-sorted sand, with no notable vertical or lateral variation"
+        "In a regular alternation of sands and gravels, with the same grain size from base to top"
       ],
       "c": 1,
       "e": "Lateral migration of the channel deposits the coarse bedload at the base (lag), followed by cross-bedded sands with decreasing scale, capped by fining-upward levee/floodplain clays."
@@ -1838,7 +1838,7 @@ QDB_EN[11] = {
         "The rate of accommodation creation exceeds sediment supply, each parasequence stepping back toward the continent",
         "The rate of sediment supply systematically and persistently exceeds the available rate of accommodation creation",
         "Accommodation and sediment supply remain rigorously equal and constant throughout time",
-        "There is no causal relationship between available accommodation and the observed parasequence stacking"
+        "Sediment supply exceeds the rate of accommodation creation, each parasequence stepping basinward"
       ],
       "c": 0,
       "e": "A retrogradational stacking pattern reflects an accommodation/supply ratio greater than 1 (typical of the TST): the shoreline retreats landward and each parasequence is deposited in a more landward position than the previous one."
@@ -1848,7 +1848,7 @@ QDB_EN[11] = {
       "q": "The Net-to-Gross (N/G) of a sedimentary reservoir corresponds to the ratio of:",
       "opts": [
         "Total reservoir volume to its pore volume occupied by hydrocarbons",
-        "Net reservoir thickness divided by gross interval thickness",
+        "Useful reservoir thickness over total gross thickness",
         "Horizontal permeability to vertical permeability (kv/kh anisotropy)",
         "Total porosity to effective connected porosity of the reservoir"
       ],
@@ -1859,10 +1859,10 @@ QDB_EN[11] = {
       "uid": "en-11-064",
       "q": "An angular unconformity differs from a disconformity by:",
       "opts": [
-        "A total, verifiable absence of any time gap at the angular unconformity",
+        "Parallel layers on either side of an erosion surface",
         "A clear angle between tilted underlying beds and horizontal overlying beds",
         "A disconformity that necessarily implies an episode of local magmatism",
-        "An angular unconformity that can only form in a deep marine setting"
+        "Identical fossils on either side of the surface"
       ],
       "c": 1,
       "e": "An angular unconformity records deformation (folding/tilting) followed by erosion before overlying deposition; a disconformity is simply a gap in sedimentation between layers that remain parallel, often difficult to detect without biostratigraphy."
@@ -1872,7 +1872,7 @@ QDB_EN[11] = {
       "q": "A turbidity current in supercritical flow regime (Froude number > 1) tends to produce:",
       "opts": [
         "Upstream-migrating bedforms through successive hydraulic jumps",
-        "Only massive, homogeneous deposits, with no visible internal sedimentary structure",
+        "Deposits linked to clay settling",
         "The immediate and total cessation of the turbidity flow as soon as it is initiated in the channel",
         "Symmetrical wave ripples, typical of a shallow, agitated environment"
       ],
@@ -1883,9 +1883,9 @@ QDB_EN[11] = {
       "uid": "en-11-066",
       "q": "On a well log, a strong deflection of the Gamma Ray toward low values (\"clean sand\") associated with high resistivity typically indicates:",
       "opts": [
-        "A compact, low-porosity shale interval, with no significant reservoir interest",
+        "A compact shale level, rich in potassium and saturated with fresh water",
         "A relatively clean interval that may contain hydrocarbons",
-        "A massive salt interval, completely impermeable and devoid of porosity",
+        "A friable coal level, rich in uranium and saturated with salt water",
         "A coal-rich interval rich in organic matter, unconventional as a reservoir"
       ],
       "c": 1,
@@ -1897,8 +1897,8 @@ QDB_EN[11] = {
       "opts": [
         "A gentle, continuous slope basinward, with no marked break or reef barrier",
         "A total absence of carbonate production on the ramp, unlike the rimmed shelf",
-        "A carbonate ramp develops only in a polar glacial setting",
-        "A rimmed shelf never has an internal lagoon, unlike the ramp"
+        "A steep seaward slope, with a continuous reef barrier at the margin",
+        "A slope reversed toward the continent, with a deep trough at the shoreline"
       ],
       "c": 0,
       "e": "The ramp shows a gentle, continuous slope profile (inner to outer) with no sharp break, whereas the rimmed shelf has a steep margin (slope) protected by a barrier (reef, oolitic shoal) isolating a calm internal lagoon."
@@ -1909,8 +1909,8 @@ QDB_EN[11] = {
       "opts": [
         "The thermal maturity of the organic matter contained in the associated source rock",
         "The spread of permeability values",
-        "The average total porosity of the reservoir, without accounting for any spatial variation",
-        "The volumetric water/oil ratio in place in the reservoir before any production"
+        "The mean of porosity values",
+        "The sum of oil volumes in place"
       ],
       "c": 1,
       "e": "The Dykstra-Parsons coefficient (close to 0 = homogeneous, close to 1 = highly heterogeneous) is calculated from the log-normal distribution of permeabilities and is used to predict sweep efficiency during enhanced oil recovery."
@@ -1921,8 +1921,8 @@ QDB_EN[11] = {
       "opts": [
         "Progradation, whose systems tract requires bounding surfaces and stratigraphic context",
         "A transgressive systems tract (TST) in a phase of pure landward shoreline retrogradation",
-        "An isolated maximum flooding surface, with no associated observable sedimentary progradation",
-        "A purely pelagic, condensed interval, with no detrital input or notable progradation"
+        "A maximum flooding surface, whose parallel reflectors reflect condensed pelagic deposition",
+        "A salt dome, whose flanks tilt the layers and interrupt the basin reflectors"
       ],
       "c": 0,
       "e": "Prograding clinoforms alone do not identify an HST. Several systems tracts can prograde depending on supply relative to accommodation."
@@ -1932,7 +1932,7 @@ QDB_EN[11] = {
       "q": "Capillary pressure in a reservoir controls, among other things:",
       "opts": [
         "The height of the water-oil transition zone above the free water-oil contact",
-        "The exact formation temperature, independent of any local petrophysical property",
+        "The temperature of water and oil at the free oil-water contact",
         "The absolute geological age of hydrocarbon emplacement within the trap",
         "The precise chemical composition of the oil trapped in the reservoir pores"
       ],
@@ -1947,7 +1947,7 @@ QDB_EN[11] = {
       "opts": [
         "The density of sediment-laden river water exceeds that of the receiving seawater",
         "The temperature of the river water is strictly equal to that of the seawater",
-        "River discharge drops to zero, preventing any sediment input to the marine basin",
+        "The density of river water is lower than that of seawater, despite the sediment",
         "The salinity of the river water exceeds that of the seawater, independent of sediment load"
       ],
       "c": 0,
@@ -1971,7 +1971,7 @@ QDB_EN[11] = {
       "opts": [
         "A massive release of isotopically light carbon into the ocean-atmosphere system",
         "An increase in marine biological productivity, enriching the reservoir in ¹³C",
-        "Global climatic cooling with no connection to the carbon cycle",
+        "Of massive burial of organic carbon in marine sediments",
         "A simple systematic analytical error affecting all mass spectrometers used"
       ],
       "c": 0,
@@ -1994,7 +1994,7 @@ QDB_EN[11] = {
       "q": "Microbially induced sedimentary structures (MISS) in Precambrian sandstones reflect:",
       "opts": [
         "The action of microbial mats that stabilized and cohesionized the sediment surface",
-        "The exclusive action of very deep turbidity currents, with no associated biological component",
+        "The action of ice crystals that lifted and cracked the sediment surface",
         "The progressive crystallization of evaporitic gypsum under an extreme, prolonged arid climate",
         "The direct, repeated impact of meteorites on soft, wet sedimentary surfaces"
       ],
@@ -2041,9 +2041,9 @@ QDB_EN[11] = {
       "uid": "en-11-079",
       "q": "In stratigraphy, so-called \"autogenic\" (autocyclic) sedimentary cyclicity refers to facies variations generated by:",
       "opts": [
-        "External forcing only, such as regional eustasy or tectonic subsidence",
+        "Global sea-level variations of climatic origin",
         "The depositional system's own internal dynamics",
-        "Milankovitch orbital variations alone, excluding any other process",
+        "Periodic variations in Earth's orbit",
         "A purely analytical artifact from insufficient subsurface data resolution"
       ],
       "c": 1,
@@ -2053,7 +2053,7 @@ QDB_EN[11] = {
       "uid": "en-11-080",
       "q": "Oceanic anoxic events (OAEs), recorded by organic-matter-rich black shale intervals, are generally attributed to:",
       "opts": [
-        "High primary productivity and/or increased stratification limiting oxygen ventilation of deep waters",
+        "Primary productivity and stratification that deprive deep waters of oxygen",
         "Global climatic cooling leading to increased ocean oxygenation",
         "A general fall in sea level exposing continental shelves to subaerial erosion",
         "A major continental glaciation blocking all organic matter input to marine basins"

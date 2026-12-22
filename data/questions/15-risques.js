@@ -5,7 +5,7 @@ QDB[15] = {
       "q": "L'aléa sismique se distingue du risque sismique car :",
       "opts": [
         "Aléa et risque sont deux termes strictement synonymes, employés indifféremment dans la réglementation parasismique française",
-        "Le risque est uniquement déterminé par la vulnérabilité du bâti, indépendamment de la probabilité d'occurrence du séisme",
+        "L’aléa décrit les pertes humaines et matérielles ; le risque désigne la magnitude maximale d’une faille",
         "L’aléa décrit la probabilité d’un mouvement du sol ; le risque intègre aussi l’exposition et la vulnérabilité",
         "L'aléa est calculé a posteriori, une fois les dégâts du séisme observés et quantifiés sur le terrain"
       ],
@@ -52,8 +52,8 @@ QDB[15] = {
       "uid": "fr-15-005",
       "q": "Les PPRN (Plans de Prévention des Risques Naturels) en France sont :",
       "opts": [
-        "De simples recommandations non contraignantes, sans valeur juridique opposable aux permis de construire",
-        "Des documents d'information uniquement, destinés à sensibiliser les habitants sans effet réglementaire",
+        "Des contrats d’assurance couvrant les dommages des particuliers",
+        "Des plans d’évacuation déclenchés par le maire pendant une crue",
         "Des outils de gestion de crise post-catastrophe, mobilisés après la survenue d'un événement",
         "Des plans réglementant l’aménagement en fonction des risques"
       ],
@@ -64,8 +64,8 @@ QDB[15] = {
       "uid": "fr-15-006",
       "q": "Le phénomène ENSO influence les risques géologiques en :",
       "opts": [
-        "N'ayant strictement aucun effet mesurable sur la fréquence et l'intensité des glissements de terrain, quelle que soit la région considérée",
-        "Uniquement en modifiant la sismicité régionale par variation de la pression atmosphérique océanique, sans lien avec les précipitations",
+        "Modifiant l’inclinaison de l’axe terrestre et donc la durée des saisons dans l’hémisphère sud",
+        "Modifiant la vitesse des plaques et donc la fréquence des séismes autour du Pacifique",
         "Réduisant systématiquement le risque volcanique en abaissant la pression sur les réservoirs magmatiques profonds",
         "Modifiant les précipitations et donc certains risques de glissement, crue ou sécheresse selon la région"
       ],
@@ -101,9 +101,9 @@ QDB[15] = {
       "q": "Le risque tsunami dans l'océan Indien est évalué par :",
       "opts": [
         "Des scénarios de source, de propagation et d’inondation",
-        "Uniquement par des données historiques compilées sur les tsunamis survenus au cours des derniers siècles",
+        "Des relevés de marée, de salinité et de température",
         "Par la mesure directe de l'amplitude des vagues au large, sans modélisation de la propagation",
-        "Par l'intensité sismique de la source uniquement, sans tenir compte de la bathymétrie côtière"
+        "Des mesures de vent, de pression et de houle"
       ],
       "c": 0,
       "e": "Après le tsunami de 2004 (228 000 morts), le système d'alerte IOC-UNESCO a été déployé — les modèles calculent les temps d'arrivée et hauteurs en <10 minutes."
@@ -124,10 +124,10 @@ QDB[15] = {
       "uid": "fr-15-011",
       "q": "La directive européenne 2007/60/CE sur les inondations requiert :",
       "opts": [
-        "Uniquement la cartographie des crues centennales, sans considération des autres périodes de retour possibles",
+        "Des cartes géologiques et pédologiques, puis des plans de gestion des forêts",
         "Des cartes d’aléa et de risque d’inondation, puis des plans de gestion des risques",
         "L'interdiction totale et systématique de toute construction nouvelle en plaine inondable, quelle que soit la zone",
-        "La seule modélisation hydraulique 1D, sans cartographie des enjeux exposés ni des dommages potentiels"
+        "Des relevés de qualité de l’eau, puis des plans de réduction des nitrates"
       ],
       "c": 1,
       "e": "La directive 2007/60/CE prévoit l’évaluation des risques, la cartographie des aléas et des risques, puis des plans de gestion. Elle n’impose pas une interdiction générale de construire dans toute plaine inondable. Source : https://environment.ec.europa.eu/topics/water/floods_en"
@@ -141,7 +141,7 @@ QDB[15] = {
         "La magnitude varie selon le lieu d'observation, alors que l'intensité est une valeur unique calculée au foyer",
         "La magnitude caractérise la source, l’intensité les effets en un lieu donné",
         "Les deux termes sont strictement synonymes et interchangeables dans la littérature sismologique",
-        "L'intensité se mesure uniquement par sismographe, la magnitude uniquement par enquête de terrain"
+        "La magnitude décrit les dégâts en un lieu, l’intensité l’énergie à la source"
       ],
       "c": 1,
       "e": "La magnitude (Richter, Mw) est unique pour un séisme donné ; l'intensité macrosismique dépend de la distance à l'épicentre, de la profondeur du foyer et de la nature du sol."
@@ -153,7 +153,7 @@ QDB[15] = {
         "L'hypocentre est le point en profondeur où débute la rupture ; l'épicentre est sa projection verticale en surface",
         "L'épicentre se situe en profondeur ; l'hypocentre est sa projection verticale en surface",
         "Les deux termes désignent le même point du plan de faille, à des échelles de représentation différentes",
-        "L'hypocentre concerne uniquement les séismes volcaniques, l'épicentre les séismes tectoniques"
+        "L’hypocentre est le point de surface le plus endommagé ; l’épicentre est le point en profondeur où débute la rupture"
       ],
       "c": 0,
       "e": "Le foyer (hypocentre) est le point initial de rupture sur le plan de faille ; l'épicentre est le point de la surface terrestre situé à la verticale de ce foyer."
@@ -163,9 +163,9 @@ QDB[15] = {
       "q": "Une faille normale est typiquement associée à un contexte tectonique :",
       "opts": [
         "Compressif, comme dans les chaînes de collision continentale",
-        "Extensif, comme dans les rifts continentaux ou les dorsales océaniques",
+        "Extensif, comme dans les rifts ou les dorsales océaniques",
         "Décrochant, comme le long de la faille de San Andreas",
-        "Purement vertical, sans aucune composante horizontale de mouvement"
+        "Décrochant, comme le long des failles transformantes"
       ],
       "c": 1,
       "e": "Les failles normales accommodent l'extension crustale : le compartiment supérieur (toit) descend par rapport au compartiment inférieur (mur)."
@@ -176,8 +176,8 @@ QDB[15] = {
       "opts": [
         "Les ondes P, car ce sont des ondes de compression nécessitant un milieu rigide",
         "Les ondes S, car ce sont des ondes de cisaillement qui nécessitent un milieu rigide",
-        "Les ondes de surface (Love et Rayleigh) exclusivement",
-        "Aucune onde sismique n'est affectée par l'état liquide ou solide du milieu traversé"
+        "Les ondes P, car ce sont des ondes de compression qui nécessitent un milieu solide",
+        "Les ondes sonores, car leur vitesse devient nulle dans l’eau"
       ],
       "c": 1,
       "e": "Les ondes S (cisaillement) ne peuvent se propager dans les fluides, ce qui a permis de démontrer l'existence du noyau externe liquide de la Terre."
@@ -198,10 +198,10 @@ QDB[15] = {
       "uid": "fr-15-017",
       "q": "L'éruption de la montagne Pelée (Martinique, 1902) est restée célèbre pour avoir démontré la dangerosité :",
       "opts": [
-        "Des lahars, coulées de boue ayant enseveli la ville de Saint-Pierre",
+        "Des lahars déclenchés par la fonte d’un glacier",
         "Des courants pyroclastiques chauds et rapides",
         "Des tsunamis volcaniques générés par l'effondrement du dôme dans la mer des Caraïbes",
-        "Des seules retombées de cendres, sans aucun écoulement pyroclastique au sol"
+        "Des coulées de lave fluides et très étendues"
       ],
       "c": 1,
       "e": "Le 8 mai 1902, une nuée ardente a détruit Saint-Pierre en quelques minutes, faisant environ 28 000 à 30 000 morts — événement fondateur de la volcanologie moderne."
@@ -222,10 +222,10 @@ QDB[15] = {
       "uid": "fr-15-019",
       "q": "Parmi les facteurs suivants, lequel est le déclencheur le plus fréquent des glissements de terrain dans le monde ?",
       "opts": [
-        "Les fortes précipitations, qui saturent le sol et réduisent sa résistance au cisaillement",
+        "Les fortes précipitations, qui saturent le sol et l’affaiblissent",
         "Les variations de température atmosphérique diurne et nocturne",
-        "L'action des racines de la végétation, qui déstabiliserait systématiquement les pentes",
-        "Les marées océaniques, dont l'attraction gravitationnelle affecterait les pentes continentales"
+        "L’action des racines de la végétation, qui déstabilise les pentes",
+        "Les marées océaniques, dont l’attraction affecte les pentes continentales"
       ],
       "c": 0,
       "e": "L'infiltration d'eau de pluie augmente la pression interstitielle et réduit la résistance au cisaillement du sol — c'est, avec les séismes, le principal déclencheur des glissements."
@@ -235,7 +235,7 @@ QDB[15] = {
       "q": "Un tsunami peut être généré par :",
       "opts": [
         "Une grande marée liée à l’alignement du Soleil et de la Lune",
-        "Un déplacement rapide d’eau d’origine sismique, gravitaire ou volcanique",
+        "Un déplacement rapide d’eau dû à un séisme ou à un glissement",
         "Une surcote due au vent et à la basse pression d’un cyclone",
         "Une hausse lente du niveau marin due à la fonte des glaces"
       ],
@@ -249,7 +249,7 @@ QDB[15] = {
         "Été le premier séisme instrumentalement enregistré par un sismographe moderne",
         "Associé séisme, incendies et tsunami",
         "Provoqué la première cartographie systématique de l'aléa sismique à l'échelle nationale",
-        "Été d'origine exclusivement volcanique, lié à l'activité d'un volcan sous-marin voisin"
+        "Associé éruption, cendres et lahars"
       ],
       "c": 1,
       "e": "Le séisme du 1er novembre 1755 (magnitude estimée 8,5-9) a provoqué secousses, incendies et tsunami à Lisbonne, inspirant notamment Voltaire et Kant sur la question du mal et des catastrophes naturelles."
@@ -283,9 +283,9 @@ QDB[15] = {
       "q": "Les zones de subduction génèrent des séismes de zone de Wadati-Benioff jusqu'à :",
       "opts": [
         "200 km maximum, au-delà desquels la plaque subduite devient asismique par fluage ductile",
-        "1000 km, jusqu'à la limite manteau inférieur-noyau où la plaque est totalement assimilée",
+        "Environ 2 900 km",
         "Environ 700 km",
-        "50 km uniquement, limite correspondant à la base de la croûte océanique subduite"
+        "Environ 50 km"
       ],
       "c": 2,
       "e": "La zone de Benioff s'étend jusqu'à ~700 km — les séismes profonds (> 300 km) sont rares mais importants pour cartographier la géométrie des plaques subductées."
@@ -307,7 +307,7 @@ QDB[15] = {
       "q": "La gouvernance multi-niveaux des risques naturels est nécessaire car :",
       "opts": [
         "Les risques s’arrêtent aux limites communales",
-        "Les risques mobilisent plusieurs territoires et compétences",
+        "Les risques dépassent les limites administratives",
         "Les risques relèvent d’une discipline scientifique unique",
         "Les risques ont la même intensité dans chaque région"
       ],
@@ -318,10 +318,10 @@ QDB[15] = {
       "uid": "fr-15-027",
       "q": "Le paradoxe de l'effet des digues (levee effect) désigne :",
       "opts": [
-        "Les digues ne protègent jamais efficacement des inondations, quel que soit leur dimensionnement ou leur entretien",
+        "La digue accélère l’érosion du littoral situé en aval",
         "Les digues accélèrent systématiquement les crues en aval en concentrant le débit du cours d'eau canalisé",
         "La protection favorise l’installation d’enjeux exposés à un risque résiduel",
-        "L'effet des digues est uniquement positif, sans aucune conséquence négative sur l'occupation du sol protégé"
+        "La digue réduit la valeur des terrains situés derrière elle"
       ],
       "c": 2,
       "e": "White (1945) a décrit ce paradoxe : les protections physiques créent un sentiment de sécurité qui attire l'urbanisation — quand la protection est dépassée, les dommages sont catastrophiques (Nouvelle-Orléans 2005)."
@@ -330,9 +330,9 @@ QDB[15] = {
       "uid": "fr-15-028",
       "q": "La distinction entre sismicité naturelle et sismicité induite est importante pour :",
       "opts": [
-        "Uniquement les compagnies pétrolières et gazières, sans intérêt pour les autres acteurs industriels",
+        "Dater les roches du socle et classer les minéraux des failles",
         "La gestion purement académique des bases de données sismiques mondiales, sans enjeu opérationnel",
-        "Le calcul des magnitudes uniquement, indépendamment de toute considération réglementaire ou légale",
+        "Mesurer la profondeur du Moho et la densité du manteau",
         "Attribuer les causes et adapter réglementation et estimation de l’aléa"
       ],
       "c": 3,
@@ -344,7 +344,7 @@ QDB[15] = {
       "uid": "fr-15-029",
       "q": "L'échelle de Richter (magnitude locale ML), développée en 1935, présente comme limite majeure :",
       "opts": [
-        "Une sous-estimation systématique des séismes superficiels uniquement",
+        "L’absence de réponse aux petits séismes proches",
         "La saturation pour les grands séismes",
         "Une incapacité totale à mesurer les séismes survenus hors de Californie",
         "Une sensibilité exclusive aux ondes de surface, ignorant les ondes de volume P et S"
@@ -357,7 +357,7 @@ QDB[15] = {
       "q": "Sur l'échelle de magnitude, une augmentation d'une unité correspond approximativement à :",
       "opts": [
         "Une énergie libérée multipliée par 10, quelle que soit la magnitude considérée",
-        "Une énergie libérée multipliée par environ 31,6 (soit environ 1000× pour 2 unités)",
+        "Une énergie libérée multipliée par environ 31,6",
         "Une énergie libérée simplement doublée, selon une relation linéaire",
         "Une amplitude d'onde multipliée par 31,6, sans lien avec l'énergie libérée"
       ],
@@ -392,7 +392,7 @@ QDB[15] = {
       "uid": "fr-15-033",
       "q": "Les effondrements karstiques de type « cover-collapse » (dolines) résultent de :",
       "opts": [
-        "La migration ou la rupture de matériaux de couverture au-dessus d’une cavité liée à la dissolution de roches solubles",
+        "L’effondrement de la couverture au-dessus d’une cavité de dissolution",
         "L'extraction minière souterraine de charbon ou de sel provoquant l'affaissement de galeries abandonnées",
         "Le tassement différentiel d'argiles gonflantes sous l'effet de cycles de sécheresse et réhumidification",
         "La liquéfaction de sables saturés lors d'un séisme de forte magnitude"
@@ -406,8 +406,8 @@ QDB[15] = {
       "opts": [
         "Une remontée générale du terrain, consécutive au gonflement des terrains encaissants",
         "Des affaissements ou effondrements au-dessus des vides",
-        "Une sismicité induite uniquement, sans aucune déformation permanente en surface",
-        "Une dissolution chimique des terrains encaissants, indépendante de toute activité minière"
+        "Des soulèvements réguliers au-dessus des piliers",
+        "Des coulées de boue au pied des terrils voisins"
       ],
       "c": 1,
       "e": "L'effondrement progressif ou soudain des piliers de soutènement abandonnés provoque un affaissement de surface, parfois localisé et brutal (fontis)."
@@ -418,8 +418,8 @@ QDB[15] = {
       "opts": [
         "Prévoir la date et l'heure exactes du prochain séisme générateur de tsunami",
         "Détecter une onde de tsunami au large par des capteurs de pression sur le fond océanique",
-        "Mesurer uniquement la température de surface de l'océan pour anticiper les tsunamis",
-        "Remplacer entièrement les sismomètres côtiers dans les systèmes d'alerte aux tsunamis"
+        "Prévoir un séisme sous-marin par des mesures de température en surface de l’océan",
+        "Freiner une onde de tsunami au large par des barrières flottantes ancrées au fond"
       ],
       "c": 1,
       "e": "Les capteurs de pression posés sur le fond océanique détectent le passage d'une onde de tsunami et transmettent l'information par acoustique à une bouée de surface, puis par satellite aux centres d'alerte."
@@ -430,7 +430,7 @@ QDB[15] = {
       "opts": [
         "La magnitude du séisme source : plus elle est élevée, plus l'onde se propage vite",
         "La profondeur d'eau, selon la relation des ondes longues v = √(g×h), pouvant dépasser 700 km/h en pleine mer",
-        "La distance à la côte uniquement, indépendamment de la bathymétrie traversée",
+        "La force du vent, selon la relation de la houle v = g×T/2π, sans dépasser 80 km/h en pleine mer",
         "La température de l'eau de surface, les eaux chaudes favorisant une propagation plus rapide"
       ],
       "c": 1,
@@ -442,8 +442,8 @@ QDB[15] = {
       "opts": [
         "Des mouvements superficiels à profonds",
         "Des mouvements extrêmement lents à extrêmement rapides",
-        "Des mouvements de petit à très grand volume",
-        "Des mouvements récents à très anciens"
+        "Des mouvements de très petit à très grand volume",
+        "Des mouvements très récents à très anciens"
       ],
       "c": 1,
       "e": "Cette échelle qualitative en sept classes relie la vitesse du mouvement aux conséquences potentielles et au temps de réaction disponible pour l'alerte et l'évacuation."
@@ -452,10 +452,10 @@ QDB[15] = {
       "uid": "fr-15-038",
       "q": "Le zonage sismique réglementaire français (décret de 2010) répartit le territoire en :",
       "opts": [
-        "Deux zones uniquement : sismique et asismique, sans gradation intermédiaire",
+        "Deux zones fondées sur la présence de volcans actifs",
         "Cinq zones définissant des exigences de construction parasismique",
         "Une zone unique nationale, la France métropolitaine étant considérée comme globalement asismique",
-        "Dix zones, calquées directement sur le découpage des anciennes régions administratives"
+        "Dix zones fondées sur le découpage des anciennes régions"
       ],
       "c": 1,
       "e": "Le zonage distingue 5 niveaux (de 1, très faible, à 5, forte, notamment aux Antilles), conditionnant l'application des règles Eurocode 8 selon la catégorie d'importance du bâtiment."
@@ -479,7 +479,7 @@ QDB[15] = {
         "La résistance à la compression simple d'un échantillon de sol prélevé intact en carotte",
         "La perméabilité du sol, c'est-à-dire sa capacité à laisser circuler l'eau interstitielle",
         "La teneur en argile minéralogique déterminée par diffraction des rayons X sur la fraction fine",
-        "La sensibilité des argiles aux variations d'humidité et leur susceptibilité aux glissements et tassements"
+        "La sensibilité des argiles aux variations de teneur en eau"
       ],
       "c": 3,
       "e": "LL, LP et IP (indice de plasticité) caractérisent le comportement des sols fins — un IP élevé indique un sol très plastique et potentiellement instable lors de la saturation."
@@ -488,8 +488,8 @@ QDB[15] = {
       "uid": "fr-15-041",
       "q": "La surveillance volcanique combine :",
       "opts": [
-        "Uniquement la sismologie, à l'exclusion de toute autre méthode de surveillance instrumentale ou géodésique",
-        "La seule observation visuelle du panache, des coulées et des odeurs de soufre par les vulcanologues sur site",
+        "Des mesures de salinité, de houle, de turbidité et de marée",
+        "Des relevés de fossiles, de pollens, de sols et de végétation",
         "Des mesures sismiques, géodésiques, thermiques et de gaz",
         "Les données météorologiques principalement, notamment la pression atmosphérique et la direction du vent local"
       ],
@@ -512,7 +512,7 @@ QDB[15] = {
       "uid": "fr-15-043",
       "q": "La surveillance de la déformation des versants instables utilise principalement :",
       "opts": [
-        "Uniquement la mesure des précipitations journalières au pluviomètre installé sur le versant instable",
+        "Les pluviomètres, les anémomètres, les baromètres et les sondes de salinité pour prévoir la météo",
         "La géochimie des eaux de source, en particulier leur teneur en éléments dissous et leur turbidité",
         "Les mesures de température du sol à différentes profondeurs, réalisées le long d'un forage carotté",
         "Les inclinomètres, le GPS différentiel, l'extensomètre et l'InSAR pour détecter les prémices de rupture"
@@ -524,7 +524,7 @@ QDB[15] = {
       "uid": "fr-15-044",
       "q": "L'amplification de bassin sédimentaire (ex. Mexico 1985, Kobe 1995) est causée par :",
       "opts": [
-        "L'effet de site topographique uniquement, lié à la présence de crêtes et de reliefs escarpés",
+        "Des différences d’altitude et de température",
         "La saturation en eau des alluvions, provoquant une liquéfaction généralisée du sous-sol",
         "Des contrastes de vitesse et des résonances",
         "La liquéfaction généralisée des sables lâches saturés, indépendamment de la géométrie du bassin"
@@ -551,9 +551,9 @@ QDB[15] = {
       "q": "L'évaluation du potentiel de liquéfaction par la méthode simplifiée de Seed & Idriss compare :",
       "opts": [
         "La sollicitation cyclique due au séisme à la résistance cyclique du sol",
-        "Uniquement la granulométrie du sol, sans aucune prise en compte de la sollicitation sismique",
+        "La taille des grains du sol à la distance de l’épicentre",
         "La limite de liquidité d'Atterberg à la teneur en eau naturelle mesurée en laboratoire",
-        "La profondeur de la nappe phréatique uniquement, indépendamment de la sollicitation sismique"
+        "La profondeur de la nappe à la hauteur du bâtiment"
       ],
       "c": 0,
       "e": "La méthode simplifiée (Seed & Idriss 1971, actualisée par Youd et al. 2001) compare le rapport de contrainte cyclique induit (CSR) à la résistance cyclique du sol (CRR) estimée par SPT ou CPT, pour calculer un facteur de sécurité vis-à-vis de la liquéfaction."
@@ -565,7 +565,7 @@ QDB[15] = {
         "Déterminer la magnitude maximale attendue sur les failles actives proches du site",
         "Adapter le mouvement de calcul aux propriétés du terrain",
         "Fixer la durée de vie réglementaire des ouvrages, indépendamment de leur usage",
-        "Classer les bâtiments selon leur année de construction, sans lien avec les propriétés géotechniques"
+        "Fixer la hauteur des bâtiments selon leur année de construction"
       ],
       "c": 1,
       "e": "La catégorie de sol, définie notamment via la vitesse moyenne des ondes de cisaillement Vs30, module l'amplitude et la forme du spectre de réponse de dimensionnement (effet de site)."
@@ -576,7 +576,7 @@ QDB[15] = {
       "opts": [
         "Ajouter une force d’inertie équivalente",
         "Intégrer numériquement l'accélérogramme complet du séisme pour obtenir les déplacements permanents cumulés",
-        "Négliger totalement les efforts sismiques, en ne considérant que le poids propre de la masse instable",
+        "Réduire la cohésion de moitié avant un calcul statique",
         "Simuler la propagation des ondes sismiques par éléments finis dans le massif rocheux"
       ],
       "c": 0,
@@ -587,7 +587,7 @@ QDB[15] = {
       "q": "Une courbe de fragilité, utilisée en évaluation quantitative du risque sismique, exprime :",
       "opts": [
         "La probabilité conditionnelle d’un dommage",
-        "La résistance mécanique intrinsèque du matériau de construction, indépendamment de toute sollicitation",
+        "La durée de vie d’un matériau",
         "La probabilité d'occurrence d'un séisme de magnitude donnée sur une faille identifiée",
         "Le coût de reconstruction d'un bâtiment après séisme, en pourcentage de sa valeur initiale"
       ],
@@ -612,8 +612,8 @@ QDB[15] = {
       "opts": [
         "La perte moyenne annuelle attendue, intégrée sur toutes les périodes de retour possibles",
         "La perte financière estimée pour un scénario de référence sévère",
-        "Le coût total et certain de reconstruction après n'importe quelle catastrophe naturelle",
-        "La valeur d'assurance minimale légalement exigée pour tout bâtiment en zone à risque"
+        "La somme des dommages subis par une région depuis un siècle",
+        "La prime annuelle versée par l’assuré en zone exposée"
       ],
       "c": 1,
       "e": "La PML sert de référence pour le dimensionnement des ouvrages critiques et la tarification en réassurance — elle correspond à un scénario de sollicitation extrême associé à une période de retour donnée, non à une moyenne."
@@ -634,10 +634,10 @@ QDB[15] = {
       "uid": "fr-15-053",
       "q": "Le clouage d'un versant instable (soil nailing) stabilise la pente en :",
       "opts": [
-        "Drainant uniquement les eaux souterraines, sans aucun renforcement mécanique du massif",
+        "Drainant le terrain par des tranchées profondes qui abaissent la nappe quand la pluie s’infiltre",
         "Armant le terrain par des inclusions passives qui mobilisent une résistance quand le sol se déforme",
         "Modifiant la géométrie de la pente par terrassement, sans introduction d'élément structural",
-        "Injectant du ciment uniquement pour réduire la perméabilité, sans renforcement mécanique"
+        "Chargeant le sommet du versant par un remblai qui comprime le sol quand il se déforme"
       ],
       "c": 1,
       "e": "Les clous, ancrés passivement dans le massif, se mobilisent en traction et en cisaillement lors de la déformation du sol, augmentant la résistance globale sans précontrainte active initiale."
@@ -648,8 +648,8 @@ QDB[15] = {
       "opts": [
         "Les premières ondes détectées permettent d’alerter avant les secousses plus fortes",
         "La prévision de la date exacte du séisme, calculée plusieurs jours à l'avance à partir de précurseurs",
-        "Uniquement les données satellitaires GPS, sans aucun apport des réseaux sismologiques terrestres",
-        "La détection des ondes de surface (Love et Rayleigh), qui précèdent toujours les ondes de volume"
+        "Les variations du champ magnétique permettent d’alerter plusieurs jours avant",
+        "Les ondes de surface, plus rapides, permettent d’alerter avant les ondes P"
       ],
       "c": 0,
       "e": "Ces systèmes détectent la première onde P peu destructrice pour diffuser une alerte avant l'arrivée des ondes S et des ondes de surface, plus lentes mais plus dommageables, offrant quelques secondes à quelques dizaines de secondes de préavis."
@@ -658,10 +658,10 @@ QDB[15] = {
       "uid": "fr-15-055",
       "q": "L'accident nucléaire de Fukushima Daiichi (2011) a mis en évidence, du point de vue de l'ingénierie du risque :",
       "opts": [
-        "Une défaillance purement sismique de la centrale, le tsunami n'ayant joué aucun rôle dans l'accident",
+        "Une rupture du barrage en amont du site",
         "Un dépassement des protections contre la submersion",
         "Un défaut de conception antisismique classique de la structure, sans lien avec l'aléa tsunami ni la submersion marine",
-        "Une défaillance exclusivement liée à la maintenance du réacteur, sans rapport avec l'aléa naturel local"
+        "Une contamination due à une éruption voisine"
       ],
       "c": 1,
       "e": "Le séisme de Tohoku (2011) a généré un tsunami dépassant la hauteur de protection prévue pour le site, noyant les générateurs de secours et provoquant la perte du refroidissement — cas d'école de sous-estimation de l'aléa de dimensionnement."
@@ -670,7 +670,7 @@ QDB[15] = {
       "uid": "fr-15-056",
       "q": "Le facteur de sécurité FS d'une pente par la méthode de Bishop simplifiée indique :",
       "opts": [
-        "FS > 2 est toujours exigé, quel que soit le type d'ouvrage ou le contexte géotechnique",
+        "FS < 1 = stable, FS = 1 = stabilité maximale, FS > 1,3–1,5 = rupture (selon la pluie et la saison)",
         "FS < 2 indique systématiquement la rupture imminente de la pente étudiée",
         "FS est une grandeur adimensionnelle, dépourvue de tout seuil de référence normatif",
         "FS < 1 = rupture, FS = 1 = état limite, FS > 1,3–1,5 = stable (selon usage et importance de l'ouvrage)"
@@ -682,7 +682,7 @@ QDB[15] = {
       "uid": "fr-15-057",
       "q": "L'évaluation probabiliste de l'aléa sismique (PSHA) calcule :",
       "opts": [
-        "Uniquement la magnitude maximale attendue sur la faille active la plus proche du site étudié",
+        "La date et le lieu du prochain séisme majeur dans une région donnée",
         "La localisation exacte et la date du prochain séisme majeur attendu dans la région",
         "La fréquence ou probabilité de dépasser un mouvement du sol donné",
         "L'intensité macrosismique MSK ressentie en un site donné lors du dernier séisme historique"
@@ -707,7 +707,7 @@ QDB[15] = {
       "q": "L'évaluation de la stabilité sismique des pentes par Newmark évalue :",
       "opts": [
         "Les déplacements permanents cumulés en intégrant l'accélération sismique dépassant l'accélération critique Ac",
-        "La liquéfaction des sables saturés uniquement, sans considération des déplacements permanents",
+        "Les tassements différés des argiles en intégrant la dissipation des pressions sous le poids de l’ouvrage",
         "La portance des fondations superficielles sous sollicitation sismique dynamique cyclique",
         "La réponse spectrale du sol en fonction de la fréquence des ondes sismiques incidentes"
       ],
@@ -744,7 +744,7 @@ QDB[15] = {
       "opts": [
         "Des pluviomètres sur la crête, des échelles de crue pour le niveau du lac et une analyse chimique de l’eau retenue",
         "Des capteurs de turbidité à l’aval, des filets pour les bois flottants et un comptage des poissons migrateurs",
-        "Des accéléromètres internes à la structure, des piézomètres pour les pressions interstitielles et une analyse de stabilité post-séisme",
+        "Des accéléromètres dans la structure, des piézomètres et une analyse de stabilité post-séisme",
         "Des mesures de radon dans la galerie, des relevés de végétation sur le parement et une étude du trafic voisin"
       ],
       "c": 2,
@@ -754,8 +754,8 @@ QDB[15] = {
       "uid": "fr-15-063",
       "q": "L'évaluation du risque volcanique par event tree structure :",
       "opts": [
-        "La seule fréquence d'éruption historique du volcan, sans intégration d'aucun autre paramètre de surveillance",
-        "Les seules données géophysiques de surveillance en temps réel, sans construction de scénarios probabilistes",
+        "Les étapes de la cristallisation du magma selon la température",
+        "Les familles de volcans selon leur forme et leur âge géologique",
         "Un scénario éruptif déterministe unique, jugé le plus représentatif par un panel d'experts vulcanologues",
         "Les probabilités conditionnelles des scénarios et de leurs conséquences"
       ],
@@ -782,7 +782,7 @@ QDB[15] = {
       "opts": [
         "Prédire de façon déterministe la date et le lieu exacts du prochain séisme principal",
         "Des séismes qui en déclenchent d’autres en cascade",
-        "Calculer uniquement la magnitude de moment Mw à partir du moment sismique scalaire M₀",
+        "La hauteur des tsunamis produits par un séisme lointain",
         "Cartographier la profondeur du Moho à partir de l'inversion des temps de trajet des ondes"
       ],
       "c": 1,
@@ -792,10 +792,10 @@ QDB[15] = {
       "uid": "fr-15-066",
       "q": "Un « tsunami earthquake » (séisme tsunamigène lent) se caractérise par :",
       "opts": [
-        "Une magnitude de moment exceptionnellement élevée, supérieure à celle de tout autre type de séisme",
+        "Un tsunami négligeable malgré des secousses très violentes",
         "Un tsunami important malgré des secousses relativement faibles",
         "Une absence totale de rupture en surface, le séisme restant confiné à plus de 300 km de profondeur",
-        "Une localisation exclusivement continentale, ce type de séisme ne pouvant survenir en subduction"
+        "Un séisme continental suivi d’une crue de rivière"
       ],
       "c": 1,
       "e": "Le séisme de Sanriku (1896), souvent cité comme exemple, a généré un tsunami meurtrier disproportionné par rapport à des secousses relativement modérées, en raison d'une rupture lente près de la fosse — concept formalisé par Kanamori (1972)."
@@ -807,7 +807,7 @@ QDB[15] = {
         "Des glissements lents associés à des trémors sur l’interface de subduction",
         "Des répliques classiques de forte magnitude survenant dans les jours suivant un séisme principal",
         "Des glissements de terrain superficiels déclenchés par la fonte des neiges printanière",
-        "Des éruptions volcaniques mineures précédant systématiquement un séisme majeur de subduction"
+        "Des éruptions sous-marines associées à des glissements sur le talus"
       ],
       "c": 0,
       "e": "Découverts par géodésie GPS et sismologie du trémor, les ETS correspondent à un glissement lent et aséismique sur la partie profonde de l'interface de subduction, en dessous de la zone sismogène classique."
@@ -816,10 +816,10 @@ QDB[15] = {
       "uid": "fr-15-068",
       "q": "La paléosismologie, par l'étude de tranchées paléosismologiques, permet de :",
       "opts": [
-        "Mesurer directement la magnitude instrumentale des séismes survenus au cours du dernier siècle",
+        "Mesurer la magnitude instrumentale des séismes survenus au cours du dernier siècle",
         "Retrouver et dater les traces de ruptures anciennes",
         "Prévoir avec certitude la date du prochain séisme majeur attendu sur la faille étudiée",
-        "Calculer directement la vitesse de propagation des ondes sismiques dans les sédiments meubles"
+        "Calculer la vitesse de propagation des ondes sismiques dans les sédiments meubles"
       ],
       "c": 1,
       "e": "En creusant des tranchées perpendiculaires à une faille active, on identifie et date (radiocarbone, luminescence) les horizons déformés par des paléoséismes successifs, estimant ainsi la récurrence sur le temps long."
@@ -829,9 +829,9 @@ QDB[15] = {
       "q": "Le concept de transfert de contrainte de Coulomb (ΔCFS) en sismologie explique comment :",
       "opts": [
         "Un séisme peut modifier l'état de contrainte sur des failles voisines, avançant ou retardant leur rupture future",
-        "La magnitude d'un séisme peut être calculée uniquement à partir de la contrainte tectonique accumulée",
+        "Un séisme peut modifier la composition des roches de la faille, augmentant leur densité et leur aimantation",
         "Les ondes sismiques transfèrent systématiquement leur énergie totale aux structures bâties environnantes",
-        "La profondeur du foyer détermine directement le coefficient de frottement de la faille rompue"
+        "La profondeur du foyer détermine le coefficient de frottement de la faille rompue"
       ],
       "c": 0,
       "e": "Le transfert statique de contrainte de Coulomb documente comment un séisme redistribue les contraintes sur les failles voisines, rapprochant ou éloignant certains segments de leur seuil de rupture (ex. séquence du Nord-Anatolien, Landers 1992)."
@@ -842,7 +842,7 @@ QDB[15] = {
       "opts": [
         "Un accident naturel déclenché par une activité industrielle",
         "Un accident technologique déclenché par un phénomène naturel",
-        "Un phénomène naturel survenant dans une zone inhabitée",
+        "Un phénomène naturel aggravé par un relief très escarpé",
         "Un accident technologique dû à une erreur de conception"
       ],
       "c": 1,
@@ -865,8 +865,8 @@ QDB[15] = {
       "q": "Les simulations numériques de rupture dynamique de faille (dynamic rupture modeling) cherchent à reproduire :",
       "opts": [
         "La propagation de la rupture couplée aux contraintes et au frottement",
-        "Uniquement la distribution statistique des magnitudes observées à l'échelle mondiale sur plusieurs décennies",
-        "La seule répartition géographique des répliques, sans modélisation physique du processus de rupture",
+        "La migration des fluides liée à la maturation des roches mères",
+        "La répartition des populations exposées et des bâtiments",
         "La composition chimique des roches le long du plan de faille, à l'exclusion de toute dynamique mécanique"
       ],
       "c": 0,
@@ -876,10 +876,10 @@ QDB[15] = {
       "uid": "fr-15-073",
       "q": "L'application de l'apprentissage profond (deep learning) à la sismologie moderne a notamment permis de :",
       "opts": [
-        "Remplacer totalement la nécessité de disposer de réseaux de sismomètres et de stations GPS au sol",
+        "Prévoir la date et le lieu des séismes majeurs",
         "Automatiser la détection et le pointé de signaux faibles",
         "Prédire de manière fiable et déterministe la date exacte des séismes futurs sur toutes les failles actives",
-        "Éliminer totalement l'incertitude associée aux modèles d'aléa sismique probabiliste (PSHA)"
+        "Supprimer l’incertitude des modèles d’aléa"
       ],
       "c": 1,
       "e": "Des réseaux de neurones entraînés au pointé de phases (ex. PhaseNet) ont considérablement augmenté la complétude des catalogues sismiques en détectant des micro-séismes indétectables par les méthodes classiques — les données brutes des réseaux restent indispensables."
@@ -890,7 +890,7 @@ QDB[15] = {
       "opts": [
         "Des structures et fluides qui contribuent à l’interprétation du contexte sismique",
         "La mesure directe des contraintes tectoniques accumulées le long du plan de faille étudié",
-        "La cartographie des failles uniquement, sans information sur les propriétés physiques des roches",
+        "Des températures de surface qui indiquent la date du prochain séisme attendu",
         "La détermination précise des magnitudes des séismes futurs attendus dans la région considérée"
       ],
       "c": 0,
@@ -900,8 +900,8 @@ QDB[15] = {
       "uid": "fr-15-075",
       "q": "Le paradoxe du seismic gap en prévision sismique réside dans :",
       "opts": [
-        "Les lacunes indiquent toujours de façon certaine un séisme majeur imminent dans la zone concernée, sans exception",
-        "Les lacunes sismiques ne sont observées et documentées que dans les zones de subduction actives, jamais ailleurs",
+        "Le silence sismique prouve la fusion partielle de la faille",
+        "Le silence sismique résulte d’une panne des réseaux locaux",
         "La définition même de lacune sismique fait l'objet d'un consensus scientifique universellement accepté par tous les sismologues",
         "Le silence sismique ne prouve pas une accumulation de contrainte"
       ],
@@ -912,10 +912,10 @@ QDB[15] = {
       "uid": "fr-15-076",
       "q": "La quantification de l'aléa tsunamigénique par PTHA améliore sur l'approche déterministe en :",
       "opts": [
-        "Fournissant uniquement la hauteur maximale possible pour le pire scénario envisageable, sans quantifier l'incertitude",
+        "Une hauteur de vague calculée pour un scénario extrême, avec une source dont les paramètres sont fixés",
         "Des probabilités de dépassement tenant compte des sources et des incertitudes représentées dans le modèle",
         "Ignorant systématiquement les tsunamis d'origine non sismique, comme les glissements sous-marins ou les éruptions volcaniques",
-        "Calculant uniquement les temps d'arrivée de la vague en un point donné, sans estimer sa hauteur ni son incertitude"
+        "Des heures d’arrivée calculées à partir des marées, avec une bathymétrie supposée plane et horizontale"
       ],
       "c": 1,
       "e": "La PTHA intègre explicitement des scénarios, fréquences et distributions d’incertitude retenus. Elle ne garantit pas de couvrir toutes les sources ni toute l’incertitude réelle."
@@ -924,10 +924,10 @@ QDB[15] = {
       "uid": "fr-15-077",
       "q": "La critique épistémologique de la prévision des catastrophes naturelles souligne que :",
       "opts": [
-        "La prévision est toujours possible pourvu que l'on dispose de suffisamment de données historiques fiables",
+        "Les événements rares se répètent à intervalles réguliers, calculables à partir de deux dates",
         "Les événements rares exigent des modèles adaptés aux extrêmes et à leurs incertitudes",
         "Les modèles probabilistes classiques couvrent intégralement tout le spectre des événements naturels possibles",
-        "Les catastrophes naturelles suivent toujours, sans exception, des distributions statistiquement normales et symétriques"
+        "Les événements extrêmes suivent une loi normale, centrée sur la moyenne des observations"
       ],
       "c": 1,
       "e": "Les distributions de Pareto (loi de puissance) des catastrophes naturelles impliquent que les événements rares dominent les dommages totaux — le modèle standard sous-estime le risque."
@@ -938,7 +938,7 @@ QDB[15] = {
       "opts": [
         "Le changement climatique n'affecte que la fréquence et l'intensité des épisodes de sécheresse, sans lien avec les autres aléas",
         "Le climat modifie certains aléas et les conditions d’exposition",
-        "Les séismes et les tsunamis sont des phénomènes totalement indépendants du climat et de ses variations à toute échelle de temps",
+        "Le climat modifie la vitesse des plaques et l’âge des failles",
         "L'amplification des aléas naturels par le réchauffement est parfaitement uniforme à l'échelle mondiale, sans variation régionale"
       ],
       "c": 1,
@@ -949,8 +949,8 @@ QDB[15] = {
       "q": "La zonation du risque volcanique pour le Vésuve (Italie) intègre :",
       "opts": [
         "Les zones d’exposition aux courants pyroclastiques et aux retombées",
-        "Uniquement la zone d'écoulement de lave, délimitée à partir des coulées historiques enregistrées depuis l'Antiquité",
-        "La gestion du risque sismique uniquement, sans aucune considération des aléas propres au volcanisme explosif",
+        "Les zones de pêche du golfe de Naples et les réserves en eau potable",
+        "Les zones inondables du Pô et les secteurs exposés aux avalanches",
         "Un plan de protection reposant sur des barrières physiques construites en amont du massif volcanique actif"
       ],
       "c": 0,
@@ -969,7 +969,7 @@ QDB_EN[15] = {
       "q": "Seismic hazard is distinguished from seismic risk in that:",
       "opts": [
         "Hazard and risk are strictly synonymous terms, used interchangeably in French seismic building codes",
-        "Risk is determined solely by the vulnerability of buildings, independent of the earthquake's probability of occurrence",
+        "Hazard describes human and material losses; risk refers to the maximum magnitude of a fault",
         "Hazard describes ground-motion probability; risk also includes exposure and vulnerability",
         "Hazard is calculated after the fact, once earthquake damage has been observed and quantified in the field"
       ],
@@ -1043,10 +1043,10 @@ QDB_EN[15] = {
       "uid": "en-15-006",
       "q": "PPRNs (Natural Risk Prevention Plans) in France are:",
       "opts": [
-        "Simple non-binding recommendations, with no legal force against building permits",
-        "Purely informational documents intended to raise resident awareness, with no regulatory effect",
+        "Insurance contracts covering damage to private property",
+        "Evacuation plans activated by the mayor during a flood",
         "Post-disaster crisis management tools, mobilized after an event occurs",
-        "Regulatory land-use planning documents that delimit at-risk zones and prescribe mandatory construction measures"
+        "Planning documents that delimit risk zones and set building rules"
       ],
       "c": 3,
       "e": "PPRNs carry the force of a public-utility easement — they override local land-use plans and can prohibit construction in red zones or impose requirements in blue zones."
@@ -1058,8 +1058,8 @@ QDB_EN[15] = {
       "uid": "en-15-007",
       "q": "The ENSO phenomenon influences geological hazards by:",
       "opts": [
-        "Having strictly no measurable effect on the frequency and intensity of landslides, regardless of the region considered",
-        "Only modifying regional seismicity via oceanic atmospheric pressure changes, unrelated to precipitation",
+        "Changing the tilt of Earth's axis and thus the length of seasons in the Southern Hemisphere",
+        "Changing plate velocity and thus the frequency of earthquakes around the Pacific",
         "Systematically reducing volcanic hazard by lowering pressure on deep magma reservoirs",
         "Changing rainfall and thus some landslide, flood or drought hazards depending on region"
       ],
@@ -1076,7 +1076,7 @@ QDB_EN[15] = {
         "The unconfined compressive strength of an intact soil sample taken as a core",
         "The permeability of the soil, i.e., its ability to let pore water flow through it",
         "The mineralogical clay content determined by X-ray diffraction on the fine fraction",
-        "The sensitivity of clays to moisture variation and their susceptibility to landslides and settlement"
+        "The sensitivity of clays to changes in water content"
       ],
       "c": 3,
       "e": "LL, PL, and PI (plasticity index) characterize the behavior of fine-grained soils — a high PI indicates a highly plastic soil that is potentially unstable when saturated."
@@ -1103,7 +1103,7 @@ QDB_EN[15] = {
       "uid": "en-15-010",
       "q": "The safety factor FS of a slope from the simplified Bishop method indicates:",
       "opts": [
-        "FS < 1 = stable, FS = 1 = optimal state, FS > 1.3–1.5 = failure (depending on slope height and soil density)",
+        "FS < 1 = stable, FS = 1 = maximum stability, FS > 1.3–1.5 = failure (depending on rainfall and season)",
         "FS < 10 = failure, FS = 10 = limit state, FS > 13–15 = stable (depending on use and structure importance)",
         "FS < 0 = failure, FS = 0 = limit state, FS > 0.3–0.5 = stable (depending on rainfall and vegetation cover)",
         "FS < 1 = failure, FS = 1 = limit state, FS > 1.3–1.5 = stable (depending on use and structure importance)"
@@ -1118,7 +1118,7 @@ QDB_EN[15] = {
       "uid": "en-15-011",
       "q": "Probabilistic seismic hazard assessment (PSHA) calculates:",
       "opts": [
-        "Only the maximum magnitude expected on the active fault nearest to the site studied",
+        "The date and location of the next major earthquake in a given region",
         "The exact location and date of the next major earthquake expected in the region",
         "The probability of exceeding a given ground-motion level over a given return period",
         "The MSK macroseismic intensity felt at a given site during the last historical earthquake"
@@ -1133,8 +1133,8 @@ QDB_EN[15] = {
       "uid": "en-15-012",
       "q": "Volcano monitoring combines:",
       "opts": [
-        "Only seismology, excluding any other instrumental or geodetic monitoring method",
-        "Only visual observation of the plume, flows, and sulfur odors by on-site volcanologists",
+        "Measurements of salinity, swell, turbidity, and tides",
+        "Surveys of fossils, pollen, soils, and vegetation",
         "Seismic, deformation, gas and temperature observations",
         "Mainly meteorological data, particularly atmospheric pressure and local wind direction"
       ],
@@ -1178,7 +1178,7 @@ QDB_EN[15] = {
       "uid": "en-15-015",
       "q": "Monitoring deformation on unstable slopes mainly relies on:",
       "opts": [
-        "Only daily rainfall measurements from a gauge installed on the unstable slope",
+        "Rain gauges, anemometers, barometers, and salinity probes to forecast the weather",
         "Spring water geochemistry, particularly dissolved element content and turbidity",
         "Soil temperature measurements at various depths, taken along a cored borehole",
         "Inclinometers, differential GPS, extensometers, and InSAR to detect early signs of failure"
@@ -1194,9 +1194,9 @@ QDB_EN[15] = {
       "q": "Tsunami risk in the Indian Ocean is assessed using:",
       "opts": [
         "Source scenarios, propagation models and coastal inundation modelling",
-        "Only historical data compiled from tsunamis that occurred over recent centuries",
+        "Tide, salinity, and temperature records",
         "Direct measurement of offshore wave amplitude, without propagation modeling",
-        "Only the seismic intensity of the source, without accounting for coastal bathymetry"
+        "Wind, pressure, and swell measurements"
       ],
       "c": 0,
       "e": "After the 2004 tsunami (228,000 deaths), the IOC-UNESCO warning system was deployed — models compute arrival times and wave heights in under 10 minutes."
@@ -1238,9 +1238,9 @@ QDB_EN[15] = {
       "uid": "en-15-019",
       "q": "Sedimentary basin amplification (e.g., Mexico City 1985, Kobe 1995) is caused by:",
       "opts": [
-        "Topographic site effects alone, related to the presence of ridges and steep relief",
+        "Differences in elevation and temperature",
         "Water saturation of alluvium, causing widespread subsurface liquefaction",
-        "The trapping and amplification of surface waves in soft alluvial basins, creating prolonged resonance",
+        "The trapping and amplification of surface waves in soft alluvial basins",
         "Widespread liquefaction of loose saturated sands, regardless of basin geometry"
       ],
       "c": 2,
@@ -1284,7 +1284,7 @@ QDB_EN[15] = {
       "q": "The Newmark method for seismic slope stability assessment evaluates:",
       "opts": [
         "Permanent displacement accumulated while acceleration exceeds the sliding threshold",
-        "Liquefaction of saturated sands only, without considering permanent displacements",
+        "Long-term clay settlement by integrating pressure dissipation under the weight of the structure",
         "The bearing capacity of shallow foundations under cyclic dynamic seismic loading",
         "The spectral response of the soil as a function of incident seismic wave frequency"
       ],
@@ -1344,8 +1344,8 @@ QDB_EN[15] = {
       "q": "Crustal-scale seismic velocity tomography reveals seismically hazardous zones by:",
       "opts": [
         "Identifying low Vp-velocity zones correlated with seismically active areas",
-        "Directly measuring accumulated tectonic stress along the fault plane studied",
-        "Mapping faults alone, without information on the physical properties of the rocks",
+        "Measuring accumulated tectonic stress along the fault plane studied",
+        "Surface temperatures that indicate the date of the next expected earthquake",
         "Precisely determining the magnitudes of future earthquakes expected in the region"
       ],
       "c": 0,
@@ -1359,9 +1359,9 @@ QDB_EN[15] = {
       "q": "Subduction zones generate Wadati-Benioff zone earthquakes down to:",
       "opts": [
         "200 km at most, beyond which the subducting plate becomes aseismic through ductile flow",
-        "1000 km, down to the lower mantle-core boundary where the plate is fully assimilated",
+        "About 2,900 km",
         "~700 km depth",
-        "50 km only, a limit corresponding to the base of the subducted oceanic crust"
+        "About 50 km"
       ],
       "c": 2,
       "e": "The Benioff zone extends to ~700 km — deep earthquakes (> 300 km) are rare but important for mapping the geometry of subducted plates. Detail: ~700 km depth (deep earthquakes within the subducting slab during the olivine → spinel transformation)."
@@ -1374,9 +1374,9 @@ QDB_EN[15] = {
       "q": "Detecting landslides by InSAR (SBAS) time series analysis makes it possible to:",
       "opts": [
         "Map active regional-scale deformation with a sensitivity of a few mm/year",
-        "Measure only abrupt failures, without detecting slow, progressive displacements",
+        "Measure the mechanical strength of soils with an accuracy of a few kPa",
         "Fully replace point-based GPS measurements, which are now obsolete for slope monitoring",
-        "Detect only fast-moving landslides, exceeding 10 cm of displacement per day"
+        "Determine the age of ancient landslides with an accuracy of a few years"
       ],
       "c": 0,
       "e": "SBAS applied to hundreds of Sentinel-1 images has enabled inventories of thousands of previously unknown active landslides worldwide."
@@ -1390,7 +1390,7 @@ QDB_EN[15] = {
       "opts": [
         "Rain gauges on the crest, water-level scales in the reservoir, and chemical analysis of the stored water",
         "Turbidity sensors downstream, nets for floating wood, and counting of migrating fish",
-        "Accelerometers embedded in the structure, piezometers for pore pressure, and post-earthquake stability analysis",
+        "Accelerometers in the structure, piezometers, and a post-earthquake stability analysis",
         "Radon measurements in the gallery, vegetation surveys on the facing, and traffic studies nearby"
       ],
       "c": 2,
@@ -1403,10 +1403,10 @@ QDB_EN[15] = {
       "uid": "en-15-030",
       "q": "The paradox of the seismic gap in earthquake forecasting lies in:",
       "opts": [
-        "Gaps always certainly indicate an imminent major earthquake in the area concerned, without exception",
-        "Seismic gaps are observed and documented only in active subduction zones, never elsewhere",
+        "Seismic silence proves partial melting of the fault",
+        "Seismic silence results from a failure of local networks",
         "The very definition of a seismic gap enjoys universal scientific consensus among all seismologists",
-        "Gaps are not always high-potential zones — some quiet zones slip aseismically and will not produce a large earthquake"
+        "Some gaps slip aseismically and will not produce a large earthquake"
       ],
       "c": 3,
       "e": "Gap-based forecasting has failed (Parkfield: 1988 prediction → M6 in 2004). Aseismic behavior and variability of seismic cycles complicate forecasting."
@@ -1418,10 +1418,10 @@ QDB_EN[15] = {
       "uid": "en-15-031",
       "q": "Quantifying tsunamigenic hazard via PTHA improves on the deterministic approach by:",
       "opts": [
-        "Providing only the maximum possible height for the worst-case scenario, without quantifying uncertainty",
+        "A wave height calculated for an extreme scenario, with a source whose parameters are fixed",
         "Exceedance probabilities accounting for sources and uncertainties represented in the model",
         "Systematically ignoring tsunamis of non-seismic origin, such as submarine landslides or volcanic eruptions",
-        "Calculating only the wave arrival time at a given point, without estimating its height or uncertainty"
+        "Arrival times calculated from tides, with bathymetry assumed to be flat and horizontal"
       ],
       "c": 1,
       "e": "PTHA explicitly incorporates selected scenarios, frequencies and uncertainty distributions. It does not guarantee coverage of every source or all real uncertainty."
@@ -1433,10 +1433,10 @@ QDB_EN[15] = {
       "uid": "en-15-032",
       "q": "The epistemological critique of natural disaster forecasting stresses that:",
       "opts": [
-        "Forecasting is always possible provided enough reliable historical data are available",
+        "Rare events repeat at regular intervals that can be calculated from two dates",
         "Extremes require suitable tail models and explicit uncertainty",
         "Classical probabilistic models fully cover the entire spectrum of possible natural events",
-        "Natural disasters always follow statistically normal, symmetric distributions without exception"
+        "Extreme events follow a normal distribution centered on the mean of observations"
       ],
       "c": 1,
       "e": "Pareto (power-law) distributions of natural disasters imply that rare events dominate total damage — the standard model underestimates risk."
@@ -1465,7 +1465,7 @@ QDB_EN[15] = {
       "opts": [
         "Climate changes leave hazards and exposure unaffected",
         "Climate changes affect some hazards and exposure conditions",
-        "Climate changes have the same effect in every region",
+        "Climate changes plate velocity and the age of faults",
         "Climate changes make past hazard records unnecessary"
       ],
       "c": 1,
@@ -1478,8 +1478,8 @@ QDB_EN[15] = {
       "uid": "en-15-035",
       "q": "Assessing volcanic risk through an event tree structure relies on:",
       "opts": [
-        "Only the historical eruption frequency of the volcano, without integrating any other monitoring parameter",
-        "Only real-time geophysical monitoring data, without constructing probabilistic scenarios",
+        "The stages of magma crystallization with temperature",
+        "Families of volcanoes by shape and geological age",
         "A single deterministic eruptive scenario, judged most representative by a panel of expert volcanologists",
         "Conditional probabilities of linked scenarios"
       ],
@@ -1494,7 +1494,7 @@ QDB_EN[15] = {
       "q": "Multi-level governance of natural hazards is necessary because:",
       "opts": [
         "Hazards stop at municipal boundaries and call for separate rules in each town (Kyoto Protocol 1997-2012)",
-        "Hazards transcend administrative boundaries and require complementary competencies at every scale (Sendai Framework 2015-2030)",
+        "Hazards extend beyond administrative boundaries",
         "Hazards belong to a single scientific discipline and call for one national laboratory (Basel Convention 1989)",
         "Hazards have the same intensity in each region and call for identical measures (Montreal Protocol 1987)"
       ],
@@ -1508,10 +1508,10 @@ QDB_EN[15] = {
       "uid": "en-15-037",
       "q": "The paradox of the levee effect refers to:",
       "opts": [
-        "Levees never effectively protect against floods, whatever their design or maintenance",
+        "The levee accelerates erosion of the coast downstream",
         "Levees systematically speed up downstream flooding by concentrating discharge in the channelized watercourse",
         "Protection encourages development while residual failure risk remains",
-        "The levee effect is purely positive, with no negative consequence on land use in the protected area"
+        "The levee lowers the value of the land behind it"
       ],
       "c": 2,
       "e": "White (1945) described this paradox: physical protections create a false sense of security that attracts urbanization — when protection is overwhelmed, damage is catastrophic (New Orleans 2005)."
@@ -1524,8 +1524,8 @@ QDB_EN[15] = {
       "q": "Volcanic risk zoning for Vesuvius (Italy) includes:",
       "opts": [
         "Zones exposed to pyroclastic currents and ashfall",
-        "Only the lava-flow zone, delimited from historical flows recorded since Antiquity",
-        "Seismic risk management only, with no consideration of hazards specific to explosive volcanism",
+        "The fishing areas of the Gulf of Naples and drinking-water reserves",
+        "The Po floodplain and the areas exposed to avalanches",
         "A protection plan based on physical barriers built upslope of the active volcanic massif"
       ],
       "c": 0,
@@ -1541,7 +1541,7 @@ QDB_EN[15] = {
         "Determining rock age, classifying minerals, and calibrating the geologic time scale",
         "Choosing seismometer colors, naming stations, and formatting data archives",
         "Estimating ore grade, planning mine ventilation, and setting metal prices",
-        "Determining legal liability, regulating industrial activities, and calibrating seismic hazard models"
+        "Determining liability, regulating industry, and calibrating hazard models"
       ],
       "c": 3,
       "e": "Courts increasingly recognize operator liability for induced seismicity — traffic-light protocols attempt to cap maximum magnitudes."
@@ -1555,7 +1555,7 @@ QDB_EN[15] = {
         "Magnitude varies with the observer's location, whereas intensity is a single fixed value calculated precisely at the seismic focus",
         "Magnitude quantifies the earthquake's released energy as a single value; intensity describes locally felt effects, varying by place",
         "The two terms are strictly synonymous and used interchangeably throughout modern seismological literature and textbooks",
-        "Intensity is measured only by seismograph readings, while magnitude is assessed solely through field damage surveys"
+        "Magnitude describes damage at a place, intensity the energy at the source"
       ],
       "c": 1,
       "e": "Magnitude (Richter, Mw) is unique for a given earthquake; macroseismic intensity depends on the distance to the epicenter, the depth of the focus, and the nature of the ground."
@@ -1567,7 +1567,7 @@ QDB_EN[15] = {
         "The hypocenter is the point at depth where rupture begins; the epicenter is its vertical projection at the surface",
         "The epicenter is located at depth; the hypocenter is its vertical projection at the surface",
         "The two terms designate the same point on the fault plane, at different representation scales",
-        "The hypocenter applies only to volcanic earthquakes, the epicenter only to tectonic earthquakes"
+        "The hypocenter is the most damaged point at the surface; the epicenter is the point at depth where rupture begins"
       ],
       "c": 0,
       "e": "The focus (hypocenter) is the initial point of rupture on the fault plane; the epicenter is the point on the Earth's surface located directly above this focus."
@@ -1577,9 +1577,9 @@ QDB_EN[15] = {
       "q": "A normal fault is typically associated with a tectonic context that is:",
       "opts": [
         "Compressive, as in continental collision belts",
-        "Extensional, as in continental rifts or oceanic ridges",
+        "Extensional, as in rifts or oceanic ridges",
         "Strike-slip, as along the San Andreas Fault",
-        "Purely vertical, with no horizontal component of movement"
+        "Strike-slip, as along transform faults"
       ],
       "c": 1,
       "e": "Normal faults accommodate crustal extension: the hanging wall moves down relative to the footwall."
@@ -1590,8 +1590,8 @@ QDB_EN[15] = {
       "opts": [
         "P waves, because they are compressional waves requiring a rigid medium",
         "S waves, because they are shear waves that require a rigid medium",
-        "Surface waves (Love and Rayleigh) exclusively",
-        "No seismic wave is affected by the liquid or solid state of the medium it travels through"
+        "P-waves, because they are compressional waves that require a solid medium",
+        "Sound waves, because their velocity becomes zero in water"
       ],
       "c": 1,
       "e": "S waves (shear waves) cannot propagate through fluids, which made it possible to demonstrate the existence of the Earth's liquid outer core."
@@ -1612,10 +1612,10 @@ QDB_EN[15] = {
       "uid": "en-15-045",
       "q": "The eruption of Mount Pelée (Martinique, 1902) remains famous for having demonstrated the danger of:",
       "opts": [
-        "Lahars, fast-moving volcanic mudflows of ash and water that swept down river valleys and buried Saint-Pierre entirely",
+        "Lahars triggered by glacier melt",
         "Pyroclastic flows, fast avalanches of hot gas and ash that destroyed Saint-Pierre within minutes",
         "Volcanic tsunamis generated by sudden collapse of the growing lava dome into the nearby Caribbean Sea",
-        "Ashfall alone, since no pyroclastic flow ever actually reached the ground or the town itself"
+        "Fluid, very extensive lava flows"
       ],
       "c": 1,
       "e": "On May 8, 1902, a pyroclastic flow destroyed Saint-Pierre within minutes, killing approximately 28,000 to 30,000 people — a founding event of modern volcanology."
@@ -1636,10 +1636,10 @@ QDB_EN[15] = {
       "uid": "en-15-047",
       "q": "Among the following factors, which is the most common trigger of landslides worldwide?",
       "opts": [
-        "Heavy rainfall, which saturates the ground and reduces its shear strength",
+        "Heavy rainfall, which saturates and weakens the ground",
         "Daily and nightly variations in atmospheric temperature",
-        "The action of plant roots, which would systematically destabilize slopes",
-        "Ocean tides, whose gravitational pull would affect continental slopes"
+        "The action of plant roots, which destabilizes slopes",
+        "Ocean tides, whose pull affects continental slopes"
       ],
       "c": 0,
       "e": "Infiltration of rainwater increases pore pressure and reduces the soil's shear strength — this is, along with earthquakes, the main trigger of landslides."
@@ -1661,9 +1661,9 @@ QDB_EN[15] = {
       "q": "The 1755 Lisbon earthquake is a major historical event because it:",
       "opts": [
         "Was the first earthquake instrumentally recorded by a modern seismograph",
-        "Combined shaking, fires, and a tsunami, leaving a lasting mark on European scientific and philosophical thought",
+        "Combined shaking, fires, and a tsunami, with a lasting effect on ideas",
         "Led to the first systematic mapping of seismic hazard at the national scale",
-        "Was of exclusively volcanic origin, linked to the activity of a neighboring submarine volcano"
+        "Combined eruption, ash, and lahars"
       ],
       "c": 1,
       "e": "The earthquake of November 1, 1755 (estimated magnitude 8.5-9) caused shaking, fires, and a tsunami in Lisbon, notably inspiring Voltaire and Kant on the question of evil and natural disasters."
@@ -1674,7 +1674,7 @@ QDB_EN[15] = {
       "uid": "en-15-050",
       "q": "The Richter scale (local magnitude ML), developed in 1935, has as its major limitation:",
       "opts": [
-        "A systematic underestimation of shallow earthquakes only",
+        "The lack of response to small nearby earthquakes",
         "Saturation limits its ability to characterize large events",
         "A total inability to measure earthquakes occurring outside California",
         "An exclusive sensitivity to surface waves, ignoring P and S body waves"
@@ -1687,7 +1687,7 @@ QDB_EN[15] = {
       "q": "On the magnitude scale, an increase of one unit corresponds approximately to:",
       "opts": [
         "Energy released multiplied by 10, regardless of the magnitude considered",
-        "Energy released multiplied by about 31.6 (i.e., about 1000× for 2 units)",
+        "Energy released multiplied by about 31.6",
         "Energy released simply doubled, following a linear relationship",
         "Wave amplitude multiplied by 31.6, unrelated to the energy released"
       ],
@@ -1722,7 +1722,7 @@ QDB_EN[15] = {
       "uid": "en-15-054",
       "q": "Karst 'cover-collapse' sinkholes result from:",
       "opts": [
-        "Migration or collapse of cover materials above a cavity associated with dissolution of soluble rocks",
+        "The collapse of cover material above a dissolution cavity",
         "Underground mining of coal or salt causing the subsidence of abandoned galleries",
         "Differential settlement of expansive clays under cycles of drought and rewetting",
         "Liquefaction of saturated sands during a high-magnitude earthquake"
@@ -1736,8 +1736,8 @@ QDB_EN[15] = {
       "opts": [
         "A general uplift of the ground, resulting from swelling of the surrounding rock",
         "Settlement or collapse above mining voids",
-        "Induced seismicity only, with no permanent surface deformation",
-        "Chemical dissolution of the surrounding rock, independent of any mining activity"
+        "Regular uplift above the pillars",
+        "Mudflows at the foot of nearby spoil heaps"
       ],
       "c": 1,
       "e": "The progressive or sudden collapse of abandoned support pillars causes surface subsidence, sometimes localized and sudden (fontis/sinkhole)."
@@ -1748,8 +1748,8 @@ QDB_EN[15] = {
       "opts": [
         "Predict the exact date, time, and magnitude of the next tsunami-generating earthquake years in advance",
         "Detect in real time a passing tsunami wave via seafloor pressure sensors linked to a surface buoy",
-        "Measure only sea surface temperature and wind patterns to anticipate an approaching tsunami wave",
-        "Entirely replace all coastal seismometers used in modern tsunami warning and detection systems"
+        "Predict a submarine earthquake from ocean-surface temperature measurements",
+        "Slow a tsunami wave offshore with floating barriers anchored to the seafloor"
       ],
       "c": 1,
       "e": "Pressure sensors placed on the ocean floor detect the passage of a tsunami wave and transmit the information acoustically to a surface buoy, then by satellite to warning centers."
@@ -1760,7 +1760,7 @@ QDB_EN[15] = {
       "opts": [
         "The magnitude of the source earthquake: the higher it is, the faster the wave propagates",
         "Water depth through the shallow-water wave relation",
-        "The distance to the coast alone, regardless of the bathymetry crossed",
+        "Wind strength, following the swell relation v = g×T/2π, without exceeding 80 km/h in the open sea",
         "The surface water temperature, with warmer waters favoring faster propagation"
       ],
       "c": 1,
@@ -1772,8 +1772,8 @@ QDB_EN[15] = {
       "opts": [
         "A single velocity category, with all landslides progressing at a comparable rate",
         "Classes ranging from 'extremely slow' to 'extremely rapid'",
-        "Only two categories: slow landslides and rapid landslides",
-        "Classes defined exclusively by the volume mobilized, with no reference to velocity"
+        "Movements of very small to very large volume",
+        "Movements from very recent to very ancient"
       ],
       "c": 1,
       "e": "This qualitative seven-class scale relates the speed of the movement to its potential consequences and to the reaction time available for warning and evacuation. Detail: Classes ranging from 'extremely slow' (creep, mm/year) to 'extremely rapid' (rock avalanches, m/s)."
@@ -1782,10 +1782,10 @@ QDB_EN[15] = {
       "uid": "en-15-059",
       "q": "The French regulatory seismic zoning (2010 decree) divides the territory into:",
       "opts": [
-        "Only two zones: seismic and aseismic, with no intermediate gradation",
+        "Two zones based on the presence of active volcanoes",
         "Five zones governing the applicable seismic-design requirements",
         "A single national zone, with mainland France considered globally aseismic",
-        "Ten zones, directly modeled on the boundaries of the former administrative regions"
+        "Ten zones based on the boundaries of former regions"
       ],
       "c": 1,
       "e": "The zoning distinguishes 5 levels (from 1, very low, to 5, high, notably in the French West Indies), governing the application of Eurocode 8 rules according to the building's importance category."
@@ -1797,9 +1797,9 @@ QDB_EN[15] = {
       "q": "The assessment of liquefaction potential using the Seed & Idriss simplified method compares:",
       "opts": [
         "The earthquake-induced cyclic stress ratio to the soil's cyclic resistance ratio from SPT or CPT tests",
-        "Only the soil's grain-size distribution and clay content, with no consideration of any seismic loading at all",
+        "Soil grain size to the distance from the epicenter",
         "The Atterberg liquid limit to the natural water content, both measured in a standard geotechnical laboratory",
-        "Only the depth of the water table below ground surface, independent of any seismic loading whatsoever"
+        "The depth of the water table to the height of the building"
       ],
       "c": 0,
       "e": "The simplified method (Seed & Idriss 1971, updated by Youd et al. 2001) compares the induced cyclic stress ratio (CSR) to the soil's cyclic resistance ratio (CRR) estimated from SPT or CPT, to compute a factor of safety against liquefaction."
@@ -1811,7 +1811,7 @@ QDB_EN[15] = {
         "Determine the maximum magnitude expected on active faults near the site",
         "Adjust design motion for ground properties",
         "Set the regulatory service life of structures, independent of their use",
-        "Classify buildings according to their year of construction, with no link to geotechnical properties"
+        "Set building height according to year of construction"
       ],
       "c": 1,
       "e": "The soil category, defined notably via the average shear-wave velocity Vs30, modulates the amplitude and shape of the design response spectrum (site effect)."
@@ -1820,9 +1820,9 @@ QDB_EN[15] = {
       "uid": "en-15-062",
       "q": "The pseudo-static analysis of slope stability under seismic loading consists of:",
       "opts": [
-        "Applying an equivalent static horizontal force (kh×W) to the unstable mass to compute a simplified factor of safety",
+        "Applying an equivalent static horizontal force to the unstable mass",
         "Numerically integrating the complete earthquake accelerogram to obtain the cumulative permanent displacements",
-        "Entirely neglecting seismic forces, considering only the self-weight of the unstable mass",
+        "Reducing cohesion by half before a static calculation",
         "Simulating seismic wave propagation by finite elements within the rock mass"
       ],
       "c": 0,
@@ -1833,7 +1833,7 @@ QDB_EN[15] = {
       "q": "A fragility curve, used in quantitative seismic risk assessment, expresses:",
       "opts": [
         "Damage-state exceedance probability for a given shaking measure",
-        "The intrinsic mechanical strength of the building material, independent of any loading",
+        "The service life of a material",
         "The probability of occurrence of an earthquake of a given magnitude on an identified fault",
         "The reconstruction cost of a building after an earthquake, as a percentage of its initial value"
       ],
@@ -1858,8 +1858,8 @@ QDB_EN[15] = {
       "opts": [
         "The expected average annual loss, integrated statistically over all possible earthquake return periods",
         "The estimated financial loss for a defined extreme scenario",
-        "The total, certain cost of full reconstruction after any and every natural disaster event",
-        "The minimum insurance value legally required for any building located within a risk zone"
+        "The sum of damage suffered by a region over a century",
+        "The annual premium paid by the insured in an exposed area"
       ],
       "c": 1,
       "e": "The PML serves as a reference for the design of critical structures and for reinsurance pricing — it corresponds to an extreme loading scenario associated with a given return period, not an average. Detail: The estimated financial loss for a defined extreme scenario (e.g., a 475-year return period)."
@@ -1894,8 +1894,8 @@ QDB_EN[15] = {
       "opts": [
         "Early detected waves allow warning before stronger shaking arrives",
         "The prediction of the exact date of the earthquake, calculated several days in advance from precursors",
-        "Only GPS satellite data, with no contribution from ground-based seismological networks",
-        "The detection of surface waves (Love and Rayleigh), which always precede body waves"
+        "Magnetic field variations make it possible to warn several days ahead",
+        "Surface waves, being faster, make it possible to warn before the P-waves"
       ],
       "c": 0,
       "e": "These systems detect the initial, less destructive P wave in order to issue a warning before the arrival of the slower but more damaging S waves and surface waves, providing a few seconds to a few tens of seconds of lead time."
@@ -1904,10 +1904,10 @@ QDB_EN[15] = {
       "uid": "en-15-069",
       "q": "The Fukushima Daiichi nuclear accident (2011) highlighted, from a risk engineering standpoint:",
       "opts": [
-        "A purely seismic failure of the plant, with the tsunami playing no role in the accident",
+        "A failure of the dam upstream of the site",
         "An underestimation of the design-basis flooding level, with the coastal protection being overtopped by the wave",
         "A conventional seismic design flaw in the structure, unrelated to the tsunami hazard or to marine flooding",
-        "A failure related solely to reactor maintenance, unrelated to the local natural hazard"
+        "Contamination from a nearby eruption"
       ],
       "c": 1,
       "e": "The 2011 Tohoku earthquake generated a tsunami exceeding the protection height designed for the site, flooding the backup generators and causing loss of cooling — a textbook case of underestimating the design hazard."
@@ -1932,7 +1932,7 @@ QDB_EN[15] = {
       "opts": [
         "Deterministically predict the exact date and location of the next mainshock",
         "Earthquakes triggering further earthquakes in a self-exciting process",
-        "Calculate only the moment magnitude Mw from the scalar seismic moment M₀",
+        "The height of tsunamis produced by a distant earthquake",
         "Map the depth of the Moho through inversion of wave travel times"
       ],
       "c": 1,
@@ -1942,10 +1942,10 @@ QDB_EN[15] = {
       "uid": "en-15-072",
       "q": "A 'tsunami earthquake' (slow tsunamigenic earthquake) is characterized by:",
       "opts": [
-        "An exceptionally high moment magnitude, greater than that of any other type of earthquake",
-        "A slow, shallow rupture generating a tsunami disproportionately large compared to its magnitude and to the shaking felt",
+        "A negligible tsunami despite very violent shaking",
+        "A slow, shallow rupture generating a tsunami large for its magnitude and felt shaking",
         "A complete absence of surface rupture, the earthquake remaining confined below 300 km depth",
-        "An exclusively continental location, since this type of earthquake cannot occur in a subduction zone"
+        "A continental earthquake followed by a river flood"
       ],
       "c": 1,
       "e": "The 1896 Sanriku earthquake, often cited as an example, generated a deadly tsunami disproportionate to relatively moderate shaking, owing to a slow rupture near the trench — a concept formalized by Kanamori (1972)."
@@ -1957,7 +1957,7 @@ QDB_EN[15] = {
         "Slow aseismic slip in the deep subduction transition zone, accompanied by non-impulsive tremor",
         "Classic high-magnitude aftershocks occurring in the days and weeks following a large mainshock",
         "Shallow landslides triggered by rapid spring snowmelt in mountainous coastal terrain",
-        "Minor volcanic eruptions that always systematically precede a major subduction zone earthquake"
+        "Submarine eruptions associated with landslides on the slope"
       ],
       "c": 0,
       "e": "Discovered through GPS geodesy and tremor seismology, ETS events correspond to slow, aseismic slip on the deep part of the subduction interface, below the classic seismogenic zone."
@@ -1966,10 +1966,10 @@ QDB_EN[15] = {
       "uid": "en-15-074",
       "q": "Paleoseismology, through the study of paleoseismological trenches, makes it possible to:",
       "opts": [
-        "Directly measure the instrumental magnitude of earthquakes that occurred over the last century",
+        "Measure the instrumental magnitude of earthquakes that occurred over the last century",
         "Identify and date evidence of older ruptures",
         "Predict with certainty the date of the next major earthquake expected on the studied fault",
-        "Directly calculate the propagation speed of seismic waves in unconsolidated sediments"
+        "Calculate the propagation speed of seismic waves in unconsolidated sediments"
       ],
       "c": 1,
       "e": "By digging trenches perpendicular to an active fault, one identifies and dates (radiocarbon, luminescence) horizons deformed by successive paleoearthquakes, thereby estimating the long-term recurrence interval."
@@ -1979,9 +1979,9 @@ QDB_EN[15] = {
       "q": "The concept of Coulomb stress transfer (ΔCFS) in seismology explains how:",
       "opts": [
         "An earthquake can alter the stress state on neighboring faults, advancing or delaying their future rupture",
-        "The magnitude of an earthquake can be calculated solely from the accumulated tectonic stress",
+        "An earthquake can change the composition of fault rocks, increasing their density and magnetization",
         "Seismic waves systematically transfer their entire energy to surrounding built structures",
-        "The depth of the focus directly determines the friction coefficient of the ruptured fault"
+        "The depth of the focus determines the friction coefficient of the ruptured fault"
       ],
       "c": 0,
       "e": "Static Coulomb stress transfer documents how an earthquake redistributes stress onto neighboring faults, bringing certain segments closer to or further from their rupture threshold (e.g., the North Anatolian sequence, Landers 1992)."
@@ -1992,7 +1992,7 @@ QDB_EN[15] = {
       "opts": [
         "A natural disaster (landslide, earthquake) triggered or worsened by an initial industrial activity, generating public debate",
         "A technological disaster (industrial, nuclear) triggered or worsened by an initial natural hazard, generating a domino effect",
-        "A technological disaster (industrial, nuclear) caused by an initial design or operating error, with no natural trigger",
+        "A natural phenomenon worsened by very steep relief",
         "A natural phenomenon (storm, eruption) occurring in an uninhabited region, generating limited economic losses"
       ],
       "c": 1,
@@ -2015,8 +2015,8 @@ QDB_EN[15] = {
       "q": "Numerical simulations of dynamic fault rupture (dynamic rupture modeling) seek to reproduce:",
       "opts": [
         "Rupture propagation coupled to stress and friction",
-        "Magnitude statistics compiled from global catalogs",
-        "Mineral growth along a fault sealed by fluids",
+        "Fluid migration linked to source-rock maturation",
+        "The distribution of exposed populations and buildings",
         "Aftershock maps drawn from station records"
       ],
       "c": 0,
@@ -2026,10 +2026,10 @@ QDB_EN[15] = {
       "uid": "en-15-079",
       "q": "The application of deep learning to modern seismology has notably made it possible to:",
       "opts": [
-        "Entirely eliminate the need for networks of ground-based seismometers and GPS stations",
+        "Predict the date and location of major earthquakes",
         "Automatic phase picking and detection of weak signals",
         "Reliably and deterministically predict the exact date of future earthquakes on all active faults",
-        "Completely eliminate the uncertainty associated with probabilistic seismic hazard (PSHA) models"
+        "Remove the uncertainty from hazard models"
       ],
       "c": 1,
       "e": "Neural networks trained for phase picking (e.g., PhaseNet) have significantly increased the completeness of seismic catalogs by detecting microearthquakes undetectable by classical methods — raw network data remain indispensable."

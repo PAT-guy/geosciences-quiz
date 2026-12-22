@@ -13,8 +13,8 @@ const absolute = {
 // Indices de forme encore présents dans la banque. Ces plafonds ne doivent que
 // baisser : les réduire après chaque lot de réécriture.
 export const CUE_LIMITS = {
-  fr: { absolus: 1126, parenthèses: 31, longueur: 206 },
-  en: { absolus: 1173, parenthèses: 29, longueur: 247 },
+  fr: { absolus: 0, parenthèses: 21, longueur: 0 },
+  en: { absolus: 0, parenthèses: 26, longueur: 0 },
 };
 
 // Repère ce qui permet de deviner la bonne réponse sans connaître le sujet.

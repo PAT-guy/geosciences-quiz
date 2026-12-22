@@ -107,8 +107,7 @@ function restoreQuestionHistory() {
     // Une réponse devenue correcte ne doit plus alimenter la révision.
     if (wrong === current.c) return [];
     if (wrong >= 0) return [{ ...error, ...current, wrong, wrongText: chosen }];
-    // Distracteur réécrit : garder l'erreur si la bonne réponse n'a pas changé.
-    if (!sameOption(current.opts[current.c], error.opts[error.c])) return [];
+    // Choix reformulé depuis : garder la question à revoir et le texte choisi.
     return [{ ...error, ...current, wrong: -1, wrongText: chosen }];
   });
   // Les anciennes clés tronquées peuvent désigner plusieurs questions.

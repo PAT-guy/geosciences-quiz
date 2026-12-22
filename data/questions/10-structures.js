@@ -6,7 +6,7 @@ QDB[10] = {
       "opts": [
         "Le toit (hanging wall) descend par rapport au mur (footwall) : régime extensif",
         "Le toit monte par rapport au mur (footwall) : c'est le mouvement d'une faille inverse compressive",
-        "Les deux compartiments restent à la même hauteur, sans aucun rejet vertical",
+        "Le toit (hanging wall) monte par rapport au mur (footwall) : régime compressif",
         "Le mouvement est purement horizontal (décrochement dextre ou senestre) : faille transformante"
       ],
       "c": 0,
@@ -18,7 +18,7 @@ QDB[10] = {
       "opts": [
         "Les couches les plus jeunes sont au cœur : c'est la définition d'un synclinal, non d'un anticlinal",
         "Le cœur contient les couches les plus anciennes",
-        "Les couches sont horizontales et sub-parallèles : dépôt tabulaire non déformé, avant tout plissement",
+        "Le cœur contient les couches les plus récentes",
         "Les couches plongent vers le centre : c'est un synclinal, dont le cœur contient les couches récentes"
       ],
       "c": 1,
@@ -78,7 +78,7 @@ QDB[10] = {
       "opts": [
         "Dater les formations géologiques par l'analyse biostratigraphique des fossiles dans les coupes",
         "Mesurer la résistivité électrique (ρ en Ω.m) des formations par diagraphie d'induction ou ERT",
-        "Représenter graphiquement l'orientation 3D des plans (foliation, faille) et lignes (linéation) structuraux",
+        "Représenter l’orientation des plans et des lignes dans l’espace",
         "Calculer les réserves d'hydrocarbures (STOIIP = A×h×φ×(1-Sw)/Bo) à partir des diagraphies de puits"
       ],
       "c": 2,
@@ -101,9 +101,9 @@ QDB[10] = {
       "q": "La déformation ductile se produit à :",
       "opts": [
         "Faible T (< 200°C) et P faible : déformation fragile avec fractures, failles et cataclasites",
-        "Uniquement dans les sédiments mous non consolidés (argiles, marnes) à très faible profondeur (<1 km)",
+        "Basse T et P, avec rupture nette le long de plans de faille",
         "Haute T et P, avec écoulement sans rupture macroscopique",
-        "Uniquement dans les roches magmatiques lors de leur refroidissement lent dans la chambre magmatique"
+        "Haute vitesse de déformation, avec broyage des grains à froid"
       ],
       "c": 2,
       "e": "Déformation ductile : haute T (>300-400°C), haute P. Les roches s'écoulent plastiquement par glissement de dislocations."
@@ -113,7 +113,7 @@ QDB[10] = {
       "q": "La linéation d'étirement indique :",
       "opts": [
         "La direction perpendiculaire à l'étirement, parallèle au plan de foliation",
-        "Une direction d’étirement enregistrée par la fabrique, à interpréter avec le contexte cinématique",
+        "La direction d’étirement maximal enregistrée par la roche",
         "La direction de la contrainte intermédiaire σ₂, ni maximale σ₁ ni minimale σ₃",
         "L'orientation de la foliation principale, indépendamment du sens de cisaillement"
       ],
@@ -162,7 +162,7 @@ QDB[10] = {
       "opts": [
         "Calculer l'âge absolu des structures géologiques par méthode radiométrique",
         "Projeter en deux dimensions les orientations de plans et de lignes",
-        "Mesurer directement les contraintes actuelles présentes dans le massif rocheux",
+        "Mesurer les contraintes actuelles présentes dans le massif rocheux",
         "Représenter la succession stratigraphique le long d'une coupe géologique"
       ],
       "c": 1,
@@ -186,7 +186,7 @@ QDB[10] = {
       "opts": [
         "Le bloc supérieur (toit) monte par rapport au mur, comme dans une faille inverse",
         "Le compartiment opposé se déplace vers la gauche quand on regarde la faille",
-        "Un mouvement vertical uniquement, sans aucune composante horizontale de glissement",
+        "Le compartiment opposé se déplace vers la droite quand on regarde la faille",
         "Un mouvement oblique à dominante verticale, combinant faille normale et décrochement"
       ],
       "c": 1,
@@ -246,9 +246,9 @@ QDB[10] = {
       "uid": "fr-10-021",
       "q": "La mesure d'une faille sur le terrain est décrite par :",
       "opts": [
-        "Son azimut uniquement, sans mesure du pendage ni du sens de pendage",
+        "L’âge du plan et sa profondeur avec le rejet cumulé",
         "La direction du plan et son inclinaison avec le sens de pendage",
-        "Son épaisseur et sa longueur totale mesurées directement sur l'affleurement",
+        "L’épaisseur du plan et sa longueur avec sa couleur",
         "La nature du minéral de remplissage observé dans le plan de faille"
       ],
       "c": 1,
@@ -261,7 +261,7 @@ QDB[10] = {
         "La longueur des couches et l'aire des sections restent constantes avant et après déformation",
         "La coupe reste strictement plane et verticale tout au long de sa construction",
         "Les couches restent horizontales dans la coupe, quelle que soit la déformation",
-        "La déformation représentée est uniquement verticale, sans raccourcissement latéral"
+        "L’épaisseur des couches et leur pendage restent identiques avant et après déformation"
       ],
       "c": 0,
       "e": "Les coupes équilibrées (Dahlstrom 1969, Suppe 1983) sont l'outil standard de l'analyse structurale des chaînes plissées-chevauchées — elles contraignent le raccourcissement et l'histoire cinématique."
@@ -296,7 +296,7 @@ QDB[10] = {
       "opts": [
         "Le cœur, les lèvres et la surface de glissement, termes réservés aux failles",
         "Le toit, le mur et la brèche de faille, termes propres aux structures cassantes",
-        "La linéation, la foliation et la schistosité uniquement, sans référence à la charnière",
+        "Le toit, le mur, le miroir de faille, le rejet et la zone broyée",
         "La charnière, les flancs, l'axe du pli, le plan axial et le plongement de l'axe"
       ],
       "c": 3,
@@ -306,10 +306,10 @@ QDB[10] = {
       "uid": "fr-10-026",
       "q": "La méthode des diedres droits en sismotectonique utilise :",
       "opts": [
-        "Uniquement les ondes S, sans utiliser les premiers mouvements des ondes P",
+        "Les temps d’arrivée des ondes S pour calculer la profondeur du Moho",
         "L'atténuation des ondes sismiques avec la distance épicentrale parcourue",
         "La vitesse de propagation des ondes de surface (Rayleigh et Love)",
-        "Les domaines de compression et de dilatation pour contraindre les axes de contrainte"
+        "Les domaines de compression et de dilatation pour situer les axes"
       ],
       "c": 3,
       "e": "La méthode des dièdres droits superpose les domaines de compression et de dilatation de mécanismes au foyer ou de données de failles pour contraindre les orientations possibles des axes principaux de contrainte."
@@ -330,7 +330,7 @@ QDB[10] = {
       "uid": "fr-10-028",
       "q": "La linéation d'étirement (stretching lineation) dans une zone de cisaillement indique :",
       "opts": [
-        "Une direction d’étirement enregistrée par la fabrique, à interpréter avec le contexte cinématique",
+        "La direction d’étirement maximal enregistrée par la roche",
         "La direction de la compression maximale, perpendiculaire au plan de cisaillement",
         "L'orientation de la foliation principale, indépendamment du sens de transport",
         "La direction perpendiculaire au plan de cisaillement principal de la zone ductile"
@@ -342,7 +342,7 @@ QDB[10] = {
       "uid": "fr-10-029",
       "q": "Les pseudotachylites sont des roches de faille formées par :",
       "opts": [
-        "La déformation ductile lente en profondeur, sans aucune fusion de la roche",
+        "La recristallisation lente du quartz pendant un fluage à haute température",
         "L'injection hydrothermale de fluides chauds dans le plan de faille actif",
         "La fusion frictionnelle localisée pendant un glissement sismique rapide",
         "La recristallisation dynamique du quartz sous contrainte, sans fusion de la roche"
@@ -354,8 +354,8 @@ QDB[10] = {
       "uid": "fr-10-030",
       "q": "La tectonique des plaques est le cadre unificateur de la géologie structurale car :",
       "opts": [
-        "Elle s'applique uniquement à la lithosphère océanique, jamais aux marges continentales",
-        "Elle n'est valable que pour les 100 derniers millions d'années de l'histoire terrestre",
+        "Elle explique la forme des plis par la rotation de la Terre",
+        "Elle relie les failles au refroidissement global de la planète",
         "Elle associe les structures aux mouvements relatifs des plaques",
         "Elle ne prédit ni la déformation fragile ni la déformation ductile des roches encaissantes"
       ],
@@ -380,8 +380,8 @@ QDB[10] = {
       "uid": "fr-10-032",
       "q": "Les indicateurs cinématiques dans un couloir de cisaillement (shear sense indicators) comprennent :",
       "opts": [
-        "Uniquement les stries sur les miroirs de faille sans prise en compte de la texture de la roche",
-        "La foliation principale seule, dont l'orientation suffit à indiquer directement le sens du cisaillement",
+        "Les rides de courant symétriques et les fentes de dessiccation",
+        "Les grains équants non déformés et les litages horizontaux",
         "Les porphyroclastes asymétriques et les fabriques de cisaillement",
         "Les quartz rubanés dont la forme allongée indique l'axe de raccourcissement du cisaillement"
       ],
@@ -429,8 +429,8 @@ QDB[10] = {
       "q": "La méthode de décompte par population (population counting) sur les stéréogrammes consiste à :",
       "opts": [
         "Contouriser la densité de pôles sur le stéréogramme pour identifier les familles de discontinuités dominantes",
-        "Compter uniquement les fractures visibles en affleurement, sans les reporter en stéréogramme",
-        "Mesurer directement la résistance mécanique de chaque fracture individuelle observée",
+        "Compter les grains de chaque minéral en lame mince pour estimer la composition modale de la roche",
+        "Mesurer la résistance mécanique de chaque fracture individuelle observée",
         "Identifier la nature des minéraux de remplissage présents dans chaque fracture"
       ],
       "c": 0,
@@ -442,8 +442,8 @@ QDB[10] = {
       "opts": [
         "Les ruptures rendues possibles par la géométrie des discontinuités et de la pente",
         "La résistance uniaxiale du bloc rocheux, mesurée en laboratoire sur échantillon",
-        "La seule présence d'eau dans les fractures, sans analyse de la géométrie du bloc",
-        "L'âge des fractures uniquement, indépendamment de leur orientation géométrique"
+        "Les tassements provoqués par la consolidation lente des argiles sous une fondation",
+        "Les âges relatifs des familles de fractures d’après leurs recoupements"
       ],
       "c": 0,
       "e": "L'analyse cinématique (Markland test, Goodman & Shi) détermine si la géométrie des plans de fracture est compatible avec un glissement ou un basculement sous gravité — étape préalable à l'analyse FS."
@@ -452,9 +452,9 @@ QDB[10] = {
       "uid": "fr-10-038",
       "q": "Le tenseur de contrainte régional dans une zone tectonique active est déterminé par :",
       "opts": [
-        "La seule observation des failles visibles à la surface, sans données sismologiques",
+        "Des mesures de flux de chaleur et des profils de résistivité électrique",
         "La composition minéralogique des roches, sans lien avec les mécanismes au foyer",
-        "Les seules vitesses GPS de surface, sans inversion des mécanismes au foyer",
+        "Des datations de terrasses et des relevés topographiques par satellite",
         "Des inversions de données sismologiques et des mesures de contrainte in situ"
       ],
       "c": 3,
@@ -464,9 +464,9 @@ QDB[10] = {
       "uid": "fr-10-039",
       "q": "La cinématique des chevauchements dans les chaînes de fold-and-thrust belt suit :",
       "opts": [
-        "Un empilement aléatoire des écailles, sans aucune séquence chronologique reconnaissable",
+        "Une propagation simultanée depuis le centre du bassin, sans exceptions",
         "Une propagation souvent vers l’avant-pays, avec des exceptions",
-        "Un chevauchement unique se propageant depuis la seule zone interne de la chaîne",
+        "Une propagation vers l’arrière-pays, dictée par le volcanisme",
         "Une déformation simultanée de tout le prisme, sans propagation progressive"
       ],
       "c": 1,
@@ -504,7 +504,7 @@ QDB[10] = {
       "opts": [
         "T° > 450°C dans les quartzites : les grains de quartz recristallisent sans dissolution aux joints de grains",
         "P_contrainte > P_fluide aux joints de grains : dissolution aux contacts chargés, transport et reprecipitation en pores",
-        "La porosité est nulle : les grains sont en contact complet et la compaction se fait uniquement par plasticité",
+        "P_fluide > P_contrainte aux joints de grains : rupture en traction, ouverture de fentes et circulation de gaz",
         "La vitesse de déformation est > 10⁻⁹ s⁻¹ : la pression-dissolution est plus rapide que le fluage cristallin"
       ],
       "c": 1,
@@ -526,7 +526,7 @@ QDB[10] = {
       "uid": "fr-10-044",
       "q": "La transpression oblique produit :",
       "opts": [
-        "Uniquement des failles décrochantes verticales sans composante inverse ni structures de raccourcissement",
+        "Des failles normales avec composante décrochante et bassins en extension",
         "Des chevauchements frontaux avec pli-faille et rampe de décollement sans décrochement latéral",
         "Des rifts symétriques à graben et demi-grabens sans décrochement horizontal associé",
         "Des failles décrochantes avec composante inverse et linéations obliques"
@@ -538,7 +538,7 @@ QDB[10] = {
       "uid": "fr-10-045",
       "q": "Le rayon d'influence d'une zone de faille (damage zone) est corrélé à :",
       "opts": [
-        "La profondeur de la faille uniquement, les failles plus profondes ayant des zones d'influence plus larges",
+        "La température T de la croûte selon une loi exponentielle : W ∝ exp(−T/T₀) (T₀ ≈ 300 °C)",
         "La longueur de rupture du dernier séisme majeur sur la faille selon Wells & Coppersmith (1994)",
         "Le déplacement cumulé D sur la faille selon la loi de puissance : W ∝ D^n (n ≈ 0,5-1)",
         "L'âge de la faille : les failles plus anciennes ont des zones d'influence plus larges indépendamment du déplacement"
@@ -577,7 +577,7 @@ QDB[10] = {
         "La pente du prisme atteint 45° dès que l’épaisseur des sédiments dépasse celle de la croûte plongeante",
         "Le prisme s’amincit vers l’arrière-pays à mesure que le frottement augmente à sa base",
         "Le prisme conserve une surface horizontale tant que la convergence des plaques se poursuit",
-        "La pente du prisme atteint une valeur critique liée à sa résistance, au frottement basal et aux fluides"
+        "La pente du prisme tend vers une valeur critique fixée par sa résistance et le frottement basal"
       ],
       "c": 3,
       "e": "Le modèle de Davis-Dahlen-Suppe (1983) prédit géométrie et comportement des prismes — il explique les variations de structure entre chaînes à décollement argileux (pente faible) et à décollement rocheux (pente forte)."
@@ -588,7 +588,7 @@ QDB[10] = {
       "opts": [
         "Des mesures de pesanteur permettant d’estimer la densité des plaques en profondeur",
         "Des images optiques permettant de dater les failles à partir de leur couleur",
-        "Des mesures répétées de position permettant d’estimer des vitesses millimétriques annuelles",
+        "Des positions répétées donnant des vitesses de l’ordre du mm/an",
         "Des tirs sismiques répétés permettant de mesurer la vitesse des ondes dans la croûte"
       ],
       "c": 2,
@@ -601,7 +601,7 @@ QDB[10] = {
         "La température dépasse le solidus de la roche, provoquant une fusion partielle",
         "La pression lithostatique dépasse simplement la résistance à la compression de la roche",
         "La pression de fluide dépasse σ₃ + résistance à la traction, créant des veines perpendiculaires à σ₃",
-        "Les fluides migrent uniquement par les joints préexistants, sans créer de nouvelles veines"
+        "La pression de fluide reste inférieure à la pression hydrostatique, fermant les veines parallèles à σ₁"
       ],
       "c": 2,
       "e": "Les veines d'extension hydraulique (Mode I) sont perpendiculaires à σ₃ — leur orientation donne le paléo-σ₁ et leur espacement reflète la ténacité de la roche et le gradient de pression de fluide."
@@ -636,7 +636,7 @@ QDB[10] = {
       "uid": "fr-10-053",
       "q": "Le calcul du budget de déformation (strain budget) d'une chaîne de montagne nécessite :",
       "opts": [
-        "Uniquement les profils de réflexion sismique (ECORS, CROP, COCORP) sans données de terrain",
+        "La datation des granites (géochronologie U-Pb) : comparaison des âges de cristallisation entre versants",
         "L'équilibre de coupe (balanced cross-section) : conservation de la surface/volume entre état déformé et restauré",
         "Les datations U-Pb des orthogneiss syntectoniques pour contraindre la vitesse de déformation absolue",
         "Les données GPS actuelles extrapolées au passé géologique pour calculer le raccourcissement total"
@@ -661,7 +661,7 @@ QDB[10] = {
       "q": "Le développement des mylonites dans les zones de cisaillement ductile est caractérisé par :",
       "opts": [
         "Un coarsening (grossissement) des grains par recristallisation statique postérieure à la déformation active",
-        "Un métamorphisme rétrograde uniquement, sans réorganisation cristalline des minéraux pendant la déformation",
+        "Une augmentation de la taille des grains (grain growth) par fusion partielle et refroidissement lent",
         "Un affinement des grains (grain size reduction) par recristallisation dynamique et rotation de sous-grains",
         "Un durcissement de travail (work hardening) progressif sans restauration ni recristallisation dynamique"
       ],
@@ -672,9 +672,9 @@ QDB[10] = {
       "uid": "fr-10-056",
       "q": "L'analyse des mécanismes au foyer sismique (focal mechanisms) par polarité de la première arrivée P :",
       "opts": [
-        "Donne directement la faille active sans ambiguïté car le plan nodal A correspond toujours à la faille sismogène",
+        "Donne un plan nodal unique ; ce plan est la faille active, sans recours à la géologie locale",
         "Donne la profondeur du foyer avec une précision de ±1 km par la méthode des temps différentiels P-S",
-        "Permet de calculer directement le moment sismique Mw depuis les amplitudes de la première arrivée P",
+        "Permet de calculer le moment sismique Mw depuis les amplitudes de la première arrivée P",
         "Donne deux plans nodaux équivalents ; le plan de faille est choisi par géologie locale ou études InSAR"
       ],
       "c": 3,
@@ -686,7 +686,7 @@ QDB[10] = {
       "opts": [
         "Une déformation de flexure élastique du toit de la faille inversée sans transfert de déplacement cinématique",
         "Une déformation de raccourcissement homogène du matériau entre la rampe de faille et le bloc de toit",
-        "Une déformation par pliage passif de couches indépendantes sans faille sous-jacente (décollement profond)",
+        "Une déformation liée au fluage du sel qui remonte vers la surface : déformation croît vers la base du diapir",
         "Une déformation liée au déplacement de la faille qui se propage vers le haut : déformation croît vers la pointe de faille"
       ],
       "c": 3,
@@ -709,8 +709,8 @@ QDB[10] = {
       "q": "La segmentation des failles actives (fault segmentation) est importante pour l'aléa sismique car :",
       "opts": [
         "Chaque segment produit systématiquement des séismes de magnitude identique et prévisible",
-        "La segmentation des failles ne modifie en rien l'évaluation de l'aléa sismique régional",
-        "Les segments d'une même faille active sont toujours de longueur strictement identique",
+        "La longueur des segments fixe la période de retour, identique pour les failles d’une même région",
+        "Les limites entre segments produisent les séismes, tandis que les segments glissent sans secousse",
         "La longueur de rupture dépend des segments mobilisés, qui peuvent rompre ensemble lors d’un séisme"
       ],
       "c": 3,
@@ -720,9 +720,9 @@ QDB[10] = {
       "uid": "fr-10-060",
       "q": "La déformation progressive (progressive deformation) dans une zone de cisaillement implique :",
       "opts": [
-        "Que la déformation instantanée observée reflète toujours fidèlement la déformation finie totale",
+        "Une déformation finie égale au dernier incrément enregistré",
         "L'absence totale de rotation des marqueurs géologiques pendant toute la déformation",
-        "Une déformation uniquement coaxiale, sans aucune composante de rotation associée",
+        "Une déformation coaxiale, à axes fixes pendant le cisaillement",
         "Une déformation finie résultant de l’accumulation d’incréments successifs"
       ],
       "c": 3,
@@ -742,7 +742,7 @@ QDB_EN[10] = {
       "opts": [
         "The hanging wall moves down relative to the footwall: extensional regime",
         "The hanging wall moves up relative to the footwall: this is the movement of a compressive reverse fault",
-        "Both blocks remain at the same elevation, with no vertical offset",
+        "The hanging wall moves up relative to the footwall: compressional regime",
         "The movement is purely horizontal (dextral or sinistral strike-slip): transform fault"
       ],
       "c": 0,
@@ -757,7 +757,7 @@ QDB_EN[10] = {
       "opts": [
         "The youngest beds are in the core: this is the definition of a syncline, not an anticline",
         "The core contains the oldest beds",
-        "The beds are horizontal and sub-parallel: undeformed tabular deposition, prior to any folding",
+        "The core contains the youngest layers",
         "The beds dip toward the center: this is a syncline, whose core contains the youngest beds"
       ],
       "c": 1,
@@ -832,7 +832,7 @@ QDB_EN[10] = {
       "opts": [
         "Date geological formations by biostratigraphic analysis of fossils in outcrop sections",
         "Measure the electrical resistivity (ρ in Ω·m) of formations by induction logging or ERT",
-        "Graphically represent the 3D orientation of structural planes (foliation, fault) and lines (lineation)",
+        "Represent the orientation of planes and lines in space",
         "Calculate hydrocarbon reserves (STOIIP = A × h × φ × (1-Sw)/Bo) from well logs"
       ],
       "c": 2,
@@ -861,9 +861,9 @@ QDB_EN[10] = {
       "q": "Ductile deformation occurs at:",
       "opts": [
         "Low T (<200°C) and low P: brittle deformation with fractures, faults and cataclasites",
-        "Only in soft, unconsolidated sediments (clays, marls) at very shallow depth (<1 km)",
+        "Low T and P, with clean rupture along fault planes",
         "High T and P, with flow without macroscopic rupture",
-        "Only in igneous rocks during their slow cooling in the magma chamber"
+        "High strain rate, with cold crushing of the grains"
       ],
       "c": 2,
       "e": "Ductile deformation: high T (>300-400°C), high P. Rocks flow plastically by dislocation glide."
@@ -876,7 +876,7 @@ QDB_EN[10] = {
       "q": "Stretching lineation indicates:",
       "opts": [
         "The direction perpendicular to stretching, parallel to the foliation plane",
-        "A stretching direction recorded by the fabric, interpreted with kinematic context",
+        "The direction of maximum stretching recorded by the rock",
         "The direction of the intermediate stress σ2, neither maximum σ1 nor minimum σ3",
         "The orientation of the main foliation, regardless of the sense of shear"
       ],
@@ -937,7 +937,7 @@ QDB_EN[10] = {
       "opts": [
         "Calculate the absolute age of geological structures by radiometric methods",
         "Project plane and line orientations onto a two-dimensional diagram",
-        "Directly measure the current stresses present in the rock mass",
+        "Measure the current stresses present in the rock mass",
         "Represent the stratigraphic succession along a geological cross-section"
       ],
       "c": 1,
@@ -967,7 +967,7 @@ QDB_EN[10] = {
       "opts": [
         "The hanging wall moves up relative to the footwall, as in a reverse fault",
         "The block across the fault moves left when viewed from the other side",
-        "Purely vertical movement, without any horizontal component of slip",
+        "The opposite block moves to the right when looking across the fault",
         "Oblique movement with a dominant vertical component, combining normal faulting and strike-slip"
       ],
       "c": 1,
@@ -1042,9 +1042,9 @@ QDB_EN[10] = {
       "uid": "en-10-021",
       "q": "Field measurement of a fault is described by:",
       "opts": [
-        "Its azimuth only, without measuring dip or dip direction",
+        "The age of the plane and its depth with cumulative displacement",
         "The plane’s strike, inclination and dip direction",
-        "Its thickness and total length measured directly on the outcrop",
+        "The thickness of the plane and its length with its color",
         "The nature of the fill mineral observed in the fault plane"
       ],
       "c": 1,
@@ -1057,10 +1057,10 @@ QDB_EN[10] = {
       "uid": "en-10-022",
       "q": "What does a balanced cross-section check when length- and area-conservation assumptions apply?",
       "opts": [
-        "The length of beds and the area of sections remain constant before and after deformation",
+        "Bed lengths and section areas stay constant before and after deformation",
         "The section remains strictly planar and vertical throughout its construction",
         "The beds remain horizontal in the section, regardless of the deformation",
-        "The deformation shown is purely vertical, without lateral shortening"
+        "Layer thickness and dip remain identical before and after deformation"
       ],
       "c": 0,
       "e": "Balanced cross sections (Dahlstrom 1969, Suppe 1983) are the standard tool for structural analysis of fold-and-thrust belts — they constrain shortening and kinematic history."
@@ -1104,7 +1104,7 @@ QDB_EN[10] = {
       "opts": [
         "The core, the lips, and the slip surface, terms reserved for faults",
         "The hanging wall, the footwall, and the fault breccia, terms specific to brittle structures",
-        "Lineation, foliation, and schistosity only, without reference to the hinge",
+        "The hanging wall, the footwall, the fault plane, the throw, and the crush zone",
         "The hinge, the limbs, the fold axis, the axial plane, and the plunge of the axis"
       ],
       "c": 3,
@@ -1117,10 +1117,10 @@ QDB_EN[10] = {
       "uid": "en-10-026",
       "q": "The right-dihedra method in seismotectonics uses:",
       "opts": [
-        "S waves only, without using the first-motion polarity of P waves",
+        "S-wave arrival times to calculate the depth of the Moho",
         "The attenuation of seismic waves with epicentral distance traveled",
         "The propagation velocity of surface waves (Rayleigh and Love)",
-        "Compressional and dilatational domains to constrain stress-axis orientations"
+        "Compressional and dilatational domains to locate stress axes"
       ],
       "c": 3,
       "e": "The right-dihedra method superposes compressional and dilatational domains from focal mechanisms or fault-slip data to constrain possible principal stress-axis orientations."
@@ -1147,7 +1147,7 @@ QDB_EN[10] = {
       "uid": "en-10-028",
       "q": "Stretching lineation in a shear zone indicates:",
       "opts": [
-        "A stretching direction recorded by the fabric, interpreted with kinematic context",
+        "The direction of maximum stretching recorded by the rock",
         "The direction of maximum compression, perpendicular to the shear plane",
         "The orientation of the main foliation, regardless of the transport direction",
         "The direction perpendicular to the main shear plane of the ductile zone"
@@ -1162,7 +1162,7 @@ QDB_EN[10] = {
       "uid": "en-10-029",
       "q": "Pseudotachylytes are fault rocks formed by:",
       "opts": [
-        "Slow ductile deformation at depth, without any melting of the rock",
+        "The slow recrystallization of quartz during high-temperature creep",
         "Hydrothermal injection of hot fluids into the active fault plane",
         "Local frictional melting during rapid earthquake slip",
         "Dynamic recrystallization of quartz under stress, without melting of the rock"
@@ -1177,8 +1177,8 @@ QDB_EN[10] = {
       "uid": "en-10-030",
       "q": "Plate tectonics is the unifying framework of structural geology because:",
       "opts": [
-        "It applies only to oceanic lithosphere, never to continental margins",
-        "It is valid only for the last 100 million years of Earth's history",
+        "It explains fold shapes by the rotation of the Earth",
+        "It links faults to the global cooling of the planet",
         "It relates structures to relative plate motions",
         "It predicts neither brittle nor ductile deformation of the host rocks"
       ],
@@ -1209,9 +1209,9 @@ QDB_EN[10] = {
       "uid": "en-10-032",
       "q": "Kinematic indicators in a shear zone (shear sense indicators) include:",
       "opts": [
-        "Only striations on fault mirrors (slickensides), without considering rock texture",
-        "The main foliation (S) alone, whose orientation alone directly indicates the sense of shear",
-        "Sigma-clasts, S-C fabric, oblique mica extinction, and shear bands (C') indicating the sense of movement",
+        "Symmetric current ripples and desiccation cracks",
+        "Undeformed equant grains and horizontal bedding",
+        "Asymmetric porphyroclasts, S-C fabrics and shear bands",
         "Ribbon quartz, whose elongated shape indicates the shortening axis of shear"
       ],
       "c": 2,
@@ -1270,8 +1270,8 @@ QDB_EN[10] = {
       "q": "The population-counting method on stereonets consists of:",
       "opts": [
         "Contouring pole density on the stereonet to identify dominant discontinuity sets",
-        "Counting only the fractures visible in outcrop, without plotting them on a stereonet",
-        "Directly measuring the mechanical strength of each individual observed fracture",
+        "Count the grains of each mineral in thin section to estimate the modal composition of the rock",
+        "Measuring the mechanical strength of each individual observed fracture",
         "Identifying the nature of the fill minerals present in each fracture"
       ],
       "c": 0,
@@ -1286,8 +1286,8 @@ QDB_EN[10] = {
       "opts": [
         "Failure modes permitted by the geometry of discontinuities and the slope",
         "The uniaxial strength of the rock block, measured in the laboratory on a sample",
-        "The mere presence of water in the fractures, without analyzing the block's geometry",
-        "The age of the fractures only, independent of their geometric orientation"
+        "Settlement caused by the slow consolidation of clays beneath a foundation",
+        "The relative ages of fracture sets from their cross-cutting relationships"
       ],
       "c": 0,
       "e": "Kinematic analysis (Markland test, Goodman & Shi) determines whether the geometry of fracture planes is compatible with sliding or toppling under gravity — a preliminary step before FS analysis."
@@ -1299,9 +1299,9 @@ QDB_EN[10] = {
       "uid": "en-10-038",
       "q": "The regional stress tensor in an active tectonic zone is determined by:",
       "opts": [
-        "Only the observation of faults visible at the surface, without seismological data",
+        "Heat flow measurements and electrical resistivity profiles",
         "The mineralogical composition of the rocks, unrelated to focal mechanisms",
-        "Only surface GPS velocities, without inversion of focal mechanisms",
+        "Terrace dating and satellite topographic surveys",
         "Inversions of seismological data and direct in situ stress measurements"
       ],
       "c": 3,
@@ -1314,9 +1314,9 @@ QDB_EN[10] = {
       "uid": "en-10-039",
       "q": "The kinematics of thrusting in fold-and-thrust belts follows:",
       "opts": [
-        "A random stacking of thrust sheets, without any recognizable chronological sequence",
+        "Simultaneous propagation from the center of the basin, without exceptions",
         "The in-sequence propagation model with progressive duplexing",
-        "A single thrust propagating from only the internal zone of the belt",
+        "Propagation toward the hinterland, dictated by volcanism",
         "Simultaneous deformation of the entire prism, without progressive propagation"
       ],
       "c": 1,
@@ -1363,7 +1363,7 @@ QDB_EN[10] = {
       "opts": [
         "T° > 450°C in quartzites: quartz grains recrystallize without dissolution at grain boundaries",
         "P_stress > P_fluid at grain contacts: dissolution at loaded contacts, transport, and reprecipitation in pores",
-        "Porosity is zero: grains are in full contact and compaction occurs solely by plasticity",
+        "P_fluid > P_stress at grain boundaries: tensile failure, opening of cracks, and gas circulation",
         "The strain rate is >10⁻⁹ s⁻¹: pressure solution is faster than crystal-plastic creep"
       ],
       "c": 1,
@@ -1391,7 +1391,7 @@ QDB_EN[10] = {
       "uid": "en-10-044",
       "q": "Oblique transpression produces:",
       "opts": [
-        "Only vertical strike-slip faults with no reverse component or shortening structures",
+        "Normal faults with a strike-slip component and extensional basins",
         "Frontal thrusts with fault-propagation folds and a decollement ramp, without lateral strike-slip",
         "Symmetric rifts with graben and half-graben structures without associated strike-slip",
         "Strike-slip faults with a reverse component and oblique lineations"
@@ -1406,7 +1406,7 @@ QDB_EN[10] = {
       "uid": "en-10-045",
       "q": "The radius of influence of a fault zone (damage zone) correlates with:",
       "opts": [
-        "The depth of the fault only, deeper faults having wider zones of influence",
+        "The temperature T of the crust according to an exponential law: W ∝ exp(−T/T₀) (T₀ ≈ 300°C)",
         "The rupture length of the last major earthquake on the fault according to Wells & Coppersmith (1994)",
         "The cumulative displacement D on the fault following a power law: W ∝ D^n (n ≈ 0.5-1)",
         "The age of the fault: older faults have wider zones of influence regardless of displacement"
@@ -1454,7 +1454,7 @@ QDB_EN[10] = {
         "The wedge reaches a 45° slope once its sediments are thicker than the subducting crust",
         "The wedge thins toward the hinterland as friction increases along its base",
         "The wedge keeps a horizontal surface for as long as plate convergence continues",
-        "The wedge reaches a critical taper controlled by internal strength, basal friction and fluid pressure"
+        "The wedge taper tends toward a critical value set by its strength and basal friction"
       ],
       "c": 3,
       "e": "The Davis-Dahlen-Suppe model (1983) predicts the geometry and behavior of wedges — it explains structural variations between belts with a weak clay decollement (low slope) and a strong rock decollement (high slope)."
@@ -1468,7 +1468,7 @@ QDB_EN[10] = {
       "opts": [
         "Gravity measurements resolving plate density at depth",
         "Optical images resolving fault age from surface color",
-        "Repeated position measurements resolving motion at millimetres per year",
+        "Repeated positions giving velocities on the order of mm/yr",
         "Repeated seismic shots resolving wave velocity in the crust"
       ],
       "c": 2,
@@ -1484,7 +1484,7 @@ QDB_EN[10] = {
         "Temperature exceeds the solidus of the rock, causing partial melting",
         "Lithostatic pressure simply exceeds the compressive strength of the rock",
         "Fluid pressure exceeds σ3 plus tensile strength, creating veins perpendicular to σ3",
-        "Fluids migrate only through pre-existing joints, without creating new veins"
+        "Fluid pressure remains below hydrostatic pressure, closing the veins parallel to σ₁"
       ],
       "c": 2,
       "e": "Hydraulic extension veins (Mode I) are perpendicular to σ3 — their orientation gives the paleo-σ1 and their spacing reflects rock toughness and the fluid pressure gradient."
@@ -1528,7 +1528,7 @@ QDB_EN[10] = {
       "uid": "en-10-053",
       "q": "Calculating the strain budget of a mountain belt requires:",
       "opts": [
-        "Only seismic reflection profiles (ECORS, CROP, COCORP), without field data",
+        "Granite dating (U-Pb geochronology): comparison of crystallization ages between the two flanks",
         "The balanced cross-section: conservation of area/volume between the deformed and restored states",
         "U-Pb dating of syntectonic orthogneisses to constrain the absolute strain rate",
         "Current GPS data extrapolated to geological time to calculate total shortening"
@@ -1559,7 +1559,7 @@ QDB_EN[10] = {
       "q": "The development of mylonites in ductile shear zones is characterized by:",
       "opts": [
         "Grain coarsening by static recrystallization occurring after active deformation",
-        "Retrograde metamorphism only, without crystalline reorganization of minerals during deformation",
+        "An increase in grain size (grain growth) through partial melting and slow cooling",
         "Grain size reduction by dynamic recrystallization and subgrain rotation",
         "Progressive work hardening without recovery or dynamic recrystallization"
       ],
@@ -1573,7 +1573,7 @@ QDB_EN[10] = {
       "uid": "en-10-056",
       "q": "Analysis of earthquake focal mechanisms by first-motion P-wave polarity:",
       "opts": [
-        "Directly gives the active fault without ambiguity, since nodal plane A always corresponds to the seismogenic fault",
+        "Gives a unique nodal plane; this plane is the active fault, whatever the local geology",
         "Gives the focal depth with ±1 km precision by the P-S differential travel-time method",
         "Allows direct calculation of the seismic moment Mw from first-motion P-wave amplitudes",
         "Gives two equivalent nodal planes; the fault plane is chosen using local geology or InSAR studies"
@@ -1590,7 +1590,7 @@ QDB_EN[10] = {
       "opts": [
         "An elastic flexure deformation of the hanging wall of the reversed fault without kinematic displacement transfer",
         "A homogeneous shortening deformation of the material between the fault ramp and the hanging wall block",
-        "A passive folding deformation of independent beds with no underlying fault (deep decollement)",
+        "Deformation linked to salt flow rising toward the surface: strain increases toward the base of the diapir",
         "A deformation linked to fault displacement propagating upward: deformation increases toward the fault tip"
       ],
       "c": 3,
@@ -1619,8 +1619,8 @@ QDB_EN[10] = {
       "q": "Active fault segmentation is important for seismic hazard because:",
       "opts": [
         "Each segment systematically produces earthquakes of identical, predictable magnitude",
-        "Fault segmentation has no effect whatsoever on the assessment of regional seismic hazard",
-        "Segments of the same active fault are always strictly identical in length",
+        "Segment length sets the recurrence interval, which is identical for faults in the same region",
+        "Boundaries between segments produce the earthquakes, while the segments slip without shaking",
         "Rupture size depends on which segments break together"
       ],
       "c": 3,
@@ -1633,9 +1633,9 @@ QDB_EN[10] = {
       "uid": "en-10-060",
       "q": "Progressive deformation in a shear zone implies:",
       "opts": [
-        "That the instantaneous deformation observed always faithfully reflects the total finite strain",
+        "A finite strain equal to the last recorded increment",
         "The total absence of rotation of geological markers throughout the deformation",
-        "Purely coaxial deformation, with no associated rotational component",
+        "Coaxial deformation, with axes fixed during shearing",
         "Finite strain resulting from the accumulation of successive strain increments"
       ],
       "c": 3,

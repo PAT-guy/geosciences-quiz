@@ -28,8 +28,8 @@ QDB[2] = {
       "uid": "fr-02-003",
       "q": "Le piège anticlinal est le plus courant car :",
       "opts": [
-        "Les hydrocarbures y sont toujours particulièrement denses",
-        "La porosité de la roche réservoir y est toujours maximale",
+        "L’expulsion latérale des hydrocarbures vers les flancs du pli",
+        "La forte cimentation de la roche réservoir au sommet du pli",
         "Les failles y sont généralement absentes de la structure",
         "La migration ascendante des hydrocarbures sous la couverture du pli"
       ],
@@ -52,7 +52,7 @@ QDB[2] = {
       "uid": "fr-02-005",
       "q": "La réflectance de la vitrinite Ro mesure :",
       "opts": [
-        "La porosité totale (φ) de la roche, mesurée par MICP",
+        "La porosité totale (φ) de la roche, mesurée par injection de mercure",
         "La maturité thermique de la roche mère, via l'altération optique",
         "La perméabilité (k en mD) du réservoir associé",
         "La teneur en carbonate présente dans la roche mère"
@@ -66,7 +66,7 @@ QDB[2] = {
       "opts": [
         "Poreuse et perméable, favorable au stockage des HC",
         "Fracturée, laissant fuir les HC par les fractures ouvertes",
-        "De faible perméabilité et de pression d’entrée capillaire suffisante",
+        "De faible perméabilité, avec une forte pression d’entrée",
         "Riche en matière organique (TOC > 2%), donc une roche mère"
       ],
       "c": 2,
@@ -91,7 +91,7 @@ QDB[2] = {
         "0,5 à 1%, valeur limite insuffisante",
         "Supérieur à 2%, seuil d'une bonne roche mère",
         "Inférieur à 0,5%, roche mère très pauvre",
-        "Supérieur à 20%, uniquement dans les charbons"
+        "Supérieur à 40 %, seuil de rentabilité d’une roche mère"
       ],
       "c": 1,
       "e": "TOC > 2% = bonne roche mère. Les très bonnes (Kimmeridgian, Mer du Nord) ont TOC = 5-15%."
@@ -112,8 +112,8 @@ QDB[2] = {
       "uid": "fr-02-010",
       "q": "Le système pétrolier comprend :",
       "opts": [
-        "Une roche mère mature seule, sans autre élément associé",
-        "Des carbonates poreux uniquement, sans roche mère associée",
+        "Volcan actif, faille normale, socle cristallin et nappe d’eau douce, en contact",
+        "Récif corallien, évaporites, minerai de fer et charbon, déposés simultanément",
         "Roche mère mature, migration, réservoir, couverture et piège, en synchronie",
         "Un diapir de sel isolé, sans roche mère ni réservoir associés"
       ],
@@ -124,7 +124,7 @@ QDB[2] = {
       "uid": "fr-02-011",
       "q": "Un système pétrolier comprend obligatoirement :",
       "opts": [
-        "Une roche mère et un réservoir perméable, uniquement",
+        "Une roche mère, une intrusion magmatique, un aquifère et une faille normale",
         "Un piège structural et une couverture évaporitique",
         "Une roche mère, une roche réservoir, une roche couverture et un piège",
         "Une source biologique et un conduit de migration"
@@ -138,7 +138,7 @@ QDB[2] = {
       "opts": [
         "Le pétrole brut, déjà extrait du réservoir producteur",
         "Le gaz naturel, dissous dans l'eau de formation associée",
-        "La matière organique sédimentaire soluble dans les solvants organiques",
+        "La matière organique sédimentaire soluble dans les solvants organiques usuels",
         "La matière organique sédimentaire insoluble, précurseur des hydrocarbures"
       ],
       "c": 3,
@@ -174,7 +174,7 @@ QDB[2] = {
       "opts": [
         "La porosité créée par dissolution diagénétique",
         "La porosité créée par fracturation tardive de la roche",
-        "La porosité mesurée directement par logs de puits",
+        "L’espace créé par dissolution des feldspaths pendant l’enfouissement",
         "L'espace intergranulaire créé lors du dépôt, avant toute diagenèse"
       ],
       "c": 3,
@@ -185,8 +185,8 @@ QDB[2] = {
       "q": "La migration primaire des hydrocarbures désigne :",
       "opts": [
         "Le déplacement des HC dans le réservoir",
-        "La remontée des HC directement vers la surface",
-        "La migration des HC entre deux réservoirs distincts",
+        "La remontée des HC vers la surface",
+        "La migration des hydrocarbures d’un piège vers un autre, plus élevé",
         "L’expulsion des hydrocarbures de la roche mère vers un milieu de migration"
       ],
       "c": 3,
@@ -208,9 +208,9 @@ QDB[2] = {
       "uid": "fr-02-018",
       "q": "Le GOR (Gas Oil Ratio) d'un réservoir pétrolier mesure :",
       "opts": [
-        "Le volume de gaz produit rapporté au volume de pétrole produit, aux conditions de référence",
+        "Le rapport des volumes de gaz et de pétrole produits",
         "La pression régnant dans le réservoir en profondeur",
-        "La profondeur exacte à laquelle se trouve le réservoir",
+        "La profondeur du contact entre le gaz et l’huile",
         "La perméabilité relative mesurée du réservoir"
       ],
       "c": 0,
@@ -220,7 +220,7 @@ QDB[2] = {
       "uid": "fr-02-019",
       "q": "L'équation de Darcy décrit l'écoulement en milieu poreux par :",
       "opts": [
-        "Q = kA × µ × dP/dL, produit direct sans signe",
+        "Q = −kµ/A × dP/dL, débit proportionnel à µ, inverse de A",
         "Q = −kA/µ × dP/dL, débit proportionnel à k, inverse de µ",
         "Q = A/k × µ × dP/dL, perméabilité au dénominateur",
         "Q = k × µ/A × dP/dL, viscosité au numérateur"
@@ -234,7 +234,7 @@ QDB[2] = {
       "opts": [
         "Roches fracturées, présentant une très haute perméabilité",
         "Roches calcaires poreuses, bien perméables aux fluides",
-        "De terrains à faible perméabilité et forte pression d’entrée capillaire",
+        "Terrains peu perméables, à forte pression d’entrée capillaire",
         "Grès à haute porosité, offrant une forte perméabilité"
       ],
       "c": 2,
@@ -248,7 +248,7 @@ QDB[2] = {
       "opts": [
         "Du charbon et du gaz sec, comme le type III humique",
         "Très peu d’hydrocarbures, comme le type IV inerte",
-        "Du gaz biogénique, produit avant tout enfouissement",
+        "Du charbon et du méthane, à partir de débris de plantes terrestres",
         "Du pétrole et du gaz selon le degré de maturité atteint"
       ],
       "c": 3,
@@ -260,7 +260,7 @@ QDB[2] = {
       "opts": [
         "La température actuelle du bassin sédimentaire",
         "La maturité thermique, via la T° du pic S2 en pyrolyse",
-        "La teneur en soufre totale de l'échantillon analysé",
+        "La teneur en soufre totale, via le pic S1 de la pyrolyse",
         "La perméabilité (k en mD) mesurée du réservoir"
       ],
       "c": 1,
@@ -270,7 +270,7 @@ QDB[2] = {
       "uid": "fr-02-023",
       "q": "La saturation en eau irréductible Swi représente :",
       "opts": [
-        "L'eau libre interstitielle, mobilisable par gravité",
+        "L’eau libre des grands pores, mobilisable par simple gravité",
         "L'eau retenue par capillarité dans les petits pores, non mobilisable",
         "L'eau d'injection utilisée lors d'un waterflooding EOR",
         "L'eau de formation totale, incluant l'eau mobile"
@@ -283,9 +283,9 @@ QDB[2] = {
       "q": "Le STOIIP se calcule par :",
       "opts": [
         "A×h×φ×Sw/Bo, avec la saturation en eau au numérateur",
-        "A×h×k/µ, débit de Darcy, sans terme de porosité",
+        "STOIIP = A×h×k×(1-Sw)/µ, surface × épaisseur × perméabilité",
         "STOIIP = A×h×φ×(1-Sw)/Bo, surface × épaisseur × porosité utile",
-        "A×h×ρhuile, sans porosité ni saturation en eau"
+        "STOIIP = A×h×φ×Sw×Bo, surface × épaisseur × volume d’eau"
       ],
       "c": 2,
       "e": "STOIIP = A×h×φ×(1-Sw)/Bo. Réserves récupérables = STOIIP × facteur de récupération."
@@ -294,7 +294,7 @@ QDB[2] = {
       "uid": "fr-02-025",
       "q": "Les biomarqueurs (hopanes, stéranes) permettent de :",
       "opts": [
-        "Mesurer la réflectance de la vitrinite Ro%, uniquement",
+        "Mesurer la porosité d’un réservoir et prévoir son débit initial",
         "Déterminer l'API gravity au densimètre de laboratoire",
         "Mesurer la perméabilité k au perméamètre à gaz",
         "Corréler pétrole-roche mère et identifier l'environnement de dépôt"
@@ -306,7 +306,7 @@ QDB[2] = {
       "uid": "fr-02-026",
       "q": "Le SGR (Shale Gouge Ratio) évalue :",
       "opts": [
-        "La porosité effective des argilites concernées",
+        "La porosité effective des argilites situées près de la faille",
         "La probabilité qu'une faille soit étanche aux fluides",
         "La vitesse sismique Vp des ondes P mesurée",
         "Le TOC (carbone organique total) des argilites"
@@ -318,7 +318,7 @@ QDB[2] = {
       "uid": "fr-02-027",
       "q": "La modélisation de bassin calcule :",
       "opts": [
-        "Uniquement la structure sismique interprétée du bassin",
+        "La trajectoire des puits, la pression des boues et l’usure des outils",
         "L'histoire thermique, la maturité et le timing de génération des HC",
         "La composition minéralogique déterminée par diffractométrie X",
         "La résistivité électrique mesurée par outil d'induction"
@@ -330,7 +330,7 @@ QDB[2] = {
       "uid": "fr-02-028",
       "q": "La pression capillaire contrôle :",
       "opts": [
-        "Uniquement la densité du pétrole en place dans la roche",
+        "La température à laquelle l’huile se transforme en gaz",
         "La viscosité du gaz présent dans le réservoir",
         "La hauteur de la colonne d'HC retenue par la couverture",
         "La température régnant dans le réservoir profond"
@@ -343,7 +343,7 @@ QDB[2] = {
       "q": "Les hydrates de méthane marins se forment dans :",
       "opts": [
         "Eau à moins de 200 m, T > 20°C : conditions tropicales",
-        "Uniquement en milieu polaire, jamais en mer profonde",
+        "Eau peu profonde, T élevée, basse pression",
         "Surface à moins de 100 m, zones hydrothermales tièdes",
         "Eau profonde, T froide, haute pression"
       ],
@@ -354,7 +354,7 @@ QDB[2] = {
       "uid": "fr-02-030",
       "q": "L'EOR (Enhanced Oil Recovery) par injection de CO₂ miscible améliore la récupération car :",
       "opts": [
-        "Le CO₂ augmente directement la perméabilité du réservoir",
+        "Le CO₂ durcit le ciment carbonaté des pores",
         "Le CO₂ génère de nouveaux hydrocarbures in situ, chimiquement",
         "Le CO₂ refroidit notablement le fluide de réservoir en place",
         "Le CO₂ modifie viscosité et tensions interfaciales"
@@ -366,7 +366,7 @@ QDB[2] = {
       "uid": "fr-02-031",
       "q": "Le point de bulle (bubble point) d'un fluide de réservoir correspond à :",
       "opts": [
-        "La pression d'entrée capillaire de la couverture",
+        "La pression d’entrée capillaire de la roche couverture",
         "La pression hydrostatique à la profondeur du réservoir",
         "La pression d’apparition de la première bulle de gaz",
         "La pression de saturation en eau de formation associée"
@@ -391,7 +391,7 @@ QDB[2] = {
       "q": "La diagenèse des grès réservoirs peut améliorer la porosité par :",
       "opts": [
         "La compaction mécanique progressive des grains détritiques",
-        "La cimentation par la silice diagénétique, uniquement",
+        "La précipitation de quartz et de calcite dans les pores lors de l’enfouissement",
         "La dissolution des feldspaths et carbonates par eaux météoriques acides",
         "La précipitation tardive d'argiles authigènes dans les pores"
       ],
@@ -403,7 +403,7 @@ QDB[2] = {
       "q": "Le BSR (Bottom Simulating Reflector) en sismique marine marque :",
       "opts": [
         "Le toit du réservoir de gaz sous-jacent aux hydrates",
-        "La surface même du fond marin, sans signal profond",
+        "Le sommet d’une couche de sel, avec une saumure dense au-dessus",
         "La limite entre l'eau douce et l'eau salée en profondeur",
         "La base de la zone de stabilité des hydrates, gaz libre sous-jacent"
       ],
@@ -414,10 +414,10 @@ QDB[2] = {
       "uid": "fr-02-035",
       "q": "L'AVO (Amplitude Versus Offset) en sismique pétrolière est utilisé pour :",
       "opts": [
-        "Mesurer directement la profondeur exacte du réservoir",
-        "Calculer directement la porosité totale des réservoirs",
+        "Mesurer la profondeur exacte du réservoir",
+        "Calculer la perméabilité des réservoirs à partir du temps de trajet",
         "Identifier précisément les failles présentes dans le réservoir",
-        "Détecter les anomalies de fluides via la variation d'amplitude selon l'angle"
+        "Détecter les fluides par la variation d’amplitude avec l’angle"
       ],
       "c": 3,
       "e": "L'AVO exploite la dépendance angulaire des coefficients de réflexion (Zoeppritz) — une anomalie AVO de classe III (amplitude croissante avec offset) est typique des sables à gaz."
@@ -450,10 +450,10 @@ QDB[2] = {
       "uid": "fr-02-038",
       "q": "L'eau de formation (formation water) dans les réservoirs pétroliers est :",
       "opts": [
-        "De l'eau douce météorique infiltrée, uniquement",
+        "L’eau douce injectée pendant le forage, dont la salinité dépend de la composition de la boue",
         "De l'eau de mer actuelle, récemment infiltrée dans la roche",
         "L’eau présente dans les pores, dont l’origine et la salinité dépendent de l’histoire du réservoir",
-        "De l'eau produite uniquement par déhydratation des argiles"
+        "L’eau libérée par la combustion du gaz, dont la composition dépend du torchage en surface"
       ],
       "c": 2,
       "e": "Une eau de formation peut avoir subi mélange, circulation et réactions eau-roche. Elle n’est pas nécessairement une saumure restée piégée depuis le dépôt."
@@ -462,8 +462,8 @@ QDB[2] = {
       "uid": "fr-02-039",
       "q": "Le log de résistivité dans un puits pétrolier mesure :",
       "opts": [
-        "La porosité de la roche, directement et sans calcul",
-        "La perméabilité du réservoir, directement mesurée",
+        "La radioactivité naturelle : argiles actives, grès propres peu actifs",
+        "Le temps de trajet d’une onde : roches denses rapides, fluides lents",
         "La résistance électrique : huile/gaz résistifs, eau salée conductrice",
         "La pression régnant dans le réservoir en profondeur"
       ],
@@ -476,7 +476,7 @@ QDB[2] = {
       "opts": [
         "Le gaz en huile, par un mécanisme de polymérisation",
         "Les carbonates en roches siliciclastiques équivalentes",
-        "L'eau en vapeur, directement au sein du réservoir",
+        "Le gaz sec en huile lourde à T > 250 °C",
         "L'huile en gaz condensat et gaz sec à T > 150–180°C"
       ],
       "c": 3,
@@ -488,7 +488,7 @@ QDB[2] = {
       "uid": "fr-02-041",
       "q": "L'analyse PVT des fluides détermine :",
       "opts": [
-        "La structure sismique observée autour du réservoir",
+        "La structure du réservoir : failles, pendages, fermeture, épaisseur",
         "Les propriétés des fluides : FVF, GOR, point de bulle, viscosité",
         "La perméabilité (k en mD) mesurée en laboratoire",
         "La composition minéralogique par diffractométrie X"
@@ -501,8 +501,8 @@ QDB[2] = {
       "q": "La sismique 4D (time-lapse) surveille :",
       "opts": [
         "Les mouvements tectoniques régionaux à grande échelle",
-        "La migration des hydrocarbures au sein de la roche mère",
-        "Les changements sismiques liés aux variations de fluides en production",
+        "Les mouvements des hydrocarbures au sein de la roche mère en maturation",
+        "Les changements de fluides et de pression en production",
         "La subsidence de surface observée au-dessus du champ"
       ],
       "c": 2,
@@ -512,7 +512,7 @@ QDB[2] = {
       "uid": "fr-02-043",
       "q": "Le phénomène de gas coning correspond à :",
       "opts": [
-        "Accumulation de gaz directement en surface du champ",
+        "La formation d’un bouchon d’hydrates dans la conduite sous l’effet du froid et de la pression",
         "La migration progressive du gaz vers la couverture",
         "Une fracturation induite par la production intensive",
         "La déformation de l’interface gaz–huile vers l’intervalle producteur sous l’effet du soutirage"
@@ -524,7 +524,7 @@ QDB[2] = {
       "uid": "fr-02-044",
       "q": "Les surpressions dans un bassin résultent de :",
       "opts": [
-        "Uniquement la compaction mécanique progressive des sédiments",
+        "Érosion des reliefs, abaissement du niveau marin, drainage des grès",
         "La baisse du niveau marin régional durant le dépôt",
         "L'érosion de la couverture sus-jacente au réservoir cible",
         "Compaction sous-équilibrée, transformation smectite-illite, génération HC"
@@ -563,7 +563,7 @@ QDB[2] = {
         "Augmentant nettement la viscosité de l'eau injectée",
         "Générant de la chaleur locale au sein du réservoir",
         "Précipitant les asphaltènes contenus dans l'huile",
-        "Réduisant la tension interfaciale eau-huile pour mobiliser l'huile"
+        "Réduisant la tension interfaciale entre l’eau et l’huile"
       ],
       "c": 3,
       "e": "Tensioactifs : IFT eau-huile de 20-30 mN/m → <0,01 mN/m → mobilisation de l'huile résiduelle capillaire."
@@ -596,7 +596,7 @@ QDB[2] = {
       "uid": "fr-02-050",
       "q": "La modélisation de bassin (basin modelling) intègre :",
       "opts": [
-        "Uniquement la structure sismique observée du bassin",
+        "La forme des grains, la couleur des roches et leur âge isotopique",
         "La composition minéralogique déterminée par diffractométrie X",
         "L'histoire thermique, la maturité et le timing de génération-migration",
         "La résistivité électrique mesurée par outil d'induction"
@@ -632,7 +632,7 @@ QDB[2] = {
       "uid": "fr-02-053",
       "q": "La simulation de bassin sédimentaire (PetroMod, Temis) modélise :",
       "opts": [
-        "La trajectoire des forages, la pression des boues et l’usure des outils",
+        "La trajectoire des forages, la pression des boues et l’usure des outils de coupe",
         "L'histoire de subsidence, le flux thermique et la migration des HC",
         "Le débit des puits, le taux d’eau produite et le prix du brut",
         "La houle, les marées et le transport du sable sur la plateforme"
@@ -644,8 +644,8 @@ QDB[2] = {
       "uid": "fr-02-054",
       "q": "Le coefficient de compressibilité du réservoir est important car :",
       "opts": [
-        "Il détermine à lui seul la viscosité de l'huile produite",
-        "Il contrôle uniquement la perméabilité intrinsèque du réservoir",
+        "Il fixe la composition chimique de l’huile, donc sa densité en surface",
+        "Il mesure la vitesse de migration de l’huile depuis la roche mère",
         "Il est parfaitement identique pour tous les types de réservoirs",
         "Il contrôle la déflation poro-élastique, crucial pour la subsidence de surface"
       ],
@@ -657,7 +657,7 @@ QDB[2] = {
       "q": "Le concept de Net-to-Gross (N/G) en ingénierie de réservoir désigne :",
       "opts": [
         "La perméabilité nette mesurée du réservoir considéré",
-        "La fraction de l’épaisseur totale considérée comme réservoir utile",
+        "La part de l’épaisseur totale formant un réservoir utile",
         "Le rapport huile/gaz effectivement produit en surface",
         "Le rapport entre porosité totale et porosité efficace"
       ],
@@ -669,9 +669,9 @@ QDB[2] = {
       "q": "La corrélation pétrophysique d'Archie (1942) permet de calculer :",
       "opts": [
         "La perméabilité absolue mesurée du réservoir foré",
-        "La saturation en eau Sw, via logs de résistivité et porosité",
+        "La saturation en eau, via résistivité et porosité",
         "La pression capillaire de la couverture sus-jacente",
-        "L'âge de la roche réservoir directement échantillonnée"
+        "La perméabilité k, via logs gamma ray et température"
       ],
       "c": 1,
       "e": "L'équation d'Archie est fondamentale en pétrophysique — Rw est la résistivité de l'eau de formation, m le ciment exponentiel, n l'exposant de saturation."
@@ -682,7 +682,7 @@ QDB[2] = {
       "opts": [
         "Un maintien de pression stable via l'influx d'eau de l'aquifère",
         "Une chute de pression rapide dès le début de la production",
-        "L'absence totale de toute production d'eau associée",
+        "Une chute rapide de la pression, faute d’apport d’eau",
         "Une récupération d'huile faible, inférieure à 15% de l'OOIP"
       ],
       "c": 0,
@@ -694,7 +694,7 @@ QDB[2] = {
       "opts": [
         "Dissoudre chimiquement la cimentation diagénétique existante",
         "Augmenter durablement la pression globale du réservoir",
-        "Améliorer la connexion hydraulique entre la roche peu perméable et le puits",
+        "Mieux relier au puits une roche peu perméable",
         "Créer des pièges pétroliers additionnels dans la formation"
       ],
       "c": 2,
@@ -704,8 +704,8 @@ QDB[2] = {
       "uid": "fr-02-059",
       "q": "La pression de pore anormalement élevée (surpression) dans un bassin sédimentaire peut résulter de :",
       "opts": [
-        "Uniquement de la profondeur d'enfouissement atteinte",
-        "La seule présence d'hydrocarbures déjà en place",
+        "Une dissipation de pression plus rapide que l’enfouissement",
+        "Une remontée du fond marin suivie d’une forte érosion",
         "L'absence totale de couverture imperméable efficace",
         "Une production de pression plus rapide que sa dissipation"
       ],
@@ -728,9 +728,9 @@ QDB[2] = {
       "uid": "fr-02-061",
       "q": "Le rapport HC thermogénique vs biogénique est distingué par :",
       "opts": [
-        "Uniquement la profondeur de découverte du gisement",
+        "La densité de l’eau de formation et sa teneur en chlorures",
         "La couleur du brut observée à l'œil nu",
-        "La viscosité de l'huile mesurée, uniquement",
+        "La viscosité de l’huile associée et sa couleur en surface",
         "Les isotopes δ¹³C du méthane et les ratios C₁/(C₂+C₃)"
       ],
       "c": 3,
@@ -755,8 +755,8 @@ QDB[2] = {
       "q": "L'inversion sismique déterministe convertit :",
       "opts": [
         "Le temps sismique en profondeur réelle",
-        "Les amplitudes sismiques en impédance acoustique",
-        "Les amplitudes sismiques en densité seule",
+        "Les amplitudes en impédance acoustique",
+        "Les temps de trajet en perméabilité",
         "Le bruit ambiant en signal exploitable"
       ],
       "c": 1,
@@ -769,7 +769,7 @@ QDB[2] = {
         "STOIIP = A×h×φ×(1-Sw)/Bo : volume d'huile en place aux conditions standards (Stock Tank barrels)",
         "Q = (2πkh×ΔP)/(μ×ln(re/rw)) : équation de Darcy radiale donnant le débit Q d'un puits en régime permanent",
         "P/Z = Pi/Zi×(1-Gp/G) : droite linéaire (Material Balance gaz volumétrique), extrapolée → G (GIIP)",
-        "kro(Sw) = kro_max×((1-Sw-Sor)/(1-Swi-Sor))^no : perméabilité relative huile de Brooks-Corey"
+        "P/Z = Pi/Zi×(1+Gp/G) : droite croissante avec la production cumulée, extrapolée → pression d’abandon"
       ],
       "c": 2,
       "e": "MBE gaz : P/Z = Pi/Zi×(1-Gp/G). Droite P/Z vs Gp extrapolée à P/Z = 0 → G (GIIP)."
@@ -790,8 +790,8 @@ QDB[2] = {
       "uid": "fr-02-066",
       "q": "Quelle signature peut présenter un réservoir dual-porosité de Warren–Root sur une courbe de dérivée de pression ?",
       "opts": [
-        "Une seule droite de pente m correspondant à un aquifère homogène sans double porosité (Theis classique)",
-        "Une courbe exponentielle décroissante sans plateau : caractéristique d'un puits en régime transitoire simple",
+        "Une droite de pente unitaire maintenue depuis l’ouverture du puits jusqu’à l’abandon",
+        "Une hausse continue de la dérivée de pression associée à une faille étanche",
         "Une droite de pente 2m caractéristique d'un puits à proximité d'une barrière imperméable (faille étanche)",
         "Un creux de la dérivée de pression associé au transfert matrice–fractures"
       ],
@@ -802,7 +802,7 @@ QDB[2] = {
       "uid": "fr-02-067",
       "q": "Le simulateur compositional est nécessaire quand :",
       "opts": [
-        "Le réservoir ne contient que de l'eau de formation",
+        "Quand le réservoir contient une huile morte dont la composition reste constante pendant la production",
         "Quand les échanges entre composants et le comportement de phase doivent être explicitement représentés",
         "Le réservoir présente une géométrie particulièrement simple",
         "Le GOR mesuré demeure parfaitement constant dans le temps"
@@ -829,7 +829,7 @@ QDB[2] = {
         "La densité de forage observée dans la région étudiée",
         "La température mesurée de l'aquifère profond ciblé",
         "La viscosité dynamique µ du fluide injecté en profondeur",
-        "La réduction de la contrainte effective par la pression des fluides"
+        "La baisse de contrainte effective due à la pression des fluides"
       ],
       "c": 3,
       "e": "ΔPp réduit (σn-Pp) → glissement si τ >= C + σn_eff×tan(φ). Risque évalué par volume/débit injectés."
@@ -838,7 +838,7 @@ QDB[2] = {
       "uid": "fr-02-070",
       "q": "L'AVAZ (Amplitude Versus Azimuth) détecte :",
       "opts": [
-        "La profondeur du réservoir, uniquement",
+        "Les contacts huile-eau, via le bruit ambiant",
         "Les fractures alignées, via l'anisotropie HTI",
         "La température de fond mesurée en forage",
         "La composition en argile du réservoir"
@@ -851,9 +851,9 @@ QDB[2] = {
       "q": "Le concept de petroleum system risk factor (chance of success) décompose le risque d'exploration en :",
       "opts": [
         "La charge, le réservoir, le piège et la couverture",
-        "Uniquement la probabilité globale de trouver du pétrole",
+        "Le forage, le transport, le raffinage et la vente",
         "La profondeur et la taille estimées du réservoir cible",
-        "L'âge de la roche mère, uniquement, sans autre critère"
+        "La couleur, la dureté, l’éclat et la densité"
       ],
       "c": 0,
       "e": "Le COS = P(charge) × P(réservoir) × P(piège) × P(couverture). Un COS de 15% pour un prospect est typique en exploration offshore profonde."
@@ -889,7 +889,7 @@ QDB[2] = {
         "Des réservoirs superficiels, situés à moins de 200 m",
         "Des aquifères salins profonds, avec couverture imperméable",
         "Des aquifères d'eau douce, peu profonds et accessibles",
-        "Des formations volcaniques fracturées, uniquement"
+        "Des aquifères libres peu profonds, exploités pour l’eau potable"
       ],
       "c": 1,
       "e": "À P > 7,4 MPa et T > 31°C (conditions du CO₂ supercritique), le CO₂ a une densité proche de l'eau, limitant sa flottabilité et améliorant la sécurité du stockage à long terme. Précision : Des aquifères salins profonds (>800 m), avec couverture imperméable."
@@ -898,10 +898,10 @@ QDB[2] = {
       "uid": "fr-02-075",
       "q": "La géochimie organique des biomarqueurs (hopanes, stéranes) permet de :",
       "opts": [
-        "Corréler huile-source et estimer la maturité et les conditions de dépôt",
-        "Dater absolument l'âge exact de la roche mère",
-        "Mesurer directement la perméabilité du réservoir cible",
-        "Identifier les failles tectoniques actuellement actives"
+        "Corréler huile et roche mère, et estimer la maturité",
+        "Dater la roche mère à quelques milliers d’années près",
+        "Mesurer la perméabilité du réservoir cible",
+        "Localiser les failles actives traversant le réservoir"
       ],
       "c": 0,
       "e": "Les biomarqueurs (terpanes, stéranes, porphyrines) sont des marqueurs moléculaires de l'héritage biologique — leur stéréochimie évolue avec la maturité thermique."
@@ -910,7 +910,7 @@ QDB[2] = {
       "uid": "fr-02-076",
       "q": "La production en déclin exponentiel d'un réservoir (courbe de Arps) suit :",
       "opts": [
-        "q(t) = qᵢ × t^n, valable pour tout type de déclin",
+        "q(t) = qᵢ × (1 + Dt), D étant le taux de croissance annuel",
         "Une courbe linéaire simplement et régulièrement décroissante",
         "Une production constante, suivie d'un arrêt brutal total",
         "q(t) = qᵢ × e^(−Dt), D étant le taux de déclin exponentiel"
@@ -924,8 +924,8 @@ QDB[2] = {
       "opts": [
         "Des réservoirs à P > 70 MPa et T > 150°C, nécessitant des technologies spéciales",
         "Des réservoirs peu profonds, à faible pression et température",
-        "Des réservoirs situés uniquement dans les régions arctiques",
-        "Des réservoirs contenant uniquement du gaz sec, sans huile"
+        "Des réservoirs à P < 10 MPa et T < 50 °C, exploités par pompage en surface",
+        "Des réservoirs peu profonds à huile lourde, nécessitant une injection de vapeur"
       ],
       "c": 0,
       "e": "Les défis HPHT (ex. Elgin-Franklin en mer du Nord) incluent les effluents supercritiques, la corrosion accélérée et les difficultés de contrôle de puits — technologie en cours de développement."
@@ -934,10 +934,10 @@ QDB[2] = {
       "uid": "fr-02-078",
       "q": "La transition énergétique réduit la valeur des actifs pétroliers (stranded assets) car :",
       "opts": [
-        "La technologie de forage deviendra rapidement totalement obsolète",
+        "Les réserves se dégradent chimiquement si leur extraction est retardée",
         "Les réservoirs se videront spontanément avec le temps, sans production",
         "Les réserves pourraient ne jamais être produites si la demande baisse",
-        "Les prix du pétrole augmenteront indéfiniment, sans aucune limite"
+        "Les réserves changent de propriétaire si la production ralentit"
       ],
       "c": 2,
       "e": "Le Carbon Tracker Initiative estime que 60–80% des réserves fossiles prouvées doivent rester dans le sol pour limiter le réchauffement à 1,5°C — enjeu financier majeur pour l'industrie."
@@ -947,7 +947,7 @@ QDB[2] = {
       "q": "La sismique 4D (time-lapse) en suivi de réservoir détecte :",
       "opts": [
         "Les variations élastiques liées aux changements de saturation en production",
-        "Uniquement la subsidence de surface déjà observée au champ",
+        "Les variations de composition minéralogique liées au métamorphisme",
         "La composition chimique précise du brut échantillonné",
         "La réactivation des failles suivie en temps réel"
       ],
@@ -958,10 +958,10 @@ QDB[2] = {
       "uid": "fr-02-080",
       "q": "L'exploration en eaux ultra-profondes (> 2000 m) présente comme défi principal :",
       "opts": [
-        "Uniquement la détection précise des réservoirs profonds",
+        "La faible salinité de l’eau et la houle réduite au large",
         "L'absence de données géologiques en eaux très profondes",
-        "Les coûts prohibitifs des plateformes flottantes et la pression de fond",
-        "La réglementation environnementale stricte, uniquement"
+        "Le coût des plateformes flottantes et la pression de fond",
+        "La température élevée de l’eau et la lumière en profondeur"
       ],
       "c": 2,
       "e": "Les champs ultra-deepwater (ex. pré-sel brésilien, Golfe du Mexique profond) ont des coûts de développement > 10 Md$ mais contiennent des réserves géantes (Libra : >10 Gbbls)."
@@ -975,7 +975,7 @@ QDB[2] = {
         "Un modèle empirique de type TTI classique",
         "Une distribution de réactions parallèles du premier ordre",
         "Une loi exponentielle simple, en fonction de T×t",
-        "Un automate cellulaire discret, sans base cinétique"
+        "Une réaction unique d’ordre zéro à vitesse constante"
       ],
       "c": 1,
       "e": "EPEN) avec des énergies d'activation distribuées. EPEN : craquage du kérogène modélisé comme un ensemble de réactions parallèles du 1er ordre, chaque réaction ayant une énergie d'activation Ei."
@@ -984,10 +984,10 @@ QDB[2] = {
       "uid": "fr-02-082",
       "q": "L'EDFM (Embedded Discrete Fracture Model) représente :",
       "opts": [
-        "Une grille cartésienne standard, sans fractures explicites",
-        "Un modèle de double porosité entièrement homogène",
+        "Les pores de la matrice par un réseau de tubes capillaires",
+        "Les failles régionales par des surfaces étanches sans épaisseur",
         "Les fractures discrètes intégrées via des connexions non-voisines",
-        "Un modèle de fractures purement implicites, sans grille dédiée"
+        "Les fractures par une hausse uniforme de la porosité matricielle"
       ],
       "c": 2,
       "e": "EDFM : DFN intégrés dans la grille conventionnelle via des NNC. Compromis entre efficacité de calcul et représentation explicite."
@@ -996,9 +996,9 @@ QDB[2] = {
       "uid": "fr-02-083",
       "q": "La méthode de déconvolution multi-puits permet :",
       "opts": [
-        "L'analyse d'un seul test de fermeture isolé, sans historique",
+        "Convertir les diagraphies de plusieurs puits en vitesses sismiques",
         "Déterminer la composition du fluide par chromatographie",
-        "Uniquement le facteur skin de la zone endommagée proche du puits",
+        "Corriger la trajectoire de plusieurs puits à partir des carottes",
         "Analyser des pressions de plusieurs puits pour la réponse impulsionnelle"
       ],
       "c": 3,
@@ -1023,7 +1023,7 @@ QDB[2] = {
         "L'injection de CO₂ supercritique dans le réservoir",
         "Deux puits horizontaux superposés, vapeur en haut, drainage en bas",
         "La fracturation hydraulique du réservoir de bitume",
-        "La gravité seule, sans aucune injection de vapeur"
+        "Un puits vertical central, eau froide en haut, pompage en bas"
       ],
       "c": 1,
       "e": "vapeur injectée en haut réduit la viscosité du bitume qui draine par gravité vers le puits inférieur. SAGD (Butler 1985) : vapeur dans le puits supérieur → bitume chauffé (viscosité 10⁶→10 cP) → drainage gravitaire vers le puits inférieur."
@@ -1045,9 +1045,9 @@ QDB[2] = {
       "q": "Le concept de continuous petroleum accumulation (tight oil/shale gas) diffère des accumulations conventionnelles par :",
       "opts": [
         "La présence claire d'un piège structural bien défini",
-        "L'absence de contact huile-eau défini, saturation sans piège discret",
+        "L’absence de contact huile-eau et de piège bien délimité",
         "Une perméabilité mesurée nettement supérieure à 1 mD",
-        "Une production stable sans déclin pendant vingt ans"
+        "Un contact huile-eau plan, au sein d’un anticlinal fermé"
       ],
       "c": 1,
       "e": "Dans les shales, la roche mère est aussi le réservoir — les HC n'ont pas migré dans un piège conventionnel. La production dépend entièrement de la stimulation (fracking)."
@@ -1056,9 +1056,9 @@ QDB[2] = {
       "uid": "fr-02-088",
       "q": "La caractérisation de l'hétérogénéité du réservoir à l'échelle du champ utilise :",
       "opts": [
-        "Uniquement l'interpolation linéaire simple entre les puits",
+        "La datation radiométrique des carottes prélevées",
         "La modélisation géostatistique propageant les propriétés",
-        "La simulation Monte-Carlo, sans contrainte géologique",
+        "La mesure de la houle au-dessus du gisement",
         "Les données sismiques, sans calibration pétrophysique"
       ],
       "c": 1,
@@ -1080,8 +1080,8 @@ QDB[2] = {
       "uid": "fr-02-090",
       "q": "Le CO₂-EOR (Enhanced Oil Recovery par injection de CO₂) est doublement bénéfique car :",
       "opts": [
-        "Il ne stocke jamais le CO₂ de façon permanente",
-        "Il ne fonctionne que dans les réservoirs carbonatés",
+        "Il augmente la viscosité de l’huile et colmate les pores du réservoir",
+        "Il transforme l’huile en charbon et libère de l’eau douce",
         "Il peut accroître la récupération et retenir une partie du CO₂ injecté",
         "Il est nettement moins efficace que l'injection d'eau"
       ],
@@ -1095,7 +1095,7 @@ QDB[2] = {
         "Reconversion des compétences sismiques vers géothermie, CO₂ et éolien",
         "L'abandon total et immédiat de tous les métiers géosciences",
         "La disparition immédiate et totale des hydrocarbures",
-        "Aucun changement notable pour les géologues pétroliers actuels"
+        "Abandon des données de puits, sans usage pour le stockage ou la chaleur"
       ],
       "c": 0,
       "e": "Les compétences en subsurface (forage, sismique, modélisation de réservoir) sont directement transférables au CCS, à la géothermie EGS et au stockage H₂ — secteurs en forte croissance."
@@ -1104,7 +1104,7 @@ QDB[2] = {
       "uid": "fr-02-092",
       "q": "L'analyse PVT (Pression Volume Température) d'un fluide de réservoir fournit :",
       "opts": [
-        "Uniquement la viscosité mesurée du brut, à P et T fixées",
+        "La perméabilité relative du réservoir",
         "La composition élémentaire précise du brut échantillonné",
         "La teneur en soufre du brut, échantillonné en surface",
         "Le comportement de phase pour la simulation"
@@ -1117,9 +1117,9 @@ QDB[2] = {
       "q": "La géomécanique du caprock lors du stockage CO₂ évalue :",
       "opts": [
         "L'intégrité du caprock face à la surpression et à la réactivation de failles",
-        "Uniquement la perméabilité intrinsèque mesurée du caprock",
+        "La teneur en matière organique du caprock et son potentiel pétrolier",
         "La composition minéralogique précise du caprock étudié",
-        "L'âge de la formation couverture, uniquement, sans autre test"
+        "L’âge du caprock et sa corrélation avec les séries voisines"
       ],
       "c": 0,
       "e": "Le caprock integrity est le critère de sécurité principal du CCS — les critères de rupture (Mohr-Coulomb pour les failles, contrainte de traction pour l'ouverture de fractures) doivent être respectés."
@@ -1130,7 +1130,7 @@ QDB[2] = {
       "opts": [
         "La radioactivité naturelle des hydrocarbures eux-mêmes produits",
         "Les isotopes du carbone inorganique dissous dans l'huile",
-        "Les minéraux authigènes précipités directement dans l'huile",
+        "La cristallisation des stéranes et hopanes sous forme de minéraux authigènes",
         "L’évolution stéréochimique des stéranes et hopanes au cours de la maturation"
       ],
       "c": 3,
@@ -1142,7 +1142,7 @@ QDB[2] = {
       "opts": [
         "Le temps choisi pour représenter au mieux la génération, la migration et l’accumulation des hydrocarbures",
         "La période de production maximale atteinte par le champ",
-        "L'âge de la roche mère, uniquement, sans autre facteur",
+        "La date du premier forage ayant mis en évidence une accumulation commerciale d’hydrocarbures",
         "La date de forage du tout premier puits exploratoire"
       ],
       "c": 0,
@@ -1190,8 +1190,8 @@ QDB_EN[2] = {
       "uid": "en-02-003",
       "q": "The anticlinal trap is the most common type because:",
       "opts": [
-        "Hydrocarbons trapped there are always particularly dense",
-        "The reservoir rock's porosity is always at a maximum there",
+        "The lateral expulsion of hydrocarbons toward the fold limbs",
+        "The strong cementation of the reservoir rock at the fold crest",
         "Faults are generally absent from this type of structure",
         "Hydrocarbons rise and accumulate at the crest beneath a sealing layer"
       ],
@@ -1220,7 +1220,7 @@ QDB_EN[2] = {
       "uid": "en-02-005",
       "q": "Vitrinite reflectance (Ro) measures:",
       "opts": [
-        "Total porosity (φ), measured by MICP",
+        "The total porosity (φ) of the rock, measured by mercury injection",
         "Thermal maturity, via optical alteration",
         "The permeability (k in mD) of the associated reservoir",
         "The carbonate content of the source rock"
@@ -1237,7 +1237,7 @@ QDB_EN[2] = {
       "opts": [
         "Porous and permeable, favorable to hydrocarbon storage",
         "Fractured, allowing hydrocarbons to leak through open fractures",
-        "Of low permeability with sufficient capillary entry pressure",
+        "Of low permeability, with a high entry pressure",
         "Rich in organic matter (TOC > 2%), i.e. a source rock"
       ],
       "c": 2,
@@ -1268,7 +1268,7 @@ QDB_EN[2] = {
         "0.5 to 1%, an insufficient threshold value",
         "Above 2%, the threshold for a good source rock",
         "Below 0.5%, a very poor source rock",
-        "Above 20%, found only in coals"
+        "Above 40%, the profitability threshold of a source rock"
       ],
       "c": 1,
       "e": "TOC > 2% = good source rock. The very best (Kimmeridgian, North Sea) have TOC = 5-15%."
@@ -1295,8 +1295,8 @@ QDB_EN[2] = {
       "uid": "en-02-010",
       "q": "A petroleum system comprises:",
       "opts": [
-        "A metamorphic basement, a fault, an aquifer, a soil, and a spring, in synchrony",
-        "A coal seam, a dike, a lava flow, a moraine, and a delta, in sequence",
+        "Active volcano, normal fault, crystalline basement, and freshwater aquifer, in contact",
+        "Coral reef, evaporites, iron ore, and coal, deposited simultaneously",
         "A mature source rock, migration, reservoir, seal, and trap, in synchrony",
         "A salt diapir, a reef, a volcano, a canyon, and a ridge, in alignment"
       ],
@@ -1310,7 +1310,7 @@ QDB_EN[2] = {
       "uid": "en-02-011",
       "q": "A petroleum system necessarily includes:",
       "opts": [
-        "A source rock and a permeable reservoir, only",
+        "A source rock, a magmatic intrusion, an aquifer, and a normal fault",
         "A structural trap and an evaporitic seal",
         "A source rock, a reservoir rock, a seal rock, and a trap",
         "A biological source and a migration conduit"
@@ -1327,7 +1327,7 @@ QDB_EN[2] = {
       "opts": [
         "Crude oil, already extracted from the producing reservoir",
         "Natural gas, dissolved in the associated formation water",
-        "Sedimentary organic matter soluble in organic solvents",
+        "Sedimentary organic matter soluble in common organic solvents",
         "Insoluble sedimentary organic matter, the precursor of hydrocarbons"
       ],
       "c": 3,
@@ -1372,7 +1372,7 @@ QDB_EN[2] = {
       "opts": [
         "Porosity created by diagenetic dissolution",
         "Porosity created by late fracturing",
-        "Porosity measured directly from well logs",
+        "The space created by feldspar dissolution during burial",
         "Original pore space created during deposition"
       ],
       "c": 3,
@@ -1388,7 +1388,7 @@ QDB_EN[2] = {
         "The surface tension of the source rock",
         "The chemical attraction of the cap rock",
         "The solubility of oil in formation water",
-        "The buoyancy of hydrocarbons in formation water"
+        "The buoyancy of oil and gas in water"
       ],
       "c": 3,
       "e": "Oil and gas are less dense than formation water and rise through permeable rocks until capillary pressure in a seal stops them."
@@ -1415,9 +1415,9 @@ QDB_EN[2] = {
       "uid": "en-02-018",
       "q": "The GOR (Gas-Oil Ratio) of a petroleum reservoir measures:",
       "opts": [
-        "Produced gas volume divided by produced oil volume, at reference conditions",
+        "The ratio of produced gas volume to produced oil volume",
         "The pressure prevailing in the reservoir at depth",
-        "The exact depth at which the reservoir is located",
+        "The depth of the contact between gas and oil",
         "The measured relative permeability of the reservoir"
       ],
       "c": 0,
@@ -1430,7 +1430,7 @@ QDB_EN[2] = {
       "uid": "en-02-019",
       "q": "Darcy's equation describes flow through a porous medium as:",
       "opts": [
-        "Q = kA × µ × dP/dL, direct product with no sign",
+        "Q = −kµ/A × dP/dL, flow rate proportional to µ, inverse to A",
         "Q = −kA/µ × dP/dL, flow rate proportional to k, inverse of µ",
         "Q = A/k × µ × dP/dL, permeability in the denominator",
         "Q = k × µ/A × dP/dL, viscosity in the numerator"
@@ -1447,7 +1447,7 @@ QDB_EN[2] = {
       "opts": [
         "Fractured rocks, with very high permeability",
         "Porous limestones, quite permeable to fluids",
-        "Low-permeability material with sufficient capillary entry pressure",
+        "Low-permeability rocks with high capillary entry pressure",
         "High-porosity sandstones, offering high permeability"
       ],
       "c": 2,
@@ -1464,7 +1464,7 @@ QDB_EN[2] = {
       "opts": [
         "Coal and dry gas, as humic type III kerogen does",
         "Very little hydrocarbon, as inert type IV kerogen does",
-        "Biogenic gas, produced before any burial takes place",
+        "Coal and methane, from land-plant debris",
         "Oil and gas, depending on the degree of maturity reached"
       ],
       "c": 3,
@@ -1478,8 +1478,8 @@ QDB_EN[2] = {
       "q": "The Tmax parameter (Rock-Eval) is a proxy for:",
       "opts": [
         "The current temperature of the sedimentary basin",
-        "Thermal maturity, via the temperature of the S2 pyrolysis peak",
-        "The total sulfur content of the sample",
+        "Thermal maturity, via the S2 pyrolysis peak",
+        "Total sulfur content, via the S1 peak in pyrolysis",
         "The measured permeability (k in mD) of the reservoir"
       ],
       "c": 1,
@@ -1492,8 +1492,8 @@ QDB_EN[2] = {
       "uid": "en-02-023",
       "q": "Irreducible water saturation (Swi) represents:",
       "opts": [
-        "Free interstitial water, mobilizable by gravity",
-        "Water retained by capillarity in the small pores, not mobilizable",
+        "Free water in the large pores, mobile under gravity",
+        "Water held by capillarity in small pores",
         "The injection water used during EOR waterflooding",
         "Total formation water, including mobile water"
       ],
@@ -1508,9 +1508,9 @@ QDB_EN[2] = {
       "q": "STOIIP is calculated as:",
       "opts": [
         "A×h×φ×Sw/Bo, with water saturation in the numerator",
-        "A×h×k/µ, a Darcy flow rate, with no porosity term",
+        "STOIIP = A×h×k×(1-Sw)/µ, area × thickness × permeability",
         "STOIIP = A×h×φ×(1-Sw)/Bo, area × thickness × effective porosity",
-        "A×h×ρoil, with no porosity or water saturation term"
+        "STOIIP = A×h×φ×Sw×Bo, area × thickness × water volume"
       ],
       "c": 2,
       "e": "STOIIP = A×h×φ×(1-Sw)/Bo. Recoverable reserves = STOIIP × recovery factor."
@@ -1522,10 +1522,10 @@ QDB_EN[2] = {
       "uid": "en-02-025",
       "q": "Biomarkers (hopanes, steranes) allow one to:",
       "opts": [
-        "Measure vitrinite reflectance (Ro%), only",
+        "Measure reservoir porosity and predict its initial flow rate",
         "Determine API gravity with a laboratory densimeter",
         "Measure permeability (k) with a gas permeameter",
-        "Correlate oil to source rock and identify the depositional environment"
+        "Correlate oil to source rock and infer the depositional setting"
       ],
       "c": 3,
       "e": "Biomarkers: biological signature → source-oil correlation, depositional environment (marine/lacustrine)."
@@ -1537,7 +1537,7 @@ QDB_EN[2] = {
       "uid": "en-02-026",
       "q": "The SGR (Shale Gouge Ratio) evaluates:",
       "opts": [
-        "The effective porosity of the shales involved",
+        "The effective porosity of the shales located near the fault",
         "The probability that a fault is sealing to fluids",
         "The measured P-wave seismic velocity Vp",
         "The TOC (total organic carbon) of the shales"
@@ -1552,7 +1552,7 @@ QDB_EN[2] = {
       "uid": "en-02-027",
       "q": "Basin modeling calculates:",
       "opts": [
-        "Only the interpreted seismic structure of the basin",
+        "Well trajectories, mud pressures, and bit wear",
         "The thermal history, maturity, and timing of hydrocarbon generation",
         "The mineralogical composition determined by X-ray diffraction",
         "The electrical resistivity measured with an induction tool"
@@ -1567,9 +1567,9 @@ QDB_EN[2] = {
       "uid": "en-02-028",
       "q": "Capillary pressure controls:",
       "opts": [
-        "Only the density of the oil in place in the rock",
+        "The temperature at which oil turns into gas",
         "The viscosity of the gas present in the reservoir",
-        "The height of the hydrocarbon column retained by the seal",
+        "The height of hydrocarbon column a seal can hold",
         "The temperature prevailing in the deep reservoir"
       ],
       "c": 2,
@@ -1583,7 +1583,7 @@ QDB_EN[2] = {
       "q": "Marine methane hydrates form in:",
       "opts": [
         "Water shallower than 200 m, T > 20°C: tropical conditions",
-        "Only in polar settings, never in the deep sea",
+        "Shallow water, high T, low pressure",
         "Surface waters shallower than 100 m, warm hydrothermal zones",
         "Deep water, cold T, high pressure"
       ],
@@ -1597,10 +1597,10 @@ QDB_EN[2] = {
       "uid": "en-02-030",
       "q": "Miscible CO₂ injection EOR improves recovery because:",
       "opts": [
-        "CO₂ directly increases the reservoir's permeability",
+        "CO₂ hardens the carbonate cement of the pores",
         "CO₂ chemically generates new hydrocarbons in situ",
         "CO₂ substantially cools the in-place reservoir fluid",
-        "Dissolved CO₂ lowers the oil's viscosity and reduces interfacial tension"
+        "Dissolved CO₂ lowers oil viscosity and interfacial tension"
       ],
       "c": 3,
       "e": "Miscible CO₂: oil viscosity ↓, FVF ↑, IFT → 0 → piston-like displacement. Recovery up to 70-90%."
@@ -1612,9 +1612,9 @@ QDB_EN[2] = {
       "uid": "en-02-031",
       "q": "The bubble point of a reservoir fluid corresponds to:",
       "opts": [
-        "The capillary entry pressure of the seal",
+        "The capillary entry pressure of the cap rock",
         "The hydrostatic pressure at reservoir depth",
-        "The pressure at which gas begins to exsolve from the oil during depletion",
+        "The pressure at which gas begins to exsolve from the oil",
         "The saturation pressure of the associated formation water"
       ],
       "c": 2,
@@ -1643,7 +1643,7 @@ QDB_EN[2] = {
       "q": "Diagenesis of reservoir sandstones can improve porosity through:",
       "opts": [
         "Progressive mechanical compaction of the detrital grains",
-        "Cementation by diagenetic silica, only",
+        "The precipitation of quartz and calcite in the pores during burial",
         "Dissolution of feldspars and carbonates by acidic meteoric waters",
         "Late precipitation of authigenic clays within the pores"
       ],
@@ -1658,7 +1658,7 @@ QDB_EN[2] = {
       "q": "The BSR (Bottom Simulating Reflector) in marine seismics marks:",
       "opts": [
         "The top of the underlying free-gas reservoir",
-        "The seafloor surface itself, with no deeper signal",
+        "The top of a salt layer, with dense brine above",
         "The boundary between fresh water and salt water at depth",
         "The base of the hydrate stability zone, with free gas below"
       ],
@@ -1672,10 +1672,10 @@ QDB_EN[2] = {
       "uid": "en-02-035",
       "q": "AVO (Amplitude Versus Offset) in petroleum seismics is used to:",
       "opts": [
-        "Directly measure the exact depth of the reservoir",
-        "Directly calculate the total porosity of the reservoirs",
+        "Measure the exact depth of the reservoir",
+        "Calculate reservoir permeability from travel time",
         "Precisely identify the faults present in the reservoir",
-        "Detect fluid anomalies via the variation of amplitude with angle"
+        "Detect fluids from amplitude variation with angle"
       ],
       "c": 3,
       "e": "AVO exploits the angular dependence of reflection coefficients (Zoeppritz) — a class III AVO anomaly (amplitude increasing with offset) is typical of gas sands."
@@ -1717,10 +1717,10 @@ QDB_EN[2] = {
       "uid": "en-02-038",
       "q": "Formation water in petroleum reservoirs is:",
       "opts": [
-        "Infiltrated meteoric fresh water, only",
+        "Fresh water injected during drilling, whose salinity depends on the composition of the mud",
         "Present-day seawater, recently infiltrated into the rock",
         "Water in the pore space, with origin and salinity controlled by reservoir history",
-        "Water produced solely by the dehydration of clays"
+        "Water released by gas combustion, whose composition depends on surface flaring"
       ],
       "c": 2,
       "e": "Formation water may have undergone mixing, circulation and water-rock reactions. It need not be brine trapped since deposition."
@@ -1732,8 +1732,8 @@ QDB_EN[2] = {
       "uid": "en-02-039",
       "q": "The resistivity log in a petroleum well measures:",
       "opts": [
-        "The rock's porosity, directly and without calculation",
-        "The reservoir's permeability, directly measured",
+        "Natural radioactivity: active shales, weakly active clean sands",
+        "The travel time of a wave: fast dense rocks, slow fluids",
         "Electrical resistance: oil/gas are resistive, saline water is conductive",
         "The pressure prevailing in the reservoir at depth"
       ],
@@ -1749,7 +1749,7 @@ QDB_EN[2] = {
       "opts": [
         "Gas into oil, through a polymerization mechanism",
         "Carbonates into equivalent siliciclastic rocks",
-        "Water into steam, directly within the reservoir",
+        "Dry gas into heavy oil at T > 250°C",
         "Oil into smaller hydrocarbon molecules"
       ],
       "c": 3,
@@ -1764,7 +1764,7 @@ QDB_EN[2] = {
       "uid": "en-02-041",
       "q": "PVT analysis of fluids determines:",
       "opts": [
-        "The seismic structure observed around the reservoir",
+        "The structure of the reservoir: faults, dips, closure, thickness",
         "Fluid properties: FVF, GOR, bubble point, viscosity",
         "The permeability (k in mD) measured in the laboratory",
         "The mineralogical composition via X-ray diffraction"
@@ -1780,8 +1780,8 @@ QDB_EN[2] = {
       "q": "4D (time-lapse) seismics monitors:",
       "opts": [
         "Large-scale regional tectonic movements",
-        "The migration of hydrocarbons within the source rock",
-        "Seismic changes related to fluid variations during production",
+        "Hydrocarbon movements within the maturing source rock",
+        "Fluid and pressure changes during production",
         "Surface subsidence observed above the field"
       ],
       "c": 2,
@@ -1794,7 +1794,7 @@ QDB_EN[2] = {
       "uid": "en-02-043",
       "q": "The gas coning phenomenon corresponds to:",
       "opts": [
-        "Gas accumulation directly at the surface of the field",
+        "The formation of a hydrate plug in the flowline caused by cold and pressure",
         "The progressive migration of gas toward the seal",
         "Fracturing induced by intensive production",
         "Deformation of the gas–oil interface toward the producing interval during withdrawal"
@@ -1809,7 +1809,7 @@ QDB_EN[2] = {
       "uid": "en-02-044",
       "q": "Overpressures in a basin result from:",
       "opts": [
-        "Only the progressive mechanical compaction of the sediments",
+        "Relief erosion, sea-level fall, drainage of the sandstones",
         "A regional sea-level fall during deposition",
         "Erosion of the seal overlying the target reservoir",
         "Pressure generation faster than drainage can dissipate it"
@@ -1857,7 +1857,7 @@ QDB_EN[2] = {
         "Markedly increasing the viscosity of the injected water",
         "Generating local heat within the reservoir",
         "Precipitating the asphaltenes contained in the oil",
-        "Reducing the water-oil interfacial tension to mobilize the oil"
+        "Reducing the interfacial tension between water and oil"
       ],
       "c": 3,
       "e": "Surfactants: water-oil IFT drops from 20-30 mN/m to <0.01 mN/m → mobilization of capillary-trapped residual oil."
@@ -1899,7 +1899,7 @@ QDB_EN[2] = {
       "uid": "en-02-050",
       "q": "Basin modeling integrates:",
       "opts": [
-        "Only the observed seismic structure of the basin",
+        "Grain shape, rock color, and isotopic age",
         "The mineralogical composition determined by X-ray diffraction",
         "The thermal history, maturity, and timing of generation-migration",
         "The electrical resistivity measured with an induction tool"
@@ -1944,7 +1944,7 @@ QDB_EN[2] = {
       "uid": "en-02-053",
       "q": "Sedimentary basin simulation (PetroMod, Temis) models:",
       "opts": [
-        "The well trajectory, mud pressure, and tool wear",
+        "Drilling trajectories, mud pressures, and wear of the cutting tools",
         "The subsidence history, heat flow, and hydrocarbon migration",
         "The well flow rate, water cut, and oil price",
         "The swell, tides, and sand transport on the shelf"
@@ -1959,8 +1959,8 @@ QDB_EN[2] = {
       "uid": "en-02-054",
       "q": "The reservoir's compressibility coefficient is important because:",
       "opts": [
-        "It alone determines the viscosity of the produced oil",
-        "It controls only the reservoir's intrinsic permeability",
+        "It sets the chemical composition of the oil, and thus its surface density",
+        "It measures the migration rate of oil from the source rock",
         "It is exactly the same for every type of reservoir",
         "It controls poroelastic deflation, crucial for surface subsidence"
       ],
@@ -1975,7 +1975,7 @@ QDB_EN[2] = {
       "q": "The Net-to-Gross (N/G) concept in reservoir engineering refers to:",
       "opts": [
         "The net measured permeability of the reservoir considered",
-        "The fraction of gross thickness classified as net reservoir",
+        "The share of total thickness forming useful reservoir",
         "The oil/gas ratio actually produced at the surface",
         "The ratio between total porosity and effective porosity"
       ],
@@ -1992,7 +1992,7 @@ QDB_EN[2] = {
         "The absolute permeability measured for the drilled reservoir",
         "Water saturation Sw, via resistivity and porosity logs",
         "The capillary pressure of the overlying seal",
-        "The age of the reservoir rock, directly sampled"
+        "Permeability k, via gamma ray and temperature logs"
       ],
       "c": 1,
       "e": "Archie's equation is fundamental to petrophysics — Rw is the resistivity of formation water, m the cementation exponent, n the saturation exponent."
@@ -2006,7 +2006,7 @@ QDB_EN[2] = {
       "opts": [
         "Stable pressure maintenance via water influx from the aquifer",
         "A rapid pressure decline from the very start of production",
-        "A total absence of any associated water production",
+        "A rapid pressure decline, for lack of water influx",
         "A low oil recovery, below 15% of the OOIP"
       ],
       "c": 0,
@@ -2021,7 +2021,7 @@ QDB_EN[2] = {
       "opts": [
         "Chemically dissolve the existing diagenetic cementation",
         "Durably increase the reservoir's overall pressure",
-        "Improve hydraulic connection between low-permeability rock and the well",
+        "Better connect low-permeability rock to the well",
         "Create additional petroleum traps within the formation"
       ],
       "c": 2,
@@ -2034,10 +2034,10 @@ QDB_EN[2] = {
       "uid": "en-02-059",
       "q": "Abnormally high pore pressure (overpressure) in a sedimentary basin can result from:",
       "opts": [
-        "Only the burial depth reached",
-        "The mere presence of hydrocarbons already in place",
+        "Pressure dissipation faster than burial",
+        "Seafloor uplift followed by strong erosion",
         "The total absence of an effective impermeable seal",
-        "Undrained compaction, fluid generation or tectonic loading"
+        "Rapid compaction, fluid generation or tectonic loading"
       ],
       "c": 3,
       "e": "Overpressures (pore pressure > hydrostatic) are major drilling hazards (kick, blowout). They are detected via seismics (D-exponent, anomalously low Vp)."
@@ -2064,9 +2064,9 @@ QDB_EN[2] = {
       "uid": "en-02-061",
       "q": "Thermogenic versus biogenic hydrocarbons are distinguished by:",
       "opts": [
-        "Only the depth at which the field was discovered",
+        "The density of the formation water and its chloride content",
         "The color of the crude oil observed with the naked eye",
-        "The measured viscosity of the oil, only",
+        "The viscosity of the associated oil and its surface color",
         "The δ¹³C isotopes of methane and the C₁/(C₂+C₃) ratios"
       ],
       "c": 3,
@@ -2097,8 +2097,8 @@ QDB_EN[2] = {
       "q": "Deterministic seismic inversion converts:",
       "opts": [
         "Seismic time into true depth",
-        "Seismic amplitudes into acoustic impedance",
-        "Seismic amplitudes into density alone",
+        "Amplitudes into acoustic impedance",
+        "Travel times into permeability",
         "Ambient noise into a usable signal"
       ],
       "c": 1,
@@ -2114,7 +2114,7 @@ QDB_EN[2] = {
         "STOIIP = A×h×φ×(1-Sw)/Bo: volume of oil in place at standard conditions (stock-tank barrels)",
         "Q = (2πkh×ΔP)/(μ×ln(re/rw)): radial Darcy equation giving the flow rate Q of a well under steady-state conditions",
         "P/Z = Pi/Zi×(1-Gp/G): a straight line (volumetric gas Material Balance), extrapolated → G (GIIP)",
-        "kro(Sw) = kro_max×((1-Sw-Sor)/(1-Swi-Sor))^no: Brooks-Corey relative oil permeability"
+        "P/Z = Pi/Zi×(1+Gp/G): line rising with cumulative production, extrapolated → abandonment pressure"
       ],
       "c": 2,
       "e": "Gas MBE: P/Z = Pi/Zi×(1-Gp/G). The P/Z vs Gp line, extrapolated to P/Z = 0, gives G (GIIP)."
@@ -2141,8 +2141,8 @@ QDB_EN[2] = {
       "uid": "en-02-066",
       "q": "What signature can a Warren–Root dual-porosity reservoir show on a pressure-derivative plot?",
       "opts": [
-        "A single straight line of slope m, corresponding to a homogeneous aquifer with no dual porosity (classic Theis)",
-        "A decreasing exponential curve with no plateau: characteristic of a well in simple transient flow",
+        "A unit-slope line maintained from well opening to abandonment",
+        "A continuous rise of the pressure derivative associated with a sealing fault",
         "A straight line of slope 2m, characteristic of a well near an impermeable barrier (sealing fault)",
         "A pressure-derivative dip associated with matrix–fracture transfer"
       ],
@@ -2156,7 +2156,7 @@ QDB_EN[2] = {
       "uid": "en-02-067",
       "q": "A compositional simulator is required when:",
       "opts": [
-        "The reservoir contains only formation water",
+        "When the reservoir contains dead oil whose composition stays constant during production",
         "When component transfer and phase behavior must be explicitly represented",
         "The reservoir has a particularly simple geometry",
         "The measured GOR remains perfectly constant over time"
@@ -2189,7 +2189,7 @@ QDB_EN[2] = {
         "The drilling density observed in the studied region",
         "The measured temperature of the targeted deep aquifer",
         "The dynamic viscosity µ of the fluid injected at depth",
-        "Rising pore pressure reduces effective normal stress on faults"
+        "The drop in effective stress caused by fluid pressure"
       ],
       "c": 3,
       "e": "ΔPp reduces (σn-Pp) → slip occurs if τ ≥ C + σn_eff×tan(φ). Risk is assessed from the injected volume/rate."
@@ -2201,7 +2201,7 @@ QDB_EN[2] = {
       "uid": "en-02-070",
       "q": "AVAZ (Amplitude Versus Azimuth) detects:",
       "opts": [
-        "The depth of the reservoir, only",
+        "Oil-water contacts, via ambient noise",
         "Aligned fractures, via HTI anisotropy",
         "The bottom-hole temperature measured in the well",
         "The clay content of the reservoir"
@@ -2217,9 +2217,9 @@ QDB_EN[2] = {
       "q": "The petroleum system risk factor (chance of success) decomposes exploration risk into:",
       "opts": [
         "Charge, reservoir, trap and seal",
-        "Only the overall probability of finding petroleum",
+        "Drilling, transport, refining, and sales",
         "The estimated depth and size of the target reservoir",
-        "The age of the source rock, only, with no other criterion"
+        "Color, hardness, luster, and density"
       ],
       "c": 0,
       "e": "COS = P(charge) × P(reservoir) × P(trap) × P(seal). A COS of 15% for a prospect is typical in deepwater offshore exploration."
@@ -2264,7 +2264,7 @@ QDB_EN[2] = {
         "Shallow reservoirs, located less than 200 m deep",
         "Deep saline aquifers, with an impermeable seal",
         "Shallow, accessible freshwater aquifers",
-        "Fractured volcanic formations, only"
+        "Shallow unconfined aquifers used for drinking water"
       ],
       "c": 1,
       "e": "At P > 7.4 MPa and T > 31°C (supercritical CO₂ conditions), CO₂ has a density close to water, limiting its buoyancy and improving the safety of long-term storage. Detail: Deep saline aquifers (>800 m), with an impermeable seal."
@@ -2276,10 +2276,10 @@ QDB_EN[2] = {
       "uid": "en-02-075",
       "q": "The organic geochemistry of biomarkers (hopanes, steranes) allows one to:",
       "opts": [
-        "Correlate oil to source and estimate maturity and depositional conditions",
-        "Absolutely date the exact age of the source rock",
-        "Directly measure the permeability of the target reservoir",
-        "Identify currently active tectonic faults"
+        "Correlate oil with source rock and estimate maturity",
+        "Date the source rock to within a few thousand years",
+        "Measure the permeability of the target reservoir",
+        "Locate active faults cutting the reservoir"
       ],
       "c": 0,
       "e": "Biomarkers (terpanes, steranes, porphyrins) are molecular markers of biological heritage — their stereochemistry evolves with thermal maturity."
@@ -2291,7 +2291,7 @@ QDB_EN[2] = {
       "uid": "en-02-076",
       "q": "Exponential decline production of a reservoir (Arps curve) follows:",
       "opts": [
-        "q(t) = qi × t^n, valid for any type of decline",
+        "q(t) = qᵢ × (1 + Dt), D being the annual growth rate",
         "A simply and steadily decreasing linear curve",
         "Constant production, followed by a sudden, complete halt",
         "q(t) = qi × e^(−Dt), where D is the exponential decline rate"
@@ -2308,8 +2308,8 @@ QDB_EN[2] = {
       "opts": [
         "Reservoirs at P > 70 MPa and T > 150°C, requiring special technologies",
         "Shallow reservoirs, at low pressure and temperature",
-        "Reservoirs located exclusively in Arctic regions",
-        "Reservoirs containing only dry gas, with no oil"
+        "Reservoirs at P < 10 MPa and T < 50°C, produced by surface pumping",
+        "Shallow heavy-oil reservoirs requiring steam injection"
       ],
       "c": 0,
       "e": "HPHT challenges (e.g., Elgin-Franklin, North Sea) include supercritical effluents, accelerated corrosion, and well-control difficulties — technology still under development."
@@ -2321,10 +2321,10 @@ QDB_EN[2] = {
       "uid": "en-02-078",
       "q": "The energy transition reduces the value of petroleum assets (stranded assets) because:",
       "opts": [
-        "Drilling technology will rapidly become entirely obsolete",
+        "Reserves degrade chemically if their extraction is delayed",
         "Reservoirs will spontaneously deplete over time, without production",
         "The reserves might never be produced if demand falls",
-        "Oil prices will rise indefinitely, with no upper limit"
+        "Reserves change ownership if production slows down"
       ],
       "c": 2,
       "e": "The Carbon Tracker Initiative estimates that 60-80% of proven fossil reserves must stay in the ground to limit warming to 1.5°C — a major financial issue for the industry."
@@ -2336,8 +2336,8 @@ QDB_EN[2] = {
       "uid": "en-02-079",
       "q": "4D (time-lapse) seismics in reservoir monitoring detects:",
       "opts": [
-        "Elastic variations linked to saturation changes during production",
-        "Only the surface subsidence already observed at the field",
+        "Elastic changes linked to saturation during production",
+        "Changes in mineral composition linked to metamorphism",
         "The precise chemical composition of the sampled crude",
         "Fault reactivation tracked in real time"
       ],
@@ -2351,10 +2351,10 @@ QDB_EN[2] = {
       "uid": "en-02-080",
       "q": "Ultra-deepwater exploration (> 2000 m) presents as its main challenge:",
       "opts": [
-        "Only the precise detection of deep reservoirs",
+        "The low salinity of the water and the reduced swell offshore",
         "The lack of geological data in very deep water",
         "High costs, deep-water operations and demanding pressure control",
-        "Strict environmental regulation, only"
+        "The high temperature of the water and the light at depth"
       ],
       "c": 2,
       "e": "Ultra-deepwater fields (e.g., Brazilian pre-salt, deep Gulf of Mexico) have development costs exceeding $10 billion but contain giant reserves (Libra: > 10 Gbbl)."
@@ -2371,7 +2371,7 @@ QDB_EN[2] = {
         "A classic empirical TTI-type model",
         "A distribution of parallel first-order reactions",
         "A simple exponential law as a function of T×t",
-        "A discrete cellular automaton, with no kinetic basis"
+        "One zero-order reaction with a constant rate"
       ],
       "c": 1,
       "e": "EPEN model: kerogen cracking modeled as a set of parallel first-order reactions, each with its own activation energy Ei."
@@ -2383,10 +2383,10 @@ QDB_EN[2] = {
       "uid": "en-02-082",
       "q": "The EDFM (Embedded Discrete Fracture Model) represents:",
       "opts": [
-        "A standard Cartesian grid, with no explicit fractures",
-        "A fully homogeneous dual-porosity model",
+        "The matrix pores by a network of capillary tubes",
+        "Regional faults by sealing surfaces of zero thickness",
         "Discrete fractures integrated via non-neighbor connections",
-        "A purely implicit fracture model, with no dedicated grid"
+        "Fractures by a uniform increase in matrix porosity"
       ],
       "c": 2,
       "e": "EDFM: discrete fracture networks (DFN) embedded in the conventional grid via non-neighbor connections (NNC). A compromise between computational efficiency and explicit representation."
@@ -2398,10 +2398,10 @@ QDB_EN[2] = {
       "uid": "en-02-083",
       "q": "The multi-well deconvolution method allows one to:",
       "opts": [
-        "Analyze a single, isolated shut-in test, with no history",
+        "Convert the logs of several wells into seismic velocities",
         "Determine the fluid composition by chromatography",
-        "Determine only the skin factor of the near-well damaged zone",
-        "Analyze pressures from several wells to derive the impulse response"
+        "Correct the trajectory of several wells from cores",
+        "Combine pressures from several wells into one response"
       ],
       "c": 3,
       "e": "Multi-well deconvolution (von Schroeter, Levitan): converts raw variable-rate P-Q data into a unit constant-rate response."
@@ -2431,7 +2431,7 @@ QDB_EN[2] = {
         "The injection of supercritical CO₂ into the reservoir",
         "Steam injection above a producing horizontal well",
         "Hydraulic fracturing of the bitumen reservoir",
-        "Gravity alone, with no steam injection whatsoever"
+        "One central vertical well, cold water at the top, pumping at the base"
       ],
       "c": 1,
       "e": "SAGD (Butler 1985): steam injected in the upper well heats the bitumen (viscosity drops from 10⁶ to 10 cP), which then drains by gravity to the lower producing well."
@@ -2459,9 +2459,9 @@ QDB_EN[2] = {
       "q": "The concept of continuous petroleum accumulation (tight oil/shale gas) differs from conventional accumulations in that:",
       "opts": [
         "There is a clear, well-defined structural trap",
-        "There is no defined oil-water contact, saturation with no discrete trap",
+        "The lack of a defined oil-water contact and discrete trap",
         "Permeability is markedly greater than 1 mD",
-        "Production remains stable, with no decline, for twenty years"
+        "A flat oil-water contact within a closed anticline"
       ],
       "c": 1,
       "e": "In shales, the source rock is also the reservoir — the hydrocarbons have not migrated into a conventional trap. Production depends entirely on stimulation (fracking)."
@@ -2473,9 +2473,9 @@ QDB_EN[2] = {
       "uid": "en-02-088",
       "q": "Characterizing field-scale reservoir heterogeneity uses:",
       "opts": [
-        "Only simple linear interpolation between wells",
+        "Radiometric dating of the recovered cores",
         "Spatial models conditioned by observations",
-        "Monte Carlo simulation, with no geological constraint",
+        "Measurement of swell above the field",
         "Seismic data, without petrophysical calibration"
       ],
       "c": 1,
@@ -2503,8 +2503,8 @@ QDB_EN[2] = {
       "uid": "en-02-090",
       "q": "CO₂-EOR (Enhanced Oil Recovery via CO₂ injection) is doubly beneficial because:",
       "opts": [
-        "It never stores CO₂ on a permanent basis",
-        "It works only in carbonate reservoirs",
+        "It increases oil viscosity and plugs the reservoir pores",
+        "It turns oil into coal and releases fresh water",
         "It improves oil recovery while simultaneously storing CO₂",
         "It is markedly less efficient than water injection"
       ],
@@ -2521,7 +2521,7 @@ QDB_EN[2] = {
         "Applying subsurface expertise to lower-carbon energy and storage",
         "The total, immediate abandonment of every geoscience profession",
         "The immediate and total disappearance of hydrocarbons",
-        "No notable change at all for current petroleum geologists"
+        "Discarding well data as useless for storage or heat"
       ],
       "c": 0,
       "e": "Subsurface skills (drilling, seismics, reservoir modeling) are directly transferable to CCS, EGS geothermal energy, and H₂ storage — fast-growing sectors."
@@ -2533,7 +2533,7 @@ QDB_EN[2] = {
       "uid": "en-02-092",
       "q": "PVT (Pressure-Volume-Temperature) analysis of a reservoir fluid provides:",
       "opts": [
-        "Only the measured viscosity of the crude, at fixed P and T",
+        "The relative permeability of the reservoir",
         "The precise elemental composition of the sampled crude",
         "The sulfur content of the crude, sampled at the surface",
         "The phase behavior for simulation"
@@ -2549,9 +2549,9 @@ QDB_EN[2] = {
       "q": "Caprock geomechanics during CO₂ storage evaluates:",
       "opts": [
         "The caprock's integrity in the face of overpressure and fault reactivation",
-        "Only the measured intrinsic permeability of the caprock",
+        "The organic matter content of the caprock and its petroleum potential",
         "The precise mineralogical composition of the studied caprock",
-        "Only the age of the seal formation, with no other test"
+        "The age of the caprock and its correlation with neighboring series"
       ],
       "c": 0,
       "e": "Caprock integrity is the primary safety criterion for CCS — failure criteria (Mohr-Coulomb for faults, tensile strength for fracture opening) must be respected."
@@ -2565,7 +2565,7 @@ QDB_EN[2] = {
       "opts": [
         "The natural radioactivity of the hydrocarbons themselves",
         "The isotopes of inorganic carbon dissolved in the oil",
-        "Authigenic minerals precipitated directly within the oil",
+        "The crystallization of steranes and hopanes as authigenic minerals",
         "Stereochemical evolution of steranes and hopanes during maturation"
       ],
       "c": 3,
@@ -2580,7 +2580,7 @@ QDB_EN[2] = {
       "opts": [
         "The time chosen to best represent hydrocarbon generation, migration and accumulation",
         "The period of maximum production reached by the field",
-        "The age of the source rock, only, with no other factor",
+        "The date of the first well that revealed a commercial accumulation of hydrocarbons",
         "The date on which the very first exploration well was drilled"
       ],
       "c": 0,

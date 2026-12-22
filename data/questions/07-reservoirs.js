@@ -29,7 +29,7 @@ QDB[7] = {
       "q": "La cimentation diagénétique :",
       "opts": [
         "Augmente systématiquement la porosité en dissolvant les grains détritiques",
-        "N'affecte jamais les propriétés pétrophysiques de la roche encaissante",
+        "Augmente la porosité et la perméabilité en écartant les grains",
         "Réduit la porosité et la perméabilité en comblant les espaces poreux",
         "Crée de nouvelles fractures ouvertes, augmentant la perméabilité de fissure"
       ],
@@ -54,8 +54,8 @@ QDB[7] = {
       "opts": [
         "Réduire systématiquement la porosité, quel que soit le contexte diagénétique",
         "Créer de la porosité inter-cristalline, améliorant significativement la perméabilité",
-        "Ne modifier en rien la perméabilité de la roche carbonatée d'origine",
-        "Dissoudre entièrement le ciment carbonaté préexistant sans le remplacer"
+        "Réduire la densité des grains, en remplaçant la dolomite par de la calcite",
+        "Transformer les argiles en quartz, augmentant fortement la radioactivité"
       ],
       "c": 1,
       "e": "Dolomitisation : réduction de volume de 12-13% → création de porosité inter-cristalline. Excellent réservoir potentiel."
@@ -65,7 +65,7 @@ QDB[7] = {
       "q": "La mouillabilité décrit :",
       "opts": [
         "La couleur de la roche : reflet de la minéralogie et des oxydes de fer",
-        "La préférence d'adhésion d'un fluide aux parois des pores : water-wet, oil-wet ou mixte",
+        "L’affinité des parois des pores pour l’eau ou pour l’huile",
         "La densité de la roche : mesurée par pycnométrie ou diagraphie densité",
         "La température de fond mesurée par sonde ou diagraphie thermique"
       ],
@@ -103,7 +103,7 @@ QDB[7] = {
         "Mesurer la viscosité dynamique des fluides présents dans le réservoir",
         "Déterminer la saturation en eau irréductible Swi et la hauteur de colonne d'HC",
         "Mesurer la température de fond du réservoir à la profondeur considérée",
-        "Calculer directement le débit de production attendu à ce puits particulier"
+        "Calculer le débit de production attendu à ce puits particulier"
       ],
       "c": 1,
       "e": "Courbe Pc-Sw : Swi → eau irréductible, transformée en hauteur via h = Pc/(ρeau-ρHC)g → distribution de Sw."
@@ -124,8 +124,8 @@ QDB[7] = {
       "uid": "fr-07-011",
       "q": "La porosité totale d'une roche réservoir est définie par :",
       "opts": [
-        "Le rapport du volume des vides sur le seul volume des grains solides",
-        "La perméabilité de la roche, mesurée directement lors d'un essai de puits",
+        "Le rapport du volume des vides sur le volume des grains solides",
+        "La perméabilité de la roche, mesurée lors d'un essai de puits",
         "La saturation en eau de la roche réservoir, exprimée en pourcentage",
         "Le rapport du volume des vides sur le volume total de la roche"
       ],
@@ -151,7 +151,7 @@ QDB[7] = {
         "La compaction mécanique des grains lors de l'enfouissement et la cimentation chimique",
         "L'augmentation progressive de la pression de fluide au sein des pores interstitiels",
         "L'altération météorique des feldspaths détritiques exposés en surface avant enfouissement",
-        "La dissolution sélective des carbonates uniquement, sans compaction mécanique associée"
+        "La dissolution des grains carbonatés et la fracturation lors du soulèvement"
       ],
       "c": 0,
       "e": "La porosité initiale d'un sable (~40%) peut être réduite à < 5% par la cimentation diagénétique profonde — la fenêtre de qualité réservoir se situe généralement entre 1 et 4 km d'enfouissement. Précision : La compaction mécanique des grains lors de l'enfouissement et la cimentation chimique (silice, calcite)."
@@ -162,7 +162,7 @@ QDB[7] = {
       "opts": [
         "L'eau co-produite avec le pétrole au cours de l'exploitation du gisement",
         "L'eau irréductible retenue par capillarité dans les pores fins, non déplaçable",
-        "La saturation en eau initiale mesurée avant tout début de production",
+        "L’eau libre située sous le contact huile-eau, mobilisable par pompage",
         "L'eau injectée artificiellement lors des opérations de récupération assistée"
       ],
       "c": 1,
@@ -173,9 +173,9 @@ QDB[7] = {
       "q": "Un réservoir carbonaté est différent d'un réservoir gréseux car :",
       "opts": [
         "Sa porosité primaire est systématiquement plus élevée que celle d'un grès équivalent",
-        "Il ne contient jamais de gaz, uniquement des hydrocarbures liquides lourds",
+        "Sa porosité est primaire et très homogène à l’échelle du gisement",
         "Sa porosité est souvent secondaire et très hétérogène spatialement",
-        "Il se situe toujours à une profondeur supérieure à celle d'un réservoir gréseux"
+        "Sa perméabilité dépend de la teneur en quartz détritique"
       ],
       "c": 2,
       "e": "Les réservoirs carbonatés (calcaires, dolomies) représentent ~60% des réserves mondiales d'HC — leur hétérogénéité nécessite une modélisation double-porosité/double-perméabilité. Précision : Sa porosité est souvent secondaire (vugues, fractures) et très hétérogène spatialement."
@@ -184,7 +184,7 @@ QDB[7] = {
       "uid": "fr-07-016",
       "q": "La pression capillaire dans un réservoir contrôle :",
       "opts": [
-        "Uniquement la perméabilité intrinsèque, sans effet sur la distribution des fluides",
+        "La composition chimique des hydrocarbures, selon la maturité de la roche",
         "La viscosité dynamique des fluides en présence à l'intérieur du réservoir",
         "La température du réservoir à la profondeur d'enfouissement actuelle",
         "La distribution des fluides dans les pores, selon la taille des pores-gorges"
@@ -199,7 +199,7 @@ QDB[7] = {
         "Une limite interprétée entre les domaines dominés par l’huile et par l’eau",
         "La profondeur maximale atteinte par le réservoir en son point le plus bas",
         "Le toit structural du réservoir, immédiatement sous la roche couverture",
-        "La base de la couverture imperméable surmontant directement le réservoir"
+        "La base de la couverture imperméable surmontant le réservoir"
       ],
       "c": 0,
       "e": "Une zone de transition capillaire peut séparer les domaines. L’OWC dépend du critère retenu ; il ne se confond pas toujours avec le niveau d’eau libre, défini par une pression capillaire nulle."
@@ -211,7 +211,7 @@ QDB[7] = {
         "Les fractures connectées peuvent transmettre beaucoup de fluide pour un faible volume poreux",
         "Elle augmente très significativement les réserves totales d'hydrocarbures en place",
         "Elle réduit fortement la saturation en eau résiduelle dans la matrice environnante",
-        "Elle empêche presque totalement toute production ultérieure d'eau de formation"
+        "Les fractures cimentées peuvent stocker beaucoup de fluide dans un grand volume poreux"
       ],
       "c": 0,
       "e": "La perméabilité de fracture peut être 100–10 000 fois supérieure à la perméabilité matricielle — les réservoirs naturellement fracturés sont exploités partout au Moyen-Orient, en Iran et en Amérique latine."
@@ -222,8 +222,8 @@ QDB[7] = {
       "opts": [
         "La viscosité des hydrocarbures présents, sans lien avec la couverture imperméable",
         "La pression capillaire d'entrée de la couverture, au-delà de laquelle les HC fuient",
-        "La profondeur du réservoir uniquement, indépendamment de la nature de la couverture",
-        "La porosité du réservoir uniquement, sans considérer la capacité de la couverture"
+        "La température de fond, au-delà de laquelle l’huile se transforme en gaz",
+        "La salinité de l’eau de formation, au-delà de laquelle le sel précipite"
       ],
       "c": 1,
       "e": "La capacité de scellement (seal capacity) est la différence de pression capillaire maximale que peut supporter la couverture — elle détermine la hauteur de colonne exploitable."
@@ -247,7 +247,7 @@ QDB[7] = {
       "q": "La relation de Kozeny-Carman relie la perméabilité à :",
       "opts": [
         "La densité de la roche et la température de fond du réservoir",
-        "La saturation en eau seule, indépendamment de toute autre propriété pétrophysique",
+        "La résistivité de l’eau et la saturation en hydrocarbures de la roche",
         "La porosité totale et la surface spécifique interne des grains constitutifs",
         "La composition minéralogique, mesurée par diffractométrie X sur échantillon"
       ],
@@ -258,8 +258,8 @@ QDB[7] = {
       "uid": "fr-07-022",
       "q": "La diagenèse précoce (éodiagénèse) se distingue de la tardive (mésodiagénèse) par :",
       "opts": [
-        "Son absence d'effet sur la porosité",
-        "La mésodiagenèse seule réduit la porosité",
+        "L’éodiagenèse opère à plus de 5 km",
+        "L’éodiagenèse suit la mésodiagenèse",
         "L'absence de cimentation en éodiagénèse",
         "L'éodiagénèse opère proches de la surface"
       ],
@@ -270,7 +270,7 @@ QDB[7] = {
       "uid": "fr-07-023",
       "q": "Le facteur de formation F d'Archie est défini comme :",
       "opts": [
-        "F = Rt/Rw, rapport de la résistivité totale sur la résistivité de l'eau, valable si Sw = 1",
+        "F = Rw/R₀ = φᵐ/a, rapport résistivité eau sur résistivité formation eau-saturée",
         "F = R₀/Rw = a/φᵐ, rapport résistivité formation eau-saturée sur résistivité eau",
         "F = Rw/Rt : inverse, utilisé pour estimer la mobilité des fluides",
         "F = φ/k : rapport porosité-perméabilité sans dimension (index de flux)"
@@ -284,8 +284,8 @@ QDB[7] = {
       "opts": [
         "La pression absolue régnant dans le réservoir, indépendamment de la saturation",
         "La saturation en fluides, la géométrie des pores et la mouillabilité de la roche",
-        "La température seule du réservoir, sans effet de la saturation en fluides",
-        "La composition chimique des fluides uniquement, sans lien avec leur saturation"
+        "L’âge du réservoir, la profondeur du puits et le gradient géothermique",
+        "La densité des grains, la couleur de la roche et sa radioactivité"
       ],
       "c": 1,
       "e": "kr = f(Sw, géométrie, mouillabilité). kro diminue et krw augmente quand Sw augmente."
@@ -296,7 +296,7 @@ QDB[7] = {
       "opts": [
         "La composition élémentaire chimique de la roche, mesurée par spectrométrie",
         "La résistivité électrique, mesurée classiquement par outil d'induction ou de latérolog",
-        "La distribution des temps de relaxation T2, reflétant la taille des pores et la porosité libre vs liée",
+        "Les temps de relaxation T2, liés à la taille des pores et à la porosité",
         "La résistance mécanique de la roche, mesurée par essai de compression triaxiale"
       ],
       "c": 2,
@@ -308,7 +308,7 @@ QDB[7] = {
       "opts": [
         "La viscosité de l'huile en place, indépendamment des propriétés de la couverture",
         "La perméabilité intrinsèque du réservoir, sans lien avec la couverture imperméable",
-        "La porosité du réservoir uniquement, sans considérer la roche couverture",
+        "Le débit maximal de production du réservoir par le puits : q_max = Pd×k/µ",
         "La hauteur maximale de colonne d'HC retenue par le seal : h_max = Pd/[(ρeau-ρHC)g]"
       ],
       "c": 3,
@@ -318,9 +318,9 @@ QDB[7] = {
       "uid": "fr-07-027",
       "q": "La relation k-φ (diagramme log k vs φ) dans les grès montre :",
       "opts": [
-        "Aucune corrélation mesurable entre porosité et perméabilité dans les grès",
+        "Une corrélation négative avec une perméabilité maximale dans les grès les moins poreux",
         "Une corrélation négative marquée, la perméabilité chutant quand la porosité augmente",
-        "Une relation linéaire parfaite, sans aucune dispersion des points de mesure",
+        "Une droite de pente constante, identique pour les grès fins, grossiers ou cimentés",
         "Une corrélation positive avec une forte dispersion liée à la texture et à la cimentation"
       ],
       "c": 3,
@@ -343,7 +343,7 @@ QDB[7] = {
       "q": "Le grain coating de chlorite peut :",
       "opts": [
         "Boucher progressivement les pores et réduire fortement la perméabilité de la roche",
-        "N'avoir aucun effet mesurable sur la porosité ni sur la perméabilité de la roche",
+        "Accroître la porosité secondaire en dissolvant les grains de quartz détritique en surface",
         "Préserver la porosité primaire en inhibant la croissance du quartz authigène en profondeur",
         "Augmenter sensiblement la saturation en eau irréductible retenue dans les pores"
       ],
@@ -369,7 +369,7 @@ QDB[7] = {
         "L’âge du dépôt, la paléolatitude et la salinité actuelle de la mer",
         "La densité de l’huile, sa viscosité et le débit de production",
         "La radioactivité des grains, leur couleur et leur aimantation",
-        "La géométrie des pores et des grains, le tri et les transformations diagénétiques"
+        "La texture, le tri et les transformations diagénétiques"
       ],
       "c": 3,
       "e": "La relation k-φ de Kozeny-Carman (k ∝ φ³/(1-φ)²/S²) dépend de la surface spécifique S — les argiles augmentent S et réduisent k dramatiquement même à forte porosité."
@@ -393,7 +393,7 @@ QDB[7] = {
         "Mesurer la radioactivité naturelle et estimer le volume d’argile",
         "Mesurer le temps de transit sonique et estimer la porosité",
         "Imager la paroi du puits et mesurer le pendage des couches",
-        "Mesurer la pression, prélever les fluides et repérer leurs contacts"
+        "Mesurer la pression et prélever les fluides"
       ],
       "c": 3,
       "e": "Le Modular Formation Dynamics Tester (MDT Schlumberger) mesure la pression en multiple points, détermine la mobilité (k/µ) et échantillonne les fluides — outil fondamental de la caractérisation de réservoir."
@@ -402,7 +402,7 @@ QDB[7] = {
       "uid": "fr-07-034",
       "q": "Le facteur de volume formation (FVF, Bo) d'un brut pétrolier mesure :",
       "opts": [
-        "Le rapport volume à conditions de réservoir sur volume à conditions standards, supérieur à 1",
+        "Le rapport du volume au réservoir sur le volume en surface",
         "La viscosité dynamique de l'huile mesurée dans les conditions de réservoir",
         "La densité de l'huile mesurée dans les conditions standards de surface",
         "Le rapport gaz sur huile (GOR) mesuré dans les conditions de surface"
@@ -428,7 +428,7 @@ QDB[7] = {
       "opts": [
         "Dissoudre chimiquement les dépôts de paraffine obstruant les pores-gorges",
         "Augmenter durablement la porosité totale du réservoir exploité",
-        "Réduire directement la saturation en eau résiduelle du réservoir",
+        "Réduire la saturation en eau résiduelle du réservoir",
         "Maintenir la pression du réservoir et déplacer l'huile vers les puits producteurs"
       ],
       "c": 3,
@@ -438,7 +438,7 @@ QDB[7] = {
       "uid": "fr-07-037",
       "q": "Les argiles diagénétiques dans les grès réservoirs (illite fibreuse, kaolinite) réduisent la qualité par :",
       "opts": [
-        "Une obstruction des seuils de pores et une migration de fines susceptibles de réduire la perméabilité",
+        "Une obstruction des seuils de pores qui abaisse la perméabilité",
         "L'augmentation notable de la porosité totale disponible dans la roche réservoir",
         "La réduction sensible de la saturation en eau résiduelle du réservoir gréseux",
         "L'amélioration générale de la mouillabilité à l'eau de la roche réservoir"
@@ -450,9 +450,9 @@ QDB[7] = {
       "uid": "fr-07-038",
       "q": "La wettability (mouillabilité) d'un réservoir est critique car :",
       "opts": [
-        "Elle détermine uniquement la saturation résiduelle en gaz du réservoir considéré",
+        "Elle fixe la température du réservoir et la vitesse de maturation de l’huile",
         "Elle influence la distribution des fluides et leurs déplacements dans les pores",
-        "Elle ne change jamais au cours de la production, quelles que soient les conditions",
+        "Elle détermine l’âge du réservoir et la profondeur maximale d’enfouissement",
         "Elle est rigoureusement identique pour tous les réservoirs pétroliers exploités"
       ],
       "c": 1,
@@ -477,7 +477,7 @@ QDB[7] = {
         "Le différentiel de pression entre la boue et la pression de pore peut provoquer un kick incontrôlé",
         "La surpression améliore généralement la production, sans risque associé au forage",
         "Elle n'est détectable qu'après la perforation complète de la zone concernée",
-        "Elle n'est présente que dans les réservoirs de gaz, jamais dans ceux d'huile"
+        "Le refroidissement rapide de la boue au contact de la roche peut souder la garniture au tubage"
       ],
       "c": 0,
       "e": "Le contrôle de la pression de pore (Ppore) est fondamental dans la conception des boues de forage (densité boue × g × profondeur > Ppore) — la fenêtre entre pression de pore et pression de fracturation peut être très étroite en HPHT."
@@ -488,7 +488,7 @@ QDB[7] = {
       "uid": "fr-07-041",
       "q": "La courbe d'imbibition vs drainage (hystérésis Pc) reflète :",
       "opts": [
-        "Uniquement la porosité totale φ (%), qui sous-évalue la capacité réelle de stockage du réservoir",
+        "L’hystérésis due à la compaction des grains et à la dilatation thermique des fluides du réservoir",
         "L'hystérésis due à la mouillabilité de la roche et à la géométrie complexe du réseau de pores",
         "La viscosité des fluides en place, qui contrôle la mobilité mais pas la forme des courbes Pc",
         "La compressibilité de la roche sèche (cₘ = 1/M_dry), indépendamment de l'état de saturation"
@@ -500,7 +500,7 @@ QDB[7] = {
       "uid": "fr-07-042",
       "q": "La SEM (Microscopie Électronique à Balayage) des réservoirs permet de :",
       "opts": [
-        "Mesurer directement la porosité totale de l'échantillon par saturation en fluide",
+        "Mesurer la porosité totale de l'échantillon par saturation en fluide",
         "Observer la morphologie des argiles diagénétiques et leur impact sur la perméabilité à l'échelle du pore",
         "Mesurer la résistivité Rt (Ω.m) des formations par outil d'induction ou de latérolog focalisé",
         "Calculer le facteur de récupération des hydrocarbures à partir du bilan matière du réservoir"
@@ -551,7 +551,7 @@ QDB[7] = {
         "La pression de pore renforce mécaniquement le squelette rocheux et augmente la résistance de la roche",
         "La pression de pore compense partiellement la contrainte verticale, réduisant la contrainte effective → maintient la porosité",
         "La contrainte verticale totale devient nulle dès que la pression de pore atteint la pression hydrostatique",
-        "La pression de pore est toujours strictement égale à la contrainte de surcharge verticale totale"
+        "La pression de pore s’ajoute à la contrainte verticale, augmentant la contrainte effective → réduit la porosité"
       ],
       "c": 1,
       "e": "Contrainte effective : σ' = σ - αPp. Une pression de pore élevée (surpression) maintient la porosité en réduisant la compaction effective."
@@ -563,7 +563,7 @@ QDB[7] = {
         "Les débits et pressions historiques dans un calcul d’écoulement au cours du temps",
         "Les coûts des puits et les recettes attendues dans un échéancier économique",
         "Les contraintes et déformations dans un calcul de stabilité des forages",
-        "Les observations de puits et la sismique dans une représentation géologique en trois dimensions"
+        "Les données de puits et la sismique dans un modèle géologique 3D"
       ],
       "c": 3,
       "e": "Le modèle statique (geocellular model) combine l'interprétation sismique (géométrie, faciès), les diagraphies (lithologie, porosité, saturation), les carottes (pétrographie) et la géostatistique (krigeage, simulation séquentielle gaussienne) pour produire une distribution spatiale 3D des propriétés du réservoir."
@@ -572,7 +572,7 @@ QDB[7] = {
       "uid": "fr-07-048",
       "q": "La diagenèse à haute température (>150°C) dans les grès produit :",
       "opts": [
-        "Kaolinite authigène, stable et sans transformation notable même au-delà de 150 °C",
+        "Kaolinite authigène, issue de la transformation illite + quartz à moins de 40 °C",
         "Calcite précoce, un ciment qui préserve la porosité en bloquant la compaction mécanique",
         "Chlorite tapissant les pores, qui préserve la porosité en inhibant la croissance du quartz",
         "Illite fibreuse, issue de la transformation kaolinite + feldspath potassique à plus de 130 °C"
@@ -584,9 +584,9 @@ QDB[7] = {
       "uid": "fr-07-049",
       "q": "Le modèle de perméabilité relative de Burdine est basé sur :",
       "opts": [
-        "Une loi empirique directe reliant kr à la saturation, sans référence à la géométrie des pores",
+        "La minéralogie des grains et la relation porosité–profondeur",
         "Une corrélation statistique simple entre la perméabilité relative et la porosité totale mesurée",
-        "La viscosité respective des fluides en présence, seule variable prise en compte dans le modèle",
+        "La viscosité des fluides et la relation température–densité",
         "La distribution des tailles de pores et la relation pression capillaire–saturation"
       ],
       "c": 3,
@@ -611,7 +611,7 @@ QDB[7] = {
         "La perméabilité effective de la phase divisée par la perméabilité absolue de la roche",
         "Le rapport de la perméabilité absolue à la viscosité du fluide, exprimé en darcy par centipoise",
         "La perméabilité mesurée à saturation totale en hydrocarbures, sans tenir compte des autres phases",
-        "La mobilité d'un fluide unique en écoulement monophasique, sans compétition entre phases"
+        "La perméabilité absolue de la roche divisée par la viscosité de la phase"
       ],
       "c": 0,
       "e": "Les courbes de perméabilité relative (krw, kro, krg vs saturation) contrôlent le déplacement des fluides en réservoir — elles sont mesurées sur carottes par imbibition ou drainage forcé."
@@ -620,7 +620,7 @@ QDB[7] = {
       "uid": "fr-07-052",
       "q": "La méthode SCAL (Special Core Analysis) détermine :",
       "opts": [
-        "Uniquement la porosité et la perméabilité absolue, mesurées en routine sur plug de carotte",
+        "La couleur, la description lithologique et le contenu en fossiles des carottes",
         "La composition chimique détaillée des fluides du réservoir par chromatographie en phase gazeuse",
         "La perméabilité relative, la pression capillaire et la mouillabilité sur carottes",
         "L'âge de la diagenèse du réservoir, estimé par datation radiométrique des ciments authigènes"
@@ -670,7 +670,7 @@ QDB[7] = {
       "opts": [
         "Extrapoler un régime transitoire comme un déclin stabilisé peut surestimer la récupération",
         "Elle sous-estime systématiquement les réserves, quel que soit le régime d'écoulement observé",
-        "Elle ne s'applique qu'aux réservoirs de gaz sec, jamais aux réservoirs d'huile conventionnelle",
+        "Prolonger un déclin stabilisé avec une loi exponentielle conduit à une récupération infinie",
         "Elle donne une précision garantie de ±1 % sur les réserves, quelle que soit la maturité du puits"
       ],
       "c": 0,
@@ -680,9 +680,9 @@ QDB[7] = {
       "uid": "fr-07-057",
       "q": "La caractérisation des réservoirs fracturés naturellement (NFR) utilise :",
       "opts": [
-        "Uniquement les logs de gamma-ray, qui ne renseignent pas sur l'orientation des fractures naturelles",
+        "La mesure du pH, la salinité et la température de l’eau pour décrire les fractures",
         "L’imagerie de puits, la sismique et les essais hydrauliques pour décrire les fractures",
-        "La seule analyse de carottes non orientées, sans repère azimutal pour les fractures observées",
+        "La granulométrie, la couleur et l’âge des grains pour décrire les fractures",
         "La sismique 2D basse résolution, incapable de résoudre les fractures individuelles à l'échelle du réservoir"
       ],
       "c": 1,
@@ -692,7 +692,7 @@ QDB[7] = {
       "uid": "fr-07-058",
       "q": "Le test d'interférence entre puits (interference test) permet de :",
       "opts": [
-        "Uniquement mesurer la pression statique initiale du réservoir avant toute mise en production",
+        "Mesurer la composition minéralogique entre deux puits par leur réponse en température",
         "Déterminer la saturation en eau résiduelle par mesure directe sur des carottes conservées",
         "Évaluer la connexion hydraulique entre deux puits par leur réponse en pression",
         "Calculer la composition chimique du gaz du réservoir par chromatographie en surface"
@@ -704,9 +704,9 @@ QDB[7] = {
       "uid": "fr-07-059",
       "q": "La mécanique de la fracturation hydraulique dans les réservoirs non conventionnels implique que :",
       "opts": [
-        "Les fractures se propagent toujours horizontalement, quel que soit le régime de contraintes en place",
+        "Les fractures en traction s’ouvrent parallèlement à la contrainte principale minimale",
         "Les fractures en traction s’ouvrent perpendiculairement à la contrainte principale minimale",
-        "La direction des fractures dépend uniquement de la pression d'injection appliquée en tête de puits",
+        "Les fractures en traction se propagent vers la température la plus élevée",
         "Les fractures se propagent systématiquement selon les plans de stratification sédimentaire"
       ],
       "c": 1,
@@ -717,7 +717,7 @@ QDB[7] = {
       "q": "La Digital Rock Physics (DRP) révolutionne la pétrophysique en permettant :",
       "opts": [
         "Des mesures de débit en puits pour estimer la pression moyenne du réservoir",
-        "Des images satellitaires multispectrales pour cartographier les roches affleurantes",
+        "Des images satellitaires multispectrales pour cartographier les roches affleurant autour des puits",
         "Des simulations d’écoulement dans des images micro-CT pour estimer la perméabilité des roches",
         "Des analyses chimiques de carottes pour déterminer l’âge de la cimentation"
       ],
@@ -766,9 +766,9 @@ QDB[7] = {
       "uid": "fr-07-064",
       "q": "Un réservoir à double porosité (Warren-Root) présente sur un graphe pression-log(temps) :",
       "opts": [
-        "Une seule droite de pente m indiquant un réservoir homogène sans transfert inter-porosité dominant",
+        "Une droite de pente unitaire suivie d’une remontée brutale liée à la fermeture du puits",
         "Un déflection vers le bas dès t=0 indiquant une barrière de pression adjacente au puits",
-        "Une courbure continue sans droite définie, signature d'un réservoir hétérogène à gradient de perméabilité",
+        "Deux droites horizontales séparées par un pic lié à l’arrivée d’eau dans la matrice",
         "Deux droites de pente m séparées par une dépression liée au transfert matrice→fracture"
       ],
       "c": 3,
@@ -803,9 +803,9 @@ QDB[7] = {
       "q": "La méthode de déconvolution des essais de puits (von Schroeter, Levitan) permet de :",
       "opts": [
         "Corriger les données de pression du gradient hydrostatique et de la température de fond du puits",
-        "Calculer directement kh, skin S et rayon d'investigation r à partir des données brutes de débit",
+        "Calculer kh, skin S et rayon d'investigation r à partir des données brutes de débit",
         "Éliminer les effets de peau (wellbore storage) des données de pression pour obtenir la réponse vraie",
-        "Convertir les données de pression à débit variable en réponse à débit unitaire impulsionnel (fonction de transfert)"
+        "Convertir des pressions à débit variable en réponse à débit constant"
       ],
       "c": 3,
       "e": "Déconvolution (Schroeter 2004, Levitan 2005) : P(t),Q(t) → g(t) = réponse impulsionnelle = log-log type curve sans artefacts."
@@ -863,7 +863,7 @@ QDB[7] = {
       "q": "La surveillance de réservoir par sismique 4D (time-lapse) détecte les changements en :",
       "opts": [
         "Mesurant la pression en continu grâce à des capteurs installés en fond de puits",
-        "Comparant des acquisitions répétées pour repérer les effets des variations de pression et de saturation",
+        "Comparant des acquisitions répétées, sensibles à la pression et à la saturation",
         "Analysant des carottes prélevées à différentes dates pour suivre la porosité",
         "Suivant les déformations de la surface par des images radar satellitaires"
       ],
@@ -877,7 +877,7 @@ QDB[7] = {
       "q": "Le modèle EDFM (Embedded Discrete Fracture Model) pour les réservoirs naturellement fracturés :",
       "opts": [
         "Représente les fractures comme des mailles spéciales à haute perméabilité dans une grille cartésienne",
-        "Utilise un milieu équivalent à double perméabilité (kf et km) sans représentation géométrique des fractures",
+        "Remplace les fractures par une porosité uniforme dans la grille matrice, sans échange avec les mailles voisines",
         "Intègre des fractures discrètes (DFN) dans la grille matrice via des connexions non-voisines (NNC) analytiques",
         "Résout les équations de Stokes dans les fractures et de Darcy dans la matrice, couplées par une méthode FEM-FVM"
       ],
@@ -888,8 +888,8 @@ QDB[7] = {
       "uid": "fr-07-074",
       "q": "La méthode EOS Peng-Robinson (1976) pour les fluides de réservoir calcule :",
       "opts": [
-        "Uniquement les pressions de vapeur des composants purs par la règle de Raoult pour les mélanges idéaux",
-        "La composition des phases (gaz/huile) uniquement à la pression de bulle Pb, sans calcul en dessous",
+        "Les résistances mécaniques (UCS) des roches du réservoir par une équation linéaire avec coefficients de Poisson",
+        "Les perméabilités relatives (kr) des phases en écoulement par une loi de puissance avec exposants de Corey",
         "La viscosité dynamique µ des mélanges HC par la loi de Lorentz-Bray-Clarke sans paramètre d'état",
         "Les pressions-volumes-températures (PVT) des mélanges HC par une équation d'état cubique avec paramètres aᵢⱼ"
       ],
@@ -901,7 +901,7 @@ QDB[7] = {
       "q": "La méthode IMPES (IMplicit Pressure Explicit Saturation) en simulation de réservoir :",
       "opts": [
         "Résout toutes les inconnues (P, S) implicitement simultanément : inconditionnellement stable, coûteuse",
-        "Résout P et S explicitement : instable au-delà de Δt critique, utilisée uniquement pour les tests",
+        "Résout P explicitement (local) et S implicitement (global) : stable quel que soit le pas de temps Δt",
         "Résout P explicitement (analytique) et S implicitement : méthode de Todd-Longstaff pour WAG",
         "Résout P implicitement (global) et S explicitement (local) : conditionnellement stable (critère CFL sur Δt)"
       ],
@@ -914,8 +914,8 @@ QDB[7] = {
       "opts": [
         "Un modèle déterministe unique respectant exactement les données de puits par krigeage simple",
         "N réalisations stochastiques équiprobables reproduisant le variogramme et les données conditionnantes",
-        "Un modèle facies déterministe utilisant les proportions globales sans variogramme spatial",
-        "Un seul modèle d'incertitude (P50) calculé comme la médiane des réalisations d'un krigeage d'indicatrices"
+        "Une carte krigée lissée minimisant la variance d’estimation en chaque point de la grille",
+        "Une série de scénarios économiques classés selon le prix du baril et le coût des puits"
       ],
       "c": 1,
       "e": "SGS : simulation séquentielle → N réalisations équiprobables reproduisant γ(h) et hard data. Ensemble pour incertitude P10-P50-P90."
@@ -924,7 +924,7 @@ QDB[7] = {
       "uid": "fr-07-077",
       "q": "Le coefficient de Dykstra-Parsons VDP quantifie :",
       "opts": [
-        "L'efficacité verticale du balayage par waterflooding : VDP = 0 (parfait) à 1 (nul)",
+        "L’hétérogénéité de porosité horizontale : VDP = (φ₅₀-φ₁₀)/φ₉₀ sur histogramme normal",
         "La connectivité verticale entre couches calculée par simulation streamlines 3D",
         "L'hétérogénéité de perméabilité verticale : VDP = (k₅₀-k₈₄,₁)/k₅₀ sur log-normal cumulé",
         "Le rapport de mobilité M = (krw/µw)/(kro/µo) déterminant la stabilité du front d'imbibition"
@@ -950,7 +950,7 @@ QDB[7] = {
       "opts": [
         "Extraire kh, xf, SRV et les limites du réservoir depuis les données de débit-pression en déclin",
         "Remplacer l'EOS compositionnelle quand les données PVT sont insuffisantes pour le gaz de schiste",
-        "Calculer le GIIP ou STOIIP uniquement en régime pseudostationnaire (PSS) pour les réservoirs étanches",
+        "Mesurer la porosité, la minéralogie et la teneur en matière organique depuis les déblais de forage",
         "Déterminer la composition du fluide de fracturation retenu dans le SRV après le flowback"
       ],
       "c": 0,
@@ -974,7 +974,7 @@ QDB[7] = {
       "opts": [
         "Une augmentation de l'impédance acoustique Z = ρVp du sable HC par rapport à l'argile encaissante",
         "Une diminution de l'amplitude avec l'offset sur le toit et le mur du réservoir (hard kick)",
-        "Un sable HC à impédance acoustique Z < Z_shale : réflexion négative amplifiée avec l'offset (soft kick)",
+        "Un sable à hydrocarbures de faible impédance, dont la réflexion négative croît avec l’offset",
         "Une inversion de polarité de l'amplitude entre le toit (soft) et le mur (hard) du réservoir"
       ],
       "c": 2,
@@ -985,7 +985,7 @@ QDB[7] = {
       "q": "La méthode Material Balance (Havlena & Odeh 1963) pour les réservoirs à huile sous-saturée :",
       "opts": [
         "F = N(Eo+Eg+Ef,w) où F = production cumulative, N = STOIIP, et les E termes = expansions relatives",
-        "F = N × Bo × Eo uniquement : simplification valide seulement pour les réservoirs sans gaz ni eau",
+        "F×(Eo+Eg) = N : hyperbole dont l’asymptote donne la pression d’abandon du réservoir étudié",
         "F = STOIIP × FR : production cumulée = STOIIP × facteur de récupération actualisé chaque mois",
         "F/(Eo+Eg) = N : droite de Havlena-Odeh passant par l'origine si le modèle de drive est correct"
       ],
@@ -1035,7 +1035,7 @@ QDB_EN[7] = {
       "q": "Diagenetic cementation:",
       "opts": [
         "Systematically increases porosity by dissolving detrital grains",
-        "Never affects the petrophysical properties of the host rock",
+        "Increases porosity and permeability by pushing grains apart",
         "Reduces porosity and permeability by filling the pore space",
         "Creates new open fractures, increasing fracture permeability"
       ],
@@ -1066,8 +1066,8 @@ QDB_EN[7] = {
       "opts": [
         "Systematically reduce porosity, regardless of the diagenetic setting",
         "Create inter-crystalline porosity, significantly improving permeability",
-        "Leave the permeability of the original carbonate rock completely unchanged",
-        "Entirely dissolve the pre-existing carbonate cement without replacing it"
+        "Reduce grain density, by replacing dolomite with calcite",
+        "Turn clays into quartz, strongly increasing radioactivity"
       ],
       "c": 1,
       "e": "Dolomitization: a 12-13% volume reduction → creation of inter-crystalline porosity. Excellent reservoir potential."
@@ -1080,7 +1080,7 @@ QDB_EN[7] = {
       "q": "Wettability describes:",
       "opts": [
         "The color of the rock: a reflection of mineralogy and iron oxides",
-        "The preferential adhesion of a fluid to the pore walls: water-wet, oil-wet, or mixed",
+        "The affinity of pore walls for water or for oil",
         "The density of the rock: measured by pycnometry or density logging",
         "The bottomhole temperature measured by probe or thermal logging"
       ],
@@ -1127,7 +1127,7 @@ QDB_EN[7] = {
         "Measure the dynamic viscosity of the fluids present in the reservoir",
         "Determine the irreducible water saturation Swi and the hydrocarbon column height",
         "Measure the bottomhole temperature of the reservoir at the depth considered",
-        "Directly calculate the expected production rate at that particular well"
+        "Calculate the expected production rate at that particular well"
       ],
       "c": 1,
       "e": "Pc-Sw curve: Swi → irreducible water, converted to height via h = Pc/[(ρwater-ρHC)g] → Sw distribution."
@@ -1154,8 +1154,8 @@ QDB_EN[7] = {
       "uid": "en-07-011",
       "q": "The total porosity of a reservoir rock is defined as:",
       "opts": [
-        "The ratio of pore volume to the solid grain volume alone",
-        "The permeability of the rock, measured directly during a well test",
+        "The ratio of void volume to the volume of solid grains",
+        "The permeability of the rock, measured during a well test",
         "The water saturation of the reservoir rock, expressed as a percentage",
         "The ratio of pore volume to total rock volume"
       ],
@@ -1187,7 +1187,7 @@ QDB_EN[7] = {
         "Mechanical grain compaction during burial together with chemical cementation",
         "The progressive increase in fluid pressure within the interstitial pores",
         "Meteoric weathering of detrital feldspars exposed at the surface prior to burial",
-        "Selective dissolution of carbonates alone, without any associated mechanical compaction"
+        "The dissolution of carbonate grains and fracturing during uplift"
       ],
       "c": 0,
       "e": "The initial porosity of a sand (~40%) can be reduced to below 5% by deep diagenetic cementation — the reservoir-quality window generally lies between 1 and 4 km of burial. Detail: Mechanical grain compaction during burial together with chemical cementation (silica, calcite)."
@@ -1200,8 +1200,8 @@ QDB_EN[7] = {
       "q": "The residual water saturation (Swr) of a reservoir represents:",
       "opts": [
         "Water co-produced with the oil during field exploitation",
-        "The irreducible water held by capillarity in the fine pores, which cannot be displaced",
-        "The initial water saturation measured before any production begins",
+        "The immobile water held by capillarity in the fine pores",
+        "Free water below the oil-water contact, mobile by pumping",
         "Water artificially injected during enhanced recovery operations"
       ],
       "c": 1,
@@ -1215,9 +1215,9 @@ QDB_EN[7] = {
       "q": "A carbonate reservoir differs from a sandstone reservoir because:",
       "opts": [
         "Its primary porosity is systematically higher than that of an equivalent sandstone",
-        "It never contains gas, only heavy liquid hydrocarbons",
+        "Its porosity is primary and very homogeneous at field scale",
         "Its porosity is often secondary and spatially highly heterogeneous",
-        "It always occurs at a greater depth than a sandstone reservoir"
+        "Its permeability depends on its detrital quartz content"
       ],
       "c": 2,
       "e": "Carbonate reservoirs (limestones, dolomites) account for ~60% of global HC reserves — their heterogeneity requires dual-porosity/dual-permeability modeling. Detail: Its porosity is often secondary (vugs, fractures) and spatially highly heterogeneous."
@@ -1229,7 +1229,7 @@ QDB_EN[7] = {
       "uid": "en-07-016",
       "q": "Capillary pressure in a reservoir controls:",
       "opts": [
-        "Only intrinsic permeability, with no effect on fluid distribution",
+        "The chemical composition of hydrocarbons, depending on rock maturity",
         "The dynamic viscosity of the fluids present within the reservoir",
         "The reservoir temperature at the current burial depth",
         "The distribution of fluids within the pores, according to pore-throat size"
@@ -1247,7 +1247,7 @@ QDB_EN[7] = {
         "An interpreted boundary between oil-dominated and water-dominated zones",
         "The maximum depth reached by the reservoir at its lowest point",
         "The structural top of the reservoir, immediately beneath the cap rock",
-        "The base of the impermeable cap rock directly overlying the reservoir"
+        "The base of the impermeable cap rock overlying the reservoir"
       ],
       "c": 0,
       "e": "A capillary transition zone can separate these domains. OWC depends on the selected criterion; it need not coincide with the free-water level defined by zero capillary pressure."
@@ -1262,7 +1262,7 @@ QDB_EN[7] = {
         "Connected fractures can transmit substantial flow despite a small pore volume",
         "It very significantly increases total hydrocarbons in place",
         "It strongly reduces residual water saturation in the surrounding matrix",
-        "It almost entirely prevents any subsequent production of formation water"
+        "Cemented fractures can store a lot of fluid in a large pore volume"
       ],
       "c": 0,
       "e": "Fracture permeability can be 100 to 10,000 times higher than matrix permeability — naturally fractured reservoirs are exploited throughout the Middle East, in Iran, and in Latin America."
@@ -1276,8 +1276,8 @@ QDB_EN[7] = {
       "opts": [
         "The viscosity of the hydrocarbons present, unrelated to the impermeable cap rock",
         "The capillary entry pressure of the cap rock, beyond which hydrocarbons leak",
-        "The depth of the reservoir alone, independent of the nature of the cap rock",
-        "The porosity of the reservoir alone, without regard to seal capacity"
+        "Bottom-hole temperature, above which oil turns into gas",
+        "Formation-water salinity, above which salt precipitates"
       ],
       "c": 1,
       "e": "Seal capacity is the maximum capillary pressure difference the cap rock can withstand — it determines the producible column height."
@@ -1307,8 +1307,8 @@ QDB_EN[7] = {
       "q": "The Kozeny-Carman relation links permeability to:",
       "opts": [
         "The rock density and the reservoir bottomhole temperature",
-        "Water saturation alone, independent of any other petrophysical property",
-        "The total porosity and the internal specific surface area of the constituent grains",
+        "Water resistivity and the hydrocarbon saturation of the rock",
+        "The total porosity and the internal specific surface of the grains",
         "The mineralogical composition, measured by X-ray diffraction on a sample"
       ],
       "c": 2,
@@ -1321,8 +1321,8 @@ QDB_EN[7] = {
       "uid": "en-07-022",
       "q": "Early diagenesis (eodiagenesis) is distinguished from late diagenesis (mesodiagenesis) by:",
       "opts": [
-        "Having no effect on porosity",
-        "Only mesodiagenesis reducing porosity",
+        "Eodiagenesis operates deeper than 5 km",
+        "Eodiagenesis follows mesodiagenesis",
         "The absence of cementation during eodiagenesis",
         "Eodiagenesis operating close to the surface"
       ],
@@ -1336,7 +1336,7 @@ QDB_EN[7] = {
       "uid": "en-07-023",
       "q": "Archie's formation factor F is defined as:",
       "opts": [
-        "F = Rt/Rw, the ratio of total resistivity to water resistivity, valid only when Sw = 1",
+        "F = Rw/R₀ = φᵐ/a, ratio of water resistivity to water-saturated formation resistivity",
         "F = R0/Rw = a/φ^m, the ratio of the water-saturated formation resistivity to water resistivity",
         "F = Rw/Rt: the inverse ratio, used to estimate fluid mobility",
         "F = φ/k: a dimensionless porosity-permeability ratio (flow index)"
@@ -1353,8 +1353,8 @@ QDB_EN[7] = {
       "opts": [
         "The absolute pressure prevailing in the reservoir, independent of saturation",
         "Fluid saturation, pore geometry, and rock wettability",
-        "Reservoir temperature alone, with no effect from fluid saturation",
-        "The chemical composition of the fluids alone, unrelated to their saturation"
+        "The age of the reservoir, well depth, and the geothermal gradient",
+        "Grain density, rock color, and radioactivity"
       ],
       "c": 1,
       "e": "kr = f(Sw, geometry, wettability). kro decreases and krw increases as Sw increases."
@@ -1368,7 +1368,7 @@ QDB_EN[7] = {
       "opts": [
         "The elemental chemical composition of the rock, measured by spectrometry",
         "Electrical resistivity, conventionally measured by induction or laterolog tools",
-        "The T2 relaxation time distribution, reflecting pore size and free vs. bound porosity",
+        "T2 relaxation times, related to pore size and porosity",
         "The mechanical strength of the rock, measured by triaxial compression testing"
       ],
       "c": 2,
@@ -1383,7 +1383,7 @@ QDB_EN[7] = {
       "opts": [
         "The viscosity of the in-place oil, independent of the cap rock properties",
         "The intrinsic permeability of the reservoir, unrelated to the impermeable cap rock",
-        "The porosity of the reservoir alone, without regard to the cap rock",
+        "The maximum production rate of the reservoir through the well: q_max = Pd×k/µ",
         "The maximum hydrocarbon column height retained by the seal: h_max = Pd/[(ρwater-ρHC)g]"
       ],
       "c": 3,
@@ -1396,9 +1396,9 @@ QDB_EN[7] = {
       "uid": "en-07-027",
       "q": "The k-φ relation (log k vs. φ plot) in sandstones shows:",
       "opts": [
-        "No measurable correlation between porosity and permeability in sandstones",
+        "A negative correlation, with the highest permeability in the least porous sandstones",
         "A marked negative correlation, with permeability dropping as porosity increases",
-        "A perfectly linear relation, with no scatter among the data points",
+        "A line of constant slope, identical for fine, coarse, or cemented sandstones",
         "A positive correlation with considerable scatter related to texture and cementation"
       ],
       "c": 3,
@@ -1427,7 +1427,7 @@ QDB_EN[7] = {
       "q": "Chlorite grain coating can:",
       "opts": [
         "Progressively clog the pores and strongly reduce the permeability of the rock",
-        "Have no measurable effect on either the porosity or the permeability of the rock",
+        "Increase secondary porosity by dissolving detrital quartz grains at the surface",
         "Preserve primary porosity by inhibiting authigenic quartz growth at depth",
         "Substantially increase the irreducible water saturation held within the pores"
       ],
@@ -1459,7 +1459,7 @@ QDB_EN[7] = {
         "Depositional age, paleolatitude and present seawater salinity",
         "Oil density, viscosity and production rate",
         "Grain radioactivity, color and magnetization",
-        "Pore and grain geometry, sorting and diagenetic alteration"
+        "Texture, sorting, and diagenetic changes"
       ],
       "c": 3,
       "e": "The Kozeny-Carman k-φ relation (k ∝ φ³/[(1-φ)²S²]) depends on the specific surface area S — clays increase S and dramatically reduce k even at high porosity."
@@ -1489,7 +1489,7 @@ QDB_EN[7] = {
         "Measure natural radioactivity and estimate clay volume",
         "Measure sonic transit time and estimate porosity",
         "Image the borehole wall and measure bedding dip",
-        "Measure pressure, collect fluid samples and locate fluid contacts"
+        "Measure pressure and sample fluids"
       ],
       "c": 3,
       "e": "The Modular Formation Dynamics Tester (MDT, Schlumberger) measures pressure at multiple points, determines mobility (k/µ), and samples fluids — a fundamental tool for reservoir characterization."
@@ -1501,7 +1501,7 @@ QDB_EN[7] = {
       "uid": "en-07-034",
       "q": "The formation volume factor (FVF, Bo) of a crude oil measures:",
       "opts": [
-        "Reservoir-condition volume divided by standard-condition volume",
+        "The ratio of reservoir volume to surface volume",
         "The dynamic viscosity of the oil measured at reservoir conditions",
         "The density of the oil measured at standard surface conditions",
         "The gas-oil ratio (GOR) measured at surface conditions"
@@ -1533,7 +1533,7 @@ QDB_EN[7] = {
       "opts": [
         "Chemically dissolve paraffin deposits clogging the pore throats",
         "Durably increase the total porosity of the reservoir being produced",
-        "Directly reduce the residual water saturation of the reservoir",
+        "Reduce the residual water saturation of the reservoir",
         "Maintain reservoir pressure and displace oil toward the producing wells"
       ],
       "c": 3,
@@ -1546,7 +1546,7 @@ QDB_EN[7] = {
       "uid": "en-07-037",
       "q": "Diagenetic clays in reservoir sandstones (fibrous illite, kaolinite) reduce reservoir quality by:",
       "opts": [
-        "Pore-throat blockage and fines migration that can reduce permeability",
+        "Blocking of pore throats, which lowers permeability",
         "A notable increase in the total porosity available in the reservoir rock",
         "A substantial reduction in the residual water saturation of the sandstone reservoir",
         "A general improvement in the water-wetness of the reservoir rock"
@@ -1561,9 +1561,9 @@ QDB_EN[7] = {
       "uid": "en-07-038",
       "q": "Reservoir wettability is critical because:",
       "opts": [
-        "It determines only the residual gas saturation of the reservoir in question",
+        "It sets the reservoir temperature and the rate of oil maturation",
         "It affects fluid distribution and displacement within pores",
-        "It never changes over the course of production, regardless of conditions",
+        "It determines the age of the reservoir and its maximum burial depth",
         "It is strictly identical across all producing petroleum reservoirs"
       ],
       "c": 1,
@@ -1594,7 +1594,7 @@ QDB_EN[7] = {
         "The pressure differential between the mud and pore pressure can trigger an uncontrolled kick",
         "The excess of mud density over the fracture gradient can harden the formation",
         "The temperature difference between mud and rock can freeze the drilling fluid",
-        "The low pore pressure of the reservoir can draw drilling mud out of the pits"
+        "Rapid cooling of the mud on contact with the rock can weld the drill string to the casing"
       ],
       "c": 0,
       "e": "Controlling pore pressure (Ppore) is fundamental to drilling mud design (mud density × g × depth > Ppore) — the window between pore pressure and fracture pressure can be very narrow in HPHT wells."
@@ -1608,7 +1608,7 @@ QDB_EN[7] = {
       "uid": "en-07-041",
       "q": "The imbibition vs. drainage curve (Pc hysteresis) reflects:",
       "opts": [
-        "Only the total porosity φ (%), which underestimates the reservoir's true storage capacity",
+        "Hysteresis caused by grain compaction and thermal expansion of the reservoir fluids",
         "The hysteresis caused by rock wettability and the complex geometry of the pore network",
         "The viscosity of the in-place fluids, which controls mobility but not the shape of the Pc curves",
         "The compressibility of the dry rock (cm = 1/M_dry), independent of the saturation state"
@@ -1623,7 +1623,7 @@ QDB_EN[7] = {
       "uid": "en-07-042",
       "q": "SEM (Scanning Electron Microscopy) of reservoirs is used to:",
       "opts": [
-        "Directly measure the total porosity of the sample by fluid saturation",
+        "Measure the total porosity of the sample by fluid saturation",
         "Observe the morphology of diagenetic clays and their impact on permeability at the pore scale",
         "Measure formation resistivity Rt (Ω.m) using an induction or focused laterolog tool",
         "Calculate the hydrocarbon recovery factor from the reservoir material balance"
@@ -1684,9 +1684,9 @@ QDB_EN[7] = {
       "q": "The effective overburden stress (Biot): σ'v = σv - αPp means that:",
       "opts": [
         "Pore pressure mechanically reinforces the rock skeleton and increases the rock's strength",
-        "Pore pressure partially offsets the vertical stress, reducing the effective stress → helps maintain porosity",
+        "Pore pressure partly offsets vertical stress, reducing effective stress → helps preserve porosity",
         "The total vertical stress becomes zero as soon as pore pressure reaches hydrostatic pressure",
-        "Pore pressure is always strictly equal to the total vertical overburden stress"
+        "Pore pressure adds to vertical stress, increasing effective stress → reduces porosity"
       ],
       "c": 1,
       "e": "Effective stress: σ' = σ - αPp. High pore pressure (overpressure) helps preserve porosity by reducing effective compaction."
@@ -1701,7 +1701,7 @@ QDB_EN[7] = {
         "Historical rates and pressures within a calculation of flow through time",
         "Well costs and expected revenues within an economic schedule",
         "Stresses and strains within a wellbore-stability calculation",
-        "Well observations and seismic data within a three-dimensional geological representation"
+        "Well data and seismic data in a 3D geological model"
       ],
       "c": 3,
       "e": "The static (geocellular) model combines seismic interpretation (geometry, facies), well logs (lithology, porosity, saturation), core data (petrography), and geostatistics (kriging, sequential Gaussian simulation) to produce a 3D spatial distribution of reservoir properties."
@@ -1713,10 +1713,10 @@ QDB_EN[7] = {
       "uid": "en-07-048",
       "q": "High-temperature diagenesis (>150°C) in sandstones produces:",
       "opts": [
-        "Authigenic kaolinite, stable with no notable transformation even above 150°C",
+        "Authigenic kaolinite, formed from illite + quartz at less than 40°C",
         "Early calcite, a cement that preserves porosity by blocking mechanical compaction",
         "Pore-lining chlorite, which preserves porosity by inhibiting quartz growth",
-        "Fibrous illite, resulting from the transformation of kaolinite + potassium feldspar above 130°C"
+        "Fibrous illite, formed from kaolinite + potassium feldspar above 130°C"
       ],
       "c": 3,
       "e": "Deep diagenesis (>130-150°C): the reaction kaolinite + potassium feldspar → illite + quartz (Reesman reaction) produces fibrous illite that obstructs pore throats and strongly reduces permeability."
@@ -1728,9 +1728,9 @@ QDB_EN[7] = {
       "uid": "en-07-049",
       "q": "The Burdine relative permeability model is based on:",
       "opts": [
-        "A direct empirical law relating kr to saturation, with no reference to pore geometry",
+        "Grain mineralogy and the porosity–depth relationship",
         "A simple statistical correlation between relative permeability and measured total porosity",
-        "The respective viscosities of the fluids present, the only variable considered in the model",
+        "Fluid viscosity and the temperature–density relationship",
         "The pore-size distribution and the capillary pressure–saturation relationship"
       ],
       "c": 3,
@@ -1761,7 +1761,7 @@ QDB_EN[7] = {
         "Effective permeability for that phase divided by absolute rock permeability",
         "The ratio of absolute permeability to fluid viscosity, expressed in darcys per centipoise",
         "The permeability measured at 100% hydrocarbon saturation, disregarding the other phases",
-        "The mobility of a single fluid in single-phase flow, with no competition between phases"
+        "The absolute permeability of the rock divided by the viscosity of the phase"
       ],
       "c": 0,
       "e": "Relative permeability curves (krw, kro, krg vs. saturation) control fluid displacement in the reservoir — they are measured on cores by forced imbibition or drainage."
@@ -1773,7 +1773,7 @@ QDB_EN[7] = {
       "uid": "en-07-052",
       "q": "The SCAL (Special Core Analysis) method determines:",
       "opts": [
-        "Only porosity and absolute permeability, measured routinely on a core plug",
+        "The color, lithological description, and fossil content of the cores",
         "The detailed chemical composition of the reservoir fluids by gas chromatography",
         "Relative permeability, capillary pressure and wettability measured on core samples",
         "The age of reservoir diagenesis, estimated by radiometric dating of authigenic cements"
@@ -1835,7 +1835,7 @@ QDB_EN[7] = {
       "opts": [
         "Extrapolating transient flow as stabilized decline can overestimate recovery",
         "It systematically underestimates reserves, regardless of the flow regime observed",
-        "It applies only to dry-gas reservoirs, never to conventional oil reservoirs",
+        "Extending a stabilized decline with an exponential law leads to infinite recovery",
         "It guarantees a precision of ±1% on reserves, regardless of well maturity"
       ],
       "c": 0,
@@ -1848,9 +1848,9 @@ QDB_EN[7] = {
       "uid": "en-07-057",
       "q": "Characterization of naturally fractured reservoirs (NFR) uses:",
       "opts": [
-        "Only gamma-ray logs, which provide no information on natural fracture orientation",
+        "Measurements of water pH, salinity, and temperature to describe fractures",
         "Borehole imaging, seismic data and hydraulic tests to characterize fractures",
-        "Only the analysis of unoriented cores, with no azimuthal reference for the observed fractures",
+        "Grain size, color, and grain age to describe fractures",
         "Low-resolution 2D seismic, incapable of resolving individual fractures at the reservoir scale"
       ],
       "c": 1,
@@ -1863,7 +1863,7 @@ QDB_EN[7] = {
       "uid": "en-07-058",
       "q": "The interwell interference test is used to:",
       "opts": [
-        "Only measure the initial static reservoir pressure before any production begins",
+        "Measure mineral composition between two wells from their temperature response",
         "Determine residual water saturation by direct measurement on preserved cores",
         "Assess hydraulic connectivity using the pressure response in an observation well",
         "Calculate the chemical composition of the reservoir gas by surface chromatography"
@@ -1878,9 +1878,9 @@ QDB_EN[7] = {
       "uid": "en-07-059",
       "q": "The mechanics of hydraulic fracturing in unconventional reservoirs implies that:",
       "opts": [
-        "Fractures always propagate horizontally, regardless of the in-situ stress regime",
+        "Tensile fractures open parallel to the minimum principal stress",
         "Tensile fractures open perpendicular to the least principal stress",
-        "Fracture direction depends solely on the injection pressure applied at the wellhead",
+        "Tensile fractures propagate toward the highest temperature",
         "Fractures systematically propagate along sedimentary bedding planes"
       ],
       "c": 1,
@@ -1894,9 +1894,9 @@ QDB_EN[7] = {
       "q": "Digital Rock Physics (DRP) is revolutionizing petrophysics by enabling:",
       "opts": [
         "The complete replacement of physical laboratory testing, making core analysis unnecessary",
-        "The measurement of only the total porosity of the sample, without access to dynamic flow properties",
+        "Multispectral satellite images to map the rocks cropping out around wells",
         "Simulating flow through three-dimensional images of pore space",
-        "The imaging of only large natural fractures at the scale of the entire oil field"
+        "Dating cementation from the chemistry of core images"
       ],
       "c": 2,
       "e": "DRP (micro-CT combined with lattice-Boltzmann or FVM methods) produces petrophysical properties on volumes of a few mm³ — it is especially useful for shales, whose properties are difficult to measure physically."
@@ -1911,9 +1911,9 @@ QDB_EN[7] = {
       "q": "The deconvolution method for well test analysis (von Schroeter, Levitan) is used to:",
       "opts": [
         "Correct pressure data for the hydrostatic gradient and the wellbore bottomhole temperature",
-        "Directly calculate kh, skin S, and the radius of investigation r from the raw rate data",
+        "Calculate kh, skin S, and the radius of investigation r from the raw rate data",
         "Remove wellbore storage effects from the pressure data to obtain the true reservoir response",
-        "Convert variable-rate pressure data into the equivalent constant-unit-rate impulse response"
+        "Convert variable-rate pressures into a constant-rate response"
       ],
       "c": 3,
       "e": "Deconvolution (Schroeter 2004, Levitan 2005): P(t), Q(t) → g(t) = the impulse response = a log-log type curve free of wellbore-storage artifacts. Detail: Convert variable-rate pressure data into the equivalent constant-unit-rate impulse response (transfer function)."
@@ -1986,7 +1986,7 @@ QDB_EN[7] = {
       "q": "4D (time-lapse) seismic reservoir monitoring detects changes by:",
       "opts": [
         "Recording pressure continuously with permanent downhole gauges",
-        "Comparing repeated surveys for pressure- and saturation-related changes",
+        "Comparing repeated surveys sensitive to pressure and saturation",
         "Analyzing cores taken at different dates to follow porosity",
         "Tracking surface deformation with satellite radar images"
       ],
@@ -2045,9 +2045,9 @@ QDB_EN[7] = {
       "uid": "en-07-070",
       "q": "A dual-porosity reservoir (Warren-Root) shows, on a pressure vs. log(time) plot:",
       "opts": [
-        "A single straight line of slope m, indicating a homogeneous reservoir with no dominant inter-porosity transfer",
+        "A unit-slope line followed by an abrupt rise linked to well shut-in",
         "A downward deflection from t=0 onward, indicating a pressure barrier adjacent to the well",
-        "Continuous curvature with no well-defined straight line, the signature of a heterogeneous reservoir with a permeability gradient",
+        "Two horizontal lines separated by a peak linked to water arrival in the matrix",
         "Two semilog flow regimes separated by a transition due to matrix–fracture exchange"
       ],
       "c": 3,
@@ -2093,7 +2093,7 @@ QDB_EN[7] = {
       "q": "The EDFM (Embedded Discrete Fracture Model) for naturally fractured reservoirs:",
       "opts": [
         "Represents fractures as special high-permeability grid cells within a Cartesian grid",
-        "Uses an equivalent dual-permeability medium (kf and km) without any explicit geometric representation of fractures",
+        "Replaces fractures with uniform porosity in the matrix grid, without exchange with neighboring cells",
         "Embeds discrete fractures (DFN) within the matrix grid through analytical non-neighbor connections (NNC)",
         "Solves the Stokes equations within the fractures and Darcy's equation within the matrix, coupled through an FEM-FVM method"
       ],
@@ -2107,10 +2107,10 @@ QDB_EN[7] = {
       "uid": "en-07-074",
       "q": "The Peng-Robinson EOS (1976) for reservoir fluids calculates:",
       "opts": [
-        "The capillary-pressure (Pc) behavior of water-wet rocks, using a power law of saturation with an entry-pressure parameter",
-        "The flow-rate (Q) behavior of horizontal wells, using a linear pressure equation with a skin parameter for damage",
+        "The mechanical strengths (UCS) of reservoir rocks by a linear equation with Poisson's ratios",
+        "The relative permeabilities (kr) of flowing phases by a power law with Corey exponents",
         "The dynamic viscosity (µ) behavior of HC mixtures, using a density polynomial with critical-viscosity parameters",
-        "The pressure-volume-temperature (PVT) behavior of HC mixtures, using a cubic equation of state with binary interaction parameters aᵢⱼ"
+        "The pressure-volume-temperature behavior of HC mixtures, using a cubic equation of state with parameters aᵢⱼ"
       ],
       "c": 3,
       "e": "PR-EOS: [P+a(T)/V²][V-b]=RT. The binary interaction parameters kᵢⱼ (BIC) are tuned against PVT data. It underlies compositional reservoir simulators."
@@ -2123,7 +2123,7 @@ QDB_EN[7] = {
       "q": "The IMPES (IMplicit Pressure Explicit Saturation) method in reservoir simulation:",
       "opts": [
         "Solves all unknowns (P, S) implicitly and simultaneously: unconditionally stable, but computationally costly",
-        "Solves both P and S explicitly: unstable beyond a critical Δt, used only for testing purposes",
+        "Solves P explicitly (local) and S implicitly (global): stable for every time step Δt",
         "Solves P explicitly (analytically) and S implicitly: the Todd-Longstaff method used for WAG",
         "Solves P implicitly (globally) and S explicitly (locally): conditionally stable (subject to the CFL criterion on Δt)"
       ],
@@ -2138,9 +2138,9 @@ QDB_EN[7] = {
       "q": "SGS (Sequential Gaussian Simulation) in reservoir geostatistics generates:",
       "opts": [
         "A single deterministic model that exactly honors the well data through simple kriging",
-        "N equiprobable stochastic realizations that reproduce the variogram and honor the conditioning data",
-        "A deterministic facies model based on global proportions, without any spatial variogram",
-        "A single uncertainty model (P50) computed as the median of the realizations from indicator kriging"
+        "N equiprobable realizations that reproduce the variogram and honor the well data",
+        "A smooth kriged map minimizing the estimation variance at each grid point",
+        "A series of economic scenarios ranked by oil price and well cost"
       ],
       "c": 1,
       "e": "SGS: sequential simulation → N equiprobable realizations reproducing γ(h) and the hard data. The ensemble is used to quantify P10-P50-P90 uncertainty."
@@ -2152,7 +2152,7 @@ QDB_EN[7] = {
       "uid": "en-07-077",
       "q": "The Dykstra-Parsons coefficient VDP quantifies:",
       "opts": [
-        "The vertical sweep efficiency of waterflooding: VDP = 0 (perfect) to 1 (none)",
+        "Horizontal porosity heterogeneity: VDP = (φ₅₀-φ₁₀)/φ₉₀ on a normal histogram",
         "The vertical connectivity between layers, computed by 3D streamline simulation",
         "The vertical permeability heterogeneity: VDP = (k50-k84.1)/k50, read off a cumulative log-normal plot",
         "The mobility ratio M = (krw/µw)/(kro/µo), which determines the stability of the imbibition front"
@@ -2184,7 +2184,7 @@ QDB_EN[7] = {
       "opts": [
         "Extract kh, xf, SRV, and reservoir boundaries from declining rate-pressure data",
         "Replace the compositional EOS when PVT data are insufficient for shale gas",
-        "Calculate GIIP or STOIIP only under pseudo-steady-state (PSS) flow for sealed reservoirs",
+        "Measure porosity, mineralogy, and organic matter content from drill cuttings",
         "Determine the composition of the fracturing fluid retained in the SRV after flowback"
       ],
       "c": 0,
@@ -2214,7 +2214,7 @@ QDB_EN[7] = {
       "opts": [
         "An increase in the acoustic impedance Z = ρVp of the HC sand relative to the enclosing shale",
         "A decrease in amplitude with offset at both the top and base of the reservoir (hard kick)",
-        "An HC sand with acoustic impedance Z < Z_shale: a negative reflection that amplifies with offset (soft kick)",
+        "A low-impedance hydrocarbon sand whose negative reflection grows with offset",
         "A polarity reversal in amplitude between the top (soft) and base (hard) of the reservoir"
       ],
       "c": 2,
@@ -2228,7 +2228,7 @@ QDB_EN[7] = {
       "q": "The Material Balance method (Havlena & Odeh 1963) for undersaturated oil reservoirs:",
       "opts": [
         "F = N(Eo+Eg+Ef,w), where F = cumulative production, N = STOIIP, and the E terms represent the respective expansions",
-        "F = N × Bo × Eo only: a simplification valid only for reservoirs with neither gas nor water",
+        "F×(Eo+Eg) = N: hyperbola whose asymptote gives the abandonment pressure of the reservoir",
         "F = STOIIP × RF: cumulative production = STOIIP × a recovery factor updated monthly",
         "F/(Eo+Eg) = N: the Havlena-Odeh straight line passes through the origin if the drive model is correct"
       ],

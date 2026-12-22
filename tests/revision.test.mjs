@@ -29,7 +29,7 @@ test('une question ratée retrouve son facteur initial, sans le dépasser', () =
   for (let i = 0; i < 20; i++) card = nextSM2(card, 4, 0);
   assert.equal(card.ef, 2.5);
 });
-test('l’historique des erreurs survit à la réécriture d’un distracteur', () => {
+test('l’historique des erreurs survit à la réécriture des propositions', () => {
   const question = { uid: 'fr-00-001', q: 'Q ?', opts: ['Bonne', 'Nouveau', 'C', 'D'], c: 0, e: 'E' };
   const error = (opts, wrong) => ({ uid: 'fr-00-001', q: 'Q ?', opts, c: 1, wrong });
   const restore = (saved) => {
@@ -42,5 +42,8 @@ test('l’historique des erreurs survit à la réécriture d’un distracteur', 
   assert.equal(kept.c, 0);
   assert.equal(restore(error(['D.', 'Bonne.', 'C', 'X'], 0))[0].wrong, 3);
   assert.equal(restore(error(['Bonne.', 'Autre', 'C', 'D'], 0)).length, 0);
-  assert.equal(restore(error(['Ancien', 'Autre réponse', 'C', 'D'], 0)).length, 0);
+  // Bonne réponse et distracteur reformulés : la question reste à revoir.
+  const [reworded] = restore(error(['Ancien', 'Bonne, ancienne version', 'C', 'D'], 0));
+  assert.equal(reworded.wrong, -1);
+  assert.equal(reworded.opts[reworded.c], 'Bonne');
 });

@@ -100,7 +100,7 @@ QDB[0] = {
       "uid": "fr-00-009",
       "q": "Le diamant a une dureté de :",
       "opts": [
-        "9, comme le corindon, rayé uniquement par le diamant",
+        "9 sur l’échelle de Mohs",
         "8, comme la topaze, rayée par le corindon",
         "6, comme l'orthose, un feldspath potassique",
         "10 sur l’échelle de Mohs"
@@ -188,7 +188,7 @@ QDB[0] = {
       "opts": [
         "La dispersion selon la longueur d’onde",
         "La déviation à l’interface air–minéral",
-        "La moyenne des indices de réfraction",
+        "La moyenne des indices de réfraction principaux",
         "L’écart maximal entre indices optiques"
       ],
       "c": 3,
@@ -210,7 +210,7 @@ QDB[0] = {
       "uid": "fr-00-018",
       "q": "La fluorite (dureté 4) peut être rayée par :",
       "opts": [
-        "L'ongle humain uniquement (dureté ~2,5)",
+        "Un ongle humain, de dureté voisine de 2,5",
         "Un couteau d’acier suffisamment dur",
         "Le quartz, silice pure de dureté 7",
         "La calcite (dureté 3, plus tendre)"
@@ -225,7 +225,7 @@ QDB[0] = {
         "Hexagonaux, comme dans le quartz",
         "Rhomboédriques, comme la calcite",
         "De symétrie cubique",
-        "Octaédriques uniquement, jamais en cubes"
+        "De symétrie hexagonale"
       ],
       "c": 2,
       "e": "La pyrite cristallise dans le système cubique et forme souvent des cubes striés très caractéristiques."
@@ -272,8 +272,8 @@ QDB[0] = {
       "uid": "fr-00-023",
       "q": "Le paramètre de Goldschmidt : substitution favorisée si :",
       "opts": [
-        "Seuls les ions de rayon ionique strictement identique",
-        "Seuls les ions de même charge peuvent se substituer",
+        "Des densités voisines et des couleurs semblables",
+        "Des masses atomiques voisines et des charges opposées",
         "Des rayons suffisamment voisins et des charges compatibles",
         "Une substitution impossible entre métaux et non-métaux"
       ],
@@ -286,7 +286,7 @@ QDB[0] = {
       "opts": [
         "α = β = γ = 90°, trois axes égaux",
         "α = β = 90°, γ = 120°, deux axes égaux",
-        "α ≠ β ≠ γ ≠ 90°, sans contrainte angulaire",
+        "Trois angles obliques, tous différents de 90°",
         "Deux angles droits et un angle généralement oblique"
       ],
       "c": 3,
@@ -320,7 +320,7 @@ QDB[0] = {
       "uid": "fr-00-027",
       "q": "La méthode EMPA mesure :",
       "opts": [
-        "La structure cristalline interne du minéral",
+        "La structure cristalline interne du minéral par diffraction",
         "La biréfringence du minéral observée in situ",
         "La composition élémentaire locale par rayons X caractéristiques",
         "Les inclusions fluides par spectroscopie infrarouge"
@@ -356,7 +356,7 @@ QDB[0] = {
       "uid": "fr-00-030",
       "q": "La structure spinelle (AB₂O₄) normale : les cations A sont en sites :",
       "opts": [
-        "En sites uniquement octaédriques",
+        "Octaédriques",
         "Tétraédriques",
         "En sites cubiques (coordinence 8)",
         "En sites trigonaux (coordinence 3)"
@@ -370,10 +370,10 @@ QDB[0] = {
       "uid": "fr-00-031",
       "q": "La méthode de Rietveld en diffractométrie X :",
       "opts": [
-        "Mesure uniquement la taille moyenne des cristallites présentes",
+        "Mesure la densité du minéral par pesée hydrostatique",
         "Calcule les indices de Miller de chaque raie de diffraction",
         "Ajuste un modèle structural au diffractogramme entier",
-        "Détermine uniquement la formule chimique brute du minéral"
+        "Compte les atomes de chaque élément par fluorescence X"
       ],
       "c": 2,
       "e": "Rietveld : ajustement du diffractogramme calculé au diffractogramme observé → positions atomiques, paramètres de maille, fractions de phases."
@@ -408,8 +408,8 @@ QDB[0] = {
       "opts": [
         "La densité et les indices de réfraction diminuent tous deux",
         "La densité et les indices optiques augmentent généralement",
-        "Seule la dureté du minéral diminue, sans autre changement",
-        "Aucun changement optique n'est observé entre les deux pôles"
+        "La densité augmente et les indices optiques diminuent",
+        "La densité et les indices optiques restent constants"
       ],
       "c": 1,
       "e": "Fo→Fa : Fe²⁺ remplace Mg²⁺, plus lourd et plus polarisable → densité (3,27→4,39) et indices augmentent. Le 2V n'est pas monotone : il chute vers un minimum quasi isotrope proche de Fo10 avant de remonter vers Fa100."
@@ -430,7 +430,7 @@ QDB[0] = {
       "uid": "fr-00-036",
       "q": "Le potentiel chimique en solution solide idéale est :",
       "opts": [
-        "µᵢ = µ°ᵢ uniquement, sans terme d'activité",
+        "µᵢ = µᵢ° − RT ln(xᵢ)",
         "µᵢ = -RT ln Kéq, à l'équilibre de la réaction",
         "µᵢ = ΔHf°, l'enthalpie standard de formation",
         "μᵢ = μᵢ° + RT ln(xᵢ)"
@@ -456,8 +456,8 @@ QDB[0] = {
       "opts": [
         "La rupture fragile, par dépassement de la résistance en roches froides",
         "Des mouvements de dislocations",
-        "Le maclage mécanique seul, sans glissement de dislocations",
-        "La dissolution-recristallisation seule, sans déformation plastique"
+        "Le maclage mécanique des grains",
+        "La fracturation des grains, puis leur rotation"
       ],
       "c": 1,
       "e": "Glissement de dislocations (plans basaux à basse T, prismatiques à haute T) + montée par diffusion thermiquement activée."
@@ -603,7 +603,7 @@ QDB[0] = {
       "opts": [
         "La partition du Ti entre biotite et hornblende coexistantes",
         "La teneur en titane calibrée selon température et assemblage",
-        "La fugacité d'oxygène du système, seule variable considérée",
+        "La fugacité d’oxygène calculée à partir du fer ferrique",
         "Le simple rapport Ti/Al mesuré dans le site octaédrique de la biotite"
       ],
       "c": 1,
@@ -741,7 +741,7 @@ QDB_EN[0] = {
       "uid": "en-00-009",
       "q": "Diamond has a hardness of:",
       "opts": [
-        "9, like corundum, scratched only by diamond",
+        "9 on the Mohs scale",
         "8, like topaz, scratched by corundum",
         "6, like orthoclase, a potassium feldspar",
         "10 on the Mohs scale"
@@ -850,7 +850,7 @@ QDB_EN[0] = {
       "opts": [
         "Dispersion as a function of wavelength",
         "Deflection at the air–mineral interface",
-        "The mean of the refractive indices",
+        "The average of the principal refractive indices",
         "The maximum difference between refractive indices"
       ],
       "c": 3,
@@ -878,7 +878,7 @@ QDB_EN[0] = {
       "uid": "en-00-018",
       "q": "Fluorite (hardness 4) can be scratched by:",
       "opts": [
-        "A human fingernail only (hardness ~2.5)",
+        "A fingernail, with a hardness near 2.5",
         "A sufficiently hard steel knife",
         "Quartz, pure silica of hardness 7",
         "Calcite (hardness 3, softer)"
@@ -896,7 +896,7 @@ QDB_EN[0] = {
         "Hexagonal, as in quartz",
         "Rhombohedral, as in calcite",
         "With cubic symmetry",
-        "Octahedral only, never as cubes"
+        "Of hexagonal symmetry"
       ],
       "c": 2,
       "e": "Pyrite crystallizes in the cubic system and often forms highly characteristic striated cubes."
@@ -955,8 +955,8 @@ QDB_EN[0] = {
       "uid": "en-00-023",
       "q": "The Goldschmidt parameter: substitution is favored if:",
       "opts": [
-        "Only ions of strictly identical ionic radius",
-        "Only ions of the same charge can substitute for one another",
+        "Similar densities and comparable colors",
+        "Similar atomic masses and opposite charges",
         "Sufficiently similar radii and compatible charges",
         "Substitution between metals and non-metals is impossible"
       ],
@@ -972,7 +972,7 @@ QDB_EN[0] = {
       "opts": [
         "α = β = γ = 90°, three equal axes",
         "α = β = 90°, γ = 120°, two equal axes",
-        "α ≠ β ≠ γ ≠ 90°, with no angular constraint",
+        "Three oblique angles, all different from 90°",
         "Two right angles and one generally oblique angle"
       ],
       "c": 3,
@@ -1015,7 +1015,7 @@ QDB_EN[0] = {
       "uid": "en-00-027",
       "q": "The EMPA method measures:",
       "opts": [
-        "The internal crystal structure of the mineral",
+        "The internal crystal structure of the mineral by diffraction",
         "The birefringence of the mineral observed in situ",
         "Local elemental composition from characteristic X-rays",
         "Fluid inclusions via infrared spectroscopy"
@@ -1060,7 +1060,7 @@ QDB_EN[0] = {
       "uid": "en-00-030",
       "q": "In the normal spinel structure (AB₂O₄), the A cations occupy:",
       "opts": [
-        "Octahedral sites only",
+        "Octahedral",
         "Tetrahedral",
         "Cubic sites (coordination 8)",
         "Trigonal sites (coordination 3)"
@@ -1077,10 +1077,10 @@ QDB_EN[0] = {
       "uid": "en-00-031",
       "q": "The Rietveld method in X-ray diffractometry:",
       "opts": [
-        "Measures only the average crystallite size present",
+        "Measures mineral density by hydrostatic weighing",
         "Calculates the Miller indices of each diffraction peak",
         "Fits a structural model to the whole diffraction pattern",
-        "Determines only the mineral's bulk chemical formula"
+        "Counts the atoms of each element by X-ray fluorescence"
       ],
       "c": 2,
       "e": "Rietveld: fitting the calculated diffractogram to the observed one → atomic positions, unit-cell parameters, phase fractions."
@@ -1124,8 +1124,8 @@ QDB_EN[0] = {
       "opts": [
         "Density and refractive indices both decrease",
         "Density and refractive indices generally increase",
-        "Only the mineral's hardness decreases, with no other change",
-        "No optical change is observed between the two end-members"
+        "Density increases and the refractive indices decrease",
+        "Density and the refractive indices remain constant"
       ],
       "c": 1,
       "e": "Fo→Fa: Fe²⁺ replaces Mg²⁺, heavier and more polarizable → density (3.27→4.39) and indices increase. 2V is not monotonic: it drops to a near-isotropic minimum close to Fo10 before rising again toward Fa100."
@@ -1152,7 +1152,7 @@ QDB_EN[0] = {
       "uid": "en-00-036",
       "q": "The chemical potential in an ideal solid solution is:",
       "opts": [
-        "µᵢ = µ°ᵢ only, with no activity term",
+        "µᵢ = µᵢ° − RT ln(xᵢ)",
         "µᵢ = -RT ln Keq, at reaction equilibrium",
         "µᵢ = ΔHf°, the standard enthalpy of formation",
         "μᵢ = μᵢ° + RT ln(xᵢ)"
@@ -1184,8 +1184,8 @@ QDB_EN[0] = {
       "opts": [
         "Brittle fracture, once the strength is exceeded in cold rocks",
         "Dislocation motion",
-        "Mechanical twinning alone, without dislocation glide",
-        "Dissolution-recrystallization alone, without plastic deformation"
+        "Mechanical twinning of the grains",
+        "Fracturing of the grains, then their rotation"
       ],
       "c": 1,
       "e": "Dislocation glide (basal planes at low T, prismatic at high T) plus thermally activated diffusion creep (climb)."
@@ -1212,7 +1212,7 @@ QDB_EN[0] = {
       "uid": "en-00-040",
       "q": "The FMQ buffer (Fayalite-Magnetite-Quartz) is:",
       "opts": [
-        "2 Fe₃O₄ + ½O₂ ⇌ 3 Fe₂O₃",
+        "FeO + SiO₂ + H₂O ⇌ FeSiO₃ + H₂",
         "Fe₂SiO₄ + SiO₂ ⇌ 2 FeSiO₃",
         "Ni + ½O₂ ⇌ NiO",
         "3 Fe₂SiO₄ + O₂ ⇌ 2 Fe₃O₄ + 3 SiO₂"
@@ -1366,7 +1366,7 @@ QDB_EN[0] = {
       "opts": [
         "Ti partitioning between coexisting biotite and hornblende",
         "Titanium content calibrated against temperature and assemblage",
-        "The system's oxygen fugacity, the only variable considered",
+        "Oxygen fugacity calculated from ferric iron",
         "The simple Ti/Al ratio measured in the octahedral site of biotite"
       ],
       "c": 1,

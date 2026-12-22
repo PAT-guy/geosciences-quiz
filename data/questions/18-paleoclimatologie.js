@@ -7,7 +7,7 @@ QDB[18] = {
         "La teneur en CO₂ de l'atmosphère ancienne, piégée dans les bulles d'air de la glace",
         "L'épaisseur totale de la calotte glaciaire mesurée au point de forage",
         "La vitesse d'accumulation annuelle des chutes de neige sur le site",
-        "La température atmosphérique au moment de la précipitation, via le fractionnement isotopique de l'eau"
+        "La température atmosphérique au moment de la précipitation"
       ],
       "c": 3,
       "e": "Un δ¹⁸O plus négatif indique des températures plus froides lors de la formation de la glace."
@@ -17,7 +17,7 @@ QDB[18] = {
       "q": "Les pollens fossiles (palynologie) permettent de reconstituer :",
       "opts": [
         "La composition chimique précise de l'atmosphère ancienne",
-        "Les végétations anciennes et leurs conditions environnementales",
+        "La végétation ancienne et son environnement",
         "La température des fonds marins mesurée par les foraminifères",
         "La salinité des océans anciens déduite des isotopes de l'oxygène"
       ],
@@ -40,7 +40,7 @@ QDB[18] = {
       "uid": "fr-18-004",
       "q": "Les inclusions de gaz dans les carottes de glace révèlent :",
       "opts": [
-        "La composition de l'atmosphère ancienne, piégée telle quelle dans les bulles d'air",
+        "La composition de l’atmosphère ancienne",
         "La teneur en sel dissous dans l'eau de mer environnante",
         "La couverture nuageuse passée au-dessus du site de forage",
         "La végétation ayant existé dans les régions polaires avoisinantes"
@@ -54,7 +54,7 @@ QDB[18] = {
       "opts": [
         "Elles permettent de dater précisément les éruptions volcaniques passées",
         "Elles enregistrent les variations du champ magnétique terrestre",
-        "Leur composition et leur croissance enregistrent des conditions environnementales passées",
+        "Leur croissance et leur composition enregistrent l’environnement passé",
         "Elles contiennent des grains de pollen fossilisés exploitables"
       ],
       "c": 2,
@@ -76,10 +76,10 @@ QDB[18] = {
       "uid": "fr-18-007",
       "q": "Le grain de pollen est identifiable par :",
       "opts": [
-        "Uniquement par sa couleur observée au microscope optique en lumière transmise",
+        "Par sa couleur au microscope (jaune, brune, orangée), propre à chaque période climatique",
         "Par son contenu chimique en cellulose et en sporopollénine de la paroi externe",
-        "Par sa morphologie — apertures, ornementation, symétrie — spécifique à chaque taxon végétal",
-        "Uniquement par sa taille moyenne mesurée en micromètres au microscope"
+        "Par sa morphologie (apertures, ornementation, symétrie), propre à chaque taxon végétal",
+        "Par sa teneur en carbone, en azote et en soufre, propre à chaque continent"
       ],
       "c": 2,
       "e": "La morphologie pollinique est diagnostique : chaque famille ou genre a un type morphologique reconnaissable."
@@ -89,7 +89,7 @@ QDB[18] = {
       "q": "La rétroaction glace-albédo amplifie le refroidissement car :",
       "opts": [
         "La glace absorbe davantage de rayonnement infrarouge que l'eau liquide",
-        "La glace augmente directement la teneur en vapeur d'eau atmosphérique",
+        "Davantage de glace retient davantage de chaleur solaire",
         "La banquise réchauffe activement les eaux océaniques sous-jacentes",
         "Davantage de glace réfléchit davantage de lumière solaire"
       ],
@@ -102,7 +102,7 @@ QDB[18] = {
       "opts": [
         "Une glaciation majeure et durable de l'ensemble de l'Antarctique",
         "Une concentration atmosphérique de CO₂ faible, inférieure à 300 ppm",
-        "Un climat globalement chaud avec de faibles glaces continentales",
+        "Un climat globalement chaud, avec peu de glace continentale",
         "Un niveau marin global inférieur à celui d'aujourd'hui"
       ],
       "c": 2,
@@ -113,8 +113,8 @@ QDB[18] = {
       "q": "La reconstruction de la concentration de CO₂ sur 800 ka par les carottes EPICA montre :",
       "opts": [
         "Des variations glaciaires–interglaciaires d’environ 180 à 280 ppm",
-        "Des valeurs toujours restées stables autour de 280 ppm sur l'ensemble de la période étudiée",
-        "Un CO₂ croissant de façon régulière et continue depuis 800 000 ans sans oscillation",
+        "Des valeurs stables autour de 280 ppm jusqu’à l’ère industrielle",
+        "Une hausse continue d’environ 100 à 280 ppm depuis 800 000 ans",
         "Des valeurs supérieures à 400 ppm observées lors des interglaciaires les plus chauds"
       ],
       "c": 0,
@@ -127,7 +127,7 @@ QDB[18] = {
       "q": "En paléoclimatologie, qu'appelle-t-on un « proxy » climatique ?",
       "opts": [
         "Un instrument de mesure météorologique installé sur le terrain",
-        "Une mesure indirecte du climat ancien",
+        "Un indicateur indirect du climat ancien",
         "Un modèle numérique de simulation du climat futur",
         "Une méthode de datation absolue des roches sédimentaires"
       ],
@@ -141,7 +141,7 @@ QDB[18] = {
         "L'âge exact de la graine dont est issu l'arbre, sans lien avec la croissance",
         "La profondeur des racines de l'arbre au moment de sa croissance",
         "Des conditions de croissance favorables ou non selon les années climatiques",
-        "La composition chimique du sol uniquement, indépendamment du climat"
+        "L’âge de l’arbre à la formation de ses premières branches"
       ],
       "c": 2,
       "e": "Un cerne large traduit généralement une année climatiquement favorable à la croissance (chaleur, humidité suffisante), un cerne étroit une année plus défavorable."
@@ -177,7 +177,7 @@ QDB[18] = {
         "Un réchauffement progressif et continu amorçant l'Holocène",
         "Un retour brutal à des conditions froides, interrompant le réchauffement post-glaciaire",
         "Le maximum d'extension des calottes glaciaires du dernier cycle glaciaire",
-        "Une période de stabilité climatique totale sans variation notable"
+        "Un réchauffement brutal lié à une éruption, achevant la fonte des calottes antarctiques"
       ],
       "c": 1,
       "e": "Le Dryas récent est un refroidissement abrupt (en quelques décennies) de l'hémisphère nord, intervenu alors que le climat se réchauffait déjà depuis la déglaciation."
@@ -189,7 +189,7 @@ QDB[18] = {
         "Parce que les molécules d'eau contenant l'isotope léger ¹⁶O s'évaporent plus facilement",
         "Parce que l'isotope ¹⁸O est radioactif et se désintègre lors de l'évaporation",
         "Parce que le sel dissous retient préférentiellement les isotopes légers",
-        "Parce que la vapeur d'eau ne contient jamais d'isotopes lourds"
+        "Parce que les molécules contenant l’isotope lourd ¹⁸O se désintègrent dans la vapeur"
       ],
       "c": 0,
       "e": "Les molécules d'eau plus légères (contenant ¹⁶O) ont une pression de vapeur saturante plus élevée et s'évaporent préférentiellement, appauvrissant la vapeur en ¹⁸O."
@@ -222,7 +222,7 @@ QDB[18] = {
       "uid": "fr-18-019",
       "q": "Que sont les varves, utilisées comme archive paléoclimatique dans certains lacs ?",
       "opts": [
-        "Des dépôts sédimentaires lacustres finement laminés, déposés chaque année",
+        "Des dépôts lacustres laminés, formés chaque année",
         "Des concrétions calcaires formées lentement dans les grottes karstiques",
         "Des bulles d'air ancien fossilisées dans la glace polaire épaisse",
         "Des coquilles de foraminifères accumulées sur le plancher océanique"
@@ -247,7 +247,7 @@ QDB[18] = {
       "q": "Un épisode de Heinrich correspond à :",
       "opts": [
         "Une forte décharge d’icebergs enregistrée dans les sédiments atlantiques",
-        "Une période de réchauffement brutal enregistrée uniquement en Antarctique",
+        "Une forte chute de cendres enregistrée dans les glaces du Groenland",
         "Une éruption volcanique majeure ayant affecté durablement le climat global",
         "Un cycle orbital de Milankovitch de périodicité régulière d'environ 41 000 ans"
       ],
@@ -258,10 +258,10 @@ QDB[18] = {
       "uid": "fr-18-022",
       "q": "Les téphras dans les sédiments marins servent à :",
       "opts": [
-        "Mesurer directement le paléo-pH des eaux océaniques environnantes",
+        "Mesurer le paléo-pH des eaux océaniques environnantes",
         "Corréler des dépôts par des horizons volcaniques identifiables",
         "Reconstituer la paléobathymétrie des bassins sédimentaires marins",
-        "Dater directement les couches sédimentaires par la méthode du carbone 14"
+        "Dater les couches sédimentaires par la méthode du carbone 14"
       ],
       "c": 1,
       "e": "Les téphras sont des marqueurs isochrones identifiables chimiquement, permettant des corrélations sur des milliers de km."
@@ -270,9 +270,9 @@ QDB[18] = {
       "uid": "fr-18-023",
       "q": "L'ENSO influence les archives paléoclimatiques car :",
       "opts": [
-        "Il contrôle directement la composition isotopique des glaces polaires anciennes",
-        "Ses variations passées de fréquence et d'intensité sont enregistrées dans les coraux et les varves",
-        "Il détermine directement la position de la profondeur de compensation de la calcite",
+        "Il règle la durée des cycles orbitaux et la date des glaciations",
+        "Les coraux et les varves enregistrent ses variations passées",
+        "Il détermine la position de la profondeur de compensation de la calcite",
         "Il module fortement l'intensité du champ magnétique terrestre global"
       ],
       "c": 1,
@@ -283,9 +283,9 @@ QDB[18] = {
       "q": "Le paradoxe de Faint Young Sun en paléoclimatologie pose que :",
       "opts": [
         "Des traces d’eau liquide malgré un rayonnement solaire plus faible",
-        "La Terre aurait été entièrement englacée en permanence pendant tout le Précambrien, sans exception",
-        "Le Soleil aurait en réalité été plus chaud qu'aujourd'hui durant tout le Précambrien",
-        "Aucun sédiment datant du Précambrien n'a jamais été retrouvé ni préservé jusqu'à nous"
+        "Des traces de glace permanente sous un Soleil plus lumineux",
+        "Des traces de forte évaporation sous un Soleil plus chaud",
+        "L’absence de sédiments datant de la période précambrienne"
       ],
       "c": 0,
       "e": "Des teneurs élevées de CO₂, CH₄ et N₂ (pression atmosphérique 2× actuelle) auraient maintenu les températures au-dessus de 0°C malgré le faible ensoleillement."
@@ -311,7 +311,7 @@ QDB[18] = {
         "Environ 11 et 22 ans",
         "Environ 1 000 et 2 000 ans",
         "Environ 100 000 et 405 000 ans",
-        "Environ 41 000 ans uniquement"
+        "Environ 19 000 et 23 000 ans"
       ],
       "c": 2,
       "e": "L'excentricité varie selon deux périodicités principales, ~100 000 ans (court terme) et ~405 000 ans (long terme, la plus stable et utilisée en astrochronologie)."
@@ -322,7 +322,7 @@ QDB[18] = {
       "opts": [
         "Aux périodes interglaciaires, plus chaudes",
         "Aux périodes glaciaires, plus froides",
-        "Uniquement aux périodes situées avant le Pléistocène",
+        "Aux périodes de montée rapide du niveau marin",
         "Aux périodes de forte productivité biologique océanique"
       ],
       "c": 1,
@@ -344,9 +344,9 @@ QDB[18] = {
       "uid": "fr-18-029",
       "q": "Une « fonction de transfert » basée sur les assemblages de foraminifères ou de diatomées permet de :",
       "opts": [
-        "Dater directement l'échantillon sédimentaire analysé par comptage isotopique",
+        "Dater l'échantillon sédimentaire analysé par comptage isotopique",
         "Mesurer la salinité de l'eau interstitielle piégée dans le sédiment",
-        "Estimer une température de surface passée à partir des assemblages fauniques ou floraux",
+        "Estimer une température de surface passée",
         "Déterminer la profondeur exacte du site de carottage océanique"
       ],
       "c": 2,
@@ -368,7 +368,7 @@ QDB[18] = {
       "uid": "fr-18-031",
       "q": "La datation par les séries de l'uranium (U-Th), utilisée pour dater spéléothèmes et coraux, repose sur :",
       "opts": [
-        "Le déséquilibre entre l’uranium et le thorium et leur évolution radioactive",
+        "Le déséquilibre entre l’uranium et le thorium",
         "Le comptage des lamines de croissance visibles à l'œil nu",
         "La mesure du rapport Mg/Ca de la calcite précipitée",
         "La décroissance du carbone 14 incorporé dans le carbonate"
@@ -405,7 +405,7 @@ QDB[18] = {
       "q": "Les séquences loess-paléosols du Plateau de Chine enregistrent le paléoclimat continental par :",
       "opts": [
         "L'alternance entre loess éolien et paléosols",
-        "La seule composition isotopique de l'oxygène contenue dans les minéraux argileux du loess",
+        "L’alternance entre coraux et évaporites",
         "La présence exclusive de coquilles marines fossilisées au sein des paléosols",
         "Des varves lacustres annuelles superposées sur plusieurs millions d'années consécutives"
       ],
@@ -429,7 +429,7 @@ QDB[18] = {
       "q": "La productivité biologique de l'océan est reconstruite par :",
       "opts": [
         "Le rapport Mg/Ca mesuré dans les tests de foraminifères",
-        "Des indicateurs sédimentaires et biologiques de la production et de l’export",
+        "Des indicateurs de la production et de l’export biologiques",
         "Le δ¹⁸O mesuré dans les carottes de glaces polaires",
         "La susceptibilité magnétique des sédiments marins déposés"
       ],
@@ -440,10 +440,10 @@ QDB[18] = {
       "uid": "fr-18-037",
       "q": "La circulation thermohaline (AMOC) influence les paléoclimats en :",
       "opts": [
-        "En contrôlant directement la concentration en méthane atmosphérique",
+        "En contrôlant la concentration en méthane atmosphérique",
         "En régulant la teneur en ozone de la stratosphère",
         "En redistribuant la chaleur entre hémisphères via les courants océaniques profonds",
-        "En amplifiant uniquement le cycle hydrologique des régions tropicales"
+        "En modifiant l’inclinaison de l’axe terrestre par le poids des eaux profondes"
       ],
       "c": 2,
       "e": "L'AMOC transporte ~1,3 PW de chaleur vers l'Atlantique Nord ; son ralentissement a causé des refroidissements régionaux majeurs."
@@ -455,7 +455,7 @@ QDB[18] = {
         "La dissolution du carbonate s’intensifie sous une certaine profondeur",
         "La salinité de l'eau de mer augmente continûment avec la profondeur",
         "Le CO₂ dissous est produit en continu au niveau des dorsales océaniques",
-        "Les foraminifères planctoniques vivent exclusivement à grande profondeur"
+        "La précipitation du carbonate s’accélère dans les eaux profondes froides"
       ],
       "c": 0,
       "e": "La lysocline (~3,5–4,5 km) marque le début de la dissolution ; en dessous de la CCD (~4,5–5 km), tout le CaCO₃ est dissous."
@@ -464,10 +464,10 @@ QDB[18] = {
       "uid": "fr-18-039",
       "q": "L'analyse d'ensemble des modèles climatiques (CMIP) permet de :",
       "opts": [
-        "Mesurer directement les températures passées sur le terrain",
+        "Mesurer les températures passées sur le terrain",
         "Dater précisément les carottes de glace par comptage de couches",
-        "Explorer les différences entre modèles et certaines sources d’incertitude",
-        "Calibrer directement les proxies géochimiques utilisés en paléoclimatologie"
+        "Explorer les écarts et les incertitudes entre modèles",
+        "Calibrer les proxies géochimiques utilisés en paléoclimatologie"
       ],
       "c": 2,
       "e": "CMIP compare des dizaines de modèles pour identifier le signal robuste et l'enveloppe d'incertitude des projections."
@@ -479,7 +479,7 @@ QDB[18] = {
         "L'insolation annuelle globale moyennée sur l'ensemble de la planète",
         "L'insolation estivale à 65°N, contrôlée par l'obliquité et la précession",
         "L'insolation hivernale reçue à la latitude de 65°N",
-        "L'excentricité de l'orbite terrestre considérée seule"
+        "L’insolation hivernale à l’équateur, contrôlée par l’excentricité de l’orbite"
       ],
       "c": 1,
       "e": "Des étés froids à 65°N ne font pas fondre la neige hivernale, permettant l'accumulation de glace — théorie d'Adhémar/Milankovitch."
@@ -500,7 +500,7 @@ QDB[18] = {
       "uid": "fr-18-042",
       "q": "Le cycle du silicium (Si) est couplé au paléoclimat via :",
       "opts": [
-        "Uniquement par la production biologique de diatomées dans l'océan",
+        "La précipitation du quartz libère du CO₂ dans l’atmosphère",
         "L’altération des silicates consomme du CO₂ sur de longues durées",
         "Par le dégazage mantellique direct de silice sous forme gazeuse",
         "Par la précipitation de cherts dans les bassins sédimentaires profonds"
@@ -514,7 +514,7 @@ QDB[18] = {
       "uid": "fr-18-043",
       "q": "La pile (stack) LR04, publiée par Lisiecki et Raymo en 2005, est constituée à partir de :",
       "opts": [
-        "Des séries mondiales de δ¹⁸O benthique",
+        "Séries mondiales de δ¹⁸O benthique",
         "Un unique forage antarctique couvrant 800 000 ans",
         "Des mesures de δ¹³C atmosphérique issues des carottes de glace",
         "Des relevés instrumentaux de température depuis le 19e siècle"
@@ -526,7 +526,7 @@ QDB[18] = {
       "uid": "fr-18-044",
       "q": "L'indice TEX86, applicable y compris à des périodes très anciennes comme l'Éocène, repose sur :",
       "opts": [
-        "La composition en lipides membranaires produits par des archées marines",
+        "Les lipides membranaires d’archées marines",
         "Le rapport Mg/Ca des tests de foraminifères planctoniques",
         "L'épaisseur des lamines annuelles de spéléothèmes",
         "Le comptage des couches de poussière dans les carottes de glace"
@@ -540,8 +540,8 @@ QDB[18] = {
       "opts": [
         "Avoir daté le DMG à une période erronée de plusieurs millions d'années",
         "Avoir sous-estimé le refroidissement des océans tropicaux",
-        "N'avoir utilisé aucun proxy géochimique",
-        "Avoir ignoré totalement l'hémisphère sud"
+        "Avoir surestimé la fonte des glaces de mer",
+        "Avoir confondu les coraux et les diatomées"
       ],
       "c": 1,
       "e": "Les reconstructions ultérieures (dont MARGO) ont montré que CLIMAP sous-estimait l'ampleur du refroidissement des SST tropicales au DMG, un point longtemps débattu."
@@ -574,10 +574,10 @@ QDB[18] = {
       "uid": "fr-18-048",
       "q": "Le modèle à boîtes de Stommel (1961) appliqué à la circulation thermohaline montre que celle-ci peut présenter :",
       "opts": [
-        "Une réponse toujours linéaire et parfaitement prévisible au moindre forçage en eau douce",
+        "Un équilibre unique, revenant au même débit après chaque apport d’eau douce",
         "Plusieurs états d'équilibre stables, pouvant basculer entre mode actif et mode arrêté",
         "Une insensibilité totale aux apports d'eau douce, quelle que soit leur intensité",
-        "Un fonctionnement totalement indépendant de la salinité et de la température des océans"
+        "Une oscillation régulière de 24 heures, commandée par les marées lunaires"
       ],
       "c": 1,
       "e": "Le modèle conceptuel de Stommel montre que la circulation océanique à deux boîtes peut avoir plusieurs états d'équilibre stables, expliquant pourquoi un apport d'eau douce peut faire basculer brutalement la circulation."
@@ -598,10 +598,10 @@ QDB[18] = {
       "uid": "fr-18-050",
       "q": "Les chironomes (larves d'insectes diptères) préservés dans les sédiments lacustres servent de paléothermomètre car :",
       "opts": [
-        "Leur δ¹⁸O reflète directement et linéairement la température de l'air ambiant local",
+        "Leur taille augmente régulièrement avec la profondeur du lac étudié",
         "Leurs assemblages d'espèces sont calibrés statistiquement à la température de l'eau",
         "Leur taille moyenne augmente proportionnellement avec le réchauffement climatique",
-        "Ils ne sont présents que dans les lacs de haute altitude, au-delà de 2000 mètres"
+        "Leur couleur fossile varie avec la durée d’ensoleillement estival"
       ],
       "c": 1,
       "e": "Les assemblages fossiles de capsules céphaliques de chironomes sont comparés à des jeux de données modernes calibrés, permettant de reconstruire les températures estivales passées."
@@ -623,7 +623,7 @@ QDB[18] = {
       "q": "Le PMIP (Paleoclimate Modelling Intercomparison Project) a pour objectif principal de :",
       "opts": [
         "Comparer des simulations de modèles climatiques à des périodes clés du passé, en les confrontant aux proxies",
-        "Prévoir uniquement l'évolution du climat au cours des cent prochaines années à venir",
+        "Prévoir l’évolution du climat jusqu’en 2100, en ajustant les scénarios d’émission de gaz à effet de serre",
         "Dater précisément les carottes de glace polaires par un comptage automatique des couches annuelles",
         "Calibrer les instruments météorologiques modernes utilisés dans les stations d'observation au sol"
       ],
@@ -658,7 +658,7 @@ QDB[18] = {
       "uid": "fr-18-055",
       "q": "Le rapport B/Ca des foraminifères benthiques est un proxy de :",
       "opts": [
-        "La température des eaux profondes océaniques mesurée directement",
+        "La vitesse des courants de fond et leur direction",
         "La salinité des eaux de fond au moment de la calcification",
         "La saturation des eaux profondes en ions carbonate",
         "La productivité primaire des eaux de surface avoisinantes"
@@ -670,9 +670,9 @@ QDB[18] = {
       "uid": "fr-18-056",
       "q": "La profondeur de compensation de la calcite (CCD) remonte en période de réchauffement car :",
       "opts": [
-        "La CCD remonte systématiquement lors de tout réchauffement climatique",
+        "Une hausse de l’alcalinité favorise la précipitation en profondeur",
         "Une baisse de saturation en carbonate favorise la dissolution plus haut",
-        "Les organismes calcifiants disparaissent totalement en période chaude",
+        "Une baisse du niveau marin rapproche le fond de la surface",
         "La circulation thermohaline s'accélère et remonte les eaux profondes"
       ],
       "c": 1,
@@ -682,7 +682,7 @@ QDB[18] = {
       "uid": "fr-18-057",
       "q": "L'Oligocène glaciation (Oi-1, ~34 Ma) a été déclenchée par :",
       "opts": [
-        "La seule chute rapide et relativement isolée de la concentration atmosphérique en CO₂",
+        "Une hausse du CO₂ et de la température des océans",
         "Une combinaison de baisse du CO₂ et de changements de circulation",
         "Une série prolongée d'éruptions volcaniques particulièrement majeures et globales",
         "Le maximum orbital de l'obliquité terrestre atteint précisément à cette époque"
@@ -730,10 +730,10 @@ QDB[18] = {
       "uid": "fr-18-061",
       "q": "Le PETM est un analogue imparfait du changement climatique actuel car :",
       "opts": [
-        "Le PETM aurait été globalement bien plus froid que le climat actuel d'aujourd'hui",
-        "Les rythmes d’émission et les conditions initiales diffèrent",
-        "L'océan du PETM n'aurait subi aucune acidification notable ni significative",
-        "Les rétroactions observées au PETM ne s'appliqueraient plus aujourd'hui"
+        "Le climat du PETM était plus froid que l’actuel",
+        "Les rythmes d’émission et l’état initial diffèrent",
+        "Les continents étaient alors réunis en Pangée",
+        "Les volumes de glace étaient alors bien supérieurs"
       ],
       "c": 1,
       "e": "La rapidité actuelle des émissions (~10 GtC/an vs ~1 GtC/an pour le PETM) implique moins de temps d'adaptation pour les écosystèmes."
@@ -745,7 +745,7 @@ QDB[18] = {
       "q": "L'avantage majeur de la thermométrie aux isotopes « clumped » (Δ47) par rapport au δ¹⁸O classique des carbonates est de :",
       "opts": [
         "Fournir une température indépendante du δ¹⁸O de l'eau de précipitation",
-        "Fournir un âge numérique indépendant de toute correction de réservoir",
+        "Fournir un âge numérique indépendant de la correction de réservoir",
         "Donner la salinité de l’eau à partir d’une quantité infime de carbonate",
         "Mesurer la pression atmosphérique au moment de la précipitation"
       ],
@@ -758,8 +758,8 @@ QDB[18] = {
       "opts": [
         "Les deux espèces de bore dissous se fractionnent différemment selon le pH de l'eau",
         "Le bore total dissous dans l'océan varie proportionnellement au pH de l'eau de mer",
-        "Le δ¹¹B mesure directement la température de calcification du foraminifère",
-        "Le bore n'est jamais incorporé dans les carbonates biogènes marins"
+        "Le δ¹¹B mesure la température de calcification du foraminifère",
+        "Le bore se désintègre en lithium à une vitesse qui dépend du pH de l’eau"
       ],
       "c": 0,
       "e": "Le rapport entre les deux espèces de bore dissous (acide borique B(OH)₃ et ion borate B(OH)₄⁻) dépend du pH ; leur fractionnement isotopique distinct permet, via le δ¹¹B du carbonate, de reconstituer le pH océanique ancien."
@@ -769,9 +769,9 @@ QDB[18] = {
       "q": "Le « problème des 100 000 ans » en théorie de Milankovitch désigne le fait que :",
       "opts": [
         "Le cycle glaciaire de ~100 ka répond à un forçage d'excentricité pourtant très faible en amplitude",
-        "Aucun cycle de 100 000 ans n'a jamais été détecté dans les archives climatiques disponibles",
-        "L'excentricité orbitale ne varierait en réalité que sur des périodes proches de 41 000 ans",
-        "Les carottes de glace polaires ne couvriraient jamais plus de 100 000 ans d'archive"
+        "Le cycle glaciaire de ~100 ka est absent des archives alors que le forçage d’excentricité est très fort",
+        "Le cycle glaciaire de ~100 ka répond à un forçage d’obliquité, dont la période est de 41 000 ans",
+        "Le cycle glaciaire de ~100 ka est plus long que l’archive des carottes de glace antarctiques"
       ],
       "c": 0,
       "e": "L'excentricité module très peu l'insolation reçue par la Terre comparée à l'obliquité ou la précession, ce qui rend disproportionnée la réponse climatique dominante à 100 ka observée depuis la transition Mid-Pléistocène — un problème encore débattu."
@@ -783,7 +783,7 @@ QDB[18] = {
         "La solubilité des gaz dépend de la température de recharge",
         "Les gaz rares se désintègrent radioactivement à une vitesse connue",
         "Les gaz rares réagissent chimiquement avec les carbonates dissous",
-        "La concentration en gaz rares ne dépend que de la profondeur de l'aquifère"
+        "La concentration des gaz augmente avec la salinité"
       ],
       "c": 0,
       "e": "La solubilité des gaz rares diminue quand la température augmente ; leur concentration piégée dans une eau souterraine ancienne reflète donc la température de surface au moment de l'infiltration."
@@ -792,7 +792,7 @@ QDB[18] = {
       "uid": "fr-18-066",
       "q": "L'analyse du δD (deutérium) des n-alcanes issus des cires foliaires, préservés dans les sédiments, permet principalement de reconstruire :",
       "opts": [
-        "La source et l'intensité des précipitations passées, à l'échelle régionale",
+        "La source et l’intensité des précipitations passées",
         "La température des eaux profondes océaniques à l'échelle globale",
         "La concentration en CO₂ atmosphérique de l'époque ancienne",
         "L'âge absolu du sédiment analysé, déterminé radiométriquement"
@@ -829,7 +829,7 @@ QDB[18] = {
       "q": "L'utilisation du rapport Mg/Ca des ostracodes lacustres pour reconstruire la paléotempérature continentale est rendue plus délicate qu'en milieu océanique car :",
       "opts": [
         "La chimie de l'eau des lacs (salinité, composition ionique) est très variable localement",
-        "La coquille des ostracodes lacustres est siliceuse (opale) et ne contient pas de magnésium",
+        "La coquille des ostracodes lacustres est faite d’opale, dépourvue de magnésium",
         "La durée de vie des ostracodes lacustres (plusieurs siècles) lisse le signal des températures",
         "La pression au fond des lacs (plus forte qu’en mer) déforme le réseau de la calcite"
       ],
@@ -842,7 +842,7 @@ QDB[18] = {
       "opts": [
         "Le forçage orbital fixe le tempo des terminaisons glaciaires sans en être la cause directe",
         "Les cycles orbitaux causent instantanément et linéairement chaque variation du volume des glaces",
-        "Le forçage orbital n'aurait strictement aucune influence sur les cycles glaciaires observés",
+        "Le volume des glaces modifie l’orbite terrestre et fixe la durée des saisons",
         "Les terminaisons glaciaires se produisent à intervalles parfaitement réguliers de 100 000 ans"
       ],
       "c": 0,
@@ -853,9 +853,9 @@ QDB[18] = {
       "q": "L'ETM2 (Eocene Thermal Maximum 2, ~54 Ma), survenu environ deux millions d'années après le PETM, montre que :",
       "opts": [
         "Plusieurs hyperthermaux se sont produits au début de l'Éocène, pas seulement le PETM",
-        "Le PETM serait l'unique événement hyperthermal jamais identifié dans les archives géologiques connues",
-        "L'ETM2 aurait été un événement de refroidissement climatique global de grande ampleur",
-        "Aucune excursion isotopique du carbone n'a été détectée lors de l'épisode ETM2"
+        "Le PETM a duré plus de deux millions d’années, sans retour à l’état initial",
+        "L’ETM2 a été un refroidissement global, suivi d’une extension des calottes",
+        "L’Éocène a débuté par une glaciation, suivie d’un réchauffement progressif"
       ],
       "c": 0,
       "e": "L'ETM2 est l'un de plusieurs hyperthermaux identifiés au début de l'Éocène, de moindre ampleur que le PETM, mais confirmant un mode récurrent de libération rapide de carbone durant cette période."
@@ -867,7 +867,7 @@ QDB[18] = {
         "Le méthane libéré refroidit activement le pergélisol environnant",
         "Le méthane ne contribue en rien aux rétroactions climatiques connues",
         "Le dégel peut libérer des gaz qui renforcent le réchauffement",
-        "Le pergélisol libère principalement du CO₂ et jamais de méthane"
+        "Le gel des sols libère des gaz qui refroidissent le climat"
       ],
       "c": 2,
       "e": "Le CH₄ a un forçage radiatif ~80× celui du CO₂ sur 20 ans ; sa libération peut déclencher une rétroaction positive incontrôlée."
@@ -888,10 +888,10 @@ QDB[18] = {
       "uid": "fr-18-074",
       "q": "L'hypothèse Snowball Earth (Hoffman et al. 1998) propose que :",
       "opts": [
-        "La Terre aurait été entièrement englacée dès le Cambrien inférieur",
+        "Des glaciations crétacées limitées aux hautes latitudes",
         "Des glaciations néoprotérozoïques atteignant les basses latitudes",
-        "Les continents auraient tous été recouverts de glace à l'Ordovicien",
-        "La calotte antarctique aurait disparu entièrement au Jurassique"
+        "Des glaciations ordoviciennes couvrant tous les continents",
+        "Des réchauffements jurassiques faisant fondre l’Antarctique"
       ],
       "c": 1,
       "e": "Deux épisodes majeurs (Sturtien ~710 Ma, Marinoïen ~635 Ma) auraient vu l'océan entièrement gelé."
@@ -902,7 +902,7 @@ QDB[18] = {
       "opts": [
         "Une éruption volcanique majeure ayant apporté du CO₂ isotopiquement léger",
         "Une fonte rapide et généralisée des calottes polaires existantes",
-        "L’enfouissement accru de carbone organique pauvre en ¹³C",
+        "L’enfouissement accru de carbone organique",
         "Un changement brutal de la circulation thermohaline globale"
       ],
       "c": 2,
@@ -951,7 +951,7 @@ QDB[18] = {
         "Un refroidissement global durable de plusieurs millions d'années",
         "L'apparition des toutes premières calottes glaciaires terrestres",
         "De fortes perturbations thermiques et géochimiques lors d’impacts majeurs",
-        "Un enrichissement en CO₂ volcanique directement d'origine météoritique"
+        "Un climat stable et froid maintenu par la poussière lunaire"
       ],
       "c": 2,
       "e": "Les impacts massifs auraient vaporisé partiellement les océans (~300°C) et perturbé les cycles géochimiques. Débattu car les preuves géologiques sont limitées."
@@ -998,7 +998,7 @@ QDB_EN[18] = {
         "The CO₂ content of the ancient atmosphere, trapped in air bubbles in the ice",
         "The total thickness of the ice sheet measured at the drilling site",
         "The annual snowfall accumulation rate at the site",
-        "The atmospheric temperature at the time of precipitation, via the isotopic fractionation of water"
+        "The air temperature at the time of precipitation"
       ],
       "c": 3,
       "e": "A more negative δ¹⁸O indicates colder temperatures at the time the ice formed."
@@ -1011,7 +1011,7 @@ QDB_EN[18] = {
       "q": "Fossil pollen (palynology) makes it possible to reconstruct:",
       "opts": [
         "The precise chemical composition of the ancient atmosphere",
-        "Past plant assemblages, and thus the corresponding continental paleoclimates",
+        "Ancient vegetation and its environment",
         "Deep-sea temperature, as measured by foraminifera",
         "Ancient ocean salinity, deduced from oxygen isotopes"
       ],
@@ -1040,7 +1040,7 @@ QDB_EN[18] = {
       "uid": "en-18-005",
       "q": "Gas inclusions in ice cores reveal:",
       "opts": [
-        "The composition of the ancient atmosphere, trapped as-is in air bubbles",
+        "The composition of the ancient atmosphere",
         "The dissolved salt content of the surrounding seawater",
         "Past cloud cover above the drilling site",
         "The vegetation that once existed in nearby polar regions"
@@ -1072,7 +1072,7 @@ QDB_EN[18] = {
       "opts": [
         "They allow precise dating of past volcanic eruptions",
         "They record variations in Earth's magnetic field",
-        "Their growth and δ¹⁸O record past continental precipitation and temperature",
+        "Their growth and composition record past environments",
         "They contain fossilized pollen grains that can be exploited"
       ],
       "c": 2,
@@ -1115,10 +1115,10 @@ QDB_EN[18] = {
       "uid": "en-18-010",
       "q": "A pollen grain is identified by:",
       "opts": [
-        "Only its color, observed under an optical microscope in transmitted light",
+        "By its color under the microscope (yellow, brown, orange), specific to each climatic period",
         "Its chemical content of cellulose and sporopollenin in the outer wall",
-        "Its morphology — apertures, ornamentation, symmetry — specific to each plant taxon",
-        "Only its average size measured in micrometers under the microscope"
+        "By its morphology (apertures, ornamentation, symmetry), specific to each plant taxon",
+        "By its carbon, nitrogen, and sulfur content, specific to each continent"
       ],
       "c": 2,
       "e": "Pollen morphology is diagnostic: each family or genus has a recognizable morphological type."
@@ -1131,7 +1131,7 @@ QDB_EN[18] = {
       "q": "The ice-albedo feedback amplifies cooling because:",
       "opts": [
         "Ice absorbs more infrared radiation than liquid water",
-        "Ice directly increases atmospheric water vapor content",
+        "More ice retains more solar heat",
         "Sea ice actively warms the underlying ocean waters",
         "More ice reflects more sunlight"
       ],
@@ -1146,7 +1146,7 @@ QDB_EN[18] = {
       "q": "A Heinrich event corresponds to:",
       "opts": [
         "Massive iceberg discharges into the North Atlantic, cooling surface waters and currents",
-        "A period of abrupt warming recorded only in Antarctica",
+        "A heavy ash fall recorded in Greenland ice",
         "A major volcanic eruption that durably affected the global climate",
         "A regular Milankovitch orbital cycle with a periodicity of about 41,000 years"
       ],
@@ -1161,7 +1161,7 @@ QDB_EN[18] = {
       "q": "Ocean biological productivity is reconstructed using:",
       "opts": [
         "The Mg/Ca ratio measured in foraminiferal tests",
-        "Organic carbon burial fluxes in sediments and associated biomarkers",
+        "Indicators of biological production and export",
         "δ¹⁸O measured in polar ice cores",
         "The magnetic susceptibility of deposited marine sediments"
       ],
@@ -1175,7 +1175,7 @@ QDB_EN[18] = {
       "uid": "en-18-014",
       "q": "The B/Ca ratio of benthic foraminifera is a proxy for:",
       "opts": [
-        "The temperature of deep ocean waters, measured directly",
+        "The speed and direction of bottom currents during sediment deposition",
         "The salinity of bottom water at the time of calcification",
         "Dissolved CO₂ concentration and ancient ocean pH, via boron incorporation",
         "The primary productivity of nearby surface waters"
@@ -1192,7 +1192,7 @@ QDB_EN[18] = {
       "opts": [
         "A major, sustained glaciation covering all of Antarctica",
         "Low atmospheric CO₂ concentration, below 300 ppm",
-        "The absence of permanent polar ice and polar temperatures above 10°C",
+        "A globally warm climate with little continental ice",
         "A global sea level lower than today's"
       ],
       "c": 2,
@@ -1205,10 +1205,10 @@ QDB_EN[18] = {
       "uid": "en-18-016",
       "q": "Thermohaline circulation (AMOC) influences paleoclimates by:",
       "opts": [
-        "Directly controlling atmospheric methane concentration",
+        "Controlling atmospheric methane concentration",
         "Regulating stratospheric ozone content",
         "Redistributing heat between hemispheres via deep ocean currents",
-        "Only amplifying the hydrological cycle of tropical regions"
+        "By changing the tilt of Earth's axis through the weight of deep water"
       ],
       "c": 2,
       "e": "AMOC transports ~1.3 PW of heat to the North Atlantic; its slowdown has caused major regional coolings."
@@ -1220,10 +1220,10 @@ QDB_EN[18] = {
       "uid": "en-18-017",
       "q": "Tephra layers in marine sediments serve to:",
       "opts": [
-        "Directly measure the paleo-pH of the surrounding ocean waters",
+        "Measure the paleo-pH of the surrounding ocean waters",
         "Correlate deposits using identifiable volcanic horizons",
         "Reconstruct the paleobathymetry of marine sedimentary basins",
-        "Directly date sedimentary layers using the carbon-14 method"
+        "Date sedimentary layers using the carbon-14 method"
       ],
       "c": 1,
       "e": "Tephra layers are chemically identifiable isochronous markers, enabling correlations over thousands of kilometers."
@@ -1238,7 +1238,7 @@ QDB_EN[18] = {
         "Below a critical depth, carbonate shells begin to dissolve",
         "Seawater salinity increases continuously with depth",
         "Dissolved CO₂ is continuously produced at oceanic ridges",
-        "Planktonic foraminifera live exclusively at great depth"
+        "Carbonate precipitation speeds up in cold deep water"
       ],
       "c": 0,
       "e": "The lysocline (~3.5–4.5 km) marks the onset of dissolution; below the CCD (~4.5–5 km), all CaCO₃ is dissolved."
@@ -1250,10 +1250,10 @@ QDB_EN[18] = {
       "uid": "en-18-019",
       "q": "Ensemble analysis of climate models (CMIP) makes it possible to:",
       "opts": [
-        "Directly measure past temperatures in the field",
+        "Measure past temperatures in the field",
         "Precisely date ice cores by layer counting",
-        "Quantify the uncertainty in climate projections by comparing several independent models",
-        "Directly calibrate the geochemical proxies used in paleoclimatology"
+        "Explore differences and uncertainties among models",
+        "Calibrate the geochemical proxies used in paleoclimatology"
       ],
       "c": 2,
       "e": "CMIP compares dozens of models to identify the robust signal and the uncertainty envelope of projections."
@@ -1267,8 +1267,8 @@ QDB_EN[18] = {
       "opts": [
         "The released methane actively cools the surrounding permafrost",
         "Methane contributes nothing whatsoever to known climate feedbacks",
-        "Permafrost thaw releases CH₄, which warms the climate, which in turn accelerates thaw",
-        "Permafrost mainly releases CO₂ and never methane"
+        "Thaw releases CH₄, which warms the climate and speeds up thaw",
+        "Ground freezing releases gases that cool the climate"
       ],
       "c": 2,
       "e": "CH₄ has a radiative forcing ~80× that of CO₂ over 20 years; its release can trigger an uncontrolled positive feedback."
@@ -1298,7 +1298,7 @@ QDB_EN[18] = {
         "Global annual insolation averaged over the whole planet",
         "Summer insolation at 65°N, controlled by obliquity and precession",
         "Winter insolation received at latitude 65°N",
-        "The eccentricity of Earth's orbit considered alone"
+        "Winter insolation at the equator, controlled by eccentricity"
       ],
       "c": 1,
       "e": "Cool summers at 65°N fail to melt the previous winter's snow, allowing ice to accumulate — the Adhémar/Milankovitch theory."
@@ -1310,10 +1310,10 @@ QDB_EN[18] = {
       "uid": "en-18-023",
       "q": "The Snowball Earth hypothesis (Hoffman et al. 1998) proposes that:",
       "opts": [
-        "Earth was entirely ice-covered as early as the Early Cambrian",
-        "Extensive glaciation reaching low latitudes during the Neoproterozoic",
-        "All continents were covered in ice during the Ordovician",
-        "The Antarctic ice sheet entirely disappeared during the Jurassic"
+        "Cretaceous glaciations limited to high latitudes",
+        "Neoproterozoic glaciation reaching low latitudes",
+        "Ordovician glaciations covering all the continents",
+        "Jurassic warming that melted Antarctica"
       ],
       "c": 1,
       "e": "Two major episodes (Sturtian ~710 Ma, Marinoan ~635 Ma) are thought to have seen the ocean completely frozen over."
@@ -1342,7 +1342,7 @@ QDB_EN[18] = {
       "opts": [
         "A major volcanic eruption that supplied isotopically light CO₂",
         "Rapid, widespread melting of existing polar ice sheets",
-        "An oceanic anoxic event with massive burial of ¹³C-depleted organic carbon",
+        "Increased burial of organic carbon",
         "An abrupt change in global thermohaline circulation"
       ],
       "c": 2,
@@ -1355,9 +1355,9 @@ QDB_EN[18] = {
       "uid": "en-18-026",
       "q": "The calcite compensation depth (CCD) rises during periods of warming because:",
       "opts": [
-        "The CCD systematically rises during any climate warming",
+        "Rising alkalinity favors precipitation at depth",
         "Rising CO₂ acidifies seawater, which dissolves carbonates at shallower depth",
-        "Calcifying organisms disappear entirely during warm periods",
+        "Falling sea level brings the seafloor closer to the surface",
         "Thermohaline circulation accelerates and brings deep waters to the surface"
       ],
       "c": 1,
@@ -1385,9 +1385,9 @@ QDB_EN[18] = {
       "uid": "en-18-028",
       "q": "ENSO influences paleoclimate archives because:",
       "opts": [
-        "It directly controls the isotopic composition of ancient polar ice",
-        "Its past variations in frequency and intensity are recorded in corals and varves",
-        "It directly determines the position of the calcite compensation depth",
+        "It sets the length of orbital cycles and the timing of glaciations",
+        "Corals and varves record its past variations",
+        "It determines the position of the calcite compensation depth",
         "It strongly modulates the intensity of the global geomagnetic field"
       ],
       "c": 1,
@@ -1400,7 +1400,7 @@ QDB_EN[18] = {
       "uid": "en-18-029",
       "q": "The Oligocene glaciation (Oi-1, ~34 Ma) was triggered by:",
       "opts": [
-        "A rapid, relatively isolated drop in atmospheric CO₂ concentration alone",
+        "A rise in CO₂ and ocean temperature",
         "A combination of declining CO₂ and changes in ocean circulation",
         "A prolonged series of particularly major, global volcanic eruptions",
         "The orbital maximum of Earth's obliquity reached precisely at that time"
@@ -1475,8 +1475,8 @@ QDB_EN[18] = {
       "uid": "en-18-034",
       "q": "The silicon (Si) cycle is coupled to paleoclimate via:",
       "opts": [
-        "Only the biological production of diatoms in the ocean",
-        "Through silicate weathering, which consumes CO₂ over geological timescales",
+        "Quartz precipitation releases CO₂ to the atmosphere",
+        "Silicate weathering consumes CO₂ over long timescales",
         "Direct mantle degassing of silica in gaseous form",
         "The precipitation of cherts in deep sedimentary basins"
       ],
@@ -1491,8 +1491,8 @@ QDB_EN[18] = {
       "q": "The 800-ka CO₂ reconstruction from the EPICA ice cores shows:",
       "opts": [
         "Glacial–interglacial variations of roughly 180–280 ppm",
-        "Values that remained stable around 280 ppm throughout the entire period studied",
-        "CO₂ rising steadily and continuously over the last 800,000 years, with no oscillation",
+        "Stable values around 280 ppm until the industrial era",
+        "A continuous rise from about 100 to 280 ppm over 800,000 years",
         "Values above 400 ppm observed during the warmest interglacials"
       ],
       "c": 0,
@@ -1520,10 +1520,10 @@ QDB_EN[18] = {
       "uid": "en-18-037",
       "q": "The PETM is an imperfect analog for today's climate change because:",
       "opts": [
-        "The PETM would have been overall much colder than today's climate",
+        "The PETM climate was colder than today's",
         "Emission rates and initial conditions differ",
-        "The PETM ocean would have undergone no notable or significant acidification",
-        "The feedbacks observed during the PETM no longer apply today"
+        "The continents were then joined as Pangaea",
+        "Ice volumes were then much greater"
       ],
       "c": 1,
       "e": "The speed of current emissions (~10 GtC/year versus ~1 GtC/year for the PETM) means far less time for ecosystems to adapt."
@@ -1537,8 +1537,8 @@ QDB_EN[18] = {
       "opts": [
         "A sustained global cooling lasting several million years",
         "The appearance of Earth's very first ice sheets",
-        "Partially vaporized oceans and global-scale resets of the carbon cycle",
-        "An enrichment in volcanic CO₂ directly of meteoritic origin"
+        "Thermal and geochemical disruption by major impacts",
+        "A stable, cold climate maintained by lunar dust"
       ],
       "c": 2,
       "e": "The massive impacts would have partially vaporized the oceans (~300°C) and disrupted geochemical cycles. This remains debated because the geological evidence is limited."
@@ -1566,9 +1566,9 @@ QDB_EN[18] = {
       "q": "The Faint Young Sun paradox in paleoclimatology states that:",
       "opts": [
         "Despite a Sun ~30% dimmer 4 Ga ago, liquid water is attested, implying a strong greenhouse effect",
-        "Earth would have been entirely and permanently ice-covered throughout the whole Precambrian, without exception",
-        "The Sun would actually have been hotter than today throughout the Precambrian",
-        "No sediment dating from the Precambrian has ever been found or preserved to the present day"
+        "Despite a Sun ~30% brighter 4 Ga ago, permanent ice is attested, implying a weak greenhouse effect",
+        "Despite a Sun hotter than today, cold oceans are attested, implying a reflective atmosphere",
+        "Despite a Sun of present-day brightness, Precambrian sediments are missing from the record"
       ],
       "c": 0,
       "e": "High levels of CO₂, CH₄, and N₂ (atmospheric pressure twice today's) would have kept temperatures above 0°C despite the weaker sunlight. Detail: Despite a Sun ~30% dimmer 4 Ga ago, liquid water is attested, implying a strong greenhouse effect (CO₂, CH₄, N₂)."
@@ -1580,7 +1580,7 @@ QDB_EN[18] = {
       "q": "In paleoclimatology, what is meant by a climate \"proxy\"?",
       "opts": [
         "A meteorological measuring instrument installed in the field",
-        "An indirect indicator that records information related to past climate",
+        "An indirect indicator of past climate",
         "A numerical model for simulating future climate",
         "An absolute dating method for sedimentary rocks"
       ],
@@ -1594,7 +1594,7 @@ QDB_EN[18] = {
         "The exact age of the seed from which the tree originated, unrelated to growth",
         "The depth of the tree's roots at the time of growth",
         "Growth conditions that were favorable or unfavorable depending on the climatic year",
-        "The chemical composition of the soil only, independent of climate"
+        "The age at which the tree produced its first branches and leaves"
       ],
       "c": 2,
       "e": "A wide ring generally reflects a climatically favorable year for growth (warmth, sufficient moisture), while a narrow ring reflects a less favorable year."
@@ -1630,7 +1630,7 @@ QDB_EN[18] = {
         "A gradual, continuous warming marking the onset of the Holocene",
         "An abrupt return to cold conditions, interrupting post-glacial warming",
         "The maximum extent of ice sheets during the last glacial cycle",
-        "A period of complete climatic stability with no notable variation"
+        "Abrupt warming linked to an eruption, completing the melting of the Antarctic ice sheets"
       ],
       "c": 1,
       "e": "The Younger Dryas is an abrupt cooling (over a few decades) of the Northern Hemisphere, occurring while the climate was already warming following deglaciation."
@@ -1642,7 +1642,7 @@ QDB_EN[18] = {
         "Because water molecules containing the light isotope ¹⁶O evaporate more readily",
         "Because ¹⁸O is radioactive and decays during evaporation",
         "Because dissolved salt preferentially retains light isotopes",
-        "Because water vapor never contains heavy isotopes"
+        "Because molecules containing the heavy isotope ¹⁸O decay in the vapor"
       ],
       "c": 0,
       "e": "Lighter water molecules (containing ¹⁶O) have a higher saturation vapor pressure and evaporate preferentially, depleting the vapor in ¹⁸O."
@@ -1675,7 +1675,7 @@ QDB_EN[18] = {
       "uid": "en-18-049",
       "q": "What are varves, used as a paleoclimatic archive in certain lakes?",
       "opts": [
-        "Finely laminated lacustrine sedimentary deposits, laid down annually",
+        "Laminated lake deposits formed each year",
         "Calcareous concretions formed slowly in karst caves",
         "Ancient air bubbles fossilized in thick polar ice",
         "Foraminifera shells accumulated on the ocean floor"
@@ -1716,7 +1716,7 @@ QDB_EN[18] = {
         "About 11 and 22 years",
         "About 1,000 and 2,000 years",
         "About 100,000 and 405,000 years",
-        "About 41,000 years only"
+        "About 19,000 and 23,000 years"
       ],
       "c": 2,
       "e": "Eccentricity varies according to two main periodicities, ~100,000 years (short term) and ~405,000 years (long term, the most stable and used in astrochronology)."
@@ -1727,7 +1727,7 @@ QDB_EN[18] = {
       "opts": [
         "Interglacial periods, which are warmer",
         "Glacial periods, which are colder",
-        "Only periods predating the Pleistocene",
+        "Periods of rapid sea-level rise",
         "Periods of high oceanic biological productivity"
       ],
       "c": 1,
@@ -1751,7 +1751,7 @@ QDB_EN[18] = {
       "opts": [
         "Direct dating of the sedimentary sample analyzed by isotopic counting",
         "Measurement of the salinity of interstitial water trapped in the sediment",
-        "Estimation of past surface temperature from faunal or floral assemblages",
+        "Estimate a past surface temperature",
         "Determination of the exact depth of the ocean coring site"
       ],
       "c": 2,
@@ -1773,7 +1773,7 @@ QDB_EN[18] = {
       "uid": "en-18-057",
       "q": "Uranium-series (U-Th) dating, used to date speleothems and corals, is based on:",
       "opts": [
-        "Radioactive disequilibrium between uranium and thorium",
+        "The disequilibrium between uranium and thorium",
         "Counting growth laminae visible to the naked eye",
         "Measurement of the Mg/Ca ratio of precipitated calcite",
         "The decay of carbon-14 incorporated into the carbonate"
@@ -1810,7 +1810,7 @@ QDB_EN[18] = {
       "q": "The loess-paleosol sequences of the Chinese Loess Plateau record continental paleoclimate through:",
       "opts": [
         "The alternation between eolian loess and paleosols",
-        "The oxygen isotope composition of clay minerals in the loess alone",
+        "The alternation of corals and evaporites",
         "The exclusive presence of fossilized marine shells within the paleosols",
         "Annual lacustrine varves stacked over several consecutive million years"
       ],
@@ -1823,7 +1823,7 @@ QDB_EN[18] = {
       "uid": "en-18-061",
       "q": "The LR04 stack, published by Lisiecki and Raymo in 2005, was constructed from:",
       "opts": [
-        "A compilation of 57 benthic δ¹⁸O records distributed on a global scale",
+        "Global benthic δ¹⁸O records",
         "A single Antarctic core spanning 800,000 years",
         "Measurements of atmospheric δ¹³C from ice cores",
         "Instrumental temperature records since the 19th century"
@@ -1835,7 +1835,7 @@ QDB_EN[18] = {
       "uid": "en-18-062",
       "q": "The TEX86 index, applicable even to very ancient periods such as the Eocene, is based on:",
       "opts": [
-        "The composition of membrane lipids produced by marine archaea",
+        "The membrane lipids of marine archaea",
         "The Mg/Ca ratio of planktonic foraminifera tests",
         "The thickness of annual speleothem laminae",
         "The counting of dust layers in ice cores"
@@ -1849,8 +1849,8 @@ QDB_EN[18] = {
       "opts": [
         "Having dated the LGM to a period erroneous by several million years",
         "Having underestimated the cooling of tropical oceans",
-        "Not having used any geochemical proxy",
-        "Having entirely ignored the Southern Hemisphere"
+        "Overestimating sea-ice melt",
+        "Confusing corals with diatoms"
       ],
       "c": 1,
       "e": "Later reconstructions (including MARGO) showed that CLIMAP underestimated the extent of tropical SST cooling at the LGM, a point long debated."
@@ -1883,10 +1883,10 @@ QDB_EN[18] = {
       "uid": "en-18-066",
       "q": "Stommel's box model (1961), applied to thermohaline circulation, shows that it can exhibit:",
       "opts": [
-        "A response that is always linear and perfectly predictable to the slightest freshwater forcing",
+        "One equilibrium state, returning to the same flow after each freshwater input",
         "Several stable equilibrium states, able to switch between active and shutdown modes",
         "A total insensitivity to freshwater inputs, regardless of their intensity",
-        "Operation entirely independent of ocean salinity and temperature"
+        "A regular 24-hour oscillation driven by lunar tides"
       ],
       "c": 1,
       "e": "Stommel's conceptual model shows that two-box ocean circulation can have several stable equilibrium states, explaining why a freshwater input can abruptly switch the circulation."
@@ -1907,10 +1907,10 @@ QDB_EN[18] = {
       "uid": "en-18-068",
       "q": "Chironomids (dipteran insect larvae) preserved in lake sediments serve as a paleothermometer because:",
       "opts": [
-        "Their δ¹⁸O directly and linearly reflects local ambient air temperature",
-        "Their species assemblages are statistically calibrated to water temperature",
+        "Their size increases steadily with the depth of the lake",
+        "Their species assemblages are calibrated to water temperature",
         "Their average size increases proportionally with climate warming",
-        "They are only present in high-altitude lakes, above 2000 meters"
+        "Their fossil color varies with summer sunshine duration"
       ],
       "c": 1,
       "e": "Fossil assemblages of chironomid head capsules are compared with modern calibrated datasets, allowing reconstruction of past summer temperatures."
@@ -1931,8 +1931,8 @@ QDB_EN[18] = {
       "uid": "en-18-070",
       "q": "The main objective of PMIP (Paleoclimate Modelling Intercomparison Project) is to:",
       "opts": [
-        "Compare climate model simulations for key periods of the past, benchmarking them against proxies",
-        "Forecast only the evolution of climate over the next hundred years",
+        "Compare model simulations of key past periods with proxy records",
+        "Forecast climate change to 2100 by adjusting greenhouse gas emission scenarios",
         "Precisely date polar ice cores through automated annual-layer counting",
         "Calibrate modern meteorological instruments used at ground observation stations"
       ],
@@ -1945,8 +1945,8 @@ QDB_EN[18] = {
       "uid": "en-18-071",
       "q": "The major advantage of clumped isotope thermometry (Δ47) over conventional carbonate δ¹⁸O is that it:",
       "opts": [
-        "Provides a temperature independent of the δ¹⁸O of the precipitating water",
-        "Provides a numerical age independent of any reservoir correction",
+        "A temperature independent of the δ¹⁸O of the water",
+        "Provide a numerical age independent of reservoir correction",
         "Gives the water salinity from a tiny amount of carbonate",
         "Measures the atmospheric pressure at the time of precipitation"
       ],
@@ -1957,10 +1957,10 @@ QDB_EN[18] = {
       "uid": "en-18-072",
       "q": "The reconstruction of ancient ocean pH using foraminiferal δ¹¹B is based on the fact that:",
       "opts": [
-        "The two dissolved boron species fractionate differently depending on the pH of the water",
+        "The two dissolved boron species fractionate differently with pH",
         "Total dissolved boron in the ocean varies proportionally with seawater pH",
-        "δ¹¹B directly measures the calcification temperature of the foraminifera",
-        "Boron is never incorporated into marine biogenic carbonates"
+        "δ¹¹B measures the calcification temperature of the foraminifera",
+        "Boron decays to lithium at a rate that depends on water pH"
       ],
       "c": 0,
       "e": "The ratio between the two dissolved boron species (boric acid B(OH)₃ and borate ion B(OH)₄⁻) depends on pH; their distinct isotopic fractionation allows, via the carbonate's δ¹¹B, reconstruction of ancient ocean pH."
@@ -1970,9 +1970,9 @@ QDB_EN[18] = {
       "q": "The \"100,000-year problem\" in Milankovitch theory refers to the fact that:",
       "opts": [
         "Strong glacial cycles accompany weak eccentricity forcing",
-        "Weak glacial cycles accompany strong eccentricity forcing",
-        "Glacial cycles follow obliquity more closely than eccentricity after 0.8 Ma",
-        "Ice cores stop at 100,000 years and leave older cycles unknown"
+        "The ~100 kyr glacial cycle is missing from the records although eccentricity forcing is very strong",
+        "The ~100 kyr glacial cycle responds to obliquity forcing, whose period is 41,000 years",
+        "The ~100 kyr glacial cycle is longer than the record held in Antarctic ice cores"
       ],
       "c": 0,
       "e": "Eccentricity modulates the insolation received by Earth only very slightly compared with obliquity or precession, which makes the dominant 100 ka climatic response observed since the Mid-Pleistocene Transition disproportionate — a problem that remains debated."
@@ -1984,7 +1984,7 @@ QDB_EN[18] = {
         "Noble gas solubility in water depends on recharge temperature",
         "Noble gases undergo radioactive decay at a well-known constant rate",
         "Noble gases react chemically with dissolved carbonate minerals",
-        "Noble gas concentration depends only on the aquifer's depth below surface"
+        "Gas concentration increases with salinity"
       ],
       "c": 0,
       "e": "The solubility of noble gases decreases as temperature increases; their concentration trapped in ancient groundwater therefore reflects the surface temperature at the time of infiltration. Detail: Noble gas (Ne, Ar, Kr, Xe) solubility in water depends on recharge temperature."
@@ -1993,7 +1993,7 @@ QDB_EN[18] = {
       "uid": "en-18-075",
       "q": "Analysis of the δD (deuterium) of n-alkanes derived from leaf waxes, preserved in sediments, mainly allows reconstruction of:",
       "opts": [
-        "The source and intensity of past precipitation, at the regional scale",
+        "The source and intensity of past precipitation",
         "The temperature of deep ocean waters on a global scale",
         "The atmospheric CO₂ concentration of the ancient period",
         "The absolute age of the analyzed sediment, determined radiometrically"
@@ -2030,7 +2030,7 @@ QDB_EN[18] = {
       "q": "Using the Mg/Ca ratio of lacustrine ostracods to reconstruct continental paleotemperature is more difficult than in the marine environment because:",
       "opts": [
         "Lake water chemistry (salinity, ionic composition) is highly variable locally",
-        "The shell of lacustrine ostracods is siliceous (opal) and contains no magnesium",
+        "The shell of lacustrine ostracods is made of opal and lacks magnesium",
         "The lifespan of lacustrine ostracods (several centuries) smooths the temperature signal",
         "The pressure at lake bottoms (higher than at sea) distorts the calcite lattice"
       ],
@@ -2043,7 +2043,7 @@ QDB_EN[18] = {
       "opts": [
         "Orbital forcing sets the tempo of glacial terminations without being their direct cause",
         "Orbital cycles instantaneously and linearly cause every variation in ice volume",
-        "Orbital forcing would have strictly no influence on the observed glacial cycles",
+        "Ice volume changes Earth's orbit and sets the length of the seasons",
         "Glacial terminations occur at perfectly regular 100,000-year intervals"
       ],
       "c": 0,
@@ -2054,9 +2054,9 @@ QDB_EN[18] = {
       "q": "ETM2 (Eocene Thermal Maximum 2, ~54 Ma), occurring about two million years after the PETM, shows that:",
       "opts": [
         "Several hyperthermals occurred in the early Eocene, not just the PETM",
-        "The PETM would be the only hyperthermal event ever identified in known geological archives",
-        "ETM2 would have been a large-scale global cooling event",
-        "No carbon isotope excursion was detected during the ETM2 episode"
+        "The PETM lasted more than two million years without returning to its initial state",
+        "ETM2 was a global cooling followed by ice-sheet expansion",
+        "The Eocene began with a glaciation followed by gradual warming"
       ],
       "c": 0,
       "e": "ETM2 is one of several hyperthermals identified in the early Eocene, smaller in magnitude than the PETM, but confirming a recurring pattern of rapid carbon release during this period."

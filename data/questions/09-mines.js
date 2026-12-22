@@ -4,7 +4,7 @@ QDB[9] = {
       "uid": "fr-09-001",
       "q": "Un gisement métallifère est défini comme :",
       "opts": [
-        "Toute roche contenant des métaux, quelle que soit leur concentration ou leur accessibilité",
+        "Une concentration naturelle de minéraux trop pauvre pour être exploitée, mais visible en surface",
         "Un affleurement de roche colorée signalant une altération superficielle sans lien avec la teneur",
         "Une concentration naturelle de minerai suffisamment riche pour être économiquement exploitable",
         "Une zone de failles transformantes associée à des séquences tectonosédimentaires particulières"
@@ -40,10 +40,10 @@ QDB[9] = {
       "uid": "fr-09-004",
       "q": "La méthode 'room and pillar' :",
       "opts": [
-        "Extrait la totalité du minerai en place, sans laisser aucun pilier de soutènement",
+        "Découpe le minerai en tranches descendantes, avec foudroyage du toit derrière le front",
         "Laisse des piliers de minerai pour soutenir le toit, créant des chambres d'extraction",
         "Utilise systématiquement du remblai cimenté pour combler chaque chambre extraite",
-        "S'applique uniquement au charbon, jamais aux gisements métalliques tabulaires"
+        "Dissout le minerai en place, avec pompage de la solution vers la surface"
       ],
       "c": 1,
       "e": "Room and pillar : chambres + piliers (20-50% du volume). Simple et économique mais récupération partielle (50-80%)."
@@ -76,9 +76,9 @@ QDB[9] = {
       "uid": "fr-09-007",
       "q": "La ventilation des chantiers souterrains est obligatoire pour :",
       "opts": [
-        "Uniquement évacuer la chaleur dégagée par les engins et équipements souterrains",
+        "Maintenir une pression élevée afin de soutenir le toit et de limiter les venues d’eau",
         "Maintenir les concentrations de gaz et de poussières sous les limites et contrôler la température",
-        "Contrôler uniquement l'humidité ambiante, sans agir sur la teneur en gaz toxiques",
+        "Transporter le minerai fin vers la surface et refroidir les outils de forage",
         "Alimenter en air comprimé l'ensemble des compresseurs utilisés pour le forage souterrain"
       ],
       "c": 1,
@@ -88,8 +88,8 @@ QDB[9] = {
       "uid": "fr-09-008",
       "q": "Les résidus miniers (tailings) stockés en parc à résidus présentent des risques de :",
       "opts": [
-        "Uniquement de la poussière de surface, sans risque géotechnique ni chimique associé",
-        "Uniquement une contamination visuelle du paysage, sans impact sur les eaux ou les sols",
+        "La hausse de la teneur du minerai et l’épuisement du gisement",
+        "La baisse de la pression atmosphérique et la formation de brouillards",
         "La rupture des ouvrages de stockage et la dispersion de contaminants",
         "Des vibrations sismiques induites, comparables à celles des tirs de mine à ciel ouvert"
       ],
@@ -101,7 +101,7 @@ QDB[9] = {
       "q": "Le titre minier (permis d'exploration ou de concession d'exploitation) est accordé par :",
       "opts": [
         "L’autorité compétente selon la législation minière du pays",
-        "Directement par le propriétaire du terrain de surface, indépendamment de tout droit étatique",
+        "Le syndicat professionnel des géologues du pays concerné",
         "Une organisation internationale minière chargée de réguler l'exploitation des ressources",
         "La commune ou la région administrative où se situe géographiquement le gisement"
       ],
@@ -113,7 +113,7 @@ QDB[9] = {
       "q": "Un minerai (par opposition à une roche stérile) se définit comme :",
       "opts": [
         "Toute roche contenant des cristaux visibles à l'œil nu",
-        "Une roche contenant une concentration de minéraux économiquement exploitable",
+        "Une roche dont l’extraction d’un minéral est rentable",
         "Une roche de couleur sombre riche en fer et magnésium",
         "Une roche sédimentaire déposée en milieu marin peu profond"
       ],
@@ -136,7 +136,7 @@ QDB[9] = {
       "uid": "fr-09-012",
       "q": "Les grandes étapes d'un projet minier se déroulent, dans l'ordre chronologique, ainsi :",
       "opts": [
-        "Exploitation puis exploration, la fermeture n'étant jamais planifiée",
+        "Exploitation, exploration, réhabilitation, puis évaluation du gisement et fermeture",
         "Exploration, évaluation du gisement, exploitation, puis fermeture et réhabilitation",
         "Fermeture, exploitation, exploration, évaluation",
         "Traitement du minerai, puis découverte du gisement, puis extraction"
@@ -186,8 +186,8 @@ QDB[9] = {
       "uid": "fr-09-016",
       "q": "Le modèle de blocs (block model) en ingénierie minière est utilisé pour :",
       "opts": [
-        "Uniquement calculer la stabilité des talus, sans référence à la distribution des teneurs",
-        "Représenter uniquement la géologie structurale, sans estimation des teneurs par bloc",
+        "Calculer en deux dimensions le débit d’air pour ventiler les galeries",
+        "Représenter en temps réel la position des engins pour gérer le trafic",
         "Estimer en trois dimensions les teneurs et tonnages pour planifier l’exploitation",
         "Simuler l'écoulement des eaux de mine dans les galeries et chantiers souterrains"
       ],
@@ -198,9 +198,9 @@ QDB[9] = {
       "uid": "fr-09-017",
       "q": "L'optimisation de la fosse ultime (pit optimisation) par l'algorithme de Lerchs-Grossmann (1965) calcule :",
       "opts": [
-        "La forme géométrique idéale de la fosse, uniquement déterminée par l'angle de talus",
+        "Le réseau de galeries minimisant la distance de transport entre les chantiers",
         "La limite de fosse maximisant la valeur économique dans les contraintes du modèle",
-        "Uniquement la profondeur maximale de la fosse, sans optimisation de sa valeur économique",
+        "La taille de broyage maximisant la récupération du métal en flottation",
         "La localisation optimale des rampes d'accès, indépendamment de la valeur du minerai"
       ],
       "c": 1,
@@ -212,7 +212,7 @@ QDB[9] = {
       "opts": [
         "Une sélectivité très élevée, permettant d'isoler chaque veine de haute teneur",
         "Une utilisation d'explosifs importante et continue tout au long de l'extraction",
-        "Un accès facile et sécurisé aux chantiers, sans aucun risque d'effondrement",
+        "L’abattage de tranches horizontales remblayées au fur et à mesure",
         "L’effondrement gravitaire contrôlé du minerai vers des points de soutirage"
       ],
       "c": 3,
@@ -234,9 +234,9 @@ QDB[9] = {
       "uid": "fr-09-020",
       "q": "Le Plan de Gestion Environnemental (PGE) d'un projet minier doit inclure :",
       "opts": [
-        "Uniquement les mesures de sécurité des travailleurs, sans plan de fermeture de mine",
+        "Les salaires, les horaires, la formation et la retraite du personnel",
         "La liste détaillée des équipements utilisés, sans plan de surveillance environnementale",
-        "Le seul plan d'extraction du minerai, sans mesures de compensation des impacts",
+        "La teneur, le tonnage, la dilution et la récupération du minerai",
         "La gestion des impacts, la surveillance, la fermeture et son financement"
       ],
       "c": 3,
@@ -246,8 +246,8 @@ QDB[9] = {
       "uid": "fr-09-021",
       "q": "La télémétrie et les camions autonomes en mine à ciel ouvert apportent :",
       "opts": [
-        "Uniquement une réduction des coûts de main-d'œuvre, sans aucun gain de sécurité opérationnelle",
-        "Une complexité opérationnelle nettement accrue, sans aucun bénéfice réel pour la sécurité",
+        "Augmentation de la teneur du minerai, baisse du ratio de découverture et suppression du broyage",
+        "Remplacement des forages d’exploration, calcul des réserves et choix des réactifs de flottation",
         "Automatisation du transport, suivi des opérations et réduction de certaines expositions humaines",
         "Une dépendance technologique croissante, sans avantage économique mesurable sur le long terme"
       ],
@@ -259,9 +259,9 @@ QDB[9] = {
       "q": "Le cyanure (NaCN) utilisé en lixiviation de l'or est géré par :",
       "opts": [
         "Une simple dilution progressive dans les cours d'eau avoisinants après usage en usine de traitement",
-        "Un stockage permanent en bassin de rétention, sans aucun traitement de détoxification préalable",
+        "L’acidification, le chauffage et l’évaporation, selon les règles de gestion des explosifs",
         "Le confinement, la surveillance et la détoxification, selon les règles de gestion du cyanure",
-        "Une neutralisation systématique au pH acide uniquement, sans confinement particulier requis"
+        "La dilution, le rejet en rivière et la décantation, selon les règles de gestion des sables"
       ],
       "c": 2,
       "e": "Le cyanure (DL50 = 1 mg/kg chez l'humain) nécessite un confinement total — l'ICMC certifie les mines respectant les meilleures pratiques de gestion, réduisant le risque de déversements accidentels."
@@ -297,7 +297,7 @@ QDB[9] = {
         "Les eaux de mine restent alcalines en permanence, tamponnées par les carbonates",
         "Les sulfures des stériles s’oxydent en présence d’eau et d’oxygène et produisent de l’acidité",
         "Les minéraux carbonatés sont présents en excès, neutralisant toute acidité générée",
-        "L'exploitation est entièrement souterraine, sans aucun stockage de résidus en surface"
+        "Les carbonates des stériles se dissolvent en présence d’eau de pluie et libèrent des bicarbonates"
       ],
       "c": 1,
       "e": "Le DMA est le principal risque environnemental des mines de sulfures — son pH peut descendre à <2, mobilisant les métaux lourds (Cu, Zn, As, Pb) dans les eaux réceptrices."
@@ -321,7 +321,7 @@ QDB[9] = {
       "q": "Le système de classification GSI (Geological Strength Index) de Hoek :",
       "opts": [
         "Remplace l'UCS pour les roches intactes sans fractures en introduisant le module de Young E comme base",
-        "Équivaut au RMR (Rock Mass Rating) de Bieniawski directement sans ajustements pour les conditions minières",
+        "Équivaut au RMR (Rock Mass Rating) de Bieniawski sans ajustements pour les conditions minières",
         "Une estimation de la qualité du massif fondée sur sa structure et l’état des discontinuités",
         "Calcule la portance d'un massif rocheux par analogie avec la capacité portante du sol (Terzaghi modifié)"
       ],
@@ -368,8 +368,8 @@ QDB[9] = {
       "uid": "fr-09-031",
       "q": "La résistance à la compression uniaxiale (UCS) d'une roche est mesurée par :",
       "opts": [
-        "Un essai de point load réalisé directement sur un fragment irrégulier de carotte",
-        "L'indice de Schmidt (marteau à rebond), mesuré directement sur la paroi rocheuse",
+        "Un essai en laboratoire sur un disque de carotte, comprimé suivant son diamètre jusqu’à fendage",
+        "Un essai en laboratoire sur un joint rocheux, cisaillé sous une charge normale constante",
         "Un essai en laboratoire sur un cylindre de carotte (L/D=2), chargé axialement jusqu'à rupture",
         "Le test de Los Angeles, qui évalue la résistance à l'abrasion des granulats"
       ],
@@ -417,8 +417,8 @@ QDB[9] = {
       "q": "Le plan de fermeture de mine doit obligatoirement prévoir :",
       "opts": [
         "La stabilisation du site, la réhabilitation et la surveillance après l’exploitation",
-        "Uniquement le démantèlement des équipements, sans traitement chimique ni revégétalisation",
-        "La vente des infrastructures résiduelles, sans aucune obligation de réhabilitation du site",
+        "L’extension du site, l’embauche et la reprise de l’exploration",
+        "La hausse du débit, le stockage et la vente du concentré",
         "La simple clôture physique du périmètre minier, sans traitement des sols contaminés"
       ],
       "c": 0,
@@ -440,7 +440,7 @@ QDB[9] = {
       "uid": "fr-09-037",
       "q": "Le block caving est économique car :",
       "opts": [
-        "Il n'utilise pas d'explosifs pour l'abattage courant, seulement pour le sous-coupage initial",
+        "La sélectivité permet d’extraire de petits volumes avec une dilution très faible",
         "Il est très sélectif, ne récupérant que les zones de plus haute teneur du gisement",
         "La gravité contribue à extraire de grands volumes avec une forte productivité",
         "Il ne génère pas de résidus de traitement, contrairement à la flottation en surface"
@@ -453,8 +453,8 @@ QDB[9] = {
       "q": "La Valeur Actualisée Nette (VAN) d'un projet minier :",
       "opts": [
         "N'intègre pas le facteur temps, contrairement au taux de rendement interne (TRI)",
-        "Ignore les coûts d'exploitation, ne considérant que l'investissement initial (CAPEX)",
-        "Utilise uniquement les revenus bruts, sans déduire aucun coût opérationnel",
+        "Additionne les flux futurs sans les actualiser : VAN = Σ FCFt + I₀, exprimée en tonnes",
+        "Mesure la durée de remboursement : VAN = I₀ / FCF annuel moyen, exprimée en années",
         "Actualise tous les flux futurs au taux d'actualisation : VAN = Σ[FCFt/(1+r)^t] − I₀"
       ],
       "c": 3,
@@ -464,9 +464,9 @@ QDB[9] = {
       "uid": "fr-09-039",
       "q": "La stabilité des talus dans une mine à ciel ouvert est évaluée par :",
       "opts": [
-        "Uniquement l'angle de pente des talus, sans considérer la géologie structurale",
+        "La teneur moyenne du minerai et la couleur des roches",
         "La nature du minerai exploité, indépendamment des propriétés mécaniques de la roche",
-        "La profondeur de la fosse uniquement, sans tenir compte de la présence d'eau",
+        "La puissance des engins et la largeur des pneus",
         "La stabilité sous l’effet des forces résistantes, motrices et de l’eau"
       ],
       "c": 3,
@@ -476,9 +476,9 @@ QDB[9] = {
       "uid": "fr-09-040",
       "q": "Le traitement du minerai en flottation par moussage sépare les minéraux selon :",
       "opts": [
-        "Leur densité uniquement, comme dans les méthodes classiques de séparation gravimétrique sur table",
+        "Les différences de densité qui favorisent la chute des grains lourds dans un courant d’eau",
         "Leur couleur et leur éclat de surface, critères utilisés en tri optique automatisé des minerais",
-        "Leur seule taille granulométrique, après un tamisage préalable et calibré du minerai broyé",
+        "Les différences de susceptibilité magnétique qui dévient les grains vers un aimant",
         "Les différences de mouillabilité qui favorisent l’attachement sélectif aux bulles d’air"
       ],
       "c": 3,
@@ -491,7 +491,7 @@ QDB[9] = {
         "La teneur, la densité et la récupération du minerai pour estimer le métal contenu",
         "Le pH, les réactifs et le temps de séjour pour optimiser la flottation du minerai",
         "Le débit d’air, la température et l’humidité pour assurer la ventilation des galeries",
-        "Le maillage, la charge et la chronologie des tirs pour maîtriser fragmentation et vibrations"
+        "Le maillage, la charge et les retards pour maîtriser la fragmentation"
       ],
       "c": 3,
       "e": "Le bureau de tir (blast design) optimise la granulométrie du minerai abattu (coût broyage) et minimise les nuisances (vibrations, projections, bruit) selon les contraintes environnementales."
@@ -538,8 +538,8 @@ QDB[9] = {
       "uid": "fr-09-045",
       "q": "La dilution planifiée vs non-planifiée en exploitation minière diffèrent car :",
       "opts": [
-        "La dilution planifiée concerne uniquement les chantiers en roche dure ; la non-planifiée les mines en roche tendre",
-        "La dilution planifiée est toujours < 5% dans les mines modernes ; la non-planifiée dépasse systématiquement 20%",
+        "La dilution prévue désigne le minerai perdu en place, la dilution imprévue celui perdu à l’usine",
+        "La dilution prévue concerne l’eau ajoutée au minerai, la dilution imprévue les pluies de surface",
         "La dilution planifiée augmente les coûts de traitement ; la non-planifiée améliore la récupération métallurgique",
         "La dilution prévue est intégrée au projet, la dilution imprévue dépasse ce qui était planifié"
       ],
@@ -576,7 +576,7 @@ QDB[9] = {
       "opts": [
         "Augmenter artificiellement la teneur résiduelle du gisement restant en place",
         "Améliorer la ventilation naturelle des chantiers souterrains en cours d'exploitation",
-        "Stocker en surface les résidus de flottation, évitant tout remblai souterrain",
+        "Dissoudre le minerai restant et faciliter son pompage vers la surface",
         "Combler les vides et améliorer la stabilité après extraction du minerai"
       ],
       "c": 3,
@@ -586,7 +586,7 @@ QDB[9] = {
       "uid": "fr-09-049",
       "q": "L'optimisation du circuit de broyage en mine utilise :",
       "opts": [
-        "Les bilans du circuit et la broyabilité du minerai pour dimensionner les équipements",
+        "Les bilans du circuit et la broyabilité du minerai",
         "Les analyses isotopiques du minerai pour déterminer l’origine des fluides",
         "Les levés gravimétriques du gisement pour choisir la taille des boulets",
         "Les cours du métal et le taux d’actualisation pour régler la vitesse des broyeurs"
@@ -599,8 +599,8 @@ QDB[9] = {
       "q": "La prospective d'un gisement par forages d'exploration suit la règle que :",
       "opts": [
         "Les forages sont espacés uniformément à 50 m, sans analyse géostatistique préalable",
-        "Un seul forage central suffit pour caractériser fiablement l'ensemble du gisement",
-        "Les forages sont uniquement verticaux, quelle que soit l'orientation du gisement",
+        "L’espacement est fixé par la loi à 100 m, quel que soit le type de gisement",
+        "L’espacement augmente lorsque les teneurs deviennent plus irrégulières",
         "L’espacement tient compte de la variabilité spatiale et de la précision recherchée"
       ],
       "c": 3,
@@ -610,7 +610,7 @@ QDB[9] = {
       "uid": "fr-09-051",
       "q": "Le concept de value of information (VOI) en exploration minière évalue :",
       "opts": [
-        "Uniquement la valeur marchande actuelle du métal découvert, sans horizon temporel",
+        "Le prix de revente des données géologiques à une société concurrente",
         "Le rendement financier futur de la mine, une fois celle-ci mise en exploitation",
         "La valeur de revente estimée du permis minier sur le marché de l'exploration",
         "La valeur attendue d’une meilleure décision grâce à des informations supplémentaires"
@@ -622,7 +622,7 @@ QDB[9] = {
       "uid": "fr-09-052",
       "q": "Le krigeage en évaluation de gisement est préféré car :",
       "opts": [
-        "Il minimise la variance d’erreur parmi les estimateurs linéaires non biaisés dans le modèle retenu",
+        "Il minimise la variance d’erreur parmi les estimateurs linéaires non biaisés",
         "Il est nettement plus rapide à calculer que les méthodes d'estimation polygonale",
         "Il ne nécessite pas de données d'échantillonnage, contrairement aux autres méthodes",
         "Il donne systématiquement des teneurs plus élevées que les autres méthodes d'estimation"
@@ -634,10 +634,10 @@ QDB[9] = {
       "uid": "fr-09-053",
       "q": "La classification des réserves minières (Proven/Probable) selon JORC/NI43-101 requiert :",
       "opts": [
-        "Uniquement une estimation géologique des teneurs, sans analyse économique associée",
-        "Un accord gouvernemental d'exploitation, préalable à toute estimation géologique",
+        "La démonstration de la continuité géologique avant prise en compte des facteurs économiques",
+        "La signature d’un contrat de vente du métal avant le début des études techniques",
         "La démonstration de l’exploitabilité économique après prise en compte des facteurs modificateurs",
-        "Une étude environnementale approuvée, indépendamment de toute analyse économique"
+        "La découverte d’au moins trois gisements voisins de même type dans la région"
       ],
       "c": 2,
       "e": "La distinction ressources/réserves est fondamentale — les réserves Proven (mesurées) et Probable (indiquées) nécessitent une étude de préfaisabilité ou faisabilité complète."
@@ -649,7 +649,7 @@ QDB[9] = {
       "q": "L'optimisation des fosses ouvertes (open pit) par l'algorithme de Lerchs-Grossman (1965) :",
       "opts": [
         "Minimise le volume total de roche excavée en utilisant la programmation linéaire par simplexe",
-        "Maximise la valeur actualisée nette de la fosse en trouvant la fosse ultime par l'algorithme du graphe pondéré maximal",
+        "Maximise la valeur économique de la fosse par une recherche sur graphe pondéré",
         "Optimise le séquencement minier (pushback) par méta-heuristique (recuit simulé, algorithme génétique)",
         "Calcule la teneur de coupure économique optimale selon la méthode de Lane sans contrainte de géométrie"
       ],
@@ -660,7 +660,7 @@ QDB[9] = {
       "uid": "fr-09-055",
       "q": "Quel intérêt présente le remblai cimenté en pâte (CPB) pour la gestion des résidus miniers ?",
       "opts": [
-        "Le CPB est totalement imperméable à l'eau et prévient le DMA par isolation complète des sulfures oxydables",
+        "Il transforme les sulfures des résidus en métal pur dans les vides miniers",
         "Le CPB est nettement plus solide que le béton ordinaire, avec une résistance à la compression supérieure à 40 MPa",
         "Il valorise une partie des résidus de traitement pour remplir les vides miniers",
         "Le CPB ne nécessite pas de ciment Portland (coûteux) car la réaction pouzzolanique des tailings suffit"
@@ -687,7 +687,7 @@ QDB[9] = {
         "Utilise la régression linéaire teneur-densité pour imputer les valeurs de densité manquantes dans les blocs",
         "Simule conjointement la teneur T et la densité ρ, en respectant leur covariance croisée pour éviter les biais",
         "Applique un krigeage ordinaire indépendant sur T et ρ puis combine les résultats par addition algébrique",
-        "Simule uniquement la teneur T en fixant ρ à sa valeur moyenne globale, suffisant pour estimer le tonnage"
+        "Simule séparément la teneur T et la densité ρ, en supposant leur indépendance pour accélérer le calcul"
       ],
       "c": 1,
       "e": "Co-simulation SGS : matrice de co-régionalisation [γ_TT, γ_ρρ, γ_Tρ] → réalisations simultanées respectant la corrélation T-ρ."
@@ -697,7 +697,7 @@ QDB[9] = {
       "q": "Le code QAQC (Quality Assurance Quality Control) en exploration minière vérifie :",
       "opts": [
         "Que les teneurs des analyses chimiques de laboratoire respectent les normes ISO 9001 de management de la qualité",
-        "L'exactitude, la précision et la contamination des analyses via standards certifiés, duplicatas et blancs",
+        "L’exactitude, la précision et la contamination via standards, duplicatas et blancs",
         "Que les forages de définition sont réalisés avec un angle de collar < 5° de la direction planifiée en plan",
         "Que le rapport ressource/réserve est > 2 selon les exigences du code JORC pour la classification minière"
       ],
@@ -745,7 +745,7 @@ QDB[9] = {
       "q": "L'empreinte hydrique d'une mine de cuivre en zone aride est critique car :",
       "opts": [
         "L'eau n'est pas nécessaire au traitement des minerais de cuivre, la flottation étant un procédé sec",
-        "L'eau utilisée en usine est entièrement recyclée sans aucune perte, quelle que soit la zone climatique",
+        "L’eau de mer y est plus dense et endommage les broyeurs",
         "La consommation d'eau par tonne de minerai traité est strictement identique dans toutes les zones climatiques",
         "La demande en eau concurrence d’autres usages dans une région peu arrosée"
       ],
@@ -756,8 +756,8 @@ QDB[9] = {
       "uid": "fr-09-063",
       "q": "La responsabilité sociale des entreprises minières (RSE) implique :",
       "opts": [
-        "Uniquement le respect des normes environnementales, sans engagement envers les communautés",
-        "La seule formation professionnelle des travailleurs locaux recrutés sur le site minier",
+        "La hausse des cadences et la réduction des stocks",
+        "Le secret des données et la fermeture des accès",
         "L'absence de toute obligation légale envers les communautés riveraines de la mine",
         "Le dialogue avec les communautés et la transparence des pratiques"
       ],
@@ -776,7 +776,7 @@ QDB_EN[9] = {
       "uid": "en-09-001",
       "q": "A metalliferous ore deposit is defined as:",
       "opts": [
-        "Any rock containing metals, regardless of their concentration or accessibility",
+        "A natural concentration of minerals too low-grade to be mined, but visible at the surface",
         "An outcrop of colored rock signaling surface alteration, unrelated to grade",
         "A natural concentration of ore rich enough to be economically mineable",
         "A zone of transform faults associated with particular tectonosedimentary sequences"
@@ -821,10 +821,10 @@ QDB_EN[9] = {
       "uid": "en-09-004",
       "q": "The 'room and pillar' method:",
       "opts": [
-        "Extracts the entire ore in place, leaving no support pillars",
+        "Cuts the ore in descending slices, with the roof caving behind the face",
         "Leaves ore pillars to support the roof, creating extraction rooms",
         "Systematically uses cemented backfill to fill every extracted room",
-        "Applies only to coal, never to tabular metallic deposits"
+        "Dissolves the ore in place, with the solution pumped to the surface"
       ],
       "c": 1,
       "e": "Room and pillar: rooms plus pillars (20-50% of the volume). Simple and economical, but recovery is only partial (50-80%)."
@@ -866,7 +866,7 @@ QDB_EN[9] = {
       "uid": "en-09-007",
       "q": "Kriging is preferred for deposit evaluation because:",
       "opts": [
-        "It minimizes error variance among linear unbiased estimators under the chosen model",
+        "It minimizes error variance among unbiased linear estimators",
         "It is markedly faster to compute than polygonal estimation methods",
         "It does not require sampling data, unlike other methods",
         "It systematically yields higher grades than other estimation methods"
@@ -912,8 +912,8 @@ QDB_EN[9] = {
       "q": "The Net Present Value (NPV) of a mining project:",
       "opts": [
         "Does not account for the time factor, unlike the Internal Rate of Return (IRR)",
-        "Ignores operating costs, considering only the initial investment (CAPEX)",
-        "Uses only gross revenues, without deducting any operating cost",
+        "Adds future cash flows without discounting: NPV = Σ FCFt + I₀, expressed in tonnes",
+        "Measures the payback period: NPV = I₀ / mean annual FCF, expressed in years",
         "Discounts all future cash flows at the discount rate: NPV = Σ[FCFt/(1+r)^t] − I0"
       ],
       "c": 3,
@@ -956,10 +956,10 @@ QDB_EN[9] = {
       "uid": "en-09-013",
       "q": "The classification of mineral reserves (Proven/Probable) under JORC/NI43-101 requires:",
       "opts": [
-        "Geological continuity inferred from widely spaced surface samples",
-        "A state mining agreement signed before any grade estimate",
+        "Demonstration of geological continuity before economic factors are considered",
+        "The signing of a metal sales contract before technical studies begin",
         "Economic mineability established after applying the relevant modifying factors",
-        "An environmental permit issued before any economic study"
+        "The discovery of at least three neighboring deposits of the same type in the region"
       ],
       "c": 2,
       "e": "The resource/reserve distinction is fundamental — Proven (measured) and Probable (indicated) reserves require a complete pre-feasibility or feasibility study."
@@ -971,9 +971,9 @@ QDB_EN[9] = {
       "uid": "en-09-014",
       "q": "Slope stability in an open-pit mine is assessed by:",
       "opts": [
-        "Only the slope angle, without considering the structural geology",
+        "The average ore grade and rock color",
         "The nature of the ore being mined, independent of the mechanical properties of the rock",
-        "The depth of the pit alone, without accounting for the presence of water",
+        "Equipment power and tire width",
         "The balance between resisting and driving forces, including the effect of water"
       ],
       "c": 3,
@@ -986,9 +986,9 @@ QDB_EN[9] = {
       "uid": "en-09-015",
       "q": "Froth flotation processing separates the minerals according to:",
       "opts": [
-        "Their density alone, as in classical gravity-separation methods on a shaking table",
+        "Density differences that make heavy grains settle in a stream of water",
         "Their color and surface luster, criteria used in automated optical ore sorting",
-        "Their particle size alone, following prior calibrated screening of the crushed ore",
+        "Differences in magnetic susceptibility that deflect grains toward a magnet",
         "Selective attachment of minerals to bubbles according to their wettability"
       ],
       "c": 3,
@@ -1004,7 +1004,7 @@ QDB_EN[9] = {
         "Mine water remains permanently alkaline, buffered by carbonates",
         "Sulfide minerals oxidize in contact with water and oxygen, generating acidity",
         "Carbonate minerals are present in excess, neutralizing all the acidity generated",
-        "The operation is entirely underground, with no surface tailings storage at all"
+        "Carbonates in waste rock dissolve in the presence of rainwater and release bicarbonate"
       ],
       "c": 1,
       "e": "AMD is the primary environmental risk at sulfide mines — its pH can drop below 2, mobilizing heavy metals (Cu, Zn, As, Pb) into the receiving waters."
@@ -1019,7 +1019,7 @@ QDB_EN[9] = {
         "Grade, density and recovery to estimate the contained metal",
         "pH, reagents and residence time to optimize ore flotation",
         "Airflow, temperature and humidity to ventilate the galleries",
-        "Blast pattern, charge and timing to control fragmentation and vibration"
+        "Spacing, charge, and delays to control fragmentation"
       ],
       "c": 3,
       "e": "Blast design optimizes the fragmentation size of the broken ore (crushing/grinding cost) and minimizes nuisances (vibrations, flyrock, noise) within environmental constraints."
@@ -1031,9 +1031,9 @@ QDB_EN[9] = {
       "uid": "en-09-018",
       "q": "Ventilation of underground workings is mandatory to:",
       "opts": [
-        "Only remove the heat generated by underground machinery and equipment",
+        "Keep air pressure high enough to support the roof of the workings",
         "Keep gases and dust within exposure limits and manage the temperature",
-        "Only control ambient humidity, without affecting toxic gas concentrations",
+        "Keep fine ore in suspension and carry it toward the surface",
         "Supply compressed air to all the compressors used for underground drilling"
       ],
       "c": 1,
@@ -1046,8 +1046,8 @@ QDB_EN[9] = {
       "uid": "en-09-019",
       "q": "Mine tailings stored in a tailings storage facility pose risks of:",
       "opts": [
-        "Only surface dust, with no associated geotechnical or chemical risk",
-        "Only visual contamination of the landscape, with no impact on water or soil",
+        "Rising ore grade and depletion of the deposit",
+        "Falling atmospheric pressure and the formation of fog",
         "Containment failure, contaminated drainage, dust and groundwater pollution",
         "Induced seismic vibrations, comparable to those from open-pit mine blasting"
       ],
@@ -1062,7 +1062,7 @@ QDB_EN[9] = {
       "q": "The mining title (exploration permit or mining concession) is granted by:",
       "opts": [
         "The competent authority under the country’s mining legislation",
-        "Directly by the owner of the surface land, independent of any state right",
+        "The professional association of geologists in the country",
         "An international mining organization tasked with regulating resource extraction",
         "The municipality or administrative region where the deposit is geographically located"
       ],
@@ -1094,9 +1094,9 @@ QDB_EN[9] = {
       "q": "The design of an underground extraction shaft (shaft sinking) must take into account:",
       "opts": [
         "Ore color, deposit age, climate, vegetation and altitude",
-        "Depth, production capacity, water inflows, ground stability and ventilation",
+        "Depth, capacity, water inflows, ground stability and ventilation",
         "Metal price, taxation, customs duties, freight and insurance",
-        "Pit slope angle, bench width, ramp gradient and haul-truck size"
+        "Pit slope angle, bench width, ramp gradient, road surface and haul-truck size"
       ],
       "c": 1,
       "e": "Shaft sinking is the most costly and risky operation of an underground mining project — it governs the entire life of the mine (throughput, ventilation, access)."
@@ -1123,8 +1123,8 @@ QDB_EN[9] = {
       "uid": "en-09-024",
       "q": "The block model in mining engineering is used to:",
       "opts": [
-        "Only calculate slope stability, without reference to grade distribution",
-        "Represent only structural geology, without per-block grade estimation",
+        "Calculate airflow in two dimensions to ventilate the drifts",
+        "Display equipment positions in real time to manage traffic",
         "Estimate three-dimensional grades and tonnages for mine planning",
         "Simulate mine water flow in underground drifts and stopes"
       ],
@@ -1138,9 +1138,9 @@ QDB_EN[9] = {
       "uid": "en-09-025",
       "q": "The optimization of the ultimate pit (pit optimization) by the Lerchs-Grossmann algorithm (1965) calculates:",
       "opts": [
-        "The ideal geometric shape of the pit, determined solely by the slope angle",
-        "The ultimate pit boundary that maximizes economic value under the model’s constraints",
-        "Only the maximum depth of the pit, without optimization of its economic value",
+        "The drift network minimizing haulage distance between stopes",
+        "The pit boundary that maximizes economic value under constraints",
+        "The grind size maximizing metal recovery in flotation",
         "The optimal location of access ramps, independent of ore value"
       ],
       "c": 1,
@@ -1155,7 +1155,7 @@ QDB_EN[9] = {
       "opts": [
         "Very high selectivity, allowing each high-grade vein to be isolated",
         "Heavy, continuous use of explosives throughout extraction",
-        "Easy and safe access to the stopes, without any risk of collapse",
+        "The mining of horizontal slices that are backfilled progressively",
         "Controlled gravity-driven collapse of ore toward drawpoints"
       ],
       "c": 3,
@@ -1183,9 +1183,9 @@ QDB_EN[9] = {
       "uid": "en-09-028",
       "q": "The Environmental Management Plan (EMP) of a mining project must include:",
       "opts": [
-        "Only worker safety measures, without a mine closure plan",
+        "Wages, working hours, training, and staff pensions",
         "A detailed list of equipment used, without an environmental monitoring plan",
-        "Only the ore extraction plan, without impact compensation measures",
+        "Ore grade, tonnage, dilution, and recovery",
         "Impact management, monitoring, closure planning and financial assurance"
       ],
       "c": 3,
@@ -1198,8 +1198,8 @@ QDB_EN[9] = {
       "uid": "en-09-029",
       "q": "Telemetry and autonomous haul trucks in open-pit mining bring:",
       "opts": [
-        "Manual sampling and selective mining",
-        "Underground ventilation and ore hoisting",
+        "Higher ore grade, a lower stripping ratio, and removal of the grinding stage",
+        "Replacement of exploration drilling, reserve calculation, and choice of flotation reagents",
         "Coordinated monitoring and automated haulage",
         "Slope drainage and waste-rock revegetation"
       ],
@@ -1214,9 +1214,9 @@ QDB_EN[9] = {
       "q": "Cyanide (NaCN) used in gold leaching is managed by:",
       "opts": [
         "Simple progressive dilution into nearby watercourses after use in the processing plant",
-        "Permanent storage in a retention pond, without any prior detoxification treatment",
+        "Acidification, heating, and evaporation, under explosives management rules",
         "Containment, monitoring and detoxification under cyanide-management rules",
-        "Systematic neutralization at acidic pH only, without any particular containment required"
+        "Dilution, river discharge, and settling, under sand management rules"
       ],
       "c": 2,
       "e": "Cyanide (LD50 = 1 mg/kg in humans) requires total containment — the ICMC certifies mines that follow best management practices, reducing the risk of accidental spills."
@@ -1246,7 +1246,7 @@ QDB_EN[9] = {
       "q": "Hoek's GSI (Geological Strength Index) classification system:",
       "opts": [
         "Replaces UCS for intact, fracture-free rock by introducing Young's modulus E as its basis",
-        "Is directly equivalent to Bieniawski's RMR (Rock Mass Rating) without adjustments for mining conditions",
+        "Is equivalent to Bieniawski's RMR (Rock Mass Rating) without adjustments for mining conditions",
         "An estimate of rock-mass quality from block structure and discontinuity conditions",
         "Calculates the bearing capacity of a rock mass by analogy with soil bearing capacity (modified Terzaghi)"
       ],
@@ -1305,8 +1305,8 @@ QDB_EN[9] = {
       "uid": "en-09-036",
       "q": "The unconfined compressive strength (UCS) of a rock is measured by:",
       "opts": [
-        "A point load test performed directly on an irregular core fragment",
-        "The Schmidt hammer (rebound) index, measured directly on the rock face",
+        "A laboratory test on a core disc compressed across its diameter until it splits",
+        "A laboratory test on a rock joint sheared under a constant normal load",
         "A laboratory test on a core cylinder (L/D=2), loaded axially to failure",
         "The Los Angeles test, which evaluates the abrasion resistance of aggregates"
       ],
@@ -1366,8 +1366,8 @@ QDB_EN[9] = {
       "q": "The mine closure plan must mandatorily provide for:",
       "opts": [
         "Physical and chemical stabilization, ecological rehabilitation and post-closure monitoring",
-        "Only the dismantling of equipment, without chemical treatment or revegetation",
-        "The sale of residual infrastructure, without any obligation to rehabilitate the site",
+        "Site expansion, hiring, and renewed exploration",
+        "Higher throughput, storage, and sale of the concentrate",
         "Simple physical fencing of the mine perimeter, without treatment of contaminated soils"
       ],
       "c": 0,
@@ -1427,8 +1427,8 @@ QDB_EN[9] = {
       "uid": "en-09-044",
       "q": "Planned vs unplanned dilution in mining operations differ because:",
       "opts": [
-        "Planned dilution concerns only hard-rock stopes; unplanned dilution applies only to soft-rock mines",
-        "Planned dilution is always < 5% in modern mines; unplanned dilution systematically exceeds 20%",
+        "Planned dilution is ore left in place; unplanned dilution is ore lost in the plant",
+        "Planned dilution is water added to ore; unplanned dilution is surface rainfall",
         "Planned dilution increases processing costs; unplanned dilution improves metallurgical recovery",
         "Planned dilution is allowed for; unplanned dilution exceeds expectations"
       ],
@@ -1457,9 +1457,9 @@ QDB_EN[9] = {
       "uid": "en-09-046",
       "q": "Selective dilution in a high-grade underground mine is minimized by:",
       "opts": [
-        "Detailed geological mapping of boundaries, precise blast control and mechanized selective extraction",
+        "Detailed boundary mapping, precise blasting and selective extraction",
         "Increasing the size of stopes, even at the expense of selectivity",
-        "Deliberately reducing blast parameters, without control of the mineralized boundary",
+        "Deliberately increasing blast energy across the mineralized boundary",
         "The absence of wall support, favoring controlled collapse of the wall rock"
       ],
       "c": 0,
@@ -1474,7 +1474,7 @@ QDB_EN[9] = {
       "opts": [
         "Artificially increase the residual grade of the deposit remaining in place",
         "Improve the natural ventilation of stopes during ongoing mining",
-        "Store flotation tailings on surface, avoiding any underground backfill",
+        "Dissolve the remaining ore and ease its pumping to the surface",
         "Support mined-out voids, facilitate pillar recovery and limit subsidence"
       ],
       "c": 3,
@@ -1487,7 +1487,7 @@ QDB_EN[9] = {
       "uid": "en-09-048",
       "q": "Grinding circuit optimization in mining uses:",
       "opts": [
-        "Mass-balance modelling and grindability measurements to size the grinding circuit",
+        "Circuit balances and ore grindability",
         "Isotopic analyses of the ore to determine the origin of the fluids",
         "Gravity surveys of the deposit to choose the size of the balls",
         "Metal prices and discount rates to set the speed of the mills"
@@ -1503,8 +1503,8 @@ QDB_EN[9] = {
       "q": "Deposit exploration by drilling follows the rule that:",
       "opts": [
         "Drill holes are uniformly spaced at 50 m, without prior geostatistical analysis",
-        "A single central drill hole is sufficient to reliably characterize the entire deposit",
-        "Drill holes are always vertical, regardless of the deposit's orientation",
+        "Spacing is set by law at 100 m, whatever the deposit type",
+        "Spacing increases as grades become more irregular",
         "Spacing based on spatial variability and the required confidence of estimation"
       ],
       "c": 3,
@@ -1517,7 +1517,7 @@ QDB_EN[9] = {
       "uid": "en-09-050",
       "q": "The concept of value of information (VOI) in mineral exploration evaluates:",
       "opts": [
-        "Only the current market value of the discovered metal, without a time horizon",
+        "The resale price of geological data to a competing company",
         "The future financial return of the mine, once it is brought into production",
         "The estimated resale value of the mining permit on the exploration market",
         "Whether additional information can improve the decision enough to justify its cost"
@@ -1535,7 +1535,7 @@ QDB_EN[9] = {
       "q": "The optimization of open pits by the Lerchs-Grossman algorithm (1965):",
       "opts": [
         "Minimizes the total volume of excavated rock using simplex linear programming",
-        "The economically optimal ultimate pit within the model’s geological and slope constraints",
+        "Maximizes the economic value of the pit through a weighted-graph search",
         "Optimizes mine sequencing (pushbacks) using metaheuristics (simulated annealing, genetic algorithm)",
         "Calculates the optimal economic cutoff grade using Lane's method without geometric constraints"
       ],
@@ -1549,10 +1549,10 @@ QDB_EN[9] = {
       "uid": "en-09-052",
       "q": "How can cemented paste backfill (CPB) help manage mining tailings?",
       "opts": [
-        "CPB is totally impermeable to water and prevents AMD by fully isolating oxidizable sulfides",
+        "It turns tailings sulfides into pure metal within the mine voids",
         "CPB is markedly stronger than ordinary concrete, with a compressive strength above 40 MPa",
         "It uses some processing tailings to fill mine voids",
-        "CPB requires no Portland cement (costly) since the pozzolanic reaction of the tailings alone is sufficient"
+        "It raises the metal grade of tailings before they are sold"
       ],
       "c": 2,
       "e": "Cemented paste backfill can provide support and reduce surface storage needs. It does not necessarily eliminate waste-rock dumps or all tailings."
@@ -1582,7 +1582,7 @@ QDB_EN[9] = {
         "Uses linear grade-density regression to impute missing density values in blocks",
         "Jointly simulates grade T and density ρ, honoring their cross-covariance to avoid bias",
         "Applies independent ordinary kriging to T and ρ, then combines the results by algebraic addition",
-        "Simulates only grade T, fixing ρ at its global average value, which suffices to estimate tonnage"
+        "Simulates grade T and density ρ separately, assuming independence to speed up the calculation"
       ],
       "c": 1,
       "e": "SGS co-simulation: coregionalization matrix [γ_TT, γ_ρρ, γ_Tρ] → simultaneous realizations honoring the T-ρ correlation."
@@ -1595,7 +1595,7 @@ QDB_EN[9] = {
       "q": "The QAQC (Quality Assurance Quality Control) protocol in mineral exploration verifies:",
       "opts": [
         "That laboratory chemical assay grades comply with ISO 9001 quality management standards",
-        "The accuracy, precision and contamination of assays via certified reference standards, duplicates and blanks",
+        "Accuracy, precision, and contamination via standards, duplicates, and blanks",
         "That definition drill holes are collared with an angle < 5° from the planned plan direction",
         "That the resource/reserve ratio is > 2 as required by the JORC code for mining classification"
       ],
@@ -1655,7 +1655,7 @@ QDB_EN[9] = {
       "q": "The water footprint of a copper mine in an arid zone is critical because:",
       "opts": [
         "Water is not needed to process copper ore, flotation being a dry process",
-        "The water used in the plant is entirely recycled with no losses, regardless of the climate zone",
+        "Seawater is denser there and damages the mills",
         "Water consumption per tonne of ore processed is strictly identical across all climate zones",
         "Water demand in a dry region creates competition among mining, communities and ecosystems"
       ],
@@ -1669,8 +1669,8 @@ QDB_EN[9] = {
       "uid": "en-09-060",
       "q": "Corporate social responsibility (CSR) of mining companies involves:",
       "opts": [
-        "Selection of drilling rigs (RC, DD), blast design and stockpile management (FMS)",
-        "Estimation of grades by kriging (OK), pit optimization and cut-off selection (COG)",
+        "Higher production rates and lower inventories",
+        "Data secrecy and closed access",
         "Purchase of reagents, tuning of the flotation circuit and sale of concentrates (CIF)",
         "Engagement with local communities (FPIC), benefit sharing and payment transparency (EITI)"
       ],

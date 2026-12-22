@@ -16,9 +16,9 @@ QDB[13] = {
       "uid": "fr-13-002",
       "q": "Le sondage carotté en géotechnique permet d'obtenir :",
       "opts": [
-        "Uniquement les paramètres de perméabilité mesurés par des essais Lefranc réalisés au fur et à mesure de la foration",
+        "Les âges absolus des terrains et des mesures de l’activité sismique régionale",
         "Les caractéristiques visuelles des terrains et des échantillons pour essais en laboratoire",
-        "Les tassements futurs directement, sans nécessiter de calcul ni d'essais complémentaires en laboratoire",
+        "Les déplacements futurs des ouvrages et la durée exacte des travaux",
         "La résistance à la compression sans essais supplémentaires, simplement par observation visuelle de la carotte"
       ],
       "c": 1,
@@ -28,10 +28,10 @@ QDB[13] = {
       "uid": "fr-13-003",
       "q": "Le talus naturel d'un sol (angle de repos) correspond à :",
       "opts": [
-        "L'angle de frottement interne φ' seul, sans tenir compte de la cohésion ni de l'état hydrique du sol",
+        "L’angle maximal d’un plan de faille dans un massif rocheux, dépendant de la profondeur",
         "L'angle maximal de la pente stable sans soutènement, dépendant de φ' et de c'",
-        "L'angle de 45° pour tout sol, indépendamment de sa granulométrie ou de sa teneur en eau",
-        "La pente à laquelle l'eau s'écoule sans jamais entraîner de particules solides"
+        "L’angle de 45° formé par un sol fin ou grossier, sec ou saturé, après décapage",
+        "La pente à laquelle l’eau de ruissellement commence à s’infiltrer dans le sol"
       ],
       "c": 1,
       "e": "Pour un sol purement frottant (c'=0), l'angle de talus stable ≈ φ'. La cohésion permet des pentes plus raides mais non durables si saturées."
@@ -41,7 +41,7 @@ QDB[13] = {
       "q": "La liquéfaction des sables saturés sous séisme se produit quand :",
       "opts": [
         "La contrainte effective augmente soudainement sous l'effet des vibrations sismiques cycliques",
-        "La hausse de pression d’eau réduit fortement la contrainte effective et la résistance",
+        "La hausse de la pression d’eau réduit fortement la contrainte effective",
         "La cohésion du sol disparaît brutalement sous l'effet du cisaillement cyclique répété",
         "La nappe phréatique monte jusqu'à saturer complètement la couche de sable superficielle"
       ],
@@ -53,7 +53,7 @@ QDB[13] = {
       "q": "Le phénomène de retrait-gonflement des argiles (RGA) cause en France :",
       "opts": [
         "Des glissements de terrain majeurs affectant les versants argileux en pente forte",
-        "Des dommages aux maisons dus aux mouvements des sols lors des cycles de séchage et de réhumidification",
+        "Des dommages aux maisons lors des cycles de séchage et de réhumidification",
         "Des inondations souterraines dues à la remontée de nappe dans les argiles gonflantes",
         "Des séismes de faible magnitude induits par les variations de volume des argiles"
       ],
@@ -65,8 +65,8 @@ QDB[13] = {
       "q": "La réaction alcalis-granulats (RAG) conduit à :",
       "opts": [
         "L'expansion interne du béton par réaction entre les alcalins du ciment et des granulats siliceux réactifs",
-        "Une réduction de la résistance à la compression uniquement, sans expansion ni fissuration visible du béton",
-        "Un tassement des fondations dû au gonflement progressif des argiles situées directement sous le radier",
+        "Le retrait précoce du béton par évaporation de l’eau de gâchage au contact de l’air sec",
+        "Un tassement des fondations dû au gonflement progressif des argiles situées sous le radier",
         "Une carbonatation accélérée du béton par pénétration profonde du CO₂ atmosphérique dans la matrice cimentaire"
       ],
       "c": 0,
@@ -79,7 +79,7 @@ QDB[13] = {
         "Le pieu n'influence pas le sol au-delà de sa pointe, quelle que soit sa longueur",
         "La zone d'influence est identique pour tous les types de sol, sableux ou argileux",
         "Le pieu modifie les contraintes dans le sol voisin, créant des interactions entre pieux proches",
-        "L'influence est uniquement verticale, sans effet latéral sur les pieux voisins"
+        "Le pieu isole le sol voisin des charges, ce qui annule les interactions entre pieux"
       ],
       "c": 2,
       "e": "Les interactions de groupe de pieux (effet de groupe η) réduisent la capacité portante unitaire — à prendre en compte systématiquement pour les nappes de pieux."
@@ -115,7 +115,7 @@ QDB[13] = {
       "q": "Une fondation superficielle transmet les charges d'un bâtiment :",
       "opts": [
         "À grande profondeur, principalement par frottement latéral le long d'un fût enterré",
-        "Uniquement à la roche saine, quelle que soit sa profondeur sous le terrain naturel",
+        "À la roche saine située en profondeur, par des éléments longs et élancés",
         "Directement aux couches de sol situées près de la surface, sur une faible profondeur",
         "Par un réseau de pieux battus disposés sous l'ensemble du bâtiment"
       ],
@@ -150,8 +150,8 @@ QDB[13] = {
       "uid": "fr-13-013",
       "q": "Un forage géotechnique de reconnaissance sert principalement à :",
       "opts": [
-        "Injecter du béton afin de renforcer directement le sol traversé",
-        "Identifier la nature des terrains en profondeur et prélever des échantillons",
+        "Injecter du béton afin de renforcer le sol traversé",
+        "Identifier les terrains en profondeur et prélever des échantillons",
         "Évacuer les eaux de ruissellement présentes sur le chantier",
         "Mesurer la température du sous-sol pour un usage géothermique"
       ],
@@ -165,7 +165,7 @@ QDB[13] = {
         "Sa capacité à résister à un effort de traction pure sans rupture",
         "Sa perméabilité à l'eau sous une pression donnée",
         "La contrainte maximale supportée en compression axiale sans confinement",
-        "Son taux d'humidité naturel avant tout séchage en étuve"
+        "La contrainte de rupture en traction sur un disque fendu"
       ],
       "c": 2,
       "e": "Rc, exprimée en MPa, est la contrainte de rupture d'une éprouvette de roche soumise à une compression axiale simple, sans confinement latéral — un paramètre de base en mécanique des roches."
@@ -175,8 +175,8 @@ QDB[13] = {
       "q": "Un talus devient instable lorsque :",
       "opts": [
         "Sa pente est inférieure à 5°, quelle que soit la nature du terrain en place",
-        "Il est composé de roche saine, totalement dépourvue de la moindre fracture visible",
-        "Il ne porte aucune végétation ni aucun dispositif de drainage en surface",
+        "Les forces résistantes dépassent les forces motrices le long d’un plan de litage",
+        "La nappe se trouve loin sous la surface de rupture potentielle",
         "Les forces motrices dépassent les forces résistantes le long d'une surface de rupture"
       ],
       "c": 3,
@@ -187,8 +187,8 @@ QDB[13] = {
       "q": "La charge admissible d'un sol de fondation correspond à :",
       "opts": [
         "La charge que le sol peut supporter avec une marge de sécurité suffisante",
-        "Le poids total du bâtiment, appliqué sans aucune marge de sécurité",
-        "La charge maximale que peut transmettre n'importe quel type de béton",
+        "La charge qui provoque la rupture du sol sous la fondation",
+        "La charge maximale supportée par le béton de la semelle",
         "La charge minimale requise pour démarrer les travaux de terrassement"
       ],
       "c": 0,
@@ -198,8 +198,8 @@ QDB[13] = {
       "uid": "fr-13-017",
       "q": "Un tunnel creusé sans bouclier (méthode traditionnelle) nécessite un soutènement pour :",
       "opts": [
-        "Accélérer uniquement la vitesse d'avancement du chantier",
-        "Empêcher l'effondrement des parois et de la voûte avant le revêtement définitif",
+        "Faciliter la ventilation du chantier et l’évacuation des déblais",
+        "Empêcher l’effondrement des parois avant le revêtement définitif",
         "Réduire la quantité d'explosifs utilisée à chaque volée d'abattage",
         "Un rôle purement esthétique, sans fonction mécanique réelle"
       ],
@@ -234,9 +234,9 @@ QDB[13] = {
       "uid": "fr-13-020",
       "q": "La norme NF P 94-500 structure les missions géotechniques en :",
       "opts": [
-        "Uniquement deux phases : les études avant travaux et le suivi pendant l'exécution du chantier",
+        "G1 : fondations ; G2 : terrassements ; G3 : tunnels ; G4 : barrages ; G5 : voiries et réseaux",
         "G1 : étude préalable ; G2 : conception ; G3 : étude et suivi d’exécution ; G4 : supervision ; G5 : diagnostic",
-        "Trois niveaux de risque uniquement, sans distinction entre les phases d'étude et d'exécution",
+        "G1 : sols fins ; G2 : sables ; G3 : graviers ; G4 : roches tendres ; G5 : roches dures",
         "Des phases libres sans nomenclature normalisée, laissées à l'appréciation de chaque bureau d'études"
       ],
       "c": 1,
@@ -258,8 +258,8 @@ QDB[13] = {
       "uid": "fr-13-022",
       "q": "La conception d'un mur de soutènement en milieu urbain nécessite de vérifier :",
       "opts": [
-        "Uniquement la résistance à la poussée active exercée par le remblai sur l'écran",
-        "Uniquement les propriétés du sol de fondation, sans considérer la poussée des terres",
+        "La couleur du parement, l’isolation thermique et l’acoustique",
+        "La teneur en fossiles du remblai, son âge et sa radioactivité",
         "Les stabilités, la résistance du mur et les déplacements admissibles",
         "La conformité aux normes d'accessibilité, sans vérification de la stabilité géotechnique"
       ],
@@ -270,9 +270,9 @@ QDB[13] = {
       "uid": "fr-13-023",
       "q": "Le programme de reconnaissance géotechnique pour un bâtiment de 5000 m² doit prévoir :",
       "opts": [
-        "Un seul sondage central, suffisant quelle que soit la surface ou la complexité géologique",
+        "Un programme fixé à un sondage par étage, indépendamment du terrain et des charges",
         "Un programme adapté à la géologie, à l’emprise, aux charges et aux risques du projet",
-        "Des sondages uniquement aux coins, sans couverture du centre de l'emprise du bâtiment",
+        "Un programme limité à l’analyse des photographies aériennes et du cadastre",
         "Des sondages tous les 100 m² systématiquement, quel que soit le contexte géologique local"
       ],
       "c": 1,
@@ -309,7 +309,7 @@ QDB[13] = {
       "q": "Les limites d'Atterberg (liquidité wL et plasticité wP) permettent de déterminer :",
       "opts": [
         "La perméabilité d'un sol argileux en fonction de sa teneur en eau",
-        "L'indice de plasticité IP = wL − wP, qui caractérise la plasticité d'un sol fin",
+        "L’indice de plasticité IP = wL − wP, caractéristique d’un sol fin",
         "La résistance à la compression simple d'une roche argileuse indurée",
         "Le coefficient de perméabilité k par un essai de charge variable"
       ],
@@ -322,7 +322,7 @@ QDB[13] = {
       "opts": [
         "Un sable propre, bien gradué et peu plastique",
         "Un gravier contenant des fines non plastiques",
-        "Une argile de plasticité élevée, avec wL supérieure à 50%",
+        "Une argile dont la limite de liquidité dépasse 50 %",
         "Un silt organique de faible plasticité"
       ],
       "c": 2,
@@ -332,7 +332,7 @@ QDB[13] = {
       "uid": "fr-13-028",
       "q": "L'essai Proctor en laboratoire détermine :",
       "opts": [
-        "La teneur en eau optimale et la densité sèche maximale pour le compactage",
+        "La teneur en eau optimale et la densité sèche maximale",
         "La limite de liquidité d'un sol fin de nature argileuse",
         "La perméabilité d'un remblai compacté mesurée in situ",
         "La résistance au cisaillement non drainée d'une argile molle"
@@ -344,7 +344,7 @@ QDB[13] = {
       "uid": "fr-13-029",
       "q": "La loi de Darcy relie le débit d'écoulement Q dans un sol :",
       "opts": [
-        "Uniquement à la porosité du sol, indépendamment du gradient hydraulique",
+        "À la porosité n, à la pression atmosphérique p et au volume V (Q = n×p×V)",
         "À la résistance au cisaillement du sol à l'état saturé",
         "À la teneur en matière organique du sol traversé par l'eau",
         "À la perméabilité k, au gradient hydraulique i et à la section A (Q = k×i×A)"
@@ -357,7 +357,7 @@ QDB[13] = {
       "q": "Le RQD (Rock Quality Designation) d'un massif rocheux est calculé à partir :",
       "opts": [
         "De la résistance à la compression simple mesurée sur les éprouvettes carottées",
-        "Du rapport entre la longueur cumulée des morceaux de carotte >10 cm et la longueur totale forée",
+        "De la part de la longueur forée formée de morceaux de carotte de plus de 10 cm",
         "Du nombre de coups obtenus au pénétromètre dynamique standard sur le site étudié",
         "De la profondeur du niveau de nappe phréatique rencontré pendant le forage"
       ],
@@ -394,7 +394,7 @@ QDB[13] = {
       "opts": [
         "Le clouage progressif du talus au fur et à mesure du terrassement",
         "L'assemblage de palplanches métalliques battues successivement",
-        "La projection de béton armé directement sur le front de taille",
+        "Le battage de palplanches métalliques emboîtées jusqu’au substratum",
         "Le bétonnage de panneaux dans une tranchée excavée sous boue de bentonite"
       ],
       "c": 3,
@@ -404,8 +404,8 @@ QDB[13] = {
       "uid": "fr-13-034",
       "q": "La technique du clouage d'un talus consiste à :",
       "opts": [
-        "Injecter un coulis de ciment pour créer un écran étanche continu",
-        "Insérer des inclusions passives dans le sol en place, au fur et à mesure du terrassement",
+        "Injecter un coulis de ciment pour créer un écran étanche continu sous le talus",
+        "Insérer des barres passives dans le sol au fur et à mesure du terrassement",
         "Rabattre la nappe phréatique pour réduire les pressions interstitielles",
         "Planter une végétation dont les racines stabilisent la pente"
       ],
@@ -417,7 +417,7 @@ QDB[13] = {
       "q": "Contrairement à la méthode traditionnelle (NATM), le tunnelier (TBM) :",
       "opts": [
         "Nécessite un soutènement en béton projeté après chaque volée d'abattage",
-        "Ne peut être utilisé que dans les massifs rocheux durs, jamais dans les sols meubles",
+        "Excave à l’explosif ; le soutènement est identique quels que soient la machine et le terrain",
         "Excave mécaniquement ; le mode de soutènement dépend du type de machine et du terrain",
         "Exclut tout suivi des convergences pendant le creusement"
       ],
@@ -442,7 +442,7 @@ QDB[13] = {
       "opts": [
         "10⁻⁹ à 10⁻⁷ m/s (silt argileux)",
         "10⁻¹ à 10⁻² m/s (gravier propre)",
-        "10⁻⁵ à 10⁻³ m/s (sable fin à moyen)",
+        "10⁻⁵ à 10⁻³ m/s (sable)",
         "10⁻¹² m/s (argile plastique compacte)"
       ],
       "c": 2,
@@ -464,7 +464,7 @@ QDB[13] = {
       "uid": "fr-13-039",
       "q": "L'essai triaxial CU avec mesure de la pression interstitielle donne :",
       "opts": [
-        "Uniquement la résistance non drainée Cu, sans distinction entre les phases de chargement",
+        "Les paramètres de compressibilité en conditions drainées, grâce à la mesure du tassement œdométrique",
         "Les paramètres en contraintes totales c et φ, obtenus sans mesure de la pression interstitielle",
         "Les paramètres de résistance en contraintes effectives, grâce à la mesure de pression interstitielle",
         "La perméabilité du sol, déduite du temps de consolidation observé pendant l'essai"
@@ -479,7 +479,7 @@ QDB[13] = {
         "La section du pieu multipliée par Cu, sans tenir compte du frottement latéral mobilisé",
         "La somme du frottement latéral (qs × périmètre × longueur) et de la résistance en pointe (qp × section)",
         "La masse volumique du béton utilisé pour couler le pieu foré",
-        "La résistance à la compression du béton uniquement, indépendamment de la nature du sol encaissant"
+        "Le produit du poids du pieu (γ × volume) et du module du béton (E), divisé par sa longueur (L)"
       ],
       "c": 1,
       "e": "La portance des pieux (EC7, fascicule 62) combine le frottement latéral et la résistance en pointe — dépend de la nature du sol et de la méthode de forage."
@@ -503,7 +503,7 @@ QDB[13] = {
         "Le sol comme un demi-espace élastique continu, où la déformation en un point dépend de tout le champ de contrainte environnant",
         "La rupture du sol en éléments finis, discrétisée en mailles tridimensionnelles couplées entre elles",
         "Le compactage des remblais par passes successives, sans lien avec la réaction élastique du sol sous une fondation chargée",
-        "Le sol comme un lit de ressorts indépendants caractérisés par un module de réaction ks — modèle simplifié critiqué"
+        "Le sol comme un lit de ressorts indépendants caractérisés par un module de réaction ks"
       ],
       "c": 3,
       "e": "Le module de réaction ks (kN/m³) = pression/tassement. Winkler ignore le couplage entre points de sol, contrairement au modèle Pasternak ou à la MEF."
@@ -513,9 +513,9 @@ QDB[13] = {
       "q": "Le coefficient de réactivité alcalis-granulats peut être évalué par :",
       "opts": [
         "Des essais d’expansion accélérés sur mortier et de performance sur béton",
-        "Uniquement par observation visuelle des fissures, sans essai en laboratoire",
+        "Des mesures de vitesse d’écoulement et de température du béton frais",
         "L'essai d'expansion libre, réalisé sans confinement ni contrôle de température",
-        "La mesure de la teneur en alcalins du ciment seul, sans tenir compte des granulats"
+        "Des essais de cisaillement sur le sol de fondation et sur les armatures"
       ],
       "c": 0,
       "e": "La combinaison des essais accéléré (détection rapide) et de performance (confirmation) est recommandée pour évaluer le potentiel réactif des granulats selon les normes actuelles."
@@ -539,7 +539,7 @@ QDB[13] = {
       "q": "L'essai Lugeon, réalisé en forage dans un massif rocheux, mesure :",
       "opts": [
         "La résistance en compression simple de la roche en place",
-        "L’absorption d’eau sous pression entre obturateurs",
+        "L’absorption d’eau sous pression du massif",
         "Le module de déformation de la roche par expansion d'une sonde",
         "La vitesse de propagation des ondes sismiques dans le massif"
       ],
@@ -553,7 +553,7 @@ QDB[13] = {
         "Le pieu tasse plus que le sol environnant, réduisant la charge reprise en pointe",
         "La nappe phréatique remonte au-dessus du niveau du terrain naturel",
         "Le pieu subit un effort de traction horizontale dû au vent",
-        "Le sol autour du pieu tasse plus que le pieu, sollicitant le fût en compression additionnelle"
+        "Le sol autour du pieu tasse plus que le pieu, ce qui le charge vers le bas"
       ],
       "c": 3,
       "e": "Quand le sol environnant (remblai en consolidation, argile molle) tasse davantage que le pieu, il entraîne le fût vers le bas par frottement, ajoutant une charge parasite à reprendre en pointe."
@@ -563,7 +563,7 @@ QDB[13] = {
       "q": "L'évaluation du risque de liquéfaction par la méthode simplifiée de Seed & Idriss compare :",
       "opts": [
         "La contrainte cyclique induite à la résistance cyclique du sol via SPT/CPT",
-        "La seule profondeur de la nappe à la profondeur de fondation prévue",
+        "La résistance du béton à la charge statique du bâtiment",
         "La granulométrie du sable à sa teneur en carbonate de calcium",
         "Le module pressiométrique EM à la pression limite pL mesurés au PMT"
       ],
@@ -576,7 +576,7 @@ QDB[13] = {
       "opts": [
         "La perméabilité du noyau argileux devient nulle sous l'effet du compactage",
         "Le tassement du remblai dépasse la revanche de sécurité de l'ouvrage",
-        "Des particules sont entraînées par l’écoulement, ce qui développe des conduits d’érosion interne",
+        "L’écoulement entraîne des particules et ouvre des conduits d’érosion",
         "La résistance au cisaillement chute sous l'effet des cycles de gel-dégel"
       ],
       "c": 2,
@@ -587,8 +587,8 @@ QDB[13] = {
       "q": "La pression de gonflement d'une argile expansive (essai oedométrique à volume constant) représente :",
       "opts": [
         "La pression de préconsolidation déterminée par la méthode de Casagrande",
-        "La pression nécessaire pour empêcher toute variation de volume lors de la remise en eau",
-        "La contrainte effective initiale in situ avant tout chargement",
+        "La pression qui empêche toute variation de volume à la remise en eau",
+        "La pression exercée par l’argile lors de son séchage complet à l’air libre",
         "La résistance au cisaillement non drainée mesurée en fin d'essai"
       ],
       "c": 1,
@@ -599,8 +599,8 @@ QDB[13] = {
       "q": "L'utilisation de géogrilles dans un remblai renforcé permet notamment de :",
       "opts": [
         "Mobiliser un renforcement par frottement, augmentant la résistance à la traction du massif",
-        "Remplacer entièrement le compactage soigné du matériau constitutif du corps du remblai",
-        "Réduire uniquement la perméabilité verticale mesurée au sein du corps du remblai",
+        "Accélérer le drainage par capillarité, réduisant la densité du massif",
+        "Cimenter chimiquement les grains, augmentant la perméabilité du massif",
         "Éliminer tout besoin de drainage interne au sein de l'ouvrage en terre renforcée"
       ],
       "c": 0,
@@ -612,8 +612,8 @@ QDB[13] = {
       "opts": [
         "La nature du matériau de fondation, béton armé ou non armé",
         "Le type d'essai en place utilisé, pressiomètre ou pénétromètre",
-        "La profondeur d'ancrage minimale imposée à toute fondation",
-        "L’application des facteurs partiels aux actions, paramètres et résistances"
+        "La couleur et la nature du béton des fondations",
+        "L’application de facteurs partiels aux actions et résistances"
       ],
       "c": 3,
       "e": "Les Design Approaches DA1, DA2 et DA3 de l'EC7 se distinguent par la façon dont les coefficients partiels sont appliqués — sur les actions, sur les propriétés des matériaux ou sur les résistances — et à quel stade du calcul."
@@ -623,7 +623,7 @@ QDB[13] = {
       "q": "En contexte karstique, la reconnaissance géotechnique doit particulièrement rechercher :",
       "opts": [
         "Des cavités et des zones fragilisées par dissolution",
-        "La seule présence de nappes phréatiques profondes dans le massif calcaire",
+        "Des coulées de lave et des filons",
         "La teneur en matière organique des sols superficiels du site",
         "La résistance au gel des matériaux de surface du terrain naturel"
       ],
@@ -682,9 +682,9 @@ QDB[13] = {
       "uid": "fr-13-057",
       "q": "La méthode des éléments finis (MEF) en géotechnique permet de :",
       "opts": [
-        "Uniquement calculer la stabilité des pentes par la méthode des tranches simplifiée",
+        "L’âge et l’origine des dépôts traversés",
         "Remplacer les essais en laboratoire par une simulation purement théorique du comportement du sol",
-        "Calculer la perméabilité des argiles à partir de leur seule granulométrie",
+        "La composition minéralogique des argiles",
         "Les contraintes et déformations d’un milieu discrétisé"
       ],
       "c": 3,
@@ -696,7 +696,7 @@ QDB[13] = {
       "opts": [
         "τ = Cu = constante, indépendante de la contrainte normale appliquée sur le plan de rupture",
         "τ = c' + σ'n × tan(φ') où c' est la cohésion effective et φ' l'angle de frottement effectif",
-        "τ = σn × tan(φ), sans terme de cohésion, valable uniquement pour les sols purement frottants",
+        "τ = c’ − σ’n × tan(φ’) où c’ est la cohésion effective et φ’ l’angle de dilatance du sol",
         "τ = E × γ, où E est le module d'Young et γ la déformation angulaire du sol"
       ],
       "c": 1,
@@ -707,8 +707,8 @@ QDB[13] = {
       "q": "Le facteur de sécurité d'une pente par la méthode de Bishop simplifiée est calculé :",
       "opts": [
         "En négligeant toutes les forces inter-tranches, comme dans la méthode de Fellenius",
-        "En analysant uniquement la tranche la plus critique, sans équilibre global de la pente",
-        "Par simulation numérique uniquement, sans découpage en tranches ni calcul analytique",
+        "Par un bloc rigide glissant sur un plan incliné dont on néglige le frottement à la base",
+        "Par le rapport entre la hauteur du talus et la profondeur de la nappe mesurée en forage",
         "Par une méthode de tranches satisfaisant l’équilibre des moments avec des hypothèses intertranches"
       ],
       "c": 3,
@@ -721,7 +721,7 @@ QDB[13] = {
         "Un tassement instantané sous charge, se produisant sans dissipation de la pression interstitielle",
         "Une expansion volumique sous charge, contraire au comportement normal des sols compressibles",
         "Un tassement continu après dissipation de la surpression interstitielle, décrit par le coefficient Cα",
-        "Une réduction de la perméabilité uniquement, sans variation de volume mesurable dans le temps"
+        "Un gonflement rapide pendant la montée de la pression interstitielle, décrit par le coefficient Cv"
       ],
       "c": 2,
       "e": "Cα = Δe / Δlog(t) — pour les tourbes et argiles organiques, la consolidation secondaire peut dépasser la primaire et se poursuivre pendant des décennies."
@@ -730,8 +730,8 @@ QDB[13] = {
       "uid": "fr-13-061",
       "q": "La méthode observationnelle en géotechnique (Peck 1969) consiste à :",
       "opts": [
-        "Concevoir sans calcul préalable, en s'appuyant uniquement sur l'expérience du chantier",
-        "Réaliser uniquement des essais en place, sans plan d'adaptation prédéfini en cas d'écart",
+        "Fixer la conception avant travaux, puis vérifier sa conformité par des mesures une fois l’ouvrage livré",
+        "Observer des ouvrages voisins déjà construits et en reproduire les dimensions sans reconnaissance du site",
         "Adapter la conception en cours de travaux en fonction des mesures d'auscultation et de scénarios prédéfinis",
         "Observer sans modifier le projet, même si les mesures révèlent un comportement défavorable"
       ],
@@ -742,7 +742,7 @@ QDB[13] = {
       "uid": "fr-13-062",
       "q": "La vitesse des ondes de cisaillement Vs est mesurée in situ par :",
       "opts": [
-        "Uniquement par l'essai SPT, corrélé empiriquement à la résistance au cisaillement",
+        "Les essais Proctor, CBR, Los Angeles et Micro-Deval",
         "Les essais MASW, SCPT, cross-hole et PS-logging en forage",
         "L'essai pressiométrique, qui mesure la déformabilité mais pas la vitesse des ondes",
         "L'essai de perméabilité Lefranc, réalisé en charge variable ou en charge constante"
@@ -771,7 +771,7 @@ QDB[13] = {
         "La résistance de la roche intacte rapportée à la contrainte principale in situ mesurée",
         "Le nombre de familles de discontinuités rapporté à l'état hydraulique de la nappe",
         "Le facteur de réduction lié aux contraintes in situ (SRF) du massif rocheux étudié",
-        "La rugosité des discontinuités relative à leur degré d'altération, conditionnant la résistance des joints"
+        "La rugosité des discontinuités relative à leur degré d’altération"
       ],
       "c": 3,
       "e": "Dans Q = (RQD/Jn)×(Jr/Ja)×(Jw/SRF), le rapport Jr/Ja (rugosité des joints sur altération des joints) contrôle directement la résistance au cisaillement mobilisable le long des discontinuités."
@@ -782,8 +782,8 @@ QDB[13] = {
       "opts": [
         "D'un critère de rupture purement frottant, sans notion d'état critique",
         "D’un modèle élastoplastique à écrouissage lié à l’état critique",
-        "D'une loi élastique linéaire, sans aucune composante plastique",
-        "Du seul indice de plasticité IP, mesuré par l'essai Atterberg"
+        "D’un modèle élastique linéaire à module constant",
+        "D’un modèle visqueux newtonien sans seuil"
       ],
       "c": 1,
       "e": "Le modèle Cam-Clay, fondateur de la mécanique des sols à l'état critique, définit une surface de charge qui évolue avec l'écrouissage volumique et converge vers la ligne d'état critique, couplant ainsi variation de volume et résistance au cisaillement."
@@ -795,7 +795,7 @@ QDB[13] = {
         "Un paramètre χ pondérant la succion matricielle selon le degré de saturation",
         "Une pression d'air systématiquement négligée devant la pression d'eau",
         "Un coefficient identique à celui utilisé pour les sols saturés classiques",
-        "La seule teneur en eau volumique, sans référence à la succion matricielle"
+        "Un paramètre χ pondérant la cohésion effective selon la taille des grains"
       ],
       "c": 0,
       "e": "Bishop (1959) généralise le principe de contrainte effective aux sols non saturés via σ' = (σ−ua) + χ(ua−uw), où χ (compris entre 0 et 1) pondère la contribution de la succion matricielle selon le degré de saturation."
@@ -818,8 +818,8 @@ QDB[13] = {
       "opts": [
         "Comme un continuum homogène équivalent, sans distinction entre particules",
         "Par des éléments distincts interagissant à leurs contacts",
-        "Uniquement par des équations de diffusion de la pression interstitielle",
-        "Par une discrétisation en éléments finis continus classiques"
+        "Par une grille fixe où circule un fluide visqueux",
+        "Par un milieu continu maillé en éléments finis"
       ],
       "c": 1,
       "e": "La DEM représente explicitement chaque particule et ses interactions de contact (normales, tangentielles, frottement), permettant de reproduire des phénomènes micromécaniques (chaînes de force, dilatance) inaccessibles aux modèles continus classiques."
@@ -828,8 +828,8 @@ QDB[13] = {
       "uid": "fr-13-069",
       "q": "Dans le stockage géologique profond de déchets radioactifs, les argilites hôtes sont étudiées via des modèles couplés THM pour :",
       "opts": [
-        "Évaluer uniquement leur résistance à la compression simple, sans effet thermique",
-        "Déterminer leur seule composition minéralogique par diffraction aux rayons X",
+        "Dater les fossiles, les argiles et les carbonates",
+        "Prévoir les séismes, les crues et les éruptions",
         "Mesurer leur perméabilité indépendamment de la température ambiante",
         "Coupler la température, la circulation de fluide et la déformation"
       ],
@@ -841,7 +841,7 @@ QDB[13] = {
       "q": "L'analyse de la réponse sismique de site en régime non-linéaire prend en compte :",
       "opts": [
         "La variation de rigidité et d’amortissement avec la déformation",
-        "Le maintien d’un module constant quel que soit le niveau de déformation",
+        "Le maintien d’une rigidité et d’un amortissement constants",
         "La hausse de la rigidité et la baisse de l’amortissement avec la déformation",
         "La variation de la composition minéralogique pendant la secousse"
       ],
@@ -855,7 +855,7 @@ QDB[13] = {
         "Remplacer intégralement les essais en place par des prédictions purement statistiques sans validation",
         "Estimer la variabilité des paramètres à partir d’observations disponibles",
         "Éliminer le besoin de reconnaissance géotechnique pour les projets de grande ampleur",
-        "Calculer directement les coefficients partiels de sécurité imposés par l'Eurocode 7"
+        "Calculer les coefficients partiels de sécurité imposés par l'Eurocode 7"
       ],
       "c": 1,
       "e": "Les méthodes d'apprentissage automatique (krigeage, forêts aléatoires, processus gaussiens) sont utilisées en recherche pour interpoler et prédire la variabilité spatiale des paramètres géotechniques à partir de données éparses, en appui — non en remplacement — des essais in situ et de laboratoire."
@@ -876,7 +876,7 @@ QDB[13] = {
       "uid": "fr-13-073",
       "q": "Les projections climatiques récentes concernant l'aléa retrait-gonflement des argiles (RGA) en France indiquent :",
       "opts": [
-        "Une extension probable des zones à aléa moyen/fort et une aggravation de la fréquence des sécheresses",
+        "Une extension des zones exposées et des sécheresses plus fréquentes",
         "Une diminution attendue du risque grâce à l'augmentation des précipitations hivernales",
         "Une disparition progressive du phénomène d'ici quelques décennies",
         "Un effet strictement neutre, la RGA étant indépendante des conditions climatiques"
@@ -888,7 +888,7 @@ QDB[13] = {
       "uid": "fr-13-074",
       "q": "La réponse sismique d'un site amplifie les ondes en :",
       "opts": [
-        "Augmentant uniquement la fréquence des ondes, sans modification de leur amplitude",
+        "Fonction du rapport entre la hauteur des bâtiments et la largeur des rues dans les quartiers denses",
         "Fonction du contraste d'impédance (ρ×Vs) entre le substratum rocheux et les dépôts meubles de surface",
         "Réduisant l'amplitude des ondes S par dissipation d'énergie dans les dépôts meubles",
         "Étant indépendante de la profondeur des dépôts et de la nature du substratum rocheux"
@@ -900,7 +900,7 @@ QDB[13] = {
       "uid": "fr-13-075",
       "q": "Le phénomène de quick clay dans les pays nordiques est dû à :",
       "opts": [
-        "Un excès de teneur en eau uniquement, sans modification de la structure minéralogique",
+        "À l’apport de sable éolien dans certaines tourbes très compressibles",
         "Une forte teneur en carbonates qui fragilise la structure floculée de l'argile",
         "Au lessivage de sels dans certaines argiles marines très sensibles",
         "Une structure laminée particulière héritée du dépôt glacio-lacustre initial"
@@ -913,7 +913,7 @@ QDB[13] = {
       "q": "L'analyse de Newmark pour les glissements cosismiques calcule :",
       "opts": [
         "La contrainte de cisaillement en rupture, indépendamment de l'accélération sismique appliquée",
-        "Le facteur de sécurité statique, calculé hors de toute sollicitation dynamique",
+        "Le volume de la masse instable en multipliant la magnitude du séisme par la distance à l’épicentre",
         "Les déplacements permanents cumulés en intégrant l'accélération sismique dépassant l'accélération critique Ac",
         "La saturation en eau au moment de la rupture, sans lien avec l'accélération du séisme"
       ],
@@ -937,7 +937,7 @@ QDB[13] = {
       "q": "L'approche numérique Material Point Method (MPM) est utilisée en géotechnique pour :",
       "opts": [
         "Les grandes déformations et déplacements des matériaux",
-        "Calculer uniquement les tassements élastiques, sans traiter les grandes déformations",
+        "Les écoulements lents dans des nappes captives",
         "Remplacer les essais de laboratoire par une simulation purement numérique du comportement",
         "Modéliser la perméabilité des roches fracturées à partir de leur réseau de fissures"
       ],
@@ -948,7 +948,7 @@ QDB[13] = {
       "uid": "fr-13-079",
       "q": "Le critère de Hoek-Brown pour la résistance des masses rocheuses est :",
       "opts": [
-        "τ = c + σn × tan(φ) uniquement, sans terme non-linéaire lié à la qualité du massif",
+        "σ’₁ = σ’₃ − σci × (mb × σ’₃/σci − s)^a, où mb, s, a dépendent de la température du massif rocheux",
         "σ'₁ = σ'₃ + σci × (mb × σ'₃/σci + s)^a, où mb, s, a dépendent de la qualité de la masse rocheuse (GSI)",
         "La contrainte de compression simple des roches intactes, mesurée en laboratoire sur éprouvette",
         "Une fonction linéaire de la pression de confinement, comme dans le critère de Mohr-Coulomb"
@@ -963,7 +963,7 @@ QDB[13] = {
         "L'abandon du calcul aux états limites au profit d'une approche purement déterministe",
         "La suppression des coefficients partiels, remplacés par un coefficient global unique",
         "Une classification plus simple des sols, réduite à deux catégories principales",
-        "Une prise en compte plus explicite de la fiabilité et de la connaissance du terrain"
+        "Une meilleure prise en compte de la fiabilité et du terrain"
       ],
       "c": 3,
       "e": "EC7 rev. 2024-2025 renforce l'approche probabiliste, simplifie les approches de calcul (de 3 à 2) et améliore la gestion des incertitudes géologiques."
@@ -997,7 +997,7 @@ QDB_EN[13] = {
       "opts": [
         "10⁻⁹ to 10⁻⁷ m/s (clayey silt)",
         "10⁻¹ to 10⁻² m/s (clean gravel)",
-        "10⁻⁵ to 10⁻³ m/s (fine to medium sand)",
+        "10⁻⁵ to 10⁻³ m/s (sand)",
         "10⁻¹² m/s (dense plastic clay)"
       ],
       "c": 2,
@@ -1040,9 +1040,9 @@ QDB_EN[13] = {
       "uid": "en-13-005",
       "q": "Core drilling in geotechnical practice provides:",
       "opts": [
-        "Only permeability parameters measured by Lefranc tests carried out as drilling proceeds",
+        "Absolute ages of the ground and measurements of regional seismic activity",
         "The visual characteristics of the ground and samples for laboratory tests",
-        "Future settlements directly, without requiring any calculation or additional laboratory tests",
+        "Future displacements of the structures and the exact duration of the works",
         "Compressive strength without additional tests, simply from visual observation of the core"
       ],
       "c": 1,
@@ -1085,9 +1085,9 @@ QDB_EN[13] = {
       "uid": "en-13-008",
       "q": "Standard NF P 94-500 structures geotechnical assignments into:",
       "opts": [
-        "G1: diagnosis; G2: supervision; G3: preliminary study; G4: design; G5: execution study and monitoring",
+        "G1: foundations; G2: earthworks; G3: tunnels; G4: dams; G5: roads and networks",
         "G1: preliminary study; G2: design; G3: execution study and monitoring; G4: supervision; G5: diagnosis",
-        "G1: topography; G2: hydrology; G3: sampling and laboratory tests; G4: earthworks; G5: foundations",
+        "G1: fine soils; G2: sands; G3: gravels; G4: soft rocks; G5: hard rocks",
         "G1: low risk; G2: moderate risk; G3: high risk and evacuation; G4: disaster; G5: reconstruction"
       ],
       "c": 1,
@@ -1115,10 +1115,10 @@ QDB_EN[13] = {
       "uid": "en-13-010",
       "q": "The natural angle of repose of a soil corresponds to:",
       "opts": [
-        "The internal friction angle φ' alone, without accounting for cohesion or the soil's moisture state",
+        "The maximum angle of a fault plane in a rock mass, depending on depth",
         "The maximum stable slope angle without support, depending on φ' and c'",
-        "45° for any soil, regardless of its grain size or water content",
-        "The slope at which water flows without ever entraining solid particles"
+        "The 45° angle formed by fine or coarse soil, dry or saturated, after stripping",
+        "The slope at which runoff begins to infiltrate the soil"
       ],
       "c": 1,
       "e": "For a purely frictional soil (c'=0), the stable slope angle ≈ φ'. Cohesion allows steeper slopes but these are not durable if saturated."
@@ -1161,7 +1161,7 @@ QDB_EN[13] = {
       "q": "Liquefaction of saturated sands under earthquake loading occurs when:",
       "opts": [
         "Effective stress suddenly increases under the effect of cyclic seismic vibrations",
-        "Cyclic excess pore pressures cancel out the effective stress (σ'=0) — the soil behaves like a liquid",
+        "Rising water pressure strongly reduces effective stress",
         "The soil's cohesion suddenly disappears under repeated cyclic shear",
         "The water table rises to fully saturate the shallow sand layer"
       ],
@@ -1175,10 +1175,10 @@ QDB_EN[13] = {
       "uid": "en-13-014",
       "q": "The finite element method (FEM) in geotechnics allows one to:",
       "opts": [
-        "Only calculate slope stability by the simplified method of slices",
+        "The age and origin of the deposits crossed",
         "Replace laboratory testing with a purely theoretical simulation of soil behavior",
-        "Calculate clay permeability from grain-size distribution alone",
-        "Calculate deformations and stresses in complex media in 2D/3D using nonlinear constitutive laws"
+        "The mineral composition of clays",
+        "Calculate deformations and stresses in complex media with nonlinear laws"
       ],
       "c": 3,
       "e": "FEM (software such as Plaxis, Abaqus, Phase2) is indispensable for coupled problems (deformation-consolidation) and complex geometries."
@@ -1205,7 +1205,7 @@ QDB_EN[13] = {
       "uid": "en-13-016",
       "q": "The CU triaxial test with pore pressure measurement gives:",
       "opts": [
-        "Only the undrained strength Cu, without distinguishing between loading phases",
+        "Compressibility parameters under drained conditions, from oedometer settlement measurements",
         "The total-stress parameters c and φ, obtained without pore pressure measurement",
         "Effective-stress strength parameters using pore-pressure measurements",
         "The soil permeability, deduced from the observed consolidation time during the test"
@@ -1220,7 +1220,7 @@ QDB_EN[13] = {
       "uid": "en-13-017",
       "q": "Site seismic response amplifies waves as a function of:",
       "opts": [
-        "Only increasing wave frequency, without any change in amplitude",
+        "The ratio between building height and street width in dense urban districts",
         "The impedance contrast (ρ×Vs) between the rock substratum and the overlying loose deposits",
         "Reducing S-wave amplitude by energy dissipation in the loose deposits",
         "Being independent of the depth of the deposits and the nature of the rock substratum"
@@ -1236,9 +1236,9 @@ QDB_EN[13] = {
       "q": "The bearing capacity of a bored concrete pile is calculated by:",
       "opts": [
         "The pile's cross-sectional area multiplied by Cu, without accounting for mobilized skin friction",
-        "The sum of the skin friction (qs × perimeter × length) and the end-bearing resistance (qp × cross-sectional area)",
+        "The sum of skin friction (qs × lateral area) and end-bearing resistance (qp × tip area)",
         "The unit weight of the concrete used to cast the bored pile",
-        "The compressive strength of the concrete alone, independent of the nature of the surrounding soil"
+        "The product of pile weight (γ × volume) and concrete modulus (E), divided by pile length (L)"
       ],
       "c": 1,
       "e": "Pile bearing capacity (EC7, fascicule 62) combines skin friction and end-bearing resistance — it depends on soil type and drilling method."
@@ -1250,7 +1250,7 @@ QDB_EN[13] = {
       "uid": "en-13-019",
       "q": "Designing a retaining wall in an urban environment requires checking:",
       "opts": [
-        "Mineralogy, fossil content and depositional age",
+        "Mineralogy, fossil content and depositional age of the fill",
         "Traffic flow, parking capacity and road signs",
         "Stability, structural resistance and acceptable movements",
         "Magnetic field, radioactivity and air humidity"
@@ -1282,7 +1282,7 @@ QDB_EN[13] = {
       "opts": [
         "τ = Cu = constant, independent of the normal stress applied on the failure plane",
         "τ = c' + σ'n × tan(φ') where c' is the effective cohesion and φ' the effective friction angle",
-        "τ = σn × tan(φ), with no cohesion term, valid only for purely frictional soils",
+        "τ = c' − σ'n × tan(φ') where c' is effective cohesion and φ' the dilation angle of the soil",
         "τ = E × γ, where E is Young's modulus and γ the angular strain of the soil"
       ],
       "c": 1,
@@ -1296,9 +1296,9 @@ QDB_EN[13] = {
       "q": "The safety factor of a slope by the simplified Bishop method is calculated by:",
       "opts": [
         "Neglecting all interslice forces, as in the Fellenius method",
-        "Analyzing only the most critical slice, without overall slope equilibrium",
-        "Purely numerical simulation, without dividing into slices or analytical calculation",
-        "Balancing resisting and driving forces on slices with correction for vertical interslice forces"
+        "By a rigid block sliding on an inclined plane whose basal friction is neglected",
+        "By the ratio of slope height to the water-table depth measured in boreholes",
+        "Balancing resisting and driving forces on slices, with interslice forces"
       ],
       "c": 3,
       "e": "Simplified Bishop (1955) assumes zero horizontal interslice forces — widely used because it gives accurate FS values for circular failures."
@@ -1313,7 +1313,7 @@ QDB_EN[13] = {
         "Instantaneous settlement under load, occurring without dissipation of pore pressure",
         "Volumetric expansion under load, contrary to the normal behavior of compressible soils",
         "Continuous settlement after dissipation of excess pore pressure, described by the coefficient Cα",
-        "Only a reduction in permeability, without any measurable volume change over time"
+        "Rapid swelling as pore pressure rises, described by the coefficient Cv"
       ],
       "c": 2,
       "e": "Cα = Δe / Δlog(t) — for peats and organic clays, secondary consolidation can exceed primary consolidation and continue for decades."
@@ -1325,8 +1325,8 @@ QDB_EN[13] = {
       "uid": "en-13-024",
       "q": "The observational method in geotechnics (Peck 1969) consists of:",
       "opts": [
-        "Designing without prior calculation, relying solely on construction-site experience",
-        "Carrying out only in situ tests, without a predefined contingency plan for deviations",
+        "Fix the design before works begin, then check compliance by measurements once the structure is delivered",
+        "Observe neighboring structures already built and copy their dimensions without site investigation",
         "Adapting the design during construction based on monitoring measurements and predefined scenarios",
         "Observing without modifying the project, even if measurements reveal unfavorable behavior"
       ],
@@ -1340,7 +1340,7 @@ QDB_EN[13] = {
       "uid": "en-13-025",
       "q": "Shear-wave velocity Vs is measured in situ by:",
       "opts": [
-        "Only the SPT test, empirically correlated to shear strength",
+        "Proctor, CBR, Los Angeles, and Micro-Deval tests",
         "MASW, SCPT, cross-hole, and PS-logging tests in boreholes",
         "The pressuremeter test, which measures deformability but not wave velocity",
         "The Lefranc permeability test, carried out under variable or constant head"
@@ -1355,7 +1355,7 @@ QDB_EN[13] = {
       "uid": "en-13-026",
       "q": "The quick clay phenomenon in Nordic countries is due to:",
       "opts": [
-        "Excess water content alone, without any change in mineralogical structure",
+        "Deposition of windblown sand in peat bogs, increasing the stiffness of the soil during thaw",
         "A high carbonate content that weakens the flocculated structure of the clay",
         "Post-glacial leaching of pore salt from marine clays, reducing their residual strength to nearly zero",
         "A distinctive laminated structure inherited from the original glacio-lacustrine deposition"
@@ -1386,7 +1386,7 @@ QDB_EN[13] = {
       "q": "Newmark analysis for co-seismic landslides calculates:",
       "opts": [
         "The shear stress at failure, independent of the applied seismic acceleration",
-        "The static safety factor, calculated with no dynamic loading",
+        "The volume of the unstable mass by multiplying earthquake magnitude by epicentral distance",
         "Accumulated sliding displacement above a critical acceleration",
         "The water saturation at the time of failure, unrelated to the earthquake's acceleration"
       ],
@@ -1401,8 +1401,8 @@ QDB_EN[13] = {
       "q": "Alkali-aggregate reaction (AAR) leads to:",
       "opts": [
         "Internal expansion of concrete by reaction between cement alkalis and reactive siliceous aggregates",
-        "Only a reduction in compressive strength, without any visible expansion or cracking of the concrete",
-        "Settlement of foundations due to progressive swelling of clays located directly beneath the raft",
+        "Early shrinkage of the concrete by evaporation of mixing water in contact with dry air",
+        "Settlement of foundations due to progressive swelling of clays located beneath the raft",
         "Accelerated carbonation of concrete by deep penetration of atmospheric CO₂ into the cement matrix"
       ],
       "c": 0,
@@ -1415,9 +1415,9 @@ QDB_EN[13] = {
       "uid": "en-13-030",
       "q": "A geotechnical investigation program for a 5,000 m² building must include:",
       "opts": [
-        "A single central borehole, sufficient regardless of the surface area or geological complexity",
+        "A program fixed at one borehole per floor, regardless of ground and loads",
         "A program adapted to geology, footprint, loads and project risks",
-        "Boreholes only at the corners, without covering the center of the building footprint",
+        "A program limited to the analysis of aerial photographs and the land register",
         "Boreholes every 100 m² systematically, regardless of local geological context"
       ],
       "c": 1,
@@ -1433,7 +1433,7 @@ QDB_EN[13] = {
         "The soil as a continuous elastic half-space, where deformation at a point depends on the entire surrounding stress field",
         "Soil failure discretized into coupled three-dimensional finite element meshes",
         "The compaction of embankments in successive lifts, unrelated to the elastic response of soil under a loaded foundation",
-        "The soil as a bed of independent springs characterized by a modulus of subgrade reaction ks — a simplified, criticized model"
+        "The soil as a bed of independent springs characterized by a modulus of subgrade reaction ks"
       ],
       "c": 3,
       "e": "The modulus of subgrade reaction ks (kN/m³) = pressure/settlement. Winkler ignores the coupling between points of soil, unlike the Pasternak model or FEM."
@@ -1461,7 +1461,7 @@ QDB_EN[13] = {
       "q": "The Material Point Method (MPM) numerical approach is used in geotechnics for:",
       "opts": [
         "Large material movements and deformations",
-        "Calculating only elastic settlements, without treating large deformations",
+        "Slow flow in confined aquifers",
         "Replacing laboratory tests with a purely numerical simulation of behavior",
         "Modeling the permeability of fractured rocks from their fracture network"
       ],
@@ -1475,7 +1475,7 @@ QDB_EN[13] = {
       "uid": "en-13-034",
       "q": "Since the tensile strength of rocks is ~10× lower than their compressive strength, underground excavations manage this through:",
       "opts": [
-        "The exclusive use of very strong rocks, avoiding any fractured rock mass",
+        "Heating of the rock mass, which turns compressive stresses into tensile stresses",
         "Increasing the tunnel cross-section, to reduce tensile stresses at the wall",
         "Using weaker explosive charges, to limit damage to the surrounding rock mass",
         "Support systems that convert tensile stresses into compressive stresses"
@@ -1490,7 +1490,7 @@ QDB_EN[13] = {
       "uid": "en-13-035",
       "q": "The Hoek-Brown criterion for rock mass strength is:",
       "opts": [
-        "τ = c + σn × tan(φ) only, with no nonlinear term related to rock mass quality",
+        "σ'₁ = σ'₃ − σci × (mb × σ'₃/σci − s)^a, where mb, s, a depend on rock-mass temperature",
         "σ'₁ = σ'₃ + σci × (mb × σ'₃/σci + s)^a, where mb, s, a depend on rock mass quality (GSI)",
         "The unconfined compressive strength of intact rock, measured in the laboratory on a specimen",
         "A linear function of confining pressure, as in the Mohr-Coulomb criterion"
@@ -1538,7 +1538,7 @@ QDB_EN[13] = {
         "The abandonment of limit-state design in favor of a purely deterministic approach",
         "The elimination of partial factors, replaced by a single global safety factor",
         "A simpler soil classification, reduced to two main categories",
-        "A reliability-based design approach and better harmonization with EC0/EC1 for geotechnical actions"
+        "Better consideration of reliability and ground conditions"
       ],
       "c": 3,
       "e": "EC7 rev. 2024-2025 strengthens the probabilistic approach, simplifies the design approaches (from 3 to 2), and improves the handling of geological uncertainty."
@@ -1550,10 +1550,10 @@ QDB_EN[13] = {
       "uid": "en-13-039",
       "q": "The concept of a pile's zone of influence means that:",
       "opts": [
-        "The pile has no influence on the soil beyond its tip, regardless of its length",
+        "The pile shields the surrounding soil, unloading neighboring piles",
         "The zone of influence is identical for all soil types, sandy or clayey",
         "The pile changes stresses in surrounding soil, affecting neighboring piles",
-        "The influence is purely vertical, with no lateral effect on neighboring piles"
+        "The pile densifies the soil below its tip, lifting neighboring piles"
       ],
       "c": 2,
       "e": "Pile group interactions (group efficiency factor η) reduce unit bearing capacity — this must be systematically accounted for in pile networks."
@@ -1566,9 +1566,9 @@ QDB_EN[13] = {
       "q": "The alkali-aggregate reactivity coefficient can be evaluated by:",
       "opts": [
         "Expansion tests on mortar and concrete",
-        "Only visual observation of cracking, without any laboratory test",
+        "Measurements of the flow rate and temperature of fresh concrete",
         "The free expansion test, carried out without confinement or temperature control",
-        "Measurement of the cement's alkali content alone, without regard to the aggregates"
+        "Shear tests on the foundation soil and on the reinforcement"
       ],
       "c": 0,
       "e": "The combination of the accelerated test (rapid detection) and the performance test (confirmation) is recommended for evaluating the reactive potential of aggregates under current standards."
@@ -1604,7 +1604,7 @@ QDB_EN[13] = {
       "q": "A shallow foundation transmits a building's loads:",
       "opts": [
         "To great depth, mainly through lateral friction along a buried shaft",
-        "Only to sound bedrock, regardless of its depth below natural ground level",
+        "To sound bedrock located at great depth, through long and slender elements",
         "Directly to the soil layers located near the surface, over a shallow depth",
         "Through a network of driven piles placed beneath the entire building"
       ],
@@ -1628,7 +1628,7 @@ QDB_EN[13] = {
       "q": "The water table refers to:",
       "opts": [
         "The upper surface of a water-saturated zone in the subsurface",
-        "An impermeable rock layer that prevents any water infiltration",
+        "An impermeable rock layer located beneath an aquifer",
         "An underground watercourse artificially channeled by humans",
         "The drainage network installed beneath a building's foundations"
       ],
@@ -1639,7 +1639,7 @@ QDB_EN[13] = {
       "uid": "en-13-046",
       "q": "A geotechnical investigation borehole is mainly used to:",
       "opts": [
-        "Inject concrete to directly reinforce the soil being drilled through",
+        "Inject concrete to reinforce the soil being drilled through",
         "Identify the nature of the ground at depth and collect samples",
         "Drain away surface runoff water present on the construction site",
         "Measure the subsurface temperature for geothermal use"
@@ -1654,7 +1654,7 @@ QDB_EN[13] = {
         "Its capacity to resist a pure tensile stress without failure",
         "Its permeability to water under a given pressure",
         "The maximum stress sustained in axial compression without confinement",
-        "Its natural moisture content before any oven drying"
+        "The tensile failure stress on a split disc"
       ],
       "c": 2,
       "e": "Rc, expressed in MPa, is the failure stress of a rock specimen subjected to simple axial compression, without lateral confinement — a basic parameter in rock mechanics."
@@ -1664,8 +1664,8 @@ QDB_EN[13] = {
       "q": "A slope becomes unstable when:",
       "opts": [
         "Its gradient is less than 5°, regardless of the nature of the ground in place",
-        "It is composed of sound rock, entirely free of any visible fracture",
-        "It bears no vegetation or surface drainage system",
+        "Resisting forces exceed driving forces along a bedding plane",
+        "The water table lies far below the potential failure surface",
         "The driving forces exceed the resisting forces along a failure surface"
       ],
       "c": 3,
@@ -1676,8 +1676,8 @@ QDB_EN[13] = {
       "q": "The allowable bearing capacity (admissible load) of a foundation soil corresponds to:",
       "opts": [
         "The load that the soil can support with a sufficient safety margin",
-        "The total weight of the building, applied without any safety margin",
-        "The maximum load that any type of concrete can transmit",
+        "The load that causes the soil to fail beneath the foundation",
+        "The maximum load carried by the footing concrete",
         "The minimum load required to start earthworks"
       ],
       "c": 0,
@@ -1687,10 +1687,10 @@ QDB_EN[13] = {
       "uid": "en-13-050",
       "q": "A tunnel excavated without a shield (traditional method) requires support to:",
       "opts": [
-        "Only to speed up the pace of site progress on any project",
+        "To ease ventilation and the removal of excavated material",
         "To prevent collapse of the walls and crown before the lining is built",
         "To reduce the amount of explosives used in each blasting round",
-        "To play a purely aesthetic role, with no real mechanical function"
+        "To improve the acoustics and lighting of the finished tunnel"
       ],
       "c": 1,
       "e": "Temporary support mechanically stabilizes the excavated walls and crown while the ground readjusts, before the final lining is installed."
@@ -1702,7 +1702,7 @@ QDB_EN[13] = {
       "q": "The Atterberg limits (liquid limit wL and plastic limit wP) make it possible to determine:",
       "opts": [
         "The permeability of a clayey soil as a function of its water content",
-        "The plasticity index from the two limits",
+        "The plasticity index PI = wL − wP, characteristic of a fine soil",
         "The uniaxial compressive strength of an indurated clay-rich rock",
         "The permeability coefficient k via a falling-head test"
       ],
@@ -1715,7 +1715,7 @@ QDB_EN[13] = {
       "opts": [
         "A clean, well-graded sand of low plasticity",
         "A gravel containing non-plastic fines",
-        "A clay of high plasticity, with wL greater than 50%",
+        "A clay with a liquid limit above 50%",
         "An organic silt of low plasticity"
       ],
       "c": 2,
@@ -1725,7 +1725,7 @@ QDB_EN[13] = {
       "uid": "en-13-053",
       "q": "The laboratory Proctor test determines:",
       "opts": [
-        "The optimum water content and the maximum dry density for compaction",
+        "The optimum water content and maximum dry density",
         "The liquid limit of a fine-grained, clayey soil",
         "The permeability of a compacted embankment measured in situ",
         "The undrained shear strength of a soft clay"
@@ -1737,10 +1737,10 @@ QDB_EN[13] = {
       "uid": "en-13-054",
       "q": "Darcy's law relates the flow rate Q in a soil:",
       "opts": [
-        "Only to the soil's porosity, independently of the hydraulic gradient",
+        "To porosity n, atmospheric pressure p, and volume V (Q = n×p×V)",
         "To the shear strength of the soil in the saturated state",
         "To the organic matter content of the soil through which the water flows",
-        "To the permeability k, the hydraulic gradient i and the cross-sectional area A (Q = k×i×A)"
+        "To permeability k, hydraulic gradient i and area A (Q = k×i×A)"
       ],
       "c": 3,
       "e": "Darcy's law (1856) describes laminar flow through a porous medium: the flow rate is proportional to the permeability, the hydraulic gradient and the cross-sectional area."
@@ -1750,7 +1750,7 @@ QDB_EN[13] = {
       "q": "The RQD (Rock Quality Designation) of a rock mass is calculated from:",
       "opts": [
         "The uniaxial compressive strength measured on cored specimens",
-        "The ratio between the cumulative length of core pieces >10 cm and the total length drilled",
+        "The share of drilled length made up of core pieces longer than 10 cm",
         "The number of blows obtained with the standard dynamic penetrometer at the site studied",
         "The depth of the water table level encountered during drilling"
       ],
@@ -1787,7 +1787,7 @@ QDB_EN[13] = {
       "opts": [
         "Progressive soil nailing of the slope as earthworks proceed",
         "The assembly of steel sheet piles driven in successively",
-        "Spraying reinforced concrete directly onto the excavation face",
+        "Driving interlocking steel sheet piles down to the bedrock",
         "Concreting panels in a trench excavated under bentonite slurry"
       ],
       "c": 3,
@@ -1797,8 +1797,8 @@ QDB_EN[13] = {
       "uid": "en-13-059",
       "q": "The soil nailing technique for a slope consists of:",
       "opts": [
-        "Injecting a cement grout to create a continuous watertight screen",
-        "Inserting passive inclusions into the soil in place, as earthworks proceed",
+        "Inject cement grout to create a continuous watertight barrier beneath the slope",
+        "Insert passive bars into the soil as excavation proceeds",
         "Lowering the water table to reduce pore water pressures",
         "Planting vegetation whose roots stabilize the slope"
       ],
@@ -1810,9 +1810,9 @@ QDB_EN[13] = {
       "q": "Unlike the traditional method (NATM), a tunnel boring machine (TBM):",
       "opts": [
         "Requires shotcrete support after each blasting round",
-        "Can only be used in hard rock masses, never in loose soils",
+        "Excavates by blasting; support is identical whatever the type of ground",
         "Excavates mechanically; support method depends on machine type and ground",
-        "Excludes any convergence monitoring during excavation"
+        "Excavates by hand; support is installed after the tunnel opens"
       ],
       "c": 2,
       "e": "Not all TBMs install segments, and operations are not necessarily simultaneous or continuous. Types notably include open machines and shields."
@@ -1836,7 +1836,7 @@ QDB_EN[13] = {
       "q": "The Lugeon test, carried out in a borehole in a rock mass, measures:",
       "opts": [
         "The uniaxial compressive strength of the rock in place",
-        "The rock mass’s water uptake during pressure injection between packers",
+        "The absorption of pressurized water by the rock mass",
         "The deformation modulus of the rock by expanding a probe",
         "The propagation velocity of seismic waves in the rock mass"
       ],
@@ -1860,7 +1860,7 @@ QDB_EN[13] = {
       "q": "The evaluation of liquefaction risk using the Seed & Idriss simplified method compares:",
       "opts": [
         "Cyclic demand with cyclic soil resistance",
-        "Only the depth of the water table to the planned foundation depth",
+        "Concrete strength to the static load of the building",
         "The particle size distribution of the sand to its calcium carbonate content",
         "The pressuremeter modulus EM to the limit pressure pL measured with the PMT"
       ],
@@ -1885,7 +1885,7 @@ QDB_EN[13] = {
       "opts": [
         "The preconsolidation pressure determined using the Casagrande method",
         "The pressure required to prevent any volume change upon rewetting",
-        "The initial in situ effective stress before any loading",
+        "The pressure exerted by the clay as it dries fully in open air",
         "The undrained shear strength measured at the end of the test"
       ],
       "c": 1,
@@ -1909,7 +1909,7 @@ QDB_EN[13] = {
       "opts": [
         "The nature of the foundation material, reinforced or plain concrete",
         "The type of in situ test used, pressuremeter or penetrometer",
-        "The minimum embedment depth imposed on any foundation type",
+        "The color and type of concrete used in foundations",
         "The stage at which partial factors apply to actions and resistances"
       ],
       "c": 3,
@@ -1920,7 +1920,7 @@ QDB_EN[13] = {
       "q": "In a karst context, the geotechnical investigation must particularly look for:",
       "opts": [
         "Dissolution cavities and weakened ground",
-        "Only the presence of deep water tables within the limestone mass",
+        "Lava flows and dikes",
         "The organic matter content of the site's surface soils",
         "The frost resistance of the natural ground's surface materials"
       ],
@@ -1948,7 +1948,7 @@ QDB_EN[13] = {
         "The strength of the intact rock relative to the measured in situ principal stress",
         "The number of discontinuity sets relative to the hydraulic condition of the water table",
         "The stress reduction factor (SRF) related to the in situ stresses of the rock mass studied",
-        "The roughness of the discontinuities relative to their degree of alteration, which governs joint strength"
+        "The roughness of discontinuities relative to their degree of alteration"
       ],
       "c": 3,
       "e": "In Q = (RQD/Jn)×(Jr/Ja)×(Jw/SRF), the ratio Jr/Ja (joint roughness number over joint alteration number) directly controls the shear strength mobilizable along discontinuities."
@@ -1957,10 +1957,10 @@ QDB_EN[13] = {
       "uid": "en-13-072",
       "q": "The Cam-Clay model (Roscoe, Schofield & Wroth) describes the behavior of normally consolidated clays based on:",
       "opts": [
-        "A linear elastic model linked to a constant modulus",
+        "A linear elastic model with constant modulus",
         "A hardening elastoplastic model linked to critical state",
         "A purely frictional model linked to a fixed failure angle",
-        "A viscous fluid model linked to flow velocity"
+        "A Newtonian viscous model without a yield point"
       ],
       "c": 1,
       "e": "The Cam-Clay model, foundational to critical state soil mechanics, defines a yield surface that evolves with volumetric hardening and converges toward the critical state line, thereby coupling volume change and shear strength."
@@ -1972,7 +1972,7 @@ QDB_EN[13] = {
         "A parameter χ weighting the matric suction according to the degree of saturation",
         "An air pressure systematically neglected relative to the water pressure",
         "A coefficient identical to the one used for conventional saturated soils",
-        "Only the volumetric water content, with no reference to matric suction"
+        "A parameter χ weighting effective cohesion according to grain size"
       ],
       "c": 0,
       "e": "Bishop (1959) generalizes the effective stress principle to unsaturated soils via σ' = (σ−ua) + χ(ua−uw), where χ (ranging between 0 and 1) weights the contribution of matric suction according to the degree of saturation."
@@ -1995,8 +1995,8 @@ QDB_EN[13] = {
       "opts": [
         "As an equivalent homogeneous continuum, without distinguishing particles",
         "As an assembly of particles interacting through contact laws and micromechanics",
-        "Only through pore pressure diffusion equations, ignoring particle contacts",
-        "Through a discretization into conventional continuum finite elements only"
+        "By a fixed grid through which a viscous fluid flows",
+        "By a continuum meshed with finite elements"
       ],
       "c": 1,
       "e": "DEM explicitly represents each particle and its contact interactions (normal, tangential, friction), making it possible to reproduce micromechanical phenomena (force chains, dilatancy) that are inaccessible to conventional continuum models."
@@ -2005,10 +2005,10 @@ QDB_EN[13] = {
       "uid": "en-13-076",
       "q": "In deep geological disposal of radioactive waste, host claystones are studied using coupled THM models to:",
       "opts": [
-        "Only evaluate their uniaxial compressive strength, without any thermal effect",
-        "Only determine their mineralogical composition by X-ray diffraction",
+        "Date the fossils, clays, and carbonates",
+        "Forecast earthquakes, floods, and eruptions",
         "Measure their permeability independently of the ambient temperature",
-        "Simulate the interactions between heat, fluid flow and mechanical deformation of the host rock"
+        "Simulate interactions between heat, fluid flow and deformation"
       ],
       "c": 3,
       "e": "Thermo-hydro-mechanical (THM) models couple the heat released by waste canisters, pore fluid flow and the deformation of the host rock (e.g., Callovo-Oxfordian claystone), a central issue in deep geological disposal research."
@@ -2018,7 +2018,7 @@ QDB_EN[13] = {
       "q": "Nonlinear site seismic response analysis takes into account:",
       "opts": [
         "The degradation of the shear modulus G and the increase in damping with strain",
-        "The constancy of the shear modulus G and of damping at any strain level",
+        "Constant stiffness and damping",
         "The increase in the shear modulus G and the decrease in damping with strain",
         "The change in mineral composition and grain density during shaking"
       ],
@@ -2053,7 +2053,7 @@ QDB_EN[13] = {
       "uid": "en-13-080",
       "q": "Recent climate projections regarding shrink-swell clay hazard (RGA) in France indicate:",
       "opts": [
-        "A likely extension of moderate-to-high hazard zones and a worsening frequency of droughts",
+        "An expansion of exposed areas and more frequent droughts",
         "An expected decrease in risk thanks to increased winter precipitation",
         "A gradual disappearance of the phenomenon within a few decades",
         "A strictly neutral effect, since RGA is independent of climatic conditions"

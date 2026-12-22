@@ -17,7 +17,7 @@ QDB[12] = {
       "q": "La teneur de coupure (cut-off grade) d'un gisement est définie par :",
       "opts": [
         "La teneur minimale en métal pour laquelle l'extraction est économiquement rentable",
-        "La teneur maximale jamais mesurée dans l'ensemble des échantillons prélevés sur le gisement",
+        "La teneur moyenne en métal mesurée sur l’ensemble des échantillons du gisement",
         "La teneur moyenne pondérée de l'ensemble du gisement, tous blocs confondus, sans considération économique",
         "La teneur minimale imposée uniformément par la norme de reporting JORC, quel que soit le contexte"
       ],
@@ -40,9 +40,9 @@ QDB[12] = {
       "uid": "fr-12-004",
       "q": "Le minerai de fer le plus exploité mondialement est :",
       "opts": [
-        "La limonite uniquement, un oxyhydroxyde de fer hydraté issu de l'altération météorique",
+        "La pyrite (FeS₂) et la marcassite (FeS₂), concentrées dans les filons hydrothermaux du Cénozoïque",
         "L'hématite (Fe₂O₃) et la magnétite (Fe₃O₄), concentrées dans les BIF (formations ferrifères) précambriens",
-        "La sidérite uniquement, un carbonate de fer présent dans certains bassins sédimentaires",
+        "L’olivine (Fe₂SiO₄) et le grenat (Fe₃Al₂Si₃O₁₂), concentrés dans les péridotites du manteau supérieur",
         "La pyrite (FeS₂), bien qu'elle soit surtout exploitée comme source de soufre et non de fer"
       ],
       "c": 1,
@@ -65,7 +65,7 @@ QDB[12] = {
       "q": "Le nickel est extrait de deux types de gisements principaux :",
       "opts": [
         "Sulfures magmatiques (ex. Sudbury, Norilsk) et latérites nickélifères (silicates oxydés en zone tropicale)",
-        "Des gisements porphyriques et des skarns exclusivement, liés à des intrusions granitiques différenciées",
+        "Porphyres (ex. Chuquicamata, Bingham) et évaporites potassiques (sels précipités en bassin fermé)",
         "Des formations ferrifères rubanées (BIF) et des évaporites, déposées dans des bassins sédimentaires anciens",
         "Des pegmatites granitiques et des placers alluviaux, concentrant le nickel par tri gravitaire"
       ],
@@ -88,10 +88,10 @@ QDB[12] = {
       "uid": "fr-12-008",
       "q": "La différence entre ressources et réserves minières est :",
       "opts": [
-        "Les ressources sont simplement plus grandes en tonnage que les réserves, sans autre différence de nature entre elles",
+        "Les ressources sont une sous-catégorie des réserves, limitée aux tonnages déjà extraits de la mine",
         "Les réserves désignent des ressources dont l'existence n'est pas encore confirmée par le forage d'exploration",
         "Les réserves sont une sous-catégorie des ressources, jugées économiquement et techniquement exploitables",
-        "Les ressources sont certifiées par un organisme indépendant, alors que les réserves ne sont qu'estimées en interne"
+        "Les ressources concernent les métaux, tandis que les réserves concernent les combustibles fossiles"
       ],
       "c": 2,
       "e": "La conversion ressources → réserves nécessite une étude de faisabilité démontrant la rentabilité technico-économique — différence fondamentale en finance minière."
@@ -124,10 +124,10 @@ QDB[12] = {
       "uid": "fr-12-011",
       "q": "La criticité du cobalt est exacerbée par :",
       "opts": [
-        "Sa rareté géochimique absolue dans la croûte terrestre, le cobalt étant l'un des métaux les moins abondants malgré une demande industrielle croissante",
-        "L'absence quasi totale de substituts techniques viables pour les cathodes NMC et NCA, aucune alternative n'égalant encore ses propriétés électrochimiques",
+        "Sa production dominée par l’Islande et la demande liée au ciment",
+        "Son extraction limitée au Chili et la demande liée aux engrais",
         "Sa très faible recyclabilité actuelle, la majorité des batteries usagées n'étant pas encore collectées ni traitées par des filières dédiées",
-        "Sa production concentrée à plus de 70% en RDC, exposant à des risques géopolitiques, couplée à la demande croissante des batteries VE malgré les chimies sans cobalt"
+        "Sa production concentrée en RDC et la demande liée aux batteries"
       ],
       "c": 3,
       "e": "La chimie LFP (sans cobalt) gagne du terrain, réduisant la dépendance, mais les batteries NMC restent dépendantes du Co pour l'aviation et l'automobile haut de gamme."
@@ -137,9 +137,9 @@ QDB[12] = {
       "q": "L'impact de l'automatisation et des mines autonomes sur la géologie minière est :",
       "opts": [
         "Une collecte de données en continu et une meilleure précision",
-        "Une augmentation généralisée des coûts d'exploration, sans gain mesurable en précision ou en sécurité",
+        "Une baisse du nombre de mesures et un suivi plus espacé",
         "Une réduction de la qualité des données géologiques collectées, faute de supervision humaine directe",
-        "L'élimination complète des géologues de terrain, désormais remplacés entièrement par des algorithmes"
+        "Une hausse de la teneur du minerai et du tonnage en place"
       ],
       "c": 0,
       "e": "Les foreuses autonomes, les camions télécommandés et les systèmes de contrôle des teneurs en temps réel transforment la pratique de la géologie minière. Précision : Une collecte de données en continu (drill hole logging, grade control) et une meilleure précision."
@@ -150,9 +150,9 @@ QDB[12] = {
       "uid": "fr-12-013",
       "q": "Dans un gisement métallifère, la différence entre le « minerai » et la « gangue » réside dans le fait que :",
       "opts": [
-        "Le minerai désigne l'ensemble de la roche extraite, gangue comprise, sans aucune distinction économique",
-        "Le minerai contient le(s) métal(aux) valorisable(s), la gangue regroupe les minéraux sans valeur économique associés",
-        "La gangue est systématiquement plus dense que le minerai, ce qui permet leur séparation par gravité uniquement",
+        "Le minerai désigne la roche encore en place, la gangue désigne la même roche une fois extraite et broyée",
+        "Le minerai contient les métaux valorisables, la gangue regroupe les minéraux sans valeur économique associés",
+        "Le minerai contient les minéraux légers, la gangue regroupe les minéraux denses récupérés par gravité",
         "Le minerai est un terme réservé aux métaux précieux, la gangue s'appliquant à tous les autres métaux"
       ],
       "c": 1,
@@ -175,9 +175,9 @@ QDB[12] = {
       "q": "Sur le plan géologique, un minéral se distingue d'une roche car :",
       "opts": [
         "Un minéral est un solide naturel de composition chimique définie, une roche est un assemblage de minéraux",
-        "Une roche est toujours composée d'un seul type de minéral, contrairement au minerai qui en contient plusieurs",
+        "Un minéral est un assemblage de roches microscopiques, une roche est un solide de formule chimique définie",
         "Un minéral ne peut exister qu'à l'état liquide avant sa cristallisation, contrairement à la roche solide",
-        "Une roche désigne uniquement les formations sédimentaires, un minéral les formations magmatiques"
+        "Un minéral se forme dans un magma, une roche se forme par dépôt de particules dans l’eau"
       ],
       "c": 0,
       "e": "Un minéral est une espèce chimique naturelle à structure cristalline définie (ex. quartz, SiO₂) ; une roche est un agrégat naturel de un ou plusieurs minéraux (ex. granite = quartz + feldspaths + micas)."
@@ -200,7 +200,7 @@ QDB[12] = {
       "opts": [
         "De la couleur du minerai en surface, un critère visuel utilisé historiquement par les mineurs",
         "De la profondeur du gisement et du ratio de découverture",
-        "Uniquement de la nature juridique du permis minier accordé par l'État concerné",
+        "De la couleur du minerai et de son âge",
         "De la température moyenne annuelle du site, qui conditionne le type de machinerie utilisable"
       ],
       "c": 1,
@@ -222,10 +222,10 @@ QDB[12] = {
       "uid": "fr-12-019",
       "q": "Sur le terrain, un géologue distingue deux minéraux visuellement proches principalement grâce à :",
       "opts": [
-        "Leur âge de formation, mesuré directement à l'œil nu sans analyse de laboratoire",
+        "Des propriétés comme l’âge isotopique, la teneur en traces et la structure atomique",
         "Des propriétés comme la dureté, le clivage, l'éclat et la densité, testables simplement sur place",
         "Leur teneur exacte en métal, calculée instantanément sans passer par un laboratoire",
-        "Leur position stratigraphique uniquement, indépendamment de toute observation minéralogique"
+        "Des propriétés comme la position stratigraphique, l’altitude et l’orientation du relief"
       ],
       "c": 1,
       "e": "La dureté (échelle de Mohs), le clivage, l'éclat et la densité sont des propriétés physiques simples permettant une identification minéralogique rapide sur le terrain, avant confirmation en laboratoire."
@@ -246,9 +246,9 @@ QDB[12] = {
       "uid": "fr-12-021",
       "q": "La teneur (grade) d'un gisement s'exprime généralement :",
       "opts": [
-        "Toujours en pourcentage (%), quel que soit le métal considéré, du fer à l'or",
+        "En g/t pour les métaux de base (Cu, Zn, Pb) et en pourcentage pour les métaux précieux",
         "En pourcentage pour les métaux de base (Cu, Zn, Pb) et en g/t ou ppm pour les métaux précieux",
-        "Uniquement en tonnes de métal contenu, sans référence au tonnage total de minerai",
+        "En tonnes de métal pour les métaux de base et en onces par an pour les métaux précieux",
         "En carats, une unité réservée aux gisements diamantifères mais étendue à tous les métaux"
       ],
       "c": 1,
@@ -258,9 +258,9 @@ QDB[12] = {
       "uid": "fr-12-022",
       "q": "Un métal dit « natif » comme l'or natif ou le cuivre natif désigne :",
       "opts": [
-        "Un métal extrait exclusivement de gisements situés dans le pays qui le consomme, sans importation",
+        "Un métal extrait et transformé dans le pays même où se trouve le gisement, sans importation",
         "Un métal présent dans la nature sous forme d'élément pur, non combiné chimiquement à d'autres éléments",
-        "Un métal obtenu uniquement par recyclage, sans étape d'extraction minière primaire",
+        "Un métal purifié en usine jusqu’à plus de 99,9 %, par électrolyse d’un concentré",
         "Un métal dont la teneur dépasse systématiquement 90% dans la roche encaissante"
       ],
       "c": 1,
@@ -272,7 +272,7 @@ QDB[12] = {
       "opts": [
         "Les rifts continentaux, où l'amincissement crustal favorise la remontée de magmas basaltiques peu différenciés",
         "Les dorsales médio-océaniques, par circulation hydrothermale de l'eau de mer dans la croûte océanique nouvellement formée",
-        "Les arcs magmatiques de subduction, par hydrothermalisme lié à la mise en place d'intrusions porphyriques peu profondes",
+        "Les arcs magmatiques de subduction, autour d’intrusions porphyriques peu profondes",
         "Les plateformes carbonatées, par dolomitisation tardive des calcaires sous l'effet de saumures magnésiennes"
       ],
       "c": 2,
@@ -306,8 +306,8 @@ QDB[12] = {
       "uid": "fr-12-026",
       "q": "Les minéraux critiques pour la transition énergétique comprennent :",
       "opts": [
-        "Uniquement le lithium, seul métal reconnu comme critique pour les technologies de la transition énergétique",
-        "Le cuivre et le fer exclusivement, considérés comme les seuls métaux réellement stratégiques",
+        "H, He, C, N, O, Ne, Cl, Ar",
+        "Hg, As, Tl, Cd, Ra, Po, Rn, At",
         "Li, Co, Ni, Mn, Te, Se, Nd, Dy",
         "L'or et l'argent, principalement utilisés pour leurs propriétés de conduction dans l'électronique de pointe"
       ],
@@ -357,9 +357,9 @@ QDB[12] = {
       "q": "La classification génétique des gisements hydrothermaux de Lindgren distingue notamment les gisements :",
       "opts": [
         "Épithermaux, mésothermaux et hypothermaux",
-        "Primaires et secondaires uniquement, selon qu'ils dérivent ou non de l'altération d'un gisement préexistant",
+        "Alluvionnaires, éluvionnaires et latéritiques",
         "Continentaux et océaniques, selon la nature de la croûte dans laquelle circulent les fluides minéralisateurs",
-        "Précambriens et phanérozoïques, une distinction fondée uniquement sur l'âge de mise en place du gisement"
+        "Orthomagmatiques, évaporitiques et houillers"
       ],
       "c": 0,
       "e": "Lindgren a classé les gisements hydrothermaux selon la profondeur et la température de formation : épithermal (proche surface, <200°C), mésothermal, hypothermal (profond, >300-500°C). Précision : Épithermaux (peu profonds, T basse), mésothermaux (profondeur/T intermédiaires) et hypothermaux (profonds, T élevée)."
@@ -369,7 +369,7 @@ QDB[12] = {
       "q": "Un skarn est un gisement qui se forme par :",
       "opts": [
         "Un métasomatisme de contact entre une intrusion magmatique chaude et une roche carbonatée encaissante",
-        "Une simple recristallisation métamorphique régionale de calcaires sans apport de fluides externes",
+        "Un dépôt de sulfures sur le plancher océanique autour d’un évent hydrothermal de dorsale",
         "Une sédimentation chimique directe de silicates calciques dans un bassin marin peu profond",
         "Un transport et un tri gravitaire de minéraux denses dans un cours d'eau à fort courant"
       ],
@@ -380,7 +380,7 @@ QDB[12] = {
       "uid": "fr-12-032",
       "q": "Lors d'une campagne de prospection géochimique, une anomalie détectée dans les sédiments de ruisseau (stream sediments) correspond à :",
       "opts": [
-        "Une anomalie primaire, directement liée à la roche mère minéralisée sans aucun transport",
+        "Une anomalie primaire, liée à la roche minéralisée en place, avant toute altération",
         "Une anomalie secondaire, résultant de l'érosion et du transport de matériel issu d'une source amont",
         "Un artefact de mesure systématiquement lié à une contamination du matériel d'échantillonnage",
         "Une mesure géophysique de résistivité, réalisée par contact direct des électrodes avec le sédiment"
@@ -404,9 +404,9 @@ QDB[12] = {
       "uid": "fr-12-034",
       "q": "En géologie minière, on distingue les minéralisations « disséminées », « en stockwork » et « massives » selon :",
       "opts": [
-        "L'âge relatif de mise en place, les disséminées étant toujours plus anciennes que les massives",
+        "L’âge de la minéralisation, du Précambrien pour les disséminées au Cénozoïque pour les massives",
         "La texture et la proportion de minéraux utiles dans la roche hôte, du grain isolé au sulfure massif",
-        "Uniquement la profondeur du gisement, les massives se trouvant toujours en surface",
+        "La profondeur du gisement, de la surface pour les massives au manteau pour les disséminées",
         "La composition chimique exclusive en cuivre pour les disséminées et en or pour les massives"
       ],
       "c": 1,
@@ -417,7 +417,7 @@ QDB[12] = {
       "q": "Les pegmatites granitiques riches en spodumène, columbo-tantalite ou béryl se forment par :",
       "opts": [
         "Cristallisation résiduelle d'un magma granitique riche en fluides et en éléments incompatibles en fin d'évolution",
-        "Précipitation hydrothermale basse température dans des failles tardives sans lien avec un magma granitique",
+        "Précipitation à basse température d’une saumure évaporitique pauvre en éléments incompatibles",
         "Altération supergène de granites préexistants sous climat tempéré humide pendant plusieurs millions d'années",
         "Sédimentation détritique de minéraux légers triés par le vent dans des environnements désertiques"
       ],
@@ -431,7 +431,7 @@ QDB[12] = {
         "Une région administrative définie par un État pour délivrer les permis miniers sur son territoire",
         "Une région géologique regroupant plusieurs gisements d'un même type, liés à un contexte géodynamique commun",
         "Un gisement unique de très grande taille, considéré comme représentatif de tout un continent",
-        "Une zone où seule l'exploration géophysique est autorisée, sans forage direct sur le terrain"
+        "Une zone administrative délivrant des permis miniers selon des règles communes à plusieurs pays"
       ],
       "c": 1,
       "e": "Une province métallogénique regroupe des gisements apparentés génétiquement (même contexte géodynamique, même époque), comme la ceinture des porphyres cuprifères des Andes."
@@ -464,10 +464,10 @@ QDB[12] = {
       "uid": "fr-12-039",
       "q": "Lors de l'altération latéritique intense d'une roche, les éléments comme Al, Fe et Ti s'enrichissent relativement car :",
       "opts": [
-        "Ils précipitent en premier depuis un fluide hydrothermal profond avant tout contact avec l'atmosphère",
+        "Ils sont chimiquement très mobiles en surface et sont apportés par les eaux de pluie depuis les sols voisins",
         "Ils sont chimiquement peu mobiles en conditions de surface, contrairement à Ca, Na, Mg et Si qui sont lessivés",
         "Ils sont apportés en excès par les eaux météoriques depuis les roches situées en amont du profil",
-        "Ils constituent l'essentiel de la roche mère initiale, sans changement de proportion lors de l'altération"
+        "Ils sont absorbés par les racines des plantes, qui les concentrent sous forme de carbonates solubles"
       ],
       "c": 1,
       "e": "En climat tropical, les éléments peu solubles (Al, Fe, Ti) restent en place et s'enrichissent relativement tandis que Ca, Na, Mg, K et Si, plus mobiles, sont lessivés — mécanisme à l'origine des latérites et bauxites."
@@ -476,10 +476,10 @@ QDB[12] = {
       "uid": "fr-12-040",
       "q": "Les ressources minérales de classe Inferred selon le code JORC correspondent à :",
       "opts": [
-        "Des ressources entièrement forées selon une maille serrée, jugées prêtes pour une extraction immédiate",
+        "Des ressources estimées avec forte confiance géologique, déjà converties en réserves prouvées",
         "Des ressources estimées avec faible confiance géologique, à convertir en Indicated par davantage de forages",
         "Des réserves prouvées, converties après une étude de faisabilité démontrant leur rentabilité économique",
-        "Des ressources purement hypothétiques, estimées sans aucun forage ni échantillonnage sur le terrain"
+        "Des ressources déjà extraites et stockées en surface, en attente de traitement en usine"
       ],
       "c": 1,
       "e": "La hiérarchie est Inferred → Indicated → Measured → Probable Reserves → Proven Reserves selon la densité des données géologiques."
@@ -489,7 +489,7 @@ QDB[12] = {
       "q": "L'enrichissement supergène d'un porphyre cuivre amplifie les teneurs en :",
       "opts": [
         "Cu dans la zone d'enrichissement sous le chapeau de fer",
-        "Le fer et le manganèse uniquement, lessivés puis reprécipités sous forme d'oxydes secondaires",
+        "K et Na dans la zone lessivée au-dessus de la nappe",
         "L'or et l'argent en profondeur, concentrés par des fluides magmatiques tardifs indépendants",
         "Le molybdène dans la zone d'oxydation superficielle, sous forme de molybdite jaune pâle"
       ],
@@ -512,10 +512,10 @@ QDB[12] = {
       "uid": "fr-12-043",
       "q": "La lixiviation en tas (heap leach) pour les minerais d'or à faible teneur consiste à :",
       "opts": [
-        "Fondre directement le minerai brut dans un haut fourneau sans étape préalable de dissolution chimique",
+        "Chauffer une pile de minerai concassé dans un four rotatif volatilisant l’or, récupéré par condensation",
         "Arroser une pile de minerai concassé avec une solution cyanurée dissolvant l'or, récupéré par électrolyse",
         "Flotter les particules d'or à l'aide de tensioactifs et de collecteurs, comme pour les minerais sulfurés",
-        "Concentrer l'or uniquement par gravimétrie, en exploitant sa densité élevée sans dissolution chimique"
+        "Laver une pile de minerai concassé avec de l’eau douce entraînant l’or, récupéré par tamisage"
       ],
       "c": 1,
       "e": "Au + 2CN⁻ + ½O₂ + H₂O → [Au(CN)₂]⁻ + OH⁻. Économique pour les gisements à 0,3–1 g/t Au."
@@ -524,8 +524,8 @@ QDB[12] = {
       "uid": "fr-12-044",
       "q": "La réhabilitation d'un site minier après fermeture doit gérer en priorité :",
       "opts": [
-        "Uniquement la revégétation de surface des zones perturbées, sans traitement des eaux d'exhaure",
-        "Uniquement le démantèlement des infrastructures abandonnées, sans suivi de la qualité des eaux",
+        "La construction de logements et de routes sur les anciennes plateformes de forage",
+        "La reprise de l’exploration géophysique et des sondages autour de la fosse",
         "La vente des équipements résiduels et des installations de traitement encore en état de marche",
         "Le drainage minier acide des stériles sulfurés et la contamination des eaux souterraines et de surface"
       ],
@@ -536,10 +536,10 @@ QDB[12] = {
       "uid": "fr-12-045",
       "q": "L'estimation des réserves selon NI 43-101 requiert :",
       "opts": [
-        "Uniquement l'accord formel des actionnaires majoritaires, sans validation technique indépendante",
+        "Un accord écrit des actionnaires avec engagement d’achat du métal",
         "Une certification gouvernementale renouvelée chaque année par l'autorité minière nationale",
         "Un rapport technique signé par une Qualified Person accréditée avec méthodologie documentée",
-        "Un audit financier réalisé par une banque d'investissement, sans expertise géologique requise"
+        "Un audit financier signé par une banque avec garantie de rentabilité"
       ],
       "c": 2,
       "e": "La QP (géologue ou ingénieur certifié) assume la responsabilité professionnelle de l'exactitude des estimations de ressources/réserves."
@@ -548,8 +548,8 @@ QDB[12] = {
       "uid": "fr-12-046",
       "q": "Les minéraux de terres rares dans les carbonatites se concentrent par :",
       "opts": [
-        "Une différenciation hydrothermale tardive uniquement, sans lien avec la cristallisation du magma carbonatitique",
-        "Une altération latéritique tropicale uniquement, indépendante de tout processus magmatique primaire",
+        "La fusion partielle d’argiles enrichissant le résidu solide en HREE, précipitant quartz et kaolinite",
+        "Le tri mécanique par les vagues enrichissant les plages en LREE, déposant halite et gypse",
         "Une compaction diagénétique progressive des sédiments, comparable à celle des roches détritiques classiques",
         "La cristallisation fractionnée enrichissant le liquide résiduel en LREE, précipitant bastnäsite et monazite"
       ],
@@ -562,8 +562,8 @@ QDB[12] = {
       "opts": [
         "Elle augmente artificiellement le volume de minerai disponible sans conséquence sur sa teneur moyenne",
         "Elle dilue la teneur du minerai extrait avec du stérile, réduisant le grade et la récupération métallurgique",
-        "Elle réduit uniquement les coûts de traitement en usine, sans impact sur les revenus métalliques",
-        "Elle n'affecte en rien les réserves évaluées, celles-ci restant fixées dès l'étude de faisabilité"
+        "Elle ajoute de l’eau au minerai extrait, augmentant son grade et réduisant le coût du transport",
+        "Elle laisse en place le minerai pauvre, augmentant la teneur du minerai envoyé à l’usine"
       ],
       "c": 1,
       "e": "Une dilution de 15–20% peut rendre un gisement marginal non rentable. Le contrôle géologique de l'exploitation (blast design, sélectivité) minimise la dilution."
@@ -572,7 +572,7 @@ QDB[12] = {
       "uid": "fr-12-048",
       "q": "Le cadre PERC harmonise :",
       "opts": [
-        "Uniquement les normes environnementales applicables aux sites d'extraction situés sur le territoire de l'Union européenne",
+        "Les normes de sécurité des engins miniers en Europe, alignées avec les règles du transport routier",
         "Les normes de sécurité des mines européennes, en fixant des seuils communs d'exposition professionnelle aux poussières",
         "Les taxes minières des pays membres, en proposant un taux harmonisé de redevances sur l'extraction de substances",
         "Les standards de reporting des ressources/réserves en Europe, alignés avec les codes JORC et NI 43-101"
@@ -589,7 +589,7 @@ QDB[12] = {
         "Argillique avancée → propylitique → phyllique → potassique, dans cet ordre depuis le pluton",
         "Potassique → phyllique/séricitique → argillique → propylitique en périphérie",
         "Propylitique au cœur du système, suivie d'une zone phyllique, puis potassique en périphérie distale",
-        "Une seule zone d'altération uniforme, sans variation minéralogique entre le centre et la périphérie"
+        "Propylitique → argillique → phyllique/séricitique → potassique en périphérie"
       ],
       "c": 1,
       "e": "La zone potassique (biotite, feldspath K, souvent minéralisée en Cu-Mo) est centrale, entourée par la phyllique (séricite-quartz-pyrite), puis l'argillique, avec la propylitique (chlorite-épidote) en périphérie distale."
@@ -600,8 +600,8 @@ QDB[12] = {
       "opts": [
         "Leur profondeur de formation, les high-sulfidation se formant systématiquement plus profondément que les low-sulfidation",
         "L'acidité et l'état d'oxydation des fluides : adulaire-séricite pour LS contre alunite-kaolinite pour HS",
-        "Leur âge géologique, les low-sulfidation étant exclusivement précambriens et les high-sulfidation phanérozoïques",
-        "La présence exclusive d'or dans les LS et d'argent exclusivement dans les HS"
+        "L’âge et la profondeur des intrusions : précambriennes pour LS contre cénozoïques pour HS",
+        "La nature du métal et de la roche hôte : or dans les calcaires pour LS contre argent dans les grès pour HS"
       ],
       "c": 1,
       "e": "Les LS dérivent de fluides quasi-neutres, peu oxydés (assemblage adulaire-séricite) ; les HS de fluides magmatiques acides et oxydés proches du volcan, produisant alunite et kaolinite par lessivage acide."
@@ -612,8 +612,8 @@ QDB[12] = {
       "opts": [
         "Un grenat andraditique proche de l'intrusion, cédant la place à un pyroxène plus riche en fer vers l'extérieur",
         "Une absence totale de zonation, les minéraux calciques se répartissant de façon aléatoire dans le skarn",
-        "Une zone à quartz-séricite au contact, sans aucun silicate calcique associé au skarn",
-        "Une concentration exclusive de sulfures de cuivre au contact, sans silicate calcique associé"
+        "Un assemblage à quartz et séricite proche de l’intrusion, cédant la place à un feldspath potassique vers l’extérieur",
+        "Un mélange de gypse et d’halite proche de l’intrusion, cédant la place à un charbon plus mature vers l’extérieur"
       ],
       "c": 0,
       "e": "Les skarns cuprifères montrent typiquement un grenat grossulaire-andradite proche du pluton (plus oxydant) évoluant vers un pyroxène (hédenbergite-diopside) plus riche en Fe vers l'encaissant, les sulfures se déposant en phase rétrograde."
@@ -622,10 +622,10 @@ QDB[12] = {
       "uid": "fr-12-052",
       "q": "L'analyse des isotopes stables du soufre (δ³⁴S) dans les sulfures d'un gisement permet principalement de :",
       "opts": [
-        "Dater directement l'âge absolu de cristallisation du minéral sulfuré analysé",
+        "Dater l'âge absolu de cristallisation du minéral sulfuré analysé",
         "Mesurer la teneur exacte en métal du gisement sans passer par une analyse chimique classique",
         "Contraindre l'origine du soufre impliqué dans la minéralisation",
-        "Déterminer uniquement la profondeur d'érosion actuelle du gisement depuis sa formation"
+        "Mesurer la vitesse d’érosion du gisement depuis sa mise en place"
       ],
       "c": 2,
       "e": "Le δ³⁴S varie selon la source du soufre : proche de 0‰ pour un soufre magmatique mantellique, très variable pour un soufre d'origine bactérienne (réduction des sulfates), permettant de tracer les processus métallogéniques. Précision : Contraindre l'origine du soufre (magmatique, sédimentaire, bactérienne) impliqué dans la minéralisation."
@@ -646,8 +646,8 @@ QDB[12] = {
       "uid": "fr-12-054",
       "q": "La méthode géophysique de polarisation induite (PI/IP) est particulièrement adaptée à la détection de :",
       "opts": [
-        "Sulfures disséminés en faible proportion, grâce à leur effet de chargeabilité électrique caractéristique",
-        "Anomalies gravimétriques associées à des corps massifs de très forte densité uniquement",
+        "Sulfures disséminés en faible proportion, grâce à leur forte chargeabilité électrique",
+        "Cavités souterraines vides, grâce à leur très faible densité par rapport à l’encaissant",
         "Structures profondes dépassant 10 km, inaccessibles aux autres méthodes électriques",
         "Variations de susceptibilité magnétique liées à la présence de magnétite dans l'encaissant"
       ],
@@ -659,7 +659,7 @@ QDB[12] = {
       "q": "Une courbe teneur-tonnage (grade-tonnage curve), construite à partir du modèle de blocs d'un gisement, sert à :",
       "opts": [
         "L’effet de la teneur de coupure sur tonnage et teneur moyenne",
-        "Calculer directement le prix de vente futur du métal sur les marchés internationaux",
+        "Calculer le prix de vente futur du métal sur les marchés internationaux",
         "Déterminer la durée de vie exacte de la mine indépendamment du rythme de production choisi",
         "Mesurer la variance d'estimation du krigeage utilisé pour construire le modèle de blocs"
       ],
@@ -670,10 +670,10 @@ QDB[12] = {
       "uid": "fr-12-056",
       "q": "La datation U-Pb sur zircon des intrusions porphyriques minéralisées permet notamment de :",
       "opts": [
-        "Mesurer directement la teneur en cuivre de l'intrusion sans passer par un échantillonnage du minerai",
+        "Mesurer la teneur en cuivre de l'intrusion sans passer par un échantillonnage du minerai",
         "Contraindre précisément l'âge de mise en place du magma associé à la minéralisation",
         "Déterminer la profondeur de mise en place de l'intrusion sans autre donnée pétrologique",
-        "Remplacer entièrement les méthodes de datation Re-Os utilisées sur les sulfures associés"
+        "Mesurer la température de dépôt des sulfures associés à la minéralisation"
       ],
       "c": 1,
       "e": "Le système U-Pb sur zircon, peu sensible à la réouverture thermique, donne l'âge de cristallisation du magma porphyrique — souvent complété par la datation Re-Os des sulfures pour dater l'épisode de minéralisation lui-même."
@@ -683,7 +683,7 @@ QDB[12] = {
       "q": "L'optimisation de fosse à ciel ouvert (pit optimization), utilisant des algorithmes comme celui de Lerchs-Grossmann, vise à :",
       "opts": [
         "Déterminer les contours de fosse maximisant la valeur économique nette extraite du gisement",
-        "Calculer uniquement la teneur de coupure théorique sans tenir compte de la géométrie de la fosse",
+        "Déterminer la forme des galeries minimisant la ventilation nécessaire en profondeur",
         "Fixer la profondeur maximale légale autorisée par la réglementation minière du pays concerné",
         "Remplacer le modèle géostatistique de blocs par une simple moyenne arithmétique des teneurs"
       ],
@@ -696,8 +696,8 @@ QDB[12] = {
       "opts": [
         "L'impossibilité totale d'extraire ces métaux depuis des gisements primaires, désormais tous épuisés",
         "Une teneur en métaux parfois supérieure à celle de certains minerais primaires, avec un impact environnemental réduit",
-        "Une obligation réglementaire mondiale unique imposant le recyclage total avant toute extraction primaire",
-        "Un coût de traitement toujours inférieur à celui de la métallurgie extractive primaire, quel que soit le métal"
+        "Une composition identique d’un appareil à l’autre, qui permet une fusion sans tri ni démontage préalable",
+        "Une disparition des besoins en métaux primaires, les stocks urbains couvrant déjà la demande mondiale"
       ],
       "c": 1,
       "e": "Certains déchets électroniques (cartes électroniques) présentent des teneurs en Au ou Cu supérieures à des minerais primaires ; le recyclage réduit la pression sur les ressources primaires mais reste limité par les taux de collecte."
@@ -706,8 +706,8 @@ QDB[12] = {
       "uid": "fr-12-059",
       "q": "L'estimation des ressources par krigeage ordinaire permet de :",
       "opts": [
-        "Calculer directement la teneur de coupure économique optimale à partir des courbes tonnage-teneur du gisement",
-        "Définir les contours géologiques du gisement à partir des seules observations de terrain, sans traitement statistique",
+        "Calculer la teneur de coupure économique optimale à partir des courbes tonnage-teneur du gisement",
+        "Dater les blocs en minimisant l’erreur analytique grâce à un standard isotopique",
         "Interpoler les teneurs aux blocs en minimisant la variance d'estimation grâce au variogramme",
         "Simuler la production minière future en intégrant les contraintes opérationnelles et les prix des métaux"
       ],
@@ -719,7 +719,7 @@ QDB[12] = {
       "q": "Le variogramme expérimental γ(h) en géostatistique minière mesure :",
       "opts": [
         "La structure de continuité spatiale des teneurs : γ(h) = ½ × E[(Z(x)−Z(x+h))²]",
-        "La teneur moyenne globale du gisement, calculée indépendamment de toute distance entre échantillons",
+        "La teneur moyenne pondérée du gisement : γ(h) = Σ(Z(x)×h) / Σh",
         "La distribution statistique de fréquences des teneurs, sans référence à leur position spatiale relative",
         "La corrélation linéaire entre deux métaux différents mesurés sur les mêmes échantillons"
       ],
@@ -745,7 +745,7 @@ QDB[12] = {
         "L'exploitation de gisements de masse à faible teneur et grande profondeur par effondrement gravitaire contrôlé",
         "Les petits gisements filoniens à très haute teneur, nécessitant une extraction sélective précise",
         "Les gisements alluviaux superficiels, exploités par dragage ou lavage gravimétrique du sédiment",
-        "Les mines à ciel ouvert de phosphate, où le minerai est extrait directement en surface par pelles"
+        "L’exploitation de filons étroits à très forte teneur et faible profondeur par abattage sélectif manuel"
       ],
       "c": 0,
       "e": "Le block caving (ex. Chuquicamata underground, El Teniente) est économique pour des tonnages >100 Mt à teneur Cu > 0,5%."
@@ -754,8 +754,8 @@ QDB[12] = {
       "uid": "fr-12-063",
       "q": "La géologie économique d'un porphyre cuivre comprend une zonation :",
       "opts": [
-        "Uniforme et sans zonation métallique perceptible depuis le centre du système jusqu'à sa périphérie",
-        "Verticale uniquement, avec le cuivre systématiquement en profondeur et le molybdène près de la surface",
+        "Triasique → jurassique → crétacée → paléogène selon la distance au pluton",
+        "Sableuse → silteuse → argileuse → carbonatée selon la distance au pluton",
         "Périphérique à cuivre dominant et centrale à or dominant, sans lien avec la distance au pluton source",
         "Centrale → intermédiaire → périphérique → distale selon la distance au pluton"
       ],
@@ -767,8 +767,8 @@ QDB[12] = {
       "q": "L'exploration minérale par méthodes géophysiques aéroportées (VTEM, ZTEM) détecte :",
       "opts": [
         "Les conducteurs et les anomalies magnétiques pour guider le ciblage des forages",
-        "Uniquement les gisements affleurant déjà en surface, sans capacité de détection sous couverture",
-        "Les teneurs en métaux directement, sans nécessiter d'échantillonnage ni d'analyse en laboratoire",
+        "Les fossiles et les anomalies de température pour dater les couches de couverture",
+        "Les teneurs en or et en argent pour calculer les réserves avant forage",
         "La profondeur exacte et la taille précise des gisements, rendant le forage d'exploration superflu"
       ],
       "c": 0,
@@ -780,7 +780,7 @@ QDB[12] = {
       "opts": [
         "La datation radiométrique directe des minéraux présents dans les échantillons analysés",
         "La mesure directe de la porosité et de la perméabilité des roches réservoirs échantillonnées",
-        "L'identification qualitative des seuls minéraux argileux présents dans les échantillons de forage",
+        "La datation rapide des roches sur le terrain, sous réserve d’un étalon isotopique",
         "L’analyse élémentaire rapide sur le terrain, sous réserve d’étalonnage et de contrôle qualité"
       ],
       "c": 3,
@@ -793,8 +793,8 @@ QDB[12] = {
       "q": "Le concept de « fertilité magmatique » pour la formation des porphyres cuprifères géants met en avant notamment :",
       "opts": [
         "Un état d'oxydation élevé du magma, retardant la saturation en sulfures et préservant le budget en métaux chalcophiles",
-        "Une origine exclusivement crustale du magma, sans aucune contribution du manteau lithosphérique",
-        "Une vitesse de refroidissement rapide de l'intrusion, empêchant toute exsolution de fluides hydrothermaux",
+        "Une très faible teneur en eau du magma, empêchant la formation d’une phase fluide et maintenant les métaux dans le liquide",
+        "Une saturation précoce en sulfures, piégeant les métaux chalcophiles dans les cumulats profonds de la croûte",
         "Une teneur en silice minimale du magma, les magmas mafiques étant systématiquement les plus fertiles"
       ],
       "c": 0,
@@ -807,7 +807,7 @@ QDB[12] = {
         "Elle refroidit brutalement le fluide sans modifier ni son pH ni sa composition en gaz dissous",
         "Elle entraîne la perte de gaz, déstabilisant les complexes métalliques et provoquant leur précipitation",
         "Elle augmente la pression du système, ce qui accroît la solubilité des métaux dans le fluide résiduel",
-        "Elle dilue le fluide par mélange avec une eau météorique froide, sans effet sur la spéciation des métaux"
+        "Elle augmente la pression du fluide, stabilisant les complexes métalliques et favorisant leur transport"
       ],
       "c": 1,
       "e": "La perte de H₂S lors de l'ébullition déstabilise les complexes bisulfurés transportant l'or, provoquant sa précipitation rapide — mécanisme clé de la haute teneur en or de certains filons épithermaux (bonanza). Précision : Elle entraîne la perte de gaz (CO₂, H₂S), déstabilisant les complexes métalliques et provoquant leur précipitation."
@@ -816,10 +816,10 @@ QDB[12] = {
       "uid": "fr-12-068",
       "q": "La datation Re-Os appliquée à la molybdénite (MoS₂) est particulièrement utile en métallogénie des porphyres car :",
       "opts": [
-        "Elle mesure l'âge de la roche encaissante sédimentaire, indépendamment de tout événement hydrothermal",
+        "Elle mesure l’âge de dépôt des roches encaissantes",
         "Elle contraint l’âge de cristallisation de la molybdénite",
         "Elle nécessite un standard de calibration commun avec la méthode K-Ar, rendant les deux méthodes redondantes",
-        "Elle s'applique uniquement aux gisements de plus de 2 milliards d'années, comme les BIF précambriens"
+        "Elle indique la profondeur d’érosion du gisement"
       ],
       "c": 1,
       "e": "Le système Re-Os dans la molybdénite est robuste face aux perturbations thermiques postérieures, ce qui en fait un chronomètre direct et précis de l'épisode de minéralisation hydrothermale, complémentaire du U-Pb sur zircon magmatique."
@@ -829,9 +829,9 @@ QDB[12] = {
       "q": "Le transport de l'or dissous dans les fluides hydrothermaux s'effectue principalement sous forme de complexes :",
       "opts": [
         "Chlorurés à haute température et forte salinité, bisulfurés à température plus basse et pH proche de la neutralité",
-        "Carbonatés uniquement, quels que soient la température, le pH et la salinité du fluide considéré",
+        "Carbonatés à haute température et faible salinité, phosphatés à température plus basse et pH très acide",
         "Nitratés, l'or formant préférentiellement des liaisons avec l'azote dissous dans les fluides profonds",
-        "Silicatés, l'or se substituant directement au silicium dans la structure des complexes dissous"
+        "Silicatés à haute température et forte salinité, organiques à température plus basse et pH basique"
       ],
       "c": 0,
       "e": "Selon les conditions physico-chimiques, l'or migre sous forme de complexes chlorurés (AuCl₂⁻, milieux salins chauds et acides à neutres) ou bisulfurés (Au(HS)₂⁻, milieux réduits proches de la neutralité) — la déstabilisation de ces complexes contrôle le dépôt."
@@ -842,7 +842,7 @@ QDB[12] = {
       "opts": [
         "Sous forme de pépites visibles à l'œil nu, disséminées dans une gangue carbonatée poreuse",
         "Dans la pyrite arsénifère, sous forme dissoute dans le réseau et/ou de nanoparticules",
-        "Concentré exclusivement dans le quartz filonien, sous forme de paillettes microscopiques",
+        "Dans le quartz filonien, sous forme de paillettes visibles à la loupe de terrain",
         "Associé à la scheelite, un tungstate de calcium fluorescent sous lumière ultraviolette"
       ],
       "c": 1,
@@ -853,8 +853,8 @@ QDB[12] = {
       "q": "La biolixiviation par des bactéries acidophiles comme Acidithiobacillus ferrooxidans permet de traiter certains minerais sulfurés réfractaires en :",
       "opts": [
         "Catalysant l'oxydation des sulfures métalliques, libérant les métaux sous forme soluble récupérable",
-        "Réduisant chimiquement les oxydes métalliques en métal natif directement récupérable par filtration",
-        "Précipitant sélectivement l'or natif contenu dans le minerai sans intervention d'aucun réactif chimique",
+        "Réduisant chimiquement les oxydes métalliques en métal natif récupérable par filtration",
+        "Bloquant l’oxydation des sulfures métalliques, conservant les métaux sous forme solide insoluble",
         "Fondant partiellement le minerai à basse température grâce à la chaleur produite par leur métabolisme"
       ],
       "c": 0,
@@ -889,7 +889,7 @@ QDB[12] = {
       "q": "La cartographie de prospectivité minérale assistée par apprentissage automatique (machine learning) consiste à :",
       "opts": [
         "Simuler le broyage du minerai pour réduire la consommation d’énergie",
-        "Croiser les observations pour estimer un potentiel de minéralisation",
+        "Croiser les données pour estimer un potentiel minéral",
         "Prévoir le cours des métaux à partir des séries financières passées",
         "Mesurer la teneur d’un échantillon à partir de sa photographie"
       ],
@@ -901,9 +901,9 @@ QDB[12] = {
       "q": "La modélisation numérique de la convection hydrothermale dans la croûte, utilisée pour comprendre la formation des gisements, s'appuie notamment sur :",
       "opts": [
         "Le rapport entre flottabilité thermique et mécanismes de dissipation",
-        "Le nombre de Reynolds uniquement, décrivant exclusivement les écoulements turbulents en système ouvert",
+        "Le rapport entre vitesse des ondes sismiques et densité des roches",
         "Une hypothèse de perméabilité nulle de la croûte, la convection étant purement conductive dans ces modèles",
-        "Le seul gradient géothermique régional, indépendamment de toute propriété hydraulique de la roche"
+        "Le rapport entre teneur du minerai et profondeur du gisement"
       ],
       "c": 0,
       "e": "Le nombre de Rayleigh détermine si un système hydrothermal développe une convection vigoureuse ; couplé à la perméabilité (souvent rétroagissant avec la précipitation minérale colmatant les fractures), il structure les modèles numériques de circulation de fluides minéralisateurs."
@@ -914,7 +914,7 @@ QDB[12] = {
       "opts": [
         "La simulation géostatistique est systématiquement plus rapide à calculer que le krigeage ordinaire classique",
         "Les simulations représentent des réalisations possibles de la variabilité conditionnelle, tandis que le krigeage fournit une estimation lissée",
-        "Le krigeage ordinaire reproduit mieux la variabilité locale réelle que toute méthode de simulation stochastique",
+        "Les simulations fournissent une moyenne lissée des teneurs, tandis que le krigeage représente plusieurs réalisations équiprobables de la variabilité",
         "La simulation stochastique n'honore pas les données de puits, contrairement au krigeage qui les respecte strictement"
       ],
       "c": 1,
@@ -937,9 +937,9 @@ QDB[12] = {
       "q": "Le débat sur l'origine de l'or orogénique porte sur :",
       "opts": [
         "La source du fluide et de l'or (métamorphique vs magmatique) et les mécanismes de précipitation",
-        "La profondeur exacte de formation uniquement, sans débat sur l'origine des fluides minéralisateurs",
+        "L’âge de la planète (3,5 Ga vs 4,5 Ga) et la durée de formation de son noyau métallique",
         "Le lien systématique avec les formations ferrifères rubanées (BIF) comme source unique de l'or",
-        "La nature lithologique des roches hôtes uniquement, indépendamment de l'origine des fluides"
+        "La structure cristalline de l’or (cubique vs hexagonale) et sa dureté dans les filons"
       ],
       "c": 0,
       "e": "Le débat fluides magmatiques vs métamorphiques pour les gisements orogéniques (Archéen) persiste malgré des décennies de recherche isotopique."
@@ -949,7 +949,7 @@ QDB[12] = {
       "q": "La modélisation de la transition énergétique (IEA NZE 2050) implique pour les ressources minérales :",
       "opts": [
         "Une surabondance généralisée de tous les métaux critiques grâce aux gisements déjà identifiés et non encore exploités",
-        "Uniquement un besoin accru en charbon thermique pour alimenter la production électrique mondiale croissante",
+        "Un excédent durable de Cu, Li, Co, Ni et REE même si la production cesse d’augmenter",
         "Un déficit potentiel de Cu, Li, Co, Ni et REE si l'exploration et la production ne s'accélèrent pas",
         "Une réduction sensible des besoins en cuivre grâce aux gains d'efficacité énergétique des nouvelles technologies"
       ],
@@ -960,8 +960,8 @@ QDB[12] = {
       "uid": "fr-12-080",
       "q": "Les dépôts de type CRD (Carbonate Replacement Deposits) se distinguent par :",
       "opts": [
-        "Une origine exclusivement sédimentaire, sans intervention de fluides magmatiques ni d'intrusions",
-        "Un contrôle structural uniquement, indépendant de toute réaction chimique avec l'encaissant carbonaté",
+        "La précipitation de carbonates au-dessus de coulées basaltiques dans des lacs froids",
+        "L’accumulation mécanique de sulfures détritiques dans des chenaux fluviatiles",
         "Le remplacement métasomatique des carbonates par des sulfures dans des conduits de fluides chauds",
         "Une absence quasi systématique de minéraux d'argent associés aux sulfures de plomb et de zinc"
       ],
@@ -982,7 +982,7 @@ QDB_EN[12] = {
       "opts": [
         "Continental rifts, where crustal thinning favors the rise of weakly differentiated basaltic magmas",
         "Mid-ocean ridges, by hydrothermal circulation of seawater through newly formed oceanic crust",
-        "Subduction-related magmatic arcs, by hydrothermal activity linked to the emplacement of shallow porphyritic intrusions",
+        "Subduction magmatic arcs, around shallow porphyritic intrusions",
         "Carbonate platforms, by late dolomitization of limestones under the effect of magnesium-rich brines"
       ],
       "c": 2,
@@ -1011,7 +1011,7 @@ QDB_EN[12] = {
       "q": "The cut-off grade of a deposit is defined by:",
       "opts": [
         "The minimum metal grade at which extraction is economically profitable",
-        "The maximum grade ever measured across all samples taken from the deposit",
+        "The average metal grade measured over all samples from the deposit",
         "The weighted average grade of the entire deposit, all blocks combined, without economic consideration",
         "The minimum grade uniformly imposed by the JORC reporting standard, regardless of context"
       ],
@@ -1040,9 +1040,9 @@ QDB_EN[12] = {
       "uid": "en-12-005",
       "q": "The most widely mined iron ore worldwide is:",
       "opts": [
-        "Limonite alone, a hydrated iron oxyhydroxide resulting from weathering",
+        "Pyrite (FeS₂) and marcasite (FeS₂), concentrated in Cenozoic hydrothermal veins",
         "Hematite (Fe₂O₃) and magnetite (Fe₃O₄), concentrated in Precambrian banded iron formations (BIFs)",
-        "Siderite alone, an iron carbonate present in certain sedimentary basins",
+        "Olivine (Fe₂SiO₄) and garnet (Fe₃Al₂Si₃O₁₂), concentrated in upper-mantle peridotites",
         "Pyrite (FeS₂), although it is mostly mined as a source of sulfur rather than iron"
       ],
       "c": 1,
@@ -1086,7 +1086,7 @@ QDB_EN[12] = {
       "q": "Nickel is extracted from two main types of deposits:",
       "opts": [
         "Magmatic sulfides and lateritic deposits",
-        "Exclusively porphyry deposits and skarns, related to differentiated granitic intrusions",
+        "Porphyries (e.g., Chuquicamata, Bingham) and potash evaporites (salts precipitated in closed basins)",
         "Banded iron formations (BIF) and evaporites, deposited in ancient sedimentary basins",
         "Granitic pegmatites and alluvial placers, concentrating nickel by gravity sorting"
       ],
@@ -1100,10 +1100,10 @@ QDB_EN[12] = {
       "uid": "en-12-009",
       "q": "Inferred mineral resources under the JORC code correspond to:",
       "opts": [
-        "Resources fully drilled on a tight grid, judged ready for immediate extraction",
+        "Resources estimated with high geological confidence, already converted to proven reserves",
         "Resources estimated with low geological confidence, to be upgraded to Indicated through further drilling",
         "Proven reserves, converted after a feasibility study demonstrating their economic viability",
-        "Purely hypothetical resources, estimated without any drilling or field sampling"
+        "Resources already mined and stockpiled at the surface, awaiting plant treatment"
       ],
       "c": 1,
       "e": "The hierarchy is Inferred → Indicated → Measured → Probable Reserves → Proven Reserves, according to the density of geological data."
@@ -1146,7 +1146,7 @@ QDB_EN[12] = {
       "q": "Supergene enrichment of a copper porphyry amplifies grades of:",
       "opts": [
         "Cu in the enrichment zone beneath the iron cap",
-        "Iron and manganese only, leached and then reprecipitated as secondary oxides",
+        "K and Na in the leached zone above the water table",
         "Gold and silver at depth, concentrated by independent late-stage magmatic fluids",
         "Molybdenum in the surface oxidation zone, as pale-yellow molybdite"
       ],
@@ -1175,8 +1175,8 @@ QDB_EN[12] = {
       "uid": "en-12-014",
       "q": "Resource estimation by ordinary kriging allows one to:",
       "opts": [
-        "Directly calculate the optimal economic cut-off grade from the deposit's tonnage-grade curves",
-        "Define the geological boundaries of the deposit from field observations alone, without statistical treatment",
+        "Calculate the optimal economic cut-off grade from the deposit's tonnage-grade curves",
+        "Date the blocks while minimizing analytical error with an isotopic standard",
         "Interpolate block grades while minimizing estimation variance using the variogram",
         "Simulate future mine production by integrating operational constraints and metal prices"
       ],
@@ -1190,10 +1190,10 @@ QDB_EN[12] = {
       "uid": "en-12-015",
       "q": "Heap leaching for low-grade gold ores consists of:",
       "opts": [
-        "Directly smelting the raw ore in a blast furnace without any prior chemical dissolution step",
+        "Heating a pile of crushed ore in a rotary kiln that volatilizes gold, recovered by condensation",
         "Spraying a pile of crushed ore with a cyanide solution that dissolves the gold, recovered by electrolysis",
         "Floating gold particles using surfactants and collectors, as is done for sulfide ores",
-        "Concentrating gold solely by gravity separation, exploiting its high density without chemical dissolution"
+        "Washing a pile of crushed ore with fresh water that carries gold away, recovered by sieving"
       ],
       "c": 1,
       "e": "Au + 2CN⁻ + ½O₂ + H₂O → [Au(CN)₂]⁻ + OH⁻. Economical for deposits grading 0.3–1 g/t Au."
@@ -1205,8 +1205,8 @@ QDB_EN[12] = {
       "uid": "en-12-016",
       "q": "Critical minerals for the energy transition include:",
       "opts": [
-        "Only lithium, the sole metal recognized as critical for energy transition technologies",
-        "Copper and iron exclusively, considered the only truly strategic metals",
+        "H, He, C, N, O, Ne, Cl, Ar",
+        "Hg, As, Tl, Cd, Ra, Po, Rn, At",
         "Li, Co, Ni, Mn, Te, Se, Nd, Dy",
         "Gold and silver, used mainly for their conductive properties in high-end electronics"
       ],
@@ -1235,10 +1235,10 @@ QDB_EN[12] = {
       "uid": "en-12-018",
       "q": "The difference between mineral resources and reserves is:",
       "opts": [
-        "Resources are simply larger in tonnage than reserves, with no other fundamental difference between them",
+        "Resources are a subset of reserves, limited to tonnages already extracted from the mine",
         "Reserves refer to resources whose existence has not yet been confirmed by exploration drilling",
         "Reserves are a subcategory of resources, judged to be economically and technically mineable",
-        "Resources are certified by an independent body, whereas reserves are only estimated internally"
+        "Resources refer to metals, whereas reserves refer to fossil fuels"
       ],
       "c": 2,
       "e": "Converting resources to reserves requires a feasibility study demonstrating technical and economic viability — a fundamental distinction in mining finance."
@@ -1250,10 +1250,10 @@ QDB_EN[12] = {
       "uid": "en-12-019",
       "q": "Rehabilitation of a mine site after closure must primarily address:",
       "opts": [
-        "Only the surface revegetation of disturbed areas, without treating mine drainage water",
-        "Only the dismantling of abandoned infrastructure, without monitoring water quality",
+        "The construction of housing and roads on former drilling pads",
+        "Renewed geophysical exploration and drilling around the pit",
         "The sale of remaining equipment and processing facilities still in working order",
-        "Acid mine drainage from sulfide waste rock and contamination of groundwater and surface water"
+        "Acid mine drainage and contamination of groundwater and surface water"
       ],
       "c": 3,
       "e": "AMD (pyrite oxidation: FeS₂ + O₂ + H₂O → H₂SO₄ + Fe) is the main long-term environmental risk at metalliferous mine sites."
@@ -1280,10 +1280,10 @@ QDB_EN[12] = {
       "uid": "en-12-021",
       "q": "Reserve estimation under NI 43-101 requires:",
       "opts": [
-        "Only the formal agreement of majority shareholders, without independent technical validation",
+        "A written shareholder agreement with a commitment to purchase the metal",
         "Government certification renewed annually by the national mining authority",
-        "A technical report signed by an accredited Qualified Person with documented methodology",
-        "A financial audit conducted by an investment bank, without any geological expertise required"
+        "A technical report signed by an accredited Qualified Person",
+        "A financial audit signed by a bank with a guarantee of profitability"
       ],
       "c": 2,
       "e": "The QP (a certified geologist or engineer) assumes professional responsibility for the accuracy of resource/reserve estimates."
@@ -1297,7 +1297,7 @@ QDB_EN[12] = {
       "opts": [
         "Geostatistical simulation is systematically faster to compute than conventional ordinary kriging",
         "Simulations represent possible realizations of conditional variability, whereas kriging provides a smoothed estimate",
-        "Ordinary kriging reproduces actual local variability better than any stochastic simulation method",
+        "Simulations provide a smoothed average of grades, whereas kriging represents several equiprobable realizations of the variability",
         "Stochastic simulation does not honor well data, unlike kriging, which strictly respects it"
       ],
       "c": 1,
@@ -1311,7 +1311,7 @@ QDB_EN[12] = {
       "q": "The experimental variogram γ(h) in mining geostatistics measures:",
       "opts": [
         "The spatial continuity structure of grades: γ(h) = ½ × E[(Z(x)−Z(x+h))²]",
-        "The overall average grade of the deposit, calculated independently of any distance between samples",
+        "The weighted average grade of the deposit: γ(h) = Σ(Z(x)×h) / Σh",
         "The statistical frequency distribution of grades, without reference to their relative spatial position",
         "The linear correlation between two different metals measured on the same samples"
       ],
@@ -1326,7 +1326,7 @@ QDB_EN[12] = {
       "q": "Extractive metallurgy of a porphyry copper ore typically follows:",
       "opts": [
         "Comminution, concentration, smelting and refining for typical sulfide ores",
-        "Direct leaching with sulfuric acid, without any grinding or flotation concentration step",
+        "Evaporation, filtration, drying and casting for typical sulfide ores",
         "Direct smelting of the raw, unground ore, sent as is into the pyrometallurgical furnace",
         "Gravity separation of dense particles followed by chlorination to extract the copper"
       ],
@@ -1355,8 +1355,8 @@ QDB_EN[12] = {
       "uid": "en-12-026",
       "q": "Rare earth minerals in carbonatites become concentrated by:",
       "opts": [
-        "Late hydrothermal differentiation only, unrelated to the crystallization of the carbonatitic magma",
-        "Tropical lateritic alteration only, independent of any primary magmatic process",
+        "Partial melting of clays enriching the solid residue in HREE, precipitating quartz and kaolinite",
+        "Mechanical sorting by waves enriching beaches in LREE, depositing halite and gypsum",
         "Progressive diagenetic compaction of sediments, comparable to that of classic detrital rocks",
         "Fractional crystallization enriching the residual liquid in LREE, precipitating bastnäsite and monazite"
       ],
@@ -1388,7 +1388,7 @@ QDB_EN[12] = {
         "The mining of large, low-grade, deep-seated deposits by controlled gravity collapse",
         "Small, very high-grade vein deposits, requiring precise selective extraction",
         "Shallow alluvial deposits, mined by dredging or gravity washing of the sediment",
-        "Open-pit phosphate mines, where ore is extracted directly at the surface with shovels"
+        "The mining of narrow, very high-grade, shallow veins by selective manual breaking"
       ],
       "c": 0,
       "e": "Block caving (e.g., underground Chuquicamata, El Teniente) is economical for tonnages >100 Mt at grades above 0.5% Cu."
@@ -1402,8 +1402,8 @@ QDB_EN[12] = {
       "opts": [
         "It artificially increases the volume of available ore without affecting its average grade",
         "It dilutes the extracted ore grade with waste rock, reducing the grade and metallurgical recovery",
-        "It only reduces plant processing costs, without affecting metal revenues",
-        "It has no effect at all on evaluated reserves, which remain fixed from the feasibility study"
+        "It adds water to the extracted ore, raising its grade and reducing haulage cost",
+        "It leaves low-grade ore in place, raising the grade of the ore sent to the plant"
       ],
       "c": 1,
       "e": "Dilution of 15–20% can render a marginal deposit unprofitable. Geological control of mining (blast design, selectivity) minimizes dilution."
@@ -1415,8 +1415,8 @@ QDB_EN[12] = {
       "uid": "en-12-030",
       "q": "The economic geology of a copper porphyry includes a zonation:",
       "opts": [
-        "Uniform, with no perceptible metal zonation from the center of the system to its periphery",
-        "Vertical only, with copper systematically at depth and molybdenum near the surface",
+        "Triassic → Jurassic → Cretaceous → Paleogene according to distance from the pluton",
+        "Sandy → silty → clayey → carbonate according to distance from the pluton",
         "Peripheral copper-dominant and central gold-dominant, unrelated to distance from the source pluton",
         "A spatial distribution of metals and alteration around intrusions"
       ],
@@ -1446,8 +1446,8 @@ QDB_EN[12] = {
       "q": "Mineral exploration using airborne geophysical methods (VTEM, ZTEM) detects:",
       "opts": [
         "Conductors and magnetic anomalies to guide drill targeting",
-        "Only deposits already outcropping at the surface, with no capacity to detect under cover",
-        "Metal grades directly, without requiring sampling or laboratory analysis",
+        "Fossils and temperature anomalies to date the cover layers",
+        "Gold and silver grades to calculate reserves before drilling",
         "The exact depth and precise size of deposits, making exploration drilling unnecessary"
       ],
       "c": 0,
@@ -1461,9 +1461,9 @@ QDB_EN[12] = {
       "q": "The debate over the origin of orogenic gold concerns:",
       "opts": [
         "The source of the fluid and the gold (metamorphic vs. magmatic) and the precipitation mechanisms",
-        "Only the precise depth of formation, with no debate about the origin of the mineralizing fluids",
+        "The age of the planet (3.5 Ga vs 4.5 Ga) and the time taken to form its metallic core",
         "The systematic link with banded iron formations (BIF) as the sole source of gold",
-        "Only the lithological nature of the host rocks, independent of the origin of the fluids"
+        "The crystal structure of gold (cubic vs hexagonal) and its hardness in veins"
       ],
       "c": 0,
       "e": "The debate between magmatic and metamorphic fluids for orogenic (Archean) gold deposits persists despite decades of isotopic research."
@@ -1476,7 +1476,7 @@ QDB_EN[12] = {
       "q": "Modeling of the energy transition (IEA NZE 2050) implies for mineral resources:",
       "opts": [
         "A general oversupply of all critical metals thanks to deposits already identified but not yet mined",
-        "Only an increased need for thermal coal to power growing global electricity production",
+        "A lasting surplus of Cu, Li, Co, Ni, and REE even if production stops growing",
         "A potential deficit of Cu, Li, Co, Ni, and REE if exploration and production do not accelerate",
         "A significant reduction in copper needs thanks to energy-efficiency gains from new technologies"
       ],
@@ -1505,10 +1505,10 @@ QDB_EN[12] = {
       "uid": "en-12-036",
       "q": "The criticality of cobalt is exacerbated by:",
       "opts": [
-        "Its absolute geochemical scarcity in the Earth's crust, cobalt being one of the least abundant metals despite growing industrial demand",
-        "The near-total absence of viable technical substitutes for NMC and NCA cathodes, no alternative yet matching its electrochemical properties",
+        "Its production dominated by Iceland and cement-driven demand",
+        "Its extraction limited to Chile and fertilizer-driven demand",
         "Its currently very low recyclability, as most spent batteries are not yet collected or processed through dedicated recycling channels",
-        "Concentrated supply and rising demand"
+        "Its production concentrated in the DRC and battery-driven demand"
       ],
       "c": 3,
       "e": "LFP chemistry (cobalt-free) is gaining ground, reducing dependence, but NMC batteries remain dependent on Co for aviation and high-end automotive applications."
@@ -1520,8 +1520,8 @@ QDB_EN[12] = {
       "uid": "en-12-037",
       "q": "CRD (Carbonate Replacement Deposits) are distinguished by:",
       "opts": [
-        "An exclusively sedimentary origin, without any involvement of magmatic fluids or intrusions",
-        "A structural control only, independent of any chemical reaction with the carbonate host rock",
+        "The precipitation of carbonates above basalt flows in cold lakes",
+        "The mechanical accumulation of detrital sulfides in fluvial channels",
         "The metasomatic replacement of carbonates by sulfides within hot fluid conduits",
         "A near-systematic absence of silver minerals associated with the lead and zinc sulfides"
       ],
@@ -1536,9 +1536,9 @@ QDB_EN[12] = {
       "q": "The impact of automation and autonomous mines on mining geology is:",
       "opts": [
         "Continuous data collection and improved accuracy",
-        "A widespread increase in exploration costs, with no measurable gain in accuracy or safety",
+        "Fewer measurements and less frequent monitoring",
         "A reduction in the quality of collected geological data, due to the lack of direct human supervision",
-        "The complete elimination of field geologists, now entirely replaced by algorithms"
+        "Higher ore grade and in-place tonnage"
       ],
       "c": 0,
       "e": "Autonomous drill rigs, remote-controlled trucks, and real-time grade control systems are transforming the practice of mining geology. Detail: Continuous data collection (drill hole logging, grade control) and improved accuracy."
@@ -1550,7 +1550,7 @@ QDB_EN[12] = {
       "uid": "en-12-039",
       "q": "The PERC framework harmonizes:",
       "opts": [
-        "Only the environmental standards applicable to extraction sites within the European Union",
+        "Safety standards for mining equipment in Europe, aligned with road transport rules",
         "European mine safety standards, by setting common thresholds for occupational dust exposure",
         "Mining taxes of member states, by proposing a harmonized rate of extraction royalties",
         "Resource/reserve reporting standards in Europe, aligned with the JORC and NI 43-101 codes"
@@ -1567,7 +1567,7 @@ QDB_EN[12] = {
       "opts": [
         "The direct radiometric dating of minerals present in the analyzed samples",
         "The direct measurement of the porosity and permeability of sampled reservoir rocks",
-        "The qualitative identification of clay minerals alone in drill core samples",
+        "Rapid field dating of rocks, subject to an isotopic standard",
         "In situ multi-element analysis, with sufficient precision for real-time grade control"
       ],
       "c": 3,
@@ -1579,9 +1579,9 @@ QDB_EN[12] = {
       "uid": "en-12-041",
       "q": "In a metalliferous deposit, the difference between 'ore' and 'gangue' lies in the fact that:",
       "opts": [
-        "Ore refers to the entire extracted rock, including the gangue, with no economic distinction",
-        "Ore contains the recoverable metal(s), while gangue comprises the associated minerals with no economic value",
-        "Gangue is systematically denser than ore, allowing their separation by gravity alone",
+        "Ore refers to rock still in place, gangue to the same rock once extracted and crushed",
+        "Ore contains the recoverable metals; gangue is the associated minerals of low value",
+        "Ore contains the light minerals, gangue groups the dense minerals recovered by gravity",
         "Ore is a term reserved for precious metals, with gangue applying to all other metals"
       ],
       "c": 1,
@@ -1604,9 +1604,9 @@ QDB_EN[12] = {
       "q": "Geologically, a mineral is distinguished from a rock in that:",
       "opts": [
         "A mineral is a natural solid constituent; a rock is an aggregate",
-        "A mineral is an aggregate of rocks; a rock is a pure chemical element",
+        "A mineral is an assemblage of microscopic rocks, a rock is a solid with a defined chemical formula",
         "A mineral is a product of living organisms; a rock is a synthetic solid",
-        "A mineral is a liquid before crystallization; a rock is a compacted gas"
+        "A mineral forms in a magma, a rock forms by deposition of particles in water"
       ],
       "c": 0,
       "e": "A mineral is a naturally occurring chemical species with a defined crystal structure (e.g., quartz, SiO₂); a rock is a natural aggregate of one or more minerals (e.g., granite = quartz + feldspars + micas)."
@@ -1629,7 +1629,7 @@ QDB_EN[12] = {
       "opts": [
         "The color of the ore at the surface, a visual criterion historically used by miners",
         "The depth of the deposit and the stripping ratio",
-        "Solely the legal nature of the mining permit granted by the state concerned",
+        "Ore color and the age of the host rock",
         "The site's average annual temperature, which determines the type of machinery that can be used"
       ],
       "c": 1,
@@ -1651,10 +1651,10 @@ QDB_EN[12] = {
       "uid": "en-12-047",
       "q": "In the field, a geologist distinguishes two visually similar minerals mainly through:",
       "opts": [
-        "Their age of formation, measured directly with the naked eye without laboratory analysis",
+        "Properties such as isotopic age, trace-element content, and atomic structure",
         "Properties such as hardness, cleavage, luster, and density, which can be simply tested on site",
         "Their exact metal content, calculated instantly without going through a laboratory",
-        "Their stratigraphic position alone, independent of any mineralogical observation"
+        "Properties such as stratigraphic position, elevation, and slope orientation"
       ],
       "c": 1,
       "e": "Hardness (Mohs scale), cleavage, luster, and density are simple physical properties that allow rapid mineralogical identification in the field, prior to laboratory confirmation."
@@ -1675,9 +1675,9 @@ QDB_EN[12] = {
       "uid": "en-12-049",
       "q": "The grade of a deposit is generally expressed:",
       "opts": [
-        "Always as a percentage (%), regardless of the metal considered, from iron to gold",
+        "In g/t for base metals (Cu, Zn, Pb) and in percent for precious metals",
         "As a percentage for base metals (Cu, Zn, Pb) and in g/t or ppm for precious metals",
-        "Solely in tonnes of contained metal, without reference to the total ore tonnage",
+        "In tonnes of metal for base metals and in ounces per year for precious metals",
         "In carats, a unit reserved for diamond deposits but extended to all metals"
       ],
       "c": 1,
@@ -1687,9 +1687,9 @@ QDB_EN[12] = {
       "uid": "en-12-050",
       "q": "A so-called 'native' metal, such as native gold or native copper, refers to:",
       "opts": [
-        "A metal extracted exclusively from deposits located in the country that consumes it, without importation",
-        "A metal present in nature as a pure element, not chemically combined with other elements",
-        "A metal obtained solely through recycling, without any primary mining extraction step",
+        "A metal mined and processed in the country where the deposit is located",
+        "A metal present in nature as a pure, uncombined element",
+        "A metal refined in a plant to above 99.9% purity by electrolysis",
         "A metal whose grade systematically exceeds 90% in the host rock"
       ],
       "c": 1,
@@ -1702,9 +1702,9 @@ QDB_EN[12] = {
       "q": "Lindgren's genetic classification of hydrothermal deposits notably distinguishes:",
       "opts": [
         "Epithermal, mesothermal, and hypothermal deposits",
-        "Primary and secondary deposits only, depending on whether or not they derive from the alteration of a pre-existing deposit",
+        "Alluvial, eluvial, and lateritic",
         "Continental and oceanic deposits, depending on the type of crust through which the mineralizing fluids circulate",
-        "Precambrian and Phanerozoic deposits, a distinction based solely on the emplacement age of the deposit"
+        "Orthomagmatic, evaporitic, and coal-bearing"
       ],
       "c": 0,
       "e": "Lindgren classified hydrothermal deposits according to their depth and temperature of formation: epithermal (near-surface, <200°C), mesothermal, and hypothermal (deep, >300-500°C). Detail: Epithermal (shallow, low T), mesothermal (intermediate depth/T), and hypothermal (deep, high T) deposits."
@@ -1714,7 +1714,7 @@ QDB_EN[12] = {
       "q": "A skarn is a deposit formed by:",
       "opts": [
         "Contact metasomatism between a hot magmatic intrusion and a carbonate host rock",
-        "Simple regional metamorphic recrystallization of limestones without any input of external fluids",
+        "A sulfide deposit on the ocean floor around a mid-ocean ridge hydrothermal vent",
         "Direct chemical sedimentation of calcium silicates in a shallow marine basin",
         "Transport and gravitational sorting of dense minerals in a fast-flowing watercourse"
       ],
@@ -1725,7 +1725,7 @@ QDB_EN[12] = {
       "uid": "en-12-053",
       "q": "During a geochemical exploration survey, an anomaly detected in stream sediments corresponds to:",
       "opts": [
-        "A primary anomaly, directly linked to the mineralized source rock without any transport",
+        "A primary anomaly, linked to in-place mineralized rock before weathering",
         "A secondary anomaly, resulting from the erosion and transport of material derived from an upstream source",
         "A measurement artifact systematically linked to contamination of the sampling equipment",
         "A geophysical resistivity measurement, carried out by direct contact of electrodes with the sediment"
@@ -1749,9 +1749,9 @@ QDB_EN[12] = {
       "uid": "en-12-055",
       "q": "In mining geology, 'disseminated', 'stockwork', and 'massive' mineralization are distinguished according to:",
       "opts": [
-        "The relative age of emplacement, disseminated mineralization always being older than massive mineralization",
-        "The texture and proportion of valuable minerals in the host rock, ranging from isolated grains to massive sulfide",
-        "Solely the depth of the deposit, with massive mineralization always found at the surface",
+        "The age of mineralization, from Precambrian for disseminated to Cenozoic for massive",
+        "The texture and proportion of valuable minerals, from isolated grains to massive sulfide",
+        "The depth of the deposit, from the surface for massive to the mantle for disseminated",
         "An exclusive chemical composition, copper for disseminated and gold for massive mineralization"
       ],
       "c": 1,
@@ -1762,7 +1762,7 @@ QDB_EN[12] = {
       "q": "Granitic pegmatites rich in spodumene, columbite-tantalite, or beryl form by:",
       "opts": [
         "Residual crystallization of a granitic magma rich in fluids and incompatible elements at a late stage of evolution",
-        "Low-temperature hydrothermal precipitation in late-stage faults unrelated to any granitic magma",
+        "Low-temperature precipitation from an evaporitic brine poor in incompatible elements",
         "Supergene alteration of pre-existing granites under a humid temperate climate over several million years",
         "Detrital sedimentation of light minerals sorted by wind in desert environments"
       ],
@@ -1774,9 +1774,9 @@ QDB_EN[12] = {
       "q": "A metallogenic province refers to:",
       "opts": [
         "An administrative region defined by a state to issue mining permits within its territory",
-        "A geological region encompassing several deposits of the same type, linked to a common geodynamic setting",
+        "A region with several deposits of the same type, linked to a common geodynamic setting",
         "A single very large deposit, considered representative of an entire continent",
-        "An area where only geophysical exploration is permitted, without direct drilling in the field"
+        "An administrative area issuing mining permits under rules shared by several countries"
       ],
       "c": 1,
       "e": "A metallogenic province groups together genetically related deposits (same geodynamic setting, same age), such as the porphyry copper belt of the Andes."
@@ -1809,10 +1809,10 @@ QDB_EN[12] = {
       "uid": "en-12-060",
       "q": "During intense lateritic weathering of a rock, elements such as Al, Fe, and Ti become relatively enriched because:",
       "opts": [
-        "They precipitate first from a deep hydrothermal fluid before any contact with the atmosphere",
+        "They are chemically very mobile at the surface and are brought in by rainwater from neighboring soils",
         "They are chemically immobile under surface conditions, unlike Ca, Na, Mg, and Si, which are leached out",
         "They are supplied in excess by meteoric waters from rocks located upslope in the profile",
-        "They constitute the bulk of the initial parent rock, with no change in proportion during weathering"
+        "They are absorbed by plant roots, which concentrate them as soluble carbonates"
       ],
       "c": 1,
       "e": "In a tropical climate, poorly soluble elements (Al, Fe, Ti) remain in place and become relatively enriched, while the more mobile Ca, Na, Mg, K, and Si are leached out — the mechanism underlying the formation of laterites and bauxites."
@@ -1826,7 +1826,7 @@ QDB_EN[12] = {
         "Advanced argillic → propylitic → phyllic → potassic, in that order outward from the pluton",
         "Potassic → phyllic/sericitic → argillic → propylitic at the periphery",
         "Propylitic at the core of the system, followed by a phyllic zone, then potassic at the distal periphery",
-        "A single uniform alteration zone, with no mineralogical variation between the center and the periphery"
+        "Propylitic → argillic → phyllic/sericitic → potassic at the periphery"
       ],
       "c": 1,
       "e": "The potassic zone (biotite, K-feldspar, often mineralized in Cu-Mo) is central, surrounded by the phyllic zone (sericite-quartz-pyrite), then the argillic zone, with the propylitic zone (chlorite-epidote) at the distal periphery."
@@ -1837,8 +1837,8 @@ QDB_EN[12] = {
       "opts": [
         "Their depth of formation, with high-sulfidation deposits systematically forming deeper than low-sulfidation deposits",
         "The acidity and oxidation state of the fluids: adularia-sericite for LS versus alunite-kaolinite for HS",
-        "Their geological age, with low-sulfidation deposits being exclusively Precambrian and high-sulfidation deposits Phanerozoic",
-        "The exclusive presence of gold in LS deposits and of silver in HS deposits"
+        "The age and depth of the intrusions: Precambrian for LS versus Cenozoic for HS",
+        "The metal and host rock: gold in limestone for LS versus silver in sandstone for HS"
       ],
       "c": 1,
       "e": "LS deposits derive from near-neutral, weakly oxidized fluids (adularia-sericite assemblage); HS deposits derive from acidic, oxidized magmatic fluids close to the volcano, producing alunite and kaolinite through acid leaching."
@@ -1849,8 +1849,8 @@ QDB_EN[12] = {
       "opts": [
         "Andradite-rich garnet near the intrusion, giving way to a more iron-rich pyroxene outward",
         "A total absence of zonation, with calcium minerals distributed randomly throughout the skarn",
-        "A quartz-sericite zone at the contact, with no calcium silicate associated with the skarn",
-        "An exclusive concentration of copper sulfides at the contact, with no associated calcium silicate"
+        "A quartz-sericite assemblage near the intrusion, giving way to potassium feldspar outward",
+        "A mixture of gypsum and halite near the intrusion, giving way to more mature coal outward"
       ],
       "c": 0,
       "e": "Copper skarns typically show grossular-andradite garnet near the pluton (more oxidizing conditions) grading into a more Fe-rich pyroxene (hedenbergite-diopside) toward the host rock, with sulfides deposited during the retrograde stage."
@@ -1859,10 +1859,10 @@ QDB_EN[12] = {
       "uid": "en-12-064",
       "q": "Stable sulfur isotope analysis (δ³⁴S) of sulfides in a deposit mainly makes it possible to:",
       "opts": [
-        "Directly date the absolute crystallization age of the sulfide mineral analyzed",
+        "Date the absolute crystallization age of the sulfide mineral analyzed",
         "Measure the exact metal grade of the deposit without conducting conventional chemical analysis",
         "Constrain the origin of the sulfur involved in the mineralization",
-        "Determine solely the current erosion depth of the deposit since its formation"
+        "Measure the erosion rate of the deposit since its emplacement"
       ],
       "c": 2,
       "e": "δ³⁴S varies according to the source of the sulfur: close to 0‰ for magmatic sulfur of mantle origin, and highly variable for sulfur of bacterial origin (sulfate reduction), making it possible to trace metallogenic processes. Detail: Constrain the origin of the sulfur (magmatic, sedimentary, bacterial) involved in the mineralization."
@@ -1871,20 +1871,20 @@ QDB_EN[12] = {
       "uid": "en-12-065",
       "q": "The study of fluid inclusions trapped in the gangue minerals (quartz, calcite) of a deposit makes it possible to determine:",
       "opts": [
-        "The exact chemical composition of the host rock prior to any mineralization",
-        "The absolute age of the mineralization by direct counting of the observed inclusions",
-        "Rapid field elemental analysis, subject to calibration and quality control",
+        "The chemical composition of the host rock before mineralization took place",
+        "The absolute age of the mineralization by counting the observed inclusions",
+        "The minimum trapping temperature and the salinity of the mineralizing fluids",
         "The current erosion depth of the deposit, unrelated to the conditions of deposition"
       ],
       "c": 2,
-      "e": "Portable XRF performance depends on element, matrix, moisture and preparation. Grade-control precision cannot be assumed for every sample."
+      "e": "Fluid inclusions preserve droplets of the fluid present when the mineral grew. Microthermometry gives homogenization temperature (a minimum trapping temperature) and salinity; pressure estimates require additional assumptions."
     },
     {
       "uid": "en-12-066",
       "q": "The induced polarization (IP) geophysical method is particularly well suited to detecting:",
       "opts": [
-        "Disseminated sulfides present in low proportions, owing to their characteristic electrical chargeability effect",
-        "Gravimetric anomalies associated solely with massive bodies of very high density",
+        "Disseminated sulfides in low proportions, owing to their electrical chargeability",
+        "Empty underground cavities, thanks to their very low density relative to the host rock",
         "Deep structures exceeding 10 km, inaccessible to other electrical methods",
         "Variations in magnetic susceptibility related to the presence of magnetite in the host rock"
       ],
@@ -1895,8 +1895,8 @@ QDB_EN[12] = {
       "uid": "en-12-067",
       "q": "A grade-tonnage curve, constructed from a deposit's block model, is used to:",
       "opts": [
-        "Represent how the mineable tonnage and associated average grade change across different cut-off grades",
-        "Directly calculate the future selling price of the metal on international markets",
+        "Represent how tonnage and average grade change with the cut-off grade",
+        "Calculate the future selling price of the metal on international markets",
         "Determine the exact mine life independent of the chosen production rate",
         "Measure the estimation variance of the kriging used to build the block model"
       ],
@@ -1908,7 +1908,7 @@ QDB_EN[12] = {
       "q": "U-Pb dating on zircon from mineralized porphyry intrusions notably makes it possible to:",
       "opts": [
         "Quantify the copper grade of the ore associated with the intrusion",
-        "Precisely constrain the emplacement age of the magma associated with the mineralization",
+        "Constrain the emplacement age of the magma associated with the ore",
         "Estimate the emplacement depth of the magma from the zircon color",
         "Identify the sulfur source of the sulfides within the mineralized zone"
       ],
@@ -1920,7 +1920,7 @@ QDB_EN[12] = {
       "q": "Open-pit optimization, using algorithms such as Lerchs-Grossmann, aims to:",
       "opts": [
         "Determine the pit outline that maximizes the net economic value extracted from the deposit",
-        "Calculate only the theoretical cut-off grade without taking pit geometry into account",
+        "Determine the drift layout minimizing the ventilation required at depth",
         "Set the maximum legal depth authorized by the mining regulations of the country concerned",
         "Replace the geostatistical block model with a simple arithmetic average of grades"
       ],
@@ -1933,8 +1933,8 @@ QDB_EN[12] = {
       "opts": [
         "The total impossibility of extracting these metals from primary deposits, which are now all exhausted",
         "A metal content sometimes higher than that of certain primary ores, combined with a reduced environmental impact",
-        "A single worldwide regulatory obligation requiring total recycling before any primary extraction",
-        "A processing cost always lower than that of primary extractive metallurgy, regardless of the metal"
+        "An identical composition from one device to another, which allows smelting without sorting or dismantling",
+        "The disappearance of primary metal needs, with urban stocks already covering world demand"
       ],
       "c": 1,
       "e": "Some electronic waste (circuit boards) exhibits Au or Cu grades higher than those of primary ores; recycling reduces pressure on primary resources but remains limited by collection rates."
@@ -1946,8 +1946,8 @@ QDB_EN[12] = {
       "q": "The concept of 'magmatic fertility' for the formation of giant porphyry copper deposits notably highlights:",
       "opts": [
         "A high oxidation state of the magma, delaying sulfide saturation and preserving the budget of chalcophile metals",
-        "An exclusively crustal origin of the magma, with no contribution from the lithospheric mantle",
-        "A rapid cooling rate of the intrusion, preventing any exsolution of hydrothermal fluids",
+        "A very low water content of the magma, preventing the formation of a fluid phase and keeping metals in the melt",
+        "Early sulfide saturation, trapping chalcophile metals in deep crustal cumulates",
         "A minimal silica content of the magma, with mafic magmas being systematically the most fertile"
       ],
       "c": 0,
@@ -1960,7 +1960,7 @@ QDB_EN[12] = {
         "It abruptly cools the fluid without altering either its pH or its dissolved gas composition",
         "It causes the loss of gases, destabilizing metal complexes and triggering their precipitation",
         "It increases the pressure of the system, which increases the solubility of metals in the residual fluid",
-        "It dilutes the fluid by mixing with cold meteoric water, with no effect on metal speciation"
+        "It raises fluid pressure, stabilizing metal complexes and favoring their transport"
       ],
       "c": 1,
       "e": "The loss of H₂S during boiling destabilizes the bisulfide complexes transporting gold, causing its rapid precipitation — a key mechanism behind the high gold grades of some epithermal bonanza veins. Detail: It causes the loss of gases (CO₂, H₂S), destabilizing metal complexes and triggering their precipitation."
@@ -1969,10 +1969,10 @@ QDB_EN[12] = {
       "uid": "en-12-073",
       "q": "Re-Os dating applied to molybdenite (MoS₂) is particularly useful in porphyry metallogeny because:",
       "opts": [
-        "It measures the age of the sedimentary host rock, independent of any hydrothermal event",
+        "It measures the depositional age of the host rocks",
         "It constrains molybdenite crystallization age",
         "It requires a calibration standard common to the K-Ar method, making the two methods redundant",
-        "It applies only to deposits older than 2 billion years, such as Precambrian BIFs"
+        "It indicates the erosion depth of the deposit"
       ],
       "c": 1,
       "e": "The Re-Os system in molybdenite is robust against subsequent thermal disturbances, making it a direct and precise chronometer of the hydrothermal mineralization event, complementary to U-Pb dating on magmatic zircon."
@@ -1981,10 +1981,10 @@ QDB_EN[12] = {
       "uid": "en-12-074",
       "q": "Dissolved gold is transported in hydrothermal fluids mainly in the form of complexes that are:",
       "opts": [
-        "Chloride complexes at high temperature and high salinity, bisulfide complexes at lower temperature and near-neutral pH",
-        "Carbonate complexes only, regardless of the temperature, pH, and salinity of the fluid considered",
+        "Chloride complexes at high temperature and salinity, bisulfide complexes at lower temperature",
+        "Carbonate at high temperature and low salinity, phosphate at lower temperature and very acidic pH",
         "Nitrate complexes, gold preferentially forming bonds with dissolved nitrogen in deep fluids",
-        "Silicate complexes, gold directly substituting for silicon in the structure of the dissolved complexes"
+        "Silicate at high temperature and high salinity, organic at lower temperature and basic pH"
       ],
       "c": 0,
       "e": "Depending on physicochemical conditions, gold migrates as chloride complexes (AuCl₂⁻, in hot, saline, acidic-to-neutral environments) or bisulfide complexes (Au(HS)₂⁻, in reduced, near-neutral environments) — the destabilization of these complexes controls deposition."
@@ -1995,7 +1995,7 @@ QDB_EN[12] = {
       "opts": [
         "As nuggets visible to the naked eye, disseminated within a porous carbonate gangue",
         "In arsenian pyrite, in solid solution and/or as nanoparticles",
-        "Concentrated exclusively in vein quartz, as microscopic flakes",
+        "In vein quartz, as flakes visible with a hand lens",
         "Associated with scheelite, a calcium tungstate that fluoresces under ultraviolet light"
       ],
       "c": 1,
@@ -2006,8 +2006,8 @@ QDB_EN[12] = {
       "q": "Bioleaching using acidophilic bacteria such as Acidithiobacillus ferrooxidans makes it possible to treat certain refractory sulfide ores by:",
       "opts": [
         "Catalyzing the oxidation of metal sulfides, releasing the metals in a soluble, recoverable form",
-        "Chemically reducing metal oxides to native metal directly recoverable by filtration",
-        "Selectively precipitating the native gold contained in the ore without the involvement of any chemical reagent",
+        "Chemically reducing metal oxides to native metal recoverable by filtration",
+        "Blocking the oxidation of metal sulfides, keeping metals in insoluble solid form",
         "Partially melting the ore at low temperature thanks to the heat produced by their metabolism"
       ],
       "c": 0,
@@ -2042,7 +2042,7 @@ QDB_EN[12] = {
       "q": "Machine learning-assisted mineral prospectivity mapping consists of:",
       "opts": [
         "Simulating ore grinding under variable, measured, and controlled loads to reduce energy consumption",
-        "Integrating multi-source geological, geophysical, and geochemical data to predict the probability of mineralization",
+        "Combine data to estimate mineral potential",
         "Forecasting metal prices from historical, monthly, and seasonal financial series to guide sales",
         "Measuring the grade of a sample from its color, texture, and brightness on a photograph"
       ],
@@ -2054,9 +2054,9 @@ QDB_EN[12] = {
       "q": "Numerical modeling of hydrothermal convection in the crust, used to understand deposit formation, notably relies on:",
       "opts": [
         "The balance of thermal buoyancy and dissipative processes",
-        "The Reynolds number alone, describing exclusively turbulent flows in an open system",
+        "The ratio of seismic wave velocity to rock density",
         "An assumption of zero crustal permeability, with convection being purely conductive in these models",
-        "The regional geothermal gradient alone, independent of any hydraulic property of the rock"
+        "The ratio of ore grade to deposit depth"
       ],
       "c": 0,
       "e": "The Rayleigh number determines whether a hydrothermal system develops vigorous convection; coupled with permeability (which often feeds back with mineral precipitation clogging fractures), it structures numerical models of mineralizing fluid circulation."

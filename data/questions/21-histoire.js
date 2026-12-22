@@ -136,10 +136,10 @@ QDB[21] = {
       "uid": "fr-21-012",
       "q": "James Hutton (1726–1797) est célèbre pour :",
       "opts": [
-        "La découverte des fossiles d'ammonites servant de marqueurs stratigraphiques, reprise ensuite par Sténon, ce qui reste débattu parmi les spécialistes du domaine",
-        "La classification des minéraux selon leur composition chimique et leur dureté, développée un siècle plus tard, selon une interprétation aujourd'hui largement dépassée",
-        "La théorie du plutonisme et l'idée d'un temps géologique profond illustrée par la discordance de Siccar Point",
-        "L'invention de la boussole de géologue utilisée pour mesurer les pendages sur le terrain, bien plus tardive, une hypothèse depuis largement révisée par les données ultérieures"
+        "La découverte des ammonites et leur emploi comme marqueurs stratigraphiques",
+        "La classification des minéraux selon leur composition chimique et leur dureté",
+        "Le plutonisme et l’idée d’un temps géologique profond, illustrée à Siccar Point",
+        "L’invention de la boussole de géologue pour mesurer les pendages sur le terrain"
       ],
       "c": 2,
       "e": "Hutton fonda l'actualisme en géologie — sa vision d'un temps géologique infini s'opposa au catastrophisme dominant et permit à Darwin de concevoir l'évolution biologique par petites étapes. Précision : La théorie du plutonisme et l'idée d'un temps géologique profond ('no vestige of a beginning, no prospect of an end') illustrée par la discordance de Siccar Point (1788)."
@@ -148,9 +148,9 @@ QDB[21] = {
       "uid": "fr-21-013",
       "q": "Charles Lyell (1797–1875) popularisa le principe de :",
       "opts": [
-        "La dérive des continents, théorie qu'il aurait en réalité défendue bien avant même Wegener",
-        "La radiochronologie géologique fondée sur la désintégration des isotopes radioactifs, développée un siècle après lui",
-        "La classification systématique des séquences sédimentaires par cycles eustatiques, formalisée bien plus tard",
+        "La dérive des continents, défendue un siècle avant Wegener",
+        "La radiochronologie, fondée sur la désintégration des isotopes",
+        "La classification des séquences sédimentaires par cycles eustatiques",
         "L’uniformitarisme, diffusé par ses Principles of Geology"
       ],
       "c": 3,
@@ -184,7 +184,7 @@ QDB[21] = {
       "uid": "fr-21-016",
       "q": "La théorie de la tectonique des plaques fut consolidée dans les années 1960 grâce à :",
       "opts": [
-        "L'invention du GPS et des satellites, permettant enfin de mesurer directement le déplacement des plaques en temps réel",
+        "Les mesures GPS qui enregistrent en temps réel le déplacement des continents",
         "La datation des premiers échantillons lunaires rapportés sur Terre par le programme Apollo à la fin des années 1960",
         "Les forages profonds dans les fosses océaniques révélant l'âge croissant du plancher avec la distance à la dorsale",
         "Les bandes magnétiques symétriques qui enregistrent l’expansion des fonds océaniques"
@@ -209,7 +209,7 @@ QDB[21] = {
       "q": "La découverte du fond plat des océans et des dorsales par la campagne HMS Challenger (1872–1876) révéla :",
       "opts": [
         "L'absence quasi totale de sédimentation observée dans les grands fonds océaniques, contredisant les attentes des naturalistes de l'époque",
-        "Que les océans sont globalement superficiels et de relief uniforme, sans variation notable de profondeur d'un bassin à l'autre",
+        "L’uniformité des fonds océaniques et la présence de granites au large",
         "L'existence d'hydrates de méthane sous-marins abondants le long des marges continentales, découverts sur les échosondages",
         "La diversité des reliefs océaniques et la présence de nodules de manganèse"
       ],
@@ -232,9 +232,9 @@ QDB[21] = {
       "uid": "fr-21-020",
       "q": "L'expedition IODP (International Ocean Discovery Program) et ses prédécesseurs (DSDP, ODP) ont transformé la géologie car :",
       "opts": [
-        "Ils ont uniquement cartographié la topographie des dorsales médio-océaniques, sans jamais réaliser de forage ni de carottage",
+        "Les cartes de topographie des dorsales documentent les courants de surface et les pêcheries",
         "Les carottes océaniques documentent l’expansion des fonds, les paléoclimats et la biosphère profonde",
-        "Ils n'ont concerné que les marges continentales passives peu profondes, laissant les grands fonds abyssaux totalement inexplorés",
+        "Les forages des lacs continentaux documentent la fusion du noyau et l’origine de la Lune",
         "Leurs résultats furent tenus confidentiels pendant les vingt premières années du programme, avant leur diffusion académique"
       ],
       "c": 1,
@@ -285,7 +285,7 @@ QDB[21] = {
         "Elle confirme la dérive des continents proposée quelques années plus tard par Wegener",
         "Elle permet de cartographier pour la première fois le relief du fond des océans",
         "Elle valide les principes actualistes énoncés par Hutton un siècle plus tôt",
-        "Elle permet la géochronologie radiométrique et révèle la source de chaleur interne de la Terre"
+        "Elle permet la datation radiométrique et révèle une source de chaleur interne"
       ],
       "c": 3,
       "e": "La radioactivité ouvre la voie à la datation radiométrique (U-Pb, K-Ar, Rb-Sr) et explique pourquoi la Terre reste chaude des milliards d'années."
@@ -330,7 +330,7 @@ QDB[21] = {
       "uid": "fr-21-028",
       "q": "Que mesurent Morgan, McKenzie & Parker en 1967-68 ?",
       "opts": [
-        "Ils mesurent directement les déplacements des plaques grâce à un réseau mondial de GPS",
+        "Ils mesurent les déplacements des plaques grâce à un réseau mondial de GPS",
         "Ils datent précisément les anomalies magnétiques des dorsales par radiochronologie",
         "Ils formalisent mathématiquement les déplacements de plaques comme rotations sur une sphère",
         "Ils découvrent la discontinuité sismique séparant le noyau et le manteau"
@@ -342,7 +342,7 @@ QDB[21] = {
       "uid": "fr-21-029",
       "q": "En quoi les échantillons Apollo (1969) sont-ils importants pour la géologie ?",
       "opts": [
-        "Ils confirment directement la dérive des continents proposée par Wegener en 1912",
+        "Ils confirment la dérive des continents proposée en 1912",
         "Ils contraignent l’évolution lunaire et la chronologie des impacts",
         "Ils permettent la toute première datation U-Pb réalisée sur des roches terrestres",
         "Ils révèlent l'existence d'un noyau interne solide au centre de la Terre"
@@ -366,10 +366,10 @@ QDB[21] = {
       "uid": "fr-21-031",
       "q": "Georges Cuvier (1769–1832) fonda la paléontologie comparative et proposa :",
       "opts": [
-        "L'évolution des espèces par sélection naturelle, théorie qu'il aurait en réalité défendue avant même Darwin",
+        "L’évolution des espèces par sélection naturelle, publiée avant Darwin",
         "Le catastrophisme, selon lequel des crises successives bouleversent les faunes",
         "La classification des roches sédimentaires selon leur mode de dépôt, reprise ensuite par la sédimentologie moderne",
-        "La théorie des glaciations quaternaires, qu'il aurait développée bien avant les travaux d'Agassiz au siècle suivant"
+        "La théorie des glaciations quaternaires, publiée avant Agassiz"
       ],
       "c": 1,
       "e": "Cuvier établit l'anatomie comparée des vertébrés fossiles et prouva l'extinction des espèces — mais son explication par les catastrophes fut remplacée par le darwinisme et l'actualisme."
@@ -402,7 +402,7 @@ QDB[21] = {
       "uid": "fr-21-034",
       "q": "La découverte de la structure interne de la Terre (noyau, manteau, croûte) fut établie par :",
       "opts": [
-        "Les forages très profonds (> 100 km), qui auraient directement échantillonné le manteau",
+        "Les forages très profonds (> 100 km), qui ont échantillonné le manteau",
         "L’analyse de la propagation des ondes sismiques dans la Terre",
         "L'analyse chimique directe des magmas remontés lors des éruptions volcaniques à travers le monde",
         "Les mesures du flux de chaleur géothermique en différents points du globe, compilées sur plusieurs décennies"
@@ -414,10 +414,10 @@ QDB[21] = {
       "uid": "fr-21-035",
       "q": "Harry Hammond Hess (1906–1969) proposa en 1962 :",
       "opts": [
-        "La dérive des continents de Wegener, théorie qu'il aurait en réalité redécouverte de façon indépendante quelques décennies plus tard",
-        "L'expansion des fonds océaniques — les dorsales créent de la nouvelle croûte qui s'éloigne de part et d'autre, plongeant dans les fosses de subduction",
-        "La théorie des points chauds, expliquant les chapelets d'îles volcaniques comme Hawaï, proposée par Wilson quelques années plus tard",
-        "La classification détaillée des types de magmas selon leur teneur en silice, reprise dans le diagramme TAS, position difficile à concilier avec les observations disponibles"
+        "La contraction du globe à partir de son noyau",
+        "L’expansion des fonds océaniques à partir des dorsales",
+        "La théorie des points chauds, à l’origine d’îles comme Hawaï",
+        "La classification des magmas selon leur teneur en silice"
       ],
       "c": 1,
       "e": "L'article de Hess 'History of Ocean Basins' (1962) est l'un des plus importants de l'histoire de la géologie — il préfigure directement la tectonique des plaques et explique le mécanisme que Wegener n'avait pas pu fournir. Précision : L'expansion des fonds océaniques (seafloor spreading) — les dorsales créent de la nouvelle croûte qui s'éloigne de part et d'autre, plongeant dans les fosses de subduction."
@@ -426,9 +426,9 @@ QDB[21] = {
       "uid": "fr-21-036",
       "q": "Le paléomagnétisme a confirmé la tectonique des plaques grâce aux travaux de :",
       "opts": [
-        "Marie Curie, pour ses travaux sur la radioactivité naturelle des roches et son usage ultérieur en datation isotopique, contrairement à ce que suggèrent les données actuellement disponibles",
+        "Marie Curie, sur la radioactivité naturelle des roches et la datation",
         "Patrick Blackett et Keith Runcorn, puis Fred Vine et Drummond Matthews",
-        "Arthur Holmes, pour sa méthode de datation radiométrique appliquée aux plus vieilles roches connues à l'époque, un point de vue minoritaire dans l'historiographie des sciences",
+        "Arthur Holmes, sur la datation radiométrique des roches anciennes",
         "Harold Jeffreys, physicien qui s'opposa fermement à la dérive des continents jusqu'à la toute fin de sa carrière scientifique"
       ],
       "c": 1,
@@ -476,8 +476,8 @@ QDB[21] = {
       "opts": [
         "Mars est géologiquement morte depuis sa formation, sans histoire notable ni évolution de sa surface au cours du temps",
         "Des traces de volcanisme, d’écoulements anciens et de dépôts sédimentaires stratifiés",
-        "La surface martienne est en tout point identique à celle de la Lune, uniquement façonnée par les impacts météoritiques",
-        "Il n'existe aucune roche sédimentaire identifiée sur la surface de Mars, malgré des décennies d'observation orbitale"
+        "Des traces d’océans actuels, de plaques en subduction et de forêts fossiles",
+        "Des traces de croûte granitique, de récifs coralliens et de charbons"
       ],
       "c": 1,
       "e": "La géologie martienne (USGS Astrogeology Science Center) révèle trois grandes ères : le Noachien (eau liquide abondante), l'Hespérien (volcanisme actif) et l'Amazonien (surface froide et sèche actuelle)."
@@ -489,7 +489,7 @@ QDB[21] = {
       "q": "Pourquoi l'estimation de Lord Kelvin (1862, ~100 Ma) est-elle fausse ?",
       "opts": [
         "Il utilisait une méthode de datation isotopique encore mal calibrée à l'époque",
-        "Il n'avait accès qu'à des roches trop jeunes pour dater correctement la Terre",
+        "Son modèle surestimait la durée du jour et la vitesse de sédimentation",
         "Son modèle ignorait la convection interne et les sources de chaleur radiogéniques",
         "Son calcul mathématique du refroidissement contenait une erreur d'intégration non détectée"
       ],
@@ -514,7 +514,7 @@ QDB[21] = {
       "opts": [
         "Elle calcule les vitesses de déplacement des plaques par triangulation satellite, méthode indisponible à l'époque",
         "Les bandes magnétiques associent expansion océanique et inversions du champ",
-        "Elle date directement l'âge des dorsales par une méthode radiochronologique appliquée aux basaltes du plancher",
+        "Elle date l'âge des dorsales par une méthode radiochronologique appliquée aux basaltes du plancher",
         "Elle prouve l'existence d'un noyau interne solide au centre de la Terre, confirmée par ailleurs par Lehmann"
       ],
       "c": 1,
@@ -524,7 +524,7 @@ QDB[21] = {
       "uid": "fr-21-044",
       "q": "Quelle méthode Patterson utilise-t-il pour dater la Terre à 4,55 Ga ?",
       "opts": [
-        "L’étude des rapports isotopiques du plomb météoritique, avec Canyon Diablo comme référence de plomb primordial",
+        "L’étude des isotopes du plomb météoritique, avec Canyon Diablo comme référence",
         "Méthode U-Pb classique appliquée à des zircons extraits de granites terrestres",
         "Méthode K-Ar appliquée à des basaltes prélevés sur le plancher océanique",
         "Méthode Rb-Sr appliquée à des météorites carbonées de type chondrite"
@@ -537,7 +537,7 @@ QDB[21] = {
       "q": "Comment la tomographie sismique (années 2000) change-t-elle notre vision du manteau ?",
       "opts": [
         "Elle confirme simplement l'existence déjà connue de la discontinuité du Moho",
-        "Elle reconstruit des variations tridimensionnelles de vitesse sismique qui contraignent la dynamique mantellique",
+        "Elle restitue en 3D les variations de vitesse sismique du manteau",
         "Elle permet de dater les ophiolites anciennes par géochronologie U-Pb",
         "Elle cartographie la distribution actuelle des plaques lithosphériques en surface"
       ],
@@ -549,9 +549,9 @@ QDB[21] = {
       "q": "En quoi Cuvier & Brongniart (1811) fondent-ils la paléontologie stratigraphique ?",
       "opts": [
         "Les assemblages fossiles successifs permettent de reconnaître et corréler les couches",
-        "En découvrant les toutes premières espèces fossiles jamais décrites scientifiquement en Europe",
+        "Les fossiles isolés permettent de mesurer l’âge des couches en années",
         "En cartographiant précisément les grandes extinctions de masse observées dans le Phanérozoïque",
-        "En établissant d'un seul coup l'échelle complète et définitive des temps géologiques actuels"
+        "La couleur des couches successives permet de reconnaître les espèces"
       ],
       "c": 0,
       "e": "Leur description géologique des environs de Paris montre que les faunes fossiles sont stratigraphiquement distinctives — fondation directe de la biostratigraphie."
@@ -572,7 +572,7 @@ QDB[21] = {
       "uid": "fr-21-048",
       "q": "Quelle est la contribution de Charles Lyell aux Principles of Geology (1830-1833) ?",
       "opts": [
-        "Il popularise l'actualisme de Hutton et définit les époques du Tertiaire (Éocène, Miocène, Pliocène)",
+        "Il popularise l’actualisme de Hutton et subdivise le Tertiaire",
         "Il établit la classification des ères paléontologiques (Paléozoïque, Mésozoïque, Cénozoïque)",
         "Il propose la dérive des continents plusieurs décennies avant Wegener",
         "Il découvre les principaux fossiles guides caractéristiques du Cambrien"
@@ -596,9 +596,9 @@ QDB[21] = {
       "uid": "fr-21-050",
       "q": "John Phillips (1841) propose les trois grandes ères — lesquelles et sur quelle base ?",
       "opts": [
-        "Primaire, Secondaire, Tertiaire — basées sur la seule lithologie des terrains observés",
-        "Précambrien, Phanérozoïque, Quaternaire — basées sur l'âge radiométrique des roches",
-        "Archéen, Protérozoïque, Phanérozoïque — basées sur l'évolution de la composition atmosphérique",
+        "Primaire, Secondaire et Tertiaire, distingués par la lithologie des terrains",
+        "Précambrien, Phanérozoïque et Quaternaire, distingués par l’âge radiométrique",
+        "Archéen, Protérozoïque et Phanérozoïque, distingués par la composition de l’atmosphère",
         "Paléozoïque, Mésozoïque et Cénozoïque, distingués par les faunes fossiles"
       ],
       "c": 3,
@@ -609,8 +609,8 @@ QDB[21] = {
       "q": "La révolution des données génomiques a transformé la paléontologie car :",
       "opts": [
         "Elle a confirmé sans exception toutes les classifications morphologiques déjà établies par les paléontologues du XXe siècle",
-        "Elle a montré que les fossiles sont devenus inutiles pour reconstruire la phylogénie, la génomique suffisant désormais seule",
-        "Elle ne s'applique qu'aux invertébrés marins fossilisés en milieu anoxique, faute de matériel génétique préservé ailleurs",
+        "L’ADN extrait des roches ignées éclaire l’âge des continents disparus",
+        "L’ADN des trilobites du Cambrien éclaire la parenté entre invertébrés marins",
         "L’ADN ancien et les protéines préservées éclairent la parenté entre espèces disparues"
       ],
       "c": 3,
@@ -620,8 +620,8 @@ QDB[21] = {
       "uid": "fr-21-052",
       "q": "Le programme Apollo (1969–1972) a transformé la géologie planétaire car :",
       "opts": [
-        "Il a prouvé de façon définitive que la Lune est géologiquement morte depuis toujours, sans aucune activité depuis sa formation",
-        "Il n'a rapporté que des basaltes jugés sans intérêt scientifique majeur, déjà bien connus grâce aux météorites lunaires",
+        "Les échantillons lunaires éclairent l’origine de la vie et datent les premiers océans de la Lune",
+        "Les basaltes lunaires éclairent la tectonique des plaques et datent la subduction sur la Lune",
         "Les échantillons lunaires éclairent l’origine de la Lune et datent des épisodes de bombardement",
         "Il a réfuté la théorie de l'impact géant formateur de la Lune en montrant l'incompatibilité des compositions chimiques"
       ],
@@ -635,7 +635,7 @@ QDB[21] = {
         "Le remplacement total des géologues de terrain par des bases de données numériques consultables en ligne en permanence",
         "L’accès à des cartes géologiques harmonisées et leur superposition avec d’autres données",
         "La datation automatique et fiable de toutes les formations géologiques par intelligence artificielle sans validation humaine",
-        "La prédiction fiable des gisements miniers sans aucune campagne d'exploration ni vérification de terrain complémentaire"
+        "La prédiction de la date des séismes et leur affichage sur des cartes mondiales"
       ],
       "c": 1,
       "e": "OneGeology (2007+) agrège les cartes géologiques nationales de 120 pays — GeoMapApp (LDEO) intègre bathymétrie, géophysique et géochimie en un portail unique librement accessible."
@@ -645,8 +645,8 @@ QDB[21] = {
       "q": "L'histoire de la controverse sur l'impact de Chicxulub (Alvarez et al. 1980) illustre :",
       "opts": [
         "Une hypothèse d’abord contestée, puis acceptée à mesure que les preuves convergeaient",
-        "L'acceptation immédiate et sans réserve d'une hypothèse pourtant révolutionnaire, sans aucune discussion critique préalable",
-        "Le rejet définitif et permanent de l'hypothèse par la paléontologie classique, jamais reconsidéré depuis les années 1980",
+        "Une hypothèse d’abord acceptée, puis abandonnée à mesure que les preuves contraires s’accumulaient",
+        "Une hypothèse d’origine volcanique, confirmée par l’absence d’iridium dans les coupes",
         "L'absence quasi totale de débat scientifique autour de cette question, la communauté restant indifférente à la découverte"
       ],
       "c": 0,
@@ -659,7 +659,7 @@ QDB[21] = {
         "L’étude des reliefs a abandonné la mesure au profit de la description littéraire",
         "L’étude des reliefs s’est séparée de l’érosion pour se consacrer aux fossiles",
         "L’étude des reliefs a conservé le cycle de Davis comme modèle numérique de référence",
-        "L’étude des reliefs a intégré la mesure et la modélisation physique de l’érosion"
+        "L’étude des reliefs a intégré la mesure et la modélisation de l’érosion"
       ],
       "c": 3,
       "e": "La géomorphologie quantitative moderne (Dietrich, Kirby, Whipple) extrait des taux d'érosion et de soulèvement tectonique depuis les profils de rivières et la topographie — transférable à Mars, Titan et Venus."
@@ -668,10 +668,10 @@ QDB[21] = {
       "uid": "fr-21-056",
       "q": "Le développement de la géophysique d'exploration (sismique réflexion) a été déclenché par :",
       "opts": [
-        "La recherche fondamentale sur la structure profonde de la Terre menée en université, sans lien direct avec des applications industrielles ou pétrolières, en dépit des nombreuses preuves contraires accumulées depuis lors",
-        "Les besoins militaires de localisation des positions d'artillerie ennemie par écoute sismique pendant la Première Guerre mondiale en Europe, une lecture aujourd'hui jugée trop simplificatrice par les historiens",
+        "Les besoins de la recherche sur les volcans ont fortement stimulé son développement au milieu du XIXe siècle",
+        "Les besoins de l’agriculture ont fortement stimulé son développement à la fin du XVIIIe siècle",
         "Les besoins de l’industrie pétrolière ont fortement stimulé son développement au début du XXe siècle",
-        "L'exploration minière du fer et du cuivre en Scandinavie, financée par les grandes compagnies sidérurgiques régionales de l'époque industrielle, ce que contredisent la plupart des sources historiques disponibles"
+        "Les besoins des mines de charbon ont fortement stimulé son développement au début du XIXe siècle"
       ],
       "c": 2,
       "e": "La sismique réflexion s’est développée grâce à des recherches scientifiques, techniques et industrielles. Son histoire ne se réduit pas à une naissance exclusivement industrielle."
@@ -680,9 +680,9 @@ QDB[21] = {
       "uid": "fr-21-057",
       "q": "L'histoire du concept d'isostasie (Airy, Pratt, 1855) montre que :",
       "opts": [
-        "L'observation selon laquelle l'Himalaya ne possède aucune racine crustale profonde, sa masse étant compensée d'une autre manière encore débattue",
+        "Les anomalies magnétiques près de l’Himalaya suggèrent une croûte amincie sous les reliefs les plus élevés",
         "L'acceptation immédiate de l'isostasie par la communauté scientifique de l'époque, sans le moindre débat ni controverse notable entre géodésiens",
-        "Une isostasie qui ne fut démontrée expérimentalement de façon rigoureuse qu'au cours du XXe siècle, bien après les observations initiales en Inde",
+        "Les anomalies thermiques près de l’Himalaya suggèrent un volcanisme actif sous la plaine du Gange",
         "Les anomalies de déviation de la verticale près de l’Himalaya suggèrent une compensation des reliefs en profondeur"
       ],
       "c": 3,
@@ -704,9 +704,9 @@ QDB[21] = {
       "uid": "fr-21-059",
       "q": "L'essor de la géoinformatique (années 1990–2000) a transformé la géologie par :",
       "opts": [
-        "La suppression quasi complète des campagnes de travaux de terrain, remplacées entièrement par le traitement de données à distance",
+        "L’abandon des travaux de terrain au profit d’archives papier et de maquettes en plâtre",
         "L’usage conjoint des SIG, des images satellitaires et de la modélisation numérique des formations",
-        "La seule amélioration graphique des cartes topographiques déjà existantes, sans nouvelle fonctionnalité d'analyse spatiale",
+        "L’usage conjoint du dessin à la main, des photographies argentiques et du télégraphe",
         "L'automatisation complète et sans supervision de la cartographie géologique, rendant obsolète le jugement du géologue"
       ],
       "c": 1,
@@ -717,9 +717,9 @@ QDB[21] = {
       "q": "La convergence entre biologie moléculaire et paléontologie (paléobiologie intégrative) a créé :",
       "opts": [
         "Un conflit permanent et irréconciliable entre les deux approches disciplinaires, chacune rejetant les méthodes de l'autre",
-        "La domination totale de la biologie moléculaire, rendant les fossiles obsolètes pour toute reconstruction phylogénétique",
+        "Une approche qui remplace les fossiles par des isotopes stables",
         "Une approche qui confronte les fossiles aux phylogénies moléculaires",
-        "La fin complète de l'utilisation des fossiles en biologie évolutive moderne, désormais fondée sur les seules données génétiques"
+        "Une approche qui date les fossiles par leur couleur"
       ],
       "c": 2,
       "e": "Le Total Evidence Dating, la paléoprotéomique et les calibrations fossiles des horloges moléculaires illustrent la convergence des deux approches — la paléobiologie intégrative est maintenant la norme dans les grandes revues d'évolution."
@@ -732,7 +732,7 @@ QDB[21] = {
       "opts": [
         "Ses arguments paléogéographiques, fondés sur la correspondance des côtes, étaient en réalité incorrects",
         "Il ne proposait pas de mécanisme physique crédible pour déplacer les continents",
-        "La communauté scientifique refusait par principe toute idée d'une Terre ancienne",
+        "Il ne présentait pas d’indices fossiles communs aux deux rives de l’Atlantique",
         "Sa méthode de corrélation des côtes atlantiques était jugée géométriquement inexacte"
       ],
       "c": 1,
@@ -744,8 +744,8 @@ QDB[21] = {
       "opts": [
         "Les météorites fournissent une référence ancienne pour les compositions isotopiques du plomb",
         "Les météorites contiennent proportionnellement beaucoup plus de zircon utilisable que les roches terrestres correspondantes",
-        "La méthode Pb-Pb serait, par nature, analytiquement plus précise que la méthode ID-TIMS classique employée en routine",
-        "Le rapport Pb/Pb serait, contrairement aux apparences, totalement indépendant de la demi-vie de l'uranium utilisée dans le calcul"
+        "La méthode Pb-Pb se passe de spectromètre de masse et de séparation chimique",
+        "Les météorites contiennent des zircons plus jeunes que les granites terrestres"
       ],
       "c": 0,
       "e": "La différenciation Terre-manteau-croûte a modifié les ratios U/Pb — mais le rapport ²⁰⁷Pb/²⁰⁶Pb d'une isochrone météoritique capture l'âge du Système Solaire sans ce biais."
@@ -754,9 +754,9 @@ QDB[21] = {
       "uid": "fr-21-063",
       "q": "Comment la tomographie sismique confirme-t-elle les modèles de convection mantellique ?",
       "opts": [
-        "Elle mesure directement et en continu les vitesses réelles de convection à l'intérieur du manteau",
+        "Elle mesure des vitesses de convection comparables à celles des courants océaniques de surface",
         "Elle révèle des anomalies de vitesse compatibles avec des matériaux chauds ascendants et froids descendants",
-        "Elle détecte les variations de densité interne du manteau uniquement par des mesures gravimétriques satellitaires",
+        "Elle révèle des couches horizontales homogènes compatibles avec un manteau immobile et froid",
         "Elle cartographie les zones de fusion partielle du manteau par une méthode dédiée de réflexion sismique"
       ],
       "c": 1,
@@ -767,9 +767,9 @@ QDB[21] = {
       "q": "Quelle contrainte la découverte de la couche d'iridium (Alvarez, 1980) impose-t-elle sur le scénario d'extinction K-Pg ?",
       "opts": [
         "Un apport extraterrestre important et concentré dans l’horizon de la limite",
-        "L'iridium mesuré proviendrait uniquement du volcanisme prolongé des Trapps du Deccan",
-        "L'iridium serait un simple traceur de l'activité bactérienne en milieu anoxique",
-        "La concentration d'iridium confirmerait au contraire un scénario d'extinction graduelle"
+        "Un apport volcanique lent et réparti sur le Crétacé supérieur",
+        "Une activité bactérienne intense dans les fonds marins privés d’oxygène",
+        "Une extinction graduelle, étalée sur plusieurs millions d’années"
       ],
       "c": 0,
       "e": "Le flux cosmique normal d'iridium est ~0,1 ng/cm²/an. La couche observée implique une concentration 30-100× supérieure — seul un impact massif peut expliquer ce dépôt quasi-instantané."
@@ -778,10 +778,10 @@ QDB[21] = {
       "uid": "fr-21-065",
       "q": "En quoi la formulation de Morgan-McKenzie-Parker (1967-68) dépasse-t-elle les travaux de Wegener et Hess ?",
       "opts": [
-        "Elle serait, contrairement aux faits historiques, la première à proposer que les continents se déplacent, avant même Wegener",
+        "Un inventaire de fossiles qui démontre l’ancienne union des continents",
         "Un cadre géométrique qui quantifie les mouvements de plaques sur une sphère",
         "Elle découvre pour la première fois l'existence même des dorsales médio-océaniques sur l'ensemble du plancher marin",
-        "Elle permet de mesurer directement les vitesses de déplacement des plaques par GPS, technologie inexistante à l'époque"
+        "Elle permet de mesurer les vitesses de déplacement des plaques par GPS, technologie inexistante à l'époque"
       ],
       "c": 1,
       "e": "La cinématique sphérique (théorème d'Euler) permet de prédire les vitesses de glissement sur les failles transformantes, les taux d'expansion et les zones de convergence avec une précision vérifiable."
@@ -790,10 +790,10 @@ QDB[21] = {
       "uid": "fr-21-066",
       "q": "Que révèle la Mission GRAIL (2012) sur la structure interne de la Lune ?",
       "opts": [
-        "La présence d'un noyau liquide semblable en taille relative à celui de la Terre, contrairement aux attentes",
+        "Un noyau liquide aussi grand, en proportion, que celui de la Terre",
         "Une activité volcanique encore active aujourd'hui sous la croûte lunaire, détectée par les variations gravimétriques",
-        "Une croûte très poreuse et une histoire d'impacts intenses — contrainte directe sur les modèles de formation lunaire",
-        "Une composition interne strictement identique à celle du manteau terrestre, sans différenciation notable"
+        "Une croûte très poreuse et une histoire d’impacts intense",
+        "Une croûte dense, sans fractures, et peu d’impacts anciens"
       ],
       "c": 2,
       "e": "La cartographie gravitationnelle fine de GRAIL révèle que la croûte lunaire est un milieu extrêmement fracturé et poreux — héritage du bombardement tardif intense (~3,9 Ga). Précision : Une croûte très poreuse (~12% de porosité) et une histoire d'impacts intenses — contrainte directe sur les modèles de formation lunaire."
@@ -814,10 +814,10 @@ QDB[21] = {
       "uid": "fr-21-068",
       "q": "Comment Sedgwick & Murchison (1836) fondent-ils la biostratigraphie paléozoïque ?",
       "opts": [
-        "Ils cartographient pour la première fois l'ensemble du système paléozoïque à l'échelle du continent européen entier, hypothèse que l'histoire des sciences ne confirme pas vraiment",
-        "Ils découvrent les toutes premières faunes fossiles connues du Cambrien inférieur gallois, avant Darwin, ce qui ne correspond pas à la chronologie généralement admise",
+        "Ils cartographient le Paléozoïque de l’ensemble du continent européen",
+        "Ils découvrent les premières faunes connues du Précambrien d’Écosse",
         "Ils définissent avec précision les limites stratigraphiques de l'Ordovicien gallois, système nommé après eux quelques décennies plus tard",
-        "Ils définissent Cambrien et Silurien à partir de faunes fossiles caractéristiques des séries galloises — établissant que les faunes permettent de corréler des roches de même âge"
+        "Ils définissent le Cambrien et le Silurien à partir des faunes fossiles galloises"
       ],
       "c": 3,
       "e": "Leur travail dans le Pays de Galles montre que des roches lithologiquement différentes mais contenant les mêmes faunes sont contemporaines — fondation de la biostratigraphie à l'échelle internationale."
@@ -826,10 +826,10 @@ QDB[21] = {
       "uid": "fr-21-069",
       "q": "Le concept de révolution scientifique de Kuhn appliqué à la géologie montre que :",
       "opts": [
-        "La géologie progresserait uniquement de façon cumulative, par accumulation graduelle de faits, sans jamais aucune rupture conceptuelle majeure de paradigme, une affirmation que les archives scientifiques ne permettent pas d'étayer",
-        "Les géologues accepteraient toujours immédiatement les idées les plus révolutionnaires proposées, sans résistance ni période de doute prolongée, ce qui reste débattu parmi les spécialistes du domaine",
-        "La tectonique des plaques aurait été acceptée d'emblée par l'ensemble de la communauté scientifique, sans débat ni résistance institutionnelle notable, selon une interprétation aujourd'hui largement dépassée",
-        "La tectonique des plaques est un exemple parfait de révolution au sens de Kuhn — un long régime de science normale, une crise d'anomalies, puis un changement de paradigme rapide"
+        "La tectonique des plaques illustre un progrès cumulatif sans rupture",
+        "La tectonique des plaques illustre une idée admise dès sa formulation",
+        "La tectonique des plaques illustre un retour aux idées de Hutton",
+        "La tectonique des plaques illustre un changement de paradigme"
       ],
       "c": 3,
       "e": "La tectonique des plaques illustre la structure des révolutions scientifiques — le fixisme était le paradigme dominant, les anomalies s'accumulèrent (paléomagnétisme, fossiles, âges océaniques), et le basculement fut rapide (1963–1970). Précision : La tectonique des plaques est un exemple parfait de révolution au sens de Kuhn (1962) — un long régime de science normale (fixisme), une crise d'anomalies (expansion océanique, paléomagnétisme), puis un changement de paradigme rapide."
@@ -851,7 +851,7 @@ QDB[21] = {
       "q": "La contribution de J. Tuzo Wilson à la tectonique des plaques inclut :",
       "opts": [
         "Les points chauds, les failles transformantes et le cycle d’ouverture et de fermeture des océans",
-        "Uniquement la théorie des points chauds, expliquant à elle seule la formation des chaînes d'îles volcaniques comme Hawaï",
+        "Les fossiles stratigraphiques, les discordances et le cycle d’érosion des reliefs continentaux",
         "La découverte initiale des anomalies magnétiques symétriques autour des dorsales, attribuée en réalité à Vine et Matthews",
         "La datation radiométrique systématique des basaltes du plancher océanique, menée surtout dans les programmes de forage ultérieurs"
       ],
@@ -862,10 +862,10 @@ QDB[21] = {
       "uid": "fr-21-072",
       "q": "La naissance de la géologie quantitative et de la modélisation numérique dans les années 1970–1990 est associée à :",
       "opts": [
-        "L'invention de nouvelles méthodes de datation isotopique à haute résolution, développées indépendamment en laboratoire de géochimie, une hypothèse depuis largement révisée par les données ultérieures",
-        "La seule amélioration technique de la résolution des microscopes électroniques utilisés couramment en pétrographie fine des roches, position difficile à concilier avec les observations disponibles",
-        "L'introduction du GPS en géodésie, utilisé au départ uniquement pour la navigation civile et maritime à l'échelle mondiale, contrairement à ce que suggèrent les données actuellement disponibles",
-        "L'introduction des ordinateurs permettant la modélisation de processus géologiques complexes à des échelles inaccessibles à l'analyse analytique"
+        "Les progrès de la datation isotopique, permettant de se passer de cartes et d’observations de terrain",
+        "L’amélioration des microscopes, permettant d’observer la structure atomique des roches sans préparation ni calcul",
+        "L’arrivée du GPS, permettant de mesurer la profondeur des couches et leur âge depuis la surface du terrain",
+        "L’arrivée des ordinateurs, permettant de modéliser des processus géologiques complexes"
       ],
       "c": 3,
       "e": "Les modèles de dynamique de plaques (Hager & O'Connell), de convection mantellique (Glatzmaier), d'évolution des bassins (McKenzie) et de cycles géochimiques (GEOCARB) ont transformé la géologie en science quantitative dans les années 1980–1990. Précision : L'introduction des ordinateurs permettant la modélisation de processus géologiques complexes (circulation océanique, tectonique des plaques, dynamique du manteau) à des échelles inaccessibles à l'analyse analytique."
@@ -876,8 +876,8 @@ QDB[21] = {
       "opts": [
         "Des forages et analyses moléculaires ont mis en évidence une vie microbienne profonde",
         "La biosphère profonde était en réalité bien documentée et largement acceptée par la communauté depuis le XIXe siècle",
-        "Toutes les formes de vie connues nécessiteraient absolument un accès direct à la lumière solaire pour subsister durablement",
-        "Les micro-organismes ne pourraient en aucun cas survivre au-delà de 100 m de profondeur dans la croûte terrestre continentale"
+        "Des forages profonds ont mis en évidence des organismes dépendant de la lumière",
+        "Des forages et analyses chimiques ont montré une croûte stérile sous 100 m"
       ],
       "c": 0,
       "e": "Thomas Gold proposa la biosphère profonde en 1992 — considérée comme spéculative, elle fut confirmée par les carottes IODP montrant des microorganismes vivants à plusieurs km sous le fond marin, avec des métabolismes actifs mesurables."
@@ -886,10 +886,10 @@ QDB[21] = {
       "uid": "fr-21-074",
       "q": "Le développement de la géodésie spatiale (GPS, InSAR, GRACE) a transformé les géosciences en permettant :",
       "opts": [
-        "La mesure directe de la composition du manteau, de l’âge des roches, de la température du noyau et de la teneur des gisements, par simple survol et à l’échelle mondiale",
-        "La prévision à court terme des séismes (heure et magnitude), des éruptions et des glissements de terrain, en temps quasi réel et à l’échelle mondiale",
-        "La mesure directe des déformations tectoniques actuelles (mm/an), du mouvement des plaques, des variations du niveau marin et des variations du stock d'eau — en temps quasi-réel et à l'échelle mondiale",
-        "L’observation directe des fonds océaniques (cm), des grottes profondes, des nappes de pétrole et des filons métalliques, en temps quasi réel et à haute résolution"
+        "La mesure à distance de la composition du manteau, de l’âge des roches et de la température du noyau",
+        "La prévision à court terme de l’heure et de la magnitude des séismes",
+        "La mesure des déformations actuelles, du niveau marin et des variations du stock d’eau",
+        "L’observation à distance des grottes profondes, des nappes de pétrole et des filons métalliques"
       ],
       "c": 2,
       "e": "Le GPS (précision mm) mesure le mouvement des plaques directement (concordant avec les prédictions de la tectonique des plaques) — InSAR détecte les déformations co-sismiques et volcaniques à l'échelle mondiale."
@@ -901,7 +901,7 @@ QDB[21] = {
         "Que la vie ne peut exister que dans des conditions de température et de pH proches de celles observées à la surface terrestre tempérée",
         "Que la vie peut persister sous des conditions extrêmes de température, d’acidité, de salinité ou de pression",
         "Que les Archaea constituent un groupe rare et géologiquement sans importance dans les cycles biogéochimiques globaux",
-        "Que la vie observée dans les sources hydrothermales n'a aucun intérêt géologique ni implication pour l'origine de la vie"
+        "Que la vie des sources chaudes dépend de la lumière, de l’oxygène de l’air et de la matière végétale"
       ],
       "c": 1,
       "e": "Carl Woese (1977) découvrit les Archaea comme un troisième domaine du vivant — leur abondance dans les systèmes hydrothermaux et le sous-sol profond a transformé notre compréhension des limites de l'habitabilité et de l'origine de la vie."
@@ -910,10 +910,10 @@ QDB[21] = {
       "uid": "fr-21-076",
       "q": "L'histoire du fixisme en Europe continentale (Émile Haug, Pierre Termier) jusqu'aux années 1950 montre que :",
       "opts": [
-        "Le fixisme n'était qu'une théorie marginale, immédiatement rejetée par l'ensemble de la communauté géologique dès sa formulation initiale, en dépit des nombreuses preuves contraires accumulées depuis lors",
-        "Les géologues européens auraient accepté la théorie de Wegener plus tôt et bien plus largement que leurs collègues américains de l'époque, une lecture aujourd'hui jugée trop simplificatrice par les historiens",
-        "Le fixisme restait pleinement justifié par l'ensemble des données géologiques et géophysiques disponibles jusqu'en 1960 selon cette lecture historique",
-        "Des géoscientifiques éminents rejetèrent la dérive des continents sur des bases théoriques alors que les preuves s'accumulaient — illustrant comment le paradigme dominant freine les nouvelles idées"
+        "Les géologues européens ont écarté le fixisme dès le XIXe siècle au vu des fonds océaniques",
+        "Les géologues européens ont adopté la dérive de Wegener avant leurs collègues américains",
+        "Le fixisme rendait compte des anomalies magnétiques des fonds océaniques",
+        "Des géologues éminents ont rejeté la dérive alors que les indices s’accumulaient"
       ],
       "c": 3,
       "e": "Haug et Termier construisirent une géologie des chaînes de montagnes (géosynclinal theory) qui expliquait parfaitement les Alpes sans dérive des continents — la tectonique des plaques dut démontrer qu'elle expliquait mieux les mêmes faits. Précision : Des géoscientifiques éminents rejetèrent la dérive des continents sur des bases théoriques (résistance des océans) alors que les preuves s'accumulaient — illustrant comment le paradigme dominant freine les nouvelles idées."
@@ -934,10 +934,10 @@ QDB[21] = {
       "uid": "fr-21-078",
       "q": "Le défi de la représentativité dans l'histoire des géosciences concerne :",
       "opts": [
-        "La sous-représentation historique des femmes, des géologues du Sud Global et des approches autochtones de la Terre — dont la correction progressive enrichit les géosciences de perspectives et de données longtemps ignorées",
-        "Uniquement la question de la diversité des méthodes analytiques employées dans les laboratoires de géosciences modernes du monde entier, ce que contredisent la plupart des sources historiques disponibles",
-        "La seule question de la couverture géographique inégale des cartes géologiques mondiales, sans dimension sociale associée à cette inégalité, hypothèse que l'histoire des sciences ne confirme pas vraiment",
-        "L'absence quasi totale de géologues formés localement dans les pays situés en zone intertropicale, faute d'infrastructures adaptées, ce qui ne correspond pas à la chronologie généralement admise"
+        "La sous-représentation des femmes, des géologues du Sud et des savoirs autochtones",
+        "La faible diversité des méthodes analytiques et des instruments utilisés dans les laboratoires de géosciences",
+        "La couverture inégale des cartes géologiques mondiales et les différences d’échelle entre les pays",
+        "Le faible nombre de revues spécialisées et la lenteur des délais de publication"
       ],
       "c": 0,
       "e": "Les savoirs géologiques autochtones (Indigenous and Local Knowledge) documentent des changements géologiques sur des millénaires (volcans, séismes, inondations) — leur intégration dans les géosciences modernes est maintenant reconnue comme une ressource précieuse."
@@ -950,7 +950,7 @@ QDB[21] = {
       "opts": [
         "La rotation autour d’un pôle d’Euler détermine directement vitesse et direction en chaque point",
         "La rotation impose que toutes les plaques se déplacent nécessairement à la même vitesse angulaire absolue, quel que soit leur pôle d'Euler propre",
-        "Le théorème d'Euler impliquerait, en toute rigueur mathématique, qu'aucune plaque rigide ne peut jamais subduire sous une autre plaque",
+        "La translation le long d’une droite donne à la plaque une vitesse identique en chaque point",
         "La géométrie sphérique rendrait la vitesse de déplacement uniforme en tout point d'une même plaque, quelle que soit sa distance au pôle de rotation"
       ],
       "c": 0,
@@ -962,8 +962,8 @@ QDB[21] = {
       "opts": [
         "Les chondrites contiendraient simplement, en toute hypothèse, davantage d'uranium que les granites terrestres comparables",
         "Elles conservent une archive de la formation du Système solaire, moins remaniée que les roches terrestres",
-        "Les roches terrestres seraient toutes systématiquement trop altérées chimiquement pour permettre une datation Pb-Pb fiable",
-        "La demi-vie du ²³⁸U serait, contrairement aux faits, trop courte pour être appliquée valablement aux roches terrestres"
+        "Elles contiennent de l’uranium de composition isotopique propre à chaque météorite",
+        "Elles contiennent des zircons bien plus jeunes que ceux des granites terrestres"
       ],
       "c": 1,
       "e": "La différenciation silicate/métal lors de l'accrétion terrestre a fractionné U/Pb. Les chondrites non-différenciées préservent le rapport primitif nécessaire à une isochrone valide pour l'âge du Système Solaire."
@@ -972,10 +972,10 @@ QDB[21] = {
       "uid": "fr-21-081",
       "q": "L'anisotropie sismique du noyau interne (vitesse PKP plus rapide N-S) est-elle compatible avec un état solide ? Que révèle-t-elle sur sa structure ?",
       "opts": [
-        "Non — un état parfaitement solide serait par nature totalement incompatible avec toute anisotropie sismique mesurable en profondeur",
-        "Elle résulterait uniquement de la rotation différentielle du noyau interne par rapport au manteau sus-jacent silicaté, une affirmation que les archives scientifiques ne permettent pas d'étayer",
-        "Oui — elle suggère une texture préférentielle des cristaux de fer alignés selon l'axe de rotation, probablement liée à la solidification ou à la convection du noyau interne",
-        "Elle serait incompatible avec l'ensemble des modèles actuels de composition et de structure du noyau terrestre profond, ce qui reste débattu parmi les spécialistes du domaine"
+        "Non : elle suggère un liquide en convection rapide, dont l’écoulement suit l’équateur",
+        "Non : elle suggère un alliage amorphe, dont la densité varie selon la latitude",
+        "Oui : elle suggère des cristaux de fer orientés selon l’axe de rotation",
+        "Oui : elle suggère un fer liquide emprisonné dans des poches parallèles à l’équateur"
       ],
       "c": 2,
       "e": "L'anisotropie ~3% de vitesse P N-S vs E-O du noyau interne est cohérente avec des cristaux de fer-ε (hcp) à texture préférentielle. Le mécanisme d'alignement (solidification directionnelle, convection) reste débattu. Précision : Oui — elle suggère une texture préférentielle des cristaux de fer (hexagonal compact) alignés selon l'axe de rotation, probablement liée à la solidification ou à la convection du noyau interne."
@@ -984,10 +984,10 @@ QDB[21] = {
       "uid": "fr-21-082",
       "q": "Comment la découverte de la couche d'iridium K-Pg (Alvarez, 1980) a-t-elle transformé la paléontologie des extinctions de masse ?",
       "opts": [
-        "Elle aurait prouvé de façon définitive que toutes les extinctions de masse résultent d'un impact",
+        "Elle a prouvé que les extinctions de masse résultent toutes d’un impact",
         "Elle a établi une piste testable reliant un impact extraterrestre à une extinction de masse",
-        "Elle aurait permis de dater l'ensemble des extinctions de masse grâce à leur couche d'iridium propre",
-        "Elle aurait confirmé que le volcanisme du Deccan est l'unique cause de l'extinction K-Pg"
+        "Elle a permis de dater chaque extinction de masse par sa couche d’iridium",
+        "Elle a confirmé que le volcanisme du Deccan est la cause unique de l’extinction K-Pg"
       ],
       "c": 1,
       "e": "Avant Alvarez, le gradualisme régnait (volcanism, régression marine). L'iridium K-Pg a imposé la notion d'événement catastrophique discret dans le débat scientifique, même si le rôle relatif impact/Deccan reste discuté."
@@ -1008,10 +1008,10 @@ QDB[21] = {
       "uid": "fr-21-084",
       "q": "Pourquoi la confirmation du cratère de Chicxulub (1991) par forage offshore est-elle une étape décisive au-delà de la couche d'iridium d'Alvarez ?",
       "opts": [
-        "Elle identifie la source physique de l'impact — transformant une hypothèse géochimique en réalité géologique vérifiable",
-        "Elle révèle simplement que l'impact aurait eu lieu en pleine mer plutôt que sur un continent émergé, contrairement aux attentes",
-        "Elle prouve définitivement que l'impacteur était une comète glacée et non un astéroïde rocheux dense classique, selon une interprétation aujourd'hui largement dépassée",
-        "Elle permet seulement de dater l'événement avec une précision de l'ordre du millier d'années, sans localisation précise, une hypothèse depuis largement révisée par les données ultérieures"
+        "Elle identifie la source physique de l’impact et rend l’hypothèse vérifiable",
+        "Elle montre que l’impact a eu lieu en plein océan, loin des plateaux continentaux",
+        "Elle prouve que l’impacteur était une comète glacée et non un astéroïde",
+        "Elle identifie la source volcanique de l’iridium et écarte l’hypothèse d’un impact"
       ],
       "c": 0,
       "e": "La structure d'impact (anneaux de breccia, quartz choqué, coesite) du Yucatan confirme à la fois la localisation et la taille de l'impacteur (~10 km) — clôturant le débat sur la nature de l'agent K-Pg. Précision : Elle identifie la source physique de l'impact (structure circulaire de 180 km de diamètre au Yucatan, âge 66 Ma) — transformant une hypothèse géochimique en réalité géologique vérifiable."
@@ -1020,9 +1020,9 @@ QDB[21] = {
       "uid": "fr-21-085",
       "q": "En quoi la proposition de convection mantellique par Holmes (1929) anticipe-t-elle spécifiquement le modèle de tectono-thermique moderne des plaques ?",
       "opts": [
-        "Il décrit la dérive de façon purement qualitative et descriptive, sans jamais proposer le moindre mécanisme physique quantitatif précis",
-        "Sa convection mantellique serait, par construction théorique même, incapable de produire la moindre faille transformante observable en surface",
-        "Son modèle ne prédirait le déplacement que de plaques purement continentales, excluant totalement tout mouvement du plancher océanique environnant",
+        "La contraction du globe refroidi, puis son plissement, anticipent les chaînes de montagnes",
+        "Le refroidissement du manteau, puis sa solidification, anticipent l’arrêt des plaques",
+        "La rotation de la Terre et les marées, puis la dérive vers l’ouest, anticipent les dorsales",
         "La remontée et l’étalement du manteau, puis sa descente, anticipent divergence et convergence"
       ],
       "c": 3,
@@ -1034,7 +1034,7 @@ QDB[21] = {
       "opts": [
         "Comment étudier une période très courte dont l’impact se lit déjà dans les archives géologiques",
         "Simplement si l'espèce humaine est réellement capable de modifier durablement et globalement la géologie de la planète entière et de ses cycles",
-        "Uniquement si l'Anthropocène doit être formellement reconnu comme une nouvelle époque de l'échelle stratigraphique officielle reconnue par l'ICS",
+        "Comment dater une période très ancienne dont les archives géologiques ont disparu par érosion",
         "Si les géosciences elles-mêmes portent une part de responsabilité directe dans les dommages environnementaux actuels observés à l'échelle mondiale"
       ],
       "c": 0,
@@ -1044,10 +1044,10 @@ QDB[21] = {
       "uid": "fr-21-087",
       "q": "L'histoire de la géologie comme science coloniale révèle que :",
       "opts": [
-        "La géologie coloniale n'aurait eu strictement aucun impact durable sur les pays concernés, ni positif ni négatif, une fois l'indépendance acquise, position difficile à concilier avec les observations disponibles",
-        "Les cartes géologiques produites à l'époque coloniale se seraient toutes révélées complètement erronées et inutilisables aujourd'hui, contrairement à ce que suggèrent les données actuellement disponibles",
-        "Les géologues coloniaux auraient systématiquement et délibérément ignoré tous les savoirs géologiques locaux existants sur le terrain, un point de vue minoritaire dans l'historiographie des sciences",
-        "La cartographie géologique des pays colonisés servait souvent des intérêts extractivistes — mais elle a aussi formé des générations de géologues locaux qui ont ensuite développé des géosciences nationales indépendantes"
+        "La cartographie des pays colonisés a été financée par les populations locales pour gérer leurs propres mines",
+        "La cartographie des pays colonisés a commencé après les indépendances, à la demande de l’UNESCO",
+        "La cartographie des pays colonisés visait surtout à préserver les savoirs géologiques des populations",
+        "La cartographie servait des intérêts extractifs, tout en formant des géologues locaux"
       ],
       "c": 3,
       "e": "L'histoire de la GSI (Geological Survey of India, 1851), du BRGM Africa ou du Colonial Geological Survey illustre comment la géologie a servi l'extraction des ressources — et comment elle a été réappropriée par les États indépendants."
@@ -1056,10 +1056,10 @@ QDB[21] = {
       "uid": "fr-21-088",
       "q": "La géologie dans les décisions politiques et économiques mondiales illustre que :",
       "opts": [
-        "La géologie n'aurait, en pratique, aucune pertinence réelle pour les décisions politiques et économiques importantes des États modernes contemporains, en dépit des nombreuses preuves contraires accumulées depuis lors",
-        "Les décisions politiques ignoreraient systématiquement et volontairement les contraintes géologiques du sous-sol lors de leur élaboration stratégique, une lecture aujourd'hui jugée trop simplificatrice par les historiens",
-        "Les ressources géologiques conditionnent les relations géopolitiques, les conflits et les transitions énergétiques — faisant du géologue un acteur de premier plan dans les décisions stratégiques",
-        "Le géologue resterait un simple scientifique de laboratoire isolé, sans aucun rôle dans les grandes décisions économiques mondiales actuelles et futures, ce que contredisent la plupart des sources historiques disponibles"
+        "Les ressources géologiques sont réparties de façon égale entre les pays, ce qui limite les tensions",
+        "Les ressources géologiques sont fixées par des décisions politiques, sans contrainte liée au terrain",
+        "Les ressources géologiques pèsent sur la géopolitique, les conflits et l’énergie",
+        "Les ressources géologiques perdent leur valeur stratégique avec la transition énergétique"
       ],
       "c": 2,
       "e": "Le Triangle du lithium (Amérique du Sud), les terres rares chinoises, les ressources en eau du Sahara et les gisements pétroliers du Moyen-Orient montrent que la géologie est au cœur des enjeux géopolitiques du XXIe siècle. Précision : Les ressources géologiques (pétrole, métaux critiques, eau souterraine) conditionnent les relations géopolitiques, les conflits et les transitions énergétiques — faisant du géologue un acteur de premier plan dans les décisions stratégiques."
@@ -1069,9 +1069,9 @@ QDB[21] = {
       "q": "L'émergence des géosciences comme outil de compréhension du changement climatique depuis les années 1980 illustre :",
       "opts": [
         "L’usage des archives géologiques pour éclairer le changement climatique et les décisions publiques",
-        "Que la géologie aurait toujours été, historiquement et depuis ses toutes premières origines, centrée avant tout sur l'étude du changement climatique planétaire, hypothèse que l'histoire des sciences ne confirme pas vraiment",
-        "Que les géosciences ne pourraient en aucun cas contribuer utilement à l'élaboration des politiques climatiques internationales actuelles et des décisions futures, ce qui ne correspond pas à la chronologie généralement admise",
-        "Que les données paléoclimatiques contrediraient systématiquement l'ensemble des modèles de changement climatique actuels et futurs proposés par le GIEC, une affirmation que les archives scientifiques ne permettent pas d'étayer"
+        "L’usage des prévisions météorologiques pour dater les roches et choisir les sites de forage",
+        "L’usage des relevés instrumentaux récents pour reconstituer les climats du Précambrien",
+        "L’usage des fossiles marins pour prévoir la météo et la date des prochaines glaciations"
       ],
       "c": 0,
       "e": "Le GIEC (IPCC) s'appuie massivement sur les données géoscientifiques pour calibrer les modèles climatiques et contraindre les scénarios futurs — les paléoclimatologues sont devenus des acteurs centraux du débat climatique mondial."
@@ -1080,10 +1080,10 @@ QDB[21] = {
       "uid": "fr-21-090",
       "q": "La question de l'avenir de la géologie face à l'intelligence artificielle pose le problème de :",
       "opts": [
-        "Si l'intelligence artificielle pourrait, dès aujourd'hui, remplacer entièrement et durablement le travail du géologue de terrain",
+        "Le rôle de la mesure de terrain quand l’IA fournit des âges isotopiques sans échantillon",
         "Le rôle du jugement géologique quand l’IA automatise les observations et les modèles de routine",
-        "Si la géologie pourrait désormais être pratiquée uniquement par des non-spécialistes simplement assistés par l'IA générative actuelle",
-        "Si les données géologiques de terrain seraient réellement et pleinement compatibles avec l'apprentissage automatique moderne actuel"
+        "Le rôle de la cartographie quand l’IA supprime l’incertitude des modèles géologiques",
+        "Le rôle de l’échantillonnage quand l’IA rend inutiles les descriptions de roches"
       ],
       "c": 1,
       "e": "L'IA excelle dans la détection de patterns sur de grands volumes de données (imagerie satellite, logs de puits, géochimie) mais ne peut pas (encore) remplacer le jugement géologique intégrant contexte, incertitude et connaissance du terrain — le géologue du futur sera un expert hybride humain-IA."
@@ -1092,10 +1092,10 @@ QDB[21] = {
       "uid": "fr-21-091",
       "q": "La controverse sur l'Anthropocène dans la communauté géoscientifique en 2024 illustre que :",
       "opts": [
-        "La science géologique serait une activité purement technique, entièrement neutre, objective et détachée de tout contexte social ou politique",
+        "La définition d’une époque géologique dépend d’un vote des gouvernements",
         "La définition d’une époque géologique peut soulever des enjeux scientifiques et sociétaux",
-        "Les géologues n'auraient, par principe scientifique strict, aucune opinion personnelle sur les questions environnementales actuelles et politiques",
-        "La stratigraphie serait par nature méthodologiquement incapable d'étudier des périodes aussi récentes que l'Anthropocène de l'ère industrielle"
+        "La définition d’une époque géologique repose sur les textes historiques",
+        "La définition d’une époque géologique exige une durée d’au moins dix millions d’années"
       ],
       "c": 1,
       "e": "Le rejet de l'Anthropocène par l'ICS en mars 2024 reflète autant des débats scientifiques sur les critères stratigraphiques que des tensions sur la place de la science dans le débat politique climatique — un cas d'école en sociologie des sciences."
@@ -1106,7 +1106,7 @@ QDB[21] = {
       "opts": [
         "L’équilibre entre diffusion des connaissances et protection des intérêts commerciaux liés aux données",
         "L'impossibilité technique persistante, aujourd'hui encore, de partager efficacement de très grands volumes de données géologiques numériques",
-        "L'absence totale d'intérêt scientifique que présenteraient, selon cette lecture, les données industrielles de subsurface pour la recherche académique",
+        "Le stockage des échantillons rocheux et le coût du transport vers les laboratoires publics",
         "La supériorité systématique et prétendument incontestée des données industrielles sur celles produites en contexte académique ouvert et collaboratif"
       ],
       "c": 0,
@@ -1116,9 +1116,9 @@ QDB[21] = {
       "uid": "fr-21-093",
       "q": "Le futur de la géologie dans le contexte de la transition énergétique implique que :",
       "opts": [
-        "La géologie ne jouerait, en pratique, aucun rôle véritable dans la transition énergétique mondiale actuellement engagée par la plupart des États, ce qui reste débattu parmi les spécialistes du domaine",
-        "Les géologues pétroliers seraient simplement reconvertis vers les métiers du renouvelable sans aucune formation complémentaire ni reconversion, selon une interprétation aujourd'hui largement dépassée",
-        "La demande en géologues diminuerait mécaniquement et durablement avec le déclin progressif de l'exploitation pétrolière mondiale annoncé, une hypothèse depuis largement révisée par les données ultérieures",
+        "Réduire les compétences minières, car les énergies nouvelles se passent de métaux",
+        "Réserver les géologues au pétrole et confier les stockages aux météorologues",
+        "Former moins de géologues, car les énergies nouvelles se passent de stockage",
         "Adapter les compétences aux ressources et aux stockages nécessaires à la transition"
       ],
       "c": 3,
@@ -1140,10 +1140,10 @@ QDB[21] = {
       "uid": "fr-21-095",
       "q": "La responsabilité éthique du géologue dans la communication scientifique implique :",
       "opts": [
-        "De ne jamais communiquer publiquement sur les incertitudes scientifiques réelles afin de préserver artificiellement sa crédibilité professionnelle et institutionnelle",
-        "D'éviter systématiquement tout engagement personnel dans les débats publics, même lorsque l'expertise scientifique le justifierait clairement et légitimement, en dépit des nombreuses preuves contraires accumulées depuis lors",
-        "De distinguer clairement les faits établis, les interprétations et les incertitudes — particulièrement important quand la géologie alimente des débats politiques",
-        "De laisser entièrement la communication scientifique aux seuls responsables politiques, juristes et communicants professionnels du secteur, une lecture aujourd'hui jugée trop simplificatrice par les historiens"
+        "De taire les incertitudes afin de préserver la confiance du public et des décideurs",
+        "D’éviter les débats publics, y compris lorsque son expertise est sollicitée",
+        "De distinguer les faits établis, les interprétations et les incertitudes",
+        "De laisser la communication des résultats aux responsables politiques et aux juristes"
       ],
       "c": 2,
       "e": "La Geoethics (IAPG, Cape Town Statement 2016) codifie la responsabilité du géologue dans la communication honnête des incertitudes — une qualité particulièrement critique quand les expertises géologiques alimentent des décisions à forts enjeux sociaux. Précision : De distinguer clairement les faits établis, les interprétations et les incertitudes — particulièrement important quand la géologie alimente des débats politiques (risque sismique, ressources en eau, changement climatique, déchets nucléaires)."
@@ -1325,10 +1325,10 @@ QDB_EN[21] = {
       "uid": "en-21-012",
       "q": "James Hutton (1726–1797) is famous for:",
       "opts": [
-        "The discovery of ammonite fossils used as stratigraphic markers, later adopted by Sténon, a claim still debated among specialists in the field",
-        "The classification of minerals by chemical composition and hardness, developed a century later, according to an interpretation now largely outdated",
-        "Plutonism and the idea of deep geological time, illustrated by the Siccar Point unconformity",
-        "The invention of the geologist's compass used to measure field dips, a much later device, a claim since largely revised by later data"
+        "The discovery of ammonites and their use as stratigraphic markers",
+        "The classification of minerals by chemical composition and hardness",
+        "Plutonism and the idea of deep geological time, illustrated at Siccar Point",
+        "The invention of the geologist's compass for measuring dips in the field"
       ],
       "c": 2,
       "e": "Hutton founded uniformitarianism in geology — his vision of near-infinite geological time challenged the dominant catastrophism and allowed Darwin to conceive of biological evolution through small incremental steps. Detail: Plutonism and the idea of deep geological time ('no vestige of a beginning, no prospect of an end'), illustrated by the Siccar Point unconformity (1788)."
@@ -1340,7 +1340,7 @@ QDB_EN[21] = {
       "uid": "en-21-013",
       "q": "Charles Lyell (1797–1875) popularized the principle of:",
       "opts": [
-        "Continental drift, a theory he supposedly championed well before even Wegener",
+        "Continental drift, defended a century before Wegener",
         "Geological radiochronology based on the decay of radioactive isotopes, developed a century after him",
         "The systematic classification of sedimentary sequences by eustatic cycles, formalized much later",
         "Uniformitarianism, promoted through his Principles of Geology"
@@ -1385,7 +1385,7 @@ QDB_EN[21] = {
       "uid": "en-21-016",
       "q": "Plate tectonic theory was consolidated in the 1960s thanks to:",
       "opts": [
-        "The invention of GPS and satellites, finally allowing plate motion to be measured directly in real time",
+        "GPS measurements that record the movement of continents in real time",
         "The dating of the first lunar samples returned to Earth by the Apollo program in the late 1960s",
         "Deep boreholes in ocean trenches revealing the seafloor's increasing age with distance from the ridge",
         "Symmetric magnetic stripes that record seafloor spreading at mid-ocean ridges"
@@ -1416,7 +1416,7 @@ QDB_EN[21] = {
       "q": "What did the discovery of the flat ocean floor and mid-ocean ridges during the HMS Challenger expedition (1872–1876) reveal?",
       "opts": [
         "The near-total absence of sedimentation observed in the deep ocean, contradicting the expectations of naturalists of the time",
-        "That the oceans are generally shallow and of uniform relief, with no notable depth variation from one basin to another",
+        "The uniformity of the ocean floor and the presence of granite offshore",
         "The existence of abundant submarine methane hydrates along continental margins, discovered from echo soundings",
         "The diversity of seafloor relief and the occurrence of manganese nodules"
       ],
@@ -1445,9 +1445,9 @@ QDB_EN[21] = {
       "uid": "en-21-020",
       "q": "How did the IODP (International Ocean Discovery Program) and its predecessors (DSDP, ODP) transform geology?",
       "opts": [
-        "They only mapped the topography of mid-ocean ridges, without ever drilling or coring",
+        "Topographic maps of ridges document surface currents and fisheries",
         "Ocean cores document spreading, past climate and deep life",
-        "They only concerned shallow passive continental margins, leaving the deep abyssal seafloor completely unexplored",
+        "Boreholes in continental lakes document core melting and the origin of the Moon",
         "Their results were kept confidential for the program's first twenty years, before being released academically"
       ],
       "c": 1,
@@ -1510,7 +1510,7 @@ QDB_EN[21] = {
         "It confirmed continental drift, proposed a few years later by Wegener",
         "It made it possible, for the first time, to map the relief of the ocean floor",
         "It validated the uniformitarian principles stated by Hutton a century earlier",
-        "It enabled radiometric geochronology and revealed the source of the Earth's internal heat"
+        "It enables radiometric dating and reveals an internal heat source"
       ],
       "c": 3,
       "e": "Radioactivity paved the way for radiometric dating (U-Pb, K-Ar, Rb-Sr) and explained why the Earth has stayed hot for billions of years."
@@ -1567,7 +1567,7 @@ QDB_EN[21] = {
       "uid": "en-21-028",
       "q": "What did Morgan, McKenzie & Parker establish in 1967–68?",
       "opts": [
-        "They directly measured plate motions using a worldwide GPS network",
+        "They measured plate motions using a worldwide GPS network",
         "They precisely dated the magnetic anomalies of mid-ocean ridges through radiochronology",
         "They gave a mathematical formalization of plate motions as rotations on a sphere",
         "They discovered the seismic discontinuity separating the core and the mantle"
@@ -1582,7 +1582,7 @@ QDB_EN[21] = {
       "uid": "en-21-029",
       "q": "Why are the Apollo samples (1969) important for geology?",
       "opts": [
-        "They directly confirmed the continental drift proposed by Wegener in 1912",
+        "They confirm the continental drift proposed in 1912",
         "They constrain lunar evolution and the chronology of impacts",
         "They enabled the very first U-Pb dating ever performed on terrestrial rocks",
         "They revealed the existence of a solid inner core at the center of the Earth"
@@ -1612,10 +1612,10 @@ QDB_EN[21] = {
       "uid": "en-21-031",
       "q": "Georges Cuvier (1769–1832) founded comparative paleontology and proposed:",
       "opts": [
-        "The evolution of species by natural selection, a theory he supposedly championed even before Darwin",
+        "The evolution of species by natural selection, published before Darwin",
         "Catastrophism, in which successive crises disrupt faunal assemblages",
         "The classification of sedimentary rocks by their mode of deposition, later adopted by modern sedimentology",
-        "The theory of Quaternary glaciations, which he supposedly developed well before Agassiz's work the following century"
+        "The theory of Quaternary glaciations, published before Agassiz"
       ],
       "c": 1,
       "e": "Cuvier established the comparative anatomy of fossil vertebrates and proved that species can go extinct — but his catastrophist explanation was later superseded by Darwinism and uniformitarianism."
@@ -1657,7 +1657,7 @@ QDB_EN[21] = {
       "uid": "en-21-034",
       "q": "How was the discovery of the Earth's internal structure (core, mantle, crust) established?",
       "opts": [
-        "By very deep boreholes (>100 km), which supposedly directly sampled the mantle",
+        "Very deep boreholes (> 100 km), which sampled the mantle",
         "Analysis of seismic-wave propagation through Earth",
         "By the direct chemical analysis of magmas brought up during volcanic eruptions around the world",
         "By geothermal heat-flow measurements at various points around the globe, compiled over several decades"
@@ -1672,10 +1672,10 @@ QDB_EN[21] = {
       "uid": "en-21-035",
       "q": "In 1962, Harry Hammond Hess (1906–1969) proposed:",
       "opts": [
-        "Wegener's continental drift, a theory he supposedly rediscovered independently a few decades later",
-        "Seafloor spreading — mid-ocean ridges create new crust that moves apart on either side, eventually descending into subduction trenches",
+        "The contraction of the globe from its core",
+        "Seafloor spreading from mid-ocean ridges",
         "Hot-spot theory, explaining volcanic island chains like Hawaii, proposed by Wilson a few years later",
-        "The detailed classification of magma types by silica content, later adopted in the TAS diagram, a position hard to reconcile with the available observations"
+        "The classification of magmas by silica content"
       ],
       "c": 1,
       "e": "Hess's paper 'History of Ocean Basins' (1962) is one of the most important in the history of geology — it directly foreshadows plate tectonics and supplies the mechanism Wegener had been unable to provide."
@@ -1687,9 +1687,9 @@ QDB_EN[21] = {
       "uid": "en-21-036",
       "q": "Paleomagnetism confirmed plate tectonics thanks to the work of:",
       "opts": [
-        "Marie Curie, for her work on the natural radioactivity of rocks and its later use in isotopic dating, contrary to what the currently available data suggest",
+        "Marie Curie, on the natural radioactivity of rocks and dating",
         "Researchers linking apparent polar wander and magnetic seafloor stripes",
-        "Arthur Holmes, for his radiometric dating method applied to the oldest rocks known at the time, a minority view in the historiography of science",
+        "Arthur Holmes, on the radiometric dating of ancient rocks",
         "Harold Jeffreys, a physicist who firmly opposed continental drift until the very end of his scientific career"
       ],
       "c": 1,
@@ -1749,8 +1749,8 @@ QDB_EN[21] = {
       "opts": [
         "Active plate tectonics, granites and modern oceans",
         "Volcanism, sedimentation and ancient aqueous environments",
-        "A surface of uniform age shaped by impacts",
-        "Thick coal beds, coral reefs and fossil forests"
+        "Traces of present-day oceans, subducting plates, and fossil forests",
+        "Traces of granitic crust, coral reefs, and coal"
       ],
       "c": 1,
       "e": "Martian geology (USGS Astrogeology Science Center) reveals three major eras: the Noachian (abundant liquid water), the Hesperian (active volcanism) and the Amazonian (the present-day cold, dry surface)."
@@ -1765,7 +1765,7 @@ QDB_EN[21] = {
       "q": "Why is Lord Kelvin's estimate (1862, ~100 Ma) wrong?",
       "opts": [
         "He used an isotopic dating method that was still poorly calibrated at the time",
-        "He only had access to rocks too young to correctly date the Earth",
+        "His model overestimated the length of the day and the sedimentation rate",
         "His model omitted internal convection and radiogenic heat sources",
         "His mathematical calculation of cooling contained an undetected integration error"
       ],
@@ -1796,7 +1796,7 @@ QDB_EN[21] = {
       "opts": [
         "It calculates plate velocities by satellite triangulation, a method unavailable at the time",
         "Magnetic stripes link seafloor spreading to reversals of Earth’s magnetic field",
-        "It directly dates the age of ridges using a radiochronological method applied to seafloor basalts",
+        "It dates the age of ridges using a radiochronological method applied to seafloor basalts",
         "It proves the existence of a solid inner core at Earth's center, otherwise confirmed by Lehmann"
       ],
       "c": 1,
@@ -1809,7 +1809,7 @@ QDB_EN[21] = {
       "uid": "en-21-044",
       "q": "What method did Patterson use to date the Earth at 4.55 Ga?",
       "opts": [
-        "Meteorite lead-isotope analysis, with Canyon Diablo as a primordial-lead reference",
+        "The study of lead isotopes in meteorites, with Canyon Diablo as the reference",
         "Classical U-Pb method applied to zircons extracted from terrestrial granites",
         "K-Ar method applied to basalts sampled from the ocean floor",
         "Rb-Sr method applied to carbonaceous chondrite meteorites"
@@ -1825,7 +1825,7 @@ QDB_EN[21] = {
       "q": "How does seismic tomography (2000s) change our view of the mantle?",
       "opts": [
         "It simply confirms the already known existence of the Moho discontinuity",
-        "It reconstructs three-dimensional seismic-velocity variations that constrain mantle dynamics",
+        "It maps seismic velocity variations in the mantle in 3D",
         "It allows dating of ancient ophiolites by U-Pb geochronology",
         "It maps the present-day distribution of lithospheric plates at the surface"
       ],
@@ -1840,9 +1840,9 @@ QDB_EN[21] = {
       "q": "How do Cuvier & Brongniart (1811) found stratigraphic paleontology?",
       "opts": [
         "Successive fossil assemblages allow strata to be recognized and correlated",
-        "By discovering the very first fossil species ever scientifically described in Europe",
+        "Isolated fossils make it possible to measure the age of layers in years",
         "By precisely mapping the great mass extinctions observed throughout the Phanerozoic",
-        "By establishing in one stroke the complete and definitive current geological time scale"
+        "The color of successive layers makes it possible to recognize species"
       ],
       "c": 0,
       "e": "Their geological description of the Paris region shows that fossil faunas are stratigraphically distinctive — the direct foundation of biostratigraphy."
@@ -1869,7 +1869,7 @@ QDB_EN[21] = {
       "uid": "en-21-048",
       "q": "What is Charles Lyell's contribution in Principles of Geology (1830-1833)?",
       "opts": [
-        "He popularizes Hutton's uniformitarianism and defines the epochs of the Tertiary (Eocene, Miocene, Pliocene)",
+        "He popularizes Hutton's uniformitarianism and subdivides the Tertiary",
         "He establishes the classification of paleontological eras (Paleozoic, Mesozoic, Cenozoic)",
         "He proposes continental drift several decades before Wegener",
         "He discovers the main index fossils characteristic of the Cambrian"
@@ -1899,9 +1899,9 @@ QDB_EN[21] = {
       "uid": "en-21-050",
       "q": "John Phillips (1841) proposes the three major eras — which ones and on what basis?",
       "opts": [
-        "Primary, Secondary, Tertiary — based solely on the lithology of the observed terrains",
-        "Precambrian, Phanerozoic, Quaternary — based on the radiometric age of the rocks",
-        "Archean, Proterozoic, Phanerozoic — based on the evolution of atmospheric composition",
+        "Primary, Secondary, and Tertiary, distinguished by lithology",
+        "Precambrian, Phanerozoic, and Quaternary, distinguished by radiometric age",
+        "Archean, Proterozoic, and Phanerozoic, distinguished by atmospheric composition",
         "Paleozoic, Mesozoic and Cenozoic, distinguished by their fossil faunas"
       ],
       "c": 3,
@@ -1915,8 +1915,8 @@ QDB_EN[21] = {
       "q": "The genomic data revolution transformed paleontology because:",
       "opts": [
         "It confirmed without exception all the morphological classifications already established by 20th-century paleontologists",
-        "It showed that fossils have become useless for reconstructing phylogeny, since genomics alone is now sufficient",
-        "It applies only to marine invertebrates fossilized in anoxic environments, since genetic material is not preserved elsewhere",
+        "DNA extracted from igneous rocks sheds light on the age of vanished continents",
+        "The DNA of Cambrian trilobites sheds light on relationships among marine invertebrates",
         "Ancient DNA and preserved proteins provide evidence of relationships among extinct species"
       ],
       "c": 3,
@@ -1929,8 +1929,8 @@ QDB_EN[21] = {
       "uid": "en-21-052",
       "q": "The Apollo program (1969-1972) transformed planetary geology because:",
       "opts": [
-        "It definitively proved that the Moon has always been geologically dead, with no activity since its formation",
-        "It returned only basalts deemed of little scientific interest, already well known from lunar meteorites",
+        "Lunar samples shed light on the origin of life and date the first oceans on the Moon",
+        "Lunar basalts shed light on plate tectonics and date subduction on the Moon",
         "Lunar samples shed light on the Moon’s origin and help date episodes of impact bombardment",
         "It refuted the giant impact theory of the Moon's formation by showing chemical composition incompatibilities"
       ],
@@ -1947,7 +1947,7 @@ QDB_EN[21] = {
         "The total replacement of field geologists with online-accessible digital databases",
         "Access to harmonized maps and overlays with other datasets",
         "Automatic and reliable dating of all geological formations by artificial intelligence without human validation",
-        "Reliable prediction of mineral deposits without any exploration campaign or supplementary field verification"
+        "The prediction of earthquake dates and their display on world maps"
       ],
       "c": 1,
       "e": "OneGeology (2007+) aggregates national geological maps from 120 countries — GeoMapApp (LDEO) integrates bathymetry, geophysics, and geochemistry into a single freely accessible portal."
@@ -1960,8 +1960,8 @@ QDB_EN[21] = {
       "q": "The history of the controversy over the Chicxulub impact (Alvarez et al. 1980) illustrates:",
       "opts": [
         "An initially contested hypothesis that gained acceptance as evidence converged",
-        "The immediate and unconditional acceptance of a hypothesis that was nonetheless revolutionary, without any prior critical discussion",
-        "The definitive and permanent rejection of the hypothesis by classical paleontology, never reconsidered since the 1980s",
+        "A hypothesis first accepted, then abandoned as contrary evidence accumulated",
+        "A hypothesis of volcanic origin, confirmed by the lack of iridium in the sections",
         "The near-total absence of scientific debate around this question, with the community remaining indifferent to the discovery"
       ],
       "c": 0,
@@ -1977,7 +1977,7 @@ QDB_EN[21] = {
         "Landscape analysis abandoned measurement in favor of literary description",
         "Landscape analysis moved away from erosion to focus on fossils",
         "Landscape analysis kept Davis's cycle as its reference numerical model",
-        "Landscape analysis came to include quantitative measurements and physical models of erosion"
+        "The study of landforms has incorporated the measurement and modeling of erosion"
       ],
       "c": 3,
       "e": "Modern quantitative geomorphology (Dietrich, Kirby, Whipple) extracts erosion and tectonic uplift rates from river profiles and topography — transferable to Mars, Titan, and Venus."
@@ -1989,10 +1989,10 @@ QDB_EN[21] = {
       "uid": "en-21-056",
       "q": "The development of exploration geophysics (reflection seismics) was triggered by:",
       "opts": [
-        "Fundamental research on the Earth's deep structure conducted at universities, with no direct link to industrial or petroleum applications, despite much contrary evidence accumulated since then",
-        "Military needs to locate enemy artillery positions by seismic listening during World War I in Europe, a reading now considered too simplistic by historians",
+        "The needs of volcano research strongly stimulated its development in the mid-19th century",
+        "Agricultural needs strongly stimulated its development in the late 18th century",
         "Petroleum-industry needs strongly stimulated its development in the early 20th century",
-        "Iron and copper mining exploration in Scandinavia, financed by the major regional steel companies of the industrial era, which most available historical sources contradict"
+        "Coal-mining needs strongly stimulated its development in the early 19th century"
       ],
       "c": 2,
       "e": "Reflection seismology developed through scientific, technical and industrial research. Its history cannot be reduced to an exclusively industrial origin."
@@ -2004,9 +2004,9 @@ QDB_EN[21] = {
       "uid": "en-21-057",
       "q": "The history of the concept of isostasy (Airy, Pratt, 1855) shows that:",
       "opts": [
-        "The observation that the Himalayas have no deep crustal root at all, their mass being compensated by some other still-debated mechanism",
+        "Magnetic anomalies near the Himalayas suggest a thinned crust beneath the highest relief",
         "The immediate acceptance of isostasy by the scientific community of the time, without the slightest debate or notable controversy among geodesists",
-        "An isostasy that was only rigorously demonstrated experimentally during the 20th century, long after the initial observations in India",
+        "Thermal anomalies near the Himalayas suggest active volcanism beneath the Ganges plain",
         "Deflections of the vertical near the Himalayas suggest that mountain relief is compensated at depth"
       ],
       "c": 3,
@@ -2034,9 +2034,9 @@ QDB_EN[21] = {
       "uid": "en-21-059",
       "q": "The rise of geoinformatics (1990s-2000s) transformed geology by:",
       "opts": [
-        "The near-total elimination of fieldwork campaigns, entirely replaced by remote data processing",
+        "The abandonment of fieldwork in favor of paper archives and plaster models",
         "The joint use of GIS, numerical models and satellite imagery",
-        "Merely improving the graphics of already existing topographic maps, with no new spatial analysis capability",
+        "The combined use of hand drawing, film photographs, and the telegraph",
         "The complete, unsupervised automation of geological mapping, rendering the geologist's judgment obsolete"
       ],
       "c": 1,
@@ -2050,9 +2050,9 @@ QDB_EN[21] = {
       "q": "The convergence between molecular biology and paleontology (integrative paleobiology) has created:",
       "opts": [
         "A permanent, irreconcilable conflict between the two disciplinary approaches, each rejecting the other's methods",
-        "The total dominance of molecular biology, making fossils obsolete for any phylogenetic reconstruction",
+        "An approach that replaces fossils with stable isotopes",
         "An approach that tests evolutionary models against fossils and molecular phylogenies",
-        "The complete end of fossil use in modern evolutionary biology, now based solely on genetic data"
+        "An approach that dates fossils by their color"
       ],
       "c": 2,
       "e": "Total Evidence Dating, paleoproteomics, and fossil calibrations of molecular clocks illustrate the convergence of the two approaches — integrative paleobiology is now the norm in leading evolution journals."
@@ -2068,7 +2068,7 @@ QDB_EN[21] = {
       "opts": [
         "His paleogeographic arguments, based on coastline correspondence, were actually incorrect",
         "He did not propose a credible physical mechanism for moving the continents",
-        "The scientific community refused on principle any idea of an ancient Earth",
+        "He overlooked the fossils shared by both sides of the Atlantic",
         "His method for correlating the Atlantic coastlines was considered geometrically inaccurate"
       ],
       "c": 1,
@@ -2083,8 +2083,8 @@ QDB_EN[21] = {
       "opts": [
         "Meteorites provide an ancient reference for lead-isotope compositions",
         "Meteorites proportionally contain much more usable zircon than the corresponding terrestrial rocks",
-        "The Pb-Pb method would inherently be analytically more precise than the classical ID-TIMS method used routinely",
-        "The Pb/Pb ratio would, contrary to appearances, be totally independent of the uranium half-life used in the calculation"
+        "The Pb-Pb method does without a mass spectrometer and chemical separation",
+        "Meteorites contain zircons younger than terrestrial granites"
       ],
       "c": 0,
       "e": "Earth-mantle-crust differentiation altered the U/Pb ratios — but the ²⁰⁷Pb/²⁰⁶Pb ratio of a meteoritic isochron captures the age of the Solar System without this bias."
@@ -2096,9 +2096,9 @@ QDB_EN[21] = {
       "uid": "en-21-063",
       "q": "How does seismic tomography confirm mantle convection models?",
       "opts": [
-        "It directly and continuously measures actual convection velocities inside the mantle",
+        "It measures convection speeds comparable to those of surface ocean currents",
         "It reveals velocity anomalies consistent with hot rising and cold sinking material",
-        "It detects internal mantle density variations solely through satellite gravimetric measurements",
+        "It reveals homogeneous horizontal layers consistent with a motionless, cold mantle",
         "It maps mantle partial melting zones through a dedicated seismic reflection method"
       ],
       "c": 1,
@@ -2111,10 +2111,10 @@ QDB_EN[21] = {
       "uid": "en-21-064",
       "q": "What constraint does the discovery of the iridium layer (Alvarez, 1980) impose on the K-Pg extinction scenario?",
       "opts": [
-        "A substantial extraterrestrial contribution concentrated at the boundary horizon",
-        "The measured iridium would come solely from the prolonged volcanism of the Deccan Traps",
-        "Iridium would be a simple tracer of bacterial activity in an anoxic environment",
-        "The iridium concentration would, on the contrary, confirm a gradual extinction scenario"
+        "A large extraterrestrial input at the boundary",
+        "A slow volcanic input spread over the Late Cretaceous",
+        "Intense bacterial activity on the oxygen-starved seafloor",
+        "A gradual extinction spread over several million years"
       ],
       "c": 0,
       "e": "The normal cosmic iridium flux is ~0.1 ng/cm²/yr. The observed layer implies a concentration 30-100× higher — only a massive impact can explain this near-instantaneous deposit."
@@ -2126,7 +2126,7 @@ QDB_EN[21] = {
       "uid": "en-21-065",
       "q": "How does the Morgan-McKenzie-Parker formulation (1967-68) go beyond the work of Wegener and Hess?",
       "opts": [
-        "It would, contrary to historical fact, be the first to propose that continents move, even before Wegener",
+        "A fossil inventory that demonstrates the former union of continents",
         "A geometric framework that quantifies plate motion on a sphere",
         "It discovers for the first time the very existence of mid-ocean ridges across the entire ocean floor",
         "It allows direct measurement of plate velocities by GPS, a technology nonexistent at the time"
@@ -2141,10 +2141,10 @@ QDB_EN[21] = {
       "uid": "en-21-066",
       "q": "What does the GRAIL mission (2012) reveal about the Moon's internal structure?",
       "opts": [
-        "The presence of a liquid core relatively similar in size to Earth's, contrary to expectations",
+        "A liquid core as large, in proportion, as that of Earth",
         "Volcanic activity still active today beneath the lunar crust, detected by gravimetric variations",
-        "A highly porous crust and a history of intense impacts — a direct constraint on lunar formation models",
-        "An internal composition strictly identical to that of the Earth's mantle, with no notable differentiation"
+        "A very porous crust and an intense impact history",
+        "A dense crust without fractures and few ancient impacts"
       ],
       "c": 2,
       "e": "GRAIL's fine gravitational mapping reveals that the lunar crust is an extremely fractured, porous medium — a legacy of the intense late heavy bombardment (~3.9 Ga). Detail: A highly porous crust (~12% porosity) and a history of intense impacts — a direct constraint on lunar formation models."
@@ -2171,10 +2171,10 @@ QDB_EN[21] = {
       "uid": "en-21-068",
       "q": "How do Sedgwick & Murchison (1836) found Paleozoic biostratigraphy?",
       "opts": [
-        "They map, for the first time, the entire Paleozoic system across the whole European continent, a claim the history of science does not really confirm",
-        "They discover the very first known faunas of the Welsh Lower Cambrian, before Darwin, which does not match the generally accepted chronology",
+        "They map the Paleozoic of the whole European continent",
+        "They discover the first known faunas of the Scottish Precambrian",
         "They precisely define the stratigraphic boundaries of the Welsh Ordovician, a system named after them decades later",
-        "They define the Cambrian and Silurian based on characteristic fossil faunas of the Welsh series — establishing that faunas allow correlation of rocks of the same age"
+        "They define the Cambrian and Silurian from Welsh fossil faunas"
       ],
       "c": 3,
       "e": "Their work in Wales shows that lithologically different rocks containing the same faunas are contemporaneous — the foundation of biostratigraphy at an international scale."
@@ -2186,10 +2186,10 @@ QDB_EN[21] = {
       "uid": "en-21-069",
       "q": "Applying Kuhn's concept of scientific revolution to geology shows that:",
       "opts": [
-        "Geology would progress only cumulatively, through gradual accumulation of facts, with no major conceptual paradigm shift ever occurring — a claim the scientific record does not support",
-        "Geologists would always immediately accept the most revolutionary ideas proposed, without resistance or a prolonged period of doubt, which remains debated among specialists in the field",
-        "Plate tectonics would have been accepted from the outset by the entire scientific community, without debate or notable institutional resistance, an interpretation now largely outdated",
-        "A shift from one explanatory framework to another"
+        "Plate tectonics illustrates cumulative progress without a break",
+        "Plate tectonics illustrates an idea accepted as soon as it was formulated",
+        "Plate tectonics illustrates a return to the ideas of Hutton",
+        "Plate tectonics illustrates a paradigm shift"
       ],
       "c": 3,
       "e": "Plate tectonics illustrates the structure of scientific revolutions — fixism was the dominant paradigm, anomalies accumulated (paleomagnetism, fossils, oceanic ages), and the shift was rapid (1963-1970)."
@@ -2217,7 +2217,7 @@ QDB_EN[21] = {
       "q": "J. Tuzo Wilson's contribution to plate tectonics includes:",
       "opts": [
         "Hotspots, transform faults and the cycle of ocean opening and closure",
-        "Only the hot spot theory, explaining by itself the formation of volcanic island chains like Hawaii",
+        "Index fossils, unconformities, and the erosion cycle of continental relief",
         "The initial discovery of the symmetric magnetic anomalies around ridges, actually attributed to Vine and Matthews",
         "The systematic radiometric dating of seafloor basalts, carried out mainly in later drilling programs"
       ],
@@ -2231,10 +2231,10 @@ QDB_EN[21] = {
       "uid": "en-21-072",
       "q": "The birth of quantitative geology and numerical modeling in the 1970s-1990s is associated with:",
       "opts": [
-        "The invention of new high-resolution isotopic dating methods, developed independently in geochemistry laboratories, a hypothesis since largely revised by later data",
-        "Merely a technical improvement in the resolution of electron microscopes commonly used in fine rock petrography, a position hard to reconcile with the available observations",
-        "The introduction of GPS in geodesy, originally used only for civil and maritime navigation worldwide, contrary to what the currently available data suggest",
-        "The introduction of computers, enabling the modeling of complex geological processes at scales inaccessible to analytical analysis"
+        "Advances in isotopic dating, making it possible to do without maps and field observations",
+        "Better microscopes, making it possible to observe the atomic structure of rocks without preparation or calculation",
+        "The arrival of GPS, making it possible to measure the depth and age of layers from the ground surface",
+        "The arrival of computers, making it possible to model complex geological processes"
       ],
       "c": 3,
       "e": "Plate dynamics models (Hager & O'Connell), mantle convection models (Glatzmaier), basin evolution models (McKenzie), and geochemical cycle models (GEOCARB) turned geology into a quantitative science in the 1980s-1990s. Detail: The introduction of computers, enabling the modeling of complex geological processes (ocean circulation, plate tectonics, mantle dynamics) at scales inaccessible to analytical analysis."
@@ -2248,8 +2248,8 @@ QDB_EN[21] = {
       "opts": [
         "Drilling and molecular analyses revealed microbial life deep underground",
         "The deep biosphere was in fact well documented and widely accepted by the community since the 19th century",
-        "All known forms of life would absolutely require direct access to sunlight to survive over the long term",
-        "Microorganisms could under no circumstances survive beyond 100 m depth in the continental crust"
+        "Deep boreholes revealed organisms that depend on light",
+        "Boreholes and chemical analyses showed a sterile crust below 100 m"
       ],
       "c": 0,
       "e": "Thomas Gold proposed the deep biosphere in 1992 — considered speculative, it was confirmed by IODP cores showing living microorganisms several km beneath the seafloor, with measurable active metabolisms."
@@ -2261,10 +2261,10 @@ QDB_EN[21] = {
       "uid": "en-21-074",
       "q": "The development of space geodesy (GPS, InSAR, GRACE) transformed the geosciences by enabling:",
       "opts": [
-        "Only the improvement of civil maritime and air navigation, with no real application to field geosciences or tectonics",
-        "Merely the production of more accurate topographic maps than before, without measuring present-day ground deformation, a minority view in the historiography of science",
-        "The direct measurement of present-day tectonic deformation, plate motion, sea-level variations, and water storage changes — in near real time and at a global scale",
-        "The instantaneous detection of the exact epicenter of every earthquake, relying solely on these satellite techniques"
+        "Remote measurement of mantle composition, the age of rocks, and core temperature",
+        "Short-term forecasting of the time and magnitude of earthquakes",
+        "Measurement of current deformation, sea level, and changes in water storage",
+        "Remote observation of deep caves, oil reservoirs, and metal veins"
       ],
       "c": 2,
       "e": "GPS (mm precision) directly measures plate motion (consistent with plate tectonics predictions) — InSAR detects co-seismic and volcanic deformation on a global scale. Detail: The direct measurement of present-day tectonic deformation (mm/yr), plate motion, sea-level variations, and water storage changes — in near real time and at a global scale."
@@ -2279,7 +2279,7 @@ QDB_EN[21] = {
         "That organisms require sunlight, oxygen, fresh water and moderate temperatures",
         "That organisms can persist under extreme temperature, acidity, salinity or pressure",
         "That Archaea are recent organisms derived from animals and plants",
-        "That hydrothermal vents are sterile environments made of hot basalt"
+        "That life in hot springs depends on light, atmospheric oxygen, and plant matter"
       ],
       "c": 1,
       "e": "Carl Woese (1977) discovered Archaea as a third domain of life — their abundance in hydrothermal systems and the deep subsurface has transformed our understanding of the limits of habitability and the origin of life."
@@ -2291,10 +2291,10 @@ QDB_EN[21] = {
       "uid": "en-21-076",
       "q": "The history of fixism in continental Europe (Émile Haug, Pierre Termier) up to the 1950s shows that:",
       "opts": [
-        "Fixism was only a marginal theory, immediately rejected by the entire geological community as soon as it was formulated, despite much contrary evidence accumulated since then",
-        "European geologists would have accepted Wegener's theory earlier and much more widely than their American colleagues at the time, a reading now considered too simplistic by historians",
-        "Fixism remained fully justified by all the geological and geophysical data available until 1960, according to this historical reading",
-        "Eminent geoscientists rejected continental drift on theoretical grounds even as evidence accumulated — illustrating how the dominant paradigm slows new ideas"
+        "European geologists rejected fixism as early as the 19th century based on the ocean floor",
+        "European geologists adopted Wegener's drift before their American colleagues",
+        "Fixism accounted for the magnetic anomalies of the ocean floor",
+        "Eminent geologists rejected drift while evidence was accumulating"
       ],
       "c": 3,
       "e": "Haug and Termier built a geology of mountain ranges (geosynclinal theory) that perfectly explained the Alps without continental drift — plate tectonics had to demonstrate that it explained the same facts better. Detail: Eminent geoscientists rejected continental drift on theoretical grounds (resistance of the oceans) even as evidence accumulated — illustrating how the dominant paradigm slows new ideas."
@@ -2321,10 +2321,10 @@ QDB_EN[21] = {
       "uid": "en-21-078",
       "q": "The challenge of representativeness in the history of the geosciences concerns:",
       "opts": [
-        "Inclusion of historically underrepresented people and perspectives",
-        "Only the question of the diversity of analytical methods used in modern geoscience laboratories worldwide, which most available historical sources contradict",
-        "Merely the question of the uneven geographical coverage of world geological maps, with no social dimension attached to this inequality, a claim the history of science does not really confirm",
-        "The near-total absence of locally trained geologists in intertropical countries, for lack of appropriate infrastructure, which does not match the generally accepted chronology"
+        "The underrepresentation of women, geologists from the Global South, and Indigenous knowledge",
+        "The low diversity of analytical methods and instruments used in geoscience laboratories",
+        "The uneven coverage of world geological maps and differences in scale between countries",
+        "The small number of specialized journals and slow publication times"
       ],
       "c": 0,
       "e": "Indigenous and Local Knowledge documents geological changes over millennia (volcanoes, earthquakes, floods) — its integration into modern geosciences is now recognized as a valuable resource."
@@ -2340,8 +2340,8 @@ QDB_EN[21] = {
       "opts": [
         "Rotation about an Euler pole gives the direction and speed of motion at each point",
         "The rotation requires that all plates necessarily move at the same absolute angular velocity, regardless of their own Euler pole",
-        "Euler's theorem would strictly imply, mathematically, that no rigid plate could ever subduct beneath another plate",
-        "Spherical geometry would make the velocity of motion uniform at every point of a given plate, regardless of its distance from the rotation pole"
+        "Translation along a straight line gives the plate an identical velocity at each point",
+        "The spherical shape gives the plate an identical velocity at every point"
       ],
       "c": 0,
       "e": "Given the pole and relative angular speed ω, linear speed is ωR sin(θ), where θ is the angular distance from the pole. Motion is tangent to small circles centered on the pole, which transform faults between rigid plates follow."
@@ -2353,10 +2353,10 @@ QDB_EN[21] = {
       "uid": "en-21-080",
       "q": "Why are chondritic meteorites the reference material for Patterson's Pb-Pb isochron, rather than terrestrial rocks?",
       "opts": [
-        "Chondrites would simply, as a matter of assumption, contain more uranium than comparable terrestrial granites",
-        "They retain a record of Solar System formation that is less reworked than terrestrial rocks",
-        "Terrestrial rocks would all be systematically too chemically altered to allow reliable Pb-Pb dating",
-        "The half-life of ²³⁸U would, contrary to the facts, be too short to be validly applied to terrestrial rocks"
+        "They contain more uranium than comparable terrestrial granites",
+        "They keep a less reworked record of Solar System formation",
+        "They contain uranium with an isotopic composition specific to each meteorite",
+        "They contain zircons much younger than those of terrestrial granites"
       ],
       "c": 1,
       "e": "Silicate/metal differentiation during Earth's accretion fractionated U/Pb. Undifferentiated chondrites preserve the primitive ratio needed for a valid isochron for the age of the Solar System."
@@ -2368,10 +2368,10 @@ QDB_EN[21] = {
       "uid": "en-21-081",
       "q": "Is the inner core's seismic anisotropy (faster N-S PKP velocity) compatible with a solid state? What does it reveal about its structure?",
       "opts": [
-        "No — a perfectly solid state would by nature be totally incompatible with any measurable seismic anisotropy at depth",
-        "It would result solely from differential rotation of the inner core relative to the overlying silicate mantle, a claim the scientific record does not support",
-        "Yes — it suggests a preferred crystal texture of iron aligned along the rotation axis, probably linked to solidification or convection of the inner core",
-        "It would be incompatible with all current models of the composition and structure of the Earth's deep core, which remains debated among specialists in the field"
+        "Not solid: it suggests a rapidly convecting liquid whose flow follows the equator",
+        "Not solid: it suggests an amorphous alloy whose density varies with latitude",
+        "Yes: it suggests iron crystals oriented along the rotation axis",
+        "Yes: it suggests liquid iron trapped in pockets parallel to the equator"
       ],
       "c": 2,
       "e": "The ~3% P-wave velocity anisotropy between N-S and E-W in the inner core is consistent with preferentially textured ε-iron (hcp) crystals. The alignment mechanism (directional solidification, convection) remains debated. Detail: Yes — it suggests a preferred crystal texture of iron (hexagonal close-packed) aligned along the rotation axis, probably linked to solidification or convection of the inner core."
@@ -2383,10 +2383,10 @@ QDB_EN[21] = {
       "uid": "en-21-082",
       "q": "How did the discovery of the K-Pg iridium layer (Alvarez, 1980) transform the paleontology of mass extinctions?",
       "opts": [
-        "It would have definitively proven that all mass extinctions result from an impact",
+        "It proved that mass extinctions all result from an impact",
         "It established a testable link between an impact and a mass extinction",
-        "It would have allowed all mass extinctions to be dated thanks to their own iridium layer",
-        "It would have confirmed that Deccan volcanism is the sole cause of the K-Pg extinction"
+        "It made it possible to date each mass extinction by its iridium layer",
+        "It confirmed that Deccan volcanism is the sole cause of the K-Pg extinction"
       ],
       "c": 1,
       "e": "Before Alvarez, gradualism reigned (volcanism, marine regression). The K-Pg iridium forced the notion of a discrete catastrophic event into the scientific debate, even though the relative role of impact vs. Deccan remains discussed."
@@ -2413,10 +2413,10 @@ QDB_EN[21] = {
       "uid": "en-21-084",
       "q": "Why is the confirmation of the Chicxulub crater (1991) by offshore drilling a decisive step beyond Alvarez's iridium layer?",
       "opts": [
-        "It identifies a physical impact structure of the appropriate age",
-        "It simply reveals that the impact occurred at sea rather than on an emerged continent, contrary to expectations",
-        "It definitively proves that the impactor was an icy comet rather than a classic dense rocky asteroid, an interpretation now largely outdated",
-        "It only allows the event to be dated to within about a thousand years, without precise location, a hypothesis since largely revised by later data"
+        "It identifies the physical source of the impact and makes the hypothesis testable",
+        "It shows that the impact occurred in the open ocean, far from continental shelves",
+        "It proves that the impactor was an icy comet and not an asteroid",
+        "It identifies the volcanic source of the iridium and rules out an impact"
       ],
       "c": 0,
       "e": "The Yucatan impact structure (breccia rings, shocked quartz, coesite) confirms both the location and the size of the impactor (~10 km) — closing the debate on the nature of the K-Pg agent."
@@ -2428,9 +2428,9 @@ QDB_EN[21] = {
       "uid": "en-21-085",
       "q": "How specifically does Holmes's proposal of mantle convection (1929) anticipate the modern tectono-thermal plate model?",
       "opts": [
-        "Mantle cooling and contraction, followed by wrinkling, explained mountains and basins",
-        "Earth's rotation and lunar tides, followed by drift, explained the motion of continents",
-        "Earth's expansion and crustal cracking, followed by flooding, explained the oceans",
+        "The contraction of the cooling globe, then its folding, anticipate mountain belts",
+        "The cooling of the mantle, then its solidification, anticipate the end of plate motion",
+        "Earth's rotation and tides, then westward drift, anticipate ocean ridges",
         "Mantle upwelling and spreading, followed by downwelling, anticipated divergence and convergence"
       ],
       "c": 3,
@@ -2445,7 +2445,7 @@ QDB_EN[21] = {
       "opts": [
         "Whether geology should study short periods whose effects are recorded in the geological archive",
         "Simply whether the human species is really capable of durably and globally modifying the geology of the entire planet and its cycles",
-        "Only whether the Anthropocene should be formally recognized as a new epoch on the official ICS-recognized stratigraphic time scale",
+        "How to date a very ancient period whose geological records have been lost to erosion",
         "Whether the geosciences themselves bear direct responsibility for current environmental damage observed on a global scale"
       ],
       "c": 0,
@@ -2458,10 +2458,10 @@ QDB_EN[21] = {
       "uid": "en-21-087",
       "q": "The history of geology as a colonial science reveals that:",
       "opts": [
-        "Colonial geology would have had strictly no lasting impact on the countries concerned, either positive or negative, once independence was achieved, a position hard to reconcile with the available observations",
-        "The geological maps produced in the colonial era would have all proven completely wrong and unusable today, contrary to what the currently available data suggest",
-        "Colonial geologists would have systematically and deliberately ignored all existing local geological knowledge in the field, a minority view in the historiography of science",
-        "Geological mapping of colonized countries often served extractivist interests — but it also trained generations of local geologists who then developed independent national geosciences"
+        "The mapping of colonized countries was financed by local populations to manage their own mines",
+        "The mapping of colonized countries began after independence at the request of UNESCO",
+        "The mapping of colonized countries mainly aimed to preserve the geological knowledge of local populations",
+        "Mapping served extractive interests while also training local geologists"
       ],
       "c": 3,
       "e": "The history of the GSI (Geological Survey of India, 1851), BRGM Africa, or the Colonial Geological Survey illustrates how geology served resource extraction — and how it was later reappropriated by independent states."
@@ -2473,10 +2473,10 @@ QDB_EN[21] = {
       "uid": "en-21-088",
       "q": "The role of geology in global political and economic decisions illustrates that:",
       "opts": [
-        "Geology would, in practice, have no real relevance to important political and economic decisions of modern contemporary states, despite much contrary evidence accumulated since then",
-        "Political decisions would systematically and deliberately ignore subsurface geological constraints in their strategic planning, a reading now considered too simplistic by historians",
-        "Geological resources shape geopolitical relations, conflicts, and energy transitions — making the geologist a key player in strategic decisions",
-        "The geologist would remain a mere isolated laboratory scientist, with no role in major current and future global economic decisions, which most available historical sources contradict"
+        "Geological resources are evenly distributed among countries, which limits tensions",
+        "Geological resources are set by political decisions, without constraints from the ground",
+        "Geological resources weigh on geopolitics, conflicts, and energy",
+        "Geological resources lose their strategic value with the energy transition"
       ],
       "c": 2,
       "e": "The Lithium Triangle (South America), Chinese rare earths, Saharan water resources, and Middle Eastern oil fields show that geology is at the heart of 21st-century geopolitical issues. Detail: Geological resources (oil, critical metals, groundwater) shape geopolitical relations, conflicts, and energy transitions — making the geologist a key player in strategic decisions."
@@ -2489,9 +2489,9 @@ QDB_EN[21] = {
       "q": "The emergence of the geosciences as a tool for understanding climate change since the 1980s illustrates:",
       "opts": [
         "The use of geological archives to inform climate understanding and public decisions",
-        "That geology would always have been, historically and since its very earliest origins, centered above all on the study of global climate change, a claim the history of science does not really confirm",
-        "That the geosciences could in no way usefully contribute to shaping current and future international climate policy, which does not match the generally accepted chronology",
-        "That paleoclimatic data would systematically contradict all current and future climate change models proposed by the IPCC, a claim the scientific record does not support"
+        "The use of weather forecasts to date rocks and choose drilling sites",
+        "The use of recent instrumental records to reconstruct Precambrian climates",
+        "The use of marine fossils to forecast weather and the date of upcoming glaciations"
       ],
       "c": 0,
       "e": "The IPCC relies heavily on geoscience data to calibrate climate models and constrain future scenarios — paleoclimatologists have become central actors in the global climate debate."
@@ -2503,10 +2503,10 @@ QDB_EN[21] = {
       "uid": "en-21-090",
       "q": "The question of the future of geology in the face of artificial intelligence raises the problem of:",
       "opts": [
-        "Whether artificial intelligence could, as of today, entirely and permanently replace the work of the field geologist",
+        "The role of field measurement when AI supplies isotopic ages without samples",
         "The role of geological judgment as AI automates routine observation and modelling",
-        "Whether geology could henceforth be practiced solely by non-specialists simply assisted by current generative AI",
-        "Whether field geological data would really and fully be compatible with current modern machine learning"
+        "The role of mapping when AI removes uncertainty from geological models",
+        "The role of sampling when AI makes rock descriptions unnecessary"
       ],
       "c": 1,
       "e": "AI excels at detecting patterns in large volumes of data (satellite imagery, well logs, geochemistry) but cannot (yet) replace geological judgment that integrates context, uncertainty, and field knowledge — the geologist of the future will be a hybrid human-AI expert."
@@ -2518,10 +2518,10 @@ QDB_EN[21] = {
       "uid": "en-21-091",
       "q": "The controversy over the Anthropocene within the geoscience community in 2024 illustrates that:",
       "opts": [
-        "Geological science would be a purely technical activity, entirely neutral, objective, and detached from any social or political context",
+        "The definition of a geological epoch depends on a vote by governments",
         "Defining a geological epoch can raise both scientific and societal questions",
-        "Geologists would, as a matter of strict scientific principle, have no personal opinion on current environmental and political issues",
-        "Stratigraphy would by nature be methodologically incapable of studying periods as recent as the industrial-era Anthropocene"
+        "The definition of a geological epoch rests on historical texts",
+        "The definition of a geological epoch requires a duration of at least ten million years"
       ],
       "c": 1,
       "e": "The ICS's rejection of the Anthropocene in March 2024 reflects both scientific debates over stratigraphic criteria and tensions over the place of science in the political climate debate — a textbook case in the sociology of science."
@@ -2535,7 +2535,7 @@ QDB_EN[21] = {
       "opts": [
         "Balancing knowledge sharing with legitimate restrictions on data",
         "The persistent technical impossibility, even today, of effectively sharing very large volumes of digital geological data",
-        "The total lack of scientific interest that industrial subsurface data would supposedly hold for academic research, according to this view",
+        "The storage of rock samples and the cost of transport to public laboratories",
         "The systematic and supposedly indisputable superiority of industrial data over data produced in an open, collaborative academic setting"
       ],
       "c": 0,
@@ -2548,9 +2548,9 @@ QDB_EN[21] = {
       "uid": "en-21-093",
       "q": "The future of geology in the context of the energy transition implies that:",
       "opts": [
-        "Geology would, in practice, play no real role in the energy transition currently underway in most states, which remains debated among specialists in the field",
-        "Petroleum geologists would simply be retrained for renewable energy jobs without any further training or reconversion, an interpretation now largely outdated",
-        "Demand for geologists would mechanically and permanently decline with the announced progressive decline of global oil extraction, a hypothesis since largely revised by later data",
+        "Reduce mining skills, because new energy sources do without metals",
+        "Keep geologists for oil and entrust storage to meteorologists",
+        "Train fewer geologists, because new energy sources do without storage",
         "Adapt expertise to resources and storage needed for the energy transition"
       ],
       "c": 3,
@@ -2578,10 +2578,10 @@ QDB_EN[21] = {
       "uid": "en-21-095",
       "q": "The geologist's ethical responsibility in science communication implies:",
       "opts": [
-        "Presenting interpretations as established facts to reassure the public — particularly useful when geology feeds into political debates (seismic risk, water resources, climate change, nuclear waste)",
-        "Withholding uncertainties until a consensus is reached — particularly recommended when results concern local residents (landslides, flooding, groundwater pollution, induced earthquakes)",
-        "Clearly distinguishing established facts, interpretations, and uncertainties — particularly important when geology feeds into political debates (seismic risk, water resources, climate change, nuclear waste)",
-        "Leaving explanations to elected officials and lawyers — particularly appropriate when a decision involves public funds (dams, tunnels, waste storage, mining permits)"
+        "Keeping quiet about uncertainties to preserve the trust of the public and decision-makers",
+        "Avoiding public debates, including when their expertise is requested",
+        "Distinguishing established facts, interpretations, and uncertainties",
+        "Leaving the communication of results to politicians and lawyers"
       ],
       "c": 2,
       "e": "Geoethics (IAPG, Cape Town Statement 2016) codifies the geologist's responsibility to honestly communicate uncertainties — a quality that is particularly critical when geological expertise feeds into high-stakes social decisions."

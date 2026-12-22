@@ -17,8 +17,8 @@ QDB[8] = {
       "q": "L'onde P (compressionnelle) se propage :",
       "opts": [
         "Perpendiculairement à la direction de propagation, comme les ondes S (cisaillement)",
-        "Uniquement dans les solides, car elle nécessite une résistance au cisaillement du milieu",
-        "Uniquement dans les liquides, étant incapable de se propager dans un milieu solide rigide",
+        "Perpendiculairement à la direction de vibration, par cisaillement horizontal du milieu",
+        "Le long de la surface terrestre, par un mouvement elliptique rétrograde des particules",
         "Parallèlement à la direction de propagation, par compressions et dilatations alternées du milieu"
       ],
       "c": 3,
@@ -52,7 +52,7 @@ QDB[8] = {
       "uid": "fr-08-005",
       "q": "La discontinuité de Moho est à :",
       "opts": [
-        "~10 km partout, valeur en réalité proche de l'épaisseur de la seule croûte océanique",
+        "~100-150 km sous les continents, mais ~60-80 km sous les croûtes océaniques",
         "~100 km sous les continents, une profondeur en réalité typique de la base de la lithosphère",
         "~35-40 km sous les continents, mais seulement ~7-10 km sous les croûtes océaniques",
         "~2 km, profondeur qui correspond en réalité à la base des sédiments, bien au-dessus du Moho"
@@ -124,7 +124,7 @@ QDB[8] = {
       "uid": "fr-08-011",
       "q": "La sismique réflexion repose sur le principe que :",
       "opts": [
-        "Les ondes sismiques traversent systématiquement la Terre sans jamais se réfléchir aux interfaces",
+        "Les ondes acoustiques changent de fréquence aux interfaces entre formations de températures différentes (Z=ρ/T)",
         "La réflexion sismique ne se produit qu'aux surfaces parfaitement planes et horizontales",
         "Les ondes P se transmettent intégralement à travers toutes les interfaces géologiques rencontrées",
         "Les ondes acoustiques se réfléchissent aux interfaces entre formations d'impédances acoustiques différentes (Z=ρ×Vp)"
@@ -150,7 +150,7 @@ QDB[8] = {
       "opts": [
         "La radioactivité naturelle des roches, émise par les isotopes potassium, uranium et thorium",
         "La conductivité électrique du sous-sol, induite par le passage d'un courant électrique injecté",
-        "L'intensité et la direction du champ magnétique terrestre, liées à la susceptibilité magnétique des roches",
+        "L’intensité et la direction du champ magnétique terrestre",
         "La densité des formations géologiques, révélée par les variations de l'accélération de la pesanteur"
       ],
       "c": 2,
@@ -184,8 +184,8 @@ QDB[8] = {
       "uid": "fr-08-016",
       "q": "Le log de radioactivité naturelle (gamma-ray) dans un puits mesure :",
       "opts": [
-        "La perméabilité directement, sans passer par une mesure indirecte de lithologie",
-        "La porosité directement, sans nécessiter de corrélation avec la teneur en argile",
+        "L’atténuation des neutrons rapides, associée à la teneur en hydrogène des fluides des pores",
+        "Le temps de trajet d’une onde acoustique, associé à la porosité et à la compaction",
         "Le rayonnement gamma naturel associé notamment au potassium, à l’uranium et au thorium",
         "La densité de la roche, mesurée par rétrodiffusion d'un rayonnement gamma émis"
       ],
@@ -198,7 +198,7 @@ QDB[8] = {
       "opts": [
         "La composition minéralogique précise des roches, déduite d'une analyse pétrographique directe",
         "La distribution 3D des vitesses sismiques en inversant les temps de trajet de milliers de rais",
-        "La distribution des fluides uniquement, sans information sur la lithologie environnante",
+        "La distribution 3D des températures en inversant les flux de chaleur mesurés en surface",
         "La géométrie exacte des failles, cartographiée par interprétation structurale directe"
       ],
       "c": 1,
@@ -209,8 +209,8 @@ QDB[8] = {
       "q": "La méthode magnétotellurique (MT) mesure :",
       "opts": [
         "La composition isotopique des roches profondes, mesurée par spectrométrie de masse en laboratoire",
-        "Le champ gravitationnel uniquement, sans aucune information sur la conductivité électrique",
-        "La résistivité des formations superficielles uniquement, jusqu'à quelques dizaines de mètres",
+        "Les variations de la pesanteur en surface pour estimer la densité",
+        "Le rayonnement gamma naturel des roches pour estimer l’argilosité",
         "Les variations naturelles des champs électrique et magnétique pour estimer la conductivité"
       ],
       "c": 3,
@@ -232,7 +232,7 @@ QDB[8] = {
       "uid": "fr-08-020",
       "q": "La polarisation provoquée (IP) en prospection électrique détecte :",
       "opts": [
-        "Uniquement les aquifères salins, sans réponse pour les minéraux métalliques disséminés",
+        "La radioactivité naturelle, liée aux minéraux uranifères et aux feldspaths potassiques",
         "La polarisation électrique retardée, notamment liée aux sulfures disséminés et aux argiles",
         "La radioactivité naturelle des minéraux, émise par les isotopes potassium, uranium et thorium",
         "Les variations de densité des formations, révélées par des mesures gravimétriques de détail"
@@ -247,7 +247,7 @@ QDB[8] = {
       "q": "Le NMO (Normal MoveOut) en sismique réflexion permet de :",
       "opts": [
         "Amplifier uniformément toutes les réflexions sismiques sans tenir compte de l'offset",
-        "Mesurer la profondeur directement par conversion temps-profondeur sans modèle de vitesse",
+        "Corriger l’atténuation des hautes fréquences pour ramener le signal à son amplitude d’origine",
         "Corriger le décalage temporel dû à l'offset pour ramener les réflexions au temps de trajet vertical",
         "Appliquer la migration sismique post-stack pour repositionner les réflecteurs pentés"
       ],
@@ -260,7 +260,7 @@ QDB[8] = {
       "opts": [
         "Amplifier uniformément tous les réflecteurs sismiques, quelle que soit leur profondeur",
         "Compresser l'ondelette sismique source pour améliorer la résolution temporelle du signal",
-        "Filtrer uniquement les bruits aléatoires, sans agir sur la forme de l'ondelette",
+        "Convertir les temps de trajet en profondeurs à partir des vitesses mesurées en puits",
         "Convertir le temps de trajet en profondeur, à l'aide d'un modèle de vitesse externe"
       ],
       "c": 1,
@@ -270,7 +270,7 @@ QDB[8] = {
       "uid": "fr-08-023",
       "q": "La migration PSDM (Pre-Stack Depth Migration) est nécessaire quand :",
       "opts": [
-        "La géologie est horizontale et simple, sans variation latérale de vitesse notable",
+        "Les couches sont planes et horizontales, comme dans une plaine sédimentaire calme",
         "La profondeur d'investigation est faible, limitée aux premiers mètres du sous-sol",
         "Les variations latérales de vitesse sont fortes, comme au voisinage des dômes de sel",
         "La sismique doit rester peu coûteuse, sans traitement en profondeur avancé"
@@ -282,9 +282,9 @@ QDB[8] = {
       "uid": "fr-08-024",
       "q": "L'analyse AVO (Amplitude Versus Offset = variation d'amplitude avec la distance source-récepteur) permet de :",
       "opts": [
-        "Calculer la densité de la roche directement par inversion des amplitudes sismiques absolues",
+        "Calculer la densité de la roche par inversion des amplitudes sismiques absolues",
         "Dater les réflecteurs sismiques par calibration directe avec les datations absolues des puits",
-        "Calculer directement la perméabilité k par l'équation de Biot-Gassmann appliquée à la roche",
+        "Calculer la perméabilité k par l'équation de Biot-Gassmann appliquée à la roche",
         "Classifier les réflecteurs et détecter les anomalies de fluides"
       ],
       "c": 3,
@@ -294,8 +294,8 @@ QDB[8] = {
       "uid": "fr-08-025",
       "q": "Le profil sismique vertical (VSP) est acquis en :",
       "opts": [
-        "Plaçant les géophones en surface uniquement, sans aucun capteur descendu dans le puits",
-        "Plaçant les géophones directement en mer, au-dessus du puits, sans les descendre dedans",
+        "Plaçant des géophones et une source en surface, le long d’une ligne, pour une couverture multiple",
+        "Plaçant une source dans un puits et des récepteurs dans un autre, pour une tomographie entre forages",
         "Plaçant la source sismique dans le puits et les géophones en surface, à l'inverse du VSP classique",
         "Plaçant des géophones dans le puits et une source en surface, pour une calibration temps-profondeur précise"
       ],
@@ -331,8 +331,8 @@ QDB[8] = {
       "q": "L'InSAR (Interférométrie SAR (Synthetic Aperture Radar)) mesure les déformations avec une précision de :",
       "opts": [
         "Plusieurs mètres (±1-5 m) : précision du GPS différentiel sans correction atmosphérique",
-        "Uniquement les grandes ruptures de surface supérieures au mètre, sans détecter les signaux fins",
-        "Quelques centimètres seulement, en l'absence de correction rigoureuse du retard atmosphérique",
+        "Quelques décimètres en mesurant la différence d’intensité entre deux acquisitions SAR",
+        "Quelques mètres en mesurant le temps de trajet d’une acquisition SAR isolée",
         "Quelques millimètres en mesurant la différence de phase entre deux acquisitions SAR répétées"
       ],
       "c": 3,
@@ -367,7 +367,7 @@ QDB[8] = {
       "q": "La correction de Bouguer en gravimétrie terrestre soustrait :",
       "opts": [
         "L'attraction de la dalle de roche entre le point de mesure et le datum, en plus de la correction d'altitude",
-        "Uniquement l'effet de la topographie locale environnante, sans tenir compte de l'altitude du point",
+        "L’attraction de la Lune et du Soleil au point de mesure, en plus de la dérive instrumentale du gravimètre",
         "L'attraction gravitationnelle des corps denses en profondeur, indépendamment de l'altitude du point",
         "La variation de g avec la latitude, due à l'aplatissement et à la rotation de la Terre"
       ],
@@ -392,7 +392,7 @@ QDB[8] = {
       "opts": [
         "Les vitesses sismiques et les profondeurs des interfaces réfractantes",
         "La stratigraphie détaillée en profondeur, y compris les fines intercalations argileuses",
-        "Les contrastes de densité uniquement, sans aucune information sur la vitesse sismique",
+        "Les densités et les températures des couches traversées",
         "La résistivité électrique des formations, mesurée par injection d'un courant continu"
       ],
       "c": 0,
@@ -464,7 +464,7 @@ QDB[8] = {
       "opts": [
         "Des fonctions de Green entre deux stations en corrélant le bruit sismique ambiant, sans source active",
         "Les ondes sismiques directes enregistrées depuis une source explosive contrôlée en surface",
-        "Le champ de déformation de la croûte, mesuré directement par un réseau GPS permanent",
+        "Des cartes de déformation entre deux dates en comparant la phase d’images radar satellitaires",
         "Les variations de densité de la croûte, déduites d'un levé gravimétrique complémentaire"
       ],
       "c": 0,
@@ -491,7 +491,7 @@ QDB[8] = {
         "S (de cisaillement) : plus lentes que P, ne se propagent pas dans les liquides, détectées par géophones horizontaux",
         "de surface (Rayleigh) : propagation 2D le long de la surface, décroissance exponentielle avec la profondeur",
         "P (compressives) : rapides, se propagent dans solides et liquides, détectées par géophones verticaux",
-        "réfractées (tête d'onde) : voyagent le long de la couche rapide, utilisées uniquement en réfraction sismique"
+        "L (ondes de Love) : lentes, se propagent en surface, détectées par géophones horizontaux"
       ],
       "c": 2,
       "e": "Sismique réflexion : ondes P (Vp=2-7 km/s en roche), enregistrées par géophones verticaux. Ondes S par géophones horizontaux."
@@ -524,7 +524,7 @@ QDB[8] = {
       "uid": "fr-08-044",
       "q": "L'anomalie de Bouguer en gravimétrie est calculée en :",
       "opts": [
-        "Soustrayant uniquement la valeur théorique de g (ellipsoïde de référence WGS84) de la valeur mesurée",
+        "Corrigeant la valeur mesurée des effets de température (dérive), de latitude (Eötvös) et de pression atmosphérique",
         "Soustrayant l'anomalie magnétique IGRF de la valeur de g mesurée pour éliminer les couplages",
         "Ajoutant la correction isostasique (modèle d'Airy ou de Pratt) à l'anomalie à l'air libre mesurée",
         "Corrigeant la valeur mesurée des effets d'altitude (correction à l'air libre), de plateau (Bouguer) et de terrain"
@@ -536,9 +536,9 @@ QDB[8] = {
       "uid": "fr-08-045",
       "q": "La tomographie sismique (full-waveform inversion, FWI) diffère de la tomographie classique car :",
       "opts": [
-        "Elle n'utilise pas les temps de 1ères arrivées mais uniquement les amplitudes des réflexions post-stack",
+        "Elle ajuste les temps de première arrivée par tracé de rais en ligne droite dans un milieu homogène",
         "Elle minimise la différence entre sismogrammes observés et synthétiques par gradient de l'onde résiduelle",
-        "Elle est réservée aux données de puits (VSP) sans possibilité d'application aux données de surface",
+        "Elle convertit les amplitudes sommées en impédance acoustique par intégration verticale de la trace",
         "Elle utilise un modèle de vitesse 1D homogène comme point de départ, non un gradient de vitesse"
       ],
       "c": 1,
@@ -563,7 +563,7 @@ QDB[8] = {
         "Elles se propagent plus lentement que les ondes de Rayleigh dans tous les milieux élastiques",
         "Elles décroissent plus rapidement avec la profondeur car leur énergie est confinée en surface",
         "Elles ont un mouvement de cisaillement horizontal (SH) sans composante verticale, nécessitant une couche lente",
-        "Elles ne sont enregistrées qu'en champ lointain (>1000 km) par les réseaux sismiques mondiaux"
+        "Elles ont un mouvement elliptique rétrograde (P-SV) dans le plan vertical, présent même en milieu homogène"
       ],
       "c": 2,
       "e": "Love (SH horizontal, Love=SH guidée dans couche lente), Rayleigh (P+SV, mouvement elliptique rétrograde)."
@@ -610,8 +610,8 @@ QDB[8] = {
       "uid": "fr-08-051",
       "q": "La FWI (Full Waveform Inversion) sismique requiert comme point de départ :",
       "opts": [
-        "Un modèle de vitesse uniforme (V=constante) car la FWI converge globalement depuis n'importe quel modèle",
-        "Un modèle dérivé uniquement des données NMO car FWI ne peut utiliser que les temps d'arrivée en entrée",
+        "Un modèle de densité mesuré sur carottes (±1 %) car FWI est un problème linéaire insensible au modèle de vitesse initial",
+        "Un modèle de vitesse uniforme choisi au hasard car FWI est un problème convexe dont le minimum est unique",
         "Un modèle de vitesse initial proche de la vraie solution (±5-10%) car FWI est un problème non-linéaire avec cycle-skipping",
         "Un modèle géostatistique (variogramme, krigeage) de densité, utilisé pour contraindre l'inversion sismique"
       ],
@@ -732,10 +732,10 @@ QDB[8] = {
       "uid": "fr-08-061",
       "q": "La méthode RTM (Reverse Time Migration) résout l'équation d'onde :",
       "opts": [
-        "En avant (forward) uniquement, depuis les sources vers les récepteurs, dans le domaine fréquence-nombre d'onde",
+        "En avant dans le temps (forward) pour les deux champs, puis soustraits l’un de l’autre → carte des temps d’arrivée",
         "En arrière dans le temps (backward) pour le champ récepteur, corrélé au champ source forward → image de réflectivité",
         "Par différences finies dans le domaine τ-p, en utilisant la lenteur de référence du gradient de vitesse",
-        "Par éléments finis spectral (SEM) uniquement, nécessitant un maillage non-structuré de haute qualité"
+        "À fréquence nulle (statique) pour le champ source, divisé par le champ récepteur → image de densité"
       ],
       "c": 1,
       "e": "RTM : u_fwd(x,t) source forward + u_bwd(x,t) récepteur backward → image I = ∫u_fwd×u_bwd dt. Prends en compte toutes les ondes."
@@ -769,7 +769,7 @@ QDB[8] = {
       "q": "L'inversion conjointe sismo-électromagnétique (JI) améliore la résolution car :",
       "opts": [
         "Les deux données contraignent des propriétés différentes",
-        "Les deux méthodes sont totalement redondantes (même sensibilité) et la JI réduit le bruit uniquement",
+        "Les deux données mesurent la même propriété des roches",
         "La JI impose une même paramétrisation (Vs=ρ) unifiée réduisant le nombre d'inconnues du problème inverse",
         "Les réseaux de neurones combinant les deux jeux de données convergent plus vite vers la solution globale"
       ],
@@ -780,9 +780,9 @@ QDB[8] = {
       "uid": "fr-08-065",
       "q": "Que révèlent les ondes sismiques traversant le noyau interne ?",
       "opts": [
-        "Un noyau interne totalement liquide similaire au noyau externe, sans onde S transmise",
+        "Une forte atténuation des ondes P, associée à un noyau interne liquide en convection rapide",
         "Une anisotropie des vitesses, souvent modélisée avec une direction rapide proche de l’axe de rotation",
-        "Une composition homogène en fer ε (HCP) sans variations de vitesse latérales ni gradient vertical",
+        "Une vitesse identique dans toutes les directions, associée à des cristaux de fer orientés au hasard",
         "Une couche de transition 'F-layer' entre noyau interne et externe à résistivité nulle et viscosité maximale"
       ],
       "c": 1,
@@ -794,7 +794,7 @@ QDB[8] = {
       "opts": [
         "Une couche lente (carbonate argileuse) au-dessus d'un réservoir, décalant les réflecteurs vers le bas",
         "La compaction différentielle du réservoir lors de la production, créant un affaissement réel des réflecteurs",
-        "Un corps à haute vitesse (sel, carbonates) au-dessus, accélérant les ondes → réflecteurs sous-jacents remontés artificiellement",
+        "Un corps à haute vitesse (sel, carbonates), qui fait paraître plus hauts les réflecteurs sous-jacents",
         "L'interférence entre les réflexions primaires et les multiples de faible ordre dans les données prétraitées"
       ],
       "c": 2,
@@ -806,7 +806,7 @@ QDB[8] = {
       "opts": [
         "De mesurer la résistivité électrique distribuée du puits grâce à la conduction le long de la fibre optique",
         "De transmettre les données sismiques numérisées depuis le fond du puits vers la surface sans câble",
-        "De mesurer la température distribuée (DTS) uniquement par diffusion Raman dans la fibre optique",
+        "De mesurer la pression absolue des fluides le long d’une fibre optique à partir de la couleur de la lumière transmise",
         "De mesurer les déformations acoustiques le long d'une fibre optique (10 km à 100 km) à résolution métrique"
       ],
       "c": 3,
@@ -864,8 +864,8 @@ QDB_EN[8] = {
       "q": "The P-wave (compressional wave) propagates:",
       "opts": [
         "Perpendicular to the direction of propagation, like S-waves (shear waves)",
-        "Only through solids, since it requires the medium to resist shear",
-        "Only through liquids, being unable to propagate through a rigid solid medium",
+        "Perpendicular to the direction of vibration, by horizontal shearing of the medium",
+        "Along Earth's surface, by retrograde elliptical particle motion",
         "Particle motion along the wave’s direction of travel"
       ],
       "c": 3,
@@ -908,7 +908,7 @@ QDB_EN[8] = {
       "uid": "en-08-005",
       "q": "The Moho discontinuity lies at:",
       "opts": [
-        "~10 km everywhere, a value actually close to the thickness of oceanic crust alone",
+        "~100-150 km beneath continents, but ~60-80 km beneath oceanic crust",
         "~100 km beneath continents, a depth that is actually typical of the base of the lithosphere",
         "~35-40 km beneath continents, but only ~7-10 km beneath oceanic crust",
         "~2 km, a depth that actually corresponds to the base of the sediments, well above the Moho"
@@ -998,7 +998,7 @@ QDB_EN[8] = {
       "uid": "en-08-011",
       "q": "Seismic reflection relies on the principle that:",
       "opts": [
-        "Electrical currents reflect at interfaces between formations of different salinity (R=ρ×L/A)",
+        "Acoustic waves change frequency at interfaces between formations of different temperatures (Z=ρ/T)",
         "Acoustic waves reflect at interfaces between formations of different age but equal impedance (Z=ρ×Vp)",
         "Magnetic fields reflect at interfaces between formations of different temperature (M=χ×H)",
         "Acoustic waves reflect at interfaces between formations of different acoustic impedance (Z=ρ×Vp)"
@@ -1030,7 +1030,7 @@ QDB_EN[8] = {
       "opts": [
         "The natural radioactivity of the rocks, emitted by the potassium, uranium, and thorium isotopes",
         "The electrical conductivity of the subsurface, induced by an injected electric current",
-        "The intensity and direction of the Earth's magnetic field, related to the magnetic susceptibility of the rocks",
+        "The intensity and direction of Earth's magnetic field",
         "The density of the geological formations, revealed by variations in gravitational acceleration"
       ],
       "c": 2,
@@ -1073,8 +1073,8 @@ QDB_EN[8] = {
       "uid": "en-08-016",
       "q": "The natural radioactivity (gamma-ray) log in a well measures:",
       "opts": [
-        "Permeability directly, without going through an indirect measurement of lithology",
-        "Porosity directly, without requiring any correlation with clay content",
+        "The attenuation of fast neutrons, associated with the hydrogen content of the pore fluids",
+        "The travel time of an acoustic wave, associated with porosity and compaction",
         "Natural gamma radiation associated notably with potassium, uranium and thorium",
         "The density of the rock, measured by backscatter of an emitted gamma radiation"
       ],
@@ -1090,7 +1090,7 @@ QDB_EN[8] = {
       "opts": [
         "The precise mineralogical composition of the rocks, derived from direct petrographic analysis",
         "The 3D distribution of seismic velocities by inverting the travel times of thousands of rays",
-        "The fluid distribution alone, without any information on the surrounding lithology",
+        "The 3D temperature distribution by inverting surface heat flow measurements",
         "The exact geometry of faults, mapped through direct structural interpretation"
       ],
       "c": 1,
@@ -1104,8 +1104,8 @@ QDB_EN[8] = {
       "q": "The magnetotelluric (MT) method measures:",
       "opts": [
         "The isotopic composition of deep rocks, measured by laboratory mass spectrometry",
-        "The gravitational field alone, with no information on electrical conductivity",
-        "The resistivity of near-surface formations only, down to a few tens of meters",
+        "Surface gravity variations to estimate density",
+        "Natural gamma radiation from rocks to estimate clay content",
         "Natural electric and magnetic field variations to estimate conductivity"
       ],
       "c": 3,
@@ -1133,7 +1133,7 @@ QDB_EN[8] = {
       "uid": "en-08-020",
       "q": "Induced Polarization (IP) in electrical prospecting detects:",
       "opts": [
-        "Only saline aquifers, with no response for disseminated metallic minerals",
+        "Natural radioactivity, linked to uranium minerals and potassium feldspars",
         "Delayed electrical polarization, notably associated with disseminated sulfides and clays",
         "The natural radioactivity of the minerals, emitted by the potassium, uranium, and thorium isotopes",
         "Density variations within the formations, revealed by detailed gravimetric surveys"
@@ -1151,7 +1151,7 @@ QDB_EN[8] = {
       "q": "NMO (Normal MoveOut) in seismic reflection is used to:",
       "opts": [
         "Uniformly amplify all seismic reflections without regard to offset",
-        "Measure depth directly by time-to-depth conversion without any velocity model",
+        "Correct high-frequency attenuation to restore the signal to its original amplitude",
         "Correct offset-dependent reflection travel times",
         "Apply post-stack seismic migration to reposition dipping reflectors"
       ],
@@ -1166,8 +1166,8 @@ QDB_EN[8] = {
       "q": "Seismic (Wiener) deconvolution aims to:",
       "opts": [
         "Uniformly amplify all seismic reflectors, regardless of their depth",
-        "Compress the source seismic wavelet to improve the temporal resolution of the signal",
-        "Filter only random noise, without affecting the shape of the wavelet",
+        "Compress the source wavelet to improve temporal resolution",
+        "Convert travel times to depths from velocities measured in wells",
         "Convert travel time into depth, using an external velocity model"
       ],
       "c": 1,
@@ -1180,7 +1180,7 @@ QDB_EN[8] = {
       "uid": "en-08-023",
       "q": "PSDM (Pre-Stack Depth Migration) is necessary when:",
       "opts": [
-        "The geology is flat and simple, with no notable lateral velocity variation",
+        "The layers are flat and horizontal, as in a quiet sedimentary plain",
         "The investigation depth is shallow, limited to the first few meters of the subsurface",
         "Lateral velocity variations are strong, as in the vicinity of salt domes",
         "The seismic survey must remain low-cost, without advanced depth processing"
@@ -1195,9 +1195,9 @@ QDB_EN[8] = {
       "uid": "en-08-024",
       "q": "AVO analysis (Amplitude Versus Offset = amplitude variation with source-receiver distance) is used to:",
       "opts": [
-        "Directly calculate rock density by inversion of absolute seismic amplitudes",
+        "Calculate rock density by inversion of absolute seismic amplitudes",
         "Date seismic reflectors by direct calibration against absolute well dating",
-        "Directly calculate permeability k using the Biot-Gassmann equation applied to the rock",
+        "Calculate permeability k using the Biot-Gassmann equation applied to the rock",
         "Classify reflectors and detect fluid anomalies"
       ],
       "c": 3,
@@ -1210,8 +1210,8 @@ QDB_EN[8] = {
       "uid": "en-08-025",
       "q": "The vertical seismic profile (VSP) is acquired by:",
       "opts": [
-        "Placing the geophones at the surface only, with no sensor lowered into the well",
-        "Placing the geophones directly in the water, above the well, without lowering them into it",
+        "Placing geophones and a source at the surface, along a line, for multifold coverage",
+        "Placing a source in one well and receivers in another, for crosswell tomography",
         "Placing the seismic source in the well and the geophones at the surface, the reverse of a conventional VSP",
         "Placing geophones in the well and a source at the surface, for a precise time-depth calibration"
       ],
@@ -1256,8 +1256,8 @@ QDB_EN[8] = {
       "q": "InSAR (Synthetic Aperture Radar Interferometry) measures ground deformation with a precision of:",
       "opts": [
         "Several meters (±1-5 m): the precision of differential GPS without atmospheric correction",
-        "Only large surface ruptures exceeding one meter, without detecting fine signals",
-        "Only a few centimeters, in the absence of a rigorous correction for atmospheric delay",
+        "A few decimeters by measuring the intensity difference between two SAR acquisitions",
+        "A few meters by measuring the travel time of an isolated SAR acquisition",
         "A few millimeters, by measuring the phase difference between two repeated SAR acquisitions"
       ],
       "c": 3,
@@ -1300,8 +1300,8 @@ QDB_EN[8] = {
       "uid": "en-08-031",
       "q": "The Bouguer correction in terrestrial gravimetry subtracts:",
       "opts": [
-        "The attraction of the slab of rock between the measurement point and the datum, in addition to the elevation correction",
-        "Only the effect of the surrounding local topography, without accounting for the elevation of the point",
+        "The attraction of the slab of rock between the measurement point and the datum",
+        "The attraction of the Moon and Sun at the measurement point, in addition to gravimeter drift",
         "The gravitational attraction of dense bodies at depth, independent of the elevation of the point",
         "The variation of g with latitude, due to the Earth's flattening and rotation"
       ],
@@ -1332,7 +1332,7 @@ QDB_EN[8] = {
       "opts": [
         "Seismic velocities and depths of refracting interfaces",
         "Detailed stratigraphy at depth, including thin clay interbeds",
-        "Density contrasts alone, with no information on seismic velocity",
+        "The densities and temperatures of the layers crossed",
         "The electrical resistivity of the formations, measured by injecting a direct current"
       ],
       "c": 0,
@@ -1422,7 +1422,7 @@ QDB_EN[8] = {
       "opts": [
         "Wave propagation between stations from noise correlations",
         "The direct seismic waves recorded from a controlled explosive source at the surface",
-        "The crustal deformation field, measured directly by a permanent GPS network",
+        "Deformation maps between two dates by comparing the phase of satellite radar images",
         "Crustal density variations, derived from a complementary gravimetric survey"
       ],
       "c": 0,
@@ -1455,7 +1455,7 @@ QDB_EN[8] = {
         "S-waves (shear): slower than P-waves, unable to propagate through liquids, detected by horizontal geophones",
         "Surface (Rayleigh) waves: 2D propagation along the surface, exponential decay with depth",
         "P-waves (compressional): fast, propagate through solids and liquids, detected by vertical geophones",
-        "Refracted (head) waves: travel along the fast layer, used only in seismic refraction"
+        "L (Love waves): slow, travel along the surface, detected by horizontal geophones"
       ],
       "c": 2,
       "e": "Seismic reflection: P-waves (Vp = 2-7 km/s in rock), recorded by vertical geophones. S-waves are recorded by horizontal geophones."
@@ -1497,7 +1497,7 @@ QDB_EN[8] = {
       "uid": "en-08-044",
       "q": "The Bouguer anomaly in gravimetry is calculated by:",
       "opts": [
-        "Subtracting only the theoretical value of g (WGS84 reference ellipsoid) from the measured value",
+        "Correcting the measured value for the effects of temperature (drift), latitude (Eötvös), and atmospheric pressure",
         "Subtracting the IGRF magnetic anomaly from the measured value of g to remove coupling effects",
         "Adding the isostatic correction (Airy or Pratt model) to the measured free-air anomaly",
         "Accounting for latitude, elevation, terrain and topographic mass effects"
@@ -1512,9 +1512,9 @@ QDB_EN[8] = {
       "uid": "en-08-045",
       "q": "Seismic tomography by full-waveform inversion (FWI) differs from conventional tomography because:",
       "opts": [
-        "It does not use first-arrival travel times but only the amplitudes of post-stack reflections",
+        "It fits first-arrival times by straight-line ray tracing in a homogeneous medium",
         "It fits observed waveforms with modeled wavefields",
-        "It is reserved for well data (VSP), with no possibility of application to surface data",
+        "It converts stacked amplitudes to acoustic impedance by vertical integration of the trace",
         "It uses a homogeneous 1D velocity model as a starting point, rather than a velocity gradient"
       ],
       "c": 1,
@@ -1545,7 +1545,7 @@ QDB_EN[8] = {
         "They travel more slowly than Rayleigh waves in all elastic media",
         "They decay more rapidly with depth because their energy is confined near the surface",
         "Horizontal transverse motion in a suitable layered medium",
-        "They are recorded only in the far field (>1000 km) by global seismic networks"
+        "They have retrograde elliptical motion (P-SV) in the vertical plane, present even in a homogeneous medium"
       ],
       "c": 2,
       "e": "Love waves have horizontal transverse polarization. Their guiding structure typically includes a slower shear-wave layer above a faster substrate."
@@ -1604,8 +1604,8 @@ QDB_EN[8] = {
       "uid": "en-08-051",
       "q": "Seismic FWI (Full Waveform Inversion) requires, as a starting point:",
       "opts": [
-        "A uniform velocity model (V=constant), since FWI converges globally from any starting model",
-        "A model derived solely from NMO data, since FWI can only take arrival times as input",
+        "A density model measured on cores (±1%) because FWI is a linear problem insensitive to the initial velocity model",
+        "A randomly chosen uniform velocity model because FWI is a convex problem with a unique minimum",
         "A suitable initial model to reduce cycle-skipping",
         "A geostatistical density model (variogram, kriging), used to constrain the seismic inversion"
       ],
@@ -1756,10 +1756,10 @@ QDB_EN[8] = {
       "uid": "en-08-061",
       "q": "The RTM (Reverse Time Migration) method solves the wave equation:",
       "opts": [
-        "Forward only, propagating from the sources to the receivers, in the frequency-wavenumber domain",
+        "Forward in time for both wavefields, then subtracted from each other → map of arrival times",
         "Propagate receiver data backward and correlate with the source field",
         "By finite differences in the τ-p domain, using a reference slowness derived from the velocity gradient",
-        "By the spectral element method (SEM) only, which requires a high-quality unstructured mesh"
+        "At zero frequency (static) for the source wavefield, divided by the receiver wavefield → density image"
       ],
       "c": 1,
       "e": "RTM: the forward source wavefield u_fwd(x,t) and the backward receiver wavefield u_bwd(x,t) → image I = ∫u_fwd×u_bwd dt. It accounts for all wave types."
@@ -1802,7 +1802,7 @@ QDB_EN[8] = {
       "q": "Joint seismic-electromagnetic inversion (JI) improves resolution because:",
       "opts": [
         "Complementary sensitivity to geometry and electrical properties",
-        "The two methods are entirely redundant (identical sensitivity), and JI only reduces noise",
+        "Both data sets measure the same rock property",
         "JI imposes a single unified parameterization (Vs=ρ), reducing the number of unknowns in the inverse problem",
         "Neural networks combining the two datasets converge faster toward the global solution"
       ],
@@ -1816,9 +1816,9 @@ QDB_EN[8] = {
       "uid": "en-08-065",
       "q": "What do seismic waves traversing the inner core reveal?",
       "opts": [
-        "An inner core that is entirely liquid, similar to the outer core, transmitting no S-waves",
+        "Strong P-wave attenuation, associated with a liquid inner core in rapid convection",
         "Velocity anisotropy, often modeled with a fast direction near the rotation axis",
-        "A homogeneous ε-iron (HCP) composition, with no lateral velocity variations or vertical gradient",
+        "The same velocity in every direction, associated with randomly oriented iron crystals",
         "A transitional 'F-layer' between the inner and outer core, with zero resistivity and maximum viscosity"
       ],
       "c": 1,
@@ -1833,7 +1833,7 @@ QDB_EN[8] = {
       "opts": [
         "A slow layer (argillaceous carbonate) overlying a reservoir, shifting the reflectors downward",
         "Differential compaction of the reservoir during production, causing a real downward sag of the reflectors",
-        "Fast overburden reduces travel time and creates apparent uplift",
+        "A high-velocity body (salt, carbonates), which makes the underlying reflectors appear higher",
         "Interference between primary reflections and low-order multiples within the preprocessed data"
       ],
       "c": 2,
@@ -1848,7 +1848,7 @@ QDB_EN[8] = {
       "opts": [
         "Measurement of the distributed electrical resistivity of the well through conduction along the optical fiber",
         "Transmission of digitized seismic data from the bottom of the well to the surface without a cable",
-        "Measurement of distributed temperature (DTS) only, via Raman scattering within the optical fiber",
+        "To measure absolute fluid pressure along an optical fiber from the color of the transmitted light",
         "Measurement of acoustic strain along an optical fiber (10 km to 100 km) at meter-scale resolution"
       ],
       "c": 3,
