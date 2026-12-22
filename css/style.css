@@ -2181,7 +2181,8 @@ header, .hero { background: #112f36; }
 .intent-card .intent-card-hdr { padding: 18px; }
 .intent-card .intent-name { font-size: 1.07rem; }
 .intent-card .intent-desc { font: .8rem/1.45 system-ui, sans-serif; color: var(--muted); }
-.intent-icon { padding: 9px; border-radius: 10px; background: var(--paper); }
+.intent-icon { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; width: 60px; height: 60px; padding: 0; line-height: 1; border-radius: 10px; background: var(--paper); }
+@media (max-width: 680px) { .intent-icon { width: 48px; height: 48px; } }
 @media (max-width: 680px) {
   .hdr-stats { display: none; }
   .brand { margin-right: auto; }
