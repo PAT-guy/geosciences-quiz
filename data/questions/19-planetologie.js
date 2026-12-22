@@ -1,18 +1,6 @@
 QDB[19] = {
   "0": [
     {
-      "uid": "fr-19-001",
-      "q": "La surface de Mars est dominée par des roches de type :",
-      "opts": [
-        "Granitique, comme la croûte continentale terrestre, riche en quartz et feldspath potassique",
-        "Carbonatée, avec d'épaisses séquences de calcaire formées par précipitation dans d'anciens océans",
-        "Granitique, avec des dépôts de poussière riche en quartz et en micas",
-        "Basaltique, avec des dépôts de poussière riche en oxydes de fer"
-      ],
-      "c": 3,
-      "e": "La couleur rouge de Mars est due aux oxydes de fer (Fe₂O₃ — hématite) dans les poussières de surface. Les basaltes constituent la majeure partie de la croûte martienne. Précision : Basaltique (roches ignées mafiques), avec des dépôts de poussière riche en oxydes de fer."
-    },
-    {
       "uid": "fr-19-002",
       "q": "L'Olympus Mons sur Mars est :",
       "opts": [
@@ -23,42 +11,6 @@ QDB[19] = {
       ],
       "c": 3,
       "e": "L'absence de tectonique des plaques sur Mars a permis au volcan de rester au-dessus de son point chaud et de croître continuellement pendant des milliards d'années."
-    },
-    {
-      "uid": "fr-19-003",
-      "q": "L'atmosphère de Vénus est composée principalement de :",
-      "opts": [
-        "O₂ et N₂ dans des proportions proches de celles de l'atmosphère terrestre, avec un effet de serre modéré",
-        "CO₂ et N₂ avec des nuages d'acide sulfurique, créant un effet de serre extrême",
-        "CH₄ et H₂ en abondance, comme dans l'atmosphère des planètes géantes gazeuses",
-        "CO₂ et H₂O en proportions à peu près égales, avec un effet de serre entretenu par la vapeur d'eau"
-      ],
-      "c": 1,
-      "e": "L'effet de serre de Vénus est le plus extrême connu — la pression de surface est 90 bars et la température est supérieure à celle de Mercure. Précision : CO₂ (~96%) et N₂ (~3,5%) avec des nuages d'acide sulfurique, créant un effet de serre extrême (T surface ~465°C)."
-    },
-    {
-      "uid": "fr-19-004",
-      "q": "La densité de cratérisation sur une surface planétaire indique :",
-      "opts": [
-        "Le niveau d'activité volcanique actuelle, les zones les plus cratérisées correspondant aux coulées les plus récentes",
-        "La composition chimique de la croûte, la densité de cratères variant selon la teneur en fer et en silice",
-        "La présence passée d'eau liquide, les cratères servant de bassins de sédimentation lacustre",
-        "L’âge relatif de la surface, les zones les plus cratérisées étant les plus anciennes"
-      ],
-      "c": 3,
-      "e": "La fonction de production de cratères calibrée sur les retours lunaires d'Apollo permet d'estimer l'âge absolu des surfaces planétaires par densité de cratères."
-    },
-    {
-      "uid": "fr-19-005",
-      "q": "L'eau sur Mars est aujourd'hui présente sous forme de :",
-      "opts": [
-        "Des écoulements granulaires secs sont une explication importante ; une origine par saumures reste débattue",
-        "Un vaste océan liquide permanent recouvrant l'essentiel de l'hémisphère nord de la planète, observé par MRO",
-        "Une vapeur d'eau abondante formant des nuages denses et des précipitations régulières en toute saison sur tout le globe",
-        "Des rivières actives à débit permanent creusant encore aujourd'hui les vallées visibles à la surface martienne actuelle"
-      ],
-      "c": 0,
-      "e": "Les recurring slope lineae ne constituent pas une preuve d’eau liquide actuelle. Des mécanismes secs sont favorisés pour de nombreuses observations."
     },
     {
       "uid": "fr-19-006",
@@ -72,56 +24,6 @@ QDB[19] = {
       "c": 0,
       "e": "Les anneaux de Saturne sont composés d'environ 93 à 99% de glace d'eau — les Voyager et Cassini ont confirmé cette composition dominante par spectroscopie."
     },
-    {
-      "uid": "fr-19-007",
-      "q": "Encelade (lune de Saturne) est particulièrement intéressant pour l'astrobiologie car :",
-      "opts": [
-        "Ses geysers éjectent de la vapeur d’eau et des composés organiques issus d’un océan interne",
-        "Sa surface révèle d’anciens lits de rivières asséchées, creusés par des pluies d’eau liquide",
-        "Son atmosphère dense et riche en azote abrite des nuages et des pluies de méthane",
-        "Sa croûte de glace rougeâtre porte des dépôts organiques visibles depuis la Terre"
-      ],
-      "c": 0,
-      "e": "Les panaches d'Encelade (détectés par Cassini) contiennent H₂, CO₂, N₂, CH₄ et molécules organiques — l'océan sous-glaciaire est potentiellement habitable."
-    },
-    {
-      "uid": "fr-19-008",
-      "q": "La géologie de Titan (lune de Saturne) est unique car :",
-      "opts": [
-        "Des lacs et des mers de méthane et d’éthane liquides occupent ses régions polaires",
-        "Elle possède des océans d'eau liquide en surface protégés par une atmosphère dense d'oxygène pur et abondant",
-        "Elle est recouverte d'un désert de silicates rouges identiques à ceux observés sur Mars et sur Mercure",
-        "Des coulées de lave basaltique et des lacs de soufre occupent ses régions polaires"
-      ],
-      "c": 0,
-      "e": "Les lacs polaires de méthane/éthane (Ontario Lacus, Kraken Mare) font de Titan le seul autre corps du Système Solaire avec des liquides stables en surface."
-    },
-    {
-      "uid": "fr-19-009",
-      "q": "La géologie de la surface de Pluton révélée par New Horizons (2015) montre :",
-      "opts": [
-        "Une surface uniformément cratérisée et inactive depuis des milliards d'années, comme celle de nombreuses lunes glacées",
-        "Des plaines de basalte anciennes, des dunes de sable quartzeux, et des preuves d’une érosion fluviale récente",
-        "Des plaines de glace d'azote actives, des montagnes de glace d'eau, et des preuves d'activité géologique récente",
-        "De vastes océans d'eau liquide en surface, maintenus par un puissant effet de serre atmosphérique"
-      ],
-      "c": 2,
-      "e": "L'activité géologique de Pluton (glaciers de N₂, convection dans la glace) reste mal comprise — la source d'énergie (radioactivité + contraction thermique) est débattue. Précision : Des plaines de glace d'azote actives (Tombaugh Regio), des montagnes de glace d'eau, et des preuves d'activité géologique récente."
-    },
-    {
-      "uid": "fr-19-010",
-      "q": "La géomorphologie comparée des volcans terrestres et martiens révèle que :",
-      "opts": [
-        "Des édifices alimentés différemment selon la mobilité de la lithosphère",
-        "Les volcans terrestres et martiens partagent une taille maximale identique, limitée par la même contrainte physique universelle, en contradiction avec les observations directes rapportées par les sondes",
-        "Des édifices martiens plus petits à cause d’une gravité plus forte",
-        "Des édifices martiens alignés le long de zones de subduction"
-      ],
-      "c": 0,
-      "e": "Sur Terre, le déplacement des plaques sur les points chauds produit des chaînes d'îles (Hawaï) — sur Mars, le même point chaud a alimenté Olympus Mons pendant des milliards d'années."
-    }
-  ],
-  "1": [
     {
       "uid": "fr-19-011",
       "q": "Qu'est-ce qui caractérise une planète tellurique (comme la Terre ou Mars) par rapport à une planète géante (comme Jupiter) ?",
@@ -195,18 +97,6 @@ QDB[19] = {
       "e": "La ceinture principale d'astéroïdes se situe entre les orbites de Mars et de Jupiter, une zone où la gravité de Jupiter a empêché l'accrétion d'une planète."
     },
     {
-      "uid": "fr-19-017",
-      "q": "Parmi les trois grandes familles de météorites, laquelle est constituée presque uniquement de fer et de nickel métalliques ?",
-      "opts": [
-        "Les sidérites, alliage de fer et de nickel",
-        "Les achondrites, roches silicatées sans chondres",
-        "Les chondrites, riches en chondres silicatés",
-        "Les tectites, verres d'impact terrestres"
-      ],
-      "c": 0,
-      "e": "Les sidérites (météorites ferreuses) proviennent du noyau métallique de corps parents différenciés et sont composées principalement d'un alliage fer-nickel."
-    },
-    {
       "uid": "fr-19-018",
       "q": "Les calottes polaires de Mars sont constituées de :",
       "opts": [
@@ -219,18 +109,6 @@ QDB[19] = {
       "e": "Les calottes polaires martiennes combinent une glace d'eau permanente et une fine couche de glace carbonique saisonnière, qui se sublime et se reforme au fil des saisons martiennes."
     },
     {
-      "uid": "fr-19-019",
-      "q": "Sur la Lune, les « mers » (maria), sombres, se distinguent des « hautes terres » (terrae), claires, principalement par :",
-      "opts": [
-        "Leur teneur en glace d'eau, très élevée dans les mers et nulle dans les hautes terres",
-        "Leur composition : basalte volcanique sombre pour les mers, anorthosite claire pour les hautes terres",
-        "Leur âge : les mers sont plus anciennes que les hautes terres de plusieurs milliards d’années",
-        "Leur origine atmosphérique, les mers résultant d'anciens dépôts de pluie"
-      ],
-      "c": 1,
-      "e": "Les mers lunaires sont des coulées de basalte sombre ayant rempli d'anciens bassins d'impact, tandis que les hautes terres sont formées d'anorthosite claire, plus ancienne."
-    },
-    {
       "uid": "fr-19-020",
       "q": "Quelle affirmation distingue correctement un météoroïde, un météore et une météorite ?",
       "opts": [
@@ -241,6 +119,104 @@ QDB[19] = {
       ],
       "c": 3,
       "e": "Le météoroïde est le petit corps solide dans l'espace ; en traversant l'atmosphère il produit un météore (l'éclair lumineux, « étoile filante ») ; s'il atteint le sol, le fragment retrouvé est une météorite."
+    }
+  ],
+  "1": [
+    {
+      "uid": "fr-19-001",
+      "q": "La surface de Mars est dominée par des roches de type :",
+      "opts": [
+        "Granitique, comme la croûte continentale terrestre, riche en quartz et feldspath potassique",
+        "Carbonatée, avec d'épaisses séquences de calcaire formées par précipitation dans d'anciens océans",
+        "Granitique, avec des dépôts de poussière riche en quartz et en micas",
+        "Basaltique, avec des dépôts de poussière riche en oxydes de fer"
+      ],
+      "c": 3,
+      "e": "La couleur rouge de Mars est due aux oxydes de fer (Fe₂O₃ — hématite) dans les poussières de surface. Les basaltes constituent la majeure partie de la croûte martienne. Précision : Basaltique (roches ignées mafiques), avec des dépôts de poussière riche en oxydes de fer."
+    },
+    {
+      "uid": "fr-19-003",
+      "q": "L'atmosphère de Vénus est composée principalement de :",
+      "opts": [
+        "O₂ et N₂ dans des proportions proches de celles de l'atmosphère terrestre, avec un effet de serre modéré",
+        "CO₂ et N₂ avec des nuages d'acide sulfurique, créant un effet de serre extrême",
+        "CH₄ et H₂ en abondance, comme dans l'atmosphère des planètes géantes gazeuses",
+        "CO₂ et H₂O en proportions à peu près égales, avec un effet de serre entretenu par la vapeur d'eau"
+      ],
+      "c": 1,
+      "e": "L'effet de serre de Vénus est le plus extrême connu — la pression de surface est 90 bars et la température est supérieure à celle de Mercure. Précision : CO₂ (~96%) et N₂ (~3,5%) avec des nuages d'acide sulfurique, créant un effet de serre extrême (T surface ~465°C)."
+    },
+    {
+      "uid": "fr-19-004",
+      "q": "La densité de cratérisation sur une surface planétaire indique :",
+      "opts": [
+        "Le niveau d'activité volcanique actuelle, les zones les plus cratérisées correspondant aux coulées les plus récentes",
+        "La composition chimique de la croûte, la densité de cratères variant selon la teneur en fer et en silice",
+        "La présence passée d'eau liquide, les cratères servant de bassins de sédimentation lacustre",
+        "L’âge relatif de la surface, les zones les plus cratérisées étant les plus anciennes"
+      ],
+      "c": 3,
+      "e": "La fonction de production de cratères calibrée sur les retours lunaires d'Apollo permet d'estimer l'âge absolu des surfaces planétaires par densité de cratères."
+    },
+    {
+      "uid": "fr-19-007",
+      "q": "Encelade (lune de Saturne) est particulièrement intéressant pour l'astrobiologie car :",
+      "opts": [
+        "Ses geysers éjectent de la vapeur d’eau et des composés organiques issus d’un océan interne",
+        "Sa surface révèle d’anciens lits de rivières asséchées, creusés par des pluies d’eau liquide",
+        "Son atmosphère dense et riche en azote abrite des nuages et des pluies de méthane",
+        "Sa croûte de glace rougeâtre porte des dépôts organiques visibles depuis la Terre"
+      ],
+      "c": 0,
+      "e": "Les panaches d'Encelade (détectés par Cassini) contiennent H₂, CO₂, N₂, CH₄ et molécules organiques — l'océan sous-glaciaire est potentiellement habitable."
+    },
+    {
+      "uid": "fr-19-008",
+      "q": "La géologie de Titan (lune de Saturne) est unique car :",
+      "opts": [
+        "Des lacs et des mers de méthane et d’éthane liquides occupent ses régions polaires",
+        "Elle possède des océans d'eau liquide en surface protégés par une atmosphère dense d'oxygène pur et abondant",
+        "Elle est recouverte d'un désert de silicates rouges identiques à ceux observés sur Mars et sur Mercure",
+        "Des coulées de lave basaltique et des lacs de soufre occupent ses régions polaires"
+      ],
+      "c": 0,
+      "e": "Les lacs polaires de méthane/éthane (Ontario Lacus, Kraken Mare) font de Titan le seul autre corps du Système Solaire avec des liquides stables en surface."
+    },
+    {
+      "uid": "fr-19-009",
+      "q": "La géologie de la surface de Pluton révélée par New Horizons (2015) montre :",
+      "opts": [
+        "Une surface uniformément cratérisée et inactive depuis des milliards d'années, comme celle de nombreuses lunes glacées",
+        "Des plaines de basalte anciennes, des dunes de sable quartzeux, et des preuves d’une érosion fluviale récente",
+        "Des plaines de glace d'azote actives, des montagnes de glace d'eau, et des preuves d'activité géologique récente",
+        "De vastes océans d'eau liquide en surface, maintenus par un puissant effet de serre atmosphérique"
+      ],
+      "c": 2,
+      "e": "L'activité géologique de Pluton (glaciers de N₂, convection dans la glace) reste mal comprise — la source d'énergie (radioactivité + contraction thermique) est débattue. Précision : Des plaines de glace d'azote actives (Tombaugh Regio), des montagnes de glace d'eau, et des preuves d'activité géologique récente."
+    },
+    {
+      "uid": "fr-19-017",
+      "q": "Parmi les trois grandes familles de météorites, laquelle est constituée presque uniquement de fer et de nickel métalliques ?",
+      "opts": [
+        "Les sidérites, alliage de fer et de nickel",
+        "Les achondrites, roches silicatées sans chondres",
+        "Les chondrites, riches en chondres silicatés",
+        "Les tectites, verres d'impact terrestres"
+      ],
+      "c": 0,
+      "e": "Les sidérites (météorites ferreuses) proviennent du noyau métallique de corps parents différenciés et sont composées principalement d'un alliage fer-nickel."
+    },
+    {
+      "uid": "fr-19-019",
+      "q": "Sur la Lune, les « mers » (maria), sombres, se distinguent des « hautes terres » (terrae), claires, principalement par :",
+      "opts": [
+        "Leur teneur en glace d'eau, très élevée dans les mers et nulle dans les hautes terres",
+        "Leur composition : basalte volcanique sombre pour les mers, anorthosite claire pour les hautes terres",
+        "Leur âge : les mers sont plus anciennes que les hautes terres de plusieurs milliards d’années",
+        "Leur origine atmosphérique, les mers résultant d'anciens dépôts de pluie"
+      ],
+      "c": 1,
+      "e": "Les mers lunaires sont des coulées de basalte sombre ayant rempli d'anciens bassins d'impact, tandis que les hautes terres sont formées d'anorthosite claire, plus ancienne."
     },
     {
       "uid": "fr-19-021",
@@ -280,6 +256,30 @@ QDB[19] = {
     }
   ],
   "2": [
+    {
+      "uid": "fr-19-005",
+      "q": "L'eau sur Mars est aujourd'hui présente sous forme de :",
+      "opts": [
+        "Des écoulements granulaires secs sont une explication importante ; une origine par saumures reste débattue",
+        "Un vaste océan liquide permanent recouvrant l'essentiel de l'hémisphère nord de la planète, observé par MRO",
+        "Une vapeur d'eau abondante formant des nuages denses et des précipitations régulières en toute saison sur tout le globe",
+        "Des rivières actives à débit permanent creusant encore aujourd'hui les vallées visibles à la surface martienne actuelle"
+      ],
+      "c": 0,
+      "e": "Les recurring slope lineae ne constituent pas une preuve d’eau liquide actuelle. Des mécanismes secs sont favorisés pour de nombreuses observations."
+    },
+    {
+      "uid": "fr-19-010",
+      "q": "La géomorphologie comparée des volcans terrestres et martiens révèle que :",
+      "opts": [
+        "Des édifices alimentés différemment selon la mobilité de la lithosphère",
+        "Les volcans terrestres et martiens partagent une taille maximale identique, limitée par la même contrainte physique universelle, en contradiction avec les observations directes rapportées par les sondes",
+        "Des édifices martiens plus petits à cause d’une gravité plus forte",
+        "Des édifices martiens alignés le long de zones de subduction"
+      ],
+      "c": 0,
+      "e": "Sur Terre, le déplacement des plaques sur les points chauds produit des chaînes d'îles (Hawaï) — sur Mars, le même point chaud a alimenté Olympus Mons pendant des milliards d'années."
+    },
     {
       "uid": "fr-19-024",
       "q": "Les mers lunaires (maria) se sont formées par :",
@@ -970,24 +970,8 @@ QDB[19] = {
     }
   ]
 };
-
 QDB_EN[19] = {
   "0": [
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 0,
-      "uid": "en-19-001",
-      "q": "The surface of Mars is dominated by rocks of what type?",
-      "opts": [
-        "Granitic, like Earth's continental crust, rich in quartz and potassium feldspar",
-        "Carbonate, with thick limestone sequences formed by precipitation in ancient oceans",
-        "Granitic, with dust deposits rich in quartz and mica",
-        "Basaltic, with iron-oxide-rich dust deposits"
-      ],
-      "c": 3,
-      "e": "Mars's red color comes from iron oxides (Fe₂O₃ — hematite) in the surface dust. Basalts make up the bulk of the Martian crust. Detail: Basaltic (mafic igneous rocks), with iron-oxide-rich dust deposits."
-    },
     {
       "tid": 19,
       "lvl": 0,
@@ -1006,66 +990,6 @@ QDB_EN[19] = {
     {
       "tid": 19,
       "lvl": 0,
-      "idx": 2,
-      "uid": "en-19-003",
-      "q": "Chondrite meteorites contain chondrules, which are:",
-      "opts": [
-        "Rock fragments torn loose during collisions between planetesimals and then fused back together by impact heat",
-        "Microfossils of primitive unicellular organisms preserved since the formation of the solar system",
-        "Water-ice crystals trapped during low-temperature condensation in the outer regions of the nebula",
-        "Silicate objects crystallized from molten droplets in the early Solar System"
-      ],
-      "c": 3,
-      "e": "Chondrules record melting and cooling episodes. They are not simply solid condensates formed directly from gas."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 3,
-      "uid": "en-19-004",
-      "q": "Venus's atmosphere is composed mainly of:",
-      "opts": [
-        "O₂ and N₂ in proportions close to Earth's atmosphere, with a moderate greenhouse effect",
-        "CO₂ and N₂ with sulfuric acid clouds, creating an extreme greenhouse effect",
-        "CH₄ and H₂ in abundance, as in the atmospheres of the gas giant planets",
-        "CO₂ and H₂O in roughly equal proportions, with a greenhouse effect sustained by water vapor"
-      ],
-      "c": 1,
-      "e": "Venus's greenhouse effect is the most extreme known — surface pressure is 90 bar and its temperature exceeds that of Mercury. Detail: CO₂ (~96%) and N₂ (~3.5%) with sulfuric acid clouds, creating an extreme greenhouse effect (surface T ~465°C)."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 4,
-      "uid": "en-19-005",
-      "q": "Crater density on a planetary surface indicates:",
-      "opts": [
-        "The current level of volcanic activity, with the most heavily cratered areas corresponding to the most recent flows",
-        "The chemical composition of the crust, since crater density varies with iron and silica content",
-        "The past presence of liquid water, with craters serving as lacustrine sedimentation basins",
-        "The relative age of the surface, with the most heavily cratered areas being the oldest"
-      ],
-      "c": 3,
-      "e": "The crater production function, calibrated on lunar samples returned by Apollo, allows the absolute age of planetary surfaces to be estimated from crater density."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 5,
-      "uid": "en-19-006",
-      "q": "Water on Mars today is present in the form of:",
-      "opts": [
-        "Dry granular flows are an important explanation; a brine origin remains debated",
-        "A vast, permanent liquid ocean covering most of the planet's northern hemisphere, observed by MRO",
-        "Abundant water vapor forming dense clouds and regular precipitation in every season across the whole globe",
-        "Active rivers with permanent flow still carving the valleys visible on the Martian surface today"
-      ],
-      "c": 0,
-      "e": "Recurring slope lineae are not proof of present-day liquid water. Dry mechanisms are favored for many observations."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
       "idx": 6,
       "uid": "en-19-007",
       "q": "Saturn's rings are composed mainly of:",
@@ -1078,503 +1002,6 @@ QDB_EN[19] = {
       "c": 0,
       "e": "Saturn's rings are composed of about 93 to 99% water ice — the Voyager and Cassini missions confirmed this dominant composition by spectroscopy."
     },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 7,
-      "uid": "en-19-008",
-      "q": "Enceladus (moon of Saturn) is particularly interesting for astrobiology because:",
-      "opts": [
-        "Its geysers eject water vapor and organic compounds from an internal ocean",
-        "Its surface reveals ancient dry riverbeds carved by liquid water rain",
-        "Its dense, nitrogen-rich atmosphere hosts clouds and methane rain",
-        "Its reddish ice crust carries organic deposits visible from Earth"
-      ],
-      "c": 0,
-      "e": "The plumes of Enceladus (detected by Cassini) contain H₂, CO₂, N₂, CH₄, and organic molecules — the subglacial ocean is potentially habitable."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 8,
-      "uid": "en-19-009",
-      "q": "The Moon's crust shows an asymmetry between:",
-      "opts": [
-        "A generally thicker crust on the far side",
-        "A generally thicker crust on the near side",
-        "A granitic near side and a basaltic far side",
-        "An icy near side and a rocky far side"
-      ],
-      "c": 0,
-      "e": "Lunar asymmetry is explained by orbital tilt or an asymmetric forming impact — the crust is ~70 km thick on the far side versus ~40 km on the near side."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 9,
-      "uid": "en-19-010",
-      "q": "Classifying asteroids by spectral type (C, S, M) reflects:",
-      "opts": [
-        "Spectral differences related to mineralogy and surface properties",
-        "Their absolute size, with C types systematically denoting the largest bodies and M types the smallest observed",
-        "Their orbital velocity around the Sun, classified into three categories of increasing period as measured by Kepler",
-        "Their presumed origin, with C types being former captured comets and S types being recent planetary debris"
-      ],
-      "c": 0,
-      "e": "Asteroid composition reflects their formation location within the solar nebula — C types dominate the outer belt, S types the inner belt."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 10,
-      "uid": "en-19-011",
-      "q": "The geology of Titan (moon of Saturn) is unique because:",
-      "opts": [
-        "Lakes and seas of liquid methane and ethane in polar regions",
-        "It has surface oceans of liquid water protected by a dense atmosphere of pure, abundant oxygen",
-        "It is covered by a desert of red silicates identical to those seen on Mars and Mercury",
-        "Basaltic lava flows and sulfur lakes occupy its polar regions"
-      ],
-      "c": 0,
-      "e": "Titan's polar lakes of methane/ethane (Ontario Lacus, Kraken Mare) make it the only other body in the Solar System with stable surface liquids."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 11,
-      "uid": "en-19-012",
-      "q": "The Late Heavy Bombardment (LHB, ~3.9–4.1 Ga) is attributed to:",
-      "opts": [
-        "A gradual slowdown of solar rotation altering the gravitational balance of the inner system",
-        "Disturbance of small-body orbits during planetary evolution",
-        "The late formation of the Moon by a giant impact, whose debris bombarded the planets",
-        "The gradual extinction of the last lunar volcanoes, leaving scars mistakenly interpreted as impact craters"
-      ],
-      "c": 1,
-      "e": "The Nice model (Gomes et al. 2005) predicts that the migration of Jupiter and Saturn through a 2:1 resonance destabilized the asteroid belt about 3.9 Ga ago."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 12,
-      "uid": "en-19-013",
-      "q": "Geochemical analysis of SNC meteorites shows that they come from Mars because:",
-      "opts": [
-        "Radiometric dating systematically gives an age of 4.5 Ga, identical to the oldest chondrites",
-        "Their mineralogical and isotopic composition is strictly identical to lunar meteorites returned by the Apollo missions",
-        "Microbial fossil traces have been confirmed by several independent teams using high-resolution electron microscopy",
-        "Trapped gases with signatures matching the Martian atmosphere"
-      ],
-      "c": 3,
-      "e": "Martian meteorites have crystallization ages of 0.15 to 1.3 Ga (young, recent volcanic origin) and trapped gases identical to the Martian atmosphere — direct proof of their origin."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 13,
-      "uid": "en-19-014",
-      "q": "The density difference between terrestrial planets and giant planets is explained by:",
-      "opts": [
-        "Differences in proportions of rock, metal, ice and gas",
-        "Differences in distance from the galactic center and in age",
-        "Differences in rotation speed, axial tilt and orbital period",
-        "The initial rotation speed of the protoplanetary disk, which is thought to have sorted materials by increasing density toward the center"
-      ],
-      "c": 0,
-      "e": "The boundary between rocky and gaseous planets is tied to their position relative to the frost line in the solar nebula and their accretion rate before the disk dissipated."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 14,
-      "uid": "en-19-015",
-      "q": "The detection of phosphine (PH₃) in Venus's atmosphere in 2020 sparked controversy because:",
-      "opts": [
-        "The spectral signal and its identification as phosphine remain disputed",
-        "The gas detected was measured by a lander that had failed on the surface",
-        "The signal was attributed to the atmosphere of Mars rather than Venus",
-        "The gas had been released by the instruments of an orbiting probe"
-      ],
-      "c": 0,
-      "e": "Both the spectral identification and abundance estimates have been disputed. A phosphine claim would not by itself establish biological activity. Interpretation requires independent observations and assessment of nonbiological chemistry."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 15,
-      "uid": "en-19-016",
-      "q": "The main objective of sample-return missions (Hayabusa2, OSIRIS-REx) is to:",
-      "opts": [
-        "Return material for detailed laboratory analysis",
-        "Identify exploitable extraterrestrial mining resources, particularly platinum-group metals",
-        "Search for present or fossil life forms on the surface of the visited asteroids",
-        "Install seismic stations for on-site measurements"
-      ],
-      "c": 0,
-      "e": "Ryugu (Hayabusa2) and Bennu (OSIRIS-REx) are primitive C-type asteroids — their samples allow study of material unmodified since 4.56 Ga."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 16,
-      "uid": "en-19-017",
-      "q": "The geology of Pluto's surface revealed by New Horizons (2015) shows:",
-      "opts": [
-        "A uniformly cratered, inactive surface for billions of years, like many icy moons",
-        "Ancient basalt plains, quartz sand dunes, and evidence of recent river erosion",
-        "Active nitrogen-ice plains, water-ice mountains, and evidence of recent geological activity",
-        "Vast surface oceans of liquid water, sustained by a powerful atmospheric greenhouse effect"
-      ],
-      "c": 2,
-      "e": "Pluto's geological activity (N₂ glaciers, convection within the ice) remains poorly understood — the energy source (radioactivity plus thermal contraction) is debated. Detail: Active nitrogen-ice plains (Tombaugh Regio), water-ice mountains, and evidence of recent geological activity."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 17,
-      "uid": "en-19-018",
-      "q": "The internal structure of Europa (moon of Jupiter) reveals:",
-      "opts": [
-        "A global liquid ocean beneath the ice shell, sustained partly by tidal heating",
-        "An ice core beneath a thick rocky shell, cooled in part by tidal dissipation",
-        "A dense nitrogen atmosphere comparable to Titan's, retaining the internal heat of this Jovian moon",
-        "A liquid methane ocean beneath a basalt crust, kept warm by solar radiation"
-      ],
-      "c": 0,
-      "e": "Europa's ocean is heated by Jupiter's tides — Europa Clipper (NASA, 2024) will explore its potential habitability."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 18,
-      "uid": "en-19-019",
-      "q": "Solar abundances correspond to:",
-      "opts": [
-        "Iron meteorites reproduce solar abundances of most light elements",
-        "The average composition of Earth's crust, taken as a reliable proxy for the initial nebula",
-        "CI chondrites closely match solar abundances for many nonvolatile elements",
-        "Lunar basalts reproduce solar abundances of many volatile elements"
-      ],
-      "c": 2,
-      "e": "CI chondrites (the most primitive) have a composition identical to the solar photosphere for all non-volatile elements — the cosmochemical reference standard (Anders & Grevesse 1989)."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 19,
-      "uid": "en-19-020",
-      "q": "Lunar magnetostratigraphy from Apollo samples reveals that:",
-      "opts": [
-        "Evidence for a present-day magnetic field as strong as Earth's at the equator",
-        "Evidence of an ancient magnetic field whose strength and chronology remain debated",
-        "The current lunar magnetic field has an intensity comparable to Earth's, sustained by an active dynamo",
-        "Recent magnetic field reversals synchronous with those recorded on Earth"
-      ],
-      "c": 1,
-      "e": "Lunar paleomagnetic interpretations must distinguish primary magnetization, impacts and measurement biases. A 100 µT field over a long interval cannot be presented as settled."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 20,
-      "uid": "en-19-021",
-      "q": "The sequential condensation model of the solar nebula predicts that:",
-      "opts": [
-        "Minerals condense with decreasing temperature: refractory oxides, then metals and silicates, then ices",
-        "Minerals condense at the same temperature: oxides, metals, silicates, and ices appear together",
-        "Minerals condense with increasing temperature: ices, then silicates and metals, then refractory oxides",
-        "The chemical composition of the disk stays homogeneous whatever the distance from the Sun"
-      ],
-      "c": 0,
-      "e": "Calcium-Aluminum-rich Inclusions (CAIs) are the oldest solids in the Solar System (4.567 Ga) and record the earliest condensations in the cooling solar nebula."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 21,
-      "uid": "en-19-022",
-      "q": "Mars's great topographic dichotomy is attributed to:",
-      "opts": [
-        "An early impact or internal processes, with the origin still debated",
-        "Intense fluvial erosion that gradually flattened the entire northern hemisphere of the planet over time",
-        "A massive aeolian sedimentary deposit that uniformly blanketed the northern lowlands over several geological eras",
-        "Ancient glacial melting, which created an ocean and sculpted the northern relief seen today"
-      ],
-      "c": 0,
-      "e": "The giant-impact hypothesis (Marinova et al. 2008) has geomorphological support but remains controversial — the asymmetry in crustal thickness is the main feature to explain."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 22,
-      "uid": "en-19-023",
-      "q": "The chronology of Ceres revealed by Dawn shows:",
-      "opts": [
-        "Surface basalts record silicate volcanism and large recent lava seas",
-        "A total absence of geological change over 4.56 billion years, a surface frozen since formation",
-        "Direct evidence of past microbial life in the sedimentary deposits of the Occator crater",
-        "Salts indicate brine activity and geologically recent processes"
-      ],
-      "c": 3,
-      "e": "Occator crater's bright spots show sodium/ammonium salts deposited recently (<2 Ma) by brines — Ceres has been geologically active much more recently than expected."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 23,
-      "uid": "en-19-024",
-      "q": "Ganymede's magnetosphere is unique among moons because:",
-      "opts": [
-        "Its icy surface reflects and amplifies Jupiter's surrounding magnetic field without producing a field of its own",
-        "It has an internally generated magnetic field",
-        "Its tenuous oxygen atmosphere ionizes solar particles, creating a purely induced magnetosphere",
-        "It captures the magnetic field of Saturn"
-      ],
-      "c": 1,
-      "e": "Ganymede's dynamo magnetism, detected by Galileo in 1996, implies a partially liquid iron core — surprising for a body of this size. The JUICE mission (en route, arriving at Jupiter in 2031) will study it further."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 24,
-      "uid": "en-19-025",
-      "q": "Comparative geology of Venus and Earth reveals that:",
-      "opts": [
-        "Volcanic resurfacing scenarios remain debated in interpreting its history",
-        "Active ridges and subduction zones are identified on Venus",
-        "The surface of Venus dates to 4.5 billion years based on its craters",
-        "Actively subducting plates explain the youth of its surface"
-      ],
-      "c": 0,
-      "e": "The catastrophic-resurfacing hypothesis (~500 Ma) proposes that the lithosphere overturned globally, erasing older surfaces — not disproven but difficult to confirm."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 25,
-      "uid": "en-19-026",
-      "q": "D/H ratios measured in comets and C-type asteroids show:",
-      "opts": [
-        "D/H is identical in comets and half that of Earth's oceans",
-        "The D/H ratio cannot be reliably measured in comets because of their low gas mass",
-        "The D/H ratio is constant throughout the Solar System, regardless of the body or region considered",
-        "D/H varies among comets, and some asteroid material has a ratio close to that of Earth’s oceans"
-      ],
-      "c": 3,
-      "e": "Hayabusa2 (Ryugu) measured a D/H similar to Earth's water — suggesting carbonaceous asteroids delivered a significant fraction of Earth's water through late accretion."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 26,
-      "uid": "en-19-027",
-      "q": "Comparative geomorphology of terrestrial and Martian volcanoes reveals that:",
-      "opts": [
-        "Plate movement over a hot spot produces island chains on Earth, whereas the lack of tectonics on Mars let a single hot spot continuously feed one giant volcano",
-        "Terrestrial and Martian volcanoes share an identical maximum size, limited by the same universal physical constraint, contradicting direct data reported by probes",
-        "Smaller Martian edifices because of stronger gravity",
-        "Martian edifices aligned along subduction zones"
-      ],
-      "c": 0,
-      "e": "On Earth, plate movement over hot spots produces island chains (Hawaii) — on Mars, the same hot spot fed Olympus Mons for billions of years."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 27,
-      "uid": "en-19-028",
-      "q": "Cryovolcanism on icy moons emits:",
-      "opts": [
-        "Cooled but still fluid basaltic lava, as on rocky bodies of the inner solar system",
-        "Basaltic lava and ash rather than ice or liquid water",
-        "Molten sulfur and iron rather than volatile compounds",
-        "Volatile-rich liquids or slurries rather than silicate magma"
-      ],
-      "c": 3,
-      "e": "Cryovolcanism on Enceladus (plumes), Triton (N₂ gas), and potentially Pluto is a geological mechanism unique to icy worlds, with no direct terrestrial equivalent."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 28,
-      "uid": "en-19-029",
-      "q": "Aubrite meteorites (enstatite achondrites) represent:",
-      "opts": [
-        "Fragments of the lunar crust ejected during giant impacts, recognizable by their anorthositic texture",
-        "Debris from ice- and organic-rich comets captured from the Kuiper belt",
-        "Samples of an enstatitic parent body whose oxygen and chromium isotopic composition is nearly identical to Earth's",
-        "Fragments of Vesta's metallic core, exposed by a catastrophic impact documented by the Dawn probe"
-      ],
-      "c": 2,
-      "e": "Enstatites and aubrites have an isotopic composition close to Earth's — suggesting Earth accreted mainly from enstatite-type material."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 29,
-      "uid": "en-19-030",
-      "q": "The detection of seasonal methane on Mars (Curiosity) remains controversial because:",
-      "opts": [
-        "Methane breaks down within a few hours under Martian UV radiation, before it can be measured",
-        "The summer rise coincides with volcanic eruptions observed from Martian orbit",
-        "The recorded variations follow industrial activity on Earth rather than Martian seasons",
-        "Measurements and proposed sources and sinks remain inconsistent"
-      ],
-      "c": 3,
-      "e": "Webster et al. (2018) reported 0.7 ppb of CH₄ with seasonal variation — Korablev et al. (2019) detected nothing with TGO/ACS. The debate remains open."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 30,
-      "uid": "en-19-031",
-      "q": "Testing the panspermia hypothesis (transfer of life between planets) rests on:",
-      "opts": [
-        "The supposed presence of microbial fossils in Martian meteorites such as ALH84001, an interpretation now widely disputed",
-        "Testing survival during ejection, transit and arrival",
-        "The prior, confirmed discovery of life on Mars itself, a condition some authors consider necessary to validate the hypothesis",
-        "The presence of water molecules in planetary atmospheres"
-      ],
-      "c": 1,
-      "e": "EXPOSE experiments (ISS) show that some organisms survive years in space — but a Mars-to-Earth transfer would require ~10⁶ years of travel under extreme conditions not yet fully tested."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 31,
-      "uid": "en-19-032",
-      "q": "Planetary formation under the Nice 2 model implies that:",
-      "opts": [
-        "Formation of the giant planets at their present positions, followed by a long phase of orbital stability",
-        "An initially compact configuration of giant planets, followed by instability and orbital migration",
-        "Formation of Earth inside the orbit of Venus, followed by migration to its present position",
-        "Formation of Jupiter in the asteroid belt, followed by migration to the Kuiper belt"
-      ],
-      "c": 1,
-      "e": "Variants of the Nice model describe the dynamical evolution of giant planets. The Grand Tack is a distinct model of early Jupiter–Saturn migration in the gaseous disk."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 32,
-      "uid": "en-19-033",
-      "q": "A planet's Roche limit defines:",
-      "opts": [
-        "The distance below which tidal forces break up a satellite",
-        "The distance beyond which a satellite escapes the pull of the planet",
-        "The orbital zone where the planet captures long-period comets",
-        "The theoretical boundary in the solar nebula separating rocky planets from gas planets that formed later"
-      ],
-      "c": 0,
-      "e": "d_Roche = 2.44 × R_p × (ρ_p/ρ_s)^(1/3). Saturn's rings lie inside the Roche limit — no significant satellite can form or survive there."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 33,
-      "uid": "en-19-034",
-      "q": "The debate over the giant-impact origin of the Moon (Theia hypothesis) is challenged by:",
-      "opts": [
-        "The near-perfect isotopic match between Earth and the Moon, hard to explain if Theia had a different composition",
-        "The Moon's relatively large size, judged perfectly compatible with all published oblique-impact simulations, an idea now abandoned in light of probe data",
-        "The lack of a date for the impact, for want of lunar samples returned to Earth by space missions",
-        "The very large size of the lunar metallic core, greater than impact simulations predict"
-      ],
-      "c": 0,
-      "e": "If the Moon derived mainly from Theia (90% in simulations), its isotopes should differ from Earth's — their identity suggests either an identical Theia or complete mixing during the impact. Detail: The near-perfect isotopic identity (O, Ti, Si, W) between Earth and the Moon, hard to explain if the Theia impactor had a different initial composition, as simulations predict."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 34,
-      "uid": "en-19-035",
-      "q": "Astrobiology of deep hydrothermal environments as a model for the origin of life implies:",
-      "opts": [
-        "Chemical and pH gradients favorable to chemosynthesis without light",
-        "Light gradients, oxygen, and ozone favorable to photosynthesis at depth",
-        "A vast surface ocean permanently exposed to sunlight",
-        "Temperatures above 200 °C throughout the reaction medium"
-      ],
-      "c": 0,
-      "e": "Alkaline hydrothermal vents (Lost City, ~45–90°C) provide a natural proton gradient analogous to the earliest syntheses of biological molecules — supported by the Russell & Martin hypothesis."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 35,
-      "uid": "en-19-036",
-      "q": "Detecting exoplanet biosignatures (O₂, O₃, CH₄, N₂O) with JWST requires distinguishing:",
-      "opts": [
-        "A rocky planet from a gaseous planet of the same radius",
-        "A young star from an old star of the same temperature",
-        "A biological source from an abiotic source of the same gas",
-        "A rotating atmosphere from a motionless one"
-      ],
-      "c": 2,
-      "e": "Context is key: O₂ together with CH₄ (a thermodynamic disequilibrium) is a more robust biosignature than O₂ alone. Abiotic false positives are possible for each individual biosignature."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 36,
-      "uid": "en-19-037",
-      "q": "The InSight lander measured marsquakes on Mars, revealing that:",
-      "opts": [
-        "Active plate tectonics, with subduction earthquakes comparable to those on Earth",
-        "A lack of a metallic core and a crust as thin as that of Earth's oceans",
-        "Seismic activity and a crust and mantle structure distinct from Earth’s",
-        "A crust identical in thickness and composition to the lunar crust"
-      ],
-      "c": 2,
-      "e": "InSight recorded marsquakes. Their analysis constrains internal structure and demonstrates ongoing seismic activity, without Earth-like plate tectonics."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 37,
-      "uid": "en-19-038",
-      "q": "The presence of gray hematite in the Meridiani Planum region of Mars indicates:",
-      "opts": [
-        "A history of impact melting at very high temperature",
-        "Past interaction of water with rocks, producing hematite-bearing deposits",
-        "A direct contribution from fragmented iron meteorites at the surface of Meridiani Planum",
-        "A process of carbon-dioxide ice sublimation that concentrated iron oxides at the surface"
-      ],
-      "c": 1,
-      "e": "The hematite concretions (Opportunity's 'blueberries') formed in underground acidic sulfate-water aquifers — geochemical evidence of a potentially habitable paleo-environment."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 38,
-      "uid": "en-19-039",
-      "q": "The geology of Mercury revealed by MESSENGER shows that:",
-      "opts": [
-        "A thick granitic crust similar to that of Earth's continents, despite its small size",
-        "A greater abundance of volatile elements than expected",
-        "A greater iron depletion than expected for a planet formed so close to the Sun",
-        "A surface mineralogy identical to that of the Moon, with the same mare basalts"
-      ],
-      "c": 1,
-      "e": "MESSENGER (2008–2015) revealed S, Na, and K abundances exceeding predictions — suggesting Mercury formed, or migrated, from a more distant position, or that the LHB delivered volatile material."
-    },
-    {
-      "tid": 19,
-      "lvl": 0,
-      "idx": 39,
-      "uid": "en-19-040",
-      "q": "The potential habitability of Europa (moon of Jupiter) mainly depends on:",
-      "opts": [
-        "A subsurface ocean, possible water–rock interaction and an energy source",
-        "The presence of sufficient sunlight to sustain photosynthesis deep beneath the ice crust",
-        "A dense, oxygen-rich atmosphere capable of sustaining full, sustained aerobic respiration at the surface",
-        "Its distance from the Sun, judged comparable to that of the habitable zones of red dwarf stars near Jupiter"
-      ],
-      "c": 0,
-      "e": "Europa Clipper (NASA, launched 2024) will assess ocean depth, plume composition, and the nature of redox chemistry at the water-rock interface — conditions necessary (but not sufficient) for life."
-    }
-  ],
-  "1": [
     {
       "uid": "en-19-041",
       "q": "What characterizes a terrestrial (telluric) planet, such as Earth or Mars, compared to a giant planet, such as Jupiter?",
@@ -1648,18 +1075,6 @@ QDB_EN[19] = {
       "e": "The main asteroid belt lies between the orbits of Mars and Jupiter, a region where Jupiter's gravity prevented the accretion of a planet."
     },
     {
-      "uid": "en-19-047",
-      "q": "Among the three major meteorite families, which one consists almost entirely of metallic iron and nickel?",
-      "opts": [
-        "Irons, an iron-nickel alloy",
-        "Achondrites, silicate rocks without chondrules",
-        "Chondrites, rich in silicate chondrules",
-        "Tektites, terrestrial impact glasses"
-      ],
-      "c": 0,
-      "e": "Irons (iron meteorites) originate from the metallic core of differentiated parent bodies and mainly consist of an iron-nickel alloy."
-    },
-    {
       "uid": "en-19-048",
       "q": "The polar caps of Mars are composed of:",
       "opts": [
@@ -1670,18 +1085,6 @@ QDB_EN[19] = {
       ],
       "c": 2,
       "e": "The Martian polar caps combine permanent water ice with a thin layer of seasonal carbon dioxide ice, which sublimates and reforms over the course of the Martian seasons."
-    },
-    {
-      "uid": "en-19-049",
-      "q": "On the Moon, the dark \"seas\" (maria) are distinguished from the light \"highlands\" (terrae) mainly by:",
-      "opts": [
-        "Their water-ice content, very high in the maria and nil in the highlands",
-        "Their composition: dark volcanic basalt for the maria, light anorthosite for the highlands",
-        "Their age: the maria are said to be several billion years older than the highlands",
-        "Their atmospheric origin, the maria resulting from ancient rainfall deposits"
-      ],
-      "c": 1,
-      "e": "The lunar maria are dark basalt flows that filled ancient impact basins, whereas the highlands are made of lighter, older anorthosite."
     },
     {
       "uid": "en-19-050",
@@ -1696,7 +1099,363 @@ QDB_EN[19] = {
       "e": "The meteoroid is the small solid body in space; as it crosses the atmosphere it produces a meteor (the luminous streak, a \"shooting star\"); if it reaches the ground, the recovered fragment is a meteorite."
     }
   ],
+  "1": [
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 0,
+      "uid": "en-19-001",
+      "q": "The surface of Mars is dominated by rocks of what type?",
+      "opts": [
+        "Granitic, like Earth's continental crust, rich in quartz and potassium feldspar",
+        "Carbonate, with thick limestone sequences formed by precipitation in ancient oceans",
+        "Granitic, with dust deposits rich in quartz and mica",
+        "Basaltic, with iron-oxide-rich dust deposits"
+      ],
+      "c": 3,
+      "e": "Mars's red color comes from iron oxides (Fe₂O₃ — hematite) in the surface dust. Basalts make up the bulk of the Martian crust. Detail: Basaltic (mafic igneous rocks), with iron-oxide-rich dust deposits."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 2,
+      "uid": "en-19-003",
+      "q": "Chondrite meteorites contain chondrules, which are:",
+      "opts": [
+        "Rock fragments torn loose during collisions between planetesimals and then fused back together by impact heat",
+        "Microfossils of primitive unicellular organisms preserved since the formation of the solar system",
+        "Water-ice crystals trapped during low-temperature condensation in the outer regions of the nebula",
+        "Silicate objects crystallized from molten droplets in the early Solar System"
+      ],
+      "c": 3,
+      "e": "Chondrules record melting and cooling episodes. They are not simply solid condensates formed directly from gas."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 3,
+      "uid": "en-19-004",
+      "q": "Venus's atmosphere is composed mainly of:",
+      "opts": [
+        "O₂ and N₂ in proportions close to Earth's atmosphere, with a moderate greenhouse effect",
+        "CO₂ and N₂ with sulfuric acid clouds, creating an extreme greenhouse effect",
+        "CH₄ and H₂ in abundance, as in the atmospheres of the gas giant planets",
+        "CO₂ and H₂O in roughly equal proportions, with a greenhouse effect sustained by water vapor"
+      ],
+      "c": 1,
+      "e": "Venus's greenhouse effect is the most extreme known — surface pressure is 90 bar and its temperature exceeds that of Mercury. Detail: CO₂ (~96%) and N₂ (~3.5%) with sulfuric acid clouds, creating an extreme greenhouse effect (surface T ~465°C)."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 4,
+      "uid": "en-19-005",
+      "q": "Crater density on a planetary surface indicates:",
+      "opts": [
+        "The current level of volcanic activity, with the most heavily cratered areas corresponding to the most recent flows",
+        "The chemical composition of the crust, since crater density varies with iron and silica content",
+        "The past presence of liquid water, with craters serving as lacustrine sedimentation basins",
+        "The relative age of the surface, with the most heavily cratered areas being the oldest"
+      ],
+      "c": 3,
+      "e": "The crater production function, calibrated on lunar samples returned by Apollo, allows the absolute age of planetary surfaces to be estimated from crater density."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 7,
+      "uid": "en-19-008",
+      "q": "Enceladus (moon of Saturn) is particularly interesting for astrobiology because:",
+      "opts": [
+        "Its geysers eject water vapor and organic compounds from an internal ocean",
+        "Its surface reveals ancient dry riverbeds carved by liquid water rain",
+        "Its dense, nitrogen-rich atmosphere hosts clouds and methane rain",
+        "Its reddish ice crust carries organic deposits visible from Earth"
+      ],
+      "c": 0,
+      "e": "The plumes of Enceladus (detected by Cassini) contain H₂, CO₂, N₂, CH₄, and organic molecules — the subglacial ocean is potentially habitable."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 10,
+      "uid": "en-19-011",
+      "q": "The geology of Titan (moon of Saturn) is unique because:",
+      "opts": [
+        "Lakes and seas of liquid methane and ethane in polar regions",
+        "It has surface oceans of liquid water protected by a dense atmosphere of pure, abundant oxygen",
+        "It is covered by a desert of red silicates identical to those seen on Mars and Mercury",
+        "Basaltic lava flows and sulfur lakes occupy its polar regions"
+      ],
+      "c": 0,
+      "e": "Titan's polar lakes of methane/ethane (Ontario Lacus, Kraken Mare) make it the only other body in the Solar System with stable surface liquids."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 13,
+      "uid": "en-19-014",
+      "q": "The density difference between terrestrial planets and giant planets is explained by:",
+      "opts": [
+        "Differences in proportions of rock, metal, ice and gas",
+        "Differences in distance from the galactic center and in age",
+        "Differences in rotation speed, axial tilt and orbital period",
+        "The initial rotation speed of the protoplanetary disk, which is thought to have sorted materials by increasing density toward the center"
+      ],
+      "c": 0,
+      "e": "The boundary between rocky and gaseous planets is tied to their position relative to the frost line in the solar nebula and their accretion rate before the disk dissipated."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 15,
+      "uid": "en-19-016",
+      "q": "The main objective of sample-return missions (Hayabusa2, OSIRIS-REx) is to:",
+      "opts": [
+        "Return material for detailed laboratory analysis",
+        "Identify exploitable extraterrestrial mining resources, particularly platinum-group metals",
+        "Search for present or fossil life forms on the surface of the visited asteroids",
+        "Install seismic stations for on-site measurements"
+      ],
+      "c": 0,
+      "e": "Ryugu (Hayabusa2) and Bennu (OSIRIS-REx) are primitive C-type asteroids — their samples allow study of material unmodified since 4.56 Ga."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 16,
+      "uid": "en-19-017",
+      "q": "The geology of Pluto's surface revealed by New Horizons (2015) shows:",
+      "opts": [
+        "A uniformly cratered, inactive surface for billions of years, like many icy moons",
+        "Ancient basalt plains, quartz sand dunes, and evidence of recent river erosion",
+        "Active nitrogen-ice plains, water-ice mountains, and evidence of recent geological activity",
+        "Vast surface oceans of liquid water, sustained by a powerful atmospheric greenhouse effect"
+      ],
+      "c": 2,
+      "e": "Pluto's geological activity (N₂ glaciers, convection within the ice) remains poorly understood — the energy source (radioactivity plus thermal contraction) is debated. Detail: Active nitrogen-ice plains (Tombaugh Regio), water-ice mountains, and evidence of recent geological activity."
+    },
+    {
+      "uid": "en-19-047",
+      "q": "Among the three major meteorite families, which one consists almost entirely of metallic iron and nickel?",
+      "opts": [
+        "Irons, an iron-nickel alloy",
+        "Achondrites, silicate rocks without chondrules",
+        "Chondrites, rich in silicate chondrules",
+        "Tektites, terrestrial impact glasses"
+      ],
+      "c": 0,
+      "e": "Irons (iron meteorites) originate from the metallic core of differentiated parent bodies and mainly consist of an iron-nickel alloy."
+    },
+    {
+      "uid": "en-19-049",
+      "q": "On the Moon, the dark \"seas\" (maria) are distinguished from the light \"highlands\" (terrae) mainly by:",
+      "opts": [
+        "Their water-ice content, very high in the maria and nil in the highlands",
+        "Their composition: dark volcanic basalt for the maria, light anorthosite for the highlands",
+        "Their age: the maria are said to be several billion years older than the highlands",
+        "Their atmospheric origin, the maria resulting from ancient rainfall deposits"
+      ],
+      "c": 1,
+      "e": "The lunar maria are dark basalt flows that filled ancient impact basins, whereas the highlands are made of lighter, older anorthosite."
+    }
+  ],
   "2": [
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 5,
+      "uid": "en-19-006",
+      "q": "Water on Mars today is present in the form of:",
+      "opts": [
+        "Dry granular flows are an important explanation; a brine origin remains debated",
+        "A vast, permanent liquid ocean covering most of the planet's northern hemisphere, observed by MRO",
+        "Abundant water vapor forming dense clouds and regular precipitation in every season across the whole globe",
+        "Active rivers with permanent flow still carving the valleys visible on the Martian surface today"
+      ],
+      "c": 0,
+      "e": "Recurring slope lineae are not proof of present-day liquid water. Dry mechanisms are favored for many observations."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 8,
+      "uid": "en-19-009",
+      "q": "The Moon's crust shows an asymmetry between:",
+      "opts": [
+        "A generally thicker crust on the far side",
+        "A generally thicker crust on the near side",
+        "A granitic near side and a basaltic far side",
+        "An icy near side and a rocky far side"
+      ],
+      "c": 0,
+      "e": "Lunar asymmetry is explained by orbital tilt or an asymmetric forming impact — the crust is ~70 km thick on the far side versus ~40 km on the near side."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 9,
+      "uid": "en-19-010",
+      "q": "Classifying asteroids by spectral type (C, S, M) reflects:",
+      "opts": [
+        "Spectral differences related to mineralogy and surface properties",
+        "Their absolute size, with C types systematically denoting the largest bodies and M types the smallest observed",
+        "Their orbital velocity around the Sun, classified into three categories of increasing period as measured by Kepler",
+        "Their presumed origin, with C types being former captured comets and S types being recent planetary debris"
+      ],
+      "c": 0,
+      "e": "Asteroid composition reflects their formation location within the solar nebula — C types dominate the outer belt, S types the inner belt."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 12,
+      "uid": "en-19-013",
+      "q": "Geochemical analysis of SNC meteorites shows that they come from Mars because:",
+      "opts": [
+        "Radiometric dating systematically gives an age of 4.5 Ga, identical to the oldest chondrites",
+        "Their mineralogical and isotopic composition is strictly identical to lunar meteorites returned by the Apollo missions",
+        "Microbial fossil traces have been confirmed by several independent teams using high-resolution electron microscopy",
+        "Trapped gases with signatures matching the Martian atmosphere"
+      ],
+      "c": 3,
+      "e": "Martian meteorites have crystallization ages of 0.15 to 1.3 Ga (young, recent volcanic origin) and trapped gases identical to the Martian atmosphere — direct proof of their origin."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 17,
+      "uid": "en-19-018",
+      "q": "The internal structure of Europa (moon of Jupiter) reveals:",
+      "opts": [
+        "A global liquid ocean beneath the ice shell, sustained partly by tidal heating",
+        "An ice core beneath a thick rocky shell, cooled in part by tidal dissipation",
+        "A dense nitrogen atmosphere comparable to Titan's, retaining the internal heat of this Jovian moon",
+        "A liquid methane ocean beneath a basalt crust, kept warm by solar radiation"
+      ],
+      "c": 0,
+      "e": "Europa's ocean is heated by Jupiter's tides — Europa Clipper (NASA, 2024) will explore its potential habitability."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 21,
+      "uid": "en-19-022",
+      "q": "Mars's great topographic dichotomy is attributed to:",
+      "opts": [
+        "An early impact or internal processes, with the origin still debated",
+        "Intense fluvial erosion that gradually flattened the entire northern hemisphere of the planet over time",
+        "A massive aeolian sedimentary deposit that uniformly blanketed the northern lowlands over several geological eras",
+        "Ancient glacial melting, which created an ocean and sculpted the northern relief seen today"
+      ],
+      "c": 0,
+      "e": "The giant-impact hypothesis (Marinova et al. 2008) has geomorphological support but remains controversial — the asymmetry in crustal thickness is the main feature to explain."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 23,
+      "uid": "en-19-024",
+      "q": "Ganymede's magnetosphere is unique among moons because:",
+      "opts": [
+        "Its icy surface reflects and amplifies Jupiter's surrounding magnetic field without producing a field of its own",
+        "It has an internally generated magnetic field",
+        "Its tenuous oxygen atmosphere ionizes solar particles, creating a purely induced magnetosphere",
+        "It captures the magnetic field of Saturn"
+      ],
+      "c": 1,
+      "e": "Ganymede's dynamo magnetism, detected by Galileo in 1996, implies a partially liquid iron core — surprising for a body of this size. The JUICE mission (en route, arriving at Jupiter in 2031) will study it further."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 26,
+      "uid": "en-19-027",
+      "q": "Comparative geomorphology of terrestrial and Martian volcanoes reveals that:",
+      "opts": [
+        "Plate movement over a hot spot produces island chains on Earth, whereas the lack of tectonics on Mars let a single hot spot continuously feed one giant volcano",
+        "Terrestrial and Martian volcanoes share an identical maximum size, limited by the same universal physical constraint, contradicting direct data reported by probes",
+        "Smaller Martian edifices because of stronger gravity",
+        "Martian edifices aligned along subduction zones"
+      ],
+      "c": 0,
+      "e": "On Earth, plate movement over hot spots produces island chains (Hawaii) — on Mars, the same hot spot fed Olympus Mons for billions of years."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 27,
+      "uid": "en-19-028",
+      "q": "Cryovolcanism on icy moons emits:",
+      "opts": [
+        "Cooled but still fluid basaltic lava, as on rocky bodies of the inner solar system",
+        "Basaltic lava and ash rather than ice or liquid water",
+        "Molten sulfur and iron rather than volatile compounds",
+        "Volatile-rich liquids or slurries rather than silicate magma"
+      ],
+      "c": 3,
+      "e": "Cryovolcanism on Enceladus (plumes), Triton (N₂ gas), and potentially Pluto is a geological mechanism unique to icy worlds, with no direct terrestrial equivalent."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 32,
+      "uid": "en-19-033",
+      "q": "A planet's Roche limit defines:",
+      "opts": [
+        "The distance below which tidal forces break up a satellite",
+        "The distance beyond which a satellite escapes the pull of the planet",
+        "The orbital zone where the planet captures long-period comets",
+        "The theoretical boundary in the solar nebula separating rocky planets from gas planets that formed later"
+      ],
+      "c": 0,
+      "e": "d_Roche = 2.44 × R_p × (ρ_p/ρ_s)^(1/3). Saturn's rings lie inside the Roche limit — no significant satellite can form or survive there."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 36,
+      "uid": "en-19-037",
+      "q": "The InSight lander measured marsquakes on Mars, revealing that:",
+      "opts": [
+        "Active plate tectonics, with subduction earthquakes comparable to those on Earth",
+        "A lack of a metallic core and a crust as thin as that of Earth's oceans",
+        "Seismic activity and a crust and mantle structure distinct from Earth’s",
+        "A crust identical in thickness and composition to the lunar crust"
+      ],
+      "c": 2,
+      "e": "InSight recorded marsquakes. Their analysis constrains internal structure and demonstrates ongoing seismic activity, without Earth-like plate tectonics."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 37,
+      "uid": "en-19-038",
+      "q": "The presence of gray hematite in the Meridiani Planum region of Mars indicates:",
+      "opts": [
+        "A history of impact melting at very high temperature",
+        "Past interaction of water with rocks, producing hematite-bearing deposits",
+        "A direct contribution from fragmented iron meteorites at the surface of Meridiani Planum",
+        "A process of carbon-dioxide ice sublimation that concentrated iron oxides at the surface"
+      ],
+      "c": 1,
+      "e": "The hematite concretions (Opportunity's 'blueberries') formed in underground acidic sulfate-water aquifers — geochemical evidence of a potentially habitable paleo-environment."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 39,
+      "uid": "en-19-040",
+      "q": "The potential habitability of Europa (moon of Jupiter) mainly depends on:",
+      "opts": [
+        "A subsurface ocean, possible water–rock interaction and an energy source",
+        "The presence of sufficient sunlight to sustain photosynthesis deep beneath the ice crust",
+        "A dense, oxygen-rich atmosphere capable of sustaining full, sustained aerobic respiration at the surface",
+        "Its distance from the Sun, judged comparable to that of the habitable zones of red dwarf stars near Jupiter"
+      ],
+      "c": 0,
+      "e": "Europa Clipper (NASA, launched 2024) will assess ocean depth, plume composition, and the nature of redox chemistry at the water-rock interface — conditions necessary (but not sufficient) for life."
+    },
     {
       "uid": "en-19-051",
       "q": "The lunar maria formed by:",
@@ -1820,6 +1579,186 @@ QDB_EN[19] = {
   ],
   "3": [
     {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 11,
+      "uid": "en-19-012",
+      "q": "The Late Heavy Bombardment (LHB, ~3.9–4.1 Ga) is attributed to:",
+      "opts": [
+        "A gradual slowdown of solar rotation altering the gravitational balance of the inner system",
+        "Disturbance of small-body orbits during planetary evolution",
+        "The late formation of the Moon by a giant impact, whose debris bombarded the planets",
+        "The gradual extinction of the last lunar volcanoes, leaving scars mistakenly interpreted as impact craters"
+      ],
+      "c": 1,
+      "e": "The Nice model (Gomes et al. 2005) predicts that the migration of Jupiter and Saturn through a 2:1 resonance destabilized the asteroid belt about 3.9 Ga ago."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 14,
+      "uid": "en-19-015",
+      "q": "The detection of phosphine (PH₃) in Venus's atmosphere in 2020 sparked controversy because:",
+      "opts": [
+        "The spectral signal and its identification as phosphine remain disputed",
+        "The gas detected was measured by a lander that had failed on the surface",
+        "The signal was attributed to the atmosphere of Mars rather than Venus",
+        "The gas had been released by the instruments of an orbiting probe"
+      ],
+      "c": 0,
+      "e": "Both the spectral identification and abundance estimates have been disputed. A phosphine claim would not by itself establish biological activity. Interpretation requires independent observations and assessment of nonbiological chemistry."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 18,
+      "uid": "en-19-019",
+      "q": "Solar abundances correspond to:",
+      "opts": [
+        "Iron meteorites reproduce solar abundances of most light elements",
+        "The average composition of Earth's crust, taken as a reliable proxy for the initial nebula",
+        "CI chondrites closely match solar abundances for many nonvolatile elements",
+        "Lunar basalts reproduce solar abundances of many volatile elements"
+      ],
+      "c": 2,
+      "e": "CI chondrites (the most primitive) have a composition identical to the solar photosphere for all non-volatile elements — the cosmochemical reference standard (Anders & Grevesse 1989)."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 20,
+      "uid": "en-19-021",
+      "q": "The sequential condensation model of the solar nebula predicts that:",
+      "opts": [
+        "Minerals condense with decreasing temperature: refractory oxides, then metals and silicates, then ices",
+        "Minerals condense at the same temperature: oxides, metals, silicates, and ices appear together",
+        "Minerals condense with increasing temperature: ices, then silicates and metals, then refractory oxides",
+        "The chemical composition of the disk stays homogeneous whatever the distance from the Sun"
+      ],
+      "c": 0,
+      "e": "Calcium-Aluminum-rich Inclusions (CAIs) are the oldest solids in the Solar System (4.567 Ga) and record the earliest condensations in the cooling solar nebula."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 22,
+      "uid": "en-19-023",
+      "q": "The chronology of Ceres revealed by Dawn shows:",
+      "opts": [
+        "Surface basalts record silicate volcanism and large recent lava seas",
+        "A total absence of geological change over 4.56 billion years, a surface frozen since formation",
+        "Direct evidence of past microbial life in the sedimentary deposits of the Occator crater",
+        "Salts indicate brine activity and geologically recent processes"
+      ],
+      "c": 3,
+      "e": "Occator crater's bright spots show sodium/ammonium salts deposited recently (<2 Ma) by brines — Ceres has been geologically active much more recently than expected."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 24,
+      "uid": "en-19-025",
+      "q": "Comparative geology of Venus and Earth reveals that:",
+      "opts": [
+        "Volcanic resurfacing scenarios remain debated in interpreting its history",
+        "Active ridges and subduction zones are identified on Venus",
+        "The surface of Venus dates to 4.5 billion years based on its craters",
+        "Actively subducting plates explain the youth of its surface"
+      ],
+      "c": 0,
+      "e": "The catastrophic-resurfacing hypothesis (~500 Ma) proposes that the lithosphere overturned globally, erasing older surfaces — not disproven but difficult to confirm."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 25,
+      "uid": "en-19-026",
+      "q": "D/H ratios measured in comets and C-type asteroids show:",
+      "opts": [
+        "D/H is identical in comets and half that of Earth's oceans",
+        "The D/H ratio cannot be reliably measured in comets because of their low gas mass",
+        "The D/H ratio is constant throughout the Solar System, regardless of the body or region considered",
+        "D/H varies among comets, and some asteroid material has a ratio close to that of Earth’s oceans"
+      ],
+      "c": 3,
+      "e": "Hayabusa2 (Ryugu) measured a D/H similar to Earth's water — suggesting carbonaceous asteroids delivered a significant fraction of Earth's water through late accretion."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 29,
+      "uid": "en-19-030",
+      "q": "The detection of seasonal methane on Mars (Curiosity) remains controversial because:",
+      "opts": [
+        "Methane breaks down within a few hours under Martian UV radiation, before it can be measured",
+        "The summer rise coincides with volcanic eruptions observed from Martian orbit",
+        "The recorded variations follow industrial activity on Earth rather than Martian seasons",
+        "Measurements and proposed sources and sinks remain inconsistent"
+      ],
+      "c": 3,
+      "e": "Webster et al. (2018) reported 0.7 ppb of CH₄ with seasonal variation — Korablev et al. (2019) detected nothing with TGO/ACS. The debate remains open."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 30,
+      "uid": "en-19-031",
+      "q": "Testing the panspermia hypothesis (transfer of life between planets) rests on:",
+      "opts": [
+        "The supposed presence of microbial fossils in Martian meteorites such as ALH84001, an interpretation now widely disputed",
+        "Testing survival during ejection, transit and arrival",
+        "The prior, confirmed discovery of life on Mars itself, a condition some authors consider necessary to validate the hypothesis",
+        "The presence of water molecules in planetary atmospheres"
+      ],
+      "c": 1,
+      "e": "EXPOSE experiments (ISS) show that some organisms survive years in space — but a Mars-to-Earth transfer would require ~10⁶ years of travel under extreme conditions not yet fully tested."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 33,
+      "uid": "en-19-034",
+      "q": "The debate over the giant-impact origin of the Moon (Theia hypothesis) is challenged by:",
+      "opts": [
+        "The near-perfect isotopic match between Earth and the Moon, hard to explain if Theia had a different composition",
+        "The Moon's relatively large size, judged perfectly compatible with all published oblique-impact simulations, an idea now abandoned in light of probe data",
+        "The lack of a date for the impact, for want of lunar samples returned to Earth by space missions",
+        "The very large size of the lunar metallic core, greater than impact simulations predict"
+      ],
+      "c": 0,
+      "e": "If the Moon derived mainly from Theia (90% in simulations), its isotopes should differ from Earth's — their identity suggests either an identical Theia or complete mixing during the impact. Detail: The near-perfect isotopic identity (O, Ti, Si, W) between Earth and the Moon, hard to explain if the Theia impactor had a different initial composition, as simulations predict."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 34,
+      "uid": "en-19-035",
+      "q": "Astrobiology of deep hydrothermal environments as a model for the origin of life implies:",
+      "opts": [
+        "Chemical and pH gradients favorable to chemosynthesis without light",
+        "Light gradients, oxygen, and ozone favorable to photosynthesis at depth",
+        "A vast surface ocean permanently exposed to sunlight",
+        "Temperatures above 200 °C throughout the reaction medium"
+      ],
+      "c": 0,
+      "e": "Alkaline hydrothermal vents (Lost City, ~45–90°C) provide a natural proton gradient analogous to the earliest syntheses of biological molecules — supported by the Russell & Martin hypothesis."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 38,
+      "uid": "en-19-039",
+      "q": "The geology of Mercury revealed by MESSENGER shows that:",
+      "opts": [
+        "A thick granitic crust similar to that of Earth's continents, despite its small size",
+        "A greater abundance of volatile elements than expected",
+        "A greater iron depletion than expected for a planet formed so close to the Sun",
+        "A surface mineralogy identical to that of the Moon, with the same mare basalts"
+      ],
+      "c": 1,
+      "e": "MESSENGER (2008–2015) revealed S, Na, and K abundances exceeding predictions — suggesting Mercury formed, or migrated, from a more distant position, or that the LHB delivered volatile material."
+    },
+    {
       "uid": "en-19-061",
       "q": "In the mechanics of complex impact crater formation, the modification stage is characterized by:",
       "opts": [
@@ -1941,6 +1880,66 @@ QDB_EN[19] = {
     }
   ],
   "4": [
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 19,
+      "uid": "en-19-020",
+      "q": "Lunar magnetostratigraphy from Apollo samples reveals that:",
+      "opts": [
+        "Evidence for a present-day magnetic field as strong as Earth's at the equator",
+        "Evidence of an ancient magnetic field whose strength and chronology remain debated",
+        "The current lunar magnetic field has an intensity comparable to Earth's, sustained by an active dynamo",
+        "Recent magnetic field reversals synchronous with those recorded on Earth"
+      ],
+      "c": 1,
+      "e": "Lunar paleomagnetic interpretations must distinguish primary magnetization, impacts and measurement biases. A 100 µT field over a long interval cannot be presented as settled."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 28,
+      "uid": "en-19-029",
+      "q": "Aubrite meteorites (enstatite achondrites) represent:",
+      "opts": [
+        "Fragments of the lunar crust ejected during giant impacts, recognizable by their anorthositic texture",
+        "Debris from ice- and organic-rich comets captured from the Kuiper belt",
+        "Samples of an enstatitic parent body whose oxygen and chromium isotopic composition is nearly identical to Earth's",
+        "Fragments of Vesta's metallic core, exposed by a catastrophic impact documented by the Dawn probe"
+      ],
+      "c": 2,
+      "e": "Enstatites and aubrites have an isotopic composition close to Earth's — suggesting Earth accreted mainly from enstatite-type material."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 31,
+      "uid": "en-19-032",
+      "q": "Planetary formation under the Nice 2 model implies that:",
+      "opts": [
+        "Formation of the giant planets at their present positions, followed by a long phase of orbital stability",
+        "An initially compact configuration of giant planets, followed by instability and orbital migration",
+        "Formation of Earth inside the orbit of Venus, followed by migration to its present position",
+        "Formation of Jupiter in the asteroid belt, followed by migration to the Kuiper belt"
+      ],
+      "c": 1,
+      "e": "Variants of the Nice model describe the dynamical evolution of giant planets. The Grand Tack is a distinct model of early Jupiter–Saturn migration in the gaseous disk."
+    },
+    {
+      "tid": 19,
+      "lvl": 0,
+      "idx": 35,
+      "uid": "en-19-036",
+      "q": "Detecting exoplanet biosignatures (O₂, O₃, CH₄, N₂O) with JWST requires distinguishing:",
+      "opts": [
+        "A rocky planet from a gaseous planet of the same radius",
+        "A young star from an old star of the same temperature",
+        "A biological source from an abiotic source of the same gas",
+        "A rotating atmosphere from a motionless one"
+      ],
+      "c": 2,
+      "e": "Context is key: O₂ together with CH₄ (a thermodynamic disequilibrium) is a more robust biosignature than O₂ alone. Abiotic false positives are possible for each individual biosignature."
+    },
     {
       "uid": "en-19-071",
       "q": "The Mars Sample Return program plans to bring back to Earth the samples collected by Perseverance; a major challenge of this endeavor concerns:",

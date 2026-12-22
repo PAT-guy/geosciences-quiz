@@ -50,6 +50,7 @@
     <div class="sb-sep"></div>
     <div class="sb-group">
       <div class="sb-label">S'exercer</div>
+      <button class="nb" id="nb-exercices" onclick="go('exercices');closeSB()"><span>🧪</span><span class="nb-lbl">Exercices</span></button>
       <button class="nb" id="nb-exam"      onclick="go('exam');closeSB()"><span>📋</span><span class="nb-lbl">Mode examen</span></button>
       <button class="nb" id="nb-flash"     onclick="go('flash');closeSB()"><span>🃏</span><span class="nb-lbl">Flashcards</span></button>
       <button class="nb" id="nb-errors"    onclick="go('errors');closeSB()"><span>❌</span><span class="nb-lbl">Mes erreurs</span></button>
@@ -97,6 +98,14 @@
   <button class="btn-s" id="save-notice-action"></button>
   <button class="btn-s" id="save-notice-close"></button>
 </div>
+<dialog id="course-dialog" class="course-dialog" aria-labelledby="course-title">
+  <h3 id="course-title"></h3>
+  <div id="course-body" class="fiche-body open" tabindex="0"></div>
+  <div class="course-actions">
+    <button class="btn-s" id="course-more"></button>
+    <button class="btn-p" id="course-close"></button>
+  </div>
+</dialog>
 <main id="main-content">
 
 <!-- HOME -->
@@ -209,10 +218,11 @@
     <div class="intent-card" id="ic-exercer" onclick="toggleIntent('exercer')" role="button" tabindex="0" aria-expanded="false" aria-controls="ia-exercer" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleIntent('exercer')}">
       <div class="intent-card-hdr">
         <span class="intent-icon"><span aria-hidden="true">🔁</span></span>
-        <div><div class="intent-name">S'exercer et se tester</div><div class="intent-desc">Flashcards, erreurs, mode examen</div></div>
+        <div><div class="intent-name">S'exercer et se tester</div><div class="intent-desc">Exercices, flashcards, erreurs, examen</div></div>
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-exercer">
+        <button class="ia-btn ia-btn-primary" onclick="go('exercices');if(event)event.stopPropagation()">🧪 Exercices</button>
         <button class="ia-btn" onclick="go('flash');if(event)event.stopPropagation()">🃏 Flashcards</button>
         <button class="ia-btn" onclick="go('errors');if(event)event.stopPropagation()">❌ Mes erreurs</button>
         <button class="ia-btn" onclick="go('exam');if(event)event.stopPropagation()">🎓 Mode examen</button>
@@ -300,6 +310,7 @@
     <div class="prog"><div class="prog-f" id="prog-f" style="width:0%"></div></div>
     <div class="goal-gradient-hint" id="goal-hint" style="display:none"></div>
     <div class="qbox"><div class="qtxt" id="q-txt"></div></div>
+    <div id="q-figure"></div>
     <div class="opts" id="opts"></div>
     <div class="expl" id="expl" role="status" aria-live="polite"></div>
     <div id="exam-controls" hidden></div>
@@ -341,6 +352,14 @@
     </div>
     <button class="btn-p" onclick="startExpress()">⚡ Lancer</button>
   </div>
+</div>
+
+<!-- EXERCICES -->
+<div id="s-exercices" style="display:none">
+  <button class="back-btn" onclick="go('home')">← Accueil</button>
+  <p class="sec-hdr">🧪 Exercices</p>
+  <p class="sec-sub">Figures, calculs, remises en ordre et associations. Ces exercices apparaissent aussi dans les quiz par thème et à l'examen.</p>
+  <div id="exercise-kinds"></div>
 </div>
 
 <!-- EXAM -->
@@ -636,6 +655,9 @@
 <script src="langues/en/chiffres.js"></script>
 <script src="langues/en/biblio_struct.js"></script>
 <script src="langues/en/fiches_v2.js"></script>
+<script src="data/exercices.js"></script>
+<script src="js/figures.js"></script>
+<script src="js/formats.js"></script>
 <script src="js/questions.js"></script>
 <script src="js/fiches.js"></script>
 <script src="js/navigation.js"></script>

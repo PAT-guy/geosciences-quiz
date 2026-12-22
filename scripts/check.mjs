@@ -17,6 +17,31 @@ export const CUE_LIMITS = {
   en: { absolus: 0, parenthèses: 26, longueur: 0 },
 };
 
+// En dessous de dix questions, un quiz de niveau serait plus court ou répétitif.
+export const MIN_PER_LEVEL = 10;
+
+// Contrôle un calcul, une remise en ordre ou une association.
+export function exerciseErrors(q) {
+  const errors = [];
+  const distinct = (list) => new Set(list).size === list.length;
+  if (q.type === 'num') {
+    if (!Array.isArray(q.jeux) || !q.jeux.length || typeof q.calc !== 'function') return ['calcul sans valeurs ou sans formule'];
+    for (const vals of q.jeux) {
+      const result = q.calc(vals);
+      if (!Number.isFinite(result) || result === 0) errors.push(`résultat inutilisable pour ${JSON.stringify(vals)}`);
+      const missing = q.tpl.join(' ').match(/\{(\w+)\}/g)?.filter((key) => key !== '{r}' && !(key.slice(1, -1) in vals));
+      if (missing?.length) errors.push(`variable non définie ${missing.join(', ')}`);
+    }
+    if (typeof q.unit !== 'string') errors.push('unité absente');
+  } else if (q.type === 'ordre') {
+    if (!Array.isArray(q.items) || q.items.length < 3 || !q.items.every(nonempty) || !distinct(q.items)) errors.push('au moins trois éléments distincts requis');
+  } else if (q.type === 'assoc') {
+    if (!Array.isArray(q.pairs) || q.pairs.length < 3 || !q.pairs.every((p) => p.length === 2 && p.every(nonempty)) ||
+        !distinct(q.pairs.map((p) => p[0])) || !distinct(q.pairs.map((p) => p[1]))) errors.push('au moins trois paires distinctes requises');
+  } else errors.push(`format inconnu ${q.type}`);
+  return errors;
+}
+
 // Repère ce qui permet de deviner la bonne réponse sans connaître le sujet.
 export function answerCues(question, language) {
   const { opts, c } = question;
@@ -35,7 +60,7 @@ export function answerCues(question, language) {
   };
 }
 
-export function validateBanks(banks, themeIds, levelIds) {
+export function validateBanks(banks, themeIds, levelIds, { minimum = 1, figures = [] } = {}) {
   const errors = [];
   const seen = new Set();
   const counts = {};
@@ -67,6 +92,7 @@ export function validateBanks(banks, themeIds, levelIds) {
           errors.push(`${language}/${tid}/${lvl}: liste absente ou vide`);
           continue;
         }
+        if (questions.length < minimum) errors.push(`${language}/${tid}/${lvl}: ${questions.length} questions, ${minimum} requises`);
         questions.forEach((q, index) => {
           const location = `${language}/${tid}/${lvl}/${index}`;
           counts[language]++;
@@ -82,13 +108,19 @@ export function validateBanks(banks, themeIds, levelIds) {
           seen.add(q.uid);
           if (!nonempty(q.q)) errors.push(`${label}: énoncé absent`);
           if (!nonempty(q.e)) errors.push(`${label}: explication absente`);
-          if (!Array.isArray(q.opts) || q.opts.length !== 4 || !q.opts.every(nonempty)) {
+          // « 0<b<1 » serait lu comme une balise et tronquerait le texte affiché.
+          if ([q.q, q.e, ...(q.opts ?? [])].some((text) => /<[a-z]/i.test(text))) errors.push(`${label}: « < » collé à une lettre, ajouter une espace`);
+          if (q.fig && !figures.includes(q.fig)) errors.push(`${label}: figure inconnue ${q.fig}`);
+          if (q.type) {
+            for (const error of exerciseErrors(q)) errors.push(`${label}: ${error}`);
+          } else if (!Array.isArray(q.opts) || q.opts.length !== 4 || !q.opts.every(nonempty)) {
             errors.push(`${label}: quatre propositions non vides requises`);
           } else {
             const normalized = q.opts.map((s) => s.normalize('NFKC').trim().replace(/\s+/gu, ' ').toLocaleLowerCase('fr'));
             if (new Set(normalized).size !== 4) errors.push(`${label}: propositions dupliquées`);
           }
-          if (!Number.isInteger(q.c) || q.c < 0 || q.c > 3) errors.push(`${label}: indice correct invalide (0 à 3)`);
+          if (q.type) { /* pas d'indice de proposition */ }
+          else if (!Number.isInteger(q.c) || q.c < 0 || q.c > 3) errors.push(`${label}: indice correct invalide (0 à 3)`);
           else if (Array.isArray(q.opts) && q.opts.length === 4 && q.opts.every(nonempty)) {
             const found = answerCues(q, language);
             if (found.point) errors.push(`${label}: la ponctuation finale trahit la bonne réponse`);
@@ -152,7 +184,14 @@ export function checkProject() {
       }
     }
   }
-  const result = validateBanks(banks, themeIds, levelIds);
+  // Les exercices rejoignent la banque par le même code que dans le site.
+  const exercises = vm.createContext({ QDB: banks.fr, QDB_EN: banks.en });
+  for (const file of ['data/exercices.js', 'js/figures.js', 'js/formats.js']) {
+    if (!scripts.includes(file)) throw Error(`${file}: non chargé dans index.html`);
+    vm.runInContext(read(file), exercises, { filename: file, timeout: 1000 });
+  }
+  const figures = vm.runInContext('Object.keys(FIGURES)', exercises);
+  const result = validateBanks(banks, themeIds, levelIds, { minimum: MIN_PER_LEVEL, figures: Array.from(figures) });
   for (const [language, limits] of Object.entries(CUE_LIMITS)) {
     for (const [cue, limit] of Object.entries(limits)) {
       const count = result.cues[language][cue];

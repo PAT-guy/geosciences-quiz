@@ -13,20 +13,6 @@ QDB[16] = {
       "e": "La demi-vie du ¹⁴C est ~5 730 ans — après 8–10 demi-vies (~50 ka), le signal est inférieur à la limite de détection des spectromètres AMS. Précision : ~50 000 ans (après, la teneur en ¹⁴C est trop faible pour être mesurée précisément)."
     },
     {
-      "uid": "fr-16-002",
-      "q": "La composition chimique de la croûte continentale supérieure est dominée par :",
-      "opts": [
-        "MgO (~38%), SiO₂ (~45%), FeO (~8%), CaO (~3,5%), Al₂O₃ (~4%) : proche d’une péridotite",
-        "MgO (>30%), comme dans la composition moyenne du manteau supérieur péridotitique",
-        "CaCO₃ (>50%), comme dans la composition moyenne des roches carbonatées sédimentaires",
-        "SiO₂ (~66%), Al₂O₃ (~15%), FeO+Fe₂O₃ (~5%), CaO (~4%), Na₂O (~3%) : proche d’une granodiorite"
-      ],
-      "c": 3,
-      "e": "La croûte continentale supérieure moyenne est souvent décrite comme granodioritique. La composition moyenne de l’ensemble de la croûte continentale est distincte."
-    }
-  ],
-  "1": [
-    {
       "uid": "fr-16-003",
       "q": "Qu'est-ce qu'un isotope, en chimie ?",
       "opts": [
@@ -39,18 +25,6 @@ QDB[16] = {
       "e": "Les isotopes d'un même élément ont le même nombre de protons (numéro atomique) mais un nombre différent de neutrons, donc une masse atomique différente."
     },
     {
-      "uid": "fr-16-004",
-      "q": "L'hydrolyse des feldspaths par les eaux de pluie légèrement acides produit principalement :",
-      "opts": [
-        "Du quartz pur et rien d'autre",
-        "De la calcite secondaire par précipitation directe",
-        "Du quartz et des carbonates de magnésium",
-        "De la kaolinite et des ions dissous en solution"
-      ],
-      "c": 3,
-      "e": "L'hydrolyse acide des feldspaths libère des ions (K+, Na+, Ca2+, silice dissoute) et forme des argiles comme la kaolinite, produit typique de l'altération climatique."
-    },
-    {
       "uid": "fr-16-005",
       "q": "Dans le cycle du carbone, quel processus biologique transforme le CO2 atmosphérique en matière organique ?",
       "opts": [
@@ -61,6 +35,116 @@ QDB[16] = {
       ],
       "c": 0,
       "e": "La photosynthèse utilise l'énergie lumineuse pour fixer le CO2 atmosphérique en matière organique (glucose), en libérant de l'O2."
+    },
+    {
+      "uid": "fr-16-010",
+      "q": "La dureté d'une eau (eau \"dure\" versus eau \"douce\") est principalement liée à sa teneur en :",
+      "opts": [
+        "Ions calcium (Ca2+) et magnésium (Mg2+) dissous",
+        "Ions chlorure (Cl⁻) et sodium (Na⁺) dissous",
+        "Ions nitrate (NO₃⁻) et phosphate (PO₄³⁻) dissous",
+        "Matières organiques (acides humiques et fulviques) dissoutes"
+      ],
+      "c": 0,
+      "e": "Une eau dure est riche en Ca2+ et Mg2+, souvent issus de la dissolution de calcaires ou de dolomies traversés par l'eau souterraine."
+    },
+    {
+      "uid": "fr-16-011",
+      "q": "Un métal lourd comme le plomb (Pb) est considéré toxique pour les organismes vivants principalement car il :",
+      "opts": [
+        "Favorise la photosynthèse des organismes exposés",
+        "Perturbe des mécanismes biologiques essentiels",
+        "Augmente la photosynthèse des plantes",
+        "Remplace l’oxygène dissous de l’eau"
+      ],
+      "c": 1,
+      "e": "Les métaux lourds comme le plomb (ou le cadmium, le mercure) interfèrent avec des processus biologiques essentiels en se substituant à des cations comme Ca2+ ou Zn2+, d'où leur toxicité même à faible dose."
+    },
+    {
+      "uid": "fr-16-012",
+      "q": "En prospection géochimique, une \"anomalie géochimique\" désigne :",
+      "opts": [
+        "Une erreur systématique de mesure en laboratoire d'analyse",
+        "Une roche dont l’âge isotopique diffère nettement de celui des terrains voisins",
+        "Une teneur en un élément nettement supérieure au bruit de fond géochimique local",
+        "Une erreur analytique supérieure à la limite de détection du laboratoire"
+      ],
+      "c": 2,
+      "e": "Le bruit de fond géochimique correspond aux teneurs \"normales\" d'une région ; une anomalie (teneur significativement plus élevée) oriente la prospection minière vers des zones potentiellement minéralisées."
+    },
+    {
+      "uid": "fr-16-097",
+      "q": "Quel est l’élément chimique le plus abondant, en masse, dans la croûte terrestre ?",
+      "opts": [
+        "Le silicium",
+        "L’oxygène",
+        "L’aluminium",
+        "Le fer"
+      ],
+      "c": 1,
+      "e": "L’oxygène représente environ 46 % de la masse de la croûte, devant le silicium (environ 28 %), l’aluminium (8 %) et le fer (5 %). Il est lié au silicium dans les silicates."
+    },
+    {
+      "uid": "fr-16-098",
+      "q": "Une eau de mine a un pH de 3. Comment la qualifier ?",
+      "opts": [
+        "Acide",
+        "Neutre",
+        "Basique",
+        "Salée"
+      ],
+      "c": 0,
+      "e": "Un pH inférieur à 7 à 25 °C correspond à une eau acide. Le pH ne renseigne pas sur la salinité."
+    },
+    {
+      "uid": "fr-16-099",
+      "q": "Quel gaz se dégage quand on verse de l’acide chlorhydrique dilué sur du calcaire ?",
+      "opts": [
+        "Du dioxygène",
+        "Du sulfure d’hydrogène",
+        "Du dioxyde de carbone",
+        "Du diazote"
+      ],
+      "c": 2,
+      "e": "L’acide attaque la calcite : CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂. L’effervescence sert à reconnaître un calcaire sur le terrain."
+    },
+    {
+      "uid": "fr-16-100",
+      "q": "Pourquoi un sol riche en fer prend-il souvent une couleur rouille au contact de l’air ?",
+      "opts": [
+        "Le fer s’y dissout",
+        "Le fer s’y évapore",
+        "Le fer s’y réduit",
+        "Le fer s’y oxyde"
+      ],
+      "c": 3,
+      "e": "Au contact de l’oxygène, le fer ferreux (Fe²⁺) s’oxyde en fer ferrique (Fe³⁺), qui forme des oxydes et hydroxydes rouges à ocre comme l’hématite et la goethite."
+    }
+  ],
+  "1": [
+    {
+      "uid": "fr-16-002",
+      "q": "La composition chimique de la croûte continentale supérieure est dominée par :",
+      "opts": [
+        "MgO (~38%), SiO₂ (~45%), FeO (~8%), CaO (~3,5%), Al₂O₃ (~4%) : proche d’une péridotite",
+        "MgO (>30%), comme dans la composition moyenne du manteau supérieur péridotitique",
+        "CaCO₃ (>50%), comme dans la composition moyenne des roches carbonatées sédimentaires",
+        "SiO₂ (~66%), Al₂O₃ (~15%), FeO+Fe₂O₃ (~5%), CaO (~4%), Na₂O (~3%) : proche d’une granodiorite"
+      ],
+      "c": 3,
+      "e": "La croûte continentale supérieure moyenne est souvent décrite comme granodioritique. La composition moyenne de l’ensemble de la croûte continentale est distincte."
+    },
+    {
+      "uid": "fr-16-004",
+      "q": "L'hydrolyse des feldspaths par les eaux de pluie légèrement acides produit principalement :",
+      "opts": [
+        "Du quartz pur et rien d'autre",
+        "De la calcite secondaire par précipitation directe",
+        "Du quartz et des carbonates de magnésium",
+        "De la kaolinite et des ions dissous en solution"
+      ],
+      "c": 3,
+      "e": "L'hydrolyse acide des feldspaths libère des ions (K+, Na+, Ca2+, silice dissoute) et forme des argiles comme la kaolinite, produit typique de l'altération climatique."
     },
     {
       "uid": "fr-16-006",
@@ -109,42 +193,6 @@ QDB[16] = {
       ],
       "c": 2,
       "e": "Les molécules d'eau plus légères (H2¹⁶O) s'évaporent préférentiellement lors du fractionnement isotopique cinétique : la vapeur d'eau produite est appauvrie en ¹⁸O par rapport à l'océan source."
-    },
-    {
-      "uid": "fr-16-010",
-      "q": "La dureté d'une eau (eau \"dure\" versus eau \"douce\") est principalement liée à sa teneur en :",
-      "opts": [
-        "Ions calcium (Ca2+) et magnésium (Mg2+) dissous",
-        "Ions chlorure (Cl⁻) et sodium (Na⁺) dissous",
-        "Ions nitrate (NO₃⁻) et phosphate (PO₄³⁻) dissous",
-        "Matières organiques (acides humiques et fulviques) dissoutes"
-      ],
-      "c": 0,
-      "e": "Une eau dure est riche en Ca2+ et Mg2+, souvent issus de la dissolution de calcaires ou de dolomies traversés par l'eau souterraine."
-    },
-    {
-      "uid": "fr-16-011",
-      "q": "Un métal lourd comme le plomb (Pb) est considéré toxique pour les organismes vivants principalement car il :",
-      "opts": [
-        "Favorise la photosynthèse des organismes exposés",
-        "Perturbe des mécanismes biologiques essentiels",
-        "Augmente la photosynthèse des plantes",
-        "Remplace l’oxygène dissous de l’eau"
-      ],
-      "c": 1,
-      "e": "Les métaux lourds comme le plomb (ou le cadmium, le mercure) interfèrent avec des processus biologiques essentiels en se substituant à des cations comme Ca2+ ou Zn2+, d'où leur toxicité même à faible dose."
-    },
-    {
-      "uid": "fr-16-012",
-      "q": "En prospection géochimique, une \"anomalie géochimique\" désigne :",
-      "opts": [
-        "Une erreur systématique de mesure en laboratoire d'analyse",
-        "Une roche dont l’âge isotopique diffère nettement de celui des terrains voisins",
-        "Une teneur en un élément nettement supérieure au bruit de fond géochimique local",
-        "Une erreur analytique supérieure à la limite de détection du laboratoire"
-      ],
-      "c": 2,
-      "e": "Le bruit de fond géochimique correspond aux teneurs \"normales\" d'une région ; une anomalie (teneur significativement plus élevée) oriente la prospection minière vers des zones potentiellement minéralisées."
     },
     {
       "uid": "fr-16-013",
@@ -970,24 +1018,8 @@ QDB[16] = {
     }
   ]
 };
-
 QDB_EN[16] = {
   "0": [
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 0,
-      "uid": "en-16-001",
-      "q": "The mineral/liquid partition coefficient D of a trace element describes:",
-      "opts": [
-        "The solubility of the element in pure water, expressed in milligrams per liter",
-        "The diffusivity of the element within the crystal lattice of the host mineral",
-        "The mineral/liquid concentration ratio at equilibrium",
-        "The total content of the element measured in a finely ground whole-rock sample"
-      ],
-      "c": 2,
-      "e": "D = C_mineral / C_liquid. D > 1 = compatible element (stays in the minerals); D < 1 = incompatible (enriches in the liquid)."
-    },
     {
       "tid": 16,
       "lvl": 0,
@@ -1004,6 +1036,116 @@ QDB_EN[16] = {
       "e": "The half-life of ¹⁴C is ~5,730 years — after 8–10 half-lives (~50 ka), the signal falls below the detection limit of AMS spectrometers. Detail: ~50,000 years (beyond which the ¹⁴C content is too low to measure precisely)."
     },
     {
+      "uid": "en-16-041",
+      "q": "What is an isotope, in chemistry?",
+      "opts": [
+        "An atom whose nucleus contains a different number of protons",
+        "A molecule containing several different elements",
+        "An atom of the same element with a different neutron number",
+        "An ion that has lost or gained an electron"
+      ],
+      "c": 2,
+      "e": "Isotopes of the same element have the same number of protons (atomic number) but a different number of neutrons, hence a different atomic mass."
+    },
+    {
+      "uid": "en-16-043",
+      "q": "In the carbon cycle, which biological process converts atmospheric CO2 into organic matter?",
+      "opts": [
+        "Photosynthesis",
+        "Cellular respiration",
+        "Anaerobic fermentation",
+        "Combustion of organic matter"
+      ],
+      "c": 0,
+      "e": "Photosynthesis uses light energy to fix atmospheric CO2 into organic matter (glucose), releasing O2."
+    },
+    {
+      "uid": "en-16-048",
+      "q": "The hardness of water (\"hard\" water versus \"soft\" water) is mainly related to its content of:",
+      "opts": [
+        "Dissolved calcium (Ca2+) and magnesium (Mg2+) ions",
+        "Dissolved chloride (Cl⁻) and sodium (Na⁺) ions",
+        "Dissolved nitrate and phosphate (PO₄³⁻) ions",
+        "Dissolved organic matter (humic and fulvic acids)"
+      ],
+      "c": 0,
+      "e": "Hard water is rich in Ca2+ and Mg2+, often derived from the dissolution of limestones or dolomites traversed by groundwater."
+    },
+    {
+      "uid": "en-16-049",
+      "q": "A heavy metal such as lead (Pb) is considered toxic to living organisms mainly because it:",
+      "opts": [
+        "Promotes photosynthesis in exposed organisms",
+        "Disrupts essential biological functions",
+        "Increases plant photosynthesis",
+        "Replaces dissolved oxygen in water"
+      ],
+      "c": 1,
+      "e": "Heavy metals such as lead (or cadmium, mercury) interfere with essential biological processes by substituting for cations such as Ca2+ or Zn2+, which explains their toxicity even at low doses."
+    },
+    {
+      "uid": "en-16-050",
+      "q": "In geochemical exploration, a \"geochemical anomaly\" refers to:",
+      "opts": [
+        "A systematic measurement error in the analytical laboratory",
+        "A rock whose isotopic age clearly differs from that of neighboring terrain",
+        "A concentration of an element clearly above the local geochemical background",
+        "An analytical error above the laboratory detection limit"
+      ],
+      "c": 2,
+      "e": "The geochemical background corresponds to the \"normal\" concentrations of a region; an anomaly (significantly higher concentration) guides mineral exploration toward potentially mineralized zones."
+    },
+    {
+      "uid": "en-16-097",
+      "q": "Which chemical element is the most abundant by mass in the Earth’s crust?",
+      "opts": [
+        "Silicon",
+        "Oxygen",
+        "Aluminum",
+        "Iron"
+      ],
+      "c": 1,
+      "e": "Oxygen makes up about 46% of the crust by mass, ahead of silicon (about 28%), aluminum (8%) and iron (5%). It is bonded to silicon in silicates."
+    },
+    {
+      "uid": "en-16-098",
+      "q": "A mine water has a pH of 3. How would you describe it?",
+      "opts": [
+        "Acidic",
+        "Neutral",
+        "Basic",
+        "Salty"
+      ],
+      "c": 0,
+      "e": "A pH below 7 at 25 °C indicates acidic water. pH says nothing about salinity."
+    },
+    {
+      "uid": "en-16-099",
+      "q": "Which gas is released when dilute hydrochloric acid is poured on limestone?",
+      "opts": [
+        "Oxygen",
+        "Hydrogen sulfide",
+        "Carbon dioxide",
+        "Nitrogen"
+      ],
+      "c": 2,
+      "e": "The acid attacks calcite: CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂. The fizzing is used to recognise limestone in the field."
+    },
+    {
+      "uid": "en-16-100",
+      "q": "Why does iron-rich soil often turn rust-coloured in contact with air?",
+      "opts": [
+        "Its iron dissolves",
+        "Its iron evaporates",
+        "Its iron is reduced",
+        "Its iron oxidises"
+      ],
+      "c": 3,
+      "e": "In contact with oxygen, ferrous iron (Fe²⁺) oxidises to ferric iron (Fe³⁺), which forms red to ochre oxides and hydroxides such as hematite and goethite."
+    }
+  ],
+  "1": [
+    {
       "tid": 16,
       "lvl": 0,
       "idx": 2,
@@ -1017,6 +1159,158 @@ QDB_EN[16] = {
       ],
       "c": 3,
       "e": "Harker (variation) diagrams reveal trends of fractional crystallization or magma mixing across magmatic series."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 5,
+      "uid": "en-16-006",
+      "q": "Groundwater geochemistry uses the Piper diagram to:",
+      "opts": [
+        "Represent pumping rates and calculate aquifer permeability",
+        "Date groundwater from its residual content of dissolved radioactive isotopes",
+        "Plot the ionic composition of water and identify hydrochemical facies",
+        "Measure anthropogenic contamination by comparison with regulatory drinking-water thresholds"
+      ],
+      "c": 2,
+      "e": "The Piper diagram groups waters by facies (calcium bicarbonate, sodium chloride, etc.) and traces chemical mixing and evolution. Detail: Plot the ionic composition of water (Ca²⁺, Mg²⁺, Na⁺, HCO₃⁻, SO₄²⁻, Cl⁻) and identify hydrochemical facies."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 8,
+      "uid": "en-16-009",
+      "q": "The chemical composition of the upper continental crust is dominated by:",
+      "opts": [
+        "MgO (~38%), SiO₂ (~45%), FeO (~8%), CaO (~3.5%), Al₂O₃ (~4%): close to a peridotite",
+        "MgO (>30%), as in the average composition of the peridotitic upper mantle",
+        "CaCO₃ (>50%), as in the average composition of sedimentary carbonate rocks",
+        "SiO₂ (~66%), Al₂O₃ (~15%), FeO+Fe₂O₃ (~5%), CaO (~4%), Na₂O (~3%): close to a granodiorite"
+      ],
+      "c": 3,
+      "e": "Average upper continental crust is often described as granodioritic. The average composition of the entire continental crust is distinct."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 12,
+      "uid": "en-16-013",
+      "q": "Inductively coupled plasma mass spectrometry (ICP-MS) can measure:",
+      "opts": [
+        "Trace elements at concentrations from ppb down to ppt, with high mass resolution",
+        "Crystal structures",
+        "The intrinsic radioactivity of minerals, expressed in counts per second",
+        "The X-ray diffraction spectra characteristic of a mineral's crystal structure"
+      ],
+      "c": 0,
+      "e": "ICP-MS (with laser ablation for minerals) is the standard tool for multi-element analysis of rare earths, transition metals, and isotopes in geosciences. Detail: Trace elements at concentrations from ppb (µg/L) down to ppt (ng/L), with high mass resolution."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 15,
+      "uid": "en-16-016",
+      "q": "Chemical weathering of silicates consumes CO₂ according to the Urey reaction:",
+      "opts": [
+        "SiO₂ + CO₂ → CaCO₃, a direct carbonation reaction of silica in the presence of calcium",
+        "CaCO₃ + H₂O → CaSiO₃ + CO₂, the reverse hydrolytic dissolution of carbonates",
+        "CaCO₃ + SiO₂ → CaSiO₃ + CO₂: a surface reaction releasing CO₂ within a few days",
+        "CaSiO₃ + CO₂ → CaCO₃ + SiO₂: a geological thermostat regulating CO₂ over millions of years"
+      ],
+      "c": 3,
+      "e": "Silicate weathering is the main mechanism regulating atmospheric CO₂ over geological time scales."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 38,
+      "uid": "en-16-039",
+      "q": "Coupled substitutions in minerals (e.g., Al³⁺+Na⁺ → Si⁴⁺+Ca²⁺ in plagioclase) illustrate:",
+      "opts": [
+        "Random arrangement of the atoms",
+        "An abnormal crystal defect resulting from thermodynamic disequilibrium during crystallization",
+        "Preservation of electrical charge balance",
+        "A post-crystallization diffusion phenomenon, independent of the initial crystal structure"
+      ],
+      "c": 2,
+      "e": "Coupled substitutions allow the formation of extended solid solutions (An-Ab, Mg-Fe in olivine) while maintaining the electrical neutrality of the crystal lattice."
+    },
+    {
+      "uid": "en-16-042",
+      "q": "The hydrolysis of feldspars by slightly acidic rainwater mainly produces:",
+      "opts": [
+        "Pure quartz and nothing else",
+        "Secondary calcite by direct precipitation",
+        "Quartz and magnesium carbonates",
+        "Kaolinite and dissolved ions in solution"
+      ],
+      "c": 3,
+      "e": "Acidic hydrolysis of feldspars releases ions (K+, Na+, Ca2+, dissolved silica) and forms clays such as kaolinite, a typical product of climatic weathering."
+    },
+    {
+      "uid": "en-16-044",
+      "q": "The oxidation of pyrite (FeS2) exposed to air and water notably produces:",
+      "opts": [
+        "Acid drainage rich in dissolved iron and sulfates",
+        "Alkaline water stabilized by an excess of dissolved carbonates from the substratum",
+        "Alkaline drainage rich in calcium and bicarbonates",
+        "A rock-salt deposit poor in iron and sulfates"
+      ],
+      "c": 0,
+      "e": "The oxidation of pyrite (FeS2 + O2 + H2O) generates sulfuric acid and dissolved iron: this is the origin of acid mine drainage (AMD), a major environmental issue."
+    },
+    {
+      "uid": "en-16-045",
+      "q": "The pH of a solution measures:",
+      "opts": [
+        "The total amount of dissolved mineral salts in a given water",
+        "pH = −log₁₀ a(H⁺), where a denotes activity",
+        "The temperature of an aqueous solution measured in degrees Celsius",
+        "pH = −log₁₀ a(OH⁻), where a is activity"
+      ],
+      "c": 1,
+      "e": "H⁺ concentration approximates activity only under sufficiently dilute conditions, using the usual conventions."
+    },
+    {
+      "uid": "en-16-046",
+      "q": "In the nitrogen cycle, nitrification converts:",
+      "opts": [
+        "Nitrates (NO3-) into nitrites (NO2-), then into dinitrogen (N2)",
+        "Ammonium (NH4+) into nitrite (NO2-) then into nitrate (NO3-)",
+        "Nitrate (NO3-) into atmospheric dinitrogen (N2)",
+        "Organic nitrogen into ammonium (NH4+), then into dinitrogen (N2)"
+      ],
+      "c": 1,
+      "e": "Nitrification is carried out by bacteria that oxidize ammonium into nitrite and then into nitrate, forms that are assimilable by plants but also potentially polluting for water bodies."
+    },
+    {
+      "uid": "en-16-047",
+      "q": "During the evaporation of seawater, water molecules containing the light isotope ¹⁶O:",
+      "opts": [
+        "Have exactly the same volatility as molecules containing ¹⁸O",
+        "Evaporate less readily because they are slightly heavier",
+        "Evaporate preferentially, because they are slightly more volatile",
+        "Evaporate at the same rate as those with ¹⁸O because their mass is identical"
+      ],
+      "c": 2,
+      "e": "Lighter water molecules (H2¹⁶O) evaporate preferentially during kinetic isotopic fractionation: the water vapor produced is depleted in ¹⁸O relative to the source ocean."
+    }
+  ],
+  "2": [
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 0,
+      "uid": "en-16-001",
+      "q": "The mineral/liquid partition coefficient D of a trace element describes:",
+      "opts": [
+        "The solubility of the element in pure water, expressed in milligrams per liter",
+        "The diffusivity of the element within the crystal lattice of the host mineral",
+        "The mineral/liquid concentration ratio at equilibrium",
+        "The total content of the element measured in a finely ground whole-rock sample"
+      ],
+      "c": 2,
+      "e": "D = C_mineral / C_liquid. D > 1 = compatible element (stays in the minerals); D < 1 = incompatible (enriches in the liquid)."
     },
     {
       "tid": 16,
@@ -1051,21 +1345,6 @@ QDB_EN[16] = {
     {
       "tid": 16,
       "lvl": 0,
-      "idx": 5,
-      "uid": "en-16-006",
-      "q": "Groundwater geochemistry uses the Piper diagram to:",
-      "opts": [
-        "Represent pumping rates and calculate aquifer permeability",
-        "Date groundwater from its residual content of dissolved radioactive isotopes",
-        "Plot the ionic composition of water and identify hydrochemical facies",
-        "Measure anthropogenic contamination by comparison with regulatory drinking-water thresholds"
-      ],
-      "c": 2,
-      "e": "The Piper diagram groups waters by facies (calcium bicarbonate, sodium chloride, etc.) and traces chemical mixing and evolution. Detail: Plot the ionic composition of water (Ca²⁺, Mg²⁺, Na⁺, HCO₃⁻, SO₄²⁻, Cl⁻) and identify hydrochemical facies."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
       "idx": 6,
       "uid": "en-16-007",
       "q": "The saturation index (SI) in water geochemistry is calculated as:",
@@ -1092,21 +1371,6 @@ QDB_EN[16] = {
       ],
       "c": 0,
       "e": "δ³⁴S ranges can overlap. Fractionation, mixing and temporal change preclude universal attribution using three fixed thresholds."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 8,
-      "uid": "en-16-009",
-      "q": "The chemical composition of the upper continental crust is dominated by:",
-      "opts": [
-        "MgO (~38%), SiO₂ (~45%), FeO (~8%), CaO (~3.5%), Al₂O₃ (~4%): close to a peridotite",
-        "MgO (>30%), as in the average composition of the peridotitic upper mantle",
-        "CaCO₃ (>50%), as in the average composition of sedimentary carbonate rocks",
-        "SiO₂ (~66%), Al₂O₃ (~15%), FeO+Fe₂O₃ (~5%), CaO (~4%), Na₂O (~3%): close to a granodiorite"
-      ],
-      "c": 3,
-      "e": "Average upper continental crust is often described as granodioritic. The average composition of the entire continental crust is distinct."
     },
     {
       "tid": 16,
@@ -1152,66 +1416,6 @@ QDB_EN[16] = {
       ],
       "c": 1,
       "e": "Discrimination diagrams (TAS, Winchester) and Nb/Y, Th/Ta ratios separate basalts from different tectonic environments."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 12,
-      "uid": "en-16-013",
-      "q": "Inductively coupled plasma mass spectrometry (ICP-MS) can measure:",
-      "opts": [
-        "Trace elements at concentrations from ppb down to ppt, with high mass resolution",
-        "Crystal structures",
-        "The intrinsic radioactivity of minerals, expressed in counts per second",
-        "The X-ray diffraction spectra characteristic of a mineral's crystal structure"
-      ],
-      "c": 0,
-      "e": "ICP-MS (with laser ablation for minerals) is the standard tool for multi-element analysis of rare earths, transition metals, and isotopes in geosciences. Detail: Trace elements at concentrations from ppb (µg/L) down to ppt (ng/L), with high mass resolution."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 13,
-      "uid": "en-16-014",
-      "q": "U-Pb isotopic analysis on zircon is robust because:",
-      "opts": [
-        "Zircon is a common mineral present in nearly all types of igneous rocks",
-        "Zircon incorporates lead and rejects initial uranium",
-        "Zircon takes up uranium with little initial lead",
-        "The half-life of ²³⁸U is extremely short compared to the age of the oldest known terrestrial rocks"
-      ],
-      "c": 2,
-      "e": "Zircon's high closure temperature (>900°C) preserves the U-Pb system even through granulite-facies metamorphism — enabling dating of events older than 4 Ga."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 14,
-      "uid": "en-16-015",
-      "q": "Neodymium isotope geochemistry (εNd) characterizes sediment sources because:",
-      "opts": [
-        "εNd measures the depositional temperature of the sediments at the time of formation",
-        "εNd does not vary significantly from one geological source to another",
-        "Contrasting isotope signatures of crustal and mantle-derived sources",
-        "Water temperature at the time of deposition"
-      ],
-      "c": 2,
-      "e": "Sm-Nd coupling (TDM model age) dates continental crust and traces sediment provenance — combined with εSr, it maps source tectonic provinces."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 15,
-      "uid": "en-16-016",
-      "q": "Chemical weathering of silicates consumes CO₂ according to the Urey reaction:",
-      "opts": [
-        "SiO₂ + CO₂ → CaCO₃, a direct carbonation reaction of silica in the presence of calcium",
-        "CaCO₃ + H₂O → CaSiO₃ + CO₂, the reverse hydrolytic dissolution of carbonates",
-        "CaCO₃ + SiO₂ → CaSiO₃ + CO₂: a surface reaction releasing CO₂ within a few days",
-        "CaSiO₃ + CO₂ → CaCO₃ + SiO₂: a geological thermostat regulating CO₂ over millions of years"
-      ],
-      "c": 3,
-      "e": "Silicate weathering is the main mechanism regulating atmospheric CO₂ over geological time scales."
     },
     {
       "tid": 16,
@@ -1276,96 +1480,6 @@ QDB_EN[16] = {
     {
       "tid": 16,
       "lvl": 0,
-      "idx": 20,
-      "uid": "en-16-021",
-      "q": "The thermodynamics of solid solutions in mineralogy is described by:",
-      "opts": [
-        "Darcy's law or Fick's law, depending on sample porosity",
-        "Ideal mixing and nonideal interactions",
-        "Raoult's law for all solutions, whether perfectly ideal or non-ideal",
-        "The Debye-Hückel model, originally developed for dilute aqueous electrolyte solutions"
-      ],
-      "c": 1,
-      "e": "Solid solutions such as pyroxene (Mg-Fe), plagioclase (An-Ab), and garnet (Pyr-Alm-Grs) require calibrated thermodynamic models for geothermobarometry."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 21,
-      "uid": "en-16-022",
-      "q": "The Re-Os dating method is particularly useful for:",
-      "opts": [
-        "Date the emplacement of rock salt deposits and reef limestones",
-        "Date recent charcoal and shells younger than 50,000 years",
-        "Carbonate sediments deposited in a shallow, well-oxygenated platform setting",
-        "Date notably molybdenite and some organic-rich sediments"
-      ],
-      "c": 3,
-      "e": "The ¹⁸⁷Re–¹⁸⁷Os system can date mineralization and, under suitable conditions, sediment deposition. Material selection and isotopic closure are essential."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 22,
-      "uid": "en-16-023",
-      "q": "The PHREEQC chemical speciation model can calculate:",
-      "opts": [
-        "Speciation and water–mineral equilibria under given conditions",
-        "The path and velocity of water according to permeability and topography",
-        "Aquifer permeability, determined from pumping tests carried out in the field",
-        "Stable isotopes present in water, without considering their chemical speciation"
-      ],
-      "c": 0,
-      "e": "PHREEQC (USGS) is the standard hydrochemical speciation software — used to model mineral dissolution/precipitation, reactive transport, and contamination."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 23,
-      "uid": "en-16-024",
-      "q": "Marine sediment geochemistry reveals paleo-oxygenation via:",
-      "opts": [
-        "Lead-isotope ratios and detrital zircon ages",
-        "Quartz grain size and degree of rounding",
-        "Magnetic susceptibility and seismic wave velocity",
-        "Redox elements and sulfur/carbon ratios"
-      ],
-      "c": 3,
-      "e": "Mo and V become enriched 10–1000× relative to oxic waters under euxinic (H₂S + anoxic) conditions — powerful tracers of paleo-oceanic redox state."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 24,
-      "uid": "en-16-025",
-      "q": "Fluid-inclusion geothermometry uses:",
-      "opts": [
-        "The color of the inclusions, interpreted with crystal size",
-        "Homogenization temperature interpreted with trapping pressure",
-        "The gas/liquid ratio of the inclusion, measured visually under an optical microscope with a heating stage",
-        "The isotopic composition of the inclusions, determined by high-resolution mass spectrometry"
-      ],
-      "c": 1,
-      "e": "Th gives a minimum T because trapping pressure can exceed saturated vapor pressure. Pressure correction gives the true formation temperature."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 25,
-      "uid": "en-16-026",
-      "q": "A positive Ce anomaly in Neoproterozoic marine sediments indicates:",
-      "opts": [
-        "Redox processes that require the analyzed phase to be specified",
-        "Enrichment in light rare earth elements relative to heavy rare earth elements in the spectrum analyzed",
-        "High salinity concentrating cerium, regardless of the phase",
-        "High temperature volatilizing cerium from surface water"
-      ],
-      "c": 0,
-      "e": "Under modern oxic conditions, Ce⁴⁺ is precipitated out (negative Ce anomaly in oxic seawater). Positive Ce anomalies indicate ancient anoxic oceans."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
       "idx": 26,
       "uid": "en-16-027",
       "q": "The solubility of CO₂ in basaltic magmas following Henry's law is:",
@@ -1378,325 +1492,6 @@ QDB_EN[16] = {
       "c": 2,
       "e": "Henry's law for CO₂: X_CO₂ = K_Henry × P_CO₂. Degassing during magma ascent controls eruption explosivity (vesiculation)."
     },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 27,
-      "uid": "en-16-028",
-      "q": "Platinum-group elements (PGE: Os, Ir, Pt, Pd) are enriched in:",
-      "opts": [
-        "Peraluminous granites rich in incompatible elements such as lithium, beryllium, and tin",
-        "Normal MORB basalts, formed by partial melting of a mantle depleted in incompatible elements",
-        "Certain fluvial sandstones and quartz-rich beach deposits",
-        "Reef-type mineralization in layered intrusions and at K-Pg anomalies"
-      ],
-      "c": 3,
-      "e": "PGE are strongly siderophile — enriched in Earth's core. Their concentration in layered intrusions (Bushveld = 80% of world Pt reserves) is fundamental. Detail: Reef-type mineralization in layered intrusions (Bushveld, Great Dyke) and at K-Pg (meteoritic) anomalies."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 28,
-      "uid": "en-16-029",
-      "q": "The AFC (Assimilation-Fractional Crystallization) model of DePaolo (1981) is modeled through:",
-      "opts": [
-        "Equations coupling partial melting and mantle degassing to predict volcanic plume height (ash, SO₂) and duration",
-        "Equations coupling fractional crystallization and crustal assimilation to predict isotopic (Sr, Nd) and geochemical evolution",
-        "Equations coupling thermal diffusion and fracturing to predict dike orientation (strike, dip) and spacing",
-        "Equations coupling crystal settling and compaction to predict rock density (g/cm³) and seismic velocity"
-      ],
-      "c": 1,
-      "e": "AFC (DePaolo 1981) explains magma hybridization: anomalous granites (high δ¹⁸O, negative εNd) reveal crustal contamination during ascent."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 29,
-      "uid": "en-16-030",
-      "q": "Rare-earth-element geochemistry in modern ocean water shows:",
-      "opts": [
-        "Highest contents at the surface and a steady decrease to the seafloor",
-        "Uniform contents from surface to seafloor and from one ocean to another",
-        "Depth-related enrichment and redox-sensitive fractionation",
-        "Patterns identical to those of average shale (PAAS)"
-      ],
-      "c": 2,
-      "e": "REE in seawater trace sources (terrigenous, hydrothermal), biogeochemical processes (scavenging), and water-sediment exchange — tracers of paleocirculation."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 30,
-      "uid": "en-16-031",
-      "q": "The debate over the 'late veneer' (late addition) of siderophile elements to Earth concerns:",
-      "opts": [
-        "The age and rate of continental crust differentiation in the Archean",
-        "The composition and thickness of the atmosphere before the Moon formed",
-        "The origin and amount of siderophile material added after core formation",
-        "Whether the composition of the late veneer is strictly identical to that of the lunar mantle sampled by Apollo"
-      ],
-      "c": 2,
-      "e": "The standard model predicts a PGE-depleted mantle from core segregation — the observed excess requires 0.5% by mass of chondritic material added late."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 31,
-      "uid": "en-16-032",
-      "q": "Hf-W isotope geochemistry (¹⁸²Hf-¹⁸²W, t½=8.9 Ma) constrains:",
-      "opts": [
-        "The crystallization age of zircons found in the oldest known crustal rocks",
-        "The present-day chemical composition of the mantle, determined from hot-spot basalts",
-        "The chronology of core-mantle segregation within the first 30–50 Ma of Earth's history",
-        "The eruption age of the major continental and oceanic large igneous provinces"
-      ],
-      "c": 2,
-      "e": "¹⁸²Hf is lithophile (stays in the mantle); ¹⁸²W concentrates in the core. The excess ¹⁸²W in the mantle records the timing of Earth's core formation."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 32,
-      "uid": "en-16-033",
-      "q": "Modeling the long-term geochemical carbon cycle (GEOCARB III) is sensitive to:",
-      "opts": [
-        "Tides, swell and lagoon exchanges",
-        "Degassing, weathering and reservoir exchanges",
-        "Magnetic reversals, solar wind and auroras",
-        "Seasonal cycles, weather and urban exchanges"
-      ],
-      "c": 1,
-      "e": "GEOCARB III integrates silicate weathering, volcanism, vegetation evolution, and tectonics — each parameter introduces major uncertainty into CO₂ reconstructions."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 33,
-      "uid": "en-16-034",
-      "q": "The geochemistry of primitive lavas (Mg# > 70, Ni > 300 ppm) makes it possible to constrain:",
-      "opts": [
-        "The duration of lava transport at the surface, limiting the effects of relief and weather",
-        "The composition of the crust the magma passed through during its ascent to the surface",
-        "Mantle-source properties, reducing but not excluding differentiation and alteration effects",
-        "The precise emplacement age of the magma chamber associated with these primitive lavas"
-      ],
-      "c": 2,
-      "e": "A primitive composition is not necessarily a primary melt. Crystal accumulation, mixing and secondary modification must be assessed."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 34,
-      "uid": "en-16-035",
-      "q": "The fundamental uncertainty in high-precision isotope geochemistry lies in:",
-      "opts": [
-        "Instrumental and natural isotopic fractionation, procedural blanks, and reference standards",
-        "The grain size of powders, their color, and their apparent density before dissolution",
-        "The latitude of the laboratory, atmospheric pressure, and the sampling season",
-        "The number of minerals in the rock, their hardness, and crystallization order"
-      ],
-      "c": 0,
-      "e": "High-precision TIMS/MC-ICP-MS analyses require rigorous corrections for instrumental fractionation, blanks < 1 pg for Re-Os, and traceable international standards."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 35,
-      "uid": "en-16-036",
-      "q": "What does the presence of mass-independent Δ³³S signatures in Precambrian sulfides suggest?",
-      "opts": [
-        "The presence of active sulfate-reducing life in the Precambrian oceans of that period",
-        "Abnormally high atmospheric pressure throughout the early Precambrian",
-        "Evidence of photochemical processes in a very low-oxygen atmosphere",
-        "The total absence of volcanic activity on Earth throughout the entire Precambrian"
-      ],
-      "c": 2,
-      "e": "MIF-S signatures help constrain atmospheric oxygenation and sulfur cycling. Their production and preservation depend on several conditions; alone they do not prove a unique atmospheric state."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 36,
-      "uid": "en-16-037",
-      "q": "The geochemistry of glass inclusions in MORB olivine allows constraints on:",
-      "opts": [
-        "The spreading rate of the ridge and the depth of the ocean",
-        "Melt compositions and volatiles before part of the degassing",
-        "The composition of the mantle source without accounting for dissolved volatile elements",
-        "The age of the trapped magma, determined from radiogenic isotopes present in the inclusion"
-      ],
-      "c": 1,
-      "e": "Glass inclusions protect magmatic volatiles from decompression — they reveal H₂O (0.1–3%) and CO₂ (100–3000 ppm) contents impossible to measure in degassed lavas."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 37,
-      "uid": "en-16-038",
-      "q": "The critique of the Sm-Nd system for dating mafic rocks concerns:",
-      "opts": [
-        "The total absence of measurable variation in the ¹⁴⁷Sm/¹⁴⁴Nd ratio between samples analyzed",
-        "The abnormally short half-life of the ¹⁴⁷Sm isotope compared to other isotopic chronometers",
-        "The excessive geochemical similarity between samarium and neodymium in silicate minerals",
-        "The possible mobility of Sm and Nd during metamorphism, which can disturb isochrons"
-      ],
-      "c": 3,
-      "e": "Sm-Nd isochrons can be disturbed by alteration, metamorphism, and sampling bias — they must be interpreted cautiously in strongly metamorphosed settings."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 38,
-      "uid": "en-16-039",
-      "q": "Coupled substitutions in minerals (e.g., Al³⁺+Na⁺ → Si⁴⁺+Ca²⁺ in plagioclase) illustrate:",
-      "opts": [
-        "Random arrangement of the atoms",
-        "An abnormal crystal defect resulting from thermodynamic disequilibrium during crystallization",
-        "Preservation of electrical charge balance",
-        "A post-crystallization diffusion phenomenon, independent of the initial crystal structure"
-      ],
-      "c": 2,
-      "e": "Coupled substitutions allow the formation of extended solid solutions (An-Ab, Mg-Fe in olivine) while maintaining the electrical neutrality of the crystal lattice."
-    },
-    {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 39,
-      "uid": "en-16-040",
-      "q": "The paradox between MORB composition and primitive mantle composition indicates:",
-      "opts": [
-        "Chemical homogeneity of the mantle since the Archean",
-        "Mantle heterogeneity and chemically distinct source regions",
-        "That MORB is systematically contaminated by assimilation of the continental crust it passes through",
-        "A common source for MORB and ocean island basalts"
-      ],
-      "c": 1,
-      "e": "Mantle heterogeneity (HIMU, EM1, EM2, DMM, FOZO reservoirs) is mapped through Sr-Nd-Pb-Hf isotopes in basalts — a memory of crustal recycling over billions of years."
-    }
-  ],
-  "1": [
-    {
-      "uid": "en-16-041",
-      "q": "What is an isotope, in chemistry?",
-      "opts": [
-        "An atom whose nucleus contains a different number of protons",
-        "A molecule containing several different elements",
-        "An atom of the same element with a different neutron number",
-        "An ion that has lost or gained an electron"
-      ],
-      "c": 2,
-      "e": "Isotopes of the same element have the same number of protons (atomic number) but a different number of neutrons, hence a different atomic mass."
-    },
-    {
-      "uid": "en-16-042",
-      "q": "The hydrolysis of feldspars by slightly acidic rainwater mainly produces:",
-      "opts": [
-        "Pure quartz and nothing else",
-        "Secondary calcite by direct precipitation",
-        "Quartz and magnesium carbonates",
-        "Kaolinite and dissolved ions in solution"
-      ],
-      "c": 3,
-      "e": "Acidic hydrolysis of feldspars releases ions (K+, Na+, Ca2+, dissolved silica) and forms clays such as kaolinite, a typical product of climatic weathering."
-    },
-    {
-      "uid": "en-16-043",
-      "q": "In the carbon cycle, which biological process converts atmospheric CO2 into organic matter?",
-      "opts": [
-        "Photosynthesis",
-        "Cellular respiration",
-        "Anaerobic fermentation",
-        "Combustion of organic matter"
-      ],
-      "c": 0,
-      "e": "Photosynthesis uses light energy to fix atmospheric CO2 into organic matter (glucose), releasing O2."
-    },
-    {
-      "uid": "en-16-044",
-      "q": "The oxidation of pyrite (FeS2) exposed to air and water notably produces:",
-      "opts": [
-        "Acid drainage rich in dissolved iron and sulfates",
-        "Alkaline water stabilized by an excess of dissolved carbonates from the substratum",
-        "Alkaline drainage rich in calcium and bicarbonates",
-        "A rock-salt deposit poor in iron and sulfates"
-      ],
-      "c": 0,
-      "e": "The oxidation of pyrite (FeS2 + O2 + H2O) generates sulfuric acid and dissolved iron: this is the origin of acid mine drainage (AMD), a major environmental issue."
-    },
-    {
-      "uid": "en-16-045",
-      "q": "The pH of a solution measures:",
-      "opts": [
-        "The total amount of dissolved mineral salts in a given water",
-        "pH = −log₁₀ a(H⁺), where a denotes activity",
-        "The temperature of an aqueous solution measured in degrees Celsius",
-        "pH = −log₁₀ a(OH⁻), where a is activity"
-      ],
-      "c": 1,
-      "e": "H⁺ concentration approximates activity only under sufficiently dilute conditions, using the usual conventions."
-    },
-    {
-      "uid": "en-16-046",
-      "q": "In the nitrogen cycle, nitrification converts:",
-      "opts": [
-        "Nitrates (NO3-) into nitrites (NO2-), then into dinitrogen (N2)",
-        "Ammonium (NH4+) into nitrite (NO2-) then into nitrate (NO3-)",
-        "Nitrate (NO3-) into atmospheric dinitrogen (N2)",
-        "Organic nitrogen into ammonium (NH4+), then into dinitrogen (N2)"
-      ],
-      "c": 1,
-      "e": "Nitrification is carried out by bacteria that oxidize ammonium into nitrite and then into nitrate, forms that are assimilable by plants but also potentially polluting for water bodies."
-    },
-    {
-      "uid": "en-16-047",
-      "q": "During the evaporation of seawater, water molecules containing the light isotope ¹⁶O:",
-      "opts": [
-        "Have exactly the same volatility as molecules containing ¹⁸O",
-        "Evaporate less readily because they are slightly heavier",
-        "Evaporate preferentially, because they are slightly more volatile",
-        "Evaporate at the same rate as those with ¹⁸O because their mass is identical"
-      ],
-      "c": 2,
-      "e": "Lighter water molecules (H2¹⁶O) evaporate preferentially during kinetic isotopic fractionation: the water vapor produced is depleted in ¹⁸O relative to the source ocean."
-    },
-    {
-      "uid": "en-16-048",
-      "q": "The hardness of water (\"hard\" water versus \"soft\" water) is mainly related to its content of:",
-      "opts": [
-        "Dissolved calcium (Ca2+) and magnesium (Mg2+) ions",
-        "Dissolved chloride (Cl⁻) and sodium (Na⁺) ions",
-        "Dissolved nitrate and phosphate (PO₄³⁻) ions",
-        "Dissolved organic matter (humic and fulvic acids)"
-      ],
-      "c": 0,
-      "e": "Hard water is rich in Ca2+ and Mg2+, often derived from the dissolution of limestones or dolomites traversed by groundwater."
-    },
-    {
-      "uid": "en-16-049",
-      "q": "A heavy metal such as lead (Pb) is considered toxic to living organisms mainly because it:",
-      "opts": [
-        "Promotes photosynthesis in exposed organisms",
-        "Disrupts essential biological functions",
-        "Increases plant photosynthesis",
-        "Replaces dissolved oxygen in water"
-      ],
-      "c": 1,
-      "e": "Heavy metals such as lead (or cadmium, mercury) interfere with essential biological processes by substituting for cations such as Ca2+ or Zn2+, which explains their toxicity even at low doses."
-    },
-    {
-      "uid": "en-16-050",
-      "q": "In geochemical exploration, a \"geochemical anomaly\" refers to:",
-      "opts": [
-        "A systematic measurement error in the analytical laboratory",
-        "A rock whose isotopic age clearly differs from that of neighboring terrain",
-        "A concentration of an element clearly above the local geochemical background",
-        "An analytical error above the laboratory detection limit"
-      ],
-      "c": 2,
-      "e": "The geochemical background corresponds to the \"normal\" concentrations of a region; an anomaly (significantly higher concentration) guides mineral exploration toward potentially mineralized zones."
-    }
-  ],
-  "2": [
     {
       "uid": "en-16-051",
       "q": "The CIA index (Chemical Index of Alteration) is used to assess:",
@@ -1820,6 +1615,186 @@ QDB_EN[16] = {
   ],
   "3": [
     {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 13,
+      "uid": "en-16-014",
+      "q": "U-Pb isotopic analysis on zircon is robust because:",
+      "opts": [
+        "Zircon is a common mineral present in nearly all types of igneous rocks",
+        "Zircon incorporates lead and rejects initial uranium",
+        "Zircon takes up uranium with little initial lead",
+        "The half-life of ²³⁸U is extremely short compared to the age of the oldest known terrestrial rocks"
+      ],
+      "c": 2,
+      "e": "Zircon's high closure temperature (>900°C) preserves the U-Pb system even through granulite-facies metamorphism — enabling dating of events older than 4 Ga."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 14,
+      "uid": "en-16-015",
+      "q": "Neodymium isotope geochemistry (εNd) characterizes sediment sources because:",
+      "opts": [
+        "εNd measures the depositional temperature of the sediments at the time of formation",
+        "εNd does not vary significantly from one geological source to another",
+        "Contrasting isotope signatures of crustal and mantle-derived sources",
+        "Water temperature at the time of deposition"
+      ],
+      "c": 2,
+      "e": "Sm-Nd coupling (TDM model age) dates continental crust and traces sediment provenance — combined with εSr, it maps source tectonic provinces."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 20,
+      "uid": "en-16-021",
+      "q": "The thermodynamics of solid solutions in mineralogy is described by:",
+      "opts": [
+        "Darcy's law or Fick's law, depending on sample porosity",
+        "Ideal mixing and nonideal interactions",
+        "Raoult's law for all solutions, whether perfectly ideal or non-ideal",
+        "The Debye-Hückel model, originally developed for dilute aqueous electrolyte solutions"
+      ],
+      "c": 1,
+      "e": "Solid solutions such as pyroxene (Mg-Fe), plagioclase (An-Ab), and garnet (Pyr-Alm-Grs) require calibrated thermodynamic models for geothermobarometry."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 21,
+      "uid": "en-16-022",
+      "q": "The Re-Os dating method is particularly useful for:",
+      "opts": [
+        "Date the emplacement of rock salt deposits and reef limestones",
+        "Date recent charcoal and shells younger than 50,000 years",
+        "Carbonate sediments deposited in a shallow, well-oxygenated platform setting",
+        "Date notably molybdenite and some organic-rich sediments"
+      ],
+      "c": 3,
+      "e": "The ¹⁸⁷Re–¹⁸⁷Os system can date mineralization and, under suitable conditions, sediment deposition. Material selection and isotopic closure are essential."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 22,
+      "uid": "en-16-023",
+      "q": "The PHREEQC chemical speciation model can calculate:",
+      "opts": [
+        "Speciation and water–mineral equilibria under given conditions",
+        "The path and velocity of water according to permeability and topography",
+        "Aquifer permeability, determined from pumping tests carried out in the field",
+        "Stable isotopes present in water, without considering their chemical speciation"
+      ],
+      "c": 0,
+      "e": "PHREEQC (USGS) is the standard hydrochemical speciation software — used to model mineral dissolution/precipitation, reactive transport, and contamination."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 23,
+      "uid": "en-16-024",
+      "q": "Marine sediment geochemistry reveals paleo-oxygenation via:",
+      "opts": [
+        "Lead-isotope ratios and detrital zircon ages",
+        "Quartz grain size and degree of rounding",
+        "Magnetic susceptibility and seismic wave velocity",
+        "Redox elements and sulfur/carbon ratios"
+      ],
+      "c": 3,
+      "e": "Mo and V become enriched 10–1000× relative to oxic waters under euxinic (H₂S + anoxic) conditions — powerful tracers of paleo-oceanic redox state."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 24,
+      "uid": "en-16-025",
+      "q": "Fluid-inclusion geothermometry uses:",
+      "opts": [
+        "The color of the inclusions, interpreted with crystal size",
+        "Homogenization temperature interpreted with trapping pressure",
+        "The gas/liquid ratio of the inclusion, measured visually under an optical microscope with a heating stage",
+        "The isotopic composition of the inclusions, determined by high-resolution mass spectrometry"
+      ],
+      "c": 1,
+      "e": "Th gives a minimum T because trapping pressure can exceed saturated vapor pressure. Pressure correction gives the true formation temperature."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 25,
+      "uid": "en-16-026",
+      "q": "A positive Ce anomaly in Neoproterozoic marine sediments indicates:",
+      "opts": [
+        "Redox processes that require the analyzed phase to be specified",
+        "Enrichment in light rare earth elements relative to heavy rare earth elements in the spectrum analyzed",
+        "High salinity concentrating cerium, regardless of the phase",
+        "High temperature volatilizing cerium from surface water"
+      ],
+      "c": 0,
+      "e": "Under modern oxic conditions, Ce⁴⁺ is precipitated out (negative Ce anomaly in oxic seawater). Positive Ce anomalies indicate ancient anoxic oceans."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 27,
+      "uid": "en-16-028",
+      "q": "Platinum-group elements (PGE: Os, Ir, Pt, Pd) are enriched in:",
+      "opts": [
+        "Peraluminous granites rich in incompatible elements such as lithium, beryllium, and tin",
+        "Normal MORB basalts, formed by partial melting of a mantle depleted in incompatible elements",
+        "Certain fluvial sandstones and quartz-rich beach deposits",
+        "Reef-type mineralization in layered intrusions and at K-Pg anomalies"
+      ],
+      "c": 3,
+      "e": "PGE are strongly siderophile — enriched in Earth's core. Their concentration in layered intrusions (Bushveld = 80% of world Pt reserves) is fundamental. Detail: Reef-type mineralization in layered intrusions (Bushveld, Great Dyke) and at K-Pg (meteoritic) anomalies."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 28,
+      "uid": "en-16-029",
+      "q": "The AFC (Assimilation-Fractional Crystallization) model of DePaolo (1981) is modeled through:",
+      "opts": [
+        "Equations coupling partial melting and mantle degassing to predict volcanic plume height (ash, SO₂) and duration",
+        "Equations coupling fractional crystallization and crustal assimilation to predict isotopic (Sr, Nd) and geochemical evolution",
+        "Equations coupling thermal diffusion and fracturing to predict dike orientation (strike, dip) and spacing",
+        "Equations coupling crystal settling and compaction to predict rock density (g/cm³) and seismic velocity"
+      ],
+      "c": 1,
+      "e": "AFC (DePaolo 1981) explains magma hybridization: anomalous granites (high δ¹⁸O, negative εNd) reveal crustal contamination during ascent."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 29,
+      "uid": "en-16-030",
+      "q": "Rare-earth-element geochemistry in modern ocean water shows:",
+      "opts": [
+        "Highest contents at the surface and a steady decrease to the seafloor",
+        "Uniform contents from surface to seafloor and from one ocean to another",
+        "Depth-related enrichment and redox-sensitive fractionation",
+        "Patterns identical to those of average shale (PAAS)"
+      ],
+      "c": 2,
+      "e": "REE in seawater trace sources (terrigenous, hydrothermal), biogeochemical processes (scavenging), and water-sediment exchange — tracers of paleocirculation."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 36,
+      "uid": "en-16-037",
+      "q": "The geochemistry of glass inclusions in MORB olivine allows constraints on:",
+      "opts": [
+        "The spreading rate of the ridge and the depth of the ocean",
+        "Melt compositions and volatiles before part of the degassing",
+        "The composition of the mantle source without accounting for dissolved volatile elements",
+        "The age of the trapped magma, determined from radiogenic isotopes present in the inclusion"
+      ],
+      "c": 1,
+      "e": "Glass inclusions protect magmatic volatiles from decompression — they reveal H₂O (0.1–3%) and CO₂ (100–3000 ppm) contents impossible to measure in degassed lavas."
+    },
+    {
       "uid": "en-16-061",
       "q": "A conservative two-end-member mixing model, applied to a hydrogeological system, assumes that:",
       "opts": [
@@ -1941,6 +1916,126 @@ QDB_EN[16] = {
     }
   ],
   "4": [
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 30,
+      "uid": "en-16-031",
+      "q": "The debate over the 'late veneer' (late addition) of siderophile elements to Earth concerns:",
+      "opts": [
+        "The age and rate of continental crust differentiation in the Archean",
+        "The composition and thickness of the atmosphere before the Moon formed",
+        "The origin and amount of siderophile material added after core formation",
+        "Whether the composition of the late veneer is strictly identical to that of the lunar mantle sampled by Apollo"
+      ],
+      "c": 2,
+      "e": "The standard model predicts a PGE-depleted mantle from core segregation — the observed excess requires 0.5% by mass of chondritic material added late."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 31,
+      "uid": "en-16-032",
+      "q": "Hf-W isotope geochemistry (¹⁸²Hf-¹⁸²W, t½=8.9 Ma) constrains:",
+      "opts": [
+        "The crystallization age of zircons found in the oldest known crustal rocks",
+        "The present-day chemical composition of the mantle, determined from hot-spot basalts",
+        "The chronology of core-mantle segregation within the first 30–50 Ma of Earth's history",
+        "The eruption age of the major continental and oceanic large igneous provinces"
+      ],
+      "c": 2,
+      "e": "¹⁸²Hf is lithophile (stays in the mantle); ¹⁸²W concentrates in the core. The excess ¹⁸²W in the mantle records the timing of Earth's core formation."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 32,
+      "uid": "en-16-033",
+      "q": "Modeling the long-term geochemical carbon cycle (GEOCARB III) is sensitive to:",
+      "opts": [
+        "Tides, swell and lagoon exchanges",
+        "Degassing, weathering and reservoir exchanges",
+        "Magnetic reversals, solar wind and auroras",
+        "Seasonal cycles, weather and urban exchanges"
+      ],
+      "c": 1,
+      "e": "GEOCARB III integrates silicate weathering, volcanism, vegetation evolution, and tectonics — each parameter introduces major uncertainty into CO₂ reconstructions."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 33,
+      "uid": "en-16-034",
+      "q": "The geochemistry of primitive lavas (Mg# > 70, Ni > 300 ppm) makes it possible to constrain:",
+      "opts": [
+        "The duration of lava transport at the surface, limiting the effects of relief and weather",
+        "The composition of the crust the magma passed through during its ascent to the surface",
+        "Mantle-source properties, reducing but not excluding differentiation and alteration effects",
+        "The precise emplacement age of the magma chamber associated with these primitive lavas"
+      ],
+      "c": 2,
+      "e": "A primitive composition is not necessarily a primary melt. Crystal accumulation, mixing and secondary modification must be assessed."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 34,
+      "uid": "en-16-035",
+      "q": "The fundamental uncertainty in high-precision isotope geochemistry lies in:",
+      "opts": [
+        "Instrumental and natural isotopic fractionation, procedural blanks, and reference standards",
+        "The grain size of powders, their color, and their apparent density before dissolution",
+        "The latitude of the laboratory, atmospheric pressure, and the sampling season",
+        "The number of minerals in the rock, their hardness, and crystallization order"
+      ],
+      "c": 0,
+      "e": "High-precision TIMS/MC-ICP-MS analyses require rigorous corrections for instrumental fractionation, blanks < 1 pg for Re-Os, and traceable international standards."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 35,
+      "uid": "en-16-036",
+      "q": "What does the presence of mass-independent Δ³³S signatures in Precambrian sulfides suggest?",
+      "opts": [
+        "The presence of active sulfate-reducing life in the Precambrian oceans of that period",
+        "Abnormally high atmospheric pressure throughout the early Precambrian",
+        "Evidence of photochemical processes in a very low-oxygen atmosphere",
+        "The total absence of volcanic activity on Earth throughout the entire Precambrian"
+      ],
+      "c": 2,
+      "e": "MIF-S signatures help constrain atmospheric oxygenation and sulfur cycling. Their production and preservation depend on several conditions; alone they do not prove a unique atmospheric state."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 37,
+      "uid": "en-16-038",
+      "q": "The critique of the Sm-Nd system for dating mafic rocks concerns:",
+      "opts": [
+        "The total absence of measurable variation in the ¹⁴⁷Sm/¹⁴⁴Nd ratio between samples analyzed",
+        "The abnormally short half-life of the ¹⁴⁷Sm isotope compared to other isotopic chronometers",
+        "The excessive geochemical similarity between samarium and neodymium in silicate minerals",
+        "The possible mobility of Sm and Nd during metamorphism, which can disturb isochrons"
+      ],
+      "c": 3,
+      "e": "Sm-Nd isochrons can be disturbed by alteration, metamorphism, and sampling bias — they must be interpreted cautiously in strongly metamorphosed settings."
+    },
+    {
+      "tid": 16,
+      "lvl": 0,
+      "idx": 39,
+      "uid": "en-16-040",
+      "q": "The paradox between MORB composition and primitive mantle composition indicates:",
+      "opts": [
+        "Chemical homogeneity of the mantle since the Archean",
+        "Mantle heterogeneity and chemically distinct source regions",
+        "That MORB is systematically contaminated by assimilation of the continental crust it passes through",
+        "A common source for MORB and ocean island basalts"
+      ],
+      "c": 1,
+      "e": "Mantle heterogeneity (HIMU, EM1, EM2, DMM, FOZO reservoirs) is mapped through Sr-Nd-Pb-Hf isotopes in basalts — a memory of crustal recycling over billions of years."
+    },
     {
       "uid": "en-16-071",
       "q": "What effect can iron fertilization have in some oceanic HNLC regions?",

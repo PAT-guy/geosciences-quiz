@@ -272,13 +272,13 @@ QDB[3] = {
       "uid": "fr-03-023",
       "q": "La méthode d'Arps pour le déclin de production : b=0 donne :",
       "opts": [
-        "Déclin hyperbolique (0<b<1), courbure variable entre l'exponentiel et l'harmonique",
+        "Déclin hyperbolique (0 < b < 1), courbure variable entre l'exponentiel et l'harmonique",
         "Déclin harmonique (b=1), le plus lent des trois régimes de déclin d'Arps",
         "Déclin linéaire, non prévu par le modèle d'Arps qui suppose une décroissance en loi de puissance",
         "Déclin exponentiel (q=qi×exp(-Dt)), le régime le plus rapide des trois cas d'Arps"
       ],
       "c": 3,
-      "e": "Arps : b=0 → exponentiel (q=qi×e^(-Dt)), b=1 → harmonique, 0<b<1 → hyperbolique."
+      "e": "Arps : b=0 → exponentiel (q=qi×e^(-Dt)), b=1 → harmonique, 0 < b < 1 → hyperbolique."
     },
     {
       "uid": "fr-03-024",
@@ -954,13 +954,13 @@ QDB_EN[3] = {
       "uid": "en-03-023",
       "q": "In Arps' method for production decline, b=0 gives:",
       "opts": [
-        "Hyperbolic decline (0<b<1), with variable curvature between exponential and harmonic",
+        "Hyperbolic decline (0 < b < 1), with variable curvature between exponential and harmonic",
         "Harmonic decline (b=1), the slowest of the three Arps decline regimes",
         "Linear decline, not predicted by the Arps model, which assumes a power-law decrease",
         "Exponential decline (q=qi×exp(-Dt)), the fastest of the three Arps cases"
       ],
       "c": 3,
-      "e": "Arps: b=0 → exponential (q=qi×e^(-Dt)), b=1 → harmonic, 0<b<1 → hyperbolic."
+      "e": "Arps: b=0 → exponential (q=qi×e^(-Dt)), b=1 → harmonic, 0 < b < 1 → hyperbolic."
     },
     {
       "tid": 3,

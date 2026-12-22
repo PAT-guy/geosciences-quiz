@@ -68,11 +68,34 @@ async function open(t, { saved, raw, lang, url = site, init, clock } = {}) {
 const stored = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('geo_state')));
 // Clique sur la bonne réponse ou sur un distracteur de la question affichée.
 async function reply(page, right = true) {
+  const kind = await page.evaluate(() => state.cur.qs[state.cur.idx].type);
+  if (kind) return replyExercise(page, kind, right);
   const index = await page.evaluate((right) => {
     const { qs, idx } = state.cur;
     return right ? qs[idx].c : (qs[idx].c + 1) % 4;
   }, right);
   await page.locator('#opts .obt').nth(index).click();
+}
+async function replyExercise(page, kind, right) {
+  const exam = await page.evaluate(() => state.cur.mode === 'exam');
+  if (kind === 'num') {
+    const sol = await page.evaluate(() => state.cur.qs[state.cur.idx].sol);
+    await page.locator('#format-number').fill(String(right ? sol : sol * 3).replace('.', ','));
+  } else if (kind === 'ordre') {
+    const rows = page.locator('.fmt-order li');
+    const items = await page.evaluate(() => state.cur.qs[state.cur.idx].items);
+    // Tri par déplacements successifs, avec les boutons que voit l'utilisateur.
+    if (right)
+      for (let target = 0; target < items.length; target++) {
+        const texts = await rows.locator('span').allTextContents();
+        for (let at = texts.indexOf(items[target]); at > target; at--) await rows.nth(at).locator('button').first().click();
+      }
+    else if (exam) { await rows.nth(0).locator('button').nth(1).click(); await rows.nth(1).locator('button').first().click(); }
+  } else {
+    const count = await page.locator('.fmt-pair').count();
+    for (let i = 0; i < count; i++) await page.locator('.fmt-pair select').nth(i).selectOption(String(right ? i : (i + 1) % count));
+  }
+  if (!exam) await page.locator('#format-submit').click();
 }
 const refuseStorage = () => {
   const write = Storage.prototype.setItem;
@@ -110,7 +133,7 @@ describe('quiz', { concurrency: 4 }, () => {
 
   test('le corrigé affiché désigne la bonne réponse et bloque un second clic', async (t) => {
     const { page } = await open(t);
-    await page.evaluate(() => startTheme(3));
+    await page.evaluate(() => startQuizWith(questionList(QDB).filter((q) => !q.type).slice(0, 5), 'express', 'Test'));
     await reply(page, false);
     const right = await page.evaluate(() => state.cur.qs[0].opts[state.cur.qs[0].c]);
     assert.ok((await page.locator('.obt.correct').textContent()).includes(right));
@@ -128,6 +151,83 @@ describe('quiz', { concurrency: 4 }, () => {
     await page.locator('.sm2-rating button').first().click();
     const hard = (await stored(page)).sm2['fr-00-002'];
     assert.ok(hard.interval < good.interval);
+  });
+});
+
+describe('exercices', { concurrency: 4 }, () => {
+  for (const lang of ['fr', 'en'])
+    test(`tous les exercices s’affichent et se corrigent (${lang})`, async (t) => {
+      const { page } = await open(t, { lang });
+      await page.waitForFunction((lang) => state.lang === lang, lang);
+      const total = await page.evaluate(() => {
+        startQuizWith(exercisePool(''), 'exercices', 'Test');
+        return state.cur.qs.length;
+      });
+      assert.ok(total >= 80, `${total} exercices`);
+      for (let i = 0; i < total; i++) {
+        const uid = await page.evaluate(() => state.cur.qs[state.cur.idx].uid);
+        assert.doesNotMatch(await page.locator('#q-area').textContent(), /undefined|NaN|\{\w+\}/, uid);
+        await reply(page, i % 2 === 0);
+        assert.ok(await page.evaluate((right) => document.getElementById('expl').classList.contains(right ? 'success' : 'review'), i % 2 === 0), uid);
+        assert.doesNotMatch(await page.locator('#expl').textContent(), /undefined|NaN|\{\w+\}/, uid);
+        await page.locator('#next-btn').click();
+      }
+      assert.equal(await page.locator('#r-score').textContent(), `${Math.ceil(total / 2)}/${total}`);
+      // Les erreurs gardent leur énoncé, valeurs du calcul comprises, après rechargement.
+      const before = await page.evaluate(() => state.errors.map((e) => [e.uid, e.q, e.wrongText, correctText(e)]));
+      await page.reload();
+      assert.deepEqual(await page.evaluate(() => state.errors.map((e) => [e.uid, e.q, e.wrongText, correctText(e)])), before);
+      await page.evaluate(() => { go('errors'); buildErrors(1000); });
+      assert.equal(await page.locator('.err-item').count(), before.length);
+      assert.doesNotMatch(await page.locator('#err-list').textContent(), /undefined|NaN/);
+      await page.evaluate(() => { go('flash'); generateFlashErrors(); });
+      assert.doesNotMatch(await page.locator('#fc-area').textContent(), /undefined|NaN/);
+    });
+
+  test('la page Exercices lance une série du format choisi', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => go('exercices'));
+    await page.locator('.exercise-kind[data-kind="num"]').click();
+    assert.deepEqual(await page.evaluate(() => [...new Set(state.cur.qs.map((q) => q.type))]), ['num']);
+    assert.ok(await page.locator('#format-submit').isDisabled());
+    await page.locator('#format-number').fill('abc');
+    assert.ok(await page.locator('#format-submit').isDisabled());
+  });
+
+  test('un examen accepte les exercices et retrouve une réponse déjà donnée', async (t) => {
+    const { page, dialogs } = await open(t);
+    await page.evaluate(() => {
+      go('exam');
+      startExam();
+      const pick = (type) => questionList(QDB).find((q) => q.type === type);
+      state.cur.qs = [pick('num'), pick('ordre'), pick('assoc')].map(shuffleOptions);
+      renderQ();
+    });
+    for (let i = 0; i < 3; i++) {
+      await reply(page);
+      if (i < 2) await page.getByRole('button', { name: 'Suivante', exact: true }).click();
+    }
+    await page.getByLabel('Question', { exact: true }).selectOption('0');
+    assert.notEqual(await page.locator('#format-number').inputValue(), '');
+    await page.getByLabel('Question', { exact: true }).selectOption('2');
+    await page.getByRole('button', { name: 'Terminer' }).click();
+    assert.match(dialogs.at(-1), /sans réponse : 0/);
+    assert.equal(await page.locator('#r-score').textContent(), '3/3');
+  });
+
+  test('une réponse fausse ouvre le cours sans interrompre le quiz', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => startQuizWith([{ ...questionList(QDB).find((q) => q.uid === 'fr-05-801') }], 'express', 'Test'));
+    await reply(page, false);
+    await page.getByRole('button', { name: '📖 Revoir le cours' }).click();
+    assert.match(await page.locator('#course-body').textContent(), /Darcy/);
+    await page.getByRole('button', { name: 'Voir toute la fiche' }).click();
+    assert.ok(await page.locator('#course-body h4').count() > 1);
+    await page.keyboard.press('Escape');
+    assert.ok(await page.locator('#next-btn').isVisible());
+    await page.evaluate(() => startQuizWith([{ ...QDB[0][0][0], tid: 0, lvl: 0 }], 'express', 'Test'));
+    await reply(page);
+    assert.equal(await page.locator('.course-btn').count(), 0);
   });
 });
 
@@ -173,7 +273,7 @@ describe('historique des erreurs', { concurrency: 4 }, () => {
   test('plus de 30 erreurs sont conservées et s’affichent par tranches', async (t) => {
     const { page } = await open(t);
     await page.evaluate(() => {
-      const all = questionList(QDB).slice(0, 120);
+      const all = questionList(QDB).filter((q) => !q.type).slice(0, 120);
       all.forEach((q) => recordAnswer(q, (q.c + 1) % 4, false));
       save();
     });
@@ -192,7 +292,10 @@ describe('historique des erreurs', { concurrency: 4 }, () => {
     const { page } = await open(t);
     const [saved, size] = await page.evaluate(() => {
       for (const bank of [QDB, QDB_EN])
-        questionList(bank).forEach((q) => recordAnswer(q, (q.c + 1) % 4, false));
+        questionList(bank).forEach((q) => {
+          const wrong = q.type === 'num' ? '1' : q.type ? (q.items || q.pairs).map(() => 0) : (q.c + 1) % 4;
+          recordAnswer(q, wrong, false);
+        });
       return [save(), localStorage.getItem('geo_state').length];
     });
     assert.equal(saved, true);

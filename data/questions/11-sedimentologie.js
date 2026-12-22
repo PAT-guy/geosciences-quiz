@@ -25,18 +25,6 @@ QDB[11] = {
       "e": "La face amont est douce, la face aval raide — elles indiquent le sens d'écoulement du courant."
     },
     {
-      "uid": "fr-11-003",
-      "q": "La compaction mécanique d'un sédiment argileux est maximale :",
-      "opts": [
-        "À grande profondeur (>5 km), lorsque la compaction chimique par pression-dissolution prend le relais",
-        "Avant même le dépôt du sédiment, dès sa mise en suspension dans la colonne d'eau",
-        "Lors des épisodes d'émersion, quand le sédiment est exposé à l'altération météorique",
-        "Dans les premiers centaines de mètres d'enfouissement où la porosité chute de ~70% à ~30%"
-      ],
-      "c": 3,
-      "e": "L'argile fraîche a une porosité de 70–80% ; la compaction mécanique la réduit à 30–40% dans les premiers kilomètres."
-    },
-    {
       "uid": "fr-11-004",
       "q": "Un sédiment bioclastique est composé principalement de :",
       "opts": [
@@ -59,6 +47,92 @@ QDB[11] = {
       ],
       "c": 0,
       "e": "Le prodelta (zone la plus distale) reçoit les sédiments les plus fins ; le delta front est actif ; la plaine deltaïque est subaérienne. Précision : La plaine deltaïque (delta plain), le front deltaïque (delta front) et le prodelta."
+    },
+    {
+      "uid": "fr-11-013",
+      "q": "Un courant d'eau transporte les particules détritiques selon trois modes principaux, classés selon la taille des grains :",
+      "opts": [
+        "La dissolution, la précipitation et l'évaporation",
+        "Le charriage, la saltation et la suspension",
+        "La compaction, la cimentation et la dissolution",
+        "L'érosion, la diagenèse et la lithification"
+      ],
+      "c": 1,
+      "e": "Le charriage déplace les grains grossiers par roulement/glissement au fond, la saltation par bonds successifs, et la suspension transporte les particules fines dans la masse d'eau. Précision : Le charriage (traction), la saltation et la suspension."
+    },
+    {
+      "uid": "fr-11-014",
+      "q": "Une roche sédimentaire détritique (ou clastique) se forme principalement par :",
+      "opts": [
+        "La précipitation chimique directe de minéraux dissous dans l'eau de mer",
+        "L'accumulation et la cimentation de fragments de roches ou minéraux préexistants",
+        "La cristallisation des minéraux d’un magma refroidi en profondeur",
+        "La recristallisation sous pression et température élevées"
+      ],
+      "c": 1,
+      "e": "Les roches détritiques (grès, argilites, conglomérats) résultent de l'érosion, du transport puis du dépôt et de la cimentation de débris de roches antérieures."
+    },
+    {
+      "uid": "fr-11-015",
+      "q": "Selon le principe de superposition énoncé par Nicolas Sténon, dans une série sédimentaire non déformée :",
+      "opts": [
+        "Les couches les plus anciennes se trouvent à la base, les plus récentes au sommet",
+        "Les couches les plus récentes se trouvent à la base, les plus anciennes au sommet",
+        "Les couches les plus épaisses se trouvent à la base, les plus minces au sommet",
+        "Toutes les couches d'une série se sont déposées simultanément"
+      ],
+      "c": 0,
+      "e": "Le principe de superposition (Sténon, 1669) postule que dans une série sédimentaire non perturbée, chaque couche est plus jeune que celle sur laquelle elle repose."
+    },
+    {
+      "uid": "fr-11-019",
+      "q": "Les roches sédimentaires sont classiquement réparties en trois grandes familles selon leur origine :",
+      "opts": [
+        "Détritiques, biochimiques et chimiques",
+        "Ignées, métamorphiques et détritiques",
+        "Volcaniques, plutoniques et détritiques",
+        "Carbonatées, silicatées et métamorphiques"
+      ],
+      "c": 0,
+      "e": "On distingue les roches détritiques (débris de roches), biochimiques (issues d'organismes, ex. calcaire coquillier) et chimiques (précipitation directe, ex. évaporites)."
+    },
+    {
+      "uid": "fr-11-020",
+      "q": "L'ordre correct des grandes étapes du cycle sédimentaire est :",
+      "opts": [
+        "Diagenèse, transport, érosion, dépôt",
+        "Dépôt, érosion, transport, diagenèse",
+        "Érosion, transport, dépôt, diagenèse",
+        "Transport, diagenèse, érosion, dépôt"
+      ],
+      "c": 2,
+      "e": "Le cycle sédimentaire suit la séquence érosion (altération et arrachement des matériaux) puis transport, dépôt (sédimentation) et enfin diagenèse (transformation en roche)."
+    },
+    {
+      "uid": "fr-11-021",
+      "q": "Les roches évaporitiques (comme le gypse ou le sel gemme) se forment par :",
+      "opts": [
+        "La précipitation de sels dans une eau qui s’évapore",
+        "L'accumulation de débris de coquilles dans un lagon peu profond",
+        "Le refroidissement d'une lave basaltique au contact de l'eau de mer",
+        "La fonte de glaciers continentaux libérant des sédiments fins"
+      ],
+      "c": 0,
+      "e": "Dans un bassin confiné (lagune, mer épicontinentale) soumis à une forte évaporation, la concentration en sels dissous augmente jusqu'à saturation, provoquant la précipitation séquentielle de carbonates, gypse puis halite."
+    }
+  ],
+  "1": [
+    {
+      "uid": "fr-11-003",
+      "q": "La compaction mécanique d'un sédiment argileux est maximale :",
+      "opts": [
+        "À grande profondeur (>5 km), lorsque la compaction chimique par pression-dissolution prend le relais",
+        "Avant même le dépôt du sédiment, dès sa mise en suspension dans la colonne d'eau",
+        "Lors des épisodes d'émersion, quand le sédiment est exposé à l'altération météorique",
+        "Dans les premiers centaines de mètres d'enfouissement où la porosité chute de ~70% à ~30%"
+      ],
+      "c": 3,
+      "e": "L'argile fraîche a une porosité de 70–80% ; la compaction mécanique la réduit à 30–40% dans les premiers kilomètres."
     },
     {
       "uid": "fr-11-006",
@@ -121,68 +195,6 @@ QDB[11] = {
       "e": "Les faciès intertidaux présentent des rides en chevrons (herringbone), des fentes de dessiccation et des alternances émersion/submersion. Précision : Une double direction de courant (flot et jusant) avec rides bidirectionnelles et émersions périodiques."
     },
     {
-      "uid": "fr-11-011",
-      "q": "Quelle morphologie est typique d’un delta dominé par les vagues ?",
-      "opts": [
-        "Des distributaires multiples en éventail, typiques des deltas dominés par les apports fluviatiles",
-        "Des dépôts de marée organisés en prismes tidaux, caractéristiques des deltas dominés par la marée",
-        "Des morphologies progradantes avec barres littorales et dépôts parallèles au rivage",
-        "Des lobes turbiditiques en eau profonde, alimentés par des chenaux au-delà du talus continental"
-      ],
-      "c": 2,
-      "e": "Les deltas dominés par les vagues (ex. Nil, Danube) développent des morphologies cuspidées avec dispersion des sédiments parallèlement au rivage."
-    },
-    {
-      "uid": "fr-11-012",
-      "q": "Les nodules de manganèse des grands fonds se forment par :",
-      "opts": [
-        "Des éruptions volcaniques sous-marines directes, déposant Mn et Fe par retombée immédiate",
-        "Une concentration active du manganèse par des organismes benthiques filtreurs spécialisés",
-        "Une simple compaction sédimentaire concentrant progressivement les oxydes de manganèse détritiques",
-        "Des précipitations hydrogénétiques depuis l’eau de mer et/ou diagénétiques depuis les eaux interstitielles"
-      ],
-      "c": 3,
-      "e": "La contribution de chaque processus varie selon les nodules et le milieu."
-    }
-  ],
-  "1": [
-    {
-      "uid": "fr-11-013",
-      "q": "Un courant d'eau transporte les particules détritiques selon trois modes principaux, classés selon la taille des grains :",
-      "opts": [
-        "La dissolution, la précipitation et l'évaporation",
-        "Le charriage, la saltation et la suspension",
-        "La compaction, la cimentation et la dissolution",
-        "L'érosion, la diagenèse et la lithification"
-      ],
-      "c": 1,
-      "e": "Le charriage déplace les grains grossiers par roulement/glissement au fond, la saltation par bonds successifs, et la suspension transporte les particules fines dans la masse d'eau. Précision : Le charriage (traction), la saltation et la suspension."
-    },
-    {
-      "uid": "fr-11-014",
-      "q": "Une roche sédimentaire détritique (ou clastique) se forme principalement par :",
-      "opts": [
-        "La précipitation chimique directe de minéraux dissous dans l'eau de mer",
-        "L'accumulation et la cimentation de fragments de roches ou minéraux préexistants",
-        "La cristallisation des minéraux d’un magma refroidi en profondeur",
-        "La recristallisation sous pression et température élevées"
-      ],
-      "c": 1,
-      "e": "Les roches détritiques (grès, argilites, conglomérats) résultent de l'érosion, du transport puis du dépôt et de la cimentation de débris de roches antérieures."
-    },
-    {
-      "uid": "fr-11-015",
-      "q": "Selon le principe de superposition énoncé par Nicolas Sténon, dans une série sédimentaire non déformée :",
-      "opts": [
-        "Les couches les plus anciennes se trouvent à la base, les plus récentes au sommet",
-        "Les couches les plus récentes se trouvent à la base, les plus anciennes au sommet",
-        "Les couches les plus épaisses se trouvent à la base, les plus minces au sommet",
-        "Toutes les couches d'une série se sont déposées simultanément"
-      ],
-      "c": 0,
-      "e": "Le principe de superposition (Sténon, 1669) postule que dans une série sédimentaire non perturbée, chaque couche est plus jeune que celle sur laquelle elle repose."
-    },
-    {
       "uid": "fr-11-016",
       "q": "Une rivière à chenaux tressés (braided river), par opposition à une rivière méandriforme, se caractérise par :",
       "opts": [
@@ -217,42 +229,6 @@ QDB[11] = {
       ],
       "c": 2,
       "e": "Le till est un diamicton non trié (mal classé), transporté et déposé directement par la glace, sans action de tri par l'eau, contrairement aux dépôts fluvioglaciaires stratifiés."
-    },
-    {
-      "uid": "fr-11-019",
-      "q": "Les roches sédimentaires sont classiquement réparties en trois grandes familles selon leur origine :",
-      "opts": [
-        "Détritiques, biochimiques et chimiques",
-        "Ignées, métamorphiques et détritiques",
-        "Volcaniques, plutoniques et détritiques",
-        "Carbonatées, silicatées et métamorphiques"
-      ],
-      "c": 0,
-      "e": "On distingue les roches détritiques (débris de roches), biochimiques (issues d'organismes, ex. calcaire coquillier) et chimiques (précipitation directe, ex. évaporites)."
-    },
-    {
-      "uid": "fr-11-020",
-      "q": "L'ordre correct des grandes étapes du cycle sédimentaire est :",
-      "opts": [
-        "Diagenèse, transport, érosion, dépôt",
-        "Dépôt, érosion, transport, diagenèse",
-        "Érosion, transport, dépôt, diagenèse",
-        "Transport, diagenèse, érosion, dépôt"
-      ],
-      "c": 2,
-      "e": "Le cycle sédimentaire suit la séquence érosion (altération et arrachement des matériaux) puis transport, dépôt (sédimentation) et enfin diagenèse (transformation en roche)."
-    },
-    {
-      "uid": "fr-11-021",
-      "q": "Les roches évaporitiques (comme le gypse ou le sel gemme) se forment par :",
-      "opts": [
-        "La précipitation de sels dans une eau qui s’évapore",
-        "L'accumulation de débris de coquilles dans un lagon peu profond",
-        "Le refroidissement d'une lave basaltique au contact de l'eau de mer",
-        "La fonte de glaciers continentaux libérant des sédiments fins"
-      ],
-      "c": 0,
-      "e": "Dans un bassin confiné (lagune, mer épicontinentale) soumis à une forte évaporation, la concentration en sels dissous augmente jusqu'à saturation, provoquant la précipitation séquentielle de carbonates, gypse puis halite."
     },
     {
       "uid": "fr-11-022",
@@ -364,6 +340,30 @@ QDB[11] = {
     }
   ],
   "2": [
+    {
+      "uid": "fr-11-011",
+      "q": "Quelle morphologie est typique d’un delta dominé par les vagues ?",
+      "opts": [
+        "Des distributaires multiples en éventail, typiques des deltas dominés par les apports fluviatiles",
+        "Des dépôts de marée organisés en prismes tidaux, caractéristiques des deltas dominés par la marée",
+        "Des morphologies progradantes avec barres littorales et dépôts parallèles au rivage",
+        "Des lobes turbiditiques en eau profonde, alimentés par des chenaux au-delà du talus continental"
+      ],
+      "c": 2,
+      "e": "Les deltas dominés par les vagues (ex. Nil, Danube) développent des morphologies cuspidées avec dispersion des sédiments parallèlement au rivage."
+    },
+    {
+      "uid": "fr-11-012",
+      "q": "Les nodules de manganèse des grands fonds se forment par :",
+      "opts": [
+        "Des éruptions volcaniques sous-marines directes, déposant Mn et Fe par retombée immédiate",
+        "Une concentration active du manganèse par des organismes benthiques filtreurs spécialisés",
+        "Une simple compaction sédimentaire concentrant progressivement les oxydes de manganèse détritiques",
+        "Des précipitations hydrogénétiques depuis l’eau de mer et/ou diagénétiques depuis les eaux interstitielles"
+      ],
+      "c": 3,
+      "e": "La contribution de chaque processus varie selon les nodules et le milieu."
+    },
     {
       "uid": "fr-11-031",
       "q": "La porosité secondaire d'un réservoir sédimentaire résulte de :",
@@ -970,7 +970,6 @@ QDB[11] = {
     }
   ]
 };
-
 QDB_EN[11] = {
   "0": [
     {
@@ -1006,21 +1005,6 @@ QDB_EN[11] = {
     {
       "tid": 11,
       "lvl": 0,
-      "idx": 2,
-      "uid": "en-11-003",
-      "q": "Mechanical compaction of a clay sediment is maximal:",
-      "opts": [
-        "At great depth (>5 km), when chemical compaction by pressure solution takes over",
-        "Even before the sediment is deposited, as soon as it enters suspension in the water column",
-        "During emersion episodes, when the sediment is exposed to weathering",
-        "In the first few hundred meters of burial, where porosity drops from ~70% to ~30%"
-      ],
-      "c": 3,
-      "e": "Fresh clay has a porosity of 70–80%; mechanical compaction reduces it to 30–40% within the first few kilometers."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
       "idx": 3,
       "uid": "en-11-004",
       "q": "A bioclastic sediment is composed mainly of:",
@@ -1047,6 +1031,95 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "The prodelta (the most distal zone) receives the finest sediments; the delta front is active; the delta plain is subaerial."
+    },
+    {
+      "uid": "en-11-041",
+      "q": "A water current transports detrital particles according to three main modes, classified according to grain size:",
+      "opts": [
+        "Dissolution, precipitation and evaporation",
+        "Bedload transport, saltation and suspension",
+        "Compaction, cementation and dissolution",
+        "Erosion, diagenesis and lithification"
+      ],
+      "c": 1,
+      "e": "Bedload transport (traction) moves coarse grains by rolling/sliding along the bottom, saltation moves them by successive hops, and suspension transports fine particles within the water column."
+    },
+    {
+      "uid": "en-11-042",
+      "q": "A detrital (or clastic) sedimentary rock forms mainly by:",
+      "opts": [
+        "The direct chemical precipitation of minerals dissolved in seawater",
+        "The accumulation and cementation of pre-existing rock fragments",
+        "The crystallization of minerals from a magma cooled at depth",
+        "Recrystallization of minerals under high pressure and temperature"
+      ],
+      "c": 1,
+      "e": "Detrital rocks (sandstones, mudstones, conglomerates) result from the erosion, transport, deposition and cementation of debris from pre-existing rocks."
+    },
+    {
+      "uid": "en-11-043",
+      "q": "According to the principle of superposition stated by Nicolas Steno, in an undeformed sedimentary series:",
+      "opts": [
+        "The oldest layers are found at the base, the youngest at the top",
+        "The youngest layers lie at the base, the oldest at the top",
+        "The thickest layers lie at the base, the thinnest at the top",
+        "All layers in a series were deposited simultaneously"
+      ],
+      "c": 0,
+      "e": "The principle of superposition (Steno, 1669) postulates that in an undisturbed sedimentary series, each layer is younger than the one it rests on."
+    },
+    {
+      "uid": "en-11-047",
+      "q": "Sedimentary rocks are classically divided into three main families according to their origin:",
+      "opts": [
+        "Detrital, biochemical and chemical",
+        "Igneous, metamorphic and detrital",
+        "Volcanic, plutonic and detrital",
+        "Carbonate, silicate and metamorphic"
+      ],
+      "c": 0,
+      "e": "A distinction is made between detrital rocks (rock debris), biochemical rocks (derived from organisms, e.g. shelly limestone) and chemical rocks (direct precipitation, e.g. evaporites)."
+    },
+    {
+      "uid": "en-11-048",
+      "q": "The correct order of the main stages of the sedimentary cycle is:",
+      "opts": [
+        "Diagenesis, transport, erosion, deposition",
+        "Deposition, erosion, transport, diagenesis",
+        "Erosion, transport, deposition, diagenesis",
+        "Transport, diagenesis, erosion, deposition"
+      ],
+      "c": 2,
+      "e": "The sedimentary cycle follows the sequence erosion (weathering and detachment of material), then transport, deposition (sedimentation) and finally diagenesis (transformation into rock)."
+    },
+    {
+      "uid": "en-11-049",
+      "q": "Evaporite rocks (such as gypsum or rock salt) form by:",
+      "opts": [
+        "The precipitation of salts from evaporating water",
+        "The accumulation of shell debris in a shallow, low-salinity lagoon",
+        "The cooling of basaltic lava in direct contact with seawater",
+        "The melting of continental glaciers, releasing fine clay sediments"
+      ],
+      "c": 0,
+      "e": "In a confined basin (lagoon, epicontinental sea) subject to intense evaporation, the concentration of dissolved salts increases up to saturation, causing the sequential precipitation of carbonates, gypsum and then halite."
+    }
+  ],
+  "1": [
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 2,
+      "uid": "en-11-003",
+      "q": "Mechanical compaction of a clay sediment is maximal:",
+      "opts": [
+        "At great depth (>5 km), when chemical compaction by pressure solution takes over",
+        "Even before the sediment is deposited, as soon as it enters suspension in the water column",
+        "During emersion episodes, when the sediment is exposed to weathering",
+        "In the first few hundred meters of burial, where porosity drops from ~70% to ~30%"
+      ],
+      "c": 3,
+      "e": "Fresh clay has a porosity of 70–80%; mechanical compaction reduces it to 30–40% within the first few kilometers."
     },
     {
       "tid": 11,
@@ -1081,21 +1154,6 @@ QDB_EN[11] = {
     {
       "tid": 11,
       "lvl": 0,
-      "idx": 7,
-      "uid": "en-11-008",
-      "q": "An olistostrome is:",
-      "opts": [
-        "A fossil reef built of colonial reef-building organisms preserved in life position",
-        "A laminated structure of chemical origin, formed by periodic precipitation of evaporite minerals",
-        "A stratified deposit of volcanic ash, emplaced by airfall during an eruption",
-        "A chaotic deposit of gravitationally slid blocks in a basin"
-      ],
-      "c": 3,
-      "e": "Olistostromes result from massive submarine gravity slides, producing a chaotic mixture of blocks in a fine-grained matrix. Detail: A chaotic deposit of gravitationally slid blocks in a basin (a mixture of blocks and matrix)."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
       "idx": 8,
       "uid": "en-11-009",
       "q": "Siliceous cementation in sandstones is mainly caused by:",
@@ -1107,81 +1165,6 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "Quartz diagenesis (dissolution–precipitation) and the transformation of smectite into illite release silica that cements the sandstone."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 9,
-      "uid": "en-11-010",
-      "q": "Stokes' law describes the settling velocity of a spherical particle by:",
-      "opts": [
-        "V = g × r × ρs, a simplified linear relation that ignores fluid viscosity",
-        "V = r × µ / ρf, an incorrect expression mixing radius and viscosity without the gravity term",
-        "V = g × (ρs−ρf) / µ, a relation that omits the dependence on the square of the particle radius",
-        "V = 2r²g(ρs−ρf) / 9µ, so settling velocity is proportional to the square of the particle radius"
-      ],
-      "c": 3,
-      "e": "Stokes' law explains why clays (r~1 µm) settle slowly and sands (r~100 µm) settle rapidly."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 10,
-      "uid": "en-11-011",
-      "q": "Eogenetic diagenesis differs from mesogenesis in that:",
-      "opts": [
-        "Shallow early alteration differs from burial diagenesis",
-        "Mesogenesis is systematically more recent in geological time than eogenesis",
-        "Deep, hot diagenesis that predates near-surface diagenesis",
-        "Mesogenesis operates precisely at the water-sediment interface, within the first few centimeters"
-      ],
-      "c": 0,
-      "e": "Eogenesis: 0–2 km, meteoric waters, aragonite → calcite dissolution. Mesogenesis: >2 km, advanced compaction, silica/carbonates."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 11,
-      "uid": "en-11-012",
-      "q": "The thermal subsidence of a post-rift passive basin follows:",
-      "opts": [
-        "A linear law of time, with subsidence progressing at a constant rate over the entire life of the basin",
-        "A decreasing exponential law, dominated by the rapid relaxation of tectonic stresses",
-        "A logarithmic law, reflecting a progressive slowdown unrelated to crustal cooling",
-        "Thermal relaxation toward limiting subsidence, often described by exponential terms"
-      ],
-      "c": 3,
-      "e": "In stretched-lithosphere post-rift models, cooling produces asymptotic subsidence. A √t law notably describes half-space cooling and is not a universal post-rift law."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 12,
-      "uid": "en-11-013",
-      "q": "Early carbonate cementation in marine sediments can indicate:",
-      "opts": [
-        "The arrival of acidic brines that favors dissolution of aragonitic shells",
-        "A burial depth greater than 5 km, where lithostatic pressure favors precipitation",
-        "A freshwater fluvial environment, favorable to the rapid precipitation of pedogenic calcite",
-        "The presence of biogenic methane, which favors the precipitation of authigenic carbonates"
-      ],
-      "c": 3,
-      "e": "MDAC (Methane-Derived Authigenic Carbonates) precipitate during the anaerobic oxidation of methane by archaea and sulfate-reducing bacteria."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 13,
-      "uid": "en-11-014",
-      "q": "Thermal maturation of organic matter is assessed by:",
-      "opts": [
-        "Clay grain size and color",
-        "The total sulfur content of the source rock and its associated organic matter",
-        "Vitrinite reflectance and biomarkers",
-        "Source-rock porosity and density"
-      ],
-      "c": 2,
-      "e": "Ro < 0.6% = immature; 0.6–1.3% = oil window; 1.3–2% = wet gas; >2% = dry gas. Detail: Vitrinite reflectance (%Ro) and biomarkers (hopanes, steranes)."
     },
     {
       "tid": 11,
@@ -1216,21 +1199,6 @@ QDB_EN[11] = {
     {
       "tid": 11,
       "lvl": 0,
-      "idx": 16,
-      "uid": "en-11-017",
-      "q": "Anisotropy of magnetic susceptibility (AMS) in sediments reveals:",
-      "opts": [
-        "A magnetic fabric influenced by deposition, compaction and deformation",
-        "The absolute paleointensity of the Earth's magnetic field at the time of sediment deposition",
-        "The detailed mineralogical composition of the entire assemblage of grains making up the sediment",
-        "The precise paleotemperature of the water in which the sediment was originally deposited"
-      ],
-      "c": 0,
-      "e": "AMS can help reconstruct paleocurrents if magnetic carriers and post-depositional effects are identified. It is not a unique flow-direction indicator."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
       "idx": 17,
       "uid": "en-11-018",
       "q": "Intertidal facies are distinguished by:",
@@ -1242,6 +1210,131 @@ QDB_EN[11] = {
       ],
       "c": 2,
       "e": "Intertidal facies display herringbone cross-stratification, desiccation cracks, and alternating emersion/submersion. Detail: A bidirectional current pattern (flood and ebb) with bidirectional ripples and periodic emersion."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 21,
+      "uid": "en-11-022",
+      "q": "The permeability of a clay-matrix sandstone is strongly reduced because:",
+      "opts": [
+        "Late-stage silica cementation, which actually generally increases the total porosity of the sandstone",
+        "Progressive mechanical compaction, which actually increases permeability by tightening the grains",
+        "Intergranular clays clog the pore throats despite an apparently adequate total porosity",
+        "The drop in interstitial fluid pressure, which reduces porosity without affecting flow pathways"
+      ],
+      "c": 2,
+      "e": "Fibrous illite can reduce permeability by several orders of magnitude even with 15–20% total porosity."
+    },
+    {
+      "uid": "en-11-044",
+      "q": "A braided river, as opposed to a meandering river, is characterized by:",
+      "opts": [
+        "A single sinuous channel, with low bedload and well-developed meanders",
+        "A network of unstable channels separated by bars, with a high coarse sediment load",
+        "A single sinuous channel bordered by levees, with a high suspended clay load",
+        "A network of stable channels separated by vegetated islands, with low energy"
+      ],
+      "c": 1,
+      "e": "Braided rivers develop under a steep slope and abundant coarse sediment load, forming a network of diverging and converging channels around sandy or gravelly bars."
+    },
+    {
+      "uid": "en-11-045",
+      "q": "In a typical eolian dune, the windward face and the leeward face show:",
+      "opts": [
+        "A gentle slope on the windward side and a steep slope on the leeward side",
+        "A steep slope on the windward side and a gentle slope on the leeward side",
+        "Two identical, perfectly symmetrical slopes, regardless of wind direction",
+        "Two gentle slopes of equal inclination"
+      ],
+      "c": 0,
+      "e": "Wind erodes and transports sand on the gentle windward slope; sediment accumulates and then avalanches on the steep leeward slope (angle of repose ~30-34°), which progressively causes the dune to migrate."
+    },
+    {
+      "uid": "en-11-046",
+      "q": "Glacial till is distinguished from other detrital sediments by:",
+      "opts": [
+        "Perfect grain-size sorting, with all grains showing a strictly identical size",
+        "A well-sorted mixture of rounded sands, deposited by wind in front of the glacier",
+        "An unsorted mixture of boulders, gravel, sand and clay, deposited directly by ice",
+        "Fine, regular stratification, typical of a calm, deep lacustrine deposit"
+      ],
+      "c": 2,
+      "e": "Till is an unsorted (poorly sorted) diamicton, transported and deposited directly by ice, without any sorting action by water, unlike stratified fluvioglacial deposits."
+    },
+    {
+      "uid": "en-11-050",
+      "q": "Cross-bedding, visible in many sandstones, results from:",
+      "opts": [
+        "The migration of ripples or dunes under the action of a current",
+        "The progressive chemical dissolution of the rock after its deposition",
+        "The mechanical grinding of grains during transport in suspension",
+        "The crystallization of the cement upon cooling of the sediment"
+      ],
+      "c": 0,
+      "e": "The oblique laminae that make up cross-bedding record the migration of bedforms (ripples, dunes) under the action of a unidirectional current. Detail: The migration of ripples or dunes under the action of a current (water or wind)."
+    }
+  ],
+  "2": [
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 7,
+      "uid": "en-11-008",
+      "q": "An olistostrome is:",
+      "opts": [
+        "A fossil reef built of colonial reef-building organisms preserved in life position",
+        "A laminated structure of chemical origin, formed by periodic precipitation of evaporite minerals",
+        "A stratified deposit of volcanic ash, emplaced by airfall during an eruption",
+        "A chaotic deposit of gravitationally slid blocks in a basin"
+      ],
+      "c": 3,
+      "e": "Olistostromes result from massive submarine gravity slides, producing a chaotic mixture of blocks in a fine-grained matrix. Detail: A chaotic deposit of gravitationally slid blocks in a basin (a mixture of blocks and matrix)."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 9,
+      "uid": "en-11-010",
+      "q": "Stokes' law describes the settling velocity of a spherical particle by:",
+      "opts": [
+        "V = g × r × ρs, a simplified linear relation that ignores fluid viscosity",
+        "V = r × µ / ρf, an incorrect expression mixing radius and viscosity without the gravity term",
+        "V = g × (ρs−ρf) / µ, a relation that omits the dependence on the square of the particle radius",
+        "V = 2r²g(ρs−ρf) / 9µ, so settling velocity is proportional to the square of the particle radius"
+      ],
+      "c": 3,
+      "e": "Stokes' law explains why clays (r~1 µm) settle slowly and sands (r~100 µm) settle rapidly."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 10,
+      "uid": "en-11-011",
+      "q": "Eogenetic diagenesis differs from mesogenesis in that:",
+      "opts": [
+        "Shallow early alteration differs from burial diagenesis",
+        "Mesogenesis is systematically more recent in geological time than eogenesis",
+        "Deep, hot diagenesis that predates near-surface diagenesis",
+        "Mesogenesis operates precisely at the water-sediment interface, within the first few centimeters"
+      ],
+      "c": 0,
+      "e": "Eogenesis: 0–2 km, meteoric waters, aragonite → calcite dissolution. Mesogenesis: >2 km, advanced compaction, silica/carbonates."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 13,
+      "uid": "en-11-014",
+      "q": "Thermal maturation of organic matter is assessed by:",
+      "opts": [
+        "Clay grain size and color",
+        "The total sulfur content of the source rock and its associated organic matter",
+        "Vitrinite reflectance and biomarkers",
+        "Source-rock porosity and density"
+      ],
+      "c": 2,
+      "e": "Ro < 0.6% = immature; 0.6–1.3% = oil window; 1.3–2% = wet gas; >2% = dry gas. Detail: Vitrinite reflectance (%Ro) and biomarkers (hopanes, steranes)."
     },
     {
       "tid": 11,
@@ -1276,36 +1369,6 @@ QDB_EN[11] = {
     {
       "tid": 11,
       "lvl": 0,
-      "idx": 20,
-      "uid": "en-11-021",
-      "q": "Culling's (1960) sediment diffusion equation describes:",
-      "opts": [
-        "The compaction of sediments according to Terzaghi's law, relating effective stress and porosity",
-        "The deposition rate of a turbidity current progressively decelerating along the slope",
-        "The grain-size sorting produced by waves on the shore during tidal cycles",
-        "Sediment transport proportional to the slope gradient, according to ∂h/∂t = κ∇²h"
-      ],
-      "c": 3,
-      "e": "κ is the sediment diffusivity. This equation describes the smoothing of relief by diffusive processes (creep, runoff)."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 21,
-      "uid": "en-11-022",
-      "q": "The permeability of a clay-matrix sandstone is strongly reduced because:",
-      "opts": [
-        "Late-stage silica cementation, which actually generally increases the total porosity of the sandstone",
-        "Progressive mechanical compaction, which actually increases permeability by tightening the grains",
-        "Intergranular clays clog the pore throats despite an apparently adequate total porosity",
-        "The drop in interstitial fluid pressure, which reduces porosity without affecting flow pathways"
-      ],
-      "c": 2,
-      "e": "Fibrous illite can reduce permeability by several orders of magnitude even with 15–20% total porosity."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
       "idx": 22,
       "uid": "en-11-023",
       "q": "The Folk (1954) classification for sandstones uses:",
@@ -1321,21 +1384,6 @@ QDB_EN[11] = {
     {
       "tid": 11,
       "lvl": 0,
-      "idx": 23,
-      "uid": "en-11-024",
-      "q": "Deep clay diagenesis (>80°C) mainly converts:",
-      "opts": [
-        "Illite into smectite, absorbing water and silica with decreasing compaction",
-        "Calcite into dolomite by progressive substitution of calcium by magnesium",
-        "Pyrite into marcasite, two polymorphs of iron sulfide with the same chemical composition",
-        "Smectite into illite, releasing water and silica with increased compaction"
-      ],
-      "c": 3,
-      "e": "Illitization (smectite → illite, T > 70–120°C) is irreversible and releases water, K⁺, and SiO₂, controlling the diagenesis of the host sandstones."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
       "idx": 24,
       "uid": "en-11-025",
       "q": "Milankovitch cycles in marine sediments are identifiable by:",
@@ -1347,21 +1395,6 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "Spectral analysis of sedimentary parameters reveals orbital cycles, enabling cyclostratigraphy and the calibration of time scales."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 25,
-      "uid": "en-11-026",
-      "q": "Decompaction of a sedimentary borehole consists of:",
-      "opts": [
-        "Measure the present strength of the units after drilling, to design the well casing",
-        "Recovering the original thickness of the units before compaction, to reconstruct basin geometry",
-        "Measuring the propagation velocity of seismic waves through the different layers drilled",
-        "Estimating the thermal maturity of the organic matter contained in the sediments penetrated"
-      ],
-      "c": 1,
-      "e": "Decompaction uses porosity-depth curves to recalculate initial thicknesses and reconstruct the subsidence history."
     },
     {
       "tid": 11,
@@ -1408,295 +1441,6 @@ QDB_EN[11] = {
       "c": 2,
       "e": "Source-to-sink analyzes the sediment budget by linking exhumation rates, transported volumes, and deposited thicknesses."
     },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 29,
-      "uid": "en-11-030",
-      "q": "Sr isotope geochemistry (⁸⁷Sr/⁸⁶Sr) of marine carbonates is used for:",
-      "opts": [
-        "Measuring the paleotemperature of seawater at the time of carbonate precipitation",
-        "The measurement of water temperature, this ratio increasing with depositional depth",
-        "Global marine chemostratigraphy, as this ratio varies monotonically over certain periods",
-        "Specifically identifying fluvial environments, as opposed to marine environments"
-      ],
-      "c": 2,
-      "e": "The LOWESS curve of marine ⁸⁷Sr/⁸⁶Sr allows carbonates to be dated from the Cretaceous to the present with a precision of ±1–5 Myr."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 30,
-      "uid": "en-11-031",
-      "q": "The Faint Young Sun Paradox in Precambrian sedimentology states that:",
-      "opts": [
-        "The early Sun was actually hotter than today, explaining the presence of liquid water",
-        "Precambrian sedimentary archives simply do not exist prior to 2.5 billion years ago",
-        "Thick ice under a brighter Sun",
-        "Evidence of liquid water under a fainter Sun"
-      ],
-      "c": 3,
-      "e": "High levels of CO₂, CH₄, and N₂ (pressure ~2× the present value) would have kept temperatures above 0°C despite the weaker solar output."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 31,
-      "uid": "en-11-032",
-      "q": "Stratigraphic forward modeling (e.g., DIONISOS) simulates:",
-      "opts": [
-        "The 2D evolution of wind speed in response to relief, temperature, and humidity",
-        "The 3D evolution of stratigraphy in response to subsidence, eustasy, and sediment supply",
-        "The migration of hydrocarbons from the source rock to the reservoir through faults",
-        "The late diagenetic alteration of carbonates by meteoric and formation waters"
-      ],
-      "c": 1,
-      "e": "These predictive models compute the geometry and lithology of sedimentary bodies by calibrating transport and production parameters."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 32,
-      "uid": "en-11-033",
-      "q": "Records of the Great Oxidation Event (GOE, ~2.4 Gyr) in sediments include:",
-      "opts": [
-        "The appearance of the very first stromatolites, laminated carbonate microbial structures",
-        "The disappearance of marine carbonates under an oxygenated atmosphere",
-        "The sudden appearance of marine evaporites, linked to global climatic drying",
-        "The increasing scarcity of oxidation-sensitive detrital minerals"
-      ],
-      "c": 3,
-      "e": "BIFs predate the Great Oxidation Event. Evidence includes loss of detrital pyrite and uraninite and disappearance of sulfur mass-independent fractionation."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 33,
-      "uid": "en-11-034",
-      "q": "Stochastic modeling of sedimentary facies uses:",
-      "opts": [
-        "Methods suited to continuous variables, such as linear regression between two wells",
-        "Dating methods suited to cores, such as counting growth bands",
-        "Methods suited to categorical variables, such as sequential indicator simulation",
-        "A purely thermodynamic Monte Carlo simulation, unrelated to facies geostatistics"
-      ],
-      "c": 2,
-      "e": "Facies are categories. Standard SGS simulates a continuous Gaussian variable; SIS and other categorical methods are more directly suited to facies codes."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 34,
-      "uid": "en-11-035",
-      "q": "Intense bioturbation (bioturbation index BI = 5–6) in sediments implies:",
-      "opts": [
-        "Very rapid sedimentation, which prevents organisms from burrowing the seafloor",
-        "High hydrodynamic energy mechanically destroying laminations without biological intervention",
-        "A water depth of less than 10 meters, the usual limit of the benthic photic zone",
-        "Intense bioturbation, without alone establishing continuously oxic conditions"
-      ],
-      "c": 3,
-      "e": "A high bioturbation index describes disruption of sedimentary structures. Interpretation also requires trace-fossil types, substrate and depositional conditions."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 35,
-      "uid": "en-11-036",
-      "q": "Mass transport complexes (MTC) on passive margins represent:",
-      "opts": [
-        "Massive gravity slide deposits, which can reach millions of km³ and threaten infrastructure",
-        "Fine pelagic deposits, which settle grain by grain and record slow changes in ocean chemistry",
-        "Reworked storm deposits in shallow water, near the shoreline and of limited extent",
-        "Evaporites precipitated in closed basins, unrelated to a passive margin setting"
-      ],
-      "c": 0,
-      "e": "MTCs (e.g., the Storegga Slide, 3,500 km³) pose major hazards to submarine cables and can generate tsunamis."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 36,
-      "uid": "en-11-037",
-      "q": "Provenance analysis of sandstones by detrital zircon U-Pb dating allows one to:",
-      "opts": [
-        "Identify source areas and reconstruct paleogeography by comparing age spectra",
-        "Date the depositional age of the sandstone, since zircons record sedimentation",
-        "Measure the thermal maturity of the organic matter contained in the detrital rock",
-        "Calculate the primary porosity of the sandstone from the average size of the detrital zircons"
-      ],
-      "c": 0,
-      "e": "Zircons preserve the U-Pb ages of source rocks — their age spectrum identifies drainage basins and paleodrainage systems."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 37,
-      "uid": "en-11-038",
-      "q": "Third-order sequence stratigraphy (0.5–3 Myr) mainly reflects:",
-      "opts": [
-        "Daily tide and coastal-swell variations",
-        "Magnetic-field and mantle-temperature reversals",
-        "Relative sea-level and sediment-supply variations",
-        "Seasonal flood and dry-period alternations"
-      ],
-      "c": 2,
-      "e": "Eustasy is global; tectonics and subsidence modify regional relative sea level. Sequence durations and causes vary."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 38,
-      "uid": "en-11-039",
-      "q": "Secondary dolomitization (reflux dolomite model) requires:",
-      "opts": [
-        "Dense Mg²⁺-rich brines infiltrating gravitationally beneath an evaporitic carbonate platform",
-        "A direct volcanic input of magnesium from the alteration of ash interbedded within the carbonates",
-        "Fresh meteoric waters poor in Mg²⁺, infiltrating beneath an alluvial plain in a humid climate",
-        "Very high-temperature diagenesis (>200°C), typical of deep basin burial"
-      ],
-      "c": 0,
-      "e": "Reflux of brines (high Mg/Ca) from evaporitic lagoons replaces calcite with dolomite — the classic model for massive dolostones (Adams & Rhodes 1960)."
-    },
-    {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 39,
-      "uid": "en-11-040",
-      "q": "The dolomite problem lies in the fact that:",
-      "opts": [
-        "Dolomite is rare in ancient rocks but precipitates abundantly in modern seas",
-        "Dolomite is more soluble than calcite, which prevents its long-term preservation",
-        "Dolomite is common in old rocks but rarely precipitates in modern seawater",
-        "Dolomite does not exist in metamorphic rocks, unlike recrystallized calcite"
-      ],
-      "c": 2,
-      "e": "The direct precipitation of dolomite is kinetically inhibited at ambient T (SO₄²⁻ poisoning, Mg hydration barrier) — sulfate-reducing bacteria can lift this inhibition."
-    }
-  ],
-  "1": [
-    {
-      "uid": "en-11-041",
-      "q": "A water current transports detrital particles according to three main modes, classified according to grain size:",
-      "opts": [
-        "Dissolution, precipitation and evaporation",
-        "Bedload transport, saltation and suspension",
-        "Compaction, cementation and dissolution",
-        "Erosion, diagenesis and lithification"
-      ],
-      "c": 1,
-      "e": "Bedload transport (traction) moves coarse grains by rolling/sliding along the bottom, saltation moves them by successive hops, and suspension transports fine particles within the water column."
-    },
-    {
-      "uid": "en-11-042",
-      "q": "A detrital (or clastic) sedimentary rock forms mainly by:",
-      "opts": [
-        "The direct chemical precipitation of minerals dissolved in seawater",
-        "The accumulation and cementation of pre-existing rock fragments",
-        "The crystallization of minerals from a magma cooled at depth",
-        "Recrystallization of minerals under high pressure and temperature"
-      ],
-      "c": 1,
-      "e": "Detrital rocks (sandstones, mudstones, conglomerates) result from the erosion, transport, deposition and cementation of debris from pre-existing rocks."
-    },
-    {
-      "uid": "en-11-043",
-      "q": "According to the principle of superposition stated by Nicolas Steno, in an undeformed sedimentary series:",
-      "opts": [
-        "The oldest layers are found at the base, the youngest at the top",
-        "The youngest layers lie at the base, the oldest at the top",
-        "The thickest layers lie at the base, the thinnest at the top",
-        "All layers in a series were deposited simultaneously"
-      ],
-      "c": 0,
-      "e": "The principle of superposition (Steno, 1669) postulates that in an undisturbed sedimentary series, each layer is younger than the one it rests on."
-    },
-    {
-      "uid": "en-11-044",
-      "q": "A braided river, as opposed to a meandering river, is characterized by:",
-      "opts": [
-        "A single sinuous channel, with low bedload and well-developed meanders",
-        "A network of unstable channels separated by bars, with a high coarse sediment load",
-        "A single sinuous channel bordered by levees, with a high suspended clay load",
-        "A network of stable channels separated by vegetated islands, with low energy"
-      ],
-      "c": 1,
-      "e": "Braided rivers develop under a steep slope and abundant coarse sediment load, forming a network of diverging and converging channels around sandy or gravelly bars."
-    },
-    {
-      "uid": "en-11-045",
-      "q": "In a typical eolian dune, the windward face and the leeward face show:",
-      "opts": [
-        "A gentle slope on the windward side and a steep slope on the leeward side",
-        "A steep slope on the windward side and a gentle slope on the leeward side",
-        "Two identical, perfectly symmetrical slopes, regardless of wind direction",
-        "Two gentle slopes of equal inclination"
-      ],
-      "c": 0,
-      "e": "Wind erodes and transports sand on the gentle windward slope; sediment accumulates and then avalanches on the steep leeward slope (angle of repose ~30-34°), which progressively causes the dune to migrate."
-    },
-    {
-      "uid": "en-11-046",
-      "q": "Glacial till is distinguished from other detrital sediments by:",
-      "opts": [
-        "Perfect grain-size sorting, with all grains showing a strictly identical size",
-        "A well-sorted mixture of rounded sands, deposited by wind in front of the glacier",
-        "An unsorted mixture of boulders, gravel, sand and clay, deposited directly by ice",
-        "Fine, regular stratification, typical of a calm, deep lacustrine deposit"
-      ],
-      "c": 2,
-      "e": "Till is an unsorted (poorly sorted) diamicton, transported and deposited directly by ice, without any sorting action by water, unlike stratified fluvioglacial deposits."
-    },
-    {
-      "uid": "en-11-047",
-      "q": "Sedimentary rocks are classically divided into three main families according to their origin:",
-      "opts": [
-        "Detrital, biochemical and chemical",
-        "Igneous, metamorphic and detrital",
-        "Volcanic, plutonic and detrital",
-        "Carbonate, silicate and metamorphic"
-      ],
-      "c": 0,
-      "e": "A distinction is made between detrital rocks (rock debris), biochemical rocks (derived from organisms, e.g. shelly limestone) and chemical rocks (direct precipitation, e.g. evaporites)."
-    },
-    {
-      "uid": "en-11-048",
-      "q": "The correct order of the main stages of the sedimentary cycle is:",
-      "opts": [
-        "Diagenesis, transport, erosion, deposition",
-        "Deposition, erosion, transport, diagenesis",
-        "Erosion, transport, deposition, diagenesis",
-        "Transport, diagenesis, erosion, deposition"
-      ],
-      "c": 2,
-      "e": "The sedimentary cycle follows the sequence erosion (weathering and detachment of material), then transport, deposition (sedimentation) and finally diagenesis (transformation into rock)."
-    },
-    {
-      "uid": "en-11-049",
-      "q": "Evaporite rocks (such as gypsum or rock salt) form by:",
-      "opts": [
-        "The precipitation of salts from evaporating water",
-        "The accumulation of shell debris in a shallow, low-salinity lagoon",
-        "The cooling of basaltic lava in direct contact with seawater",
-        "The melting of continental glaciers, releasing fine clay sediments"
-      ],
-      "c": 0,
-      "e": "In a confined basin (lagoon, epicontinental sea) subject to intense evaporation, the concentration of dissolved salts increases up to saturation, causing the sequential precipitation of carbonates, gypsum and then halite."
-    },
-    {
-      "uid": "en-11-050",
-      "q": "Cross-bedding, visible in many sandstones, results from:",
-      "opts": [
-        "The migration of ripples or dunes under the action of a current",
-        "The progressive chemical dissolution of the rock after its deposition",
-        "The mechanical grinding of grains during transport in suspension",
-        "The crystallization of the cement upon cooling of the sediment"
-      ],
-      "c": 0,
-      "e": "The oblique laminae that make up cross-bedding record the migration of bedforms (ripples, dunes) under the action of a unidirectional current. Detail: The migration of ripples or dunes under the action of a current (water or wind)."
-    }
-  ],
-  "2": [
     {
       "uid": "en-11-051",
       "q": "The secondary porosity of a sedimentary reservoir results from:",
@@ -1820,6 +1564,126 @@ QDB_EN[11] = {
   ],
   "3": [
     {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 11,
+      "uid": "en-11-012",
+      "q": "The thermal subsidence of a post-rift passive basin follows:",
+      "opts": [
+        "A linear law of time, with subsidence progressing at a constant rate over the entire life of the basin",
+        "A decreasing exponential law, dominated by the rapid relaxation of tectonic stresses",
+        "A logarithmic law, reflecting a progressive slowdown unrelated to crustal cooling",
+        "Thermal relaxation toward limiting subsidence, often described by exponential terms"
+      ],
+      "c": 3,
+      "e": "In stretched-lithosphere post-rift models, cooling produces asymptotic subsidence. A √t law notably describes half-space cooling and is not a universal post-rift law."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 12,
+      "uid": "en-11-013",
+      "q": "Early carbonate cementation in marine sediments can indicate:",
+      "opts": [
+        "The arrival of acidic brines that favors dissolution of aragonitic shells",
+        "A burial depth greater than 5 km, where lithostatic pressure favors precipitation",
+        "A freshwater fluvial environment, favorable to the rapid precipitation of pedogenic calcite",
+        "The presence of biogenic methane, which favors the precipitation of authigenic carbonates"
+      ],
+      "c": 3,
+      "e": "MDAC (Methane-Derived Authigenic Carbonates) precipitate during the anaerobic oxidation of methane by archaea and sulfate-reducing bacteria."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 23,
+      "uid": "en-11-024",
+      "q": "Deep clay diagenesis (>80°C) mainly converts:",
+      "opts": [
+        "Illite into smectite, absorbing water and silica with decreasing compaction",
+        "Calcite into dolomite by progressive substitution of calcium by magnesium",
+        "Pyrite into marcasite, two polymorphs of iron sulfide with the same chemical composition",
+        "Smectite into illite, releasing water and silica with increased compaction"
+      ],
+      "c": 3,
+      "e": "Illitization (smectite → illite, T > 70–120°C) is irreversible and releases water, K⁺, and SiO₂, controlling the diagenesis of the host sandstones."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 25,
+      "uid": "en-11-026",
+      "q": "Decompaction of a sedimentary borehole consists of:",
+      "opts": [
+        "Measure the present strength of the units after drilling, to design the well casing",
+        "Recovering the original thickness of the units before compaction, to reconstruct basin geometry",
+        "Measuring the propagation velocity of seismic waves through the different layers drilled",
+        "Estimating the thermal maturity of the organic matter contained in the sediments penetrated"
+      ],
+      "c": 1,
+      "e": "Decompaction uses porosity-depth curves to recalculate initial thicknesses and reconstruct the subsidence history."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 29,
+      "uid": "en-11-030",
+      "q": "Sr isotope geochemistry (⁸⁷Sr/⁸⁶Sr) of marine carbonates is used for:",
+      "opts": [
+        "Measuring the paleotemperature of seawater at the time of carbonate precipitation",
+        "The measurement of water temperature, this ratio increasing with depositional depth",
+        "Global marine chemostratigraphy, as this ratio varies monotonically over certain periods",
+        "Specifically identifying fluvial environments, as opposed to marine environments"
+      ],
+      "c": 2,
+      "e": "The LOWESS curve of marine ⁸⁷Sr/⁸⁶Sr allows carbonates to be dated from the Cretaceous to the present with a precision of ±1–5 Myr."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 36,
+      "uid": "en-11-037",
+      "q": "Provenance analysis of sandstones by detrital zircon U-Pb dating allows one to:",
+      "opts": [
+        "Identify source areas and reconstruct paleogeography by comparing age spectra",
+        "Date the depositional age of the sandstone, since zircons record sedimentation",
+        "Measure the thermal maturity of the organic matter contained in the detrital rock",
+        "Calculate the primary porosity of the sandstone from the average size of the detrital zircons"
+      ],
+      "c": 0,
+      "e": "Zircons preserve the U-Pb ages of source rocks — their age spectrum identifies drainage basins and paleodrainage systems."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 38,
+      "uid": "en-11-039",
+      "q": "Secondary dolomitization (reflux dolomite model) requires:",
+      "opts": [
+        "Dense Mg²⁺-rich brines infiltrating gravitationally beneath an evaporitic carbonate platform",
+        "A direct volcanic input of magnesium from the alteration of ash interbedded within the carbonates",
+        "Fresh meteoric waters poor in Mg²⁺, infiltrating beneath an alluvial plain in a humid climate",
+        "Very high-temperature diagenesis (>200°C), typical of deep basin burial"
+      ],
+      "c": 0,
+      "e": "Reflux of brines (high Mg/Ca) from evaporitic lagoons replaces calcite with dolomite — the classic model for massive dolostones (Adams & Rhodes 1960)."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 39,
+      "uid": "en-11-040",
+      "q": "The dolomite problem lies in the fact that:",
+      "opts": [
+        "Dolomite is rare in ancient rocks but precipitates abundantly in modern seas",
+        "Dolomite is more soluble than calcite, which prevents its long-term preservation",
+        "Dolomite is common in old rocks but rarely precipitates in modern seawater",
+        "Dolomite does not exist in metamorphic rocks, unlike recrystallized calcite"
+      ],
+      "c": 2,
+      "e": "The direct precipitation of dolomite is kinetically inhibited at ambient T (SO₄²⁻ poisoning, Mg hydration barrier) — sulfate-reducing bacteria can lift this inhibition."
+    },
+    {
       "uid": "en-11-061",
       "q": "In a point bar of a meandering river, grain size typically evolves:",
       "opts": [
@@ -1941,6 +1805,141 @@ QDB_EN[11] = {
     }
   ],
   "4": [
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 16,
+      "uid": "en-11-017",
+      "q": "Anisotropy of magnetic susceptibility (AMS) in sediments reveals:",
+      "opts": [
+        "A magnetic fabric influenced by deposition, compaction and deformation",
+        "The absolute paleointensity of the Earth's magnetic field at the time of sediment deposition",
+        "The detailed mineralogical composition of the entire assemblage of grains making up the sediment",
+        "The precise paleotemperature of the water in which the sediment was originally deposited"
+      ],
+      "c": 0,
+      "e": "AMS can help reconstruct paleocurrents if magnetic carriers and post-depositional effects are identified. It is not a unique flow-direction indicator."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 20,
+      "uid": "en-11-021",
+      "q": "Culling's (1960) sediment diffusion equation describes:",
+      "opts": [
+        "The compaction of sediments according to Terzaghi's law, relating effective stress and porosity",
+        "The deposition rate of a turbidity current progressively decelerating along the slope",
+        "The grain-size sorting produced by waves on the shore during tidal cycles",
+        "Sediment transport proportional to the slope gradient, according to ∂h/∂t = κ∇²h"
+      ],
+      "c": 3,
+      "e": "κ is the sediment diffusivity. This equation describes the smoothing of relief by diffusive processes (creep, runoff)."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 30,
+      "uid": "en-11-031",
+      "q": "The Faint Young Sun Paradox in Precambrian sedimentology states that:",
+      "opts": [
+        "The early Sun was actually hotter than today, explaining the presence of liquid water",
+        "Precambrian sedimentary archives simply do not exist prior to 2.5 billion years ago",
+        "Thick ice under a brighter Sun",
+        "Evidence of liquid water under a fainter Sun"
+      ],
+      "c": 3,
+      "e": "High levels of CO₂, CH₄, and N₂ (pressure ~2× the present value) would have kept temperatures above 0°C despite the weaker solar output."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 31,
+      "uid": "en-11-032",
+      "q": "Stratigraphic forward modeling (e.g., DIONISOS) simulates:",
+      "opts": [
+        "The 2D evolution of wind speed in response to relief, temperature, and humidity",
+        "The 3D evolution of stratigraphy in response to subsidence, eustasy, and sediment supply",
+        "The migration of hydrocarbons from the source rock to the reservoir through faults",
+        "The late diagenetic alteration of carbonates by meteoric and formation waters"
+      ],
+      "c": 1,
+      "e": "These predictive models compute the geometry and lithology of sedimentary bodies by calibrating transport and production parameters."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 32,
+      "uid": "en-11-033",
+      "q": "Records of the Great Oxidation Event (GOE, ~2.4 Gyr) in sediments include:",
+      "opts": [
+        "The appearance of the very first stromatolites, laminated carbonate microbial structures",
+        "The disappearance of marine carbonates under an oxygenated atmosphere",
+        "The sudden appearance of marine evaporites, linked to global climatic drying",
+        "The increasing scarcity of oxidation-sensitive detrital minerals"
+      ],
+      "c": 3,
+      "e": "BIFs predate the Great Oxidation Event. Evidence includes loss of detrital pyrite and uraninite and disappearance of sulfur mass-independent fractionation."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 33,
+      "uid": "en-11-034",
+      "q": "Stochastic modeling of sedimentary facies uses:",
+      "opts": [
+        "Methods suited to continuous variables, such as linear regression between two wells",
+        "Dating methods suited to cores, such as counting growth bands",
+        "Methods suited to categorical variables, such as sequential indicator simulation",
+        "A purely thermodynamic Monte Carlo simulation, unrelated to facies geostatistics"
+      ],
+      "c": 2,
+      "e": "Facies are categories. Standard SGS simulates a continuous Gaussian variable; SIS and other categorical methods are more directly suited to facies codes."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 34,
+      "uid": "en-11-035",
+      "q": "Intense bioturbation (bioturbation index BI = 5–6) in sediments implies:",
+      "opts": [
+        "Very rapid sedimentation, which prevents organisms from burrowing the seafloor",
+        "High hydrodynamic energy mechanically destroying laminations without biological intervention",
+        "A water depth of less than 10 meters, the usual limit of the benthic photic zone",
+        "Intense bioturbation, without alone establishing continuously oxic conditions"
+      ],
+      "c": 3,
+      "e": "A high bioturbation index describes disruption of sedimentary structures. Interpretation also requires trace-fossil types, substrate and depositional conditions."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 35,
+      "uid": "en-11-036",
+      "q": "Mass transport complexes (MTC) on passive margins represent:",
+      "opts": [
+        "Massive gravity slide deposits, which can reach millions of km³ and threaten infrastructure",
+        "Fine pelagic deposits, which settle grain by grain and record slow changes in ocean chemistry",
+        "Reworked storm deposits in shallow water, near the shoreline and of limited extent",
+        "Evaporites precipitated in closed basins, unrelated to a passive margin setting"
+      ],
+      "c": 0,
+      "e": "MTCs (e.g., the Storegga Slide, 3,500 km³) pose major hazards to submarine cables and can generate tsunamis."
+    },
+    {
+      "tid": 11,
+      "lvl": 0,
+      "idx": 37,
+      "uid": "en-11-038",
+      "q": "Third-order sequence stratigraphy (0.5–3 Myr) mainly reflects:",
+      "opts": [
+        "Daily tide and coastal-swell variations",
+        "Magnetic-field and mantle-temperature reversals",
+        "Relative sea-level and sediment-supply variations",
+        "Seasonal flood and dry-period alternations"
+      ],
+      "c": 2,
+      "e": "Eustasy is global; tectonics and subsidence modify regional relative sea level. Sequence durations and causes vary."
+    },
     {
       "uid": "en-11-071",
       "q": "A hyperpycnal flow is triggered when:",

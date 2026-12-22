@@ -255,7 +255,7 @@ function exportData() {
     exportDate: new Date().toISOString(),
     progress: state.progress,
     stats: state.stats,
-    errors: state.errors,
+    errors: state.errors.map(compactError),
     sm2: state.sm2,
     daily: state.daily,
     goal: state.goal,

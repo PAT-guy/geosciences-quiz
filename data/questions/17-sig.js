@@ -13,6 +13,116 @@ QDB[17] = {
       "e": "La taille du pixel est un pas d’échantillonnage. La résolution effective dépend aussi de la réponse optique, du contraste, du bruit et du traitement ; détecter un objet n’est pas la même chose que le résoudre."
     },
     {
+      "uid": "fr-17-011",
+      "q": "La cartographie géologique par télédétection en zone aride est facilitée par :",
+      "opts": [
+        "La présence d'une végétation dense servant d'indicateur lithologique",
+        "Une faible couverture végétale expose directement les roches",
+        "Une forte humidité des sols assombrit les roches",
+        "La proximité systématique des zones côtières et de leurs sédiments"
+      ],
+      "c": 1,
+      "e": "En zone désertique, les affleurements sont directement visibles et les signatures spectrales VNIR/SWIR permettent la cartographie lithologique."
+    },
+    {
+      "uid": "fr-17-013",
+      "q": "Le rayonnement électromagnétique utilisé par les capteurs optiques passifs provient principalement de :",
+      "opts": [
+        "La réflexion du rayonnement solaire par la surface terrestre",
+        "L'émission directe du capteur lui-même vers la surface observée",
+        "Les ondes radio émises par les stations au sol",
+        "L'émission du champ magnétique terrestre captée par le satellite"
+      ],
+      "c": 0,
+      "e": "Un capteur passif optique mesure le rayonnement solaire réfléchi par les surfaces, contrairement à un capteur actif qui émet son propre signal."
+    },
+    {
+      "uid": "fr-17-014",
+      "q": "Qu'est-ce qui distingue un capteur actif d'un capteur passif en télédétection ?",
+      "opts": [
+        "Un capteur actif ne peut fonctionner que de jour, contrairement au capteur passif",
+        "L’actif reçoit la lumière du Soleil, le passif émet une onde radar",
+        "L’actif émet un signal, le passif reçoit un rayonnement préexistant",
+        "L’actif se déplace avec le satellite, le passif reste fixe au sol"
+      ],
+      "c": 2,
+      "e": "Le radar et le LiDAR sont des capteurs actifs (ils émettent une onde et mesurent le retour) ; les caméras optiques sont passives."
+    },
+    {
+      "uid": "fr-17-015",
+      "q": "Sur une carte topographique, les courbes de niveau relient :",
+      "opts": [
+        "Des points de même température au sol",
+        "Des points de même type de roche",
+        "Des points de même pente",
+        "Des points de même altitude"
+      ],
+      "c": 3,
+      "e": "Une courbe de niveau (isohypse) relie tous les points d'égale altitude, permettant de représenter le relief en deux dimensions."
+    },
+    {
+      "uid": "fr-17-016",
+      "q": "L'échelle d'une carte au 1:25 000 signifie que :",
+      "opts": [
+        "La carte couvre une superficie de 25 000 km²",
+        "1 cm sur la carte correspond à 25 000 cm sur le terrain",
+        "1 km sur la carte correspond à 25 000 m sur le terrain",
+        "La carte a été mise à jour il y a 25 000 jours"
+      ],
+      "c": 1,
+      "e": "Une échelle 1:25 000 est un rapport de réduction : 1 unité sur la carte représente 25 000 unités identiques sur le terrain, soit 250 m pour 1 cm."
+    },
+    {
+      "uid": "fr-17-017",
+      "q": "Le spectre électromagnétique utilisé en télédétection s'étend, par longueurs d'onde croissantes, dans l'ordre :",
+      "opts": [
+        "Ultraviolet, visible, infrarouge, micro-ondes",
+        "Infrarouge, visible, ultraviolet, micro-ondes",
+        "Micro-ondes, visible, ultraviolet, infrarouge",
+        "Visible, ultraviolet, infrarouge, micro-ondes"
+      ],
+      "c": 0,
+      "e": "Dans l'ordre des longueurs d'onde croissantes : ultraviolet, visible, infrarouge (proche, moyen, thermique), puis micro-ondes."
+    },
+    {
+      "uid": "fr-17-020",
+      "q": "Un pixel d'une image satellite numérique représente :",
+      "opts": [
+        "Une unité de longueur fixe imposée par le format d'export de l'image",
+        "La plus petite unité de l’image, portant une valeur radiométrique",
+        "Une zone urbaine reconnue automatiquement par un algorithme de classification d'image",
+        "Le contour numérisé d'un objet géologique tracé sur la carte topographique"
+      ],
+      "c": 1,
+      "e": "Le pixel (« picture element ») est l'unité de base d'une image numérique ; sa taille au sol définit la résolution spatiale du capteur."
+    },
+    {
+      "uid": "fr-17-021",
+      "q": "Sur une photographie aérienne, la vision stéréoscopique du relief s'obtient grâce à :",
+      "opts": [
+        "L’agrandissement numérique d’un cliché vertical, pris à très haute altitude",
+        "La résolution radiométrique élevée du film argentique utilisé lors de la prise de vue",
+        "La comparaison de deux clichés se recouvrant, pris sous des angles différents",
+        "L’analyse des couleurs naturelles d’un cliché pris au lever du soleil"
+      ],
+      "c": 2,
+      "e": "Deux photos se recouvrant partiellement, vues chacune par un œil, recréent une vision en relief (parallaxe stéréoscopique), comme la vision binoculaire humaine. Précision : La comparaison de deux clichés se recouvrant, pris sous des angles différents (effet de parallaxe)."
+    },
+    {
+      "uid": "fr-17-022",
+      "q": "En SIG, la position d'un point à la surface du globe est le plus souvent repérée par :",
+      "opts": [
+        "Sa latitude et sa longitude, angles mesurés depuis l'équateur et le méridien de Greenwich",
+        "Sa résolution spatiale et sa résolution temporelle, fixées par le capteur utilisé",
+        "Sa hauteur et sa largeur exprimées en nombre de pixels à l'écran",
+        "La longueur d'onde et la fréquence du signal électromagnétique reçu par le capteur"
+      ],
+      "c": 0,
+      "e": "La latitude (angle par rapport à l'équateur) et la longitude (angle par rapport au méridien de Greenwich) localisent un point à la surface du globe."
+    }
+  ],
+  "1": [
+    {
       "uid": "fr-17-002",
       "q": "La radar à ouverture synthétique (SAR) présente l'avantage de :",
       "opts": [
@@ -97,18 +207,6 @@ QDB[17] = {
       "e": "Le change detection (soustraction, ratio, différence NDVI) est crucial pour le suivi de l'occupation des sols, des glissements, des inondations."
     },
     {
-      "uid": "fr-17-009",
-      "q": "La résolution radiométrique d'un capteur (8 bits, 12 bits) détermine :",
-      "opts": [
-        "La taille au sol des pixels projetés par le capteur d'acquisition",
-        "Le nombre de valeurs numériques disponibles pour coder le signal",
-        "Le nombre total de bandes spectrales enregistrées par le capteur",
-        "La précision géométrique du géoréférencement de l'image finale"
-      ],
-      "c": 1,
-      "e": "Un capteur 8 bits distingue 256 niveaux ; un 12 bits en distingue 4096. Crucial pour détecter de faibles variations spectrales."
-    },
-    {
       "uid": "fr-17-010",
       "q": "Le MNS diffère du MNT par :",
       "opts": [
@@ -121,18 +219,6 @@ QDB[17] = {
       "e": "Le MNS (first return LiDAR) inclut tous les éléments au-dessus du sol ; le MNT (last return + filtrage) ne conserve que la topographie du sol."
     },
     {
-      "uid": "fr-17-011",
-      "q": "La cartographie géologique par télédétection en zone aride est facilitée par :",
-      "opts": [
-        "La présence d'une végétation dense servant d'indicateur lithologique",
-        "Une faible couverture végétale expose directement les roches",
-        "Une forte humidité des sols assombrit les roches",
-        "La proximité systématique des zones côtières et de leurs sédiments"
-      ],
-      "c": 1,
-      "e": "En zone désertique, les affleurements sont directement visibles et les signatures spectrales VNIR/SWIR permettent la cartographie lithologique."
-    },
-    {
       "uid": "fr-17-012",
       "q": "La constellation Sentinel (Programme Copernicus) est unique car :",
       "opts": [
@@ -143,68 +229,6 @@ QDB[17] = {
       ],
       "c": 2,
       "e": "Copernicus (ESA/UE) offre Sentinel-1 (SAR), 2 (optique), 3 (altimétrie/LST), 5P (atmosphère) avec accès libre."
-    }
-  ],
-  "1": [
-    {
-      "uid": "fr-17-013",
-      "q": "Le rayonnement électromagnétique utilisé par les capteurs optiques passifs provient principalement de :",
-      "opts": [
-        "La réflexion du rayonnement solaire par la surface terrestre",
-        "L'émission directe du capteur lui-même vers la surface observée",
-        "Les ondes radio émises par les stations au sol",
-        "L'émission du champ magnétique terrestre captée par le satellite"
-      ],
-      "c": 0,
-      "e": "Un capteur passif optique mesure le rayonnement solaire réfléchi par les surfaces, contrairement à un capteur actif qui émet son propre signal."
-    },
-    {
-      "uid": "fr-17-014",
-      "q": "Qu'est-ce qui distingue un capteur actif d'un capteur passif en télédétection ?",
-      "opts": [
-        "Un capteur actif ne peut fonctionner que de jour, contrairement au capteur passif",
-        "L’actif reçoit la lumière du Soleil, le passif émet une onde radar",
-        "L’actif émet un signal, le passif reçoit un rayonnement préexistant",
-        "L’actif se déplace avec le satellite, le passif reste fixe au sol"
-      ],
-      "c": 2,
-      "e": "Le radar et le LiDAR sont des capteurs actifs (ils émettent une onde et mesurent le retour) ; les caméras optiques sont passives."
-    },
-    {
-      "uid": "fr-17-015",
-      "q": "Sur une carte topographique, les courbes de niveau relient :",
-      "opts": [
-        "Des points de même température au sol",
-        "Des points de même type de roche",
-        "Des points de même pente",
-        "Des points de même altitude"
-      ],
-      "c": 3,
-      "e": "Une courbe de niveau (isohypse) relie tous les points d'égale altitude, permettant de représenter le relief en deux dimensions."
-    },
-    {
-      "uid": "fr-17-016",
-      "q": "L'échelle d'une carte au 1:25 000 signifie que :",
-      "opts": [
-        "La carte couvre une superficie de 25 000 km²",
-        "1 cm sur la carte correspond à 25 000 cm sur le terrain",
-        "1 km sur la carte correspond à 25 000 m sur le terrain",
-        "La carte a été mise à jour il y a 25 000 jours"
-      ],
-      "c": 1,
-      "e": "Une échelle 1:25 000 est un rapport de réduction : 1 unité sur la carte représente 25 000 unités identiques sur le terrain, soit 250 m pour 1 cm."
-    },
-    {
-      "uid": "fr-17-017",
-      "q": "Le spectre électromagnétique utilisé en télédétection s'étend, par longueurs d'onde croissantes, dans l'ordre :",
-      "opts": [
-        "Ultraviolet, visible, infrarouge, micro-ondes",
-        "Infrarouge, visible, ultraviolet, micro-ondes",
-        "Micro-ondes, visible, ultraviolet, infrarouge",
-        "Visible, ultraviolet, infrarouge, micro-ondes"
-      ],
-      "c": 0,
-      "e": "Dans l'ordre des longueurs d'onde croissantes : ultraviolet, visible, infrarouge (proche, moyen, thermique), puis micro-ondes."
     },
     {
       "uid": "fr-17-018",
@@ -229,42 +253,6 @@ QDB[17] = {
       ],
       "c": 3,
       "e": "Le positionnement GNSS repose sur des distances déduites des temps de propagation, et non sur une triangulation angulaire. Quatre satellites permettent en principe d’estimer trois coordonnées et le décalage d’horloge."
-    },
-    {
-      "uid": "fr-17-020",
-      "q": "Un pixel d'une image satellite numérique représente :",
-      "opts": [
-        "Une unité de longueur fixe imposée par le format d'export de l'image",
-        "La plus petite unité de l’image, portant une valeur radiométrique",
-        "Une zone urbaine reconnue automatiquement par un algorithme de classification d'image",
-        "Le contour numérisé d'un objet géologique tracé sur la carte topographique"
-      ],
-      "c": 1,
-      "e": "Le pixel (« picture element ») est l'unité de base d'une image numérique ; sa taille au sol définit la résolution spatiale du capteur."
-    },
-    {
-      "uid": "fr-17-021",
-      "q": "Sur une photographie aérienne, la vision stéréoscopique du relief s'obtient grâce à :",
-      "opts": [
-        "L’agrandissement numérique d’un cliché vertical, pris à très haute altitude",
-        "La résolution radiométrique élevée du film argentique utilisé lors de la prise de vue",
-        "La comparaison de deux clichés se recouvrant, pris sous des angles différents",
-        "L’analyse des couleurs naturelles d’un cliché pris au lever du soleil"
-      ],
-      "c": 2,
-      "e": "Deux photos se recouvrant partiellement, vues chacune par un œil, recréent une vision en relief (parallaxe stéréoscopique), comme la vision binoculaire humaine. Précision : La comparaison de deux clichés se recouvrant, pris sous des angles différents (effet de parallaxe)."
-    },
-    {
-      "uid": "fr-17-022",
-      "q": "En SIG, la position d'un point à la surface du globe est le plus souvent repérée par :",
-      "opts": [
-        "Sa latitude et sa longitude, angles mesurés depuis l'équateur et le méridien de Greenwich",
-        "Sa résolution spatiale et sa résolution temporelle, fixées par le capteur utilisé",
-        "Sa hauteur et sa largeur exprimées en nombre de pixels à l'écran",
-        "La longueur d'onde et la fréquence du signal électromagnétique reçu par le capteur"
-      ],
-      "c": 0,
-      "e": "La latitude (angle par rapport à l'équateur) et la longitude (angle par rapport au méridien de Greenwich) localisent un point à la surface du globe."
     },
     {
       "uid": "fr-17-023",
@@ -364,6 +352,18 @@ QDB[17] = {
     }
   ],
   "2": [
+    {
+      "uid": "fr-17-009",
+      "q": "La résolution radiométrique d'un capteur (8 bits, 12 bits) détermine :",
+      "opts": [
+        "La taille au sol des pixels projetés par le capteur d'acquisition",
+        "Le nombre de valeurs numériques disponibles pour coder le signal",
+        "Le nombre total de bandes spectrales enregistrées par le capteur",
+        "La précision géométrique du géoréférencement de l'image finale"
+      ],
+      "c": 1,
+      "e": "Un capteur 8 bits distingue 256 niveaux ; un 12 bits en distingue 4096. Crucial pour détecter de faibles variations spectrales."
+    },
     {
       "uid": "fr-17-031",
       "q": "Le capteur MSI de Sentinel-2 acquiert notamment les bandes bleu, vert, rouge et proche infrarouge à une résolution spatiale de :",
@@ -970,7 +970,6 @@ QDB[17] = {
     }
   ]
 };
-
 QDB_EN[17] = {
   "0": [
     {
@@ -988,6 +987,119 @@ QDB_EN[17] = {
       "c": 3,
       "e": "Pixel size is a sampling interval. Effective resolution also depends on optical response, contrast, noise and processing; detecting an object differs from resolving it."
     },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 27,
+      "uid": "en-17-028",
+      "q": "Geological mapping by remote sensing in arid areas is facilitated by:",
+      "opts": [
+        "The presence of dense vegetation serving as a lithological indicator",
+        "Limited vegetation exposes the rocks to direct observation",
+        "High soil moisture darkens the rocks",
+        "The systematic proximity of coastal areas and their sediments"
+      ],
+      "c": 1,
+      "e": "In desert areas, outcrops are directly visible and VNIR/SWIR spectral signatures allow lithological mapping."
+    },
+    {
+      "uid": "en-17-041",
+      "q": "The electromagnetic radiation used by passive optical sensors originates mainly from:",
+      "opts": [
+        "The reflection of solar radiation by the Earth's surface",
+        "Direct emission from the sensor itself toward the observed surface",
+        "Radio waves emitted by ground stations",
+        "Emission from the Earth's magnetic field detected by the satellite"
+      ],
+      "c": 0,
+      "e": "A passive optical sensor measures solar radiation reflected by surfaces, unlike an active sensor, which emits its own signal."
+    },
+    {
+      "uid": "en-17-042",
+      "q": "What distinguishes an active sensor from a passive sensor in remote sensing?",
+      "opts": [
+        "An active sensor measures reflected sunlight, unlike a passive sensor, which emits a pulse",
+        "An active sensor moves along an orbit, unlike a passive sensor, which stays on the ground",
+        "An active sensor emits its own signal and measures the return, unlike a passive sensor",
+        "An active sensor records visible colors, unlike a passive sensor, which records radar echoes"
+      ],
+      "c": 2,
+      "e": "Radar and LiDAR are active sensors (they emit a wave and measure the return); optical cameras are passive."
+    },
+    {
+      "uid": "en-17-043",
+      "q": "On a topographic map, contour lines connect:",
+      "opts": [
+        "Points of equal ground temperature",
+        "Points of the same rock type",
+        "Points of equal slope",
+        "Points of equal elevation"
+      ],
+      "c": 3,
+      "e": "A contour line (isohypse) connects all points of equal elevation, making it possible to represent relief in two dimensions."
+    },
+    {
+      "uid": "en-17-044",
+      "q": "A map scale of 1:25,000 means that:",
+      "opts": [
+        "The map covers an area of 25,000 km²",
+        "1 cm on the map corresponds to 25,000 cm on the ground",
+        "1 km on the map corresponds to 25,000 m on the ground",
+        "The map was last updated 25,000 days ago"
+      ],
+      "c": 1,
+      "e": "A scale of 1:25,000 is a reduction ratio: 1 unit on the map represents 25,000 identical units on the ground, i.e. 250 m for every 1 cm."
+    },
+    {
+      "uid": "en-17-045",
+      "q": "The electromagnetic spectrum used in remote sensing extends, in order of increasing wavelength, as follows:",
+      "opts": [
+        "Ultraviolet, visible, infrared, microwave",
+        "Infrared, visible, ultraviolet, microwave",
+        "Microwave, visible, ultraviolet, infrared",
+        "Visible, ultraviolet, infrared, microwave"
+      ],
+      "c": 0,
+      "e": "In order of increasing wavelength: ultraviolet, visible, infrared (near, mid, thermal), then microwave."
+    },
+    {
+      "uid": "en-17-048",
+      "q": "A pixel of a digital satellite image represents:",
+      "opts": [
+        "A fixed unit of length imposed by the image's export format",
+        "The smallest unit of the image, carrying a radiometric value",
+        "An urban area automatically recognized by an image classification algorithm",
+        "The digitized outline of a geological object traced on the topographic map"
+      ],
+      "c": 1,
+      "e": "The pixel (\"picture element\") is the basic unit of a digital image; its ground size defines the sensor's spatial resolution."
+    },
+    {
+      "uid": "en-17-049",
+      "q": "In an aerial photograph, stereoscopic vision of relief is obtained through:",
+      "opts": [
+        "The digital enlargement of a vertical photograph taken at very high altitude",
+        "The high radiometric resolution of the film used at the time of image capture",
+        "The comparison of two overlapping photographs taken from different angles",
+        "The analysis of natural colors in a photograph taken at sunrise"
+      ],
+      "c": 2,
+      "e": "Two partially overlapping photographs, each viewed by one eye, recreate a three-dimensional view (stereoscopic parallax), similar to human binocular vision. Detail: The comparison of two overlapping photographs taken from different angles (parallax effect)."
+    },
+    {
+      "uid": "en-17-050",
+      "q": "In GIS, the position of a point on the Earth's surface is most often located by:",
+      "opts": [
+        "Its latitude and longitude, angles measured from the equator and the Greenwich meridian",
+        "Its spatial resolution and temporal resolution, set by the sensor used",
+        "Its height and width expressed as a number of pixels on screen",
+        "The wavelength and frequency of the electromagnetic signal received by the sensor"
+      ],
+      "c": 0,
+      "e": "Latitude (angle relative to the equator) and longitude (angle relative to the Greenwich meridian) locate a point on the Earth's surface."
+    }
+  ],
+  "1": [
     {
       "tid": 17,
       "lvl": 0,
@@ -1066,21 +1178,6 @@ QDB_EN[17] = {
     {
       "tid": 17,
       "lvl": 0,
-      "idx": 6,
-      "uid": "en-17-007",
-      "q": "SAR interferometry (InSAR) is used in geology to:",
-      "opts": [
-        "Map vegetation cover from the texture of the radar signal",
-        "Measure the surface temperature of lakes and inland water bodies",
-        "Detect groundwater table depth below the surface",
-        "Track surface displacement from radar phase differences"
-      ],
-      "c": 3,
-      "e": "The phase difference between two SAR images allows ground displacement to be measured at the millimeter scale."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
       "idx": 7,
       "uid": "en-17-008",
       "q": "Airborne LiDAR produces:",
@@ -1122,6 +1219,107 @@ QDB_EN[17] = {
       ],
       "c": 0,
       "e": "The 4-3-2 composite (NIR-Red-Green) is standard for vegetation analysis, where healthy plants appear bright red. Detail: NIR-Red-Green (false color), which highlights healthy vegetation in bright red."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 13,
+      "uid": "en-17-014",
+      "q": "A satellite's temporal resolution controls:",
+      "opts": [
+        "The frequency with which a given location is re-imaged, i.e., the revisit interval",
+        "The ground size of pixels recorded by the sensor",
+        "The total number of spectral bands of the sensor",
+        "The ground size of the smallest visible detail, that is, pixel dimension"
+      ],
+      "c": 0,
+      "e": "Sentinel-2 revisits about every 5 days (2 satellites), Landsat every 16 days. Crucial for monitoring temporal phenomena."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 17,
+      "uid": "en-17-018",
+      "q": "Change detection in a GIS compares:",
+      "opts": [
+        "Sensors on the same date",
+        "Images from different dates to detect changes",
+        "Current vegetation with historically mapped land use",
+        "Raster and vector data acquired on the same date"
+      ],
+      "c": 1,
+      "e": "Change detection (subtraction, ratioing, NDVI differencing) is crucial for monitoring land use, landslides, and floods."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 23,
+      "uid": "en-17-024",
+      "q": "A DSM differs from a DTM in that:",
+      "opts": [
+        "A DSM represents bare ground, whereas a DTM includes surface objects",
+        "The DSM excludes vegetation and buildings",
+        "The DSM represents the ocean floor",
+        "A DSM includes surface objects, whereas a DTM represents bare ground"
+      ],
+      "c": 3,
+      "e": "The DSM (LiDAR first return) includes everything above ground level; the DTM (last return + filtering) retains only the ground topography."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 35,
+      "uid": "en-17-036",
+      "q": "The Sentinel constellation (Copernicus Programme) is unique because:",
+      "opts": [
+        "Commercial images sold on demand by operators",
+        "Gravity and magnetic observations of the deep Earth",
+        "Widely accessible optical and radar observations",
+        "Very-high-resolution images acquired from aircraft"
+      ],
+      "c": 2,
+      "e": "Copernicus (ESA/EU) offers Sentinel-1 (SAR), 2 (optical), 3 (altimetry/LST), and 5P (atmosphere), all with free open access."
+    },
+    {
+      "uid": "en-17-046",
+      "q": "A satellite in a sun-synchronous polar orbit, like those used for Earth observation, is characterized by:",
+      "opts": [
+        "A fixed position permanently above the same point on the equator",
+        "A fixed position above the same point on the equator throughout the day",
+        "Passes at approximately constant local solar time along repeated tracks",
+        "A fixed altitude of 36,000 km, as with geostationary weather satellites"
+      ],
+      "c": 2,
+      "e": "Orbital-plane precession follows the Sun’s apparent annual motion. This does not mean every location is observed on every orbit or under identical conditions."
+    },
+    {
+      "uid": "en-17-047",
+      "q": "What principle underlies GNSS positioning?",
+      "opts": [
+        "Measurement of magnetic field intensity and estimation of receiver altitude",
+        "The color of the ground as observed by an onboard optical sensor",
+        "The local variation of the Earth's magnetic field, continuously measured at the ground",
+        "Pseudorange measurements to several satellites and estimation of receiver clock offset"
+      ],
+      "c": 3,
+      "e": "GNSS positioning uses distances inferred from propagation times, rather than angular triangulation. Four satellites can in principle resolve three coordinates and receiver clock offset."
+    }
+  ],
+  "2": [
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 6,
+      "uid": "en-17-007",
+      "q": "SAR interferometry (InSAR) is used in geology to:",
+      "opts": [
+        "Map vegetation cover from the texture of the radar signal",
+        "Measure the surface temperature of lakes and inland water bodies",
+        "Detect groundwater table depth below the surface",
+        "Track surface displacement from radar phase differences"
+      ],
+      "c": 3,
+      "e": "The phase difference between two SAR images allows ground displacement to be measured at the millimeter scale."
     },
     {
       "tid": 17,
@@ -1171,51 +1369,6 @@ QDB_EN[17] = {
     {
       "tid": 17,
       "lvl": 0,
-      "idx": 13,
-      "uid": "en-17-014",
-      "q": "A satellite's temporal resolution controls:",
-      "opts": [
-        "The frequency with which a given location is re-imaged, i.e., the revisit interval",
-        "The ground size of pixels recorded by the sensor",
-        "The total number of spectral bands of the sensor",
-        "The ground size of the smallest visible detail, that is, pixel dimension"
-      ],
-      "c": 0,
-      "e": "Sentinel-2 revisits about every 5 days (2 satellites), Landsat every 16 days. Crucial for monitoring temporal phenomena."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 14,
-      "uid": "en-17-015",
-      "q": "SWIR (1.5–2.5 µm) is particularly useful in geology for:",
-      "opts": [
-        "Measuring surface temperature from thermal radiation emitted by the ground",
-        "Discriminate clays, hydrothermal minerals, and carbonates by their absorption bands",
-        "Detecting chlorophyllous vegetation through its strong near-infrared reflectance",
-        "Mapping the extent of water bodies through their very low spectral reflectance"
-      ],
-      "c": 1,
-      "e": "Clays (kaolinite, smectite), carbonates, and hydrothermal minerals have diagnostic SWIR signatures."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 15,
-      "uid": "en-17-016",
-      "q": "Principal component analysis (PCA) in remote sensing is used to:",
-      "opts": [
-        "Automatically classify images without training data",
-        "Correct topographic effects related to rugged relief",
-        "Fuse LiDAR data with multispectral optical imagery",
-        "Reduce correlations between spectral bands"
-      ],
-      "c": 3,
-      "e": "PCA compresses multispectral information: the first components concentrate the useful variance and reveal the major spectral variations."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
       "idx": 16,
       "uid": "en-17-017",
       "q": "Orthorectification of a satellite image uses:",
@@ -1227,21 +1380,6 @@ QDB_EN[17] = {
       ],
       "c": 3,
       "e": "Orthorectification corrects distortions caused by relief and acquisition geometry to produce an orthorectified image."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 17,
-      "uid": "en-17-018",
-      "q": "Change detection in a GIS compares:",
-      "opts": [
-        "Sensors on the same date",
-        "Images from different dates to detect changes",
-        "Current vegetation with historically mapped land use",
-        "Raster and vector data acquired on the same date"
-      ],
-      "c": 1,
-      "e": "Change detection (subtraction, ratioing, NDVI differencing) is crucial for monitoring land use, landslides, and floods."
     },
     {
       "tid": 17,
@@ -1291,81 +1429,6 @@ QDB_EN[17] = {
     {
       "tid": 17,
       "lvl": 0,
-      "idx": 21,
-      "uid": "en-17-022",
-      "q": "The Random Forest algorithm is popular for remote sensing classification because:",
-      "opts": [
-        "It combines many decision trees, which reduces overfitting compared to a single tree",
-        "It remains the single fastest classification algorithm in pure computation time",
-        "It fits a regression line to two bands, which avoids the need for training data",
-        "It grows one very deep decision tree, which guarantees error-free classification"
-      ],
-      "c": 0,
-      "e": "Random Forest aggregates hundreds of trees (bagging + random variable selection) for robustness superior to simple classifiers."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 22,
-      "uid": "en-17-023",
-      "q": "InSAR coherence (γ) measures:",
-      "opts": [
-        "The total ground deformation measured between two successive satellite passes",
-        "The maximum spatial resolution achievable by the onboard radar sensor",
-        "The complex correlation between two SAR acquisitions",
-        "The radiometric surface temperature measured in the microwave band used"
-      ],
-      "c": 2,
-      "e": "Low coherence can result from surface change, vegetation, geometry or noise. Alone, it does not prove a physical ground-surface change."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 23,
-      "uid": "en-17-024",
-      "q": "A DSM differs from a DTM in that:",
-      "opts": [
-        "A DSM represents bare ground, whereas a DTM includes surface objects",
-        "The DSM excludes vegetation and buildings",
-        "The DSM represents the ocean floor",
-        "A DSM includes surface objects, whereas a DTM represents bare ground"
-      ],
-      "c": 3,
-      "e": "The DSM (LiDAR first return) includes everything above ground level; the DTM (last return + filtering) retains only the ground topography."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 24,
-      "uid": "en-17-025",
-      "q": "The SAVI index was introduced because:",
-      "opts": [
-        "NDVI does not work correctly over snow-covered surfaces",
-        "It reduces the influence of soil brightness on vegetation estimates",
-        "NDVI is invalid in the thermal infrared domain",
-        "NDVI systematically confuses vegetation with water surfaces"
-      ],
-      "c": 1,
-      "e": "On bare soil, NDVI is biased by soil reflectance. SAVI (standard L=0.5) corrects for this effect in arid areas."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 25,
-      "uid": "en-17-026",
-      "q": "The PSInSAR (Persistent Scatterers InSAR) technique improves on standard InSAR by:",
-      "opts": [
-        "Substantially increasing the native spatial resolution offered by the radar sensor used",
-        "Combining two optical images to measure surface mineral composition with centimeter precision",
-        "Greatly reducing the computation time needed compared to a full conventional InSAR processing chain",
-        "Exploiting points of permanent coherence to track deformation over long time series with millimeter precision"
-      ],
-      "c": 3,
-      "e": "Persistent scatterers (metal corners, buildings, rocks) maintain their signal over time, enabling millimeter-scale deformation-rate monitoring over 10–20 years."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
       "idx": 26,
       "uid": "en-17-027",
       "q": "The DEM derived from SRTM has a resolution of:",
@@ -1377,111 +1440,6 @@ QDB_EN[17] = {
       ],
       "c": 0,
       "e": "Common SRTM products notably have approximately 30 m spacing. Horizontal spacing is not vertical accuracy, which varies with relief and cover."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 27,
-      "uid": "en-17-028",
-      "q": "Geological mapping by remote sensing in arid areas is facilitated by:",
-      "opts": [
-        "The presence of dense vegetation serving as a lithological indicator",
-        "Limited vegetation exposes the rocks to direct observation",
-        "High soil moisture darkens the rocks",
-        "The systematic proximity of coastal areas and their sediments"
-      ],
-      "c": 1,
-      "e": "In desert areas, outcrops are directly visible and VNIR/SWIR spectral signatures allow lithological mapping."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 28,
-      "uid": "en-17-029",
-      "q": "SAR polarimetry analysis (PolSAR) makes it possible to:",
-      "opts": [
-        "The temperatures associated with target colors",
-        "Map surface temperature from the raw backscattered radar signal",
-        "Scattering processes related to target properties",
-        "Automatically fuse optical and radar images that were acquired separately over time"
-      ],
-      "c": 2,
-      "e": "Polarimetric decomposition (Pauli, Freeman-Durden) distinguishes man-made targets (double-bounce) from forested areas (volume scattering) and smooth surfaces."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 29,
-      "uid": "en-17-030",
-      "q": "Time-series analysis in remote sensing makes it possible to:",
-      "opts": [
-        "Detect phenological changes, disturbances, and trends over several decades",
-        "Artificially improve, after the fact, the native spatial resolution of the sensors used",
-        "The shape of buildings in an isolated image",
-        "The depth of basement beneath sediments"
-      ],
-      "c": 0,
-      "e": "Time series (Landsat since 1972, MODIS since 2000) reveal trends in vegetation, snow cover, and land surface temperature. Detail: Detect phenological changes, disturbances (fires, deforestation), and trends over several decades."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 30,
-      "uid": "en-17-031",
-      "q": "Deep learning (CNN) applied to remote sensing enables:",
-      "opts": [
-        "Learn complex features, with performance dependent on data and validation",
-        "Read rock ages, with precision dependent on image color and brightness",
-        "Correct atmospheric effects, with physics replaced by a fixed lookup table",
-        "Learn features without examples, with performance independent of the data"
-      ],
-      "c": 0,
-      "e": "A deep network is not invariably better than another classifier. Independent evaluation must suit the classes, sites and available data."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 31,
-      "uid": "en-17-032",
-      "q": "The concept of a digital twin of the Earth's surface combines:",
-      "opts": [
-        "Observations and models updated to represent a territory",
-        "Printed maps and standard legends describing a territory",
-        "Archive images and historical accounts of a territory",
-        "Physical scale models and relief maps of a territory"
-      ],
-      "c": 0,
-      "e": "The Earth's digital twin (e.g., the EU's Destination Earth) integrates real-time, historical, and predictive models for environmental monitoring."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 32,
-      "uid": "en-17-033",
-      "q": "Absolute calibration of satellite sensors is critical because:",
-      "opts": [
-        "It makes the pixels smaller",
-        "Geometric errors of a few pixels alter the wavelength recorded by the sensor",
-        "Radiometric errors of a few percent can bias multi-temporal and multi-sensor comparisons",
-        "Atmospheric effects of a few percent change the orbit and revisit time of the satellite"
-      ],
-      "c": 2,
-      "e": "Comparisons between sensors (Landsat 7–8–9, Sentinel-2) require harmonized calibration (e.g., the Landsat-Sentinel harmonization protocol)."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 33,
-      "uid": "en-17-034",
-      "q": "Radiative transfer theory (RTM) is used in remote sensing to:",
-      "opts": [
-        "Radiation interactions with atmosphere and surface",
-        "Precisely calculate satellite orbital parameters and viewing geometry",
-        "Define the optimal spectral bands to include a priori when designing sensors",
-        "Georeference radar images after their acquisition and initial processing"
-      ],
-      "c": 0,
-      "e": "RTMs (MODTRAN, 6S, PROSAIL for vegetation) simulate satellite observations and allow model inversion to retrieve surface parameters."
     },
     {
       "tid": 17,
@@ -1501,51 +1459,6 @@ QDB_EN[17] = {
     {
       "tid": 17,
       "lvl": 0,
-      "idx": 35,
-      "uid": "en-17-036",
-      "q": "The Sentinel constellation (Copernicus Programme) is unique because:",
-      "opts": [
-        "Commercial images sold on demand by operators",
-        "Gravity and magnetic observations of the deep Earth",
-        "Widely accessible optical and radar observations",
-        "Very-high-resolution images acquired from aircraft"
-      ],
-      "c": 2,
-      "e": "Copernicus (ESA/EU) offers Sentinel-1 (SAR), 2 (optical), 3 (altimetry/LST), and 5P (atmosphere), all with free open access."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 36,
-      "uid": "en-17-037",
-      "q": "Estimating forest biomass by remote sensing mainly uses:",
-      "opts": [
-        "Radar, LiDAR, and optical measurements",
-        "Magnetic, gravity and seismic measurements",
-        "Bathymetry, tide and current records",
-        "Thermal images of chimneys and rooftops"
-      ],
-      "c": 0,
-      "e": "L-band penetrates the canopy and is sensitive to biomass; LiDAR measures height and structure; their combination improves estimates."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 37,
-      "uid": "en-17-038",
-      "q": "SAR-optical data fusion is advantageous because:",
-      "opts": [
-        "It turns radar backscatter into true-color images of the ground",
-        "It doubles the number of satellites observing the same area",
-        "It combines spectral information with sensitivity to structure",
-        "It removes the need for geometric alignment between images"
-      ],
-      "c": 2,
-      "e": "The complementarity of SAR (cloud penetration, 3D geometry) and optical imagery (spectral discrimination) improves land-cover and soil-moisture mapping."
-    },
-    {
-      "tid": 17,
-      "lvl": 0,
       "idx": 38,
       "uid": "en-17-039",
       "q": "Estimating flooded areas by SAR relies on:",
@@ -1558,145 +1471,6 @@ QDB_EN[17] = {
       "c": 2,
       "e": "Smooth water shows near-zero SAR backscatter (specular reflection) — ideal for mapping floods under cloud cover (Sentinel-1, C-band)."
     },
-    {
-      "tid": 17,
-      "lvl": 0,
-      "idx": 39,
-      "uid": "en-17-040",
-      "q": "Machine learning in automated geological mapping (e.g., USGS Earth MRI) uses:",
-      "opts": [
-        "Fixed rules written by a cartographer to color units by age",
-        "Hand-drawn surveys scanned and assembled without prediction",
-        "Models trained to classify terrain and estimate mineral potential",
-        "Wave-propagation equations used to calculate layer depth"
-      ],
-      "c": 2,
-      "e": "The Earth Mapping Resources Initiative (Earth MRI) combines hyperspectral, magnetic, geochemical, and LiDAR data with ML to map critical minerals in the USA."
-    }
-  ],
-  "1": [
-    {
-      "uid": "en-17-041",
-      "q": "The electromagnetic radiation used by passive optical sensors originates mainly from:",
-      "opts": [
-        "The reflection of solar radiation by the Earth's surface",
-        "Direct emission from the sensor itself toward the observed surface",
-        "Radio waves emitted by ground stations",
-        "Emission from the Earth's magnetic field detected by the satellite"
-      ],
-      "c": 0,
-      "e": "A passive optical sensor measures solar radiation reflected by surfaces, unlike an active sensor, which emits its own signal."
-    },
-    {
-      "uid": "en-17-042",
-      "q": "What distinguishes an active sensor from a passive sensor in remote sensing?",
-      "opts": [
-        "An active sensor measures reflected sunlight, unlike a passive sensor, which emits a pulse",
-        "An active sensor moves along an orbit, unlike a passive sensor, which stays on the ground",
-        "An active sensor emits its own signal and measures the return, unlike a passive sensor",
-        "An active sensor records visible colors, unlike a passive sensor, which records radar echoes"
-      ],
-      "c": 2,
-      "e": "Radar and LiDAR are active sensors (they emit a wave and measure the return); optical cameras are passive."
-    },
-    {
-      "uid": "en-17-043",
-      "q": "On a topographic map, contour lines connect:",
-      "opts": [
-        "Points of equal ground temperature",
-        "Points of the same rock type",
-        "Points of equal slope",
-        "Points of equal elevation"
-      ],
-      "c": 3,
-      "e": "A contour line (isohypse) connects all points of equal elevation, making it possible to represent relief in two dimensions."
-    },
-    {
-      "uid": "en-17-044",
-      "q": "A map scale of 1:25,000 means that:",
-      "opts": [
-        "The map covers an area of 25,000 km²",
-        "1 cm on the map corresponds to 25,000 cm on the ground",
-        "1 km on the map corresponds to 25,000 m on the ground",
-        "The map was last updated 25,000 days ago"
-      ],
-      "c": 1,
-      "e": "A scale of 1:25,000 is a reduction ratio: 1 unit on the map represents 25,000 identical units on the ground, i.e. 250 m for every 1 cm."
-    },
-    {
-      "uid": "en-17-045",
-      "q": "The electromagnetic spectrum used in remote sensing extends, in order of increasing wavelength, as follows:",
-      "opts": [
-        "Ultraviolet, visible, infrared, microwave",
-        "Infrared, visible, ultraviolet, microwave",
-        "Microwave, visible, ultraviolet, infrared",
-        "Visible, ultraviolet, infrared, microwave"
-      ],
-      "c": 0,
-      "e": "In order of increasing wavelength: ultraviolet, visible, infrared (near, mid, thermal), then microwave."
-    },
-    {
-      "uid": "en-17-046",
-      "q": "A satellite in a sun-synchronous polar orbit, like those used for Earth observation, is characterized by:",
-      "opts": [
-        "A fixed position permanently above the same point on the equator",
-        "A fixed position above the same point on the equator throughout the day",
-        "Passes at approximately constant local solar time along repeated tracks",
-        "A fixed altitude of 36,000 km, as with geostationary weather satellites"
-      ],
-      "c": 2,
-      "e": "Orbital-plane precession follows the Sun’s apparent annual motion. This does not mean every location is observed on every orbit or under identical conditions."
-    },
-    {
-      "uid": "en-17-047",
-      "q": "What principle underlies GNSS positioning?",
-      "opts": [
-        "Measurement of magnetic field intensity and estimation of receiver altitude",
-        "The color of the ground as observed by an onboard optical sensor",
-        "The local variation of the Earth's magnetic field, continuously measured at the ground",
-        "Pseudorange measurements to several satellites and estimation of receiver clock offset"
-      ],
-      "c": 3,
-      "e": "GNSS positioning uses distances inferred from propagation times, rather than angular triangulation. Four satellites can in principle resolve three coordinates and receiver clock offset."
-    },
-    {
-      "uid": "en-17-048",
-      "q": "A pixel of a digital satellite image represents:",
-      "opts": [
-        "A fixed unit of length imposed by the image's export format",
-        "The smallest unit of the image, carrying a radiometric value",
-        "An urban area automatically recognized by an image classification algorithm",
-        "The digitized outline of a geological object traced on the topographic map"
-      ],
-      "c": 1,
-      "e": "The pixel (\"picture element\") is the basic unit of a digital image; its ground size defines the sensor's spatial resolution."
-    },
-    {
-      "uid": "en-17-049",
-      "q": "In an aerial photograph, stereoscopic vision of relief is obtained through:",
-      "opts": [
-        "The digital enlargement of a vertical photograph taken at very high altitude",
-        "The high radiometric resolution of the film used at the time of image capture",
-        "The comparison of two overlapping photographs taken from different angles",
-        "The analysis of natural colors in a photograph taken at sunrise"
-      ],
-      "c": 2,
-      "e": "Two partially overlapping photographs, each viewed by one eye, recreate a three-dimensional view (stereoscopic parallax), similar to human binocular vision. Detail: The comparison of two overlapping photographs taken from different angles (parallax effect)."
-    },
-    {
-      "uid": "en-17-050",
-      "q": "In GIS, the position of a point on the Earth's surface is most often located by:",
-      "opts": [
-        "Its latitude and longitude, angles measured from the equator and the Greenwich meridian",
-        "Its spatial resolution and temporal resolution, set by the sensor used",
-        "Its height and width expressed as a number of pixels on screen",
-        "The wavelength and frequency of the electromagnetic signal received by the sensor"
-      ],
-      "c": 0,
-      "e": "Latitude (angle relative to the equator) and longitude (angle relative to the Greenwich meridian) locate a point on the Earth's surface."
-    }
-  ],
-  "2": [
     {
       "uid": "en-17-051",
       "q": "The MSI sensor on Sentinel-2 notably acquires the blue, green, red, and near-infrared bands at a spatial resolution of:",
@@ -1820,6 +1594,141 @@ QDB_EN[17] = {
   ],
   "3": [
     {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 14,
+      "uid": "en-17-015",
+      "q": "SWIR (1.5–2.5 µm) is particularly useful in geology for:",
+      "opts": [
+        "Measuring surface temperature from thermal radiation emitted by the ground",
+        "Discriminate clays, hydrothermal minerals, and carbonates by their absorption bands",
+        "Detecting chlorophyllous vegetation through its strong near-infrared reflectance",
+        "Mapping the extent of water bodies through their very low spectral reflectance"
+      ],
+      "c": 1,
+      "e": "Clays (kaolinite, smectite), carbonates, and hydrothermal minerals have diagnostic SWIR signatures."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 15,
+      "uid": "en-17-016",
+      "q": "Principal component analysis (PCA) in remote sensing is used to:",
+      "opts": [
+        "Automatically classify images without training data",
+        "Correct topographic effects related to rugged relief",
+        "Fuse LiDAR data with multispectral optical imagery",
+        "Reduce correlations between spectral bands"
+      ],
+      "c": 3,
+      "e": "PCA compresses multispectral information: the first components concentrate the useful variance and reveal the major spectral variations."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 21,
+      "uid": "en-17-022",
+      "q": "The Random Forest algorithm is popular for remote sensing classification because:",
+      "opts": [
+        "It combines many decision trees, which reduces overfitting compared to a single tree",
+        "It remains the single fastest classification algorithm in pure computation time",
+        "It fits a regression line to two bands, which avoids the need for training data",
+        "It grows one very deep decision tree, which guarantees error-free classification"
+      ],
+      "c": 0,
+      "e": "Random Forest aggregates hundreds of trees (bagging + random variable selection) for robustness superior to simple classifiers."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 22,
+      "uid": "en-17-023",
+      "q": "InSAR coherence (γ) measures:",
+      "opts": [
+        "The total ground deformation measured between two successive satellite passes",
+        "The maximum spatial resolution achievable by the onboard radar sensor",
+        "The complex correlation between two SAR acquisitions",
+        "The radiometric surface temperature measured in the microwave band used"
+      ],
+      "c": 2,
+      "e": "Low coherence can result from surface change, vegetation, geometry or noise. Alone, it does not prove a physical ground-surface change."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 24,
+      "uid": "en-17-025",
+      "q": "The SAVI index was introduced because:",
+      "opts": [
+        "NDVI does not work correctly over snow-covered surfaces",
+        "It reduces the influence of soil brightness on vegetation estimates",
+        "NDVI is invalid in the thermal infrared domain",
+        "NDVI systematically confuses vegetation with water surfaces"
+      ],
+      "c": 1,
+      "e": "On bare soil, NDVI is biased by soil reflectance. SAVI (standard L=0.5) corrects for this effect in arid areas."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 29,
+      "uid": "en-17-030",
+      "q": "Time-series analysis in remote sensing makes it possible to:",
+      "opts": [
+        "Detect phenological changes, disturbances, and trends over several decades",
+        "Artificially improve, after the fact, the native spatial resolution of the sensors used",
+        "The shape of buildings in an isolated image",
+        "The depth of basement beneath sediments"
+      ],
+      "c": 0,
+      "e": "Time series (Landsat since 1972, MODIS since 2000) reveal trends in vegetation, snow cover, and land surface temperature. Detail: Detect phenological changes, disturbances (fires, deforestation), and trends over several decades."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 31,
+      "uid": "en-17-032",
+      "q": "The concept of a digital twin of the Earth's surface combines:",
+      "opts": [
+        "Observations and models updated to represent a territory",
+        "Printed maps and standard legends describing a territory",
+        "Archive images and historical accounts of a territory",
+        "Physical scale models and relief maps of a territory"
+      ],
+      "c": 0,
+      "e": "The Earth's digital twin (e.g., the EU's Destination Earth) integrates real-time, historical, and predictive models for environmental monitoring."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 36,
+      "uid": "en-17-037",
+      "q": "Estimating forest biomass by remote sensing mainly uses:",
+      "opts": [
+        "Radar, LiDAR, and optical measurements",
+        "Magnetic, gravity and seismic measurements",
+        "Bathymetry, tide and current records",
+        "Thermal images of chimneys and rooftops"
+      ],
+      "c": 0,
+      "e": "L-band penetrates the canopy and is sensitive to biomass; LiDAR measures height and structure; their combination improves estimates."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 37,
+      "uid": "en-17-038",
+      "q": "SAR-optical data fusion is advantageous because:",
+      "opts": [
+        "It turns radar backscatter into true-color images of the ground",
+        "It doubles the number of satellites observing the same area",
+        "It combines spectral information with sensitivity to structure",
+        "It removes the need for geometric alignment between images"
+      ],
+      "c": 2,
+      "e": "The complementarity of SAR (cloud penetration, 3D geometry) and optical imagery (spectral discrimination) improves land-cover and soil-moisture mapping."
+    },
+    {
       "uid": "en-17-061",
       "q": "The Structure-from-Motion (SfM) technique, used to process drone photographs, makes it possible to reconstruct a 3D point cloud by:",
       "opts": [
@@ -1941,6 +1850,96 @@ QDB_EN[17] = {
     }
   ],
   "4": [
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 25,
+      "uid": "en-17-026",
+      "q": "The PSInSAR (Persistent Scatterers InSAR) technique improves on standard InSAR by:",
+      "opts": [
+        "Substantially increasing the native spatial resolution offered by the radar sensor used",
+        "Combining two optical images to measure surface mineral composition with centimeter precision",
+        "Greatly reducing the computation time needed compared to a full conventional InSAR processing chain",
+        "Exploiting points of permanent coherence to track deformation over long time series with millimeter precision"
+      ],
+      "c": 3,
+      "e": "Persistent scatterers (metal corners, buildings, rocks) maintain their signal over time, enabling millimeter-scale deformation-rate monitoring over 10–20 years."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 28,
+      "uid": "en-17-029",
+      "q": "SAR polarimetry analysis (PolSAR) makes it possible to:",
+      "opts": [
+        "The temperatures associated with target colors",
+        "Map surface temperature from the raw backscattered radar signal",
+        "Scattering processes related to target properties",
+        "Automatically fuse optical and radar images that were acquired separately over time"
+      ],
+      "c": 2,
+      "e": "Polarimetric decomposition (Pauli, Freeman-Durden) distinguishes man-made targets (double-bounce) from forested areas (volume scattering) and smooth surfaces."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 30,
+      "uid": "en-17-031",
+      "q": "Deep learning (CNN) applied to remote sensing enables:",
+      "opts": [
+        "Learn complex features, with performance dependent on data and validation",
+        "Read rock ages, with precision dependent on image color and brightness",
+        "Correct atmospheric effects, with physics replaced by a fixed lookup table",
+        "Learn features without examples, with performance independent of the data"
+      ],
+      "c": 0,
+      "e": "A deep network is not invariably better than another classifier. Independent evaluation must suit the classes, sites and available data."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 32,
+      "uid": "en-17-033",
+      "q": "Absolute calibration of satellite sensors is critical because:",
+      "opts": [
+        "It makes the pixels smaller",
+        "Geometric errors of a few pixels alter the wavelength recorded by the sensor",
+        "Radiometric errors of a few percent can bias multi-temporal and multi-sensor comparisons",
+        "Atmospheric effects of a few percent change the orbit and revisit time of the satellite"
+      ],
+      "c": 2,
+      "e": "Comparisons between sensors (Landsat 7–8–9, Sentinel-2) require harmonized calibration (e.g., the Landsat-Sentinel harmonization protocol)."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 33,
+      "uid": "en-17-034",
+      "q": "Radiative transfer theory (RTM) is used in remote sensing to:",
+      "opts": [
+        "Radiation interactions with atmosphere and surface",
+        "Precisely calculate satellite orbital parameters and viewing geometry",
+        "Define the optimal spectral bands to include a priori when designing sensors",
+        "Georeference radar images after their acquisition and initial processing"
+      ],
+      "c": 0,
+      "e": "RTMs (MODTRAN, 6S, PROSAIL for vegetation) simulate satellite observations and allow model inversion to retrieve surface parameters."
+    },
+    {
+      "tid": 17,
+      "lvl": 0,
+      "idx": 39,
+      "uid": "en-17-040",
+      "q": "Machine learning in automated geological mapping (e.g., USGS Earth MRI) uses:",
+      "opts": [
+        "Fixed rules written by a cartographer to color units by age",
+        "Hand-drawn surveys scanned and assembled without prediction",
+        "Models trained to classify terrain and estimate mineral potential",
+        "Wave-propagation equations used to calculate layer depth"
+      ],
+      "c": 2,
+      "e": "The Earth Mapping Resources Initiative (Earth MRI) combines hyperspectral, magnetic, geochemical, and LiDAR data with ML to map critical minerals in the USA."
+    },
     {
       "uid": "en-17-071",
       "q": "The SBAS (Small Baseline Subset) method in multi-temporal InSAR differs from the classic PSInSAR approach in that it:",

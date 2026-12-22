@@ -49,6 +49,80 @@ QDB[14] = {
       "e": "La salinité océanique est quasi-constante à 35 g/kg (variations 33–37 PSU selon les régions) — un équilibre entre apports fluviaux, précipitations et évaporation. Précision : Environ 35 g/kg (35 PSU), la valeur moyenne océanique mondiale."
     },
     {
+      "uid": "fr-14-011",
+      "q": "L'acidification des océans correspond à :",
+      "opts": [
+        "La basification des océans, provoquée par la dissolution du carbonate de calcium",
+        "La salinisation des eaux côtières, liée à l'évaporation intense en zone tropicale",
+        "La baisse du pH liée à l’absorption de CO₂ par l’eau de mer",
+        "L'eutrophisation marine, causée par un excès d'apports en nutriments agricoles"
+      ],
+      "c": 2,
+      "e": "L'acidification menace les organismes calcifiants (coraux, mollusques, ptéropodes) par dissolution de l'aragonite et de la calcite à des profondeurs croissantes."
+    },
+    {
+      "uid": "fr-14-015",
+      "q": "Une fosse océanique correspond à une dépression allongée du fond marin formée par :",
+      "opts": [
+        "Le retrait d'un glacier continental qui creuse une vallée sous-marine",
+        "L'accumulation de nodules polymétalliques qui alourdissent le plancher océanique",
+        "La plongée d'une plaque océanique sous une autre plaque",
+        "L'érosion continue par les courants de turbidité qui dévalent le talus"
+      ],
+      "c": 2,
+      "e": "Les fosses océaniques marquent la zone où une plaque océanique plonge sous une plaque adjacente, créant les plus grandes profondeurs des océans. Précision : La plongée (subduction) d'une plaque océanique sous une autre plaque."
+    },
+    {
+      "uid": "fr-14-016",
+      "q": "La fosse des Mariannes, la plus profonde du monde, atteint une profondeur d'environ :",
+      "opts": [
+        "2 000 m",
+        "11 000 m",
+        "50 000 m",
+        "500 m"
+      ],
+      "c": 1,
+      "e": "Le point le plus profond de la fosse des Mariannes (Challenger Deep) avoisine 11 000 m, bien plus que l'altitude de l'Everest."
+    },
+    {
+      "uid": "fr-14-017",
+      "q": "Le glacis continental (continental rise) désigne :",
+      "opts": [
+        "La zone abrupte reliant le plateau continental à la plaine abyssale",
+        "La pente douce au pied du talus, où s’accumulent des sédiments",
+        "La partie émergée du continent qui borde le rivage marin",
+        "Le sommet plat et aplani d'un ancien volcan sous-marin immergé"
+      ],
+      "c": 1,
+      "e": "Le glacis prolonge le talus continental par une pente très douce où s'accumulent les sédiments transportés depuis le continent, notamment par les courants de turbidité."
+    },
+    {
+      "uid": "fr-14-018",
+      "q": "Les basaltes en coussins (pillow lavas), typiques du plancher océanique, se forment par :",
+      "opts": [
+        "Le refroidissement lent d'un magma emprisonné en profondeur sous plusieurs kilomètres de roche",
+        "La cristallisation d'un magma extrêmement riche en silice et en gaz dissous",
+        "Le refroidissement rapide de la lave au contact de l'eau de mer, formant des lobes arrondis",
+        "La compaction progressive de cendres volcaniques déposées en couches successives"
+      ],
+      "c": 2,
+      "e": "Au contact de l'eau froide, la surface de la lave se fige instantanément en une croûte vitreuse qui se boursoufle en lobes arrondis empilés, donnant la structure en coussins."
+    },
+    {
+      "uid": "fr-14-024",
+      "q": "Le forage scientifique océanique moderne utilise des navires comme le JOIDES Resolution pour :",
+      "opts": [
+        "Mesurer la hauteur des vagues et la vitesse des vents au large",
+        "Prélever des carottes de sédiments et de roches sous l’océan",
+        "Installer des câbles de télécommunication au fond de l’océan",
+        "Remorquer des filets pour étudier le plancton de surface"
+      ],
+      "c": 1,
+      "e": "Les navires de forage scientifique comme le JOIDES Resolution extraient des carottes continues de sédiments et de roches, archives précieuses de l'histoire de la Terre."
+    }
+  ],
+  "1": [
+    {
       "uid": "fr-14-005",
       "q": "Le courant circum-antarctique (ACC) est le courant océanique le plus puissant car :",
       "opts": [
@@ -121,18 +195,6 @@ QDB[14] = {
       "e": "La NADW et l'AABW plongent et alimentent la circulation abyssale globale — perturbée par le réchauffement climatique, elle menace le transport de chaleur vers l'Europe du Nord."
     },
     {
-      "uid": "fr-14-011",
-      "q": "L'acidification des océans correspond à :",
-      "opts": [
-        "La basification des océans, provoquée par la dissolution du carbonate de calcium",
-        "La salinisation des eaux côtières, liée à l'évaporation intense en zone tropicale",
-        "La baisse du pH liée à l’absorption de CO₂ par l’eau de mer",
-        "L'eutrophisation marine, causée par un excès d'apports en nutriments agricoles"
-      ],
-      "c": 2,
-      "e": "L'acidification menace les organismes calcifiants (coraux, mollusques, ptéropodes) par dissolution de l'aragonite et de la calcite à des profondeurs croissantes."
-    },
-    {
       "uid": "fr-14-012",
       "q": "L'upwelling côtier (remontée d'eaux profondes froides) se produit quand :",
       "opts": [
@@ -143,80 +205,6 @@ QDB[14] = {
       ],
       "c": 1,
       "e": "Les zones d'upwelling (Pérou, Namibie, Californie, Maroc) sont les plus productives — elles abritent >25% des captures mondiales de poissons malgré <1% de la surface océanique."
-    },
-    {
-      "uid": "fr-14-013",
-      "q": "Les canyons sous-marins sont principalement contrôlés par :",
-      "opts": [
-        "La dissolution des carbonates par les eaux froides profondes au pied de la marge",
-        "L'activité tectonique volcanique, à l'origine de failles guidant l'écoulement des sédiments",
-        "L'érosion par les courants turbides et les glissements gravitaires depuis le plateau continental",
-        "Les variations de salinité, qui modifient la densité et la trajectoire des courants"
-      ],
-      "c": 2,
-      "e": "Les canyons sous-marins (ex. Congo, La Jolla) canalisent les sédiments du plateau aux bassins profonds — ce sont les principales voies de transfert sédimentaire marge-bassin."
-    },
-    {
-      "uid": "fr-14-014",
-      "q": "La vitesse d'expansion des dorsales médio-océaniques varie de :",
-      "opts": [
-        "2–4 cm/an pour toutes les dorsales, quelle que soit leur position géographique",
-        "De quelques dixièmes de millimètre à un millimètre par an",
-        "< 1 cm/an pour toutes les dorsales, un taux jugé négligeable à l'échelle géologique",
-        "De quelques centimètres à plus de dix centimètres par an"
-      ],
-      "c": 3,
-      "e": "Les dorsales lentes ont une vallée axiale profonde (rift) ; les dorsales rapides ont un axe bombé sans rift — contrôle fondamental sur la morphologie et l'hydrothermalisme."
-    }
-  ],
-  "1": [
-    {
-      "uid": "fr-14-015",
-      "q": "Une fosse océanique correspond à une dépression allongée du fond marin formée par :",
-      "opts": [
-        "Le retrait d'un glacier continental qui creuse une vallée sous-marine",
-        "L'accumulation de nodules polymétalliques qui alourdissent le plancher océanique",
-        "La plongée d'une plaque océanique sous une autre plaque",
-        "L'érosion continue par les courants de turbidité qui dévalent le talus"
-      ],
-      "c": 2,
-      "e": "Les fosses océaniques marquent la zone où une plaque océanique plonge sous une plaque adjacente, créant les plus grandes profondeurs des océans. Précision : La plongée (subduction) d'une plaque océanique sous une autre plaque."
-    },
-    {
-      "uid": "fr-14-016",
-      "q": "La fosse des Mariannes, la plus profonde du monde, atteint une profondeur d'environ :",
-      "opts": [
-        "2 000 m",
-        "11 000 m",
-        "50 000 m",
-        "500 m"
-      ],
-      "c": 1,
-      "e": "Le point le plus profond de la fosse des Mariannes (Challenger Deep) avoisine 11 000 m, bien plus que l'altitude de l'Everest."
-    },
-    {
-      "uid": "fr-14-017",
-      "q": "Le glacis continental (continental rise) désigne :",
-      "opts": [
-        "La zone abrupte reliant le plateau continental à la plaine abyssale",
-        "La pente douce au pied du talus, où s’accumulent des sédiments",
-        "La partie émergée du continent qui borde le rivage marin",
-        "Le sommet plat et aplani d'un ancien volcan sous-marin immergé"
-      ],
-      "c": 1,
-      "e": "Le glacis prolonge le talus continental par une pente très douce où s'accumulent les sédiments transportés depuis le continent, notamment par les courants de turbidité."
-    },
-    {
-      "uid": "fr-14-018",
-      "q": "Les basaltes en coussins (pillow lavas), typiques du plancher océanique, se forment par :",
-      "opts": [
-        "Le refroidissement lent d'un magma emprisonné en profondeur sous plusieurs kilomètres de roche",
-        "La cristallisation d'un magma extrêmement riche en silice et en gaz dissous",
-        "Le refroidissement rapide de la lave au contact de l'eau de mer, formant des lobes arrondis",
-        "La compaction progressive de cendres volcaniques déposées en couches successives"
-      ],
-      "c": 2,
-      "e": "Au contact de l'eau froide, la surface de la lave se fige instantanément en une croûte vitreuse qui se boursoufle en lobes arrondis empilés, donnant la structure en coussins."
     },
     {
       "uid": "fr-14-019",
@@ -277,18 +265,6 @@ QDB[14] = {
       ],
       "c": 1,
       "e": "Les sulfures massifs se déposent rapidement autour des fumeurs noirs, sur roche volcanique, alors que les nodules croissent très lentement sur les sédiments des plaines abyssales."
-    },
-    {
-      "uid": "fr-14-024",
-      "q": "Le forage scientifique océanique moderne utilise des navires comme le JOIDES Resolution pour :",
-      "opts": [
-        "Mesurer la hauteur des vagues et la vitesse des vents au large",
-        "Prélever des carottes de sédiments et de roches sous l’océan",
-        "Installer des câbles de télécommunication au fond de l’océan",
-        "Remorquer des filets pour étudier le plancton de surface"
-      ],
-      "c": 1,
-      "e": "Les navires de forage scientifique comme le JOIDES Resolution extraient des carottes continues de sédiments et de roches, archives précieuses de l'histoire de la Terre."
     },
     {
       "uid": "fr-14-025",
@@ -352,6 +328,30 @@ QDB[14] = {
     }
   ],
   "2": [
+    {
+      "uid": "fr-14-013",
+      "q": "Les canyons sous-marins sont principalement contrôlés par :",
+      "opts": [
+        "La dissolution des carbonates par les eaux froides profondes au pied de la marge",
+        "L'activité tectonique volcanique, à l'origine de failles guidant l'écoulement des sédiments",
+        "L'érosion par les courants turbides et les glissements gravitaires depuis le plateau continental",
+        "Les variations de salinité, qui modifient la densité et la trajectoire des courants"
+      ],
+      "c": 2,
+      "e": "Les canyons sous-marins (ex. Congo, La Jolla) canalisent les sédiments du plateau aux bassins profonds — ce sont les principales voies de transfert sédimentaire marge-bassin."
+    },
+    {
+      "uid": "fr-14-014",
+      "q": "La vitesse d'expansion des dorsales médio-océaniques varie de :",
+      "opts": [
+        "2–4 cm/an pour toutes les dorsales, quelle que soit leur position géographique",
+        "De quelques dixièmes de millimètre à un millimètre par an",
+        "< 1 cm/an pour toutes les dorsales, un taux jugé négligeable à l'échelle géologique",
+        "De quelques centimètres à plus de dix centimètres par an"
+      ],
+      "c": 3,
+      "e": "Les dorsales lentes ont une vallée axiale profonde (rift) ; les dorsales rapides ont un axe bombé sans rift — contrôle fondamental sur la morphologie et l'hydrothermalisme."
+    },
     {
       "uid": "fr-14-030",
       "q": "La zone de Wadati-Benioff, définie par l'alignement des foyers sismiques, permet de :",
@@ -970,7 +970,6 @@ QDB[14] = {
     }
   ]
 };
-
 QDB_EN[14] = {
   "0": [
     {
@@ -1033,6 +1032,83 @@ QDB_EN[14] = {
       "c": 1,
       "e": "Ocean salinity is nearly constant at 35 g/kg (variations of 33–37 PSU by region) — a balance between river input, precipitation, and evaporation. Detail: About 35 g/kg (35 PSU), the global average ocean value."
     },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 12,
+      "uid": "en-14-013",
+      "q": "Ocean acidification corresponds to:",
+      "opts": [
+        "The basification of the oceans, caused by the dissolution of calcium carbonate",
+        "The salinization of coastal waters, linked to intense evaporation in tropical zones",
+        "Decreasing pH as the ocean absorbs atmospheric CO₂",
+        "Marine eutrophication, caused by excess agricultural nutrient input"
+      ],
+      "c": 2,
+      "e": "Acidification threatens calcifying organisms (corals, mollusks, pteropods) through the dissolution of aragonite and calcite at increasingly shallower depths."
+    },
+    {
+      "uid": "en-14-041",
+      "q": "An oceanic trench corresponds to an elongated depression of the seafloor formed by:",
+      "opts": [
+        "The retreat of a continental glacier that carves out a submarine valley",
+        "The accumulation of polymetallic nodules that weigh down the ocean floor",
+        "The subduction of an oceanic plate beneath another plate",
+        "Continuous erosion by turbidity currents sweeping down the continental slope"
+      ],
+      "c": 2,
+      "e": "Oceanic trenches mark the zone where an oceanic plate plunges beneath an adjacent plate, creating the greatest depths in the oceans."
+    },
+    {
+      "uid": "en-14-042",
+      "q": "The Mariana Trench, the deepest in the world, reaches a depth of approximately:",
+      "opts": [
+        "2,000 m",
+        "11,000 m",
+        "50,000 m",
+        "500 m"
+      ],
+      "c": 1,
+      "e": "The deepest point of the Mariana Trench (Challenger Deep) is close to 11,000 m, far exceeding the elevation of Mount Everest."
+    },
+    {
+      "uid": "en-14-043",
+      "q": "The continental rise refers to:",
+      "opts": [
+        "The steep zone connecting the continental shelf to the abyssal plain",
+        "The gentle slope at the foot of the continental slope",
+        "The emerged part of the continent that borders the shoreline",
+        "The flat, planed-off summit of an ancient submerged submarine volcano"
+      ],
+      "c": 1,
+      "e": "The continental rise extends the continental slope as a very gentle gradient where sediments transported from the continent accumulate, notably via turbidity currents."
+    },
+    {
+      "uid": "en-14-044",
+      "q": "Pillow lavas, typical of the ocean floor, form by:",
+      "opts": [
+        "The slow cooling of magma trapped at depth beneath several kilometers of rock",
+        "The crystallization of magma extremely rich in silica and dissolved gases",
+        "The rapid cooling of lava on contact with seawater, forming rounded lobes",
+        "The progressive compaction of volcanic ash deposited in successive layers"
+      ],
+      "c": 2,
+      "e": "On contact with cold water, the surface of the lava instantly solidifies into a glassy crust that bulges into stacked rounded lobes, producing the pillow structure."
+    },
+    {
+      "uid": "en-14-050",
+      "q": "Modern scientific ocean drilling uses vessels such as the JOIDES Resolution to:",
+      "opts": [
+        "Measure wave height and wind speed offshore",
+        "Recover cores of sediment and rock beneath the ocean floor",
+        "Install telecommunication cables on the ocean floor",
+        "Tow nets to study surface plankton"
+      ],
+      "c": 1,
+      "e": "Scientific drilling vessels such as the JOIDES Resolution extract continuous cores of sediment and rock, invaluable archives of Earth's history."
+    }
+  ],
+  "1": [
     {
       "tid": 14,
       "lvl": 0,
@@ -1141,6 +1217,98 @@ QDB_EN[14] = {
     {
       "tid": 14,
       "lvl": 0,
+      "idx": 14,
+      "uid": "en-14-015",
+      "q": "Coastal upwelling (the rise of cold deep water) occurs when:",
+      "opts": [
+        "Tides are very strong, generating intense vertical mixing of the water column",
+        "Coastal winds transport surface waters offshore, drawing up nutrient-rich deep water",
+        "Surface salinity increases, densifying the water, which then sinks toward the bottom",
+        "Coastal winds push surface waters onshore, forcing warm nutrient-poor water downward"
+      ],
+      "c": 1,
+      "e": "Upwelling zones (Peru, Namibia, California, Morocco) are the most productive — they account for >25% of world fish catches despite covering <1% of the ocean surface. Detail: Coastal winds transport surface waters offshore (Ekman transport), drawing up nutrient-rich deep water."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 24,
+      "uid": "en-14-025",
+      "q": "The classification of continental margins distinguishes:",
+      "opts": [
+        "Warm and cold margins, distinguished by water temperature",
+        "Sandy and rocky margins, distinguished by surface sediment",
+        "Passive and active margins, distinguished by tectonic setting",
+        "Shallow and deep margins, distinguished by shelf bathymetry"
+      ],
+      "c": 2,
+      "e": "Passive margins correspond to former rifts (post-Pangea); active margins are subduction zones with frequent volcanoes and earthquakes."
+    },
+    {
+      "uid": "en-14-045",
+      "q": "A turbidity current is:",
+      "opts": [
+        "A surface marine current driven by prevailing winds",
+        "A dense, sediment-laden gravity flow that sweeps down a submarine slope",
+        "A tidal current that periodically moves up estuaries",
+        "A permanent surface current driven by wind along the shelf edge"
+      ],
+      "c": 1,
+      "e": "A turbidity current is a water-sediment mixture denser than the surrounding water, which flows under the effect of gravity along submarine slopes, continental margins, and canyons."
+    },
+    {
+      "uid": "en-14-046",
+      "q": "Hemipelagic sediments are distinguished from pelagic sediments by:",
+      "opts": [
+        "A high proportion of ash mixed with evaporitic salts",
+        "A mix of fine terrigenous and biogenic particles near continental margins",
+        "A total absence of particles derived from erosion of nearby continents",
+        "A coarse grain size with well-rounded pebbles"
+      ],
+      "c": 1,
+      "e": "Unlike pelagic sediments (far from coasts, essentially biogenic), hemipelagic sediments combine fine terrigenous input with biogenic particles near continental margins."
+    },
+    {
+      "uid": "en-14-047",
+      "q": "Cobalt-rich ferromanganese crusts form mainly:",
+      "opts": [
+        "On rocks exposed to slow precipitation",
+        "In submarine canyons, by rapid deposition from turbidity currents",
+        "On the continental shelf, mixed with coarse terrigenous sediments",
+        "Along transform faults, through direct hydrothermal alteration of magma"
+      ],
+      "c": 0,
+      "e": "These crusts are deposited very slowly (a few millimeters per million years) on the exposed rocky substrates of submarine volcano flanks, enriched in cobalt, nickel, and manganese."
+    },
+    {
+      "uid": "en-14-048",
+      "q": "The shelf break, which marks the boundary between the continental shelf and the continental slope, is generally located around:",
+      "opts": [
+        "2,000 m depth",
+        "50 m depth",
+        "130–200 m depth",
+        "6,000 m depth"
+      ],
+      "c": 2,
+      "e": "The shelf break occurs on average around 130–200 m depth; beyond it, the gradient steepens markedly to form the continental slope."
+    },
+    {
+      "uid": "en-14-049",
+      "q": "Hydrothermal massive sulfides differ from polymetallic nodules in that they:",
+      "opts": [
+        "Form by very slow precipitation at the surface of abyssal sediments",
+        "Precipitate rapidly around hydrothermal vents, on the rocky substrate",
+        "Result from the accumulation of calcareous shells in tropical lagoons",
+        "Come from the erosion of continents and transport by rivers"
+      ],
+      "c": 1,
+      "e": "Massive sulfides are deposited rapidly around black smokers on volcanic rock, whereas nodules grow very slowly on abyssal plain sediments."
+    }
+  ],
+  "2": [
+    {
+      "tid": 14,
+      "lvl": 0,
       "idx": 11,
       "uid": "en-14-012",
       "q": "The oceanic carbon cycle involves a biological pump that:",
@@ -1156,21 +1324,6 @@ QDB_EN[14] = {
     {
       "tid": 14,
       "lvl": 0,
-      "idx": 12,
-      "uid": "en-14-013",
-      "q": "Ocean acidification corresponds to:",
-      "opts": [
-        "The basification of the oceans, caused by the dissolution of calcium carbonate",
-        "The salinization of coastal waters, linked to intense evaporation in tropical zones",
-        "Decreasing pH as the ocean absorbs atmospheric CO₂",
-        "Marine eutrophication, caused by excess agricultural nutrient input"
-      ],
-      "c": 2,
-      "e": "Acidification threatens calcifying organisms (corals, mollusks, pteropods) through the dissolution of aragonite and calcite at increasingly shallower depths."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
       "idx": 13,
       "uid": "en-14-014",
       "q": "Seafloor mapping by multibeam sonar (MBES) measures:",
@@ -1182,21 +1335,6 @@ QDB_EN[14] = {
       ],
       "c": 2,
       "e": "MBES (e.g., the Kongsberg EM122 for deep water) covers a swath width ≈ 4× the water depth and resolves bathymetry to ±0.1% of depth."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 14,
-      "uid": "en-14-015",
-      "q": "Coastal upwelling (the rise of cold deep water) occurs when:",
-      "opts": [
-        "Tides are very strong, generating intense vertical mixing of the water column",
-        "Coastal winds transport surface waters offshore, drawing up nutrient-rich deep water",
-        "Surface salinity increases, densifying the water, which then sinks toward the bottom",
-        "Coastal winds push surface waters onshore, forcing warm nutrient-poor water downward"
-      ],
-      "c": 1,
-      "e": "Upwelling zones (Peru, Namibia, California, Morocco) are the most productive — they account for >25% of world fish catches despite covering <1% of the ocean surface. Detail: Coastal winds transport surface waters offshore (Ekman transport), drawing up nutrient-rich deep water."
     },
     {
       "tid": 14,
@@ -1261,111 +1399,6 @@ QDB_EN[14] = {
     {
       "tid": 14,
       "lvl": 0,
-      "idx": 19,
-      "uid": "en-14-020",
-      "q": "A delta's sediment budget requires quantifying:",
-      "opts": [
-        "Water salinity, temperature and density within a changing climate",
-        "Offshore swell, wind and tides over an immobile seabed",
-        "Fauna, flora and productivity within shallow lagoons",
-        "Sediment supply, removal and storage within changing accommodation"
-      ],
-      "c": 3,
-      "e": "Major deltas (Mississippi, Mekong, Nile) are experiencing a major crisis: declining sediment supply (dams) + subsidence + sea level rise → submergence."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 20,
-      "uid": "en-14-021",
-      "q": "The structure of oceanic crust (complete ophiolite sequence) is subdivided from top to bottom into:",
-      "opts": [
-        "Peridotites → gabbros → basalts → sediments, a sequence inverted relative to the actual order of emplacement",
-        "Sediments → gabbros → dikes → basalts, with the positions of the gabbros and pillow basalts swapped",
-        "Basalts → peridotites → sediments, omitting the gabbros and intermediate feeder dikes",
-        "Sediments → pillow basalts → feeder dikes → gabbros → tectonized harzburgitic peridotites"
-      ],
-      "c": 3,
-      "e": "The ophiolite sequence (Penrose 1972): layer 1 (sediments), 2A (basalts), 2B (dikes), 3 (gabbros), mantle (harzburgites)."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 21,
-      "uid": "en-14-022",
-      "q": "The geochemistry of mid-ocean ridge basalts (MORB) shows low ⁸⁷Sr/⁸⁶Sr ratios (~0.703), indicating:",
-      "opts": [
-        "Crustal contamination, which would enrich the magma in radiogenic elements",
-        "A mantle source relatively depleted in incompatible elements",
-        "A hot-spot origin, linked to the rise of a deep mantle plume",
-        "An enriched mantle, having accumulated incompatible elements over time"
-      ],
-      "c": 1,
-      "e": "MORB (N-MORB, E-MORB) sample the depleted upper mantle. The distinction with OIB reveals mantle heterogeneity."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 22,
-      "uid": "en-14-023",
-      "q": "Numerical modeling of fine sediment dispersion in coastal zones uses:",
-      "opts": [
-        "Models linking gravity, magnetism, and internal heat",
-        "Stokes' law without hydrodynamic coupling, applied to isolated particles",
-        "Models coupling currents, waves and suspended particles",
-        "Static mass balances, without temporal or spatial resolution of transport"
-      ],
-      "c": 2,
-      "e": "ROMS (Regional Ocean Modeling System) and Delft3D solve coupled 3D equations for sediment transport to predict zones of coastal deposition and erosion."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 23,
-      "uid": "en-14-024",
-      "q": "The Bouguer anomaly at sea measures gravity variations corrected for:",
-      "opts": [
-        "The magnetization of basalts and the effects of crustal age",
-        "Water temperature, which does not affect the measured gravity field",
-        "Water masses, relief and elevation effects",
-        "Hydrostatic pressure, unrelated to topography or water density"
-      ],
-      "c": 2,
-      "e": "The marine Bouguer anomaly reveals density contrasts in the crust — sedimentary basins (negative anomaly), mafic crust or ophiolites (positive anomaly)."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 24,
-      "uid": "en-14-025",
-      "q": "The classification of continental margins distinguishes:",
-      "opts": [
-        "Warm and cold margins, distinguished by water temperature",
-        "Sandy and rocky margins, distinguished by surface sediment",
-        "Passive and active margins, distinguished by tectonic setting",
-        "Shallow and deep margins, distinguished by shelf bathymetry"
-      ],
-      "c": 2,
-      "e": "Passive margins correspond to former rifts (post-Pangea); active margins are subduction zones with frequent volcanoes and earthquakes."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 25,
-      "uid": "en-14-026",
-      "q": "Grain-size dispersion of deep-water sediments often follows a:",
-      "opts": [
-        "Perfect Gaussian distribution, with a constant mean and standard deviation regardless of setting",
-        "Uniform for well-sorted sediments and linear for turbidite-hemipelagite mixtures",
-        "Log-normal for well-sorted sediments and bimodal for turbidite-hemipelagic mixtures",
-        "Uniform distribution, with each grain-size class represented in equal proportions"
-      ],
-      "c": 2,
-      "e": "The log-normal law describes monomodal sediments well; bimodality often indicates mixtures of two grain-size populations (fine turbidite + hemipelagic)."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
       "idx": 26,
       "uid": "en-14-027",
       "q": "Glacial isostasy (post-glacial rebound) in Scandinavia results from:",
@@ -1377,81 +1410,6 @@ QDB_EN[14] = {
       ],
       "c": 3,
       "e": "The melting of the ice sheets (~10 km thick) relieved the asthenospheric mantle, which is slowly rising — Scandinavia is still rising at 8 mm/yr."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 27,
-      "uid": "en-14-028",
-      "q": "Paleobathymetric reconstruction uses:",
-      "opts": [
-        "Fossil, sedimentary and geophysical evidence of former depth",
-        "Present-day measurements of swell, tides and coastal wind",
-        "Major-element analyses of granites on nearby continents",
-        "Recent satellite records of sea-surface temperature"
-      ],
-      "c": 0,
-      "e": "The Parsons-Sclater law (d ≈ 2,500 + 350√t in m) and benthic foraminiferal assemblages allow the depth of basins to be reconstructed through time."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 28,
-      "uid": "en-14-029",
-      "q": "Transtensional tectonics creates pull-apart basins characterized by:",
-      "opts": [
-        "Rapid subsidence under tension between two strike-slip faults, producing rhomboidal basins",
-        "Compressive shortening, resulting in marked crustal shortening along reverse faults",
-        "Slow uplift in compression between two thrusts, producing elongated relief",
-        "Rise of the Moho, linked to generalized crustal thinning across the entire margin"
-      ],
-      "c": 0,
-      "e": "Pull-apart basins (e.g., the Dead Sea, the Gulf of Corinth) develop at extensional releasing bends of strike-slip faults — with subsidence rates >1 mm/yr."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 29,
-      "uid": "en-14-030",
-      "q": "The sediment-water interface (SWI) controls biogeochemical cycles because:",
-      "opts": [
-        "Currents sort grains there by size",
-        "Redox reactions at the interface control nutrient fluxes",
-        "Iron is locked up there, which blocks exchanges of other nutrients",
-        "Light there allows deep photosynthesis"
-      ],
-      "c": 1,
-      "e": "The SWI hosts the most intense chemical gradients in the ocean — the fluxes of NO₃⁻, PO₄³⁻, NH₄⁺, H₂S, and CH₄ across this interface regulate ocean productivity."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 30,
-      "uid": "en-14-031",
-      "q": "Large-scale mantle convection controls marine geology by dictating:",
-      "opts": [
-        "Water salinity and the distribution of coral reefs",
-        "Tidal range and the speed of surface currents",
-        "Ridge dynamics and ocean-basin topography",
-        "Tidal range and coastal-current direction"
-      ],
-      "c": 2,
-      "e": "Dynamic topography (mantle upwelling) can vary by ±1 km — it biases reconstructions of sea level and the geomorphology of margins."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 31,
-      "uid": "en-14-032",
-      "q": "The paradox of MORB composition versus the primitive mantle indicates:",
-      "opts": [
-        "That the mantle is chemically uniform, with the same trace-element content from crust to core",
-        "That the mantle is chemically heterogeneous, with depleted and enriched domains and remnants of recycled crust",
-        "That MORB are contaminated by continental crust as they rise to the surface",
-        "That MORB and OIB come from the same source, with an identical degree of melting from one site to another"
-      ],
-      "c": 1,
-      "e": "Mantle heterogeneity (HIMU, EM1, EM2, DMM, FOZO reservoirs) is mapped through the Sr-Nd-Pb-Hf isotopes of basalts — a record of crustal recycling over billions of years."
     },
     {
       "tid": 14,
@@ -1468,235 +1426,6 @@ QDB_EN[14] = {
       "c": 3,
       "e": "IODP (successor to ODP and DSDP) has drilled >4,000 sites since 1968, revolutionizing our understanding of climate history, plate tectonics, and the deep biosphere."
     },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 33,
-      "uid": "en-14-034",
-      "q": "The deep biosphere in seafloor sediments and rocks represents:",
-      "opts": [
-        "<0.01% of biomass, a role considered negligible in biogeochemical cycles",
-        "An important microbial reservoir whose biomass and activity remain difficult to estimate",
-        "The majority of marine biomass, far exceeding that of phytoplankton",
-        "A set of burrowing animals whose photosynthesis supplies oxygen to the surface"
-      ],
-      "c": 1,
-      "e": "Biomass depends on the domain considered and extrapolation methods. A single percentage of Earth’s biomass and a universal generation time would be misleading."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 34,
-      "uid": "en-14-035",
-      "q": "Submarine Large Igneous Provinces (LIP) are important for extinction events because:",
-      "opts": [
-        "Lava flows can block fish migration",
-        "LIPs lower sea level by increasing the volume of ocean basins",
-        "LIPs cool the climate through prolonged stratospheric sulfur injection",
-        "Large eruptions can release gases that disrupt climate and ocean oxygenation"
-      ],
-      "c": 3,
-      "e": "LIPs (>10⁶ km³ of basalt in <1 Myr) are correlated with several oceanic anoxic events (OAE) and biological extinctions (e.g., Kerguelen, Deccan, CAMP)."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 35,
-      "uid": "en-14-036",
-      "q": "Eddy-resolving ocean circulation simulations (<1/10°) reveal:",
-      "opts": [
-        "A major role of mesoscale eddies in the transport of heat and organic matter",
-        "A negligible role for eddies, with transport provided by molecular diffusion",
-        "The total inefficiency of the biological pump, unable to export carbon to the ocean depths",
-        "The absence of fine-scale thermohaline circulation, a phenomenon limited to the largest ocean basins"
-      ],
-      "c": 0,
-      "e": "Mesoscale eddies play a major role in meridional heat transport (a substantial share depending on the region, particularly in the Southern Ocean) — their numerical resolution has transformed our understanding of ocean mixing and transport. Detail: A major role of mesoscale eddies (10–300 km) in the transport of heat and organic matter."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 36,
-      "uid": "en-14-037",
-      "q": "The westward drift of tectonic plates is interpreted as:",
-      "opts": [
-        "The result of eastward mantle convection, causing a reverse displacement of the plates",
-        "A plate displacement caused by prevailing westerly winds",
-        "A net motion of the plate system relative to a chosen reference frame",
-        "A sliding of continents over a motionless oceanic crust"
-      ],
-      "c": 2,
-      "e": "Net westward drift can be described in some mantle reference frames. Its magnitude depends on the frame and its dynamical origin remains debated."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 37,
-      "uid": "en-14-038",
-      "q": "The estimation of the global ocean sediment budget (Syvitski & Milliman's BQART) estimates:",
-      "opts": [
-        "The thermal subsidence of a basin, calculated as a function of oceanic crust age",
-        "The early diagenesis of carbonates, controlled by temperature and overburden pressure",
-        "The maturity of organic matter, evaluated by the vitrinite reflectance index",
-        "Fluvial sediment flux from catchment and climatic characteristics"
-      ],
-      "c": 3,
-      "e": "BQART: Qs = ω B Q^0.31 A^0.5 R T, where B integrates anthropogenic and lithological factors. It allows global sediment supply to be predicted."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 38,
-      "uid": "en-14-039",
-      "q": "The destabilization of submarine gas hydrates by climate warming could:",
-      "opts": [
-        "Release methane, with effects depending on context and transport",
-        "Locally cool the seafloor, by absorbing the heat needed for clathrate dissociation",
-        "Cool the climate, with the released methane reflecting solar radiation",
-        "Increase ocean salinity, with the formation of offshore salt deposits"
-      ],
-      "c": 0,
-      "e": "The debate between catastrophic release (the clathrate gun hypothesis) and gradual release remains open — current measured fluxes are low but could accelerate nonlinearly."
-    },
-    {
-      "tid": 14,
-      "lvl": 0,
-      "idx": 39,
-      "uid": "en-14-040",
-      "q": "Discrimination between hot-spot (OIB) and MORB volcanism by geochemistry is based on:",
-      "opts": [
-        "Density, color, and crystal size, which reflect distinct cooling rates",
-        "Nb/Y, Zr/Nb, La/Sm ratios and Sr-Nd-Pb isotopes, which reflect distinct mantle sources",
-        "The crystallization depth of the magma, estimated from the size of observed phenocrysts",
-        "Crystal size in the rock, indicative of the cooling rate of the associated magma"
-      ],
-      "c": 1,
-      "e": "OIB (e.g., Hawaii, Réunion, Iceland) have isotopic and geochemical signatures distinct from MORB — they sample a deeper, enriched mantle (plume), not depleted by oceanic crust extraction."
-    }
-  ],
-  "1": [
-    {
-      "uid": "en-14-041",
-      "q": "An oceanic trench corresponds to an elongated depression of the seafloor formed by:",
-      "opts": [
-        "The retreat of a continental glacier that carves out a submarine valley",
-        "The accumulation of polymetallic nodules that weigh down the ocean floor",
-        "The subduction of an oceanic plate beneath another plate",
-        "Continuous erosion by turbidity currents sweeping down the continental slope"
-      ],
-      "c": 2,
-      "e": "Oceanic trenches mark the zone where an oceanic plate plunges beneath an adjacent plate, creating the greatest depths in the oceans."
-    },
-    {
-      "uid": "en-14-042",
-      "q": "The Mariana Trench, the deepest in the world, reaches a depth of approximately:",
-      "opts": [
-        "2,000 m",
-        "11,000 m",
-        "50,000 m",
-        "500 m"
-      ],
-      "c": 1,
-      "e": "The deepest point of the Mariana Trench (Challenger Deep) is close to 11,000 m, far exceeding the elevation of Mount Everest."
-    },
-    {
-      "uid": "en-14-043",
-      "q": "The continental rise refers to:",
-      "opts": [
-        "The steep zone connecting the continental shelf to the abyssal plain",
-        "The gentle slope at the foot of the continental slope",
-        "The emerged part of the continent that borders the shoreline",
-        "The flat, planed-off summit of an ancient submerged submarine volcano"
-      ],
-      "c": 1,
-      "e": "The continental rise extends the continental slope as a very gentle gradient where sediments transported from the continent accumulate, notably via turbidity currents."
-    },
-    {
-      "uid": "en-14-044",
-      "q": "Pillow lavas, typical of the ocean floor, form by:",
-      "opts": [
-        "The slow cooling of magma trapped at depth beneath several kilometers of rock",
-        "The crystallization of magma extremely rich in silica and dissolved gases",
-        "The rapid cooling of lava on contact with seawater, forming rounded lobes",
-        "The progressive compaction of volcanic ash deposited in successive layers"
-      ],
-      "c": 2,
-      "e": "On contact with cold water, the surface of the lava instantly solidifies into a glassy crust that bulges into stacked rounded lobes, producing the pillow structure."
-    },
-    {
-      "uid": "en-14-045",
-      "q": "A turbidity current is:",
-      "opts": [
-        "A surface marine current driven by prevailing winds",
-        "A dense, sediment-laden gravity flow that sweeps down a submarine slope",
-        "A tidal current that periodically moves up estuaries",
-        "A permanent surface current driven by wind along the shelf edge"
-      ],
-      "c": 1,
-      "e": "A turbidity current is a water-sediment mixture denser than the surrounding water, which flows under the effect of gravity along submarine slopes, continental margins, and canyons."
-    },
-    {
-      "uid": "en-14-046",
-      "q": "Hemipelagic sediments are distinguished from pelagic sediments by:",
-      "opts": [
-        "A high proportion of ash mixed with evaporitic salts",
-        "A mix of fine terrigenous and biogenic particles near continental margins",
-        "A total absence of particles derived from erosion of nearby continents",
-        "A coarse grain size with well-rounded pebbles"
-      ],
-      "c": 1,
-      "e": "Unlike pelagic sediments (far from coasts, essentially biogenic), hemipelagic sediments combine fine terrigenous input with biogenic particles near continental margins."
-    },
-    {
-      "uid": "en-14-047",
-      "q": "Cobalt-rich ferromanganese crusts form mainly:",
-      "opts": [
-        "On rocks exposed to slow precipitation",
-        "In submarine canyons, by rapid deposition from turbidity currents",
-        "On the continental shelf, mixed with coarse terrigenous sediments",
-        "Along transform faults, through direct hydrothermal alteration of magma"
-      ],
-      "c": 0,
-      "e": "These crusts are deposited very slowly (a few millimeters per million years) on the exposed rocky substrates of submarine volcano flanks, enriched in cobalt, nickel, and manganese."
-    },
-    {
-      "uid": "en-14-048",
-      "q": "The shelf break, which marks the boundary between the continental shelf and the continental slope, is generally located around:",
-      "opts": [
-        "2,000 m depth",
-        "50 m depth",
-        "130–200 m depth",
-        "6,000 m depth"
-      ],
-      "c": 2,
-      "e": "The shelf break occurs on average around 130–200 m depth; beyond it, the gradient steepens markedly to form the continental slope."
-    },
-    {
-      "uid": "en-14-049",
-      "q": "Hydrothermal massive sulfides differ from polymetallic nodules in that they:",
-      "opts": [
-        "Form by very slow precipitation at the surface of abyssal sediments",
-        "Precipitate rapidly around hydrothermal vents, on the rocky substrate",
-        "Result from the accumulation of calcareous shells in tropical lagoons",
-        "Come from the erosion of continents and transport by rivers"
-      ],
-      "c": 1,
-      "e": "Massive sulfides are deposited rapidly around black smokers on volcanic rock, whereas nodules grow very slowly on abyssal plain sediments."
-    },
-    {
-      "uid": "en-14-050",
-      "q": "Modern scientific ocean drilling uses vessels such as the JOIDES Resolution to:",
-      "opts": [
-        "Measure wave height and wind speed offshore",
-        "Recover cores of sediment and rock beneath the ocean floor",
-        "Install telecommunication cables on the ocean floor",
-        "Tow nets to study surface plankton"
-      ],
-      "c": 1,
-      "e": "Scientific drilling vessels such as the JOIDES Resolution extract continuous cores of sediment and rock, invaluable archives of Earth's history."
-    }
-  ],
-  "2": [
     {
       "uid": "en-14-051",
       "q": "The Wadati-Benioff zone, defined by the alignment of earthquake foci, makes it possible to:",
@@ -1820,6 +1549,156 @@ QDB_EN[14] = {
   ],
   "3": [
     {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 19,
+      "uid": "en-14-020",
+      "q": "A delta's sediment budget requires quantifying:",
+      "opts": [
+        "Water salinity, temperature and density within a changing climate",
+        "Offshore swell, wind and tides over an immobile seabed",
+        "Fauna, flora and productivity within shallow lagoons",
+        "Sediment supply, removal and storage within changing accommodation"
+      ],
+      "c": 3,
+      "e": "Major deltas (Mississippi, Mekong, Nile) are experiencing a major crisis: declining sediment supply (dams) + subsidence + sea level rise → submergence."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 20,
+      "uid": "en-14-021",
+      "q": "The structure of oceanic crust (complete ophiolite sequence) is subdivided from top to bottom into:",
+      "opts": [
+        "Peridotites → gabbros → basalts → sediments, a sequence inverted relative to the actual order of emplacement",
+        "Sediments → gabbros → dikes → basalts, with the positions of the gabbros and pillow basalts swapped",
+        "Basalts → peridotites → sediments, omitting the gabbros and intermediate feeder dikes",
+        "Sediments → pillow basalts → feeder dikes → gabbros → tectonized harzburgitic peridotites"
+      ],
+      "c": 3,
+      "e": "The ophiolite sequence (Penrose 1972): layer 1 (sediments), 2A (basalts), 2B (dikes), 3 (gabbros), mantle (harzburgites)."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 21,
+      "uid": "en-14-022",
+      "q": "The geochemistry of mid-ocean ridge basalts (MORB) shows low ⁸⁷Sr/⁸⁶Sr ratios (~0.703), indicating:",
+      "opts": [
+        "Crustal contamination, which would enrich the magma in radiogenic elements",
+        "A mantle source relatively depleted in incompatible elements",
+        "A hot-spot origin, linked to the rise of a deep mantle plume",
+        "An enriched mantle, having accumulated incompatible elements over time"
+      ],
+      "c": 1,
+      "e": "MORB (N-MORB, E-MORB) sample the depleted upper mantle. The distinction with OIB reveals mantle heterogeneity."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 23,
+      "uid": "en-14-024",
+      "q": "The Bouguer anomaly at sea measures gravity variations corrected for:",
+      "opts": [
+        "The magnetization of basalts and the effects of crustal age",
+        "Water temperature, which does not affect the measured gravity field",
+        "Water masses, relief and elevation effects",
+        "Hydrostatic pressure, unrelated to topography or water density"
+      ],
+      "c": 2,
+      "e": "The marine Bouguer anomaly reveals density contrasts in the crust — sedimentary basins (negative anomaly), mafic crust or ophiolites (positive anomaly)."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 25,
+      "uid": "en-14-026",
+      "q": "Grain-size dispersion of deep-water sediments often follows a:",
+      "opts": [
+        "Perfect Gaussian distribution, with a constant mean and standard deviation regardless of setting",
+        "Uniform for well-sorted sediments and linear for turbidite-hemipelagite mixtures",
+        "Log-normal for well-sorted sediments and bimodal for turbidite-hemipelagic mixtures",
+        "Uniform distribution, with each grain-size class represented in equal proportions"
+      ],
+      "c": 2,
+      "e": "The log-normal law describes monomodal sediments well; bimodality often indicates mixtures of two grain-size populations (fine turbidite + hemipelagic)."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 27,
+      "uid": "en-14-028",
+      "q": "Paleobathymetric reconstruction uses:",
+      "opts": [
+        "Fossil, sedimentary and geophysical evidence of former depth",
+        "Present-day measurements of swell, tides and coastal wind",
+        "Major-element analyses of granites on nearby continents",
+        "Recent satellite records of sea-surface temperature"
+      ],
+      "c": 0,
+      "e": "The Parsons-Sclater law (d ≈ 2,500 + 350√t in m) and benthic foraminiferal assemblages allow the depth of basins to be reconstructed through time."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 28,
+      "uid": "en-14-029",
+      "q": "Transtensional tectonics creates pull-apart basins characterized by:",
+      "opts": [
+        "Rapid subsidence under tension between two strike-slip faults, producing rhomboidal basins",
+        "Compressive shortening, resulting in marked crustal shortening along reverse faults",
+        "Slow uplift in compression between two thrusts, producing elongated relief",
+        "Rise of the Moho, linked to generalized crustal thinning across the entire margin"
+      ],
+      "c": 0,
+      "e": "Pull-apart basins (e.g., the Dead Sea, the Gulf of Corinth) develop at extensional releasing bends of strike-slip faults — with subsidence rates >1 mm/yr."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 29,
+      "uid": "en-14-030",
+      "q": "The sediment-water interface (SWI) controls biogeochemical cycles because:",
+      "opts": [
+        "Currents sort grains there by size",
+        "Redox reactions at the interface control nutrient fluxes",
+        "Iron is locked up there, which blocks exchanges of other nutrients",
+        "Light there allows deep photosynthesis"
+      ],
+      "c": 1,
+      "e": "The SWI hosts the most intense chemical gradients in the ocean — the fluxes of NO₃⁻, PO₄³⁻, NH₄⁺, H₂S, and CH₄ across this interface regulate ocean productivity."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 38,
+      "uid": "en-14-039",
+      "q": "The destabilization of submarine gas hydrates by climate warming could:",
+      "opts": [
+        "Release methane, with effects depending on context and transport",
+        "Locally cool the seafloor, by absorbing the heat needed for clathrate dissociation",
+        "Cool the climate, with the released methane reflecting solar radiation",
+        "Increase ocean salinity, with the formation of offshore salt deposits"
+      ],
+      "c": 0,
+      "e": "The debate between catastrophic release (the clathrate gun hypothesis) and gradual release remains open — current measured fluxes are low but could accelerate nonlinearly."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 39,
+      "uid": "en-14-040",
+      "q": "Discrimination between hot-spot (OIB) and MORB volcanism by geochemistry is based on:",
+      "opts": [
+        "Density, color, and crystal size, which reflect distinct cooling rates",
+        "Nb/Y, Zr/Nb, La/Sm ratios and Sr-Nd-Pb isotopes, which reflect distinct mantle sources",
+        "The crystallization depth of the magma, estimated from the size of observed phenocrysts",
+        "Crystal size in the rock, indicative of the cooling rate of the associated magma"
+      ],
+      "c": 1,
+      "e": "OIB (e.g., Hawaii, Réunion, Iceland) have isotopic and geochemical signatures distinct from MORB — they sample a deeper, enriched mantle (plume), not depleted by oceanic crust extraction."
+    },
+    {
       "uid": "en-14-061",
       "q": "In an accretionary wedge, the long-term mass balance can shift toward tectonic erosion when:",
       "opts": [
@@ -1941,6 +1820,126 @@ QDB_EN[14] = {
     }
   ],
   "4": [
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 22,
+      "uid": "en-14-023",
+      "q": "Numerical modeling of fine sediment dispersion in coastal zones uses:",
+      "opts": [
+        "Models linking gravity, magnetism, and internal heat",
+        "Stokes' law without hydrodynamic coupling, applied to isolated particles",
+        "Models coupling currents, waves and suspended particles",
+        "Static mass balances, without temporal or spatial resolution of transport"
+      ],
+      "c": 2,
+      "e": "ROMS (Regional Ocean Modeling System) and Delft3D solve coupled 3D equations for sediment transport to predict zones of coastal deposition and erosion."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 30,
+      "uid": "en-14-031",
+      "q": "Large-scale mantle convection controls marine geology by dictating:",
+      "opts": [
+        "Water salinity and the distribution of coral reefs",
+        "Tidal range and the speed of surface currents",
+        "Ridge dynamics and ocean-basin topography",
+        "Tidal range and coastal-current direction"
+      ],
+      "c": 2,
+      "e": "Dynamic topography (mantle upwelling) can vary by ±1 km — it biases reconstructions of sea level and the geomorphology of margins."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 31,
+      "uid": "en-14-032",
+      "q": "The paradox of MORB composition versus the primitive mantle indicates:",
+      "opts": [
+        "That the mantle is chemically uniform, with the same trace-element content from crust to core",
+        "That the mantle is chemically heterogeneous, with depleted and enriched domains and remnants of recycled crust",
+        "That MORB are contaminated by continental crust as they rise to the surface",
+        "That MORB and OIB come from the same source, with an identical degree of melting from one site to another"
+      ],
+      "c": 1,
+      "e": "Mantle heterogeneity (HIMU, EM1, EM2, DMM, FOZO reservoirs) is mapped through the Sr-Nd-Pb-Hf isotopes of basalts — a record of crustal recycling over billions of years."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 33,
+      "uid": "en-14-034",
+      "q": "The deep biosphere in seafloor sediments and rocks represents:",
+      "opts": [
+        "<0.01% of biomass, a role considered negligible in biogeochemical cycles",
+        "An important microbial reservoir whose biomass and activity remain difficult to estimate",
+        "The majority of marine biomass, far exceeding that of phytoplankton",
+        "A set of burrowing animals whose photosynthesis supplies oxygen to the surface"
+      ],
+      "c": 1,
+      "e": "Biomass depends on the domain considered and extrapolation methods. A single percentage of Earth’s biomass and a universal generation time would be misleading."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 34,
+      "uid": "en-14-035",
+      "q": "Submarine Large Igneous Provinces (LIP) are important for extinction events because:",
+      "opts": [
+        "Lava flows can block fish migration",
+        "LIPs lower sea level by increasing the volume of ocean basins",
+        "LIPs cool the climate through prolonged stratospheric sulfur injection",
+        "Large eruptions can release gases that disrupt climate and ocean oxygenation"
+      ],
+      "c": 3,
+      "e": "LIPs (>10⁶ km³ of basalt in <1 Myr) are correlated with several oceanic anoxic events (OAE) and biological extinctions (e.g., Kerguelen, Deccan, CAMP)."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 35,
+      "uid": "en-14-036",
+      "q": "Eddy-resolving ocean circulation simulations (<1/10°) reveal:",
+      "opts": [
+        "A major role of mesoscale eddies in the transport of heat and organic matter",
+        "A negligible role for eddies, with transport provided by molecular diffusion",
+        "The total inefficiency of the biological pump, unable to export carbon to the ocean depths",
+        "The absence of fine-scale thermohaline circulation, a phenomenon limited to the largest ocean basins"
+      ],
+      "c": 0,
+      "e": "Mesoscale eddies play a major role in meridional heat transport (a substantial share depending on the region, particularly in the Southern Ocean) — their numerical resolution has transformed our understanding of ocean mixing and transport. Detail: A major role of mesoscale eddies (10–300 km) in the transport of heat and organic matter."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 36,
+      "uid": "en-14-037",
+      "q": "The westward drift of tectonic plates is interpreted as:",
+      "opts": [
+        "The result of eastward mantle convection, causing a reverse displacement of the plates",
+        "A plate displacement caused by prevailing westerly winds",
+        "A net motion of the plate system relative to a chosen reference frame",
+        "A sliding of continents over a motionless oceanic crust"
+      ],
+      "c": 2,
+      "e": "Net westward drift can be described in some mantle reference frames. Its magnitude depends on the frame and its dynamical origin remains debated."
+    },
+    {
+      "tid": 14,
+      "lvl": 0,
+      "idx": 37,
+      "uid": "en-14-038",
+      "q": "The estimation of the global ocean sediment budget (Syvitski & Milliman's BQART) estimates:",
+      "opts": [
+        "The thermal subsidence of a basin, calculated as a function of oceanic crust age",
+        "The early diagenesis of carbonates, controlled by temperature and overburden pressure",
+        "The maturity of organic matter, evaluated by the vitrinite reflectance index",
+        "Fluvial sediment flux from catchment and climatic characteristics"
+      ],
+      "c": 3,
+      "e": "BQART: Qs = ω B Q^0.31 A^0.5 R T, where B integrates anthropogenic and lithological factors. It allows global sediment supply to be predicted."
+    },
     {
       "uid": "en-14-071",
       "q": "Tectonic erosion at sediment-starved convergent margins (e.g., the Peruvian margin), compared with sedimentary accretion at well-fed margins (e.g., Nankai), illustrates that:",

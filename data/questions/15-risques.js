@@ -1,30 +1,6 @@
 QDB[15] = {
   "0": [
     {
-      "uid": "fr-15-001",
-      "q": "L'aléa sismique se distingue du risque sismique car :",
-      "opts": [
-        "Aléa et risque sont deux termes strictement synonymes, employés indifféremment dans la réglementation parasismique française",
-        "L’aléa décrit les pertes humaines et matérielles ; le risque désigne la magnitude maximale d’une faille",
-        "L’aléa décrit la probabilité d’un mouvement du sol ; le risque intègre aussi l’exposition et la vulnérabilité",
-        "L'aléa est calculé a posteriori, une fois les dégâts du séisme observés et quantifiés sur le terrain"
-      ],
-      "c": 2,
-      "e": "L’aléa sismique à un site peut être exprimé comme la probabilité de dépasser un niveau de mouvement du sol sur une durée donnée. Le risque porte sur les pertes possibles."
-    },
-    {
-      "uid": "fr-15-002",
-      "q": "Un glissement rotationnel se distingue d'un glissement translationnel par :",
-      "opts": [
-        "Une vitesse de déplacement nettement plus élevée, souvent supérieure à plusieurs mètres par seconde",
-        "Une rupture courbe accompagnée d’une rotation",
-        "Une absence totale de matériau cohérent, caractéristique des écoulements de débris granulaires",
-        "Une plus grande extension en surface, pouvant atteindre plusieurs kilomètres de large"
-      ],
-      "c": 1,
-      "e": "Les glissements rotationnels affectent surtout les argiles homogènes ; les glissements translationnels suivent un plan de discontinuité (joint, stratification)."
-    },
-    {
       "uid": "fr-15-003",
       "q": "La cartographie des aléas naturels utilise :",
       "opts": [
@@ -49,30 +25,6 @@ QDB[15] = {
       "e": "Les lahars (ex. Nevado del Ruiz 1985 : environ 23 000 morts) suivent les vallées fluviales sur plusieurs dizaines de kilomètres — déclenchés par la fonte de neige lors d'une éruption ou par des pluies torrentielles sur les cendres."
     },
     {
-      "uid": "fr-15-005",
-      "q": "Les PPRN (Plans de Prévention des Risques Naturels) en France sont :",
-      "opts": [
-        "Des contrats d’assurance couvrant les dommages des particuliers",
-        "Des plans d’évacuation déclenchés par le maire pendant une crue",
-        "Des outils de gestion de crise post-catastrophe, mobilisés après la survenue d'un événement",
-        "Des plans réglementant l’aménagement en fonction des risques"
-      ],
-      "c": 3,
-      "e": "Les PPRN ont force de servitude d'utilité publique — ils s'imposent aux PLU et peuvent interdire toute construction en zone rouge ou imposer des prescriptions en zone bleue."
-    },
-    {
-      "uid": "fr-15-006",
-      "q": "Le phénomène ENSO influence les risques géologiques en :",
-      "opts": [
-        "Modifiant l’inclinaison de l’axe terrestre et donc la durée des saisons dans l’hémisphère sud",
-        "Modifiant la vitesse des plaques et donc la fréquence des séismes autour du Pacifique",
-        "Réduisant systématiquement le risque volcanique en abaissant la pression sur les réservoirs magmatiques profonds",
-        "Modifiant les précipitations et donc certains risques de glissement, crue ou sécheresse selon la région"
-      ],
-      "c": 3,
-      "e": "Les téléconnexions ENSO varient dans l’espace, selon la saison et entre événements. El Niño ou La Niña ne produisent pas le même effet sur tout un continent."
-    },
-    {
       "uid": "fr-15-007",
       "q": "Le volcan Kilauea (Hawaï) produit principalement :",
       "opts": [
@@ -84,56 +36,6 @@ QDB[15] = {
       "c": 0,
       "e": "Les volcans boucliers hawaiiens (point chaud) émettent des basaltes à faible viscosité — la lave coule lentement, représentant un risque principalement pour les biens. Précision : Des laves basaltiques très fluides (coulées), avec peu d'explosivité et des émissions de SO₂."
     },
-    {
-      "uid": "fr-15-008",
-      "q": "La distinction entre éboulement, chute de blocs et avalanche de débris repose sur :",
-      "opts": [
-        "L’âge, la couleur et la porosité de la roche",
-        "La saison, l’heure et la température lors de la rupture",
-        "L’altitude, l’exposition et la végétation du versant",
-        "Le volume, la vitesse et le mode de déplacement"
-      ],
-      "c": 3,
-      "e": "Ces mouvements gravitaires ont des caractéristiques cinématiques et des zones d'impact différentes — distincts pour la cartographie d'aléa et le dimensionnement des protections."
-    },
-    {
-      "uid": "fr-15-009",
-      "q": "Le risque tsunami dans l'océan Indien est évalué par :",
-      "opts": [
-        "Des scénarios de source, de propagation et d’inondation",
-        "Des relevés de marée, de salinité et de température",
-        "Par la mesure directe de l'amplitude des vagues au large, sans modélisation de la propagation",
-        "Des mesures de vent, de pression et de houle"
-      ],
-      "c": 0,
-      "e": "Après le tsunami de 2004 (228 000 morts), le système d'alerte IOC-UNESCO a été déployé — les modèles calculent les temps d'arrivée et hauteurs en <10 minutes."
-    },
-    {
-      "uid": "fr-15-010",
-      "q": "Le Plan Communal de Sauvegarde (PCS) en France est :",
-      "opts": [
-        "Un plan de prévention des risques élaboré à l'échelle intercommunale par les services déconcentrés de l'État",
-        "L’organisation communale de sauvegarde et d’alerte en situation de crise",
-        "Un document financier destiné à l'indemnisation des sinistrés après une catastrophe naturelle reconnue",
-        "Une carte d'aléa naturel réglementaire, annexée au plan local d'urbanisme et opposable aux tiers"
-      ],
-      "c": 1,
-      "e": "Le PCS (obligatoire pour les communes avec PPRN approuvé) définit les chaînes d'alerte, les postes de commandement et les modalités d'évacuation."
-    },
-    {
-      "uid": "fr-15-011",
-      "q": "La directive européenne 2007/60/CE sur les inondations requiert :",
-      "opts": [
-        "Des cartes géologiques et pédologiques, puis des plans de gestion des forêts",
-        "Des cartes d’aléa et de risque d’inondation, puis des plans de gestion des risques",
-        "L'interdiction totale et systématique de toute construction nouvelle en plaine inondable, quelle que soit la zone",
-        "Des relevés de qualité de l’eau, puis des plans de réduction des nitrates"
-      ],
-      "c": 1,
-      "e": "La directive 2007/60/CE prévoit l’évaluation des risques, la cartographie des aléas et des risques, puis des plans de gestion. Elle n’impose pas une interdiction générale de construire dans toute plaine inondable. Source : https://environment.ec.europa.eu/topics/water/floods_en"
-    }
-  ],
-  "1": [
     {
       "uid": "fr-15-012",
       "q": "Quelle est la différence fondamentale entre la magnitude et l'intensité d'un séisme ?",
@@ -171,30 +73,6 @@ QDB[15] = {
       "e": "Les failles normales accommodent l'extension crustale : le compartiment supérieur (toit) descend par rapport au compartiment inférieur (mur)."
     },
     {
-      "uid": "fr-15-015",
-      "q": "Parmi les ondes sismiques, lesquelles ne se propagent pas dans les milieux liquides ?",
-      "opts": [
-        "Les ondes P, car ce sont des ondes de compression nécessitant un milieu rigide",
-        "Les ondes S, car ce sont des ondes de cisaillement qui nécessitent un milieu rigide",
-        "Les ondes P, car ce sont des ondes de compression qui nécessitent un milieu solide",
-        "Les ondes sonores, car leur vitesse devient nulle dans l’eau"
-      ],
-      "c": 1,
-      "e": "Les ondes S (cisaillement) ne peuvent se propager dans les fluides, ce qui a permis de démontrer l'existence du noyau externe liquide de la Terre."
-    },
-    {
-      "uid": "fr-15-016",
-      "q": "L'indice d'explosivité volcanique (VEI) classe les éruptions principalement en fonction de :",
-      "opts": [
-        "La température de la lave mesurée au niveau du cratère actif",
-        "Le volume de matériaux éjectés et la hauteur du panache éruptif",
-        "La durée totale de l'éruption, exprimée en jours ou en mois",
-        "La couleur des fumerolles observées au sommet de l'édifice volcanique"
-      ],
-      "c": 1,
-      "e": "Le VEI est une échelle logarithmique (0 à 8) fondée principalement sur le volume de téphras émis et la hauteur du panache éruptif."
-    },
-    {
       "uid": "fr-15-017",
       "q": "L'éruption de la montagne Pelée (Martinique, 1902) est restée célèbre pour avoir démontré la dangerosité :",
       "opts": [
@@ -205,18 +83,6 @@ QDB[15] = {
       ],
       "c": 1,
       "e": "Le 8 mai 1902, une nuée ardente a détruit Saint-Pierre en quelques minutes, faisant environ 28 000 à 30 000 morts — événement fondateur de la volcanologie moderne."
-    },
-    {
-      "uid": "fr-15-018",
-      "q": "En analyse du risque naturel, la vulnérabilité d'un enjeu désigne :",
-      "opts": [
-        "La probabilité qu'un aléa naturel donné se produise sur un territoire à une échéance donnée",
-        "Le degré de dommage potentiel subi par un enjeu exposé face à un aléa donné",
-        "L'ensemble des personnes, biens et activités présents dans la zone exposée à l'aléa",
-        "La capacité financière d'un État à indemniser les sinistrés après une catastrophe"
-      ],
-      "c": 1,
-      "e": "La vulnérabilité mesure la sensibilité au dommage d'un enjeu exposé, à distinguer de l'aléa (probabilité) et des enjeux (éléments exposés) eux-mêmes."
     },
     {
       "uid": "fr-15-019",
@@ -253,6 +119,116 @@ QDB[15] = {
       ],
       "c": 1,
       "e": "Le séisme du 1er novembre 1755 (magnitude estimée 8,5-9) a provoqué secousses, incendies et tsunami à Lisbonne, inspirant notamment Voltaire et Kant sur la question du mal et des catastrophes naturelles."
+    }
+  ],
+  "1": [
+    {
+      "uid": "fr-15-001",
+      "q": "L'aléa sismique se distingue du risque sismique car :",
+      "opts": [
+        "Aléa et risque sont deux termes strictement synonymes, employés indifféremment dans la réglementation parasismique française",
+        "L’aléa décrit les pertes humaines et matérielles ; le risque désigne la magnitude maximale d’une faille",
+        "L’aléa décrit la probabilité d’un mouvement du sol ; le risque intègre aussi l’exposition et la vulnérabilité",
+        "L'aléa est calculé a posteriori, une fois les dégâts du séisme observés et quantifiés sur le terrain"
+      ],
+      "c": 2,
+      "e": "L’aléa sismique à un site peut être exprimé comme la probabilité de dépasser un niveau de mouvement du sol sur une durée donnée. Le risque porte sur les pertes possibles."
+    },
+    {
+      "uid": "fr-15-002",
+      "q": "Un glissement rotationnel se distingue d'un glissement translationnel par :",
+      "opts": [
+        "Une vitesse de déplacement nettement plus élevée, souvent supérieure à plusieurs mètres par seconde",
+        "Une rupture courbe accompagnée d’une rotation",
+        "Une absence totale de matériau cohérent, caractéristique des écoulements de débris granulaires",
+        "Une plus grande extension en surface, pouvant atteindre plusieurs kilomètres de large"
+      ],
+      "c": 1,
+      "e": "Les glissements rotationnels affectent surtout les argiles homogènes ; les glissements translationnels suivent un plan de discontinuité (joint, stratification)."
+    },
+    {
+      "uid": "fr-15-005",
+      "q": "Les PPRN (Plans de Prévention des Risques Naturels) en France sont :",
+      "opts": [
+        "Des contrats d’assurance couvrant les dommages des particuliers",
+        "Des plans d’évacuation déclenchés par le maire pendant une crue",
+        "Des outils de gestion de crise post-catastrophe, mobilisés après la survenue d'un événement",
+        "Des plans réglementant l’aménagement en fonction des risques"
+      ],
+      "c": 3,
+      "e": "Les PPRN ont force de servitude d'utilité publique — ils s'imposent aux PLU et peuvent interdire toute construction en zone rouge ou imposer des prescriptions en zone bleue."
+    },
+    {
+      "uid": "fr-15-006",
+      "q": "Le phénomène ENSO influence les risques géologiques en :",
+      "opts": [
+        "Modifiant l’inclinaison de l’axe terrestre et donc la durée des saisons dans l’hémisphère sud",
+        "Modifiant la vitesse des plaques et donc la fréquence des séismes autour du Pacifique",
+        "Réduisant systématiquement le risque volcanique en abaissant la pression sur les réservoirs magmatiques profonds",
+        "Modifiant les précipitations et donc certains risques de glissement, crue ou sécheresse selon la région"
+      ],
+      "c": 3,
+      "e": "Les téléconnexions ENSO varient dans l’espace, selon la saison et entre événements. El Niño ou La Niña ne produisent pas le même effet sur tout un continent."
+    },
+    {
+      "uid": "fr-15-010",
+      "q": "Le Plan Communal de Sauvegarde (PCS) en France est :",
+      "opts": [
+        "Un plan de prévention des risques élaboré à l'échelle intercommunale par les services déconcentrés de l'État",
+        "L’organisation communale de sauvegarde et d’alerte en situation de crise",
+        "Un document financier destiné à l'indemnisation des sinistrés après une catastrophe naturelle reconnue",
+        "Une carte d'aléa naturel réglementaire, annexée au plan local d'urbanisme et opposable aux tiers"
+      ],
+      "c": 1,
+      "e": "Le PCS (obligatoire pour les communes avec PPRN approuvé) définit les chaînes d'alerte, les postes de commandement et les modalités d'évacuation."
+    },
+    {
+      "uid": "fr-15-011",
+      "q": "La directive européenne 2007/60/CE sur les inondations requiert :",
+      "opts": [
+        "Des cartes géologiques et pédologiques, puis des plans de gestion des forêts",
+        "Des cartes d’aléa et de risque d’inondation, puis des plans de gestion des risques",
+        "L'interdiction totale et systématique de toute construction nouvelle en plaine inondable, quelle que soit la zone",
+        "Des relevés de qualité de l’eau, puis des plans de réduction des nitrates"
+      ],
+      "c": 1,
+      "e": "La directive 2007/60/CE prévoit l’évaluation des risques, la cartographie des aléas et des risques, puis des plans de gestion. Elle n’impose pas une interdiction générale de construire dans toute plaine inondable. Source : https://environment.ec.europa.eu/topics/water/floods_en"
+    },
+    {
+      "uid": "fr-15-015",
+      "q": "Parmi les ondes sismiques, lesquelles ne se propagent pas dans les milieux liquides ?",
+      "opts": [
+        "Les ondes P, car ce sont des ondes de compression nécessitant un milieu rigide",
+        "Les ondes S, car ce sont des ondes de cisaillement qui nécessitent un milieu rigide",
+        "Les ondes P, car ce sont des ondes de compression qui nécessitent un milieu solide",
+        "Les ondes sonores, car leur vitesse devient nulle dans l’eau"
+      ],
+      "c": 1,
+      "e": "Les ondes S (cisaillement) ne peuvent se propager dans les fluides, ce qui a permis de démontrer l'existence du noyau externe liquide de la Terre."
+    },
+    {
+      "uid": "fr-15-016",
+      "q": "L'indice d'explosivité volcanique (VEI) classe les éruptions principalement en fonction de :",
+      "opts": [
+        "La température de la lave mesurée au niveau du cratère actif",
+        "Le volume de matériaux éjectés et la hauteur du panache éruptif",
+        "La durée totale de l'éruption, exprimée en jours ou en mois",
+        "La couleur des fumerolles observées au sommet de l'édifice volcanique"
+      ],
+      "c": 1,
+      "e": "Le VEI est une échelle logarithmique (0 à 8) fondée principalement sur le volume de téphras émis et la hauteur du panache éruptif."
+    },
+    {
+      "uid": "fr-15-018",
+      "q": "En analyse du risque naturel, la vulnérabilité d'un enjeu désigne :",
+      "opts": [
+        "La probabilité qu'un aléa naturel donné se produise sur un territoire à une échéance donnée",
+        "Le degré de dommage potentiel subi par un enjeu exposé face à un aléa donné",
+        "L'ensemble des personnes, biens et activités présents dans la zone exposée à l'aléa",
+        "La capacité financière d'un État à indemniser les sinistrés après une catastrophe"
+      ],
+      "c": 1,
+      "e": "La vulnérabilité mesure la sensibilité au dommage d'un enjeu exposé, à distinguer de l'aléa (probabilité) et des enjeux (éléments exposés) eux-mêmes."
     },
     {
       "uid": "fr-15-022",
@@ -340,6 +316,30 @@ QDB[15] = {
     }
   ],
   "2": [
+    {
+      "uid": "fr-15-008",
+      "q": "La distinction entre éboulement, chute de blocs et avalanche de débris repose sur :",
+      "opts": [
+        "L’âge, la couleur et la porosité de la roche",
+        "La saison, l’heure et la température lors de la rupture",
+        "L’altitude, l’exposition et la végétation du versant",
+        "Le volume, la vitesse et le mode de déplacement"
+      ],
+      "c": 3,
+      "e": "Ces mouvements gravitaires ont des caractéristiques cinématiques et des zones d'impact différentes — distincts pour la cartographie d'aléa et le dimensionnement des protections."
+    },
+    {
+      "uid": "fr-15-009",
+      "q": "Le risque tsunami dans l'océan Indien est évalué par :",
+      "opts": [
+        "Des scénarios de source, de propagation et d’inondation",
+        "Des relevés de marée, de salinité et de température",
+        "Par la mesure directe de l'amplitude des vagues au large, sans modélisation de la propagation",
+        "Des mesures de vent, de pression et de houle"
+      ],
+      "c": 0,
+      "e": "Après le tsunami de 2004 (228 000 morts), le système d'alerte IOC-UNESCO a été déployé — les modèles calculent les temps d'arrivée et hauteurs en <10 minutes."
+    },
     {
       "uid": "fr-15-029",
       "q": "L'échelle de Richter (magnitude locale ML), développée en 1935, présente comme limite majeure :",
@@ -958,54 +958,8 @@ QDB[15] = {
     }
   ]
 };
-
 QDB_EN[15] = {
   "0": [
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 0,
-      "uid": "en-15-001",
-      "q": "Seismic hazard is distinguished from seismic risk in that:",
-      "opts": [
-        "Hazard and risk are strictly synonymous terms, used interchangeably in French seismic building codes",
-        "Hazard describes human and material losses; risk refers to the maximum magnitude of a fault",
-        "Hazard describes ground-motion probability; risk also includes exposure and vulnerability",
-        "Hazard is calculated after the fact, once earthquake damage has been observed and quantified in the field"
-      ],
-      "c": 2,
-      "e": "Site seismic hazard can be expressed as the probability of exceeding a ground-motion level over a given period. Risk concerns potential losses."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 1,
-      "uid": "en-15-002",
-      "q": "Which quantity is used to calculate moment magnitude Mw?",
-      "opts": [
-        "The macroseismic intensity felt at a given location, expressed on the EMS-98 scale",
-        "The total duration of seismic rupture along the fault plane, expressed in seconds",
-        "The depth of the earthquake focus below the surface, expressed in kilometers",
-        "Seismic moment, related to rigidity, rupture area and slip"
-      ],
-      "c": 3,
-      "e": "Mw is calculated from seismic moment M₀. It tracks earthquake size but does not directly measure radiated energy."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 2,
-      "uid": "en-15-003",
-      "q": "A rotational slide is distinguished from a translational slide by:",
-      "opts": [
-        "A markedly higher displacement velocity, often exceeding several meters per second",
-        "A curved failure surface with rotation",
-        "A total absence of coherent material, characteristic of granular debris flows",
-        "A greater surface extent, potentially reaching several kilometers wide"
-      ],
-      "c": 1,
-      "e": "Rotational slides mainly affect homogeneous clays; translational slides follow a discontinuity plane (joint, bedding)."
-    },
     {
       "tid": 15,
       "lvl": 0,
@@ -1039,51 +993,6 @@ QDB_EN[15] = {
     {
       "tid": 15,
       "lvl": 0,
-      "idx": 5,
-      "uid": "en-15-006",
-      "q": "PPRNs (Natural Risk Prevention Plans) in France are:",
-      "opts": [
-        "Insurance contracts covering damage to private property",
-        "Evacuation plans activated by the mayor during a flood",
-        "Post-disaster crisis management tools, mobilized after an event occurs",
-        "Planning documents that delimit risk zones and set building rules"
-      ],
-      "c": 3,
-      "e": "PPRNs carry the force of a public-utility easement — they override local land-use plans and can prohibit construction in red zones or impose requirements in blue zones."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 6,
-      "uid": "en-15-007",
-      "q": "The ENSO phenomenon influences geological hazards by:",
-      "opts": [
-        "Changing the tilt of Earth's axis and thus the length of seasons in the Southern Hemisphere",
-        "Changing plate velocity and thus the frequency of earthquakes around the Pacific",
-        "Systematically reducing volcanic hazard by lowering pressure on deep magma reservoirs",
-        "Changing rainfall and thus some landslide, flood or drought hazards depending on region"
-      ],
-      "c": 3,
-      "e": "ENSO teleconnections vary by location, season and event. El Niño or La Niña do not have a uniform effect across an entire continent."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 7,
-      "uid": "en-15-008",
-      "q": "Atterberg's liquid limit (LL) is used to assess:",
-      "opts": [
-        "The unconfined compressive strength of an intact soil sample taken as a core",
-        "The permeability of the soil, i.e., its ability to let pore water flow through it",
-        "The mineralogical clay content determined by X-ray diffraction on the fine fraction",
-        "The sensitivity of clays to changes in water content"
-      ],
-      "c": 3,
-      "e": "LL, PL, and PI (plasticity index) characterize the behavior of fine-grained soils — a high PI indicates a highly plastic soil that is potentially unstable when saturated."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
       "idx": 8,
       "uid": "en-15-009",
       "q": "Kilauea volcano (Hawaii) mainly produces:",
@@ -1096,458 +1005,6 @@ QDB_EN[15] = {
       "c": 0,
       "e": "Hawaiian shield volcanoes (hot spot) emit low-viscosity basalt — the lava flows slowly, posing a hazard mainly to property."
     },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 9,
-      "uid": "en-15-010",
-      "q": "The safety factor FS of a slope from the simplified Bishop method indicates:",
-      "opts": [
-        "FS < 1 = stable, FS = 1 = maximum stability, FS > 1.3–1.5 = failure (depending on rainfall and season)",
-        "FS < 10 = failure, FS = 10 = limit state, FS > 13–15 = stable (depending on use and structure importance)",
-        "FS < 0 = failure, FS = 0 = limit state, FS > 0.3–0.5 = stable (depending on rainfall and vegetation cover)",
-        "FS < 1 = failure, FS = 1 = limit state, FS > 1.3–1.5 = stable (depending on use and structure importance)"
-      ],
-      "c": 3,
-      "e": "The required FS varies with context: 1.3 for natural long-term slopes, 1.5 for embankments, up to 2.0 for critical structures (dams)."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 10,
-      "uid": "en-15-011",
-      "q": "Probabilistic seismic hazard assessment (PSHA) calculates:",
-      "opts": [
-        "The date and location of the next major earthquake in a given region",
-        "The exact location and date of the next major earthquake expected in the region",
-        "The probability of exceeding a given ground-motion level over a given return period",
-        "The MSK macroseismic intensity felt at a given site during the last historical earthquake"
-      ],
-      "c": 2,
-      "e": "PSHA integrates all seismic sources, magnitude-frequency relationships (Gutenberg-Richter), and GMPEs to compute a site's probability curve. Detail: The probability of exceeding a given ground-motion level (PGA) over a given return period (475 years for EC8)."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 11,
-      "uid": "en-15-012",
-      "q": "Volcano monitoring combines:",
-      "opts": [
-        "Measurements of salinity, swell, turbidity, and tides",
-        "Surveys of fossils, pollen, soils, and vegetation",
-        "Seismic, deformation, gas and temperature observations",
-        "Mainly meteorological data, particularly atmospheric pressure and local wind direction"
-      ],
-      "c": 2,
-      "e": "Eruptive precursors combine harmonic tremor, deflation/inflation (GPS), SO₂ flux, and geochemical shifts — their integration enables early warning."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 12,
-      "uid": "en-15-013",
-      "q": "The distinction between rockfall, rockslide, and debris avalanche rests on:",
-      "opts": [
-        "Rock age, porosity (rockfall < 5%; rockslide 5–20%; avalanche > 20%), and the color of the deposit",
-        "Season, temperature (rockfall < 0°C; rockslide 0–15°C; avalanche > 15°C), and time of failure",
-        "Altitude, aspect (rockfall north; rockslide east; avalanche south), and the vegetation of the slope",
-        "Velocity, volume (rockfall < 100 m³; rockslide 100 m³–10⁶ m³; avalanche > 10⁶ m³), and transport mechanism"
-      ],
-      "c": 3,
-      "e": "These gravity-driven movements have distinct kinematic characteristics and impact zones — important for hazard mapping and protective structure design."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 13,
-      "uid": "en-15-014",
-      "q": "The topographic amplification coefficient in seismic zones is greatest:",
-      "opts": [
-        "In alluvial valleys, where the loose sediment thickness is greatest",
-        "Possible amplification linked to relief geometry and wave characteristics",
-        "On flat plateaus, in the absence of marked relief or topographic breaks",
-        "At the bottom of sedimentary basins, where the loose cover reaches its greatest thickness"
-      ],
-      "c": 1,
-      "e": "Amplitude depends on frequency, incidence, subsurface structure and geometry. A fixed factor of 2–10 cannot be guaranteed."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 14,
-      "uid": "en-15-015",
-      "q": "Monitoring deformation on unstable slopes mainly relies on:",
-      "opts": [
-        "Rain gauges, anemometers, barometers, and salinity probes to forecast the weather",
-        "Spring water geochemistry, particularly dissolved element content and turbidity",
-        "Soil temperature measurements at various depths, taken along a cored borehole",
-        "Inclinometers, differential GPS, extensometers, and InSAR to detect early signs of failure"
-      ],
-      "c": 3,
-      "e": "The Grand Ilet landslide (Réunion Island) is monitored by over 50 GPS sensors and InSAR — displacements of 1–20 cm/month precede faster deformation crises. Detail: Inclinometers, differential GPS, extensometers, and InSAR (PSInSAR) to detect early signs of failure."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 15,
-      "uid": "en-15-016",
-      "q": "Tsunami risk in the Indian Ocean is assessed using:",
-      "opts": [
-        "Source scenarios, propagation models and coastal inundation modelling",
-        "Tide, salinity, and temperature records",
-        "Direct measurement of offshore wave amplitude, without propagation modeling",
-        "Wind, pressure, and swell measurements"
-      ],
-      "c": 0,
-      "e": "After the 2004 tsunami (228,000 deaths), the IOC-UNESCO warning system was deployed — models compute arrival times and wave heights in under 10 minutes."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 16,
-      "uid": "en-15-017",
-      "q": "The landslide susceptibility index is calculated by:",
-      "opts": [
-        "Combining terrain factors and a landslide inventory",
-        "Dividing damage costs by the exposed population",
-        "Multiplying earthquake magnitude by distance to the coast",
-        "Averaging annual temperature and hours of sunshine"
-      ],
-      "c": 0,
-      "e": "Susceptibility models (logistic regression, Random Forest) produce probabilistic maps useful for urban planning and prevention plans."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 17,
-      "uid": "en-15-018",
-      "q": "The Communal Safeguard Plan (PCS) in France is:",
-      "opts": [
-        "A risk prevention plan drawn up at the inter-municipal level by decentralized State services",
-        "An operational municipal document defining the organization of crisis management and public warning during a disaster",
-        "A financial document intended to compensate victims after a recognized natural disaster",
-        "A regulatory natural hazard map, appended to the local land-use plan and enforceable against third parties"
-      ],
-      "c": 1,
-      "e": "The PCS (mandatory for municipalities with an approved PPRN) defines warning chains, command posts, and evacuation procedures."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 18,
-      "uid": "en-15-019",
-      "q": "Sedimentary basin amplification (e.g., Mexico City 1985, Kobe 1995) is caused by:",
-      "opts": [
-        "Differences in elevation and temperature",
-        "Water saturation of alluvium, causing widespread subsurface liquefaction",
-        "The trapping and amplification of surface waves in soft alluvial basins",
-        "Widespread liquefaction of loose saturated sands, regardless of basin geometry"
-      ],
-      "c": 2,
-      "e": "Mexico City (M8.1, 1985): 8–14 story buildings resonated with the natural period of former Lake Texcoco (~2 s) — 9,000 deaths. The archetypal case of basin amplification."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 19,
-      "uid": "en-15-020",
-      "q": "What does the Gutenberg–Richter law log₁₀N(M) = a − bM describe?",
-      "opts": [
-        "The depth-magnitude relationship, statistically linking focal depth to released energy",
-        "The propagation speed of P and S seismic waves as a function of earthquake magnitude",
-        "The statistical relationship between magnitude and cumulative number of earthquakes of at least M",
-        "The relationship between magnitude Mw and MSK macroseismic intensity felt at a given location"
-      ],
-      "c": 2,
-      "e": "a and b are estimated for a catalog and region within its completeness range. b is often near 1 but is not universal."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 20,
-      "uid": "en-15-021",
-      "q": "Reducing the risk of debris flows in watersheds relies on:",
-      "opts": [
-        "Channel straightening (smooth walls, steeper beds) and vegetation removal that speed up sediment transport",
-        "Backfilling (deposition areas, old channels) and new housing that raise and harden the valley floor",
-        "Dissipation structures (deposition areas, check dams) and vegetation restoration that slow and trap sediment",
-        "Slope irrigation (canals, ponds) and removal of check dams that wet and loosen the sediment"
-      ],
-      "c": 2,
-      "e": "Protection against debris flows combines civil-engineering structures (deposition areas, RTM check dams) and warning systems based on rainfall thresholds."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 21,
-      "uid": "en-15-022",
-      "q": "The Newmark method for seismic slope stability assessment evaluates:",
-      "opts": [
-        "Permanent displacement accumulated while acceleration exceeds the sliding threshold",
-        "Long-term clay settlement by integrating pressure dissipation under the weight of the structure",
-        "The bearing capacity of shallow foundations under cyclic dynamic seismic loading",
-        "The spectral response of the soil as a function of incident seismic wave frequency"
-      ],
-      "c": 0,
-      "e": "Newmark's analysis double-integrates the portion of the accelerogram exceeding Ac to compute permanent displacements — useful for dams and seismically designed embankments."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 22,
-      "uid": "en-15-023",
-      "q": "Seismicity induced by hydraulic fracturing operations is linked to:",
-      "opts": [
-        "The creation of new faults through direct propagation of the induced hydraulic fractures",
-        "Fluid injection, which alters pore pressures and reactivates pre-existing critically stressed faults",
-        "A local temperature increase at depth caused by friction from the injected fluids",
-        "Fluid withdrawal from the subsurface, causing compaction and subsidence of the reservoir rock"
-      ],
-      "c": 1,
-      "e": "Induced earthquakes (typically M < 3, occasionally M > 4) result from fault reactivation via changes in effective pressure — subject to growing regulation."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 23,
-      "uid": "en-15-024",
-      "q": "The phenomenon of displacement waves in lakes (lake tsunamis) was demonstrated by:",
-      "opts": [
-        "The Val Pola rockslide and the Lituya Bay landslide, which generated a 524 m wave",
-        "The eruption of Vesuvius in 79 CE, which buried Pompeii and Herculaneum in ash",
-        "The 1906 San Francisco earthquake, which destroyed much of the city by fire",
-        "The Storegga submarine slide, which occurred about 8,200 years ago off the coast of Norway"
-      ],
-      "c": 0,
-      "e": "These disasters established that a mass falling into a body of water generates potentially catastrophic displacement waves, modeled using 2D Saint-Venant equations. Detail: The Val Pola rockslide (Valtellina, 1987) and the Lituya Bay landslide (1958), which generated a 524 m wave."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 24,
-      "uid": "en-15-025",
-      "q": "The European Floods Directive (2007/60/EC) requires:",
-      "opts": [
-        "Earthquake intensity and damage maps, followed by building reinforcement plans",
-        "Flood hazard and risk maps, followed by flood risk management plans",
-        "Drinking-water quality and price reports, followed by leak reduction plans",
-        "River navigation and dredging maps, followed by port development plans"
-      ],
-      "c": 1,
-      "e": "Directive 2007/60/EC requires risk assessment, flood hazard and risk mapping, and management plans. It does not impose a blanket construction ban across all floodplains. Source: https://environment.ec.europa.eu/topics/water/floods_en"
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 25,
-      "uid": "en-15-026",
-      "q": "Crustal-scale seismic velocity tomography reveals seismically hazardous zones by:",
-      "opts": [
-        "Identifying low Vp-velocity zones correlated with seismically active areas",
-        "Measuring accumulated tectonic stress along the fault plane studied",
-        "Surface temperatures that indicate the date of the next expected earthquake",
-        "Precisely determining the magnitudes of future earthquakes expected in the region"
-      ],
-      "c": 0,
-      "e": "3D tomography (dense seismic networks) images crustal heterogeneities, fluid zones, and strongly coupled fault segments. Detail: Identifying low Vp-velocity zones (fractured rock, fluids) correlated with seismically active areas."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 26,
-      "uid": "en-15-027",
-      "q": "Subduction zones generate Wadati-Benioff zone earthquakes down to:",
-      "opts": [
-        "200 km at most, beyond which the subducting plate becomes aseismic through ductile flow",
-        "About 2,900 km",
-        "~700 km depth",
-        "About 50 km"
-      ],
-      "c": 2,
-      "e": "The Benioff zone extends to ~700 km — deep earthquakes (> 300 km) are rare but important for mapping the geometry of subducted plates. Detail: ~700 km depth (deep earthquakes within the subducting slab during the olivine → spinel transformation)."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 27,
-      "uid": "en-15-028",
-      "q": "Detecting landslides by InSAR (SBAS) time series analysis makes it possible to:",
-      "opts": [
-        "Map active regional-scale deformation with a sensitivity of a few mm/year",
-        "Measure the mechanical strength of soils with an accuracy of a few kPa",
-        "Fully replace point-based GPS measurements, which are now obsolete for slope monitoring",
-        "Determine the age of ancient landslides with an accuracy of a few years"
-      ],
-      "c": 0,
-      "e": "SBAS applied to hundreds of Sentinel-1 images has enabled inventories of thousands of previously unknown active landslides worldwide."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 28,
-      "uid": "en-15-029",
-      "q": "Which measures can contribute to seismic monitoring of an embankment dam?",
-      "opts": [
-        "Rain gauges on the crest, water-level scales in the reservoir, and chemical analysis of the stored water",
-        "Turbidity sensors downstream, nets for floating wood, and counting of migrating fish",
-        "Accelerometers in the structure, piezometers, and a post-earthquake stability analysis",
-        "Radon measurements in the gallery, vegetation surveys on the facing, and traffic studies nearby"
-      ],
-      "c": 2,
-      "e": "CTPB regulations require a post-earthquake inspection procedure based on measured PGA — piezometers detect any rise in pore pressure."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 29,
-      "uid": "en-15-030",
-      "q": "The paradox of the seismic gap in earthquake forecasting lies in:",
-      "opts": [
-        "Seismic silence proves partial melting of the fault",
-        "Seismic silence results from a failure of local networks",
-        "The very definition of a seismic gap enjoys universal scientific consensus among all seismologists",
-        "Some gaps slip aseismically and will not produce a large earthquake"
-      ],
-      "c": 3,
-      "e": "Gap-based forecasting has failed (Parkfield: 1988 prediction → M6 in 2004). Aseismic behavior and variability of seismic cycles complicate forecasting."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 30,
-      "uid": "en-15-031",
-      "q": "Quantifying tsunamigenic hazard via PTHA improves on the deterministic approach by:",
-      "opts": [
-        "A wave height calculated for an extreme scenario, with a source whose parameters are fixed",
-        "Exceedance probabilities accounting for sources and uncertainties represented in the model",
-        "Systematically ignoring tsunamis of non-seismic origin, such as submarine landslides or volcanic eruptions",
-        "Arrival times calculated from tides, with bathymetry assumed to be flat and horizontal"
-      ],
-      "c": 1,
-      "e": "PTHA explicitly incorporates selected scenarios, frequencies and uncertainty distributions. It does not guarantee coverage of every source or all real uncertainty."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 31,
-      "uid": "en-15-032",
-      "q": "The epistemological critique of natural disaster forecasting stresses that:",
-      "opts": [
-        "Rare events repeat at regular intervals that can be calculated from two dates",
-        "Extremes require suitable tail models and explicit uncertainty",
-        "Classical probabilistic models fully cover the entire spectrum of possible natural events",
-        "Extreme events follow a normal distribution centered on the mean of observations"
-      ],
-      "c": 1,
-      "e": "Pareto (power-law) distributions of natural disasters imply that rare events dominate total damage — the standard model underestimates risk."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 32,
-      "uid": "en-15-033",
-      "q": "The concept of resilience in natural hazard management refers to:",
-      "opts": [
-        "The maximum mechanical strength of structures against seismic or hydraulic loading",
-        "The total absence of vulnerability of a territory to all possible natural hazards",
-        "Absorbing shocks, adapting and restoring essential functions",
-        "The zero probability of a natural hazard occurring in a given territory, regardless of the time scale"
-      ],
-      "c": 2,
-      "e": "Resilience (Holling 1973) goes beyond resistance — it includes absorption, adaptation, and transformation of the system after a disaster (Sendai Framework)."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 33,
-      "uid": "en-15-034",
-      "q": "The co-evolution of natural hazards and climate change shows that:",
-      "opts": [
-        "Climate changes leave hazards and exposure unaffected",
-        "Climate changes affect some hazards and exposure conditions",
-        "Climate changes plate velocity and the age of faults",
-        "Climate changes make past hazard records unnecessary"
-      ],
-      "c": 1,
-      "e": "Deglaciation alters isostatic stresses and can reactivate faults (Iceland, Scandinavia). Floods and landslides are clearly amplified by an intensifying hydrological cycle."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 34,
-      "uid": "en-15-035",
-      "q": "Assessing volcanic risk through an event tree structure relies on:",
-      "opts": [
-        "The stages of magma crystallization with temperature",
-        "Families of volcanoes by shape and geological age",
-        "A single deterministic eruptive scenario, judged most representative by a panel of expert volcanologists",
-        "Conditional probabilities of linked scenarios"
-      ],
-      "c": 3,
-      "e": "The event tree (Sparks et al.) breaks down uncertainty in eruptive behavior into probabilistic branches — used at Vesuvius, Etna, and Merapi for emergency planning."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 35,
-      "uid": "en-15-036",
-      "q": "Multi-level governance of natural hazards is necessary because:",
-      "opts": [
-        "Hazards stop at municipal boundaries and call for separate rules in each town (Kyoto Protocol 1997-2012)",
-        "Hazards extend beyond administrative boundaries",
-        "Hazards belong to a single scientific discipline and call for one national laboratory (Basel Convention 1989)",
-        "Hazards have the same intensity in each region and call for identical measures (Montreal Protocol 1987)"
-      ],
-      "c": 1,
-      "e": "The Sendai Framework for Disaster Risk Reduction (2015) establishes 4 priorities (understanding, governance, investment, preparedness) with distinct roles at each level."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 36,
-      "uid": "en-15-037",
-      "q": "The paradox of the levee effect refers to:",
-      "opts": [
-        "The levee accelerates erosion of the coast downstream",
-        "Levees systematically speed up downstream flooding by concentrating discharge in the channelized watercourse",
-        "Protection encourages development while residual failure risk remains",
-        "The levee lowers the value of the land behind it"
-      ],
-      "c": 2,
-      "e": "White (1945) described this paradox: physical protections create a false sense of security that attracts urbanization — when protection is overwhelmed, damage is catastrophic (New Orleans 2005)."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 37,
-      "uid": "en-15-038",
-      "q": "Volcanic risk zoning for Vesuvius (Italy) includes:",
-      "opts": [
-        "Zones exposed to pyroclastic currents and ashfall",
-        "The fishing areas of the Gulf of Naples and drinking-water reserves",
-        "The Po floodplain and the areas exposed to avalanches",
-        "A protection plan based on physical barriers built upslope of the active volcanic massif"
-      ],
-      "c": 0,
-      "e": "Italy's Piano Nazionale per la Gestione dell'Emergenza Vesuvio (INGV) coordinates evacuation of the red zone (18 municipalities, roughly 700,000 people) — the largest volcanic evacuation plan in the world."
-    },
-    {
-      "tid": 15,
-      "lvl": 0,
-      "idx": 38,
-      "uid": "en-15-039",
-      "q": "The distinction between natural and induced seismicity matters for:",
-      "opts": [
-        "Determining rock age, classifying minerals, and calibrating the geologic time scale",
-        "Choosing seismometer colors, naming stations, and formatting data archives",
-        "Estimating ore grade, planning mine ventilation, and setting metal prices",
-        "Determining liability, regulating industry, and calibrating hazard models"
-      ],
-      "c": 3,
-      "e": "Courts increasingly recognize operator liability for induced seismicity — traffic-light protocols attempt to cap maximum magnitudes."
-    }
-  ],
-  "1": [
     {
       "uid": "en-15-040",
       "q": "What is the fundamental difference between the magnitude and the intensity of an earthquake?",
@@ -1585,30 +1042,6 @@ QDB_EN[15] = {
       "e": "Normal faults accommodate crustal extension: the hanging wall moves down relative to the footwall."
     },
     {
-      "uid": "en-15-043",
-      "q": "Among seismic waves, which do not propagate through liquid media?",
-      "opts": [
-        "P waves, because they are compressional waves requiring a rigid medium",
-        "S waves, because they are shear waves that require a rigid medium",
-        "P-waves, because they are compressional waves that require a solid medium",
-        "Sound waves, because their velocity becomes zero in water"
-      ],
-      "c": 1,
-      "e": "S waves (shear waves) cannot propagate through fluids, which made it possible to demonstrate the existence of the Earth's liquid outer core."
-    },
-    {
-      "uid": "en-15-044",
-      "q": "The Volcanic Explosivity Index (VEI) classifies eruptions primarily according to:",
-      "opts": [
-        "The temperature of the lava measured at the active crater",
-        "The volume of ejected material and the height of the eruptive plume",
-        "The total duration of the eruption, expressed in days or months",
-        "The color of the fumaroles observed at the summit of the volcanic edifice"
-      ],
-      "c": 1,
-      "e": "The VEI is a logarithmic scale (0 to 8) based mainly on the volume of tephra emitted and the height of the eruptive plume."
-    },
-    {
       "uid": "en-15-045",
       "q": "The eruption of Mount Pelée (Martinique, 1902) remains famous for having demonstrated the danger of:",
       "opts": [
@@ -1619,18 +1052,6 @@ QDB_EN[15] = {
       ],
       "c": 1,
       "e": "On May 8, 1902, a pyroclastic flow destroyed Saint-Pierre within minutes, killing approximately 28,000 to 30,000 people — a founding event of modern volcanology."
-    },
-    {
-      "uid": "en-15-046",
-      "q": "In natural hazard risk analysis, the vulnerability of an asset at risk refers to:",
-      "opts": [
-        "The probability that a given natural hazard will occur in a territory within a given time frame",
-        "The degree of potential damage suffered by an exposed asset when confronted with a given hazard",
-        "The set of people, property, and activities present in the area exposed to the hazard",
-        "A State's financial capacity to compensate victims after a disaster"
-      ],
-      "c": 1,
-      "e": "Vulnerability measures the susceptibility to damage of an exposed asset, to be distinguished from hazard (probability) and from the assets at risk (exposed elements) themselves."
     },
     {
       "uid": "en-15-047",
@@ -1669,7 +1090,375 @@ QDB_EN[15] = {
       "e": "The earthquake of November 1, 1755 (estimated magnitude 8.5-9) caused shaking, fires, and a tsunami in Lisbon, notably inspiring Voltaire and Kant on the question of evil and natural disasters."
     }
   ],
+  "1": [
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 0,
+      "uid": "en-15-001",
+      "q": "Seismic hazard is distinguished from seismic risk in that:",
+      "opts": [
+        "Hazard and risk are strictly synonymous terms, used interchangeably in French seismic building codes",
+        "Hazard describes human and material losses; risk refers to the maximum magnitude of a fault",
+        "Hazard describes ground-motion probability; risk also includes exposure and vulnerability",
+        "Hazard is calculated after the fact, once earthquake damage has been observed and quantified in the field"
+      ],
+      "c": 2,
+      "e": "Site seismic hazard can be expressed as the probability of exceeding a ground-motion level over a given period. Risk concerns potential losses."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 2,
+      "uid": "en-15-003",
+      "q": "A rotational slide is distinguished from a translational slide by:",
+      "opts": [
+        "A markedly higher displacement velocity, often exceeding several meters per second",
+        "A curved failure surface with rotation",
+        "A total absence of coherent material, characteristic of granular debris flows",
+        "A greater surface extent, potentially reaching several kilometers wide"
+      ],
+      "c": 1,
+      "e": "Rotational slides mainly affect homogeneous clays; translational slides follow a discontinuity plane (joint, bedding)."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 5,
+      "uid": "en-15-006",
+      "q": "PPRNs (Natural Risk Prevention Plans) in France are:",
+      "opts": [
+        "Insurance contracts covering damage to private property",
+        "Evacuation plans activated by the mayor during a flood",
+        "Post-disaster crisis management tools, mobilized after an event occurs",
+        "Planning documents that delimit risk zones and set building rules"
+      ],
+      "c": 3,
+      "e": "PPRNs carry the force of a public-utility easement — they override local land-use plans and can prohibit construction in red zones or impose requirements in blue zones."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 6,
+      "uid": "en-15-007",
+      "q": "The ENSO phenomenon influences geological hazards by:",
+      "opts": [
+        "Changing the tilt of Earth's axis and thus the length of seasons in the Southern Hemisphere",
+        "Changing plate velocity and thus the frequency of earthquakes around the Pacific",
+        "Systematically reducing volcanic hazard by lowering pressure on deep magma reservoirs",
+        "Changing rainfall and thus some landslide, flood or drought hazards depending on region"
+      ],
+      "c": 3,
+      "e": "ENSO teleconnections vary by location, season and event. El Niño or La Niña do not have a uniform effect across an entire continent."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 11,
+      "uid": "en-15-012",
+      "q": "Volcano monitoring combines:",
+      "opts": [
+        "Measurements of salinity, swell, turbidity, and tides",
+        "Surveys of fossils, pollen, soils, and vegetation",
+        "Seismic, deformation, gas and temperature observations",
+        "Mainly meteorological data, particularly atmospheric pressure and local wind direction"
+      ],
+      "c": 2,
+      "e": "Eruptive precursors combine harmonic tremor, deflation/inflation (GPS), SO₂ flux, and geochemical shifts — their integration enables early warning."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 17,
+      "uid": "en-15-018",
+      "q": "The Communal Safeguard Plan (PCS) in France is:",
+      "opts": [
+        "A risk prevention plan drawn up at the inter-municipal level by decentralized State services",
+        "An operational municipal document defining the organization of crisis management and public warning during a disaster",
+        "A financial document intended to compensate victims after a recognized natural disaster",
+        "A regulatory natural hazard map, appended to the local land-use plan and enforceable against third parties"
+      ],
+      "c": 1,
+      "e": "The PCS (mandatory for municipalities with an approved PPRN) defines warning chains, command posts, and evacuation procedures."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 24,
+      "uid": "en-15-025",
+      "q": "The European Floods Directive (2007/60/EC) requires:",
+      "opts": [
+        "Earthquake intensity and damage maps, followed by building reinforcement plans",
+        "Flood hazard and risk maps, followed by flood risk management plans",
+        "Drinking-water quality and price reports, followed by leak reduction plans",
+        "River navigation and dredging maps, followed by port development plans"
+      ],
+      "c": 1,
+      "e": "Directive 2007/60/EC requires risk assessment, flood hazard and risk mapping, and management plans. It does not impose a blanket construction ban across all floodplains. Source: https://environment.ec.europa.eu/topics/water/floods_en"
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 32,
+      "uid": "en-15-033",
+      "q": "The concept of resilience in natural hazard management refers to:",
+      "opts": [
+        "The maximum mechanical strength of structures against seismic or hydraulic loading",
+        "The total absence of vulnerability of a territory to all possible natural hazards",
+        "Absorbing shocks, adapting and restoring essential functions",
+        "The zero probability of a natural hazard occurring in a given territory, regardless of the time scale"
+      ],
+      "c": 2,
+      "e": "Resilience (Holling 1973) goes beyond resistance — it includes absorption, adaptation, and transformation of the system after a disaster (Sendai Framework)."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 36,
+      "uid": "en-15-037",
+      "q": "The paradox of the levee effect refers to:",
+      "opts": [
+        "The levee accelerates erosion of the coast downstream",
+        "Levees systematically speed up downstream flooding by concentrating discharge in the channelized watercourse",
+        "Protection encourages development while residual failure risk remains",
+        "The levee lowers the value of the land behind it"
+      ],
+      "c": 2,
+      "e": "White (1945) described this paradox: physical protections create a false sense of security that attracts urbanization — when protection is overwhelmed, damage is catastrophic (New Orleans 2005)."
+    },
+    {
+      "uid": "en-15-043",
+      "q": "Among seismic waves, which do not propagate through liquid media?",
+      "opts": [
+        "P waves, because they are compressional waves requiring a rigid medium",
+        "S waves, because they are shear waves that require a rigid medium",
+        "P-waves, because they are compressional waves that require a solid medium",
+        "Sound waves, because their velocity becomes zero in water"
+      ],
+      "c": 1,
+      "e": "S waves (shear waves) cannot propagate through fluids, which made it possible to demonstrate the existence of the Earth's liquid outer core."
+    },
+    {
+      "uid": "en-15-044",
+      "q": "The Volcanic Explosivity Index (VEI) classifies eruptions primarily according to:",
+      "opts": [
+        "The temperature of the lava measured at the active crater",
+        "The volume of ejected material and the height of the eruptive plume",
+        "The total duration of the eruption, expressed in days or months",
+        "The color of the fumaroles observed at the summit of the volcanic edifice"
+      ],
+      "c": 1,
+      "e": "The VEI is a logarithmic scale (0 to 8) based mainly on the volume of tephra emitted and the height of the eruptive plume."
+    },
+    {
+      "uid": "en-15-046",
+      "q": "In natural hazard risk analysis, the vulnerability of an asset at risk refers to:",
+      "opts": [
+        "The probability that a given natural hazard will occur in a territory within a given time frame",
+        "The degree of potential damage suffered by an exposed asset when confronted with a given hazard",
+        "The set of people, property, and activities present in the area exposed to the hazard",
+        "A State's financial capacity to compensate victims after a disaster"
+      ],
+      "c": 1,
+      "e": "Vulnerability measures the susceptibility to damage of an exposed asset, to be distinguished from hazard (probability) and from the assets at risk (exposed elements) themselves."
+    }
+  ],
   "2": [
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 1,
+      "uid": "en-15-002",
+      "q": "Which quantity is used to calculate moment magnitude Mw?",
+      "opts": [
+        "The macroseismic intensity felt at a given location, expressed on the EMS-98 scale",
+        "The total duration of seismic rupture along the fault plane, expressed in seconds",
+        "The depth of the earthquake focus below the surface, expressed in kilometers",
+        "Seismic moment, related to rigidity, rupture area and slip"
+      ],
+      "c": 3,
+      "e": "Mw is calculated from seismic moment M₀. It tracks earthquake size but does not directly measure radiated energy."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 7,
+      "uid": "en-15-008",
+      "q": "Atterberg's liquid limit (LL) is used to assess:",
+      "opts": [
+        "The unconfined compressive strength of an intact soil sample taken as a core",
+        "The permeability of the soil, i.e., its ability to let pore water flow through it",
+        "The mineralogical clay content determined by X-ray diffraction on the fine fraction",
+        "The sensitivity of clays to changes in water content"
+      ],
+      "c": 3,
+      "e": "LL, PL, and PI (plasticity index) characterize the behavior of fine-grained soils — a high PI indicates a highly plastic soil that is potentially unstable when saturated."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 9,
+      "uid": "en-15-010",
+      "q": "The safety factor FS of a slope from the simplified Bishop method indicates:",
+      "opts": [
+        "FS < 1 = stable, FS = 1 = maximum stability, FS > 1.3–1.5 = failure (depending on rainfall and season)",
+        "FS < 10 = failure, FS = 10 = limit state, FS > 13–15 = stable (depending on use and structure importance)",
+        "FS < 0 = failure, FS = 0 = limit state, FS > 0.3–0.5 = stable (depending on rainfall and vegetation cover)",
+        "FS < 1 = failure, FS = 1 = limit state, FS > 1.3–1.5 = stable (depending on use and structure importance)"
+      ],
+      "c": 3,
+      "e": "The required FS varies with context: 1.3 for natural long-term slopes, 1.5 for embankments, up to 2.0 for critical structures (dams)."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 12,
+      "uid": "en-15-013",
+      "q": "The distinction between rockfall, rockslide, and debris avalanche rests on:",
+      "opts": [
+        "Rock age, porosity (rockfall < 5%; rockslide 5–20%; avalanche > 20%), and the color of the deposit",
+        "Season, temperature (rockfall < 0°C; rockslide 0–15°C; avalanche > 15°C), and time of failure",
+        "Altitude, aspect (rockfall north; rockslide east; avalanche south), and the vegetation of the slope",
+        "Velocity, volume (rockfall < 100 m³; rockslide 100 m³–10⁶ m³; avalanche > 10⁶ m³), and transport mechanism"
+      ],
+      "c": 3,
+      "e": "These gravity-driven movements have distinct kinematic characteristics and impact zones — important for hazard mapping and protective structure design."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 14,
+      "uid": "en-15-015",
+      "q": "Monitoring deformation on unstable slopes mainly relies on:",
+      "opts": [
+        "Rain gauges, anemometers, barometers, and salinity probes to forecast the weather",
+        "Spring water geochemistry, particularly dissolved element content and turbidity",
+        "Soil temperature measurements at various depths, taken along a cored borehole",
+        "Inclinometers, differential GPS, extensometers, and InSAR to detect early signs of failure"
+      ],
+      "c": 3,
+      "e": "The Grand Ilet landslide (Réunion Island) is monitored by over 50 GPS sensors and InSAR — displacements of 1–20 cm/month precede faster deformation crises. Detail: Inclinometers, differential GPS, extensometers, and InSAR (PSInSAR) to detect early signs of failure."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 15,
+      "uid": "en-15-016",
+      "q": "Tsunami risk in the Indian Ocean is assessed using:",
+      "opts": [
+        "Source scenarios, propagation models and coastal inundation modelling",
+        "Tide, salinity, and temperature records",
+        "Direct measurement of offshore wave amplitude, without propagation modeling",
+        "Wind, pressure, and swell measurements"
+      ],
+      "c": 0,
+      "e": "After the 2004 tsunami (228,000 deaths), the IOC-UNESCO warning system was deployed — models compute arrival times and wave heights in under 10 minutes."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 19,
+      "uid": "en-15-020",
+      "q": "What does the Gutenberg–Richter law log₁₀N(M) = a − bM describe?",
+      "opts": [
+        "The depth-magnitude relationship, statistically linking focal depth to released energy",
+        "The propagation speed of P and S seismic waves as a function of earthquake magnitude",
+        "The statistical relationship between magnitude and cumulative number of earthquakes of at least M",
+        "The relationship between magnitude Mw and MSK macroseismic intensity felt at a given location"
+      ],
+      "c": 2,
+      "e": "a and b are estimated for a catalog and region within its completeness range. b is often near 1 but is not universal."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 20,
+      "uid": "en-15-021",
+      "q": "Reducing the risk of debris flows in watersheds relies on:",
+      "opts": [
+        "Channel straightening (smooth walls, steeper beds) and vegetation removal that speed up sediment transport",
+        "Backfilling (deposition areas, old channels) and new housing that raise and harden the valley floor",
+        "Dissipation structures (deposition areas, check dams) and vegetation restoration that slow and trap sediment",
+        "Slope irrigation (canals, ponds) and removal of check dams that wet and loosen the sediment"
+      ],
+      "c": 2,
+      "e": "Protection against debris flows combines civil-engineering structures (deposition areas, RTM check dams) and warning systems based on rainfall thresholds."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 22,
+      "uid": "en-15-023",
+      "q": "Seismicity induced by hydraulic fracturing operations is linked to:",
+      "opts": [
+        "The creation of new faults through direct propagation of the induced hydraulic fractures",
+        "Fluid injection, which alters pore pressures and reactivates pre-existing critically stressed faults",
+        "A local temperature increase at depth caused by friction from the injected fluids",
+        "Fluid withdrawal from the subsurface, causing compaction and subsidence of the reservoir rock"
+      ],
+      "c": 1,
+      "e": "Induced earthquakes (typically M < 3, occasionally M > 4) result from fault reactivation via changes in effective pressure — subject to growing regulation."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 26,
+      "uid": "en-15-027",
+      "q": "Subduction zones generate Wadati-Benioff zone earthquakes down to:",
+      "opts": [
+        "200 km at most, beyond which the subducting plate becomes aseismic through ductile flow",
+        "About 2,900 km",
+        "~700 km depth",
+        "About 50 km"
+      ],
+      "c": 2,
+      "e": "The Benioff zone extends to ~700 km — deep earthquakes (> 300 km) are rare but important for mapping the geometry of subducted plates. Detail: ~700 km depth (deep earthquakes within the subducting slab during the olivine → spinel transformation)."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 33,
+      "uid": "en-15-034",
+      "q": "The co-evolution of natural hazards and climate change shows that:",
+      "opts": [
+        "Climate changes leave hazards and exposure unaffected",
+        "Climate changes affect some hazards and exposure conditions",
+        "Climate changes plate velocity and the age of faults",
+        "Climate changes make past hazard records unnecessary"
+      ],
+      "c": 1,
+      "e": "Deglaciation alters isostatic stresses and can reactivate faults (Iceland, Scandinavia). Floods and landslides are clearly amplified by an intensifying hydrological cycle."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 35,
+      "uid": "en-15-036",
+      "q": "Multi-level governance of natural hazards is necessary because:",
+      "opts": [
+        "Hazards stop at municipal boundaries and call for separate rules in each town (Kyoto Protocol 1997-2012)",
+        "Hazards extend beyond administrative boundaries",
+        "Hazards belong to a single scientific discipline and call for one national laboratory (Basel Convention 1989)",
+        "Hazards have the same intensity in each region and call for identical measures (Montreal Protocol 1987)"
+      ],
+      "c": 1,
+      "e": "The Sendai Framework for Disaster Risk Reduction (2015) establishes 4 priorities (understanding, governance, investment, preparedness) with distinct roles at each level."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 37,
+      "uid": "en-15-038",
+      "q": "Volcanic risk zoning for Vesuvius (Italy) includes:",
+      "opts": [
+        "Zones exposed to pyroclastic currents and ashfall",
+        "The fishing areas of the Gulf of Naples and drinking-water reserves",
+        "The Po floodplain and the areas exposed to avalanches",
+        "A protection plan based on physical barriers built upslope of the active volcanic massif"
+      ],
+      "c": 0,
+      "e": "Italy's Piano Nazionale per la Gestione dell'Emergenza Vesuvio (INGV) coordinates evacuation of the red zone (18 municipalities, roughly 700,000 people) — the largest volcanic evacuation plan in the world."
+    },
     {
       "uid": "en-15-050",
       "q": "The Richter scale (local magnitude ML), developed in 1935, has as its major limitation:",
@@ -1793,6 +1582,141 @@ QDB_EN[15] = {
   ],
   "3": [
     {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 10,
+      "uid": "en-15-011",
+      "q": "Probabilistic seismic hazard assessment (PSHA) calculates:",
+      "opts": [
+        "The date and location of the next major earthquake in a given region",
+        "The exact location and date of the next major earthquake expected in the region",
+        "The probability of exceeding a given ground-motion level over a given return period",
+        "The MSK macroseismic intensity felt at a given site during the last historical earthquake"
+      ],
+      "c": 2,
+      "e": "PSHA integrates all seismic sources, magnitude-frequency relationships (Gutenberg-Richter), and GMPEs to compute a site's probability curve. Detail: The probability of exceeding a given ground-motion level (PGA) over a given return period (475 years for EC8)."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 13,
+      "uid": "en-15-014",
+      "q": "The topographic amplification coefficient in seismic zones is greatest:",
+      "opts": [
+        "In alluvial valleys, where the loose sediment thickness is greatest",
+        "Possible amplification linked to relief geometry and wave characteristics",
+        "On flat plateaus, in the absence of marked relief or topographic breaks",
+        "At the bottom of sedimentary basins, where the loose cover reaches its greatest thickness"
+      ],
+      "c": 1,
+      "e": "Amplitude depends on frequency, incidence, subsurface structure and geometry. A fixed factor of 2–10 cannot be guaranteed."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 16,
+      "uid": "en-15-017",
+      "q": "The landslide susceptibility index is calculated by:",
+      "opts": [
+        "Combining terrain factors and a landslide inventory",
+        "Dividing damage costs by the exposed population",
+        "Multiplying earthquake magnitude by distance to the coast",
+        "Averaging annual temperature and hours of sunshine"
+      ],
+      "c": 0,
+      "e": "Susceptibility models (logistic regression, Random Forest) produce probabilistic maps useful for urban planning and prevention plans."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 18,
+      "uid": "en-15-019",
+      "q": "Sedimentary basin amplification (e.g., Mexico City 1985, Kobe 1995) is caused by:",
+      "opts": [
+        "Differences in elevation and temperature",
+        "Water saturation of alluvium, causing widespread subsurface liquefaction",
+        "The trapping and amplification of surface waves in soft alluvial basins",
+        "Widespread liquefaction of loose saturated sands, regardless of basin geometry"
+      ],
+      "c": 2,
+      "e": "Mexico City (M8.1, 1985): 8–14 story buildings resonated with the natural period of former Lake Texcoco (~2 s) — 9,000 deaths. The archetypal case of basin amplification."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 23,
+      "uid": "en-15-024",
+      "q": "The phenomenon of displacement waves in lakes (lake tsunamis) was demonstrated by:",
+      "opts": [
+        "The Val Pola rockslide and the Lituya Bay landslide, which generated a 524 m wave",
+        "The eruption of Vesuvius in 79 CE, which buried Pompeii and Herculaneum in ash",
+        "The 1906 San Francisco earthquake, which destroyed much of the city by fire",
+        "The Storegga submarine slide, which occurred about 8,200 years ago off the coast of Norway"
+      ],
+      "c": 0,
+      "e": "These disasters established that a mass falling into a body of water generates potentially catastrophic displacement waves, modeled using 2D Saint-Venant equations. Detail: The Val Pola rockslide (Valtellina, 1987) and the Lituya Bay landslide (1958), which generated a 524 m wave."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 25,
+      "uid": "en-15-026",
+      "q": "Crustal-scale seismic velocity tomography reveals seismically hazardous zones by:",
+      "opts": [
+        "Identifying low Vp-velocity zones correlated with seismically active areas",
+        "Measuring accumulated tectonic stress along the fault plane studied",
+        "Surface temperatures that indicate the date of the next expected earthquake",
+        "Precisely determining the magnitudes of future earthquakes expected in the region"
+      ],
+      "c": 0,
+      "e": "3D tomography (dense seismic networks) images crustal heterogeneities, fluid zones, and strongly coupled fault segments. Detail: Identifying low Vp-velocity zones (fractured rock, fluids) correlated with seismically active areas."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 27,
+      "uid": "en-15-028",
+      "q": "Detecting landslides by InSAR (SBAS) time series analysis makes it possible to:",
+      "opts": [
+        "Map active regional-scale deformation with a sensitivity of a few mm/year",
+        "Measure the mechanical strength of soils with an accuracy of a few kPa",
+        "Fully replace point-based GPS measurements, which are now obsolete for slope monitoring",
+        "Determine the age of ancient landslides with an accuracy of a few years"
+      ],
+      "c": 0,
+      "e": "SBAS applied to hundreds of Sentinel-1 images has enabled inventories of thousands of previously unknown active landslides worldwide."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 28,
+      "uid": "en-15-029",
+      "q": "Which measures can contribute to seismic monitoring of an embankment dam?",
+      "opts": [
+        "Rain gauges on the crest, water-level scales in the reservoir, and chemical analysis of the stored water",
+        "Turbidity sensors downstream, nets for floating wood, and counting of migrating fish",
+        "Accelerometers in the structure, piezometers, and a post-earthquake stability analysis",
+        "Radon measurements in the gallery, vegetation surveys on the facing, and traffic studies nearby"
+      ],
+      "c": 2,
+      "e": "CTPB regulations require a post-earthquake inspection procedure based on measured PGA — piezometers detect any rise in pore pressure."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 38,
+      "uid": "en-15-039",
+      "q": "The distinction between natural and induced seismicity matters for:",
+      "opts": [
+        "Determining rock age, classifying minerals, and calibrating the geologic time scale",
+        "Choosing seismometer colors, naming stations, and formatting data archives",
+        "Estimating ore grade, planning mine ventilation, and setting metal prices",
+        "Determining liability, regulating industry, and calibrating hazard models"
+      ],
+      "c": 3,
+      "e": "Courts increasingly recognize operator liability for induced seismicity — traffic-light protocols attempt to cap maximum magnitudes."
+    },
+    {
       "uid": "en-15-060",
       "q": "The assessment of liquefaction potential using the Seed & Idriss simplified method compares:",
       "opts": [
@@ -1914,6 +1838,81 @@ QDB_EN[15] = {
     }
   ],
   "4": [
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 21,
+      "uid": "en-15-022",
+      "q": "The Newmark method for seismic slope stability assessment evaluates:",
+      "opts": [
+        "Permanent displacement accumulated while acceleration exceeds the sliding threshold",
+        "Long-term clay settlement by integrating pressure dissipation under the weight of the structure",
+        "The bearing capacity of shallow foundations under cyclic dynamic seismic loading",
+        "The spectral response of the soil as a function of incident seismic wave frequency"
+      ],
+      "c": 0,
+      "e": "Newmark's analysis double-integrates the portion of the accelerogram exceeding Ac to compute permanent displacements — useful for dams and seismically designed embankments."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 29,
+      "uid": "en-15-030",
+      "q": "The paradox of the seismic gap in earthquake forecasting lies in:",
+      "opts": [
+        "Seismic silence proves partial melting of the fault",
+        "Seismic silence results from a failure of local networks",
+        "The very definition of a seismic gap enjoys universal scientific consensus among all seismologists",
+        "Some gaps slip aseismically and will not produce a large earthquake"
+      ],
+      "c": 3,
+      "e": "Gap-based forecasting has failed (Parkfield: 1988 prediction → M6 in 2004). Aseismic behavior and variability of seismic cycles complicate forecasting."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 30,
+      "uid": "en-15-031",
+      "q": "Quantifying tsunamigenic hazard via PTHA improves on the deterministic approach by:",
+      "opts": [
+        "A wave height calculated for an extreme scenario, with a source whose parameters are fixed",
+        "Exceedance probabilities accounting for sources and uncertainties represented in the model",
+        "Systematically ignoring tsunamis of non-seismic origin, such as submarine landslides or volcanic eruptions",
+        "Arrival times calculated from tides, with bathymetry assumed to be flat and horizontal"
+      ],
+      "c": 1,
+      "e": "PTHA explicitly incorporates selected scenarios, frequencies and uncertainty distributions. It does not guarantee coverage of every source or all real uncertainty."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 31,
+      "uid": "en-15-032",
+      "q": "The epistemological critique of natural disaster forecasting stresses that:",
+      "opts": [
+        "Rare events repeat at regular intervals that can be calculated from two dates",
+        "Extremes require suitable tail models and explicit uncertainty",
+        "Classical probabilistic models fully cover the entire spectrum of possible natural events",
+        "Extreme events follow a normal distribution centered on the mean of observations"
+      ],
+      "c": 1,
+      "e": "Pareto (power-law) distributions of natural disasters imply that rare events dominate total damage — the standard model underestimates risk."
+    },
+    {
+      "tid": 15,
+      "lvl": 0,
+      "idx": 34,
+      "uid": "en-15-035",
+      "q": "Assessing volcanic risk through an event tree structure relies on:",
+      "opts": [
+        "The stages of magma crystallization with temperature",
+        "Families of volcanoes by shape and geological age",
+        "A single deterministic eruptive scenario, judged most representative by a panel of expert volcanologists",
+        "Conditional probabilities of linked scenarios"
+      ],
+      "c": 3,
+      "e": "The event tree (Sparks et al.) breaks down uncertainty in eruptive behavior into probabilistic branches — used at Vesuvius, Etna, and Merapi for emergency planning."
+    },
     {
       "uid": "en-15-070",
       "q": "The Omori-Utsu law statistically describes:",

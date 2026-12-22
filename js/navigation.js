@@ -131,6 +131,7 @@ function go(sec) {
   if (nb) nb.classList.add("active");
   updateHdrStats();
   if (sec === "home") buildHome();
+  if (sec === "exercices") buildExercises();
   if (sec === "quiz" || sec === "themes") {
     buildThemeGrid("themes-grid2");
     var _qa = document.getElementById("q-area");
@@ -226,7 +227,7 @@ function buildHome() {
       qEl.textContent =
         total > 0
           ? total.toLocaleString(state.lang === "en" ? "en-US" : "fr-FR")
-          : "1 720";
+          : "1 810";
     }
     if (mEl && typeof CAREERS !== "undefined") {
       mEl.textContent = CAREERS.length;

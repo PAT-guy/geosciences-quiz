@@ -26,8 +26,8 @@ function generateFlashErrors() {
     return;
   }
   const cards = state.errors.slice(0, 20).map((e) => ({
-    front: e.q,
-    back: `<strong>Bonne réponse :</strong> ${e.opts[e.c] || "?"}<br><br>${e.e || ""}`,
+    front: questionHTML(e),
+    back: `<strong>Bonne réponse :</strong> ${correctText(e)}<br><br>${e.e || ""}`,
   }));
   state.fc = { cards, idx: 0, flipped: false };
   renderFC();

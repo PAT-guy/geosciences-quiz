@@ -1,18 +1,6 @@
 QDB[12] = {
   "0": [
     {
-      "uid": "fr-12-001",
-      "q": "Les formations ferrifères rubanées (BIF) se sont principalement déposées :",
-      "opts": [
-        "Au Crétacé, lors des grandes transgressions marines associées à l'anoxie océanique généralisée",
-        "Au Quaternaire, dans les environnements glaciaires et périglaciaires riches en fer dissous",
-        "À l'Archéen et au Paléoprotérozoïque dans des environnements marins peu oxygénés",
-        "Au Mésozoïque, dans des bassins de rift continentaux sous climat aride à évaporites associées"
-      ],
-      "c": 2,
-      "e": "Les BIF (ex. Hamersley, Carajás) précipitaient du fer ferreux dissous dans les océans anoxiques précambriens lors des épisodes d'oxygénation. Précision : À l'Archéen et au Paléoprotérozoïque (~3,8–1,8 Ga) dans des environnements marins peu oxygénés."
-    },
-    {
       "uid": "fr-12-002",
       "q": "La teneur de coupure (cut-off grade) d'un gisement est définie par :",
       "opts": [
@@ -61,92 +49,6 @@ QDB[12] = {
       "e": "Les placers alluviaux, marins ou éoliens concentrent les minéraux lourds (densité >3,5 g/cm³) résistants à l'altération lors du transport. Précision : La concentration de minéraux denses et résistants (or, cassitérite, ilménite) par transport et tri hydraulique."
     },
     {
-      "uid": "fr-12-006",
-      "q": "Le nickel est extrait de deux types de gisements principaux :",
-      "opts": [
-        "Sulfures magmatiques (ex. Sudbury, Norilsk) et latérites nickélifères (silicates oxydés en zone tropicale)",
-        "Porphyres (ex. Chuquicamata, Bingham) et évaporites potassiques (sels précipités en bassin fermé)",
-        "Des formations ferrifères rubanées (BIF) et des évaporites, déposées dans des bassins sédimentaires anciens",
-        "Des pegmatites granitiques et des placers alluviaux, concentrant le nickel par tri gravitaire"
-      ],
-      "c": 0,
-      "e": "Les sulfures Ni-Cu-PGE se forment par immiscibilité magmatique ; les latérites par altération tropicale d'ultramafiques — chacun représente ~50% de la production mondiale."
-    },
-    {
-      "uid": "fr-12-007",
-      "q": "L'or filonien (lode gold) se forme principalement par :",
-      "opts": [
-        "Circulation de fluides hydrothermaux dans des fractures, précipitant l'or à l'abaissement de T et P",
-        "Une concentration alluviale par altération et transport dans un système fluviatile, sans circulation hydrothermale",
-        "Une évaporation progressive de bassins marins peu profonds, concentrant l'or dissous dans la saumure résiduelle",
-        "Une différenciation magmatique directe en chambre profonde, séparant l'or natif du magma en cristallisation"
-      ],
-      "c": 0,
-      "e": "L'or orogénique (ex. Kalgoorlie) se dépose depuis des fluides aurifères CO₂-H₂O dans des zones de cisaillement lors des collisions."
-    },
-    {
-      "uid": "fr-12-008",
-      "q": "La différence entre ressources et réserves minières est :",
-      "opts": [
-        "Les ressources sont une sous-catégorie des réserves, limitée aux tonnages déjà extraits de la mine",
-        "Les réserves désignent des ressources dont l'existence n'est pas encore confirmée par le forage d'exploration",
-        "Les réserves sont une sous-catégorie des ressources, jugées économiquement et techniquement exploitables",
-        "Les ressources concernent les métaux, tandis que les réserves concernent les combustibles fossiles"
-      ],
-      "c": 2,
-      "e": "La conversion ressources → réserves nécessite une étude de faisabilité démontrant la rentabilité technico-économique — différence fondamentale en finance minière."
-    },
-    {
-      "uid": "fr-12-009",
-      "q": "Les phosphates sédimentaires marins (apatite) se déposent dans :",
-      "opts": [
-        "Les bassins évaporitiques, par précipitation chimique directe lors de la concentration saline",
-        "Les zones d'upwelling océanique riches en phosphore, le long des marges continentales productives",
-        "Les zones de rifting continental, où l'amincissement crustal favorise les venues phosphatées profondes",
-        "Les dorsales médio-océaniques, par altération hydrothermale des basaltes fraîchement formés"
-      ],
-      "c": 1,
-      "e": "Les phosphorites (ex. Maroc, Jordanie, Floride) se forment dans les zones d'upwelling par précipitation biochimique — le Maroc contient ~70% des réserves mondiales."
-    },
-    {
-      "uid": "fr-12-010",
-      "q": "Le concept de criticité minérale classe les matières premières selon :",
-      "opts": [
-        "Leur importance économique et leur risque d'approvisionnement (concentration géographique, substituabilité)",
-        "Leur densité et leur dureté sur l’échelle de Mohs (résistance à l’abrasion, facilité de concassage)",
-        "Leur abondance dans la croûte et leur ordre de cristallisation (température de formation, viscosité)",
-        "Leur date de découverte et leur numéro atomique (position dans le tableau périodique, masse)"
-      ],
-      "c": 0,
-      "e": "L'UE identifie ~34 matières premières critiques (CRM 2023) selon la matrice importance économique × risque d'approvisionnement."
-    },
-    {
-      "uid": "fr-12-011",
-      "q": "La criticité du cobalt est exacerbée par :",
-      "opts": [
-        "Sa production dominée par l’Islande et la demande liée au ciment",
-        "Son extraction limitée au Chili et la demande liée aux engrais",
-        "Sa très faible recyclabilité actuelle, la majorité des batteries usagées n'étant pas encore collectées ni traitées par des filières dédiées",
-        "Sa production concentrée en RDC et la demande liée aux batteries"
-      ],
-      "c": 3,
-      "e": "La chimie LFP (sans cobalt) gagne du terrain, réduisant la dépendance, mais les batteries NMC restent dépendantes du Co pour l'aviation et l'automobile haut de gamme."
-    },
-    {
-      "uid": "fr-12-012",
-      "q": "L'impact de l'automatisation et des mines autonomes sur la géologie minière est :",
-      "opts": [
-        "Une collecte de données en continu et une meilleure précision",
-        "Une baisse du nombre de mesures et un suivi plus espacé",
-        "Une réduction de la qualité des données géologiques collectées, faute de supervision humaine directe",
-        "Une hausse de la teneur du minerai et du tonnage en place"
-      ],
-      "c": 0,
-      "e": "Les foreuses autonomes, les camions télécommandés et les systèmes de contrôle des teneurs en temps réel transforment la pratique de la géologie minière. Précision : Une collecte de données en continu (drill hole logging, grade control) et une meilleure précision."
-    }
-  ],
-  "1": [
-    {
       "uid": "fr-12-013",
       "q": "Dans un gisement métallifère, la différence entre le « minerai » et la « gangue » réside dans le fait que :",
       "opts": [
@@ -159,18 +61,6 @@ QDB[12] = {
       "e": "Le minerai regroupe les minéraux économiquement exploitables (ex. chalcopyrite pour Cu) ; la gangue (quartz, calcite...) est éliminée lors du traitement métallurgique."
     },
     {
-      "uid": "fr-12-014",
-      "q": "Le principal minerai d'aluminium, la bauxite, se forme par :",
-      "opts": [
-        "Cristallisation magmatique fractionnée d'un magma alcalin riche en aluminium",
-        "Précipitation hydrothermale d'oxydes d'aluminium dans des fractures profondes",
-        "Altération latéritique intense de roches silicatées en climat tropical humide",
-        "Sédimentation chimique directe d'hydroxydes d'aluminium en milieu marin profond"
-      ],
-      "c": 2,
-      "e": "La bauxite résulte d'une altération météorique poussée (latéritisation) en climat tropical, qui concentre les hydroxydes d'aluminium (gibbsite, boehmite) en lessivant la silice et les alcalins."
-    },
-    {
       "uid": "fr-12-015",
       "q": "Sur le plan géologique, un minéral se distingue d'une roche car :",
       "opts": [
@@ -181,30 +71,6 @@ QDB[12] = {
       ],
       "c": 0,
       "e": "Un minéral est une espèce chimique naturelle à structure cristalline définie (ex. quartz, SiO₂) ; une roche est un agrégat naturel de un ou plusieurs minéraux (ex. granite = quartz + feldspaths + micas)."
-    },
-    {
-      "uid": "fr-12-016",
-      "q": "Lors de la cristallisation fractionnée d'un magma, les éléments dits « incompatibles » (K, Rb, terres rares légères...) :",
-      "opts": [
-        "Cristallisent en premier dans les minéraux ferromagnésiens précoces comme l'olivine",
-        "Sont préférentiellement expulsés vers la croûte océanique lors du volcanisme sous-marin",
-        "Se concentrent dans le liquide résiduel car ils s'incorporent mal aux premiers minéraux formés",
-        "Précipitent immédiatement sous forme de sulfures métalliques dès le début de la cristallisation"
-      ],
-      "c": 2,
-      "e": "Les éléments incompatibles ont un rayon ionique ou une charge peu adaptés aux réseaux cristallins des minéraux précoces (olivine, pyroxène) : ils s'enrichissent progressivement dans le liquide magmatique résiduel."
-    },
-    {
-      "uid": "fr-12-017",
-      "q": "Le choix entre exploitation à ciel ouvert et exploitation souterraine dépend principalement :",
-      "opts": [
-        "De la couleur du minerai en surface, un critère visuel utilisé historiquement par les mineurs",
-        "De la profondeur du gisement et du ratio de découverture",
-        "De la couleur du minerai et de son âge",
-        "De la température moyenne annuelle du site, qui conditionne le type de machinerie utilisable"
-      ],
-      "c": 1,
-      "e": "Un gisement proche de la surface avec un faible ratio stérile/minerai est exploité à ciel ouvert (moins coûteux) ; un gisement profond ou à fort ratio de découverture impose une exploitation souterraine. Précision : De la profondeur du gisement et du ratio de découverture (volume de stérile à enlever par tonne de minerai)."
     },
     {
       "uid": "fr-12-018",
@@ -243,18 +109,6 @@ QDB[12] = {
       "e": "En climat aride, l'évaporation d'un bassin marin ou lacustre confiné concentre progressivement les sels dissous jusqu'à leur précipitation séquentielle (carbonates, puis gypse, puis halite)."
     },
     {
-      "uid": "fr-12-021",
-      "q": "La teneur (grade) d'un gisement s'exprime généralement :",
-      "opts": [
-        "En g/t pour les métaux de base (Cu, Zn, Pb) et en pourcentage pour les métaux précieux",
-        "En pourcentage pour les métaux de base (Cu, Zn, Pb) et en g/t ou ppm pour les métaux précieux",
-        "En tonnes de métal pour les métaux de base et en onces par an pour les métaux précieux",
-        "En carats, une unité réservée aux gisements diamantifères mais étendue à tous les métaux"
-      ],
-      "c": 1,
-      "e": "Les métaux de base, présents à des concentrations plus élevées, s'expriment en % (ex. 0,5% Cu) ; les métaux précieux, beaucoup plus dilués, s'expriment en g/t ou ppm (ex. 1,5 g/t Au)."
-    },
-    {
       "uid": "fr-12-022",
       "q": "Un métal dit « natif » comme l'or natif ou le cuivre natif désigne :",
       "opts": [
@@ -265,6 +119,116 @@ QDB[12] = {
       ],
       "c": 1,
       "e": "L'or et le cuivre natifs se trouvent à l'état d'élément pur (Au, Cu) dans la nature, contrairement à la plupart des métaux qui sont combinés en oxydes, sulfures ou silicates."
+    }
+  ],
+  "1": [
+    {
+      "uid": "fr-12-001",
+      "q": "Les formations ferrifères rubanées (BIF) se sont principalement déposées :",
+      "opts": [
+        "Au Crétacé, lors des grandes transgressions marines associées à l'anoxie océanique généralisée",
+        "Au Quaternaire, dans les environnements glaciaires et périglaciaires riches en fer dissous",
+        "À l'Archéen et au Paléoprotérozoïque dans des environnements marins peu oxygénés",
+        "Au Mésozoïque, dans des bassins de rift continentaux sous climat aride à évaporites associées"
+      ],
+      "c": 2,
+      "e": "Les BIF (ex. Hamersley, Carajás) précipitaient du fer ferreux dissous dans les océans anoxiques précambriens lors des épisodes d'oxygénation. Précision : À l'Archéen et au Paléoprotérozoïque (~3,8–1,8 Ga) dans des environnements marins peu oxygénés."
+    },
+    {
+      "uid": "fr-12-006",
+      "q": "Le nickel est extrait de deux types de gisements principaux :",
+      "opts": [
+        "Sulfures magmatiques (ex. Sudbury, Norilsk) et latérites nickélifères (silicates oxydés en zone tropicale)",
+        "Porphyres (ex. Chuquicamata, Bingham) et évaporites potassiques (sels précipités en bassin fermé)",
+        "Des formations ferrifères rubanées (BIF) et des évaporites, déposées dans des bassins sédimentaires anciens",
+        "Des pegmatites granitiques et des placers alluviaux, concentrant le nickel par tri gravitaire"
+      ],
+      "c": 0,
+      "e": "Les sulfures Ni-Cu-PGE se forment par immiscibilité magmatique ; les latérites par altération tropicale d'ultramafiques — chacun représente ~50% de la production mondiale."
+    },
+    {
+      "uid": "fr-12-007",
+      "q": "L'or filonien (lode gold) se forme principalement par :",
+      "opts": [
+        "Circulation de fluides hydrothermaux dans des fractures, précipitant l'or à l'abaissement de T et P",
+        "Une concentration alluviale par altération et transport dans un système fluviatile, sans circulation hydrothermale",
+        "Une évaporation progressive de bassins marins peu profonds, concentrant l'or dissous dans la saumure résiduelle",
+        "Une différenciation magmatique directe en chambre profonde, séparant l'or natif du magma en cristallisation"
+      ],
+      "c": 0,
+      "e": "L'or orogénique (ex. Kalgoorlie) se dépose depuis des fluides aurifères CO₂-H₂O dans des zones de cisaillement lors des collisions."
+    },
+    {
+      "uid": "fr-12-008",
+      "q": "La différence entre ressources et réserves minières est :",
+      "opts": [
+        "Les ressources sont une sous-catégorie des réserves, limitée aux tonnages déjà extraits de la mine",
+        "Les réserves désignent des ressources dont l'existence n'est pas encore confirmée par le forage d'exploration",
+        "Les réserves sont une sous-catégorie des ressources, jugées économiquement et techniquement exploitables",
+        "Les ressources concernent les métaux, tandis que les réserves concernent les combustibles fossiles"
+      ],
+      "c": 2,
+      "e": "La conversion ressources → réserves nécessite une étude de faisabilité démontrant la rentabilité technico-économique — différence fondamentale en finance minière."
+    },
+    {
+      "uid": "fr-12-011",
+      "q": "La criticité du cobalt est exacerbée par :",
+      "opts": [
+        "Sa production dominée par l’Islande et la demande liée au ciment",
+        "Son extraction limitée au Chili et la demande liée aux engrais",
+        "Sa très faible recyclabilité actuelle, la majorité des batteries usagées n'étant pas encore collectées ni traitées par des filières dédiées",
+        "Sa production concentrée en RDC et la demande liée aux batteries"
+      ],
+      "c": 3,
+      "e": "La chimie LFP (sans cobalt) gagne du terrain, réduisant la dépendance, mais les batteries NMC restent dépendantes du Co pour l'aviation et l'automobile haut de gamme."
+    },
+    {
+      "uid": "fr-12-014",
+      "q": "Le principal minerai d'aluminium, la bauxite, se forme par :",
+      "opts": [
+        "Cristallisation magmatique fractionnée d'un magma alcalin riche en aluminium",
+        "Précipitation hydrothermale d'oxydes d'aluminium dans des fractures profondes",
+        "Altération latéritique intense de roches silicatées en climat tropical humide",
+        "Sédimentation chimique directe d'hydroxydes d'aluminium en milieu marin profond"
+      ],
+      "c": 2,
+      "e": "La bauxite résulte d'une altération météorique poussée (latéritisation) en climat tropical, qui concentre les hydroxydes d'aluminium (gibbsite, boehmite) en lessivant la silice et les alcalins."
+    },
+    {
+      "uid": "fr-12-016",
+      "q": "Lors de la cristallisation fractionnée d'un magma, les éléments dits « incompatibles » (K, Rb, terres rares légères...) :",
+      "opts": [
+        "Cristallisent en premier dans les minéraux ferromagnésiens précoces comme l'olivine",
+        "Sont préférentiellement expulsés vers la croûte océanique lors du volcanisme sous-marin",
+        "Se concentrent dans le liquide résiduel car ils s'incorporent mal aux premiers minéraux formés",
+        "Précipitent immédiatement sous forme de sulfures métalliques dès le début de la cristallisation"
+      ],
+      "c": 2,
+      "e": "Les éléments incompatibles ont un rayon ionique ou une charge peu adaptés aux réseaux cristallins des minéraux précoces (olivine, pyroxène) : ils s'enrichissent progressivement dans le liquide magmatique résiduel."
+    },
+    {
+      "uid": "fr-12-017",
+      "q": "Le choix entre exploitation à ciel ouvert et exploitation souterraine dépend principalement :",
+      "opts": [
+        "De la couleur du minerai en surface, un critère visuel utilisé historiquement par les mineurs",
+        "De la profondeur du gisement et du ratio de découverture",
+        "De la couleur du minerai et de son âge",
+        "De la température moyenne annuelle du site, qui conditionne le type de machinerie utilisable"
+      ],
+      "c": 1,
+      "e": "Un gisement proche de la surface avec un faible ratio stérile/minerai est exploité à ciel ouvert (moins coûteux) ; un gisement profond ou à fort ratio de découverture impose une exploitation souterraine. Précision : De la profondeur du gisement et du ratio de découverture (volume de stérile à enlever par tonne de minerai)."
+    },
+    {
+      "uid": "fr-12-021",
+      "q": "La teneur (grade) d'un gisement s'exprime généralement :",
+      "opts": [
+        "En g/t pour les métaux de base (Cu, Zn, Pb) et en pourcentage pour les métaux précieux",
+        "En pourcentage pour les métaux de base (Cu, Zn, Pb) et en g/t ou ppm pour les métaux précieux",
+        "En tonnes de métal pour les métaux de base et en onces par an pour les métaux précieux",
+        "En carats, une unité réservée aux gisements diamantifères mais étendue à tous les métaux"
+      ],
+      "c": 1,
+      "e": "Les métaux de base, présents à des concentrations plus élevées, s'expriment en % (ex. 0,5% Cu) ; les métaux précieux, beaucoup plus dilués, s'expriment en g/t ou ppm (ex. 1,5 g/t Au)."
     },
     {
       "uid": "fr-12-023",
@@ -352,6 +316,42 @@ QDB[12] = {
     }
   ],
   "2": [
+    {
+      "uid": "fr-12-009",
+      "q": "Les phosphates sédimentaires marins (apatite) se déposent dans :",
+      "opts": [
+        "Les bassins évaporitiques, par précipitation chimique directe lors de la concentration saline",
+        "Les zones d'upwelling océanique riches en phosphore, le long des marges continentales productives",
+        "Les zones de rifting continental, où l'amincissement crustal favorise les venues phosphatées profondes",
+        "Les dorsales médio-océaniques, par altération hydrothermale des basaltes fraîchement formés"
+      ],
+      "c": 1,
+      "e": "Les phosphorites (ex. Maroc, Jordanie, Floride) se forment dans les zones d'upwelling par précipitation biochimique — le Maroc contient ~70% des réserves mondiales."
+    },
+    {
+      "uid": "fr-12-010",
+      "q": "Le concept de criticité minérale classe les matières premières selon :",
+      "opts": [
+        "Leur importance économique et leur risque d'approvisionnement (concentration géographique, substituabilité)",
+        "Leur densité et leur dureté sur l’échelle de Mohs (résistance à l’abrasion, facilité de concassage)",
+        "Leur abondance dans la croûte et leur ordre de cristallisation (température de formation, viscosité)",
+        "Leur date de découverte et leur numéro atomique (position dans le tableau périodique, masse)"
+      ],
+      "c": 0,
+      "e": "L'UE identifie ~34 matières premières critiques (CRM 2023) selon la matrice importance économique × risque d'approvisionnement."
+    },
+    {
+      "uid": "fr-12-012",
+      "q": "L'impact de l'automatisation et des mines autonomes sur la géologie minière est :",
+      "opts": [
+        "Une collecte de données en continu et une meilleure précision",
+        "Une baisse du nombre de mesures et un suivi plus espacé",
+        "Une réduction de la qualité des données géologiques collectées, faute de supervision humaine directe",
+        "Une hausse de la teneur du minerai et du tonnage en place"
+      ],
+      "c": 0,
+      "e": "Les foreuses autonomes, les camions télécommandés et les systèmes de contrôle des teneurs en temps réel transforment la pratique de la géologie minière. Précision : Une collecte de données en continu (drill hole logging, grade control) et une meilleure précision."
+    },
     {
       "uid": "fr-12-030",
       "q": "La classification génétique des gisements hydrothermaux de Lindgren distingue notamment les gisements :",
@@ -970,39 +970,8 @@ QDB[12] = {
     }
   ]
 };
-
 QDB_EN[12] = {
   "0": [
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 0,
-      "uid": "en-12-001",
-      "q": "A porphyry copper deposit forms in:",
-      "opts": [
-        "Continental rifts, where crustal thinning favors the rise of weakly differentiated basaltic magmas",
-        "Mid-ocean ridges, by hydrothermal circulation of seawater through newly formed oceanic crust",
-        "Subduction magmatic arcs, around shallow porphyritic intrusions",
-        "Carbonate platforms, by late dolomitization of limestones under the effect of magnesium-rich brines"
-      ],
-      "c": 2,
-      "e": "Cu-Mo-Au porphyries (e.g., Escondida, Chuquicamata) form above subduction zones through the circulation of hydrothermal fluids."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 1,
-      "uid": "en-12-002",
-      "q": "Banded iron formations (BIF) were deposited mainly:",
-      "opts": [
-        "During the Cretaceous, during the great marine transgressions associated with widespread oceanic anoxia",
-        "During the Quaternary, in glacial and periglacial environments rich in dissolved iron",
-        "During the Archean and Paleoproterozoic in poorly oxygenated marine environments",
-        "During the Mesozoic, in continental rift basins under arid climates with associated evaporites"
-      ],
-      "c": 2,
-      "e": "BIFs (e.g., Hamersley, Carajás) precipitated dissolved ferrous iron in anoxic Precambrian oceans during episodes of oxygenation. Detail: During the Archean and Paleoproterozoic (~3.8–1.8 Gyr) in poorly oxygenated marine environments."
-    },
     {
       "tid": 12,
       "lvl": 0,
@@ -1064,6 +1033,110 @@ QDB_EN[12] = {
       "e": "Alluvial, marine, or eolian placers concentrate heavy minerals (density >3.5 g/cm³) resistant to weathering during transport. Detail: The concentration of dense, resistant minerals (gold, cassiterite, ilmenite) by hydraulic transport and sorting."
     },
     {
+      "uid": "en-12-041",
+      "q": "In a metalliferous deposit, the difference between 'ore' and 'gangue' lies in the fact that:",
+      "opts": [
+        "Ore refers to rock still in place, gangue to the same rock once extracted and crushed",
+        "Ore contains the recoverable metals; gangue is the associated minerals of low value",
+        "Ore contains the light minerals, gangue groups the dense minerals recovered by gravity",
+        "Ore is a term reserved for precious metals, with gangue applying to all other metals"
+      ],
+      "c": 1,
+      "e": "Ore comprises the economically exploitable minerals (e.g., chalcopyrite for Cu); gangue (quartz, calcite, etc.) is removed during metallurgical processing."
+    },
+    {
+      "uid": "en-12-043",
+      "q": "Geologically, a mineral is distinguished from a rock in that:",
+      "opts": [
+        "A mineral is a natural solid constituent; a rock is an aggregate",
+        "A mineral is an assemblage of microscopic rocks, a rock is a solid with a defined chemical formula",
+        "A mineral is a product of living organisms; a rock is a synthetic solid",
+        "A mineral forms in a magma, a rock forms by deposition of particles in water"
+      ],
+      "c": 0,
+      "e": "A mineral is a naturally occurring chemical species with a defined crystal structure (e.g., quartz, SiO₂); a rock is a natural aggregate of one or more minerals (e.g., granite = quartz + feldspars + micas)."
+    },
+    {
+      "uid": "en-12-046",
+      "q": "Rock salt (halite), gypsum, and industrial limestone belong to the category of:",
+      "opts": [
+        "Metallic ores, because they contain exploitable traces of base metals",
+        "Industrial minerals, exploited for their physicochemical properties rather than for a metal",
+        "Radioactive minerals, owing to their frequent association with uranium and thorium",
+        "Critical minerals for the energy transition, on a par with lithium or cobalt"
+      ],
+      "c": 1,
+      "e": "Industrial minerals (salt, gypsum, limestone, clays, etc.) are valued for their chemical or physical properties (direct use or use in the chemical/construction industry), without metal extraction."
+    },
+    {
+      "uid": "en-12-047",
+      "q": "In the field, a geologist distinguishes two visually similar minerals mainly through:",
+      "opts": [
+        "Properties such as isotopic age, trace-element content, and atomic structure",
+        "Properties such as hardness, cleavage, luster, and density, which can be simply tested on site",
+        "Their exact metal content, calculated instantly without going through a laboratory",
+        "Properties such as stratigraphic position, elevation, and slope orientation"
+      ],
+      "c": 1,
+      "e": "Hardness (Mohs scale), cleavage, luster, and density are simple physical properties that allow rapid mineralogical identification in the field, prior to laboratory confirmation."
+    },
+    {
+      "uid": "en-12-048",
+      "q": "Evaporites such as rock salt and gypsum form by:",
+      "opts": [
+        "Concentration of dissolved salts as water evaporates",
+        "Direct hydrothermal precipitation of sulfates and chlorides in deep volcanic fractures",
+        "Meteoric weathering of calcium-rich silicate rocks under a humid tropical climate",
+        "Biogenic accumulation of carbonate shells in shallow, well-oxygenated lagoons"
+      ],
+      "c": 0,
+      "e": "Under an arid climate, evaporation of a confined marine or lacustrine basin progressively concentrates dissolved salts until they precipitate sequentially (carbonates, then gypsum, then halite)."
+    },
+    {
+      "uid": "en-12-050",
+      "q": "A so-called 'native' metal, such as native gold or native copper, refers to:",
+      "opts": [
+        "A metal mined and processed in the country where the deposit is located",
+        "A metal present in nature as a pure, uncombined element",
+        "A metal refined in a plant to above 99.9% purity by electrolysis",
+        "A metal whose grade systematically exceeds 90% in the host rock"
+      ],
+      "c": 1,
+      "e": "Native gold and copper occur as pure elements (Au, Cu) in nature, unlike most metals, which are combined into oxides, sulfides, or silicates."
+    }
+  ],
+  "1": [
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 0,
+      "uid": "en-12-001",
+      "q": "A porphyry copper deposit forms in:",
+      "opts": [
+        "Continental rifts, where crustal thinning favors the rise of weakly differentiated basaltic magmas",
+        "Mid-ocean ridges, by hydrothermal circulation of seawater through newly formed oceanic crust",
+        "Subduction magmatic arcs, around shallow porphyritic intrusions",
+        "Carbonate platforms, by late dolomitization of limestones under the effect of magnesium-rich brines"
+      ],
+      "c": 2,
+      "e": "Cu-Mo-Au porphyries (e.g., Escondida, Chuquicamata) form above subduction zones through the circulation of hydrothermal fluids."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 1,
+      "uid": "en-12-002",
+      "q": "Banded iron formations (BIF) were deposited mainly:",
+      "opts": [
+        "During the Cretaceous, during the great marine transgressions associated with widespread oceanic anoxia",
+        "During the Quaternary, in glacial and periglacial environments rich in dissolved iron",
+        "During the Archean and Paleoproterozoic in poorly oxygenated marine environments",
+        "During the Mesozoic, in continental rift basins under arid climates with associated evaporites"
+      ],
+      "c": 2,
+      "e": "BIFs (e.g., Hamersley, Carajás) precipitated dissolved ferrous iron in anoxic Precambrian oceans during episodes of oxygenation. Detail: During the Archean and Paleoproterozoic (~3.8–1.8 Gyr) in poorly oxygenated marine environments."
+    },
+    {
       "tid": 12,
       "lvl": 0,
       "idx": 6,
@@ -1096,21 +1169,6 @@ QDB_EN[12] = {
     {
       "tid": 12,
       "lvl": 0,
-      "idx": 8,
-      "uid": "en-12-009",
-      "q": "Inferred mineral resources under the JORC code correspond to:",
-      "opts": [
-        "Resources estimated with high geological confidence, already converted to proven reserves",
-        "Resources estimated with low geological confidence, to be upgraded to Indicated through further drilling",
-        "Proven reserves, converted after a feasibility study demonstrating their economic viability",
-        "Resources already mined and stockpiled at the surface, awaiting plant treatment"
-      ],
-      "c": 1,
-      "e": "The hierarchy is Inferred → Indicated → Measured → Probable Reserves → Proven Reserves, according to the density of geological data."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
       "idx": 9,
       "uid": "en-12-010",
       "q": "Lode gold forms mainly by:",
@@ -1126,81 +1184,6 @@ QDB_EN[12] = {
     {
       "tid": 12,
       "lvl": 0,
-      "idx": 10,
-      "uid": "en-12-011",
-      "q": "Volcanic arc metallogeny is dominated by:",
-      "opts": [
-        "SEDEX-type deposits (Pb-Zn), formed by the exhalation of hydrothermal fluids onto the floor of sedimentary basins",
-        "Banded iron formations (BIF), deposited by chemical precipitation of iron in Precambrian oceans",
-        "Marine evaporites, precipitated by saline concentration in restricted basins under arid climates",
-        "Epithermal systems (Au-Ag) and porphyries (Cu-Mo-Au) linked to magmatic-hydrothermal fluids"
-      ],
-      "c": 3,
-      "e": "Subduction generates hydrous calc-alkaline magmas — the fluids released create epithermal systems and porphyries at depth."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 11,
-      "uid": "en-12-012",
-      "q": "Supergene enrichment of a copper porphyry amplifies grades of:",
-      "opts": [
-        "Cu in the enrichment zone beneath the iron cap",
-        "K and Na in the leached zone above the water table",
-        "Gold and silver at depth, concentrated by independent late-stage magmatic fluids",
-        "Molybdenum in the surface oxidation zone, as pale-yellow molybdite"
-      ],
-      "c": 0,
-      "e": "Meteoric water leaches copper from the oxidation zone and precipitates it below the water table in the secondary enrichment zone. Detail: Cu (chalcocite, covellite) in the enrichment zone beneath the iron cap (gossan)."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 12,
-      "uid": "en-12-013",
-      "q": "SEDEX Pb-Zn-Ag deposits form by:",
-      "opts": [
-        "The exhalation of metal-rich hydrothermal fluids onto the floor of a sedimentary basin",
-        "Direct precipitation of sulfides in continental rifts without the involvement of exhalative fluids",
-        "Magmatic differentiation at depth, separating dense sulfides from the residual silicate magma",
-        "Tropical lateritic alteration of pre-existing sulfides, under a hot, humid climate"
-      ],
-      "c": 0,
-      "e": "SEDEX deposits (e.g., Broken Hill, Sullivan) result from hot fluids charged with Pb-Zn-Ba-Fe precipitating in anoxic basin environments."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 13,
-      "uid": "en-12-014",
-      "q": "Resource estimation by ordinary kriging allows one to:",
-      "opts": [
-        "Calculate the optimal economic cut-off grade from the deposit's tonnage-grade curves",
-        "Date the blocks while minimizing analytical error with an isotopic standard",
-        "Interpolate block grades while minimizing estimation variance using the variogram",
-        "Simulate future mine production by integrating operational constraints and metal prices"
-      ],
-      "c": 2,
-      "e": "Kriging uses the spatial correlation structure (variogram) to estimate grades at unsampled blocks with the lowest possible variance."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 14,
-      "uid": "en-12-015",
-      "q": "Heap leaching for low-grade gold ores consists of:",
-      "opts": [
-        "Heating a pile of crushed ore in a rotary kiln that volatilizes gold, recovered by condensation",
-        "Spraying a pile of crushed ore with a cyanide solution that dissolves the gold, recovered by electrolysis",
-        "Floating gold particles using surfactants and collectors, as is done for sulfide ores",
-        "Washing a pile of crushed ore with fresh water that carries gold away, recovered by sieving"
-      ],
-      "c": 1,
-      "e": "Au + 2CN⁻ + ½O₂ + H₂O → [Au(CN)₂]⁻ + OH⁻. Economical for deposits grading 0.3–1 g/t Au."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
       "idx": 15,
       "uid": "en-12-016",
       "q": "Critical minerals for the energy transition include:",
@@ -1212,21 +1195,6 @@ QDB_EN[12] = {
       ],
       "c": 2,
       "e": "The IEA estimates that demand for Li, Co, Ni, Cu, and REE will quadruple by 2040 for low-carbon technologies. Detail: Li, Co, Ni, Mn (batteries), Te, Se (photovoltaics), Nd, Dy (permanent magnets)."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 16,
-      "uid": "en-12-017",
-      "q": "VMS (Volcanic Massive Sulfide) deposits are distinguished from SEDEX deposits by:",
-      "opts": [
-        "VMS deposits are linked to sedimentary basins without volcanism; SEDEX deposits to black smokers on ridges",
-        "VMS deposits are linked to lateritic surface weathering; SEDEX deposits to porphyry intrusions",
-        "VMS deposits are linked to river placers; SEDEX deposits to crystallization of ultramafic magmas",
-        "VMS deposits are linked to active submarine volcanism; SEDEX deposits to sedimentary fluids"
-      ],
-      "c": 3,
-      "e": "VMS (e.g., Kidd Creek, Rio Tinto): Cu-Zn-Pb in submarine volcanic environments. SEDEX (e.g., Sullivan, McArthur River): Pb-Zn-Ag in sedimentary basins. Detail: VMS deposits are linked to active submarine volcanism (black smokers); SEDEX deposits to sedimentary fluids."
     },
     {
       "tid": 12,
@@ -1261,6 +1229,134 @@ QDB_EN[12] = {
     {
       "tid": 12,
       "lvl": 0,
+      "idx": 35,
+      "uid": "en-12-036",
+      "q": "The criticality of cobalt is exacerbated by:",
+      "opts": [
+        "Its production dominated by Iceland and cement-driven demand",
+        "Its extraction limited to Chile and fertilizer-driven demand",
+        "Its currently very low recyclability, as most spent batteries are not yet collected or processed through dedicated recycling channels",
+        "Its production concentrated in the DRC and battery-driven demand"
+      ],
+      "c": 3,
+      "e": "LFP chemistry (cobalt-free) is gaining ground, reducing dependence, but NMC batteries remain dependent on Co for aviation and high-end automotive applications."
+    },
+    {
+      "uid": "en-12-042",
+      "q": "The main aluminum ore, bauxite, forms by:",
+      "opts": [
+        "Fractional magmatic crystallization of an aluminum-rich alkaline magma",
+        "Hydrothermal precipitation of aluminum oxides in deep fractures",
+        "Intense lateritic weathering of silicate rocks under a humid tropical climate",
+        "Direct chemical sedimentation of aluminum hydroxides in a deep marine environment"
+      ],
+      "c": 2,
+      "e": "Bauxite results from intense meteoric weathering (lateritization) under a tropical climate, which concentrates aluminum hydroxides (gibbsite, boehmite) by leaching out silica and alkalis."
+    },
+    {
+      "uid": "en-12-045",
+      "q": "The choice between open-pit mining and underground mining mainly depends on:",
+      "opts": [
+        "The color of the ore at the surface, a visual criterion historically used by miners",
+        "The depth of the deposit and the stripping ratio",
+        "Ore color and the age of the host rock",
+        "The site's average annual temperature, which determines the type of machinery that can be used"
+      ],
+      "c": 1,
+      "e": "A near-surface deposit with a low waste-to-ore ratio is mined by open pit (less costly); a deep deposit or one with a high stripping ratio requires underground mining. Detail: The depth of the deposit and the stripping ratio (volume of waste rock to be removed per tonne of ore)."
+    },
+    {
+      "uid": "en-12-049",
+      "q": "The grade of a deposit is generally expressed:",
+      "opts": [
+        "In g/t for base metals (Cu, Zn, Pb) and in percent for precious metals",
+        "As a percentage for base metals (Cu, Zn, Pb) and in g/t or ppm for precious metals",
+        "In tonnes of metal for base metals and in ounces per year for precious metals",
+        "In carats, a unit reserved for diamond deposits but extended to all metals"
+      ],
+      "c": 1,
+      "e": "Base metals, present at higher concentrations, are expressed in % (e.g., 0.5% Cu); precious metals, much more dilute, are expressed in g/t or ppm (e.g., 1.5 g/t Au)."
+    }
+  ],
+  "2": [
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 8,
+      "uid": "en-12-009",
+      "q": "Inferred mineral resources under the JORC code correspond to:",
+      "opts": [
+        "Resources estimated with high geological confidence, already converted to proven reserves",
+        "Resources estimated with low geological confidence, to be upgraded to Indicated through further drilling",
+        "Proven reserves, converted after a feasibility study demonstrating their economic viability",
+        "Resources already mined and stockpiled at the surface, awaiting plant treatment"
+      ],
+      "c": 1,
+      "e": "The hierarchy is Inferred → Indicated → Measured → Probable Reserves → Proven Reserves, according to the density of geological data."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 10,
+      "uid": "en-12-011",
+      "q": "Volcanic arc metallogeny is dominated by:",
+      "opts": [
+        "SEDEX-type deposits (Pb-Zn), formed by the exhalation of hydrothermal fluids onto the floor of sedimentary basins",
+        "Banded iron formations (BIF), deposited by chemical precipitation of iron in Precambrian oceans",
+        "Marine evaporites, precipitated by saline concentration in restricted basins under arid climates",
+        "Epithermal systems (Au-Ag) and porphyries (Cu-Mo-Au) linked to magmatic-hydrothermal fluids"
+      ],
+      "c": 3,
+      "e": "Subduction generates hydrous calc-alkaline magmas — the fluids released create epithermal systems and porphyries at depth."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 12,
+      "uid": "en-12-013",
+      "q": "SEDEX Pb-Zn-Ag deposits form by:",
+      "opts": [
+        "The exhalation of metal-rich hydrothermal fluids onto the floor of a sedimentary basin",
+        "Direct precipitation of sulfides in continental rifts without the involvement of exhalative fluids",
+        "Magmatic differentiation at depth, separating dense sulfides from the residual silicate magma",
+        "Tropical lateritic alteration of pre-existing sulfides, under a hot, humid climate"
+      ],
+      "c": 0,
+      "e": "SEDEX deposits (e.g., Broken Hill, Sullivan) result from hot fluids charged with Pb-Zn-Ba-Fe precipitating in anoxic basin environments."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 14,
+      "uid": "en-12-015",
+      "q": "Heap leaching for low-grade gold ores consists of:",
+      "opts": [
+        "Heating a pile of crushed ore in a rotary kiln that volatilizes gold, recovered by condensation",
+        "Spraying a pile of crushed ore with a cyanide solution that dissolves the gold, recovered by electrolysis",
+        "Floating gold particles using surfactants and collectors, as is done for sulfide ores",
+        "Washing a pile of crushed ore with fresh water that carries gold away, recovered by sieving"
+      ],
+      "c": 1,
+      "e": "Au + 2CN⁻ + ½O₂ + H₂O → [Au(CN)₂]⁻ + OH⁻. Economical for deposits grading 0.3–1 g/t Au."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 16,
+      "uid": "en-12-017",
+      "q": "VMS (Volcanic Massive Sulfide) deposits are distinguished from SEDEX deposits by:",
+      "opts": [
+        "VMS deposits are linked to sedimentary basins without volcanism; SEDEX deposits to black smokers on ridges",
+        "VMS deposits are linked to lateritic surface weathering; SEDEX deposits to porphyry intrusions",
+        "VMS deposits are linked to river placers; SEDEX deposits to crystallization of ultramafic magmas",
+        "VMS deposits are linked to active submarine volcanism; SEDEX deposits to sedimentary fluids"
+      ],
+      "c": 3,
+      "e": "VMS (e.g., Kidd Creek, Rio Tinto): Cu-Zn-Pb in submarine volcanic environments. SEDEX (e.g., Sullivan, McArthur River): Pb-Zn-Ag in sedimentary basins. Detail: VMS deposits are linked to active submarine volcanism (black smokers); SEDEX deposits to sedimentary fluids."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
       "idx": 19,
       "uid": "en-12-020",
       "q": "Sedimentary marine phosphates (apatite) are deposited in:",
@@ -1276,51 +1372,6 @@ QDB_EN[12] = {
     {
       "tid": 12,
       "lvl": 0,
-      "idx": 20,
-      "uid": "en-12-021",
-      "q": "Reserve estimation under NI 43-101 requires:",
-      "opts": [
-        "A written shareholder agreement with a commitment to purchase the metal",
-        "Government certification renewed annually by the national mining authority",
-        "A technical report signed by an accredited Qualified Person",
-        "A financial audit signed by a bank with a guarantee of profitability"
-      ],
-      "c": 2,
-      "e": "The QP (a certified geologist or engineer) assumes professional responsibility for the accuracy of resource/reserve estimates."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 21,
-      "uid": "en-12-022",
-      "q": "Stochastic geostatistical simulation (SGSIM) versus ordinary kriging differs in that:",
-      "opts": [
-        "Geostatistical simulation is systematically faster to compute than conventional ordinary kriging",
-        "Simulations represent possible realizations of conditional variability, whereas kriging provides a smoothed estimate",
-        "Simulations provide a smoothed average of grades, whereas kriging represents several equiprobable realizations of the variability",
-        "Stochastic simulation does not honor well data, unlike kriging, which strictly respects it"
-      ],
-      "c": 1,
-      "e": "A geostatistical realization is not known actual variability: it honors data and the selected probabilistic model."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 22,
-      "uid": "en-12-023",
-      "q": "The experimental variogram γ(h) in mining geostatistics measures:",
-      "opts": [
-        "The spatial continuity structure of grades: γ(h) = ½ × E[(Z(x)−Z(x+h))²]",
-        "The weighted average grade of the deposit: γ(h) = Σ(Z(x)×h) / Σh",
-        "The statistical frequency distribution of grades, without reference to their relative spatial position",
-        "The linear correlation between two different metals measured on the same samples"
-      ],
-      "c": 0,
-      "e": "The variogram quantifies how grade variance increases with distance h — it is the basis of all kriging and geostatistical simulation."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
       "idx": 23,
       "uid": "en-12-024",
       "q": "Extractive metallurgy of a porphyry copper ore typically follows:",
@@ -1332,36 +1383,6 @@ QDB_EN[12] = {
       ],
       "c": 0,
       "e": "The pyrometallurgical route treats sulfides; the hydrometallurgical route (SX-EW) treats oxides and low-grade ores by leaching."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 24,
-      "uid": "en-12-025",
-      "q": "The IOCG (Iron Oxide Copper Gold) deposit model, as at Olympic Dam, forms in:",
-      "opts": [
-        "Subduction-related volcanic arcs, in the same geodynamic setting as copper porphyries",
-        "Anoxic sedimentary basins, by exhalative precipitation as in SEDEX deposits",
-        "Mature oceanic rifts, in a setting of basaltic crust accretion along ridges",
-        "Continental rifting settings with Fe-rich magmatism and oxidizing hydrothermal fluids"
-      ],
-      "c": 3,
-      "e": "IOCG deposits (Cu-Au-U-REE) are associated with episodes of rifting and alkaline magmatism — Olympic Dam (South Australia) holds the world's largest U and Cu reserves."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 25,
-      "uid": "en-12-026",
-      "q": "Rare earth minerals in carbonatites become concentrated by:",
-      "opts": [
-        "Partial melting of clays enriching the solid residue in HREE, precipitating quartz and kaolinite",
-        "Mechanical sorting by waves enriching beaches in LREE, depositing halite and gypsum",
-        "Progressive diagenetic compaction of sediments, comparable to that of classic detrital rocks",
-        "Fractional crystallization enriching the residual liquid in LREE, precipitating bastnäsite and monazite"
-      ],
-      "c": 3,
-      "e": "Carbonatites (CO₃-rich igneous rocks) are the main primary source of LREE — Bayan Obo (China, ~50% of world REE) and Mountain Pass (USA)."
     },
     {
       "tid": 12,
@@ -1411,81 +1432,6 @@ QDB_EN[12] = {
     {
       "tid": 12,
       "lvl": 0,
-      "idx": 29,
-      "uid": "en-12-030",
-      "q": "The economic geology of a copper porphyry includes a zonation:",
-      "opts": [
-        "Triassic → Jurassic → Cretaceous → Paleogene according to distance from the pluton",
-        "Sandy → silty → clayey → carbonate according to distance from the pluton",
-        "Peripheral copper-dominant and central gold-dominant, unrelated to distance from the source pluton",
-        "A spatial distribution of metals and alteration around intrusions"
-      ],
-      "c": 3,
-      "e": "The metallogenic zonation of porphyries reflects gradients in temperature, pressure, and fluid chemistry from the source pluton outward."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 30,
-      "uid": "en-12-031",
-      "q": "Geometallurgy consists of:",
-      "opts": [
-        "Integrating price, freight, and exchange-rate data into a financial model to predict share value",
-        "Integrating geological, mineralogical, and metallurgical data into a 3D model to predict recovery",
-        "Integrating fossil, facies, and age data into a basin model to predict paleogeography",
-        "Integrating wind, rainfall, and relief data into a climate model to predict site erosion"
-      ],
-      "c": 1,
-      "e": "Geometallurgy replaces the estimation of a single average recovery with a 3D map of metallurgical behavior — optimizing the mine plan."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 31,
-      "uid": "en-12-032",
-      "q": "Mineral exploration using airborne geophysical methods (VTEM, ZTEM) detects:",
-      "opts": [
-        "Conductors and magnetic anomalies to guide drill targeting",
-        "Fossils and temperature anomalies to date the cover layers",
-        "Gold and silver grades to calculate reserves before drilling",
-        "The exact depth and precise size of deposits, making exploration drilling unnecessary"
-      ],
-      "c": 0,
-      "e": "AEM (helicopter-borne EM) and magnetic surveys cover large areas, identifying targets under cover before exploration drilling. Detail: Conductors (sulfides, graphite) and magnetic anomalies to guide drill targeting."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 32,
-      "uid": "en-12-033",
-      "q": "The debate over the origin of orogenic gold concerns:",
-      "opts": [
-        "The source of the fluid and the gold (metamorphic vs. magmatic) and the precipitation mechanisms",
-        "The age of the planet (3.5 Ga vs 4.5 Ga) and the time taken to form its metallic core",
-        "The systematic link with banded iron formations (BIF) as the sole source of gold",
-        "The crystal structure of gold (cubic vs hexagonal) and its hardness in veins"
-      ],
-      "c": 0,
-      "e": "The debate between magmatic and metamorphic fluids for orogenic (Archean) gold deposits persists despite decades of isotopic research."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 33,
-      "uid": "en-12-034",
-      "q": "Modeling of the energy transition (IEA NZE 2050) implies for mineral resources:",
-      "opts": [
-        "A general oversupply of all critical metals thanks to deposits already identified but not yet mined",
-        "A lasting surplus of Cu, Li, Co, Ni, and REE even if production stops growing",
-        "A potential deficit of Cu, Li, Co, Ni, and REE if exploration and production do not accelerate",
-        "A significant reduction in copper needs thanks to energy-efficiency gains from new technologies"
-      ],
-      "c": 2,
-      "e": "The IEA (2023) estimates that current and developing mines will cover only 50–70% of projected Cu, Li, and Co needs for 2050 under the NZE scenario."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
       "idx": 34,
       "uid": "en-12-035",
       "q": "The ESG approach in the mining industry impacts:",
@@ -1497,36 +1443,6 @@ QDB_EN[12] = {
       ],
       "c": 2,
       "e": "ESG criteria condition access to financial markets (EU Taxonomy, SFDR) and to the social license to operate, fundamentally reshaping mining strategy."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 35,
-      "uid": "en-12-036",
-      "q": "The criticality of cobalt is exacerbated by:",
-      "opts": [
-        "Its production dominated by Iceland and cement-driven demand",
-        "Its extraction limited to Chile and fertilizer-driven demand",
-        "Its currently very low recyclability, as most spent batteries are not yet collected or processed through dedicated recycling channels",
-        "Its production concentrated in the DRC and battery-driven demand"
-      ],
-      "c": 3,
-      "e": "LFP chemistry (cobalt-free) is gaining ground, reducing dependence, but NMC batteries remain dependent on Co for aviation and high-end automotive applications."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 36,
-      "uid": "en-12-037",
-      "q": "CRD (Carbonate Replacement Deposits) are distinguished by:",
-      "opts": [
-        "The precipitation of carbonates above basalt flows in cold lakes",
-        "The mechanical accumulation of detrital sulfides in fluvial channels",
-        "The metasomatic replacement of carbonates by sulfides within hot fluid conduits",
-        "A near-systematic absence of silver minerals associated with the lead and zinc sulfides"
-      ],
-      "c": 2,
-      "e": "CRD deposits (e.g., Santa Eulalia, Mexico; Leadville, USA) result from the replacement of limestones by Pb-Zn-Ag assemblages from magmatic-hydrothermal fluids."
     },
     {
       "tid": 12,
@@ -1546,21 +1462,6 @@ QDB_EN[12] = {
     {
       "tid": 12,
       "lvl": 0,
-      "idx": 38,
-      "uid": "en-12-039",
-      "q": "The PERC framework harmonizes:",
-      "opts": [
-        "Safety standards for mining equipment in Europe, aligned with road transport rules",
-        "European mine safety standards, by setting common thresholds for occupational dust exposure",
-        "Mining taxes of member states, by proposing a harmonized rate of extraction royalties",
-        "Resource/reserve reporting standards in Europe, aligned with the JORC and NI 43-101 codes"
-      ],
-      "c": 3,
-      "e": "PERC 2017 is compatible with the international CRIRSCO framework — European geologists can report under PERC for EU financial markets."
-    },
-    {
-      "tid": 12,
-      "lvl": 0,
       "idx": 39,
       "uid": "en-12-040",
       "q": "Portable X-ray fluorescence (XRF) spectroscopy is used in mineral exploration for:",
@@ -1572,44 +1473,6 @@ QDB_EN[12] = {
       ],
       "c": 3,
       "e": "pXRF (portable XRF) is revolutionizing grade control in mining — it analyzes ~30 elements in 60 seconds in the field, guiding sampling and drilling decisions."
-    }
-  ],
-  "1": [
-    {
-      "uid": "en-12-041",
-      "q": "In a metalliferous deposit, the difference between 'ore' and 'gangue' lies in the fact that:",
-      "opts": [
-        "Ore refers to rock still in place, gangue to the same rock once extracted and crushed",
-        "Ore contains the recoverable metals; gangue is the associated minerals of low value",
-        "Ore contains the light minerals, gangue groups the dense minerals recovered by gravity",
-        "Ore is a term reserved for precious metals, with gangue applying to all other metals"
-      ],
-      "c": 1,
-      "e": "Ore comprises the economically exploitable minerals (e.g., chalcopyrite for Cu); gangue (quartz, calcite, etc.) is removed during metallurgical processing."
-    },
-    {
-      "uid": "en-12-042",
-      "q": "The main aluminum ore, bauxite, forms by:",
-      "opts": [
-        "Fractional magmatic crystallization of an aluminum-rich alkaline magma",
-        "Hydrothermal precipitation of aluminum oxides in deep fractures",
-        "Intense lateritic weathering of silicate rocks under a humid tropical climate",
-        "Direct chemical sedimentation of aluminum hydroxides in a deep marine environment"
-      ],
-      "c": 2,
-      "e": "Bauxite results from intense meteoric weathering (lateritization) under a tropical climate, which concentrates aluminum hydroxides (gibbsite, boehmite) by leaching out silica and alkalis."
-    },
-    {
-      "uid": "en-12-043",
-      "q": "Geologically, a mineral is distinguished from a rock in that:",
-      "opts": [
-        "A mineral is a natural solid constituent; a rock is an aggregate",
-        "A mineral is an assemblage of microscopic rocks, a rock is a solid with a defined chemical formula",
-        "A mineral is a product of living organisms; a rock is a synthetic solid",
-        "A mineral forms in a magma, a rock forms by deposition of particles in water"
-      ],
-      "c": 0,
-      "e": "A mineral is a naturally occurring chemical species with a defined crystal structure (e.g., quartz, SiO₂); a rock is a natural aggregate of one or more minerals (e.g., granite = quartz + feldspars + micas)."
     },
     {
       "uid": "en-12-044",
@@ -1623,80 +1486,6 @@ QDB_EN[12] = {
       "c": 2,
       "e": "Incompatible elements have an ionic radius or charge poorly suited to the crystal lattices of early minerals (olivine, pyroxene): they become progressively enriched in the residual magmatic liquid."
     },
-    {
-      "uid": "en-12-045",
-      "q": "The choice between open-pit mining and underground mining mainly depends on:",
-      "opts": [
-        "The color of the ore at the surface, a visual criterion historically used by miners",
-        "The depth of the deposit and the stripping ratio",
-        "Ore color and the age of the host rock",
-        "The site's average annual temperature, which determines the type of machinery that can be used"
-      ],
-      "c": 1,
-      "e": "A near-surface deposit with a low waste-to-ore ratio is mined by open pit (less costly); a deep deposit or one with a high stripping ratio requires underground mining. Detail: The depth of the deposit and the stripping ratio (volume of waste rock to be removed per tonne of ore)."
-    },
-    {
-      "uid": "en-12-046",
-      "q": "Rock salt (halite), gypsum, and industrial limestone belong to the category of:",
-      "opts": [
-        "Metallic ores, because they contain exploitable traces of base metals",
-        "Industrial minerals, exploited for their physicochemical properties rather than for a metal",
-        "Radioactive minerals, owing to their frequent association with uranium and thorium",
-        "Critical minerals for the energy transition, on a par with lithium or cobalt"
-      ],
-      "c": 1,
-      "e": "Industrial minerals (salt, gypsum, limestone, clays, etc.) are valued for their chemical or physical properties (direct use or use in the chemical/construction industry), without metal extraction."
-    },
-    {
-      "uid": "en-12-047",
-      "q": "In the field, a geologist distinguishes two visually similar minerals mainly through:",
-      "opts": [
-        "Properties such as isotopic age, trace-element content, and atomic structure",
-        "Properties such as hardness, cleavage, luster, and density, which can be simply tested on site",
-        "Their exact metal content, calculated instantly without going through a laboratory",
-        "Properties such as stratigraphic position, elevation, and slope orientation"
-      ],
-      "c": 1,
-      "e": "Hardness (Mohs scale), cleavage, luster, and density are simple physical properties that allow rapid mineralogical identification in the field, prior to laboratory confirmation."
-    },
-    {
-      "uid": "en-12-048",
-      "q": "Evaporites such as rock salt and gypsum form by:",
-      "opts": [
-        "Concentration of dissolved salts as water evaporates",
-        "Direct hydrothermal precipitation of sulfates and chlorides in deep volcanic fractures",
-        "Meteoric weathering of calcium-rich silicate rocks under a humid tropical climate",
-        "Biogenic accumulation of carbonate shells in shallow, well-oxygenated lagoons"
-      ],
-      "c": 0,
-      "e": "Under an arid climate, evaporation of a confined marine or lacustrine basin progressively concentrates dissolved salts until they precipitate sequentially (carbonates, then gypsum, then halite)."
-    },
-    {
-      "uid": "en-12-049",
-      "q": "The grade of a deposit is generally expressed:",
-      "opts": [
-        "In g/t for base metals (Cu, Zn, Pb) and in percent for precious metals",
-        "As a percentage for base metals (Cu, Zn, Pb) and in g/t or ppm for precious metals",
-        "In tonnes of metal for base metals and in ounces per year for precious metals",
-        "In carats, a unit reserved for diamond deposits but extended to all metals"
-      ],
-      "c": 1,
-      "e": "Base metals, present at higher concentrations, are expressed in % (e.g., 0.5% Cu); precious metals, much more dilute, are expressed in g/t or ppm (e.g., 1.5 g/t Au)."
-    },
-    {
-      "uid": "en-12-050",
-      "q": "A so-called 'native' metal, such as native gold or native copper, refers to:",
-      "opts": [
-        "A metal mined and processed in the country where the deposit is located",
-        "A metal present in nature as a pure, uncombined element",
-        "A metal refined in a plant to above 99.9% purity by electrolysis",
-        "A metal whose grade systematically exceeds 90% in the host rock"
-      ],
-      "c": 1,
-      "e": "Native gold and copper occur as pure elements (Au, Cu) in nature, unlike most metals, which are combined into oxides, sulfides, or silicates."
-    }
-  ],
-  "2": [
     {
       "uid": "en-12-051",
       "q": "Lindgren's genetic classification of hydrothermal deposits notably distinguishes:",
@@ -1820,6 +1609,171 @@ QDB_EN[12] = {
   ],
   "3": [
     {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 11,
+      "uid": "en-12-012",
+      "q": "Supergene enrichment of a copper porphyry amplifies grades of:",
+      "opts": [
+        "Cu in the enrichment zone beneath the iron cap",
+        "K and Na in the leached zone above the water table",
+        "Gold and silver at depth, concentrated by independent late-stage magmatic fluids",
+        "Molybdenum in the surface oxidation zone, as pale-yellow molybdite"
+      ],
+      "c": 0,
+      "e": "Meteoric water leaches copper from the oxidation zone and precipitates it below the water table in the secondary enrichment zone. Detail: Cu (chalcocite, covellite) in the enrichment zone beneath the iron cap (gossan)."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 13,
+      "uid": "en-12-014",
+      "q": "Resource estimation by ordinary kriging allows one to:",
+      "opts": [
+        "Calculate the optimal economic cut-off grade from the deposit's tonnage-grade curves",
+        "Date the blocks while minimizing analytical error with an isotopic standard",
+        "Interpolate block grades while minimizing estimation variance using the variogram",
+        "Simulate future mine production by integrating operational constraints and metal prices"
+      ],
+      "c": 2,
+      "e": "Kriging uses the spatial correlation structure (variogram) to estimate grades at unsampled blocks with the lowest possible variance."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 20,
+      "uid": "en-12-021",
+      "q": "Reserve estimation under NI 43-101 requires:",
+      "opts": [
+        "A written shareholder agreement with a commitment to purchase the metal",
+        "Government certification renewed annually by the national mining authority",
+        "A technical report signed by an accredited Qualified Person",
+        "A financial audit signed by a bank with a guarantee of profitability"
+      ],
+      "c": 2,
+      "e": "The QP (a certified geologist or engineer) assumes professional responsibility for the accuracy of resource/reserve estimates."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 22,
+      "uid": "en-12-023",
+      "q": "The experimental variogram γ(h) in mining geostatistics measures:",
+      "opts": [
+        "The spatial continuity structure of grades: γ(h) = ½ × E[(Z(x)−Z(x+h))²]",
+        "The weighted average grade of the deposit: γ(h) = Σ(Z(x)×h) / Σh",
+        "The statistical frequency distribution of grades, without reference to their relative spatial position",
+        "The linear correlation between two different metals measured on the same samples"
+      ],
+      "c": 0,
+      "e": "The variogram quantifies how grade variance increases with distance h — it is the basis of all kriging and geostatistical simulation."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 24,
+      "uid": "en-12-025",
+      "q": "The IOCG (Iron Oxide Copper Gold) deposit model, as at Olympic Dam, forms in:",
+      "opts": [
+        "Subduction-related volcanic arcs, in the same geodynamic setting as copper porphyries",
+        "Anoxic sedimentary basins, by exhalative precipitation as in SEDEX deposits",
+        "Mature oceanic rifts, in a setting of basaltic crust accretion along ridges",
+        "Continental rifting settings with Fe-rich magmatism and oxidizing hydrothermal fluids"
+      ],
+      "c": 3,
+      "e": "IOCG deposits (Cu-Au-U-REE) are associated with episodes of rifting and alkaline magmatism — Olympic Dam (South Australia) holds the world's largest U and Cu reserves."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 25,
+      "uid": "en-12-026",
+      "q": "Rare earth minerals in carbonatites become concentrated by:",
+      "opts": [
+        "Partial melting of clays enriching the solid residue in HREE, precipitating quartz and kaolinite",
+        "Mechanical sorting by waves enriching beaches in LREE, depositing halite and gypsum",
+        "Progressive diagenetic compaction of sediments, comparable to that of classic detrital rocks",
+        "Fractional crystallization enriching the residual liquid in LREE, precipitating bastnäsite and monazite"
+      ],
+      "c": 3,
+      "e": "Carbonatites (CO₃-rich igneous rocks) are the main primary source of LREE — Bayan Obo (China, ~50% of world REE) and Mountain Pass (USA)."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 29,
+      "uid": "en-12-030",
+      "q": "The economic geology of a copper porphyry includes a zonation:",
+      "opts": [
+        "Triassic → Jurassic → Cretaceous → Paleogene according to distance from the pluton",
+        "Sandy → silty → clayey → carbonate according to distance from the pluton",
+        "Peripheral copper-dominant and central gold-dominant, unrelated to distance from the source pluton",
+        "A spatial distribution of metals and alteration around intrusions"
+      ],
+      "c": 3,
+      "e": "The metallogenic zonation of porphyries reflects gradients in temperature, pressure, and fluid chemistry from the source pluton outward."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 30,
+      "uid": "en-12-031",
+      "q": "Geometallurgy consists of:",
+      "opts": [
+        "Integrating price, freight, and exchange-rate data into a financial model to predict share value",
+        "Integrating geological, mineralogical, and metallurgical data into a 3D model to predict recovery",
+        "Integrating fossil, facies, and age data into a basin model to predict paleogeography",
+        "Integrating wind, rainfall, and relief data into a climate model to predict site erosion"
+      ],
+      "c": 1,
+      "e": "Geometallurgy replaces the estimation of a single average recovery with a 3D map of metallurgical behavior — optimizing the mine plan."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 31,
+      "uid": "en-12-032",
+      "q": "Mineral exploration using airborne geophysical methods (VTEM, ZTEM) detects:",
+      "opts": [
+        "Conductors and magnetic anomalies to guide drill targeting",
+        "Fossils and temperature anomalies to date the cover layers",
+        "Gold and silver grades to calculate reserves before drilling",
+        "The exact depth and precise size of deposits, making exploration drilling unnecessary"
+      ],
+      "c": 0,
+      "e": "AEM (helicopter-borne EM) and magnetic surveys cover large areas, identifying targets under cover before exploration drilling. Detail: Conductors (sulfides, graphite) and magnetic anomalies to guide drill targeting."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 36,
+      "uid": "en-12-037",
+      "q": "CRD (Carbonate Replacement Deposits) are distinguished by:",
+      "opts": [
+        "The precipitation of carbonates above basalt flows in cold lakes",
+        "The mechanical accumulation of detrital sulfides in fluvial channels",
+        "The metasomatic replacement of carbonates by sulfides within hot fluid conduits",
+        "A near-systematic absence of silver minerals associated with the lead and zinc sulfides"
+      ],
+      "c": 2,
+      "e": "CRD deposits (e.g., Santa Eulalia, Mexico; Leadville, USA) result from the replacement of limestones by Pb-Zn-Ag assemblages from magmatic-hydrothermal fluids."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 38,
+      "uid": "en-12-039",
+      "q": "The PERC framework harmonizes:",
+      "opts": [
+        "Safety standards for mining equipment in Europe, aligned with road transport rules",
+        "European mine safety standards, by setting common thresholds for occupational dust exposure",
+        "Mining taxes of member states, by proposing a harmonized rate of extraction royalties",
+        "Resource/reserve reporting standards in Europe, aligned with the JORC and NI 43-101 codes"
+      ],
+      "c": 3,
+      "e": "PERC 2017 is compatible with the international CRIRSCO framework — European geologists can report under PERC for EU financial markets."
+    },
+    {
       "uid": "en-12-061",
       "q": "In a porphyry copper system, the typical hydrothermal alteration zonation, from the core outward, is:",
       "opts": [
@@ -1941,6 +1895,51 @@ QDB_EN[12] = {
     }
   ],
   "4": [
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 21,
+      "uid": "en-12-022",
+      "q": "Stochastic geostatistical simulation (SGSIM) versus ordinary kriging differs in that:",
+      "opts": [
+        "Geostatistical simulation is systematically faster to compute than conventional ordinary kriging",
+        "Simulations represent possible realizations of conditional variability, whereas kriging provides a smoothed estimate",
+        "Simulations provide a smoothed average of grades, whereas kriging represents several equiprobable realizations of the variability",
+        "Stochastic simulation does not honor well data, unlike kriging, which strictly respects it"
+      ],
+      "c": 1,
+      "e": "A geostatistical realization is not known actual variability: it honors data and the selected probabilistic model."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 32,
+      "uid": "en-12-033",
+      "q": "The debate over the origin of orogenic gold concerns:",
+      "opts": [
+        "The source of the fluid and the gold (metamorphic vs. magmatic) and the precipitation mechanisms",
+        "The age of the planet (3.5 Ga vs 4.5 Ga) and the time taken to form its metallic core",
+        "The systematic link with banded iron formations (BIF) as the sole source of gold",
+        "The crystal structure of gold (cubic vs hexagonal) and its hardness in veins"
+      ],
+      "c": 0,
+      "e": "The debate between magmatic and metamorphic fluids for orogenic (Archean) gold deposits persists despite decades of isotopic research."
+    },
+    {
+      "tid": 12,
+      "lvl": 0,
+      "idx": 33,
+      "uid": "en-12-034",
+      "q": "Modeling of the energy transition (IEA NZE 2050) implies for mineral resources:",
+      "opts": [
+        "A general oversupply of all critical metals thanks to deposits already identified but not yet mined",
+        "A lasting surplus of Cu, Li, Co, Ni, and REE even if production stops growing",
+        "A potential deficit of Cu, Li, Co, Ni, and REE if exploration and production do not accelerate",
+        "A significant reduction in copper needs thanks to energy-efficiency gains from new technologies"
+      ],
+      "c": 2,
+      "e": "The IEA (2023) estimates that current and developing mines will cover only 50–70% of projected Cu, Li, and Co needs for 2050 under the NZE scenario."
+    },
     {
       "uid": "en-12-071",
       "q": "The concept of 'magmatic fertility' for the formation of giant porphyry copper deposits notably highlights:",

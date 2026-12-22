@@ -1,18 +1,6 @@
 QDB[13] = {
   "0": [
     {
-      "uid": "fr-13-001",
-      "q": "Un essai SPT mesure :",
-      "opts": [
-        "Le nombre de coups pour les 30 derniers centimètres de pénétration, après 15 cm de mise en place",
-        "La pression de préconsolidation à partir de courbes de compressibilité obtenues in situ par battage",
-        "La perméabilité in situ par mesure du temps de remontée du niveau d'eau après pompage dans le forage",
-        "La teneur en eau naturelle du sol par pesée d'un échantillon avant et après séchage en laboratoire"
-      ],
-      "c": 0,
-      "e": "Le SPT utilise un carottier fendu. La valeur N correspond normalement à la somme des coups sur les deuxième et troisième incréments de 15 cm, avec corrections et règles de refus selon le protocole."
-    },
-    {
       "uid": "fr-13-002",
       "q": "Le sondage carotté en géotechnique permet d'obtenir :",
       "opts": [
@@ -23,30 +11,6 @@ QDB[13] = {
       ],
       "c": 1,
       "e": "La carotte est décrite (RQD, altération, fractures) et prélevée pour essais de laboratoire (triaxial, oedométrique) indispensables à la modélisation géotechnique. Précision : Les caractéristiques visuelles des terrains (lithologie, fractures, altération) et des échantillons pour essais en laboratoire."
-    },
-    {
-      "uid": "fr-13-003",
-      "q": "Le talus naturel d'un sol (angle de repos) correspond à :",
-      "opts": [
-        "L’angle maximal d’un plan de faille dans un massif rocheux, dépendant de la profondeur",
-        "L'angle maximal de la pente stable sans soutènement, dépendant de φ' et de c'",
-        "L’angle de 45° formé par un sol fin ou grossier, sec ou saturé, après décapage",
-        "La pente à laquelle l’eau de ruissellement commence à s’infiltrer dans le sol"
-      ],
-      "c": 1,
-      "e": "Pour un sol purement frottant (c'=0), l'angle de talus stable ≈ φ'. La cohésion permet des pentes plus raides mais non durables si saturées."
-    },
-    {
-      "uid": "fr-13-004",
-      "q": "La liquéfaction des sables saturés sous séisme se produit quand :",
-      "opts": [
-        "La contrainte effective augmente soudainement sous l'effet des vibrations sismiques cycliques",
-        "La hausse de la pression d’eau réduit fortement la contrainte effective",
-        "La cohésion du sol disparaît brutalement sous l'effet du cisaillement cyclique répété",
-        "La nappe phréatique monte jusqu'à saturer complètement la couche de sable superficielle"
-      ],
-      "c": 1,
-      "e": "La liquéfaction détruit la résistance au cisaillement — catastrophique pour les fondations et remblais (ex. Niigata 1964, Christchurch 2011)."
     },
     {
       "uid": "fr-13-005",
@@ -60,32 +24,6 @@ QDB[13] = {
       "c": 1,
       "e": "Le RGA (smectites, kaolinite) coûte ~500 M€/an en France — la sécheresse provoque le retrait (fissures en façades) et les pluies le gonflement. Cartographié par le BRGM."
     },
-    {
-      "uid": "fr-13-006",
-      "q": "La réaction alcalis-granulats (RAG) conduit à :",
-      "opts": [
-        "L'expansion interne du béton par réaction entre les alcalins du ciment et des granulats siliceux réactifs",
-        "Le retrait précoce du béton par évaporation de l’eau de gâchage au contact de l’air sec",
-        "Un tassement des fondations dû au gonflement progressif des argiles situées sous le radier",
-        "Une carbonatation accélérée du béton par pénétration profonde du CO₂ atmosphérique dans la matrice cimentaire"
-      ],
-      "c": 0,
-      "e": "La RAG (ex. opale, certains cherts) produit un gel siliceux qui gonfle en présence d'humidité, fissurant le béton de l'intérieur — diagnostic crucial pour les ouvrages d'art."
-    },
-    {
-      "uid": "fr-13-007",
-      "q": "Le concept de zone d'influence d'un pieu signifie que :",
-      "opts": [
-        "Le pieu n'influence pas le sol au-delà de sa pointe, quelle que soit sa longueur",
-        "La zone d'influence est identique pour tous les types de sol, sableux ou argileux",
-        "Le pieu modifie les contraintes dans le sol voisin, créant des interactions entre pieux proches",
-        "Le pieu isole le sol voisin des charges, ce qui annule les interactions entre pieux"
-      ],
-      "c": 2,
-      "e": "Les interactions de groupe de pieux (effet de groupe η) réduisent la capacité portante unitaire — à prendre en compte systématiquement pour les nappes de pieux."
-    }
-  ],
-  "1": [
     {
       "uid": "fr-13-008",
       "q": "Qu'étudie la géologie de l'ingénieur (géotechnique) ?",
@@ -159,18 +97,6 @@ QDB[13] = {
       "e": "Le forage de reconnaissance permet de décrire la stratigraphie du site et de prélever des échantillons destinés aux essais de laboratoire, étape indispensable avant tout projet."
     },
     {
-      "uid": "fr-13-014",
-      "q": "La résistance à la compression simple (Rc) d'une roche mesure :",
-      "opts": [
-        "Sa capacité à résister à un effort de traction pure sans rupture",
-        "Sa perméabilité à l'eau sous une pression donnée",
-        "La contrainte maximale supportée en compression axiale sans confinement",
-        "La contrainte de rupture en traction sur un disque fendu"
-      ],
-      "c": 2,
-      "e": "Rc, exprimée en MPa, est la contrainte de rupture d'une éprouvette de roche soumise à une compression axiale simple, sans confinement latéral — un paramètre de base en mécanique des roches."
-    },
-    {
       "uid": "fr-13-015",
       "q": "Un talus devient instable lorsque :",
       "opts": [
@@ -183,18 +109,6 @@ QDB[13] = {
       "e": "L'instabilité d'un talus survient quand le poids des terres et l'eau (forces motrices) dépassent la résistance au cisaillement mobilisable (frottement, cohésion) le long d'une surface potentielle de glissement."
     },
     {
-      "uid": "fr-13-016",
-      "q": "La charge admissible d'un sol de fondation correspond à :",
-      "opts": [
-        "La charge que le sol peut supporter avec une marge de sécurité suffisante",
-        "La charge qui provoque la rupture du sol sous la fondation",
-        "La charge maximale supportée par le béton de la semelle",
-        "La charge minimale requise pour démarrer les travaux de terrassement"
-      ],
-      "c": 0,
-      "e": "La charge admissible résulte de la capacité portante du sol divisée par un coefficient de sécurité, garantissant l'absence de rupture et de tassements excessifs."
-    },
-    {
       "uid": "fr-13-017",
       "q": "Un tunnel creusé sans bouclier (méthode traditionnelle) nécessite un soutènement pour :",
       "opts": [
@@ -205,6 +119,68 @@ QDB[13] = {
       ],
       "c": 1,
       "e": "Le soutènement provisoire stabilise mécaniquement les parois et la voûte excavées le temps que le terrain se réajuste, avant la pose du revêtement définitif."
+    }
+  ],
+  "1": [
+    {
+      "uid": "fr-13-001",
+      "q": "Un essai SPT mesure :",
+      "opts": [
+        "Le nombre de coups pour les 30 derniers centimètres de pénétration, après 15 cm de mise en place",
+        "La pression de préconsolidation à partir de courbes de compressibilité obtenues in situ par battage",
+        "La perméabilité in situ par mesure du temps de remontée du niveau d'eau après pompage dans le forage",
+        "La teneur en eau naturelle du sol par pesée d'un échantillon avant et après séchage en laboratoire"
+      ],
+      "c": 0,
+      "e": "Le SPT utilise un carottier fendu. La valeur N correspond normalement à la somme des coups sur les deuxième et troisième incréments de 15 cm, avec corrections et règles de refus selon le protocole."
+    },
+    {
+      "uid": "fr-13-003",
+      "q": "Le talus naturel d'un sol (angle de repos) correspond à :",
+      "opts": [
+        "L’angle maximal d’un plan de faille dans un massif rocheux, dépendant de la profondeur",
+        "L'angle maximal de la pente stable sans soutènement, dépendant de φ' et de c'",
+        "L’angle de 45° formé par un sol fin ou grossier, sec ou saturé, après décapage",
+        "La pente à laquelle l’eau de ruissellement commence à s’infiltrer dans le sol"
+      ],
+      "c": 1,
+      "e": "Pour un sol purement frottant (c'=0), l'angle de talus stable ≈ φ'. La cohésion permet des pentes plus raides mais non durables si saturées."
+    },
+    {
+      "uid": "fr-13-004",
+      "q": "La liquéfaction des sables saturés sous séisme se produit quand :",
+      "opts": [
+        "La contrainte effective augmente soudainement sous l'effet des vibrations sismiques cycliques",
+        "La hausse de la pression d’eau réduit fortement la contrainte effective",
+        "La cohésion du sol disparaît brutalement sous l'effet du cisaillement cyclique répété",
+        "La nappe phréatique monte jusqu'à saturer complètement la couche de sable superficielle"
+      ],
+      "c": 1,
+      "e": "La liquéfaction détruit la résistance au cisaillement — catastrophique pour les fondations et remblais (ex. Niigata 1964, Christchurch 2011)."
+    },
+    {
+      "uid": "fr-13-014",
+      "q": "La résistance à la compression simple (Rc) d'une roche mesure :",
+      "opts": [
+        "Sa capacité à résister à un effort de traction pure sans rupture",
+        "Sa perméabilité à l'eau sous une pression donnée",
+        "La contrainte maximale supportée en compression axiale sans confinement",
+        "La contrainte de rupture en traction sur un disque fendu"
+      ],
+      "c": 2,
+      "e": "Rc, exprimée en MPa, est la contrainte de rupture d'une éprouvette de roche soumise à une compression axiale simple, sans confinement latéral — un paramètre de base en mécanique des roches."
+    },
+    {
+      "uid": "fr-13-016",
+      "q": "La charge admissible d'un sol de fondation correspond à :",
+      "opts": [
+        "La charge que le sol peut supporter avec une marge de sécurité suffisante",
+        "La charge qui provoque la rupture du sol sous la fondation",
+        "La charge maximale supportée par le béton de la semelle",
+        "La charge minimale requise pour démarrer les travaux de terrassement"
+      ],
+      "c": 0,
+      "e": "La charge admissible résulte de la capacité portante du sol divisée par un coefficient de sécurité, garantissant l'absence de rupture et de tassements excessifs."
     },
     {
       "uid": "fr-13-018",
@@ -304,6 +280,30 @@ QDB[13] = {
     }
   ],
   "2": [
+    {
+      "uid": "fr-13-006",
+      "q": "La réaction alcalis-granulats (RAG) conduit à :",
+      "opts": [
+        "L'expansion interne du béton par réaction entre les alcalins du ciment et des granulats siliceux réactifs",
+        "Le retrait précoce du béton par évaporation de l’eau de gâchage au contact de l’air sec",
+        "Un tassement des fondations dû au gonflement progressif des argiles situées sous le radier",
+        "Une carbonatation accélérée du béton par pénétration profonde du CO₂ atmosphérique dans la matrice cimentaire"
+      ],
+      "c": 0,
+      "e": "La RAG (ex. opale, certains cherts) produit un gel siliceux qui gonfle en présence d'humidité, fissurant le béton de l'intérieur — diagnostic crucial pour les ouvrages d'art."
+    },
+    {
+      "uid": "fr-13-007",
+      "q": "Le concept de zone d'influence d'un pieu signifie que :",
+      "opts": [
+        "Le pieu n'influence pas le sol au-delà de sa pointe, quelle que soit sa longueur",
+        "La zone d'influence est identique pour tous les types de sol, sableux ou argileux",
+        "Le pieu modifie les contraintes dans le sol voisin, créant des interactions entre pieux proches",
+        "Le pieu isole le sol voisin des charges, ce qui annule les interactions entre pieux"
+      ],
+      "c": 2,
+      "e": "Les interactions de groupe de pieux (effet de groupe η) réduisent la capacité portante unitaire — à prendre en compte systématiquement pour les nappes de pieux."
+    },
     {
       "uid": "fr-13-026",
       "q": "Les limites d'Atterberg (liquidité wL et plasticité wP) permettent de déterminer :",
@@ -970,69 +970,8 @@ QDB[13] = {
     }
   ]
 };
-
 QDB_EN[13] = {
   "0": [
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 0,
-      "uid": "en-13-001",
-      "q": "Ménard's pressuremeter test (PMT) measures:",
-      "opts": [
-        "The permeability of soil by measuring the flow rate of water injected under constant pressure in a piezometer",
-        "The unconfined compressive strength of an intact soil specimen obtained by coring",
-        "The deformability and strength of the soil in place by expanding a probe in a borehole",
-        "The water content of the soil by weighing before and after drying in an oven at 105°C"
-      ],
-      "c": 2,
-      "e": "The pressuremeter measures the pressuremeter modulus EM and the limit pressure pL, used to calculate settlement and the bearing capacity of foundations."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 1,
-      "uid": "en-13-002",
-      "q": "The coefficient of permeability k of a fine sand is typically on the order of:",
-      "opts": [
-        "10⁻⁹ to 10⁻⁷ m/s (clayey silt)",
-        "10⁻¹ to 10⁻² m/s (clean gravel)",
-        "10⁻⁵ to 10⁻³ m/s (sand)",
-        "10⁻¹² m/s (dense plastic clay)"
-      ],
-      "c": 2,
-      "e": "k ranges from 10⁻¹¹ (clay) to 10⁻¹ m/s (gravel) — a fine sand has k ~ 10⁻⁵–10⁻³ m/s."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 2,
-      "uid": "en-13-003",
-      "q": "An SPT test measures:",
-      "opts": [
-        "The blow count for the final 30 cm of penetration, after 15 cm of seating",
-        "The preconsolidation pressure from compressibility curves obtained in situ by hammering",
-        "The in situ permeability by measuring the time for water level recovery after pumping in the borehole",
-        "The natural water content of the soil by weighing a sample before and after laboratory drying"
-      ],
-      "c": 0,
-      "e": "SPT uses a split-spoon sampler. N normally sums blows for the second and third 15 cm increments, with corrections and refusal rules determined by the protocol."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 3,
-      "uid": "en-13-004",
-      "q": "Consolidation of a clay soil in the Terzaghi sense corresponds to:",
-      "opts": [
-        "The instantaneous elastic settlement that occurs immediately upon loading, without expulsion of water",
-        "Shear failure along a slip surface when the stress exceeds the soil's strength",
-        "The increase in soil permeability due to particle rearrangement under cyclic loading",
-        "The progressive dissipation of excess pore pressure under load, with settlement delayed in time"
-      ],
-      "c": 3,
-      "e": "Consolidation (Terzaghi 1923) describes the progressive transfer of load from the pore water to the solid skeleton."
-    },
     {
       "tid": 13,
       "lvl": 0,
@@ -1051,216 +990,6 @@ QDB_EN[13] = {
     {
       "tid": 13,
       "lvl": 0,
-      "idx": 5,
-      "uid": "en-13-006",
-      "q": "The undrained shear strength Cu of a soft clay is typically:",
-      "opts": [
-        "<250 kPa for soft clays, 250–750 kPa for firm clays, >750 kPa for stiff clays",
-        ">75 kPa for soft clays, 25–75 kPa for firm clays, <25 kPa for stiff clays",
-        "Near 0 kPa for soft clays, 5 kPa for firm clays, 10 kPa for stiff clays",
-        "<25 kPa for soft clays, 25–75 kPa for firm clays, >75 kPa for stiff clays"
-      ],
-      "c": 3,
-      "e": "Cu governs the bearing capacity of shallow foundations: qd = (π+2) × Cu for a foundation at the surface of a homogeneous clay."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 6,
-      "uid": "en-13-007",
-      "q": "The GTR classification classifies materials according to:",
-      "opts": [
-        "Material type and moisture state",
-        "Material age and color",
-        "Material origin and price",
-        "Material magnetism and radioactivity"
-      ],
-      "c": 0,
-      "e": "The GTR (LCPC-SETRA 1992) classifies materials into A (fine soils), B (coarse soils), C (organic soils), R (rock), F (sensitive fine soils)."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 7,
-      "uid": "en-13-008",
-      "q": "Standard NF P 94-500 structures geotechnical assignments into:",
-      "opts": [
-        "G1: foundations; G2: earthworks; G3: tunnels; G4: dams; G5: roads and networks",
-        "G1: preliminary study; G2: design; G3: execution study and monitoring; G4: supervision; G5: diagnosis",
-        "G1: fine soils; G2: sands; G3: gravels; G4: soft rocks; G5: hard rocks",
-        "G1: low risk; G2: moderate risk; G3: high risk and evacuation; G4: disaster; G5: reconstruction"
-      ],
-      "c": 1,
-      "e": "NF P 94-500 defines these geotechnical assignments. Their prescription depends on the project, regulations and contracts."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 8,
-      "uid": "en-13-009",
-      "q": "The Young's modulus E of a dense sandy soil is on the order of:",
-      "opts": [
-        "0.1 to 1 MPa",
-        "30 to 80 MPa",
-        "500 to 1000 MPa",
-        "10 to 20 GPa"
-      ],
-      "c": 1,
-      "e": "E of soils ranges from ~1 MPa (soft clay) to ~80 MPa (dense sand), versus ~200 GPa for steel — crucial for elastic settlement calculations."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 9,
-      "uid": "en-13-010",
-      "q": "The natural angle of repose of a soil corresponds to:",
-      "opts": [
-        "The maximum angle of a fault plane in a rock mass, depending on depth",
-        "The maximum stable slope angle without support, depending on φ' and c'",
-        "The 45° angle formed by fine or coarse soil, dry or saturated, after stripping",
-        "The slope at which runoff begins to infiltrate the soil"
-      ],
-      "c": 1,
-      "e": "For a purely frictional soil (c'=0), the stable slope angle ≈ φ'. Cohesion allows steeper slopes but these are not durable if saturated."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 10,
-      "uid": "en-13-011",
-      "q": "The total oedometric settlement of a clay layer is calculated by:",
-      "opts": [
-        "Δh = k × H × i, where k is permeability, H the layer thickness, and i the hydraulic gradient",
-        "Δh = E × σ / H, where E is Young's modulus, σ the applied stress, and H the layer thickness",
-        "Δh = (Cc/(1+e₀)) × H × log(σ'f/σ'₀) for a normally consolidated clay",
-        "Δh = Cu × H / E, where Cu is undrained cohesion, H thickness, and E the soil's Young's modulus"
-      ],
-      "c": 2,
-      "e": "Cc is the compression index, e₀ the initial void ratio, H the thickness, σ'₀ the initial effective stress, and σ'f the final effective stress."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 11,
-      "uid": "en-13-012",
-      "q": "The at-rest earth pressure coefficient K₀ for a normally consolidated soil is:",
-      "opts": [
-        "K₀ = 1 − sin(φ'), an empirical Jaky formula valid for normally consolidated soils",
-        "K₀ = 1 for all soils, regardless of their stress history or friction angle",
-        "K₀ = tan²(45−φ'/2), a formula used for Rankine's active earth pressure coefficient",
-        "K₀ = Cu / σ'v, the ratio of undrained cohesion to effective vertical stress"
-      ],
-      "c": 0,
-      "e": "Jaky's formula (1944) estimates K₀ ≈ 1 − sin(φ') for NC soils — fundamental for calculating earth pressure on retaining walls."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 12,
-      "uid": "en-13-013",
-      "q": "Liquefaction of saturated sands under earthquake loading occurs when:",
-      "opts": [
-        "Effective stress suddenly increases under the effect of cyclic seismic vibrations",
-        "Rising water pressure strongly reduces effective stress",
-        "The soil's cohesion suddenly disappears under repeated cyclic shear",
-        "The water table rises to fully saturate the shallow sand layer"
-      ],
-      "c": 1,
-      "e": "Liquefaction destroys shear strength — catastrophic for foundations and embankments (e.g., Niigata 1964, Christchurch 2011)."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 13,
-      "uid": "en-13-014",
-      "q": "The finite element method (FEM) in geotechnics allows one to:",
-      "opts": [
-        "The age and origin of the deposits crossed",
-        "Replace laboratory testing with a purely theoretical simulation of soil behavior",
-        "The mineral composition of clays",
-        "Calculate deformations and stresses in complex media with nonlinear laws"
-      ],
-      "c": 3,
-      "e": "FEM (software such as Plaxis, Abaqus, Phase2) is indispensable for coupled problems (deformation-consolidation) and complex geometries."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 14,
-      "uid": "en-13-015",
-      "q": "Dewatering by pumping before a deep excavation must take into account:",
-      "opts": [
-        "Cooling of the ambient air around neighboring structures caused by evaporation of the pumped water during drawdown",
-        "Hardening of the concrete in neighboring structures caused by drying of the outside air during drawdown",
-        "Differential settlement of neighboring structures caused by the increase in effective stress during drawdown",
-        "Uplift of neighboring structures caused by the increase in pore pressure during drawdown"
-      ],
-      "c": 2,
-      "e": "Drawdown increases σ' in nearby compressible layers, which can cause settlement damaging to neighboring buildings."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 15,
-      "uid": "en-13-016",
-      "q": "The CU triaxial test with pore pressure measurement gives:",
-      "opts": [
-        "Compressibility parameters under drained conditions, from oedometer settlement measurements",
-        "The total-stress parameters c and φ, obtained without pore pressure measurement",
-        "Effective-stress strength parameters using pore-pressure measurements",
-        "The soil permeability, deduced from the observed consolidation time during the test"
-      ],
-      "c": 2,
-      "e": "In a consolidated-undrained test, pore-pressure measurements allow effective-stress interpretation. The B coefficient notably checks saturation; it is not the main shear-strength result."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 16,
-      "uid": "en-13-017",
-      "q": "Site seismic response amplifies waves as a function of:",
-      "opts": [
-        "The ratio between building height and street width in dense urban districts",
-        "The impedance contrast (ρ×Vs) between the rock substratum and the overlying loose deposits",
-        "Reducing S-wave amplitude by energy dissipation in the loose deposits",
-        "Being independent of the depth of the deposits and the nature of the rock substratum"
-      ],
-      "c": 1,
-      "e": "Maximum seismic amplification occurs at the fundamental frequency f₀ = Vs/4H — catastrophic when f₀ coincides with the natural frequency of structures."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 17,
-      "uid": "en-13-018",
-      "q": "The bearing capacity of a bored concrete pile is calculated by:",
-      "opts": [
-        "The pile's cross-sectional area multiplied by Cu, without accounting for mobilized skin friction",
-        "The sum of skin friction (qs × lateral area) and end-bearing resistance (qp × tip area)",
-        "The unit weight of the concrete used to cast the bored pile",
-        "The product of pile weight (γ × volume) and concrete modulus (E), divided by pile length (L)"
-      ],
-      "c": 1,
-      "e": "Pile bearing capacity (EC7, fascicule 62) combines skin friction and end-bearing resistance — it depends on soil type and drilling method."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 18,
-      "uid": "en-13-019",
-      "q": "Designing a retaining wall in an urban environment requires checking:",
-      "opts": [
-        "Mineralogy, fossil content and depositional age of the fill",
-        "Traffic flow, parking capacity and road signs",
-        "Stability, structural resistance and acceptable movements",
-        "Magnetic field, radioactivity and air humidity"
-      ],
-      "c": 2,
-      "e": "Eurocode 7 requires verification at both ULS (stability) and SLS (deformations) — deformation control is often the governing criterion in constrained urban settings."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
       "idx": 19,
       "uid": "en-13-020",
       "q": "Shrink-swell phenomena in clays (RGA) cause in France:",
@@ -1273,308 +1002,6 @@ QDB_EN[13] = {
       "c": 1,
       "e": "Shrink-swell clay hazard (smectite, kaolinite) costs ~€500 million/year in France — drought causes shrinkage (facade cracking) and rain causes swelling. Mapped by the BRGM."
     },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 20,
-      "uid": "en-13-021",
-      "q": "The Mohr-Coulomb failure criterion in terms of effective stress is written:",
-      "opts": [
-        "τ = Cu = constant, independent of the normal stress applied on the failure plane",
-        "τ = c' + σ'n × tan(φ') where c' is the effective cohesion and φ' the effective friction angle",
-        "τ = c' − σ'n × tan(φ') where c' is effective cohesion and φ' the dilation angle of the soil",
-        "τ = E × γ, where E is Young's modulus and γ the angular strain of the soil"
-      ],
-      "c": 1,
-      "e": "Mohr-Coulomb is the reference criterion in geotechnics — it relates shear strength (τ) to effective stress (σ'n) via c' and φ'."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 21,
-      "uid": "en-13-022",
-      "q": "The safety factor of a slope by the simplified Bishop method is calculated by:",
-      "opts": [
-        "Neglecting all interslice forces, as in the Fellenius method",
-        "By a rigid block sliding on an inclined plane whose basal friction is neglected",
-        "By the ratio of slope height to the water-table depth measured in boreholes",
-        "Balancing resisting and driving forces on slices, with interslice forces"
-      ],
-      "c": 3,
-      "e": "Simplified Bishop (1955) assumes zero horizontal interslice forces — widely used because it gives accurate FS values for circular failures."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 22,
-      "uid": "en-13-023",
-      "q": "Secondary consolidation (creep) of organic soils is characterized by:",
-      "opts": [
-        "Instantaneous settlement under load, occurring without dissipation of pore pressure",
-        "Volumetric expansion under load, contrary to the normal behavior of compressible soils",
-        "Continuous settlement after dissipation of excess pore pressure, described by the coefficient Cα",
-        "Rapid swelling as pore pressure rises, described by the coefficient Cv"
-      ],
-      "c": 2,
-      "e": "Cα = Δe / Δlog(t) — for peats and organic clays, secondary consolidation can exceed primary consolidation and continue for decades."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 23,
-      "uid": "en-13-024",
-      "q": "The observational method in geotechnics (Peck 1969) consists of:",
-      "opts": [
-        "Fix the design before works begin, then check compliance by measurements once the structure is delivered",
-        "Observe neighboring structures already built and copy their dimensions without site investigation",
-        "Adapting the design during construction based on monitoring measurements and predefined scenarios",
-        "Observing without modifying the project, even if measurements reveal unfavorable behavior"
-      ],
-      "c": 2,
-      "e": "The observational method (EC7) is suited to situations of high geological uncertainty — it requires predefined contingency plans for each unfavorable scenario."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 24,
-      "uid": "en-13-025",
-      "q": "Shear-wave velocity Vs is measured in situ by:",
-      "opts": [
-        "Proctor, CBR, Los Angeles, and Micro-Deval tests",
-        "MASW, SCPT, cross-hole, and PS-logging tests in boreholes",
-        "The pressuremeter test, which measures deformability but not wave velocity",
-        "The Lefranc permeability test, carried out under variable or constant head"
-      ],
-      "c": 1,
-      "e": "Vs is fundamental for assessing liquefaction risk, seismic amplification, and site classification (EC8: Class A to E based on Vs,30). Detail: MASW (surface wave), SCPT (downhole), cross-hole, and PS-logging tests in boreholes."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 25,
-      "uid": "en-13-026",
-      "q": "The quick clay phenomenon in Nordic countries is due to:",
-      "opts": [
-        "Deposition of windblown sand in peat bogs, increasing the stiffness of the soil during thaw",
-        "A high carbonate content that weakens the flocculated structure of the clay",
-        "Post-glacial leaching of pore salt from marine clays, reducing their residual strength to nearly zero",
-        "A distinctive laminated structure inherited from the original glacio-lacustrine deposition"
-      ],
-      "c": 2,
-      "e": "Quick clays (e.g., Rissa 1978) have a sensitivity St > 30 — when lightly disturbed, they liquefy spontaneously (strength: 50 kPa → <1 kPa)."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 26,
-      "uid": "en-13-027",
-      "q": "Shotcrete used for tunnel support is designed according to:",
-      "opts": [
-        "Age, fossil content and depositional setting of the ground, together with the regional map",
-        "Expected loads, deformations and failure mechanisms, together with rock-mass characteristics",
-        "Tunnel length, expected traffic and vehicle speed, together with the highway code",
-        "Desired color, roughness and lighting of the facing, together with lining characteristics"
-      ],
-      "c": 1,
-      "e": "RMR and Q can guide preliminary sizing. Design must also check strength, deformation, adhesion and construction conditions."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 27,
-      "uid": "en-13-028",
-      "q": "Newmark analysis for co-seismic landslides calculates:",
-      "opts": [
-        "The shear stress at failure, independent of the applied seismic acceleration",
-        "The volume of the unstable mass by multiplying earthquake magnitude by epicentral distance",
-        "Accumulated sliding displacement above a critical acceleration",
-        "The water saturation at the time of failure, unrelated to the earthquake's acceleration"
-      ],
-      "c": 2,
-      "e": "Ac = g × (tan φ' − tan α) for a simple dry slope. Newmark displacement predicts whether the slide will be shallow or catastrophic."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 28,
-      "uid": "en-13-029",
-      "q": "Alkali-aggregate reaction (AAR) leads to:",
-      "opts": [
-        "Internal expansion of concrete by reaction between cement alkalis and reactive siliceous aggregates",
-        "Early shrinkage of the concrete by evaporation of mixing water in contact with dry air",
-        "Settlement of foundations due to progressive swelling of clays located beneath the raft",
-        "Accelerated carbonation of concrete by deep penetration of atmospheric CO₂ into the cement matrix"
-      ],
-      "c": 0,
-      "e": "AAR (e.g., opal, certain cherts) produces a siliceous gel that swells in the presence of moisture, cracking the concrete from within — a crucial diagnostic issue for civil structures."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 29,
-      "uid": "en-13-030",
-      "q": "A geotechnical investigation program for a 5,000 m² building must include:",
-      "opts": [
-        "A program fixed at one borehole per floor, regardless of ground and loads",
-        "A program adapted to geology, footprint, loads and project risks",
-        "A program limited to the analysis of aerial photographs and the land register",
-        "Boreholes every 100 m² systematically, regardless of local geological context"
-      ],
-      "c": 1,
-      "e": "A universal borehole count cannot be specified from building area alone. Investigation objectives determine methods, depth and distribution."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 30,
-      "uid": "en-13-031",
-      "q": "Winkler's theory of beams on an elastic foundation models:",
-      "opts": [
-        "The soil as a continuous elastic half-space, where deformation at a point depends on the entire surrounding stress field",
-        "Soil failure discretized into coupled three-dimensional finite element meshes",
-        "The compaction of embankments in successive lifts, unrelated to the elastic response of soil under a loaded foundation",
-        "The soil as a bed of independent springs characterized by a modulus of subgrade reaction ks"
-      ],
-      "c": 3,
-      "e": "The modulus of subgrade reaction ks (kN/m³) = pressure/settlement. Winkler ignores the coupling between points of soil, unlike the Pasternak model or FEM."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 31,
-      "uid": "en-13-032",
-      "q": "The rheology of clays under cyclic loading (geotechnical fatigue) is critical for:",
-      "opts": [
-        "Temporary structures loaded once, including excavation props",
-        "Structures repeatedly loaded, including offshore foundations",
-        "Old embankments whose consolidation ended long ago",
-        "Foundations on sound granite under permanent load"
-      ],
-      "c": 1,
-      "e": "Offshore wind turbines apply ~10⁷–10⁸ load cycles — cyclic fatigue of clays can reduce strength and cause non-classical cumulative settlement."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 32,
-      "uid": "en-13-033",
-      "q": "The Material Point Method (MPM) numerical approach is used in geotechnics for:",
-      "opts": [
-        "Large material movements and deformations",
-        "Slow flow in confined aquifers",
-        "Replacing laboratory tests with a purely numerical simulation of behavior",
-        "Modeling the permeability of fractured rocks from their fracture network"
-      ],
-      "c": 0,
-      "e": "MPM combines the advantages of Lagrangian methods (particle tracking) and Eulerian methods (fixed mesh) — ideal for large-deformation problems."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 33,
-      "uid": "en-13-034",
-      "q": "Since the tensile strength of rocks is ~10× lower than their compressive strength, underground excavations manage this through:",
-      "opts": [
-        "Heating of the rock mass, which turns compressive stresses into tensile stresses",
-        "Increasing the tunnel cross-section, to reduce tensile stresses at the wall",
-        "Using weaker explosive charges, to limit damage to the surrounding rock mass",
-        "Support systems that convert tensile stresses into compressive stresses"
-      ],
-      "c": 3,
-      "e": "Rocks (granite, limestone) have Tc ≈ Rc/10. Underground excavations use support to place the crown in compression and avoid tensile failure. Detail: Support systems (bolts, shotcrete) that convert tensile stresses into compressive stresses."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 34,
-      "uid": "en-13-035",
-      "q": "The Hoek-Brown criterion for rock mass strength is:",
-      "opts": [
-        "σ'₁ = σ'₃ − σci × (mb × σ'₃/σci − s)^a, where mb, s, a depend on rock-mass temperature",
-        "σ'₁ = σ'₃ + σci × (mb × σ'₃/σci + s)^a, where mb, s, a depend on rock mass quality (GSI)",
-        "The unconfined compressive strength of intact rock, measured in the laboratory on a specimen",
-        "A linear function of confining pressure, as in the Mohr-Coulomb criterion"
-      ],
-      "c": 1,
-      "e": "Hoek-Brown is nonlinear and suited to fractured rock masses — it is converted into equivalent Mohr-Coulomb parameters (c', φ') for practical calculations."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 35,
-      "uid": "en-13-036",
-      "q": "Real-time geotechnical monitoring by fiber optics (BOTDR) allows one to:",
-      "opts": [
-        "Measure soil permeability around the sensing fiber",
-        "Measure distributed deformation along the sensing fiber",
-        "Collect pore water along the sensing fiber",
-        "Determine clay mineralogy in contact with the fiber"
-      ],
-      "c": 1,
-      "e": "BOTDR metrology gives deformation profiles every 0.5–1 m over distances of 1–50 km — revolutionary for large linear structures."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 36,
-      "uid": "en-13-037",
-      "q": "Soil-structure interaction (SSI) is particularly important for:",
-      "opts": [
-        "Structures resting on rock assumed to be rigid",
-        "Structures whose response depends on ground deformation",
-        "Light buildings whose loads barely deform the soil",
-        "Temporary structures removed before settlement occurs"
-      ],
-      "c": 1,
-      "e": "SSI shows that the rigid structure and the deformable soil interact — foundations on soft clay can redistribute loads in ways not predicted by an uncoupled analysis."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 37,
-      "uid": "en-13-038",
-      "q": "The Eurocode 7 reform (EC7 2024-2025) introduces as its main change:",
-      "opts": [
-        "The abandonment of limit-state design in favor of a purely deterministic approach",
-        "The elimination of partial factors, replaced by a single global safety factor",
-        "A simpler soil classification, reduced to two main categories",
-        "Better consideration of reliability and ground conditions"
-      ],
-      "c": 3,
-      "e": "EC7 rev. 2024-2025 strengthens the probabilistic approach, simplifies the design approaches (from 3 to 2), and improves the handling of geological uncertainty."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 38,
-      "uid": "en-13-039",
-      "q": "The concept of a pile's zone of influence means that:",
-      "opts": [
-        "The pile shields the surrounding soil, unloading neighboring piles",
-        "The zone of influence is identical for all soil types, sandy or clayey",
-        "The pile changes stresses in surrounding soil, affecting neighboring piles",
-        "The pile densifies the soil below its tip, lifting neighboring piles"
-      ],
-      "c": 2,
-      "e": "Pile group interactions (group efficiency factor η) reduce unit bearing capacity — this must be systematically accounted for in pile networks."
-    },
-    {
-      "tid": 13,
-      "lvl": 0,
-      "idx": 39,
-      "uid": "en-13-040",
-      "q": "The alkali-aggregate reactivity coefficient can be evaluated by:",
-      "opts": [
-        "Expansion tests on mortar and concrete",
-        "Measurements of the flow rate and temperature of fresh concrete",
-        "The free expansion test, carried out without confinement or temperature control",
-        "Shear tests on the foundation soil and on the reinforcement"
-      ],
-      "c": 0,
-      "e": "The combination of the accelerated test (rapid detection) and the performance test (confirmation) is recommended for evaluating the reactive potential of aggregates under current standards."
-    }
-  ],
-  "1": [
     {
       "uid": "en-13-041",
       "q": "What does engineering geology (geotechnics) study?",
@@ -1648,18 +1075,6 @@ QDB_EN[13] = {
       "e": "The investigation borehole makes it possible to describe the site's stratigraphy and to collect samples for laboratory testing, an essential step before any project."
     },
     {
-      "uid": "en-13-047",
-      "q": "The uniaxial compressive strength (Rc) of a rock measures:",
-      "opts": [
-        "Its capacity to resist a pure tensile stress without failure",
-        "Its permeability to water under a given pressure",
-        "The maximum stress sustained in axial compression without confinement",
-        "The tensile failure stress on a split disc"
-      ],
-      "c": 2,
-      "e": "Rc, expressed in MPa, is the failure stress of a rock specimen subjected to simple axial compression, without lateral confinement — a basic parameter in rock mechanics."
-    },
-    {
       "uid": "en-13-048",
       "q": "A slope becomes unstable when:",
       "opts": [
@@ -1670,18 +1085,6 @@ QDB_EN[13] = {
       ],
       "c": 3,
       "e": "Slope instability occurs when the weight of the soil mass and water (driving forces) exceed the mobilizable shear strength (friction, cohesion) along a potential slip surface."
-    },
-    {
-      "uid": "en-13-049",
-      "q": "The allowable bearing capacity (admissible load) of a foundation soil corresponds to:",
-      "opts": [
-        "The load that the soil can support with a sufficient safety margin",
-        "The load that causes the soil to fail beneath the foundation",
-        "The maximum load carried by the footing concrete",
-        "The minimum load required to start earthworks"
-      ],
-      "c": 0,
-      "e": "The allowable bearing capacity results from the soil's ultimate bearing capacity divided by a safety factor, ensuring that there is neither failure nor excessive settlement."
     },
     {
       "uid": "en-13-050",
@@ -1696,7 +1099,318 @@ QDB_EN[13] = {
       "e": "Temporary support mechanically stabilizes the excavated walls and crown while the ground readjusts, before the final lining is installed."
     }
   ],
+  "1": [
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 0,
+      "uid": "en-13-001",
+      "q": "Ménard's pressuremeter test (PMT) measures:",
+      "opts": [
+        "The permeability of soil by measuring the flow rate of water injected under constant pressure in a piezometer",
+        "The unconfined compressive strength of an intact soil specimen obtained by coring",
+        "The deformability and strength of the soil in place by expanding a probe in a borehole",
+        "The water content of the soil by weighing before and after drying in an oven at 105°C"
+      ],
+      "c": 2,
+      "e": "The pressuremeter measures the pressuremeter modulus EM and the limit pressure pL, used to calculate settlement and the bearing capacity of foundations."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 1,
+      "uid": "en-13-002",
+      "q": "The coefficient of permeability k of a fine sand is typically on the order of:",
+      "opts": [
+        "10⁻⁹ to 10⁻⁷ m/s (clayey silt)",
+        "10⁻¹ to 10⁻² m/s (clean gravel)",
+        "10⁻⁵ to 10⁻³ m/s (sand)",
+        "10⁻¹² m/s (dense plastic clay)"
+      ],
+      "c": 2,
+      "e": "k ranges from 10⁻¹¹ (clay) to 10⁻¹ m/s (gravel) — a fine sand has k ~ 10⁻⁵–10⁻³ m/s."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 2,
+      "uid": "en-13-003",
+      "q": "An SPT test measures:",
+      "opts": [
+        "The blow count for the final 30 cm of penetration, after 15 cm of seating",
+        "The preconsolidation pressure from compressibility curves obtained in situ by hammering",
+        "The in situ permeability by measuring the time for water level recovery after pumping in the borehole",
+        "The natural water content of the soil by weighing a sample before and after laboratory drying"
+      ],
+      "c": 0,
+      "e": "SPT uses a split-spoon sampler. N normally sums blows for the second and third 15 cm increments, with corrections and refusal rules determined by the protocol."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 6,
+      "uid": "en-13-007",
+      "q": "The GTR classification classifies materials according to:",
+      "opts": [
+        "Material type and moisture state",
+        "Material age and color",
+        "Material origin and price",
+        "Material magnetism and radioactivity"
+      ],
+      "c": 0,
+      "e": "The GTR (LCPC-SETRA 1992) classifies materials into A (fine soils), B (coarse soils), C (organic soils), R (rock), F (sensitive fine soils)."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 7,
+      "uid": "en-13-008",
+      "q": "Standard NF P 94-500 structures geotechnical assignments into:",
+      "opts": [
+        "G1: foundations; G2: earthworks; G3: tunnels; G4: dams; G5: roads and networks",
+        "G1: preliminary study; G2: design; G3: execution study and monitoring; G4: supervision; G5: diagnosis",
+        "G1: fine soils; G2: sands; G3: gravels; G4: soft rocks; G5: hard rocks",
+        "G1: low risk; G2: moderate risk; G3: high risk and evacuation; G4: disaster; G5: reconstruction"
+      ],
+      "c": 1,
+      "e": "NF P 94-500 defines these geotechnical assignments. Their prescription depends on the project, regulations and contracts."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 9,
+      "uid": "en-13-010",
+      "q": "The natural angle of repose of a soil corresponds to:",
+      "opts": [
+        "The maximum angle of a fault plane in a rock mass, depending on depth",
+        "The maximum stable slope angle without support, depending on φ' and c'",
+        "The 45° angle formed by fine or coarse soil, dry or saturated, after stripping",
+        "The slope at which runoff begins to infiltrate the soil"
+      ],
+      "c": 1,
+      "e": "For a purely frictional soil (c'=0), the stable slope angle ≈ φ'. Cohesion allows steeper slopes but these are not durable if saturated."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 12,
+      "uid": "en-13-013",
+      "q": "Liquefaction of saturated sands under earthquake loading occurs when:",
+      "opts": [
+        "Effective stress suddenly increases under the effect of cyclic seismic vibrations",
+        "Rising water pressure strongly reduces effective stress",
+        "The soil's cohesion suddenly disappears under repeated cyclic shear",
+        "The water table rises to fully saturate the shallow sand layer"
+      ],
+      "c": 1,
+      "e": "Liquefaction destroys shear strength — catastrophic for foundations and embankments (e.g., Niigata 1964, Christchurch 2011)."
+    },
+    {
+      "uid": "en-13-047",
+      "q": "The uniaxial compressive strength (Rc) of a rock measures:",
+      "opts": [
+        "Its capacity to resist a pure tensile stress without failure",
+        "Its permeability to water under a given pressure",
+        "The maximum stress sustained in axial compression without confinement",
+        "The tensile failure stress on a split disc"
+      ],
+      "c": 2,
+      "e": "Rc, expressed in MPa, is the failure stress of a rock specimen subjected to simple axial compression, without lateral confinement — a basic parameter in rock mechanics."
+    },
+    {
+      "uid": "en-13-049",
+      "q": "The allowable bearing capacity (admissible load) of a foundation soil corresponds to:",
+      "opts": [
+        "The load that the soil can support with a sufficient safety margin",
+        "The load that causes the soil to fail beneath the foundation",
+        "The maximum load carried by the footing concrete",
+        "The minimum load required to start earthworks"
+      ],
+      "c": 0,
+      "e": "The allowable bearing capacity results from the soil's ultimate bearing capacity divided by a safety factor, ensuring that there is neither failure nor excessive settlement."
+    }
+  ],
   "2": [
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 3,
+      "uid": "en-13-004",
+      "q": "Consolidation of a clay soil in the Terzaghi sense corresponds to:",
+      "opts": [
+        "The instantaneous elastic settlement that occurs immediately upon loading, without expulsion of water",
+        "Shear failure along a slip surface when the stress exceeds the soil's strength",
+        "The increase in soil permeability due to particle rearrangement under cyclic loading",
+        "The progressive dissipation of excess pore pressure under load, with settlement delayed in time"
+      ],
+      "c": 3,
+      "e": "Consolidation (Terzaghi 1923) describes the progressive transfer of load from the pore water to the solid skeleton."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 5,
+      "uid": "en-13-006",
+      "q": "The undrained shear strength Cu of a soft clay is typically:",
+      "opts": [
+        "<250 kPa for soft clays, 250–750 kPa for firm clays, >750 kPa for stiff clays",
+        ">75 kPa for soft clays, 25–75 kPa for firm clays, <25 kPa for stiff clays",
+        "Near 0 kPa for soft clays, 5 kPa for firm clays, 10 kPa for stiff clays",
+        "<25 kPa for soft clays, 25–75 kPa for firm clays, >75 kPa for stiff clays"
+      ],
+      "c": 3,
+      "e": "Cu governs the bearing capacity of shallow foundations: qd = (π+2) × Cu for a foundation at the surface of a homogeneous clay."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 8,
+      "uid": "en-13-009",
+      "q": "The Young's modulus E of a dense sandy soil is on the order of:",
+      "opts": [
+        "0.1 to 1 MPa",
+        "30 to 80 MPa",
+        "500 to 1000 MPa",
+        "10 to 20 GPa"
+      ],
+      "c": 1,
+      "e": "E of soils ranges from ~1 MPa (soft clay) to ~80 MPa (dense sand), versus ~200 GPa for steel — crucial for elastic settlement calculations."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 14,
+      "uid": "en-13-015",
+      "q": "Dewatering by pumping before a deep excavation must take into account:",
+      "opts": [
+        "Cooling of the ambient air around neighboring structures caused by evaporation of the pumped water during drawdown",
+        "Hardening of the concrete in neighboring structures caused by drying of the outside air during drawdown",
+        "Differential settlement of neighboring structures caused by the increase in effective stress during drawdown",
+        "Uplift of neighboring structures caused by the increase in pore pressure during drawdown"
+      ],
+      "c": 2,
+      "e": "Drawdown increases σ' in nearby compressible layers, which can cause settlement damaging to neighboring buildings."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 17,
+      "uid": "en-13-018",
+      "q": "The bearing capacity of a bored concrete pile is calculated by:",
+      "opts": [
+        "The pile's cross-sectional area multiplied by Cu, without accounting for mobilized skin friction",
+        "The sum of skin friction (qs × lateral area) and end-bearing resistance (qp × tip area)",
+        "The unit weight of the concrete used to cast the bored pile",
+        "The product of pile weight (γ × volume) and concrete modulus (E), divided by pile length (L)"
+      ],
+      "c": 1,
+      "e": "Pile bearing capacity (EC7, fascicule 62) combines skin friction and end-bearing resistance — it depends on soil type and drilling method."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 18,
+      "uid": "en-13-019",
+      "q": "Designing a retaining wall in an urban environment requires checking:",
+      "opts": [
+        "Mineralogy, fossil content and depositional age of the fill",
+        "Traffic flow, parking capacity and road signs",
+        "Stability, structural resistance and acceptable movements",
+        "Magnetic field, radioactivity and air humidity"
+      ],
+      "c": 2,
+      "e": "Eurocode 7 requires verification at both ULS (stability) and SLS (deformations) — deformation control is often the governing criterion in constrained urban settings."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 20,
+      "uid": "en-13-021",
+      "q": "The Mohr-Coulomb failure criterion in terms of effective stress is written:",
+      "opts": [
+        "τ = Cu = constant, independent of the normal stress applied on the failure plane",
+        "τ = c' + σ'n × tan(φ') where c' is the effective cohesion and φ' the effective friction angle",
+        "τ = c' − σ'n × tan(φ') where c' is effective cohesion and φ' the dilation angle of the soil",
+        "τ = E × γ, where E is Young's modulus and γ the angular strain of the soil"
+      ],
+      "c": 1,
+      "e": "Mohr-Coulomb is the reference criterion in geotechnics — it relates shear strength (τ) to effective stress (σ'n) via c' and φ'."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 28,
+      "uid": "en-13-029",
+      "q": "Alkali-aggregate reaction (AAR) leads to:",
+      "opts": [
+        "Internal expansion of concrete by reaction between cement alkalis and reactive siliceous aggregates",
+        "Early shrinkage of the concrete by evaporation of mixing water in contact with dry air",
+        "Settlement of foundations due to progressive swelling of clays located beneath the raft",
+        "Accelerated carbonation of concrete by deep penetration of atmospheric CO₂ into the cement matrix"
+      ],
+      "c": 0,
+      "e": "AAR (e.g., opal, certain cherts) produces a siliceous gel that swells in the presence of moisture, cracking the concrete from within — a crucial diagnostic issue for civil structures."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 29,
+      "uid": "en-13-030",
+      "q": "A geotechnical investigation program for a 5,000 m² building must include:",
+      "opts": [
+        "A program fixed at one borehole per floor, regardless of ground and loads",
+        "A program adapted to geology, footprint, loads and project risks",
+        "A program limited to the analysis of aerial photographs and the land register",
+        "Boreholes every 100 m² systematically, regardless of local geological context"
+      ],
+      "c": 1,
+      "e": "A universal borehole count cannot be specified from building area alone. Investigation objectives determine methods, depth and distribution."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 33,
+      "uid": "en-13-034",
+      "q": "Since the tensile strength of rocks is ~10× lower than their compressive strength, underground excavations manage this through:",
+      "opts": [
+        "Heating of the rock mass, which turns compressive stresses into tensile stresses",
+        "Increasing the tunnel cross-section, to reduce tensile stresses at the wall",
+        "Using weaker explosive charges, to limit damage to the surrounding rock mass",
+        "Support systems that convert tensile stresses into compressive stresses"
+      ],
+      "c": 3,
+      "e": "Rocks (granite, limestone) have Tc ≈ Rc/10. Underground excavations use support to place the crown in compression and avoid tensile failure. Detail: Support systems (bolts, shotcrete) that convert tensile stresses into compressive stresses."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 36,
+      "uid": "en-13-037",
+      "q": "Soil-structure interaction (SSI) is particularly important for:",
+      "opts": [
+        "Structures resting on rock assumed to be rigid",
+        "Structures whose response depends on ground deformation",
+        "Light buildings whose loads barely deform the soil",
+        "Temporary structures removed before settlement occurs"
+      ],
+      "c": 1,
+      "e": "SSI shows that the rigid structure and the deformable soil interact — foundations on soft clay can redistribute loads in ways not predicted by an uncoupled analysis."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 38,
+      "uid": "en-13-039",
+      "q": "The concept of a pile's zone of influence means that:",
+      "opts": [
+        "The pile shields the surrounding soil, unloading neighboring piles",
+        "The zone of influence is identical for all soil types, sandy or clayey",
+        "The pile changes stresses in surrounding soil, affecting neighboring piles",
+        "The pile densifies the soil below its tip, lifting neighboring piles"
+      ],
+      "c": 2,
+      "e": "Pile group interactions (group efficiency factor η) reduce unit bearing capacity — this must be systematically accounted for in pile networks."
+    },
     {
       "uid": "en-13-051",
       "q": "The Atterberg limits (liquid limit wL and plastic limit wP) make it possible to determine:",
@@ -1820,6 +1534,201 @@ QDB_EN[13] = {
   ],
   "3": [
     {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 10,
+      "uid": "en-13-011",
+      "q": "The total oedometric settlement of a clay layer is calculated by:",
+      "opts": [
+        "Δh = k × H × i, where k is permeability, H the layer thickness, and i the hydraulic gradient",
+        "Δh = E × σ / H, where E is Young's modulus, σ the applied stress, and H the layer thickness",
+        "Δh = (Cc/(1+e₀)) × H × log(σ'f/σ'₀) for a normally consolidated clay",
+        "Δh = Cu × H / E, where Cu is undrained cohesion, H thickness, and E the soil's Young's modulus"
+      ],
+      "c": 2,
+      "e": "Cc is the compression index, e₀ the initial void ratio, H the thickness, σ'₀ the initial effective stress, and σ'f the final effective stress."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 11,
+      "uid": "en-13-012",
+      "q": "The at-rest earth pressure coefficient K₀ for a normally consolidated soil is:",
+      "opts": [
+        "K₀ = 1 − sin(φ'), an empirical Jaky formula valid for normally consolidated soils",
+        "K₀ = 1 for all soils, regardless of their stress history or friction angle",
+        "K₀ = tan²(45−φ'/2), a formula used for Rankine's active earth pressure coefficient",
+        "K₀ = Cu / σ'v, the ratio of undrained cohesion to effective vertical stress"
+      ],
+      "c": 0,
+      "e": "Jaky's formula (1944) estimates K₀ ≈ 1 − sin(φ') for NC soils — fundamental for calculating earth pressure on retaining walls."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 13,
+      "uid": "en-13-014",
+      "q": "The finite element method (FEM) in geotechnics allows one to:",
+      "opts": [
+        "The age and origin of the deposits crossed",
+        "Replace laboratory testing with a purely theoretical simulation of soil behavior",
+        "The mineral composition of clays",
+        "Calculate deformations and stresses in complex media with nonlinear laws"
+      ],
+      "c": 3,
+      "e": "FEM (software such as Plaxis, Abaqus, Phase2) is indispensable for coupled problems (deformation-consolidation) and complex geometries."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 15,
+      "uid": "en-13-016",
+      "q": "The CU triaxial test with pore pressure measurement gives:",
+      "opts": [
+        "Compressibility parameters under drained conditions, from oedometer settlement measurements",
+        "The total-stress parameters c and φ, obtained without pore pressure measurement",
+        "Effective-stress strength parameters using pore-pressure measurements",
+        "The soil permeability, deduced from the observed consolidation time during the test"
+      ],
+      "c": 2,
+      "e": "In a consolidated-undrained test, pore-pressure measurements allow effective-stress interpretation. The B coefficient notably checks saturation; it is not the main shear-strength result."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 16,
+      "uid": "en-13-017",
+      "q": "Site seismic response amplifies waves as a function of:",
+      "opts": [
+        "The ratio between building height and street width in dense urban districts",
+        "The impedance contrast (ρ×Vs) between the rock substratum and the overlying loose deposits",
+        "Reducing S-wave amplitude by energy dissipation in the loose deposits",
+        "Being independent of the depth of the deposits and the nature of the rock substratum"
+      ],
+      "c": 1,
+      "e": "Maximum seismic amplification occurs at the fundamental frequency f₀ = Vs/4H — catastrophic when f₀ coincides with the natural frequency of structures."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 21,
+      "uid": "en-13-022",
+      "q": "The safety factor of a slope by the simplified Bishop method is calculated by:",
+      "opts": [
+        "Neglecting all interslice forces, as in the Fellenius method",
+        "By a rigid block sliding on an inclined plane whose basal friction is neglected",
+        "By the ratio of slope height to the water-table depth measured in boreholes",
+        "Balancing resisting and driving forces on slices, with interslice forces"
+      ],
+      "c": 3,
+      "e": "Simplified Bishop (1955) assumes zero horizontal interslice forces — widely used because it gives accurate FS values for circular failures."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 22,
+      "uid": "en-13-023",
+      "q": "Secondary consolidation (creep) of organic soils is characterized by:",
+      "opts": [
+        "Instantaneous settlement under load, occurring without dissipation of pore pressure",
+        "Volumetric expansion under load, contrary to the normal behavior of compressible soils",
+        "Continuous settlement after dissipation of excess pore pressure, described by the coefficient Cα",
+        "Rapid swelling as pore pressure rises, described by the coefficient Cv"
+      ],
+      "c": 2,
+      "e": "Cα = Δe / Δlog(t) — for peats and organic clays, secondary consolidation can exceed primary consolidation and continue for decades."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 23,
+      "uid": "en-13-024",
+      "q": "The observational method in geotechnics (Peck 1969) consists of:",
+      "opts": [
+        "Fix the design before works begin, then check compliance by measurements once the structure is delivered",
+        "Observe neighboring structures already built and copy their dimensions without site investigation",
+        "Adapting the design during construction based on monitoring measurements and predefined scenarios",
+        "Observing without modifying the project, even if measurements reveal unfavorable behavior"
+      ],
+      "c": 2,
+      "e": "The observational method (EC7) is suited to situations of high geological uncertainty — it requires predefined contingency plans for each unfavorable scenario."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 24,
+      "uid": "en-13-025",
+      "q": "Shear-wave velocity Vs is measured in situ by:",
+      "opts": [
+        "Proctor, CBR, Los Angeles, and Micro-Deval tests",
+        "MASW, SCPT, cross-hole, and PS-logging tests in boreholes",
+        "The pressuremeter test, which measures deformability but not wave velocity",
+        "The Lefranc permeability test, carried out under variable or constant head"
+      ],
+      "c": 1,
+      "e": "Vs is fundamental for assessing liquefaction risk, seismic amplification, and site classification (EC8: Class A to E based on Vs,30). Detail: MASW (surface wave), SCPT (downhole), cross-hole, and PS-logging tests in boreholes."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 25,
+      "uid": "en-13-026",
+      "q": "The quick clay phenomenon in Nordic countries is due to:",
+      "opts": [
+        "Deposition of windblown sand in peat bogs, increasing the stiffness of the soil during thaw",
+        "A high carbonate content that weakens the flocculated structure of the clay",
+        "Post-glacial leaching of pore salt from marine clays, reducing their residual strength to nearly zero",
+        "A distinctive laminated structure inherited from the original glacio-lacustrine deposition"
+      ],
+      "c": 2,
+      "e": "Quick clays (e.g., Rissa 1978) have a sensitivity St > 30 — when lightly disturbed, they liquefy spontaneously (strength: 50 kPa → <1 kPa)."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 26,
+      "uid": "en-13-027",
+      "q": "Shotcrete used for tunnel support is designed according to:",
+      "opts": [
+        "Age, fossil content and depositional setting of the ground, together with the regional map",
+        "Expected loads, deformations and failure mechanisms, together with rock-mass characteristics",
+        "Tunnel length, expected traffic and vehicle speed, together with the highway code",
+        "Desired color, roughness and lighting of the facing, together with lining characteristics"
+      ],
+      "c": 1,
+      "e": "RMR and Q can guide preliminary sizing. Design must also check strength, deformation, adhesion and construction conditions."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 30,
+      "uid": "en-13-031",
+      "q": "Winkler's theory of beams on an elastic foundation models:",
+      "opts": [
+        "The soil as a continuous elastic half-space, where deformation at a point depends on the entire surrounding stress field",
+        "Soil failure discretized into coupled three-dimensional finite element meshes",
+        "The compaction of embankments in successive lifts, unrelated to the elastic response of soil under a loaded foundation",
+        "The soil as a bed of independent springs characterized by a modulus of subgrade reaction ks"
+      ],
+      "c": 3,
+      "e": "The modulus of subgrade reaction ks (kN/m³) = pressure/settlement. Winkler ignores the coupling between points of soil, unlike the Pasternak model or FEM."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 39,
+      "uid": "en-13-040",
+      "q": "The alkali-aggregate reactivity coefficient can be evaluated by:",
+      "opts": [
+        "Expansion tests on mortar and concrete",
+        "Measurements of the flow rate and temperature of fresh concrete",
+        "The free expansion test, carried out without confinement or temperature control",
+        "Shear tests on the foundation soil and on the reinforcement"
+      ],
+      "c": 0,
+      "e": "The combination of the accelerated test (rapid detection) and the performance test (confirmation) is recommended for evaluating the reactive potential of aggregates under current standards."
+    },
+    {
       "uid": "en-13-061",
       "q": "Bieniawski's RMR (Rock Mass Rating) classification notably incorporates:",
       "opts": [
@@ -1941,6 +1850,96 @@ QDB_EN[13] = {
     }
   ],
   "4": [
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 27,
+      "uid": "en-13-028",
+      "q": "Newmark analysis for co-seismic landslides calculates:",
+      "opts": [
+        "The shear stress at failure, independent of the applied seismic acceleration",
+        "The volume of the unstable mass by multiplying earthquake magnitude by epicentral distance",
+        "Accumulated sliding displacement above a critical acceleration",
+        "The water saturation at the time of failure, unrelated to the earthquake's acceleration"
+      ],
+      "c": 2,
+      "e": "Ac = g × (tan φ' − tan α) for a simple dry slope. Newmark displacement predicts whether the slide will be shallow or catastrophic."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 31,
+      "uid": "en-13-032",
+      "q": "The rheology of clays under cyclic loading (geotechnical fatigue) is critical for:",
+      "opts": [
+        "Temporary structures loaded once, including excavation props",
+        "Structures repeatedly loaded, including offshore foundations",
+        "Old embankments whose consolidation ended long ago",
+        "Foundations on sound granite under permanent load"
+      ],
+      "c": 1,
+      "e": "Offshore wind turbines apply ~10⁷–10⁸ load cycles — cyclic fatigue of clays can reduce strength and cause non-classical cumulative settlement."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 32,
+      "uid": "en-13-033",
+      "q": "The Material Point Method (MPM) numerical approach is used in geotechnics for:",
+      "opts": [
+        "Large material movements and deformations",
+        "Slow flow in confined aquifers",
+        "Replacing laboratory tests with a purely numerical simulation of behavior",
+        "Modeling the permeability of fractured rocks from their fracture network"
+      ],
+      "c": 0,
+      "e": "MPM combines the advantages of Lagrangian methods (particle tracking) and Eulerian methods (fixed mesh) — ideal for large-deformation problems."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 34,
+      "uid": "en-13-035",
+      "q": "The Hoek-Brown criterion for rock mass strength is:",
+      "opts": [
+        "σ'₁ = σ'₃ − σci × (mb × σ'₃/σci − s)^a, where mb, s, a depend on rock-mass temperature",
+        "σ'₁ = σ'₃ + σci × (mb × σ'₃/σci + s)^a, where mb, s, a depend on rock mass quality (GSI)",
+        "The unconfined compressive strength of intact rock, measured in the laboratory on a specimen",
+        "A linear function of confining pressure, as in the Mohr-Coulomb criterion"
+      ],
+      "c": 1,
+      "e": "Hoek-Brown is nonlinear and suited to fractured rock masses — it is converted into equivalent Mohr-Coulomb parameters (c', φ') for practical calculations."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 35,
+      "uid": "en-13-036",
+      "q": "Real-time geotechnical monitoring by fiber optics (BOTDR) allows one to:",
+      "opts": [
+        "Measure soil permeability around the sensing fiber",
+        "Measure distributed deformation along the sensing fiber",
+        "Collect pore water along the sensing fiber",
+        "Determine clay mineralogy in contact with the fiber"
+      ],
+      "c": 1,
+      "e": "BOTDR metrology gives deformation profiles every 0.5–1 m over distances of 1–50 km — revolutionary for large linear structures."
+    },
+    {
+      "tid": 13,
+      "lvl": 0,
+      "idx": 37,
+      "uid": "en-13-038",
+      "q": "The Eurocode 7 reform (EC7 2024-2025) introduces as its main change:",
+      "opts": [
+        "The abandonment of limit-state design in favor of a purely deterministic approach",
+        "The elimination of partial factors, replaced by a single global safety factor",
+        "A simpler soil classification, reduced to two main categories",
+        "Better consideration of reliability and ground conditions"
+      ],
+      "c": 3,
+      "e": "EC7 rev. 2024-2025 strengthens the probabilistic approach, simplifies the design approaches (from 3 to 2), and improves the handling of geological uncertainty."
+    },
     {
       "uid": "en-13-071",
       "q": "In Barton's Q-system (NGI), the ratio Jr/Ja represents:",

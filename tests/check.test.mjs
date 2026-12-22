@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { answerCues, validateBanks } from '../scripts/check.mjs';
+import { answerCues, validateBanks, exerciseErrors } from '../scripts/check.mjs';
 
 function fixture() {
   return Object.fromEntries(['fr', 'en'].map((lang) => [lang, { 0: { 0: [{
@@ -65,4 +65,13 @@ test('mesure les indices de longueur et de parenthèses', () => {
   const cues = answerCues({ opts: ['Une réponse bien plus longue (détail)', 'B', 'C', 'D'], c: 0 }, 'fr');
   assert.equal(cues.longueur, 1);
   assert.equal(cues.parenthèses, 1);
+});
+
+test('un exercice sans formule, sans variable ou avec des doublons est refusé', () => {
+  const num = { type: 'num', unit: 'm', jeux: [{ a: 2 }], calc: ({ a }) => a * 3, tpl: ['{a} m ?', '{r}'] };
+  assert.deepEqual(exerciseErrors(num), []);
+  assert.match(exerciseErrors({ ...num, tpl: ['{b} m ?', '{r}'] })[0], /variable non définie/);
+  assert.match(exerciseErrors({ ...num, calc: () => NaN })[0], /résultat inutilisable/);
+  assert.match(exerciseErrors({ type: 'ordre', items: ['a', 'b', 'a'] })[0], /distincts/);
+  assert.match(exerciseErrors({ type: 'assoc', pairs: [['a', '1'], ['b', '2'], ['c', '1']] })[0], /paires/);
 });

@@ -5,6 +5,8 @@ Ouvrir index.html avec ses dossiers voisins ou lancer `python3 -m http.server 80
 ## Modifier le contenu
 
 - `data/questions/` contient un fichier par thème. Les clés 0 à 4 représentent les niveaux. Chaque entrée possède un identifiant uid unique et permanent, à conserver lors des modifications. Elle contient la question `q`, les propositions `opts`, l'indice de la réponse `c` (0 pour A) et l'explication `e`. Les banques QDB et QDB_EN correspondent au français et à l'anglais.
+- `data/exercices.js` contient les questions sur figure, les calculs, les remises en ordre et les associations, dans les deux langues. `js/formats.js` les ajoute aux banques au chargement : ils passent donc aussi dans les quiz, l'examen, la révision espacée et l'historique. Le format de chaque entrée est décrit en tête de fichier. Un calcul tire ses valeurs dans `jeux` ; la réponse est acceptée dans la tolérance `tol`.
+- `js/figures.js` dessine les figures en SVG. Ce sont des schémas, pas des photographies.
 - `data/` et `langues/en/` regroupent les autres ressources. Conserver les identifiants de thème pour la progression existante.
 - `js/` contient les fonctionnalités. Les scripts classiques sont chargés dans l'ordre indiqué par index.html.
 - `css/style.css` regroupe le style, le mode sombre et les adaptations mobiles.
@@ -15,9 +17,9 @@ Depuis la racine, lancer `python3 build.py` après chaque modification. Inclure 
 
 ## Contrôles automatiques
 
-GitHub Actions lance le workflow **Vérifier le quiz** à chaque push et pull request, ainsi que manuellement depuis l’onglet Actions. Il vérifie la banque française et anglaise, les identifiants uniques, les quatre propositions distinctes et non vides, l’indice correct, les énoncés et explications, les thèmes et niveaux, le chargement des fichiers de questions, la syntaxe des scripts et la construction du fichier autonome. Il refuse aussi un énoncé répété dans une langue et les indices de forme qui trahissent la bonne réponse : ponctuation finale isolée ou mots absolus (« uniquement », « jamais »…) dans les trois distracteurs. Un distracteur contenant un mot absolu et une bonne réponse nettement plus longue que les distracteurs sont refusés ; les parenthèses isolées sont plafonnées par `CUE_LIMITS` dans `scripts/check.mjs`, à abaisser après chaque lot de réécriture. Il échoue également si `assets.js` n’a pas été régénéré après une modification.
+GitHub Actions lance le workflow **Vérifier le quiz** à chaque push et pull request, ainsi que manuellement depuis l’onglet Actions. Il vérifie la banque française et anglaise, les identifiants uniques, les quatre propositions distinctes et non vides, l’indice correct, les énoncés et explications, les thèmes et niveaux, le chargement des fichiers de questions, la syntaxe des scripts et la construction du fichier autonome. Il refuse aussi un énoncé répété dans une langue et les indices de forme qui trahissent la bonne réponse : ponctuation finale isolée ou mots absolus (« uniquement », « jamais »…) dans les trois distracteurs. Chaque thème doit offrir au moins dix questions par niveau dans les deux langues, et chaque exercice doit donner un résultat exploitable pour toutes ses valeurs. Un distracteur contenant un mot absolu et une bonne réponse nettement plus longue que les distracteurs sont refusés ; les parenthèses isolées sont plafonnées par `CUE_LIMITS` dans `scripts/check.mjs`, à abaisser après chaque lot de réécriture. Il échoue également si `assets.js` n’a pas été régénéré après une modification.
 
-Une seconde tâche ouvre le site dans Chromium et teste le quiz, l’examen, l’historique des erreurs et la sauvegarde (`tests/navigateur/`). Ces tests utilisent Playwright, qui n’est pas une dépendance du site :
+Une seconde tâche ouvre le site dans Chromium et teste le quiz, tous les exercices, l’examen, l’historique des erreurs et la sauvegarde (`tests/navigateur/`). Ces tests utilisent Playwright, qui n’est pas une dépendance du site :
 
 ```sh
 npm install --no-save playwright@1.63.0

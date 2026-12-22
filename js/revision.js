@@ -5,13 +5,11 @@ function addError(q, wrong, tid, lvl) {
   const previous = state.errors.find(same);
   state.errors = state.errors.filter((e) => !same(e));
   state.errors.unshift({
-    uid: q.uid,
-    q: q.q,
-    opts: q.opts,
-    c: q.c !== undefined ? q.c : q.correct,
+    ...q,
+    c: q.c ?? q.correct,
     e: q.e || q.expl || "",
-    wrong,
-    wrongText: q.opts[wrong],
+    wrong: q.type ? -1 : wrong,
+    wrongText: answerText(q, wrong),
     tid,
     lvl,
     ts: Date.now(),
@@ -27,9 +25,14 @@ function removeError(q) {
 // à l'uid. Ne pas les enregistrer permet un historique sans limite de nombre.
 function compactError(error) {
   if (!error.uid || error.orphan) return error;
-  const { uid, tid, lvl, ts, n } = error;
+  // vals : valeurs tirées pour un calcul, sans lesquelles l'énoncé changerait.
+  const { uid, tid, lvl, ts, n, vals } = error;
   const wrongText = error.wrongText ?? error.opts?.[error.wrong];
-  return { uid, wrongText, tid, lvl, ts, n };
+  return { uid, wrongText, tid, lvl, ts, n, vals };
+}
+// Un calcul raté contient un texte saisi par l'utilisateur ou lu dans un import.
+function escapeText(text) {
+  return String(text).replace(/[&<>"]/g, (ch) => `&#${ch.charCodeAt(0)};`);
 }
 const ERRORS_PAGE = 50;
 function buildErrors(limit = ERRORS_PAGE) {
@@ -52,9 +55,9 @@ function buildErrors(limit = ERRORS_PAGE) {
 <div class="err-item">
 <div class="ei-q">
 <strong>${THEMES[e.tid]?.icon || ""} ${THEMES[e.tid]?.name || (en ? "Topic " : "Thème ") + e.tid}</strong><br>
-${e.q}<br>
-<span style="color:var(--wrong);font-size:.72rem">✗ ${en ? "Your answer: " : "Votre réponse : "}${e.opts[e.wrong] || e.wrongText || "?"}</span><br>
-<span style="color:var(--correct);font-size:.72rem">✓ ${en ? "Correct answer: " : "Bonne réponse : "}${e.opts[e.c] || "?"}</span>
+${questionHTML(e)}<br>
+<span style="color:var(--wrong);font-size:.72rem">✗ ${en ? "Your answer: " : "Votre réponse : "}${escapeText(e.wrongText || e.opts?.[e.wrong] || "?")}</span><br>
+<span style="color:var(--correct);font-size:.72rem">✓ ${en ? "Correct answer: " : "Bonne réponse : "}${correctText(e)}</span>
 ${e.e ? `<br><span style="font-size:.71rem;color:var(--muted);font-style:italic">${e.e}</span>` : ""}
 </div>
 <div class="ei-meta">${LEVELS[e.lvl]?.name || "?"}<br><span style="font-size:.58rem">${new Date(e.ts).toLocaleDateString(en ? "en-GB" : "fr-FR")}</span>${e.n > 1 ? `<br><span class="ei-count">${en ? `missed ${e.n} times` : `ratée ${e.n} fois`}</span>` : ""}</div>
@@ -78,15 +81,7 @@ function startErrorQuiz() {
   }
   const qs = shuf(state.errors)
     .slice(0, 15)
-    .map((e) => ({
-      uid: e.uid,
-      q: e.q,
-      opts: e.opts,
-      c: e.c,
-      e: e.e,
-      tid: e.tid,
-      lvl: e.lvl,
-    }));
+    .map(({ wrong, wrongText, ts, n, ...q }) => q);
   startQuizWith(qs, "errors", "📜 Révision des erreurs", "Révision erreurs");
 }
 function clearErrors() {
@@ -120,7 +115,7 @@ function restoreQuestionHistory() {
   for (const error of state.errors) {
     if (error.uid) continue;
     const match = questions.find(
-      (q) => q.q === error.q && q.opts.every((o, i) => o === error.opts?.[i]),
+      (q) => q.q === error.q && q.opts?.every((o, i) => o === error.opts?.[i]),
     );
     if (match)
       Object.assign(error, { uid: match.uid, tid: match.tid, lvl: match.lvl });
@@ -135,6 +130,10 @@ function restoreQuestionHistory() {
       return Array.isArray(error.opts) ? [{ ...error, orphan: true }] : [];
     const chosen = error.wrongText ?? error.opts?.[error.wrong];
     if (!chosen) return [];
+    if (current.type) {
+      const same = error.vals && current.type === "num" ? instantiate(current, error.vals) : current;
+      return [{ ...error, ...same, wrong: -1, wrongText: chosen }];
+    }
     const wrong = current.opts.findIndex((o) => sameOption(o, chosen));
     // Une réponse devenue correcte ne doit plus alimenter la révision.
     if (wrong === current.c) return [];

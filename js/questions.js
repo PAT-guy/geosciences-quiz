@@ -8,6 +8,9 @@ function shuf(items) {
 }
 
 function shuffleOptions(question) {
+  if (question.type) return prepareExercise(question);
+  // Les propositions qui renvoient à des repères de la figure restent en ordre.
+  if (question.fixe) return question;
   const correct = question.c ?? question.correct;
   const order = shuf(question.opts.map((_, index) => index));
   return {

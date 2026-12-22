@@ -590,7 +590,7 @@ QDB[5] = {
         "Les LNAPL, plus denses que l’eau, s’accumulent à la base de l’aquifère"
       ],
       "c": 2,
-      "e": "Les LNAPL, moins denses que l'eau, flottent à la surface de la nappe et forment une « lentille » de contamination à l'interface eau-air. LNAPL (ρ<eau) : s'accumulent au niveau de la nappe phréatique, fluctuent avec elle, et se dissolvent lentement contaminant la nappe."
+      "e": "Les LNAPL, moins denses que l'eau, flottent à la surface de la nappe et forment une « lentille » de contamination à l'interface eau-air. LNAPL (ρ < eau) : s'accumulent au niveau de la nappe phréatique, fluctuent avec elle, et se dissolvent lentement contaminant la nappe."
     },
     {
       "uid": "fr-05-050",
@@ -1710,7 +1710,7 @@ QDB_EN[5] = {
         "LNAPLs, denser than water, accumulate at the base of the aquifer"
       ],
       "c": 2,
-      "e": "LNAPLs, less dense than water, float on the surface of the water table and form a contamination 'lens' at the water-air interface. LNAPLs (ρ<water): accumulate at the water table, fluctuate with it, and slowly dissolve, contaminating the aquifer."
+      "e": "LNAPLs, less dense than water, float on the surface of the water table and form a contamination 'lens' at the water-air interface. LNAPLs (ρ < water): accumulate at the water table, fluctuate with it, and slowly dissolve, contaminating the aquifer."
     },
     {
       "tid": 5,
