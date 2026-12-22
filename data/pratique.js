@@ -246,5 +246,119 @@ const EQUIPMENT_DETAILS = {
         "Evaluate classification with points independent of training data. Examine errors by class and positional offsets. Pixel size describes spatial sampling, while map accuracy requires validation."
       ]
     ]
+  },
+  "0": {
+    "fr": [
+      [
+        "Choisir les tests",
+        "Une loupe ×10 montre les faces, le clivage et les inclusions visibles. Des pointes de dureté et une plaquette de verre permettent des comparaisons de rayure. Une porcelaine non émaillée révèle le trait de certains minéraux."
+      ],
+      [
+        "Lire une rayure",
+        "Tester une surface fraîche, essuyer la poudre puis vérifier le sillon à la loupe. Un minéral qui raye la calcite mais est rayé par la fluorine a une dureté comprise entre 3 et 4 sur l’échelle de Mohs."
+      ],
+      [
+        "Distinguer couleur et trait",
+        "La couleur concerne l’échantillon massif. Le trait est la couleur de sa poudre. Une hématite noire ou grise peut ainsi donner un trait brun rouge. La porcelaine convient surtout aux minéraux plus tendres que la plaque."
+      ],
+      [
+        "Confirmer au laboratoire",
+        "La diffraction des rayons X permet d’identifier des phases cristallines. La préparation, les orientations préférentielles et les mélanges influencent le diffractogramme. Combiner les pics caractéristiques et la composition chimique plutôt qu’un seul pic."
+      ]
+    ],
+    "en": [
+      [
+        "Choose tests",
+        "A 10× lens reveals faces, cleavage and visible inclusions. Hardness picks and a glass plate support scratch comparisons. Unglazed porcelain reveals the streak of some minerals."
+      ],
+      [
+        "Read a scratch",
+        "Test a fresh surface, wipe off powder and check the groove with a lens. A mineral scratching calcite but scratched by fluorite has Mohs hardness between 3 and 4."
+      ],
+      [
+        "Distinguish colour and streak",
+        "Colour describes the bulk specimen. Streak is the colour of its powder. Black or grey hematite can leave a reddish-brown streak. Porcelain works mainly for minerals softer than the plate."
+      ],
+      [
+        "Confirm in the laboratory",
+        "X-ray diffraction identifies crystalline phases. Preparation, preferred orientation and mixtures affect the diffractogram. Combine characteristic peaks and chemical composition rather than relying on one peak."
+      ]
+    ]
+  },
+  "11": {
+    "fr": [
+      [
+        "Choisir la granulométrie",
+        "Le tamisage convient aux grains pouvant être séparés par des mailles. Pour les fractions fines, la sédimentation ou la diffraction laser apportent des distributions dépendant de leurs hypothèses physiques. Choisir selon la taille attendue et la question posée."
+      ],
+      [
+        "Contrôler le tamisage",
+        "Sécher et peser selon un protocole compatible avec le matériau. Peser chaque fraction retenue et le fond collecteur. Pour 200 g initiaux et 198 g retrouvés, la perte vaut 1 %. Rechercher sa cause avant de comparer des échantillons."
+      ],
+      [
+        "Lire une distribution",
+        "Si 30 % de la masse passe à 0,25 mm et 70 % passe à 0,50 mm, le diamètre médian se trouve entre ces deux mailles. Une estimation plus précise exige une interpolation explicitée ou davantage de mesures."
+      ],
+      [
+        "Comparer les méthodes",
+        "Un diamètre laser correspond à un diamètre équivalent issu d’un modèle optique. Un diamètre de sédimentation dépend de la vitesse de chute et des hypothèses de forme et de densité. Les résultats peuvent donc différer pour des particules argileuses en feuillets."
+      ]
+    ],
+    "en": [
+      [
+        "Choose grain-size analysis",
+        "Sieving suits grains separable by mesh openings. For fine fractions, settling methods or laser diffraction provide distributions based on their physical assumptions. Choose according to expected size and the investigation objective."
+      ],
+      [
+        "Check sieving",
+        "Dry and weigh using a material-appropriate protocol. Weigh each retained fraction and the collecting pan. Starting with 200 g and recovering 198 g gives 1% loss. Investigate before comparing samples."
+      ],
+      [
+        "Read a distribution",
+        "If 30% by mass passes 0.25 mm and 70% passes 0.50 mm, median diameter lies between those openings. A more precise estimate requires explicit interpolation or additional measurements."
+      ],
+      [
+        "Compare methods",
+        "Laser diameter is an equivalent diameter derived from an optical model. Settling diameter depends on fall velocity and assumptions about shape and density. Results can therefore differ for platy clay particles."
+      ]
+    ]
+  },
+  "12": {
+    "fr": [
+      [
+        "Choisir une analyse",
+        "Une XRF portable fournit rapidement des teneurs élémentaires sur le terrain. Une analyse en laboratoire après préparation représentative permet de contrôler les résultats. Le choix dépend des éléments ciblés, de la matrice et des limites de quantification."
+      ],
+      [
+        "Préserver la représentativité",
+        "Documenter l’emplacement, le volume prélevé et la méthode d’échantillonnage. Réduire et homogénéiser l’échantillon selon le protocole. Une mesure sur un cristal riche en métal peut dépasser fortement la teneur moyenne de la roche."
+      ],
+      [
+        "Vérifier une teneur",
+        "Une teneur de 0,8 % de cuivre représente 8 kg de cuivre contenu par tonne de roche. Avec une récupération métallurgique hypothétique de 85 %, cela donne 6,8 kg récupérés. Distinguer les hypothèses du calcul et les performances réellement mesurées."
+      ],
+      [
+        "Contrôler la qualité",
+        "Insérer des blancs pour suivre les contaminations, des matériaux de référence pour vérifier la justesse et des duplicatas pour apprécier la répétabilité. Examiner les résultats avant d’interpoler les teneurs dans un modèle de gisement."
+      ]
+    ],
+    "en": [
+      [
+        "Choose an analysis",
+        "Portable XRF rapidly measures elemental concentrations in the field. Laboratory analysis after representative preparation provides a check. Selection depends on target elements, matrix and quantification limits."
+      ],
+      [
+        "Preserve representativeness",
+        "Document location, sampled volume and sampling method. Reduce and homogenize material according to the protocol. A reading on a metal-rich crystal can greatly exceed average rock grade."
+      ],
+      [
+        "Check a grade",
+        "A copper grade of 0.8% represents 8 kg contained copper per tonne of rock. At a hypothetical metallurgical recovery of 85%, recovered copper is 6.8 kg. Distinguish calculation assumptions from measured performance."
+      ],
+      [
+        "Check quality",
+        "Insert blanks to monitor contamination, reference materials to check accuracy and duplicates to assess repeatability. Review these results before interpolating grades into a deposit model."
+      ]
+    ]
   }
 };
