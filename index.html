@@ -541,35 +541,33 @@
   <div id="s-map" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">🗺</div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Carte des gisements</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement, à valider avec l'équipe pédagogique d'UniLaSalle Beauvais.</p></div></div>
   <div id="s-schemas" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">📐</div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Schémas de cours</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement — les schémas de cours seront ajoutés après validation par les enseignants de géosciences d'UniLaSalle Beauvais.</p></div></div>
   <div id="s-about" style="display:none">
-  <button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">ℹ️ À propos</h2>
+  <button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg> <span>À propos</span></h2>
 
   <div style="background:var(--surface-dark);color:var(--text-on-dark);padding:20px 22px;margin-bottom:16px;border-radius:12px">
     <div style="font-size:.75rem;color:rgba(242,236,224,.8);text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px;font-family:var(--sans)">GéoSciences Quiz · v3.3</div>
     <div style="font-family:var(--serif);font-size:1.15rem;color:var(--gold-lt);margin-bottom:8px">Ressource pédagogique libre pour les géosciences</div>
-    <div style="font-size:.87rem;color:rgba(242,236,224,.8);line-height:1.65">Conçu pour les étudiants de l’école UniLaSalle Beauvais — formation géosciences et ingénierie du sous-sol.</div>
+    <div style="font-size:.87rem;color:rgba(242,236,224,.8);line-height:1.65">Conçu pour les étudiants de l’école UniLaSalle Beauvais, formation géosciences et ingénierie du sous-sol.</div>
   </div>
 
   <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-bottom:16px">
     <div class="card">
       <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600"><svg class="ico" aria-hidden="true"><use href="#i-economy"/></svg> Contenu</div>
       <div style="display:flex;flex-direction:column;gap:5px;font-size:.87rem;color:var(--muted)">
-        <div style="display:flex;justify-content:space-between"><span>Thèmes de quiz</span><strong style="color:var(--ink);font-family:var(--sans)">22</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Questions</span><strong style="color:var(--ink);font-family:var(--sans)">1 715</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Niveaux par thème</span><strong style="color:var(--ink);font-family:var(--sans)">5</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Termes de glossaire</span><strong style="color:var(--ink);font-family:var(--sans)">181</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Minéraux</span><strong style="color:var(--ink);font-family:var(--sans)">100</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Roches</span><strong style="color:var(--ink);font-family:var(--sans)">44</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Fossiles guides</span><strong style="color:var(--ink);font-family:var(--sans)">72</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Métiers décrits</span><strong id="about-careers-count" style="color:var(--ink);font-family:var(--sans)">149</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Périodes stratigraphiques</span><strong style="color:var(--ink);font-family:var(--sans)">16</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Références bibliographiques</span><strong style="color:var(--ink);font-family:var(--sans)">130</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Thèmes de quiz</span><strong data-count="themes" style="color:var(--ink);font-family:var(--sans)"></strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Questions</span><strong data-count="questions" style="color:var(--ink);font-family:var(--sans)"></strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Niveaux par thème</span><strong data-count="levels" style="color:var(--ink);font-family:var(--sans)"></strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Termes de glossaire</span><strong data-count="glossary" style="color:var(--ink);font-family:var(--sans)"></strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Minéraux</span><strong data-count="minerals" style="color:var(--ink);font-family:var(--sans)"></strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Roches</span><strong data-count="rocks" style="color:var(--ink);font-family:var(--sans)"></strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Fossiles guides</span><strong data-count="fossils" style="color:var(--ink);font-family:var(--sans)"></strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Métiers décrits</span><strong data-count="careers" style="color:var(--ink);font-family:var(--sans)"></strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Périodes stratigraphiques</span><strong data-count="periods" style="color:var(--ink);font-family:var(--sans)"></strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Références bibliographiques</span><strong data-count="refs" style="color:var(--ink);font-family:var(--sans)"></strong></div>
       </div>
     </div>
     <div class="card">
       <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600"><svg class="ico" aria-hidden="true"><use href="#i-course"/></svg> Thèmes couverts</div>
-      <div style="font-size:.87rem;color:var(--muted);line-height:1.8">
-        Géologie générale · Pétrologie · Stratigraphie · Tectonique · Géomorphologie · Hydrogéologie · Géotechnique · Géochimie · Minéralogie · Paléontologie · Géophysique · Sédimentologie · Géologie structurale · Volcanologie · Géologie pétrolière · Hydrogéologie appliquée · Risques naturels · Cartographie &amp; SIG · Géologie planétaire · Méthodes terrain &amp; sécurité · Histoire de la géologie
-      </div>
+      <div id="about-themes" style="font-size:.87rem;color:var(--muted);line-height:1.8"></div>
     </div>
     <div class="card">
       <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600"><svg class="ico" aria-hidden="true"><use href="#i-scales"/></svg> Licence &amp; utilisation</div>
@@ -579,7 +577,7 @@
       </div>
       <div style="font-size:.87rem;color:var(--muted);line-height:1.65">
         <strong style="color:var(--ink)">Disponibilité</strong><br>
-        Fichier HTML auto-contenu — 100 % hors ligne, aucune installation requise, aucune donnée envoyée.
+        Gratuit et sans installation. Le site fonctionne aussi hors ligne après une première visite, et ta progression reste dans ton navigateur.
       </div>
     </div>
   </div>
@@ -587,7 +585,7 @@
   <div style="background:var(--cream);border-radius:12px;padding:16px 20px;margin-bottom:16px">
     <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600"><svg class="ico" aria-hidden="true"><use href="#i-warning"/></svg> Limites et avertissements</div>
     <div style="font-size:.87rem;color:var(--muted);line-height:1.7;display:flex;flex-direction:column;gap:6px">
-      <div><strong style="color:var(--ink)">Contenu :</strong> Les questions, fiches et définitions ont été rédigés de manière collaborative. Malgré le soin apporté, des erreurs ou approximations peuvent subsister. En cas de doute, se référer aux manuels de référence listés en bibliographie.</div>
+      <div><strong style="color:var(--ink)">Contenu :</strong> Les questions, fiches et définitions ont été rédigées de manière collaborative. Malgré le soin apporté, des erreurs ou approximations peuvent subsister. En cas de doute, se référer aux manuels de référence listés en bibliographie.</div>
       <div><strong style="color:var(--ink)">Quiz orientation :</strong> Le quiz d’orientation métiers est un outil d’exploration indicatif, pas un test psychométrique validé. Les profils de compatibilité sont basés sur des correspondances subjectives entre préférences déclarées et caractéristiques des métiers.</div>
       <div><strong style="color:var(--ink)">Progression :</strong> Les données de progression sont stockées localement dans votre navigateur (localStorage). Elles peuvent être perdues si vous effacez le cache ou changez d’appareil.</div>
     </div>

@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   } catch (e) {}
   try {
-    for (const id of ["home-careers-count", "careers-count", "ia-metiers-count", "about-careers-count"])
+    for (const id of ["home-careers-count", "careers-count", "ia-metiers-count"])
       document.getElementById(id).textContent = CAREERS.length;
     for (const id of ["ia-orientation-count", "orientation-count"])
       document.getElementById(id).textContent = CAREER_QUIZ_V2.questions.length;

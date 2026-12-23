@@ -369,12 +369,21 @@ window.FOSSILS_EN = [
     "img": "🦅"
   },
   {
+    "n": "Tabulate coral",
+    "traits": ["colony"],
+    "cat": "invertebrates",
+    "peri": "Ordovician–Permian (485–252 Ma)",
+    "zone": "Marine Paleozoic, shallow reefs",
+    "desc": "Colonial coral with adjoining polygonal corallites; radial septa reduced or absent. Major builder of Silurian-Devonian reefs alongside stromatoporoids. Died out in the Permian-Triassic extinction.",
+    "img": "🪸"
+  },
+  {
     "n": "Archaeocyathid",
     "traits": ["cone"],
     "cat": "invertebrates",
     "peri": "Cambrian 538-508 Ma",
     "zone": "Tethys Gondwana",
-    "desc": "Conical calcified sponge, the first reef-building organism. Index fossil of the Middle Cambrian.",
+    "desc": "Conical calcified sponge, the first reef-building organism. Index fossil of the Lower Cambrian.",
     "img": "🫙"
   },
   {
@@ -495,15 +504,6 @@ window.FOSSILS_EN = [
     "img": "🪱"
   },
   {
-    "n": "Palynomorph",
-    "traits": ["micro"],
-    "cat": "plants",
-    "peri": "Silurian-Present",
-    "zone": "Continental settings",
-    "desc": "Fossil spores and pollen. Biostratigraphic tool for the continental Paleozoic.",
-    "img": "🌿"
-  },
-  {
     "n": "Fossil ginkgo",
     "traits": ["plant"],
     "cat": "plants",
@@ -536,7 +536,7 @@ window.FOSSILS_EN = [
     "cat": "precambrian",
     "peri": "Ediacaran 580-538 Ma",
     "zone": "Worldwide",
-    "desc": "Multicellular organisms with frond-like or disc-like forms, lacking clear bilateral symmetry. Probably primitive echinoderms or an extinct group with no descendants.",
+    "desc": "Multicellular organisms with frond-like or disc-like forms, lacking clear bilateral symmetry. Affinities debated: possibly an extinct group with no descendants.",
     "img": "🌿"
   },
   {
@@ -628,15 +628,6 @@ window.FOSSILS_EN = [
     "zone": "Worldwide Paleozoic seas",
     "desc": "Marine organism with an operculate conical shell, lophotrochozoan affinities. Very abundant in the Lower Cambrian. Extinct at the Permian crisis.",
     "img": "🐚"
-  },
-  {
-    "n": "Acritarch",
-    "traits": ["micro"],
-    "cat": "algae",
-    "peri": "Precambrian-Present 1700 Ma",
-    "zone": "Pelagic marine settings",
-    "desc": "Organic cyst of a unicellular marine alga. Major biostratigraphic tool for the Proterozoic and Lower Paleozoic.",
-    "img": "🔬"
   },
   {
     "n": "Fossil dinoflagellate",

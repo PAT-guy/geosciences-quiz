@@ -1098,7 +1098,7 @@ QDB[2] = {
         "Abandon des données de puits, sans usage pour le stockage ou la chaleur"
       ],
       "c": 0,
-      "e": "Les compétences en subsurface (forage, sismique, modélisation de réservoir) sont directement transférables au CCS, à la géothermie EGS et au stockage H₂ — secteurs en forte croissance."
+      "e": "Les compétences sur le sous-sol (forage, sismique, modélisation de réservoir) sont directement transférables au CCS, à la géothermie EGS et au stockage H₂ — secteurs en forte croissance."
     },
     {
       "uid": "fr-02-092",

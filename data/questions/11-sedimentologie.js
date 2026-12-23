@@ -891,7 +891,7 @@ QDB[11] = {
         "Les variations du niveau marin mondial, d’origine climatique",
         "La dynamique interne du système de dépôt, sans forçage externe",
         "Les variations périodiques de l’orbite terrestre",
-        "Un artefact purement analytique lié à la résolution insuffisante des données de subsurface"
+        "Un artefact purement analytique lié à la résolution insuffisante des données de sous-sol"
       ],
       "c": 1,
       "e": "Contrairement aux contrôles allogéniques (externes : eustatisme, climat, tectonique), les processus autogéniques résultent de la dynamique propre du système sédimentaire (ex. avulsion de chenaux deltaïques, compensation de lobes), pouvant générer une cyclicité sans changement de forçage externe — un enjeu majeur d'interprétation en stratigraphie séquentielle haute résolution. Précision : La dynamique interne du système de dépôt (avulsion de chenal, migration de lobe), sans forçage externe."

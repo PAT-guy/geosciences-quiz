@@ -867,3 +867,44 @@ test('jeux : trois liens vers les jeux, dans un nouvel onglet', async (t) => {
     assert.equal(await link.getAttribute('target'), '_blank');
   }
 });
+
+test('le défi du jour change à minuit heure locale, et la série suit', async (t) => {
+  const context = await browser.newContext({ serviceWorkers: 'block', timezoneId: 'Europe/Paris' });
+  t.after(() => context.close());
+  const page = await context.newPage();
+  // 0 h 30 le 10 juillet à Paris : encore le 9 juillet en temps universel.
+  await page.clock.install({ time: new Date('2026-07-09T22:30:00Z') });
+  await page.goto(site);
+  const seen = await page.evaluate(() => {
+    state.daily = { streak: 4, lastDate: '2026-07-09', date: '2026-07-09', done: true };
+    const before = getDailyStreakStatus();
+    go('daily');
+    const open = document.getElementById('d-btn').style.display !== 'none';
+    document.getElementById('d-btn').onclick();
+    return { days: [dayKey(), dayKey(-1)], risk: before.atRisk, open, daily: state.daily };
+  });
+  assert.deepEqual(seen.days, ['2026-07-10', '2026-07-09']);
+  assert.ok(seen.risk && seen.open);
+  assert.equal(seen.daily.streak, 5);
+  assert.equal(seen.daily.lastDate, '2026-07-10');
+});
+
+test('la page À propos compte les vraies données, dans les deux langues', async (t) => {
+  for (const lang of ['fr', 'en']) {
+    const { page } = await open(t, { lang });
+    await page.waitForFunction((l) => state.lang === l, lang);
+    const { rows, questions, text } = await page.evaluate(() => {
+      go('about');
+      return {
+        rows: Object.fromEntries([...document.querySelectorAll('#s-about [data-count]')].map((e) => [e.dataset.count, Number(e.textContent.replace(/\D/g, ''))])),
+        questions: Object.values(QDB).flatMap((x) => Object.values(x)).flat().length,
+        text: document.getElementById('s-about').textContent,
+      };
+    });
+    assert.equal(Object.keys(rows).length, 10);
+    assert.ok(Object.values(rows).every((n) => n > 0));
+    assert.equal(rows.questions, questions);
+    assert.equal(rows.glossary, await page.evaluate(() => (window.GLOSSARY_FR || GLOSSARY).length));
+    if (lang === 'en') assert.doesNotMatch(text, /À propos|Contenu|Thèmes|Conçu|Disponibilité|Tu as/);
+  }
+});
