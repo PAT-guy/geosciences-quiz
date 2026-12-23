@@ -49,13 +49,12 @@ ${sec.items
 function renderTerrain() {
   const el = document.getElementById("terrain-content");
   if (!el) return;
-  const svgs = window.TERRAIN_SVGS || [];
   el.innerHTML = TERRAIN.map(
     (sec, i) => `
 <div style="margin-bottom:20px">
 <p class="sec-hdr" style="font-size:1.15rem">${sec.icon} ${sec.titre}</p>
 <div class="card">
-${svgs[i] || ""}
+${COURSE_DRAWINGS.field(i, sec.titre)}
 <ul style="padding-left:1.2em;margin:0">
 ${sec.items.map((item) => `<li style="font-size:.87rem;color:var(--muted);margin-bottom:7px;line-height:1.55">${item}</li>`).join("")}
 </ul>

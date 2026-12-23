@@ -2537,3 +2537,5 @@ select, input:not([type="checkbox"], [type="radio"], [type="range"]), .gloss-sea
 .sec-hdr + .sec-sub { margin-top: -6px; }
 .ia-btn.exercise-kind { flex-direction: column; justify-content: center; align-items: flex-start; gap: 4px; padding: 14px 16px; }
 .practice-art .gls-link { color: inherit; border-color: currentColor; }
+.course-fig { max-width: 620px; margin: 16px auto; border-radius: 12px; overflow: hidden; background: #12363c; }
+.course-fig svg { display: block; width: 100%; height: auto; }
