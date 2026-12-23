@@ -11,6 +11,8 @@ const COURSE_THEME_MAP = {
   hydrogeologie: 5,
   geophysique: 8,
   "teledetection-sig": 17,
+  sedimentologie: 11,
+  "geologie-structurale": 10,
 };
 // Couleur de chaque niveau de cours, repérée par la pastille des données.
 const LEVEL_COLORS = {

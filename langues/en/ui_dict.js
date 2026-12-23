@@ -105,7 +105,7 @@ window.UI_DICT = {
   "Cours, glossaire, minéraux, strati": "Courses, glossary, minerals, strat.",
   "Métiers et Orientation": "Careers and Orientation",
   "métiers, quiz de personnalité, économie": "careers, personality quiz, economy",
-  "métiers — filtrables et recherchables.": "careers — filterable and searchable.",
+  "métiers, à filtrer par domaine, études, cadre de travail ou thème de quiz.": "careers, to filter by field, education, setting or quiz theme.",
   "Explorer et aller plus loin": "Explore further",
   "Histoire, biblio, liens, associations": "History, bibliography, links, associations",
   "Filtrer :": "Filter:",
