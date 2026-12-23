@@ -10,11 +10,16 @@ const absolute = {
   fr: /(?<!\p{L})(uniquement|seule?s?|seulement|exclusivement|toujours|jamais|aucune?|totalement|entièrement|directement)(?!\p{L})/iu,
   en: /\b(only|solely|exclusively|always|never|no|none|any|entirely|completely|totally|directly|alone)\b/i,
 };
+// Tournures qui rendent souvent une proposition trop catégorique pour être vraie.
+const categorical = {
+  fr: /(?<!\p{L})(systématiquement|strictement|nécessairement|obligatoirement|quel(?:le)?s? que soi(?:en)?t)(?!\p{L})/iu,
+  en: /\b(systematically|strictly|necessarily|regardless of|invariably)\b/i,
+};
 // Indices de forme encore présents dans la banque. Ces plafonds ne doivent que
 // baisser : les réduire après chaque lot de réécriture.
 export const CUE_LIMITS = {
-  fr: { absolus: 0, parenthèses: 21, longueur: 0 },
-  en: { absolus: 0, parenthèses: 26, longueur: 0 },
+  fr: { absolus: 0, catégoriques: 0, parenthèses: 21, longueur: 0 },
+  en: { absolus: 0, catégoriques: 0, parenthèses: 26, longueur: 0 },
 };
 
 // En dessous de dix questions, un quiz de niveau serait plus court ou répétitif.
@@ -55,6 +60,7 @@ export function answerCues(question, language) {
     point: alone((o) => /[.;:]\s*$/.test(o)),
     troisAbsolus: !absolute[language].test(opts[c]) && others.every((o) => absolute[language].test(o)),
     absolus: others.filter((o) => absolute[language].test(o)).length,
+    catégoriques: others.filter((o) => categorical[language].test(o)).length,
     parenthèses: alone((o) => o.includes('(')) ? 1 : 0,
     longueur: opts[c].length > longest * 1.15 && opts[c].length - longest > 5 ? 1 : 0,
   };
@@ -68,7 +74,7 @@ export function validateBanks(banks, themeIds, levelIds, { minimum = 1, figures 
   for (const language of ['fr', 'en']) {
     const bank = banks[language];
     counts[language] = 0;
-    cues[language] = { absolus: 0, parenthèses: 0, longueur: 0 };
+    cues[language] = { absolus: 0, catégoriques: 0, parenthèses: 0, longueur: 0 };
     const stems = new Map();
     if (!bank || typeof bank !== 'object' || Array.isArray(bank)) {
       errors.push(`${language}: banque absente ou invalide`);
@@ -110,6 +116,8 @@ export function validateBanks(banks, themeIds, levelIds, { minimum = 1, figures 
           if (!nonempty(q.e)) errors.push(`${label}: explication absente`);
           // « 0<b<1 » serait lu comme une balise et tronquerait le texte affiché.
           if ([q.q, q.e, ...(q.opts ?? [])].some((text) => /<[a-z]/i.test(text))) errors.push(`${label}: « < » collé à une lettre, ajouter une espace`);
+          // Le site ne rend cliquable qu'une adresse https placée en fin d'explication.
+          if (/Source\s?:/.test(q.e) && !/Source\s?: https:\/\/\S+$/.test(q.e)) errors.push(`${label}: source à écrire « Source : https://… » en fin d'explication`);
           if (q.fig && !figures.includes(q.fig)) errors.push(`${label}: figure inconnue ${q.fig}`);
           if (q.type) {
             for (const error of exerciseErrors(q)) errors.push(`${label}: ${error}`);
@@ -137,6 +145,25 @@ export function validateBanks(banks, themeIds, levelIds, { minimum = 1, figures 
     }
   }
   return { errors, counts, cues };
+}
+
+// Un lien de cours doit viser une section existante et une question du même thème.
+export function courseLinkErrors(links, sheets, bank) {
+  const errors = [];
+  const linked = new Set();
+  for (const [tid, sections] of Object.entries(links)) {
+    const uids = new Set(Object.values(bank[tid] ?? {}).flatMap((questions) => Array.from(questions, (q) => q.uid)));
+    const html = Object.values(sheets[tid] ?? {}).join('');
+    for (const [title, list] of Object.entries(sections)) {
+      if (title && !html.includes(`<h4>${title}</h4>`)) errors.push(`lien de cours ${tid}: section introuvable « ${title} »`);
+      for (const uid of list) {
+        if (!uids.has(uid)) errors.push(`lien de cours ${tid}: question introuvable ${uid}`);
+        if (linked.has(uid)) errors.push(`lien de cours ${tid}: ${uid} reliée deux fois`);
+        linked.add(uid);
+      }
+    }
+  }
+  return errors;
 }
 
 export function checkProject() {
@@ -195,6 +222,12 @@ export function checkProject() {
   vm.runInContext('addExercises(EXERCICES, "en", QDB_EN)', exercises);
   const figures = vm.runInContext('Object.keys(FIGURES)', exercises);
   const result = validateBanks(banks, themeIds, levelIds, { minimum: MIN_PER_LEVEL, figures: Array.from(figures) });
+  for (const [language, folder, suffix] of [['fr', 'data', ''], ['en', 'langues/en', '_EN']]) {
+    const window = vm.createContext({});
+    window.window = window;
+    for (const file of ['fiches_v2', 'liens_cours']) vm.runInContext(read(`${folder}/${file}.js`), window, { timeout: 1000 });
+    result.errors.push(...courseLinkErrors(window[`COURSE_LINKS_${language.toUpperCase()}`], window[`FICHES_V2${suffix}`], banks[language]));
+  }
   for (const [language, limits] of Object.entries(CUE_LIMITS)) {
     for (const [cue, limit] of Object.entries(limits)) {
       const count = result.cues[language][cue];

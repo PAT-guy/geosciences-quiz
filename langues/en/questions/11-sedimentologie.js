@@ -272,7 +272,7 @@ QDB_EN[11] = {
       "opts": [
         "A gentle slope on the windward side and a steep slope on the leeward side",
         "A steep slope on the windward side and a gentle slope on the leeward side",
-        "Two identical, perfectly symmetrical slopes, regardless of wind direction",
+        "Two identical, symmetrical slopes",
         "Two gentle slopes of equal inclination"
       ],
       "c": 0,
@@ -282,7 +282,7 @@ QDB_EN[11] = {
       "uid": "en-11-046",
       "q": "Glacial till is distinguished from other detrital sediments by:",
       "opts": [
-        "Perfect grain-size sorting, with all grains showing a strictly identical size",
+        "Perfect grain-size sorting, with all grains of the same size",
         "A well-sorted mixture of rounded sands, deposited by wind in front of the glacier",
         "An unsorted mixture of boulders, gravel, sand and clay, deposited directly by ice",
         "Fine, regular stratification, typical of a calm, deep lacustrine deposit"
@@ -342,7 +342,7 @@ QDB_EN[11] = {
       "q": "Eogenetic diagenesis differs from mesogenesis in that:",
       "opts": [
         "Shallow early alteration differs from burial diagenesis",
-        "Mesogenesis is systematically more recent in geological time than eogenesis",
+        "Mesogenesis is more recent in geological time than eogenesis",
         "Deep, hot diagenesis that predates near-surface diagenesis",
         "Mesogenesis operates precisely at the water-sediment interface, within the first few centimeters"
       ],
@@ -388,8 +388,8 @@ QDB_EN[11] = {
       "opts": [
         "In a conformable succession, vertically stacked facies can represent originally adjacent environments",
         "In a succession containing an unconformity, superposed facies represent environments that were adjacent",
-        "Mechanical compaction is strictly proportional to the burial depth reached",
-        "Facies of the same color necessarily share the same depositional age"
+        "Mechanical compaction is proportional to the burial depth reached",
+        "Facies of the same color share the same depositional age"
       ],
       "c": 0,
       "e": "Walther’s law requires a continuous-succession context; it cannot be applied uncritically across an unconformity or major hiatus."
@@ -476,7 +476,7 @@ QDB_EN[11] = {
         "Depositional processes such as grain sorting or the initial packing of particles",
         "Post-depositional processes such as the dissolution of grains or cement, or fracturing",
         "Cementation processes such as quartz or calcite growth",
-        "Mechanical compaction, which systematically increases the pore volume available after burial"
+        "Mechanical compaction, which increases the pore volume available during progressive burial"
       ],
       "c": 1,
       "e": "Secondary porosity (dissolution of feldspars, carbonate cement, fracturing) develops after deposition, unlike primary intergranular porosity inherited from deposition."
@@ -510,7 +510,7 @@ QDB_EN[11] = {
       "q": "Compared to a delta, an estuary is characterized by:",
       "opts": [
         "A dominance of marine and tidal processes over fluvial input",
-        "A total absence of salt water in the system, regardless of the tide observed",
+        "A dominant river supply building lobes out into the sea",
         "Seaward advance of the shoreline driven by abundant river supply",
         "An enclosed freshwater body fed by glacier melt"
       ],
@@ -536,7 +536,7 @@ QDB_EN[11] = {
         "During a rapid relative sea-level rise, just after the flooding surface",
         "During lowstand and early relative sea-level rise, after the fall",
         "During the highstand and the slowing of relative sea-level rise, before the fall",
-        "Independently of sea level, under strictly local tectonic uplift"
+        "During maximum flooding, when condensed clays blanket the shelf"
       ],
       "c": 1,
       "e": "In a four-tract scheme, forced regression during sea-level fall belongs to the FSST. LST geometry also depends on sediment supply and basin setting."
@@ -728,9 +728,9 @@ QDB_EN[11] = {
       "q": "A retrogradational parasequence set in sequence stratigraphy indicates that:",
       "opts": [
         "The rate of accommodation creation exceeds sediment supply, each parasequence stepping back toward the continent",
-        "The rate of sediment supply systematically and persistently exceeds the available rate of accommodation creation",
+        "The rate of sediment supply persistently exceeds the available rate of accommodation creation",
         "Accommodation and sediment supply remain rigorously equal and constant throughout time",
-        "Sediment supply exceeds the rate of accommodation creation, each parasequence stepping basinward"
+        "Sediment supply exceeds the rate of accommodation creation, each parasequence stepping farther into the basin"
       ],
       "c": 0,
       "e": "A retrogradational stacking pattern reflects an accommodation/supply ratio greater than 1 (typical of the TST): the shoreline retreats landward and each parasequence is deposited in a more landward position than the previous one."
@@ -753,7 +753,7 @@ QDB_EN[11] = {
       "opts": [
         "Parallel layers on either side of an erosion surface",
         "A clear angle between tilted underlying beds and horizontal overlying beds",
-        "A disconformity that necessarily implies an episode of local magmatism",
+        "A disconformity that marks an episode of local magmatism and uplift",
         "Identical fossils on either side of the surface"
       ],
       "c": 1,
@@ -973,9 +973,9 @@ QDB_EN[11] = {
       "q": "A hyperpycnal flow is triggered when:",
       "opts": [
         "The density of sediment-laden river water exceeds that of the receiving seawater",
-        "The temperature of the river water is strictly equal to that of the seawater",
+        "The temperature of the river water is equal to that of the seawater at the river mouth",
         "The density of river water is lower than that of seawater, despite the sediment",
-        "The salinity of the river water exceeds that of the seawater, independent of sediment load"
+        "The salinity of the river water exceeds that of the seawater"
       ],
       "c": 0,
       "e": "When the concentration of suspended sediment makes the river water denser than the seawater (often during exceptional floods), the plume plunges and flows along the seafloor as a quasi-continuous turbidity current, unlike classic turbidity currents triggered by gravitational collapse."

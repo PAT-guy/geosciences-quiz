@@ -151,34 +151,28 @@ QDB_EN[2] = {
       "e": "The petroleum system (Magoon & Dow 1994): 5 elements plus critical timing."
     },
     {
-      "tid": 2,
-      "lvl": 0,
-      "idx": 10,
-      "uid": "en-02-011",
-      "q": "A petroleum system necessarily includes:",
+      "uid": "en-02-097",
+      "q": "Why is the timing of trap formation decisive in a petroleum system?",
       "opts": [
-        "A source rock, a magmatic intrusion, an aquifer, and a normal fault",
-        "A structural trap and an evaporitic seal",
-        "A source rock, a reservoir rock, a seal rock, and a trap",
-        "A biological source and a migration conduit"
+        "The trap must form after erosion of the seal rock",
+        "The trap must exist before hydrocarbon migration ends",
+        "The trap must be the same age as the source rock",
+        "The trap must form while the first well is being drilled"
       ],
-      "c": 2,
-      "e": "The petroleum system (Magoon & Dow 1994) integrates a source rock (generation), migration, reservoir (accumulation), seal (sealing), and trap (geometry)."
+      "c": 1,
+      "e": "If the trap appears after hydrocarbons have passed, it stays empty. The timing of generation, migration and trapping matters as much as the presence of each element."
     },
     {
-      "tid": 2,
-      "lvl": 0,
-      "idx": 11,
-      "uid": "en-02-012",
-      "q": "Kerogen is defined as:",
+      "uid": "en-02-099",
+      "q": "Which setting best favors the preservation of organic matter in a future source rock?",
       "opts": [
-        "Crude oil, already extracted from the producing reservoir",
-        "Natural gas, dissolved in the associated formation water",
-        "Sedimentary organic matter soluble in common organic solvents",
-        "Insoluble sedimentary organic matter, the precursor of hydrocarbons"
+        "A wave-swept beach with well-sorted sand",
+        "A dry desert with mobile, oxidized dunes",
+        "A fast mountain torrent with pebbles and boulders",
+        "A calm, oxygen-poor bottom with fine-grained sediment"
       ],
       "c": 3,
-      "e": "Kerogen (Types I, II, III, IV) transforms into hydrocarbons through thermal catagenesis during burial."
+      "e": "Low oxygen limits degradation by organisms. Fine clays with low permeability also slow the supply of oxygen into the sediment."
     },
     {
       "tid": 2,
@@ -740,19 +734,16 @@ QDB_EN[2] = {
       "e": "CCS: injectivity, a seal that stays intact over 1000+ years, storage capacity, monitoring, geomechanical risk."
     },
     {
-      "tid": 2,
-      "lvl": 2,
-      "idx": 9,
-      "uid": "en-02-050",
-      "q": "Basin modeling integrates:",
+      "uid": "en-02-098",
+      "q": "In basin modeling, what is laboratory-measured vitrinite reflectance used for?",
       "opts": [
-        "Grain shape, rock color, and isotopic age",
-        "The mineralogical composition determined by X-ray diffraction",
-        "The thermal history, maturity, and timing of generation-migration",
-        "The electrical resistivity measured with an induction tool"
+        "Setting the water depth and salinity at the time of sediment deposition",
+        "Calibrating the simulated thermal history against a maturity measurement",
+        "Measuring the permeability of the seal rock in place",
+        "Identifying the magnetic field at the time of burial"
       ],
-      "c": 2,
-      "e": "Petromod, TEMIS: subsidence, T (TTI, EASY%Ro), hydrocarbon generation (kerogen kinetics), expulsion, and migration."
+      "c": 1,
+      "e": "Reflectance (%Ro) increases irreversibly with temperature and time. Heat flow and erosion in the model are adjusted until they reproduce the values measured in wells."
     },
     {
       "tid": 2,
@@ -1006,7 +997,7 @@ QDB_EN[2] = {
         "When the reservoir contains dead oil whose composition stays constant during production",
         "When component transfer and phase behavior must be explicitly represented",
         "The reservoir has a particularly simple geometry",
-        "The measured GOR remains perfectly constant over time"
+        "The measured GOR remains constant over time"
       ],
       "c": 1,
       "e": "Compositional complexity alone does not require compositional simulation. The modeled processes and desired accuracy guide model choice."

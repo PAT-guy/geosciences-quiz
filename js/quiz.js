@@ -159,9 +159,10 @@ function answer(chosen) {
     : en
       ? `Your answer ${letter(chosen)} · Correct answer ${letter(correct)}`
       : `Ta réponse ${letter(chosen)} · Bonne réponse ${letter(correct)}`;
-  expl.replaceChildren(verdict, document.createTextNode(q.e || q.expl || ""));
+  expl.replaceChildren(verdict, ...explanationNodes(q.e || q.expl));
   expl.className = "expl show " + (isRight ? "success" : "review");
   if (!isRight) expl.append(courseButton(q));
+  if (q.uid) expl.append(reportBlock(q));
   document.getElementById("next-btn").textContent = idx + 1 === qs.length
     ? (en ? "Results →" : "Résultats →")
     : (en ? "Next →" : "Suivante →");
@@ -169,7 +170,7 @@ function answer(chosen) {
   const previousSM2 = q.uid && state.sm2[q.uid];
   recordAnswer(q, chosen, isRight);
   if (isRight && state.cur.mode === "errors") removeError(q);
-  if (isRight && previousSM2 && state.cur.mode === "sm2")
+  if (isRight && previousSM2?.due <= Date.now() && state.cur.mode === "sm2")
     renderSM2Rating(q, previousSM2);
   document.getElementById("live-sc").textContent = state.cur.score;
   document.getElementById("live-tot").textContent = idx + 1;

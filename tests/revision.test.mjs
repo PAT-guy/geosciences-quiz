@@ -47,3 +47,15 @@ test('l’historique des erreurs survit à la réécriture des propositions', ()
   assert.equal(reworded.wrong, -1);
   assert.equal(reworded.opts[reworded.c], 'Bonne');
 });
+test('une réussite avant l’échéance ne change pas le calendrier, une erreur si', () => {
+  const card = (due) => ({ ef: 2, interval: 6, reps: 2, due });
+  const answer = (due, correct) => {
+    const state = { errors: [], sm2: { u: card(due) } };
+    load(state).updateSM2({ uid: 'u' }, correct);
+    return state.sm2.u;
+  };
+  const later = Date.now() + 86400000;
+  assert.deepEqual(answer(later, true), card(later));
+  assert.equal(answer(later, false).interval, 1);
+  assert.ok(answer(Date.now() - 1000, true).interval > 6);
+});

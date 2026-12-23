@@ -112,7 +112,7 @@ QDB[19] = {
       "uid": "fr-19-020",
       "q": "Quelle affirmation distingue correctement un météoroïde, un météore et une météorite ?",
       "opts": [
-        "Ce sont trois termes strictement synonymes désignant exactement le même objet, quelle que soit l'étape de son trajet",
+        "Ce sont trois noms du même objet, employés selon sa taille et sa composition",
         "Un météore est un objet resté en orbite, une météorite un objet en cours de chute, un météoroïde un fragment déjà au sol",
         "Le fragment parvenu au sol, le corps spatial et le phénomène lumineux",
         "Le corps spatial, le phénomène lumineux et le fragment parvenu au sol"
@@ -273,7 +273,7 @@ QDB[19] = {
       "q": "La géomorphologie comparée des volcans terrestres et martiens révèle que :",
       "opts": [
         "Des édifices alimentés différemment selon la mobilité de la lithosphère",
-        "Les volcans terrestres et martiens partagent une taille maximale identique, limitée par la même contrainte physique universelle, en contradiction avec les observations directes rapportées par les sondes",
+        "Les volcans terrestres et martiens atteignent la même taille maximale, limitée par la résistance du basalte",
         "Des édifices martiens plus petits à cause d’une gravité plus forte",
         "Des édifices martiens alignés le long de zones de subduction"
       ],
@@ -333,9 +333,9 @@ QDB[19] = {
       "q": "Au-delà d'un certain diamètre, les cratères d'impact passent d'une forme simple (en bol) à une forme complexe, caractérisée par :",
       "opts": [
         "Un soulèvement central et des parois effondrées",
-        "Une disparition totale du relief, le cratère devenant parfaitement plat",
+        "Une disparition totale du relief, le cratère devenant plat",
         "Un fond plat et des parois en gradins inversés",
-        "Une coloration systématiquement plus sombre que les cratères simples"
+        "Une coloration plus sombre que les cratères simples"
       ],
       "c": 0,
       "e": "Passé un diamètre seuil (variable selon la gravité et la roche), le fond du cratère rebondit élastiquement après l'excavation, formant un pic central, et les parois s'effondrent en terrasses : c'est un cratère complexe."
@@ -429,7 +429,7 @@ QDB[19] = {
       "q": "La classification des astéroïdes par type spectral C, S, M reflète :",
       "opts": [
         "Des différences de propriétés spectrales liées à la minéralogie et à l’état de surface",
-        "Leur taille absolue, les types C désignant systématiquement les plus gros corps et M les plus petits observés",
+        "Leur taille absolue, les types C désignant les plus gros corps et M les plus petits observés",
         "Leur vitesse orbitale autour du Soleil, classée selon trois catégories de période croissante mesurée par Kepler",
         "Leur origine présumée, les types C étant d'anciennes comètes capturées et les types S des débris planétaires récents"
       ],
@@ -637,7 +637,7 @@ QDB[19] = {
         "Un fond circulaire lisse dépourvu de relief, issu du remplissage par des sédiments lacustres",
         "Une vaste caldeira entourée de coulées, issue de la vidange d’une chambre magmatique",
         "Plusieurs anneaux concentriques de failles, issus de l'effondrement d'une vaste cavité transitoire",
-        "Une taille systématiquement inférieure à 10 km de diamètre, comme un simple cratère"
+        "Une taille inférieure à 10 km de diamètre, comme un simple cratère"
       ],
       "c": 2,
       "e": "Les bassins multi-annulaires comme Orientale (Lune) résultent de l'effondrement gravitaire d'une très large cavité transitoire, générant plusieurs anneaux concentriques de failles normales et de crêtes, un mécanisme distinct de celui des cratères complexes plus petits."
@@ -658,8 +658,8 @@ QDB[19] = {
       "uid": "fr-19-055",
       "q": "L'analyse géochimique des météorites SNC montre qu'elles proviennent de Mars car :",
       "opts": [
-        "Une datation radiométrique donnant systématiquement un âge de 4,5 Ga, identique à celui des chondrites les plus anciennes",
-        "Une composition minéralogique et isotopique strictement identique aux météorites lunaires rapportées par les missions Apollo",
+        "Une datation radiométrique donnant un âge de 4,5 Ga, identique à celui des chondrites les plus anciennes",
+        "Une composition minéralogique et isotopique identique aux météorites lunaires rapportées par les missions Apollo",
         "Des traces fossiles microbiennes confirmées par plusieurs équipes indépendantes de microscopie électronique à haute résolution",
         "Des gaz piégés dont les signatures correspondent à l’atmosphère martienne"
       ],
@@ -697,7 +697,7 @@ QDB[19] = {
         "Les minéraux condensent par température décroissante : oxydes réfractaires, puis métaux et silicates, puis glaces",
         "Les minéraux condensent à la même température : oxydes, métaux, silicates et glaces apparaissent ensemble",
         "Les minéraux condensent par température croissante : glaces, puis silicates et métaux, puis oxydes réfractaires",
-        "La composition chimique du disque reste homogène quelle que soit la distance au Soleil"
+        "La composition chimique du disque reste homogène"
       ],
       "c": 0,
       "e": "Les Calcium-Aluminum-rich Inclusions (CAIs) sont les plus vieux solides du Système Solaire (4,567 Ga) et témoignent des premières condensations dans la nébuleuse solaire en refroidissement."
@@ -743,7 +743,7 @@ QDB[19] = {
       "q": "Le débat sur la formation de la Lune par impact géant (Theia hypothesis) est remis en question par :",
       "opts": [
         "L’identité isotopique presque parfaite entre la Terre et la Lune, difficile à expliquer si Theia avait une autre composition",
-        "La taille relativement importante de la Lune, jugée parfaitement compatible avec toutes les simulations d'impact oblique publiées, une idée aujourd'hui abandonnée à la lumière des données de sonde",
+        "La taille de la Lune, trop grande pour s'être formée à partir d'un disque de débris resté en orbite autour de la jeune Terre",
         "L’absence de datation de l’impact, faute d’échantillons lunaires rapportés sur Terre par les missions spatiales",
         "La très grande taille du noyau métallique lunaire, supérieure à celle que prévoient les simulations d’impact"
       ],
@@ -843,7 +843,7 @@ QDB[19] = {
         "Une capture d’astéroïdes ou une accrétion à partir de débris d’impact",
         "Une fission du noyau martien ou une condensation de son atmosphère",
         "Une origine cométaire certaine, confirmée par la composition riche en glaces observée en 2015",
-        "Une formation strictement identique à celle de la Lune terrestre, par impact géant unique et bien contraint"
+        "Une formation par un impact géant, comme celle proposée pour la Lune"
       ],
       "c": 0,
       "e": "Les deux hypothèses principales pour Phobos et Deimos restent en compétition : capture d'astéroïdes proches (type C) par Mars, ou accrétion à partir d'un disque de débris généré par un impact géant sur Mars — leur faible densité et leur composition alimentent ce débat non tranché."
@@ -902,7 +902,7 @@ QDB[19] = {
       "opts": [
         "Le D/H est identique dans les comètes et deux fois plus faible que celui des océans terrestres",
         "Le rapport D/H n'est pas mesurable de façon fiable dans les comètes en raison de leur faible masse gazeuse",
-        "Le rapport D/H est constant dans tout le Système Solaire, quel que soit le corps ou la région considérée",
+        "Le rapport D/H est constant dans tout le Système Solaire",
         "Le D/H varie entre comètes et certains matériaux astéroïdaux ont un D/H proche de celui des océans"
       ],
       "c": 3,

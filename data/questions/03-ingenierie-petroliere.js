@@ -90,7 +90,7 @@ QDB[3] = {
       "opts": [
         "Inférieure à la pression de pore, afin de favoriser l’entrée de fluide dans le puits",
         "Légèrement supérieure à la pression de pore, afin de maintenir le contrôle du puits",
-        "Égale à la pression atmosphérique en surface, indépendamment de la profondeur du puits",
+        "Égale à la pression atmosphérique mesurée en surface",
         "Supérieure à la pression de fracturation, ce qui provoquerait des pertes de boue en formation"
       ],
       "c": 1,
@@ -430,7 +430,7 @@ QDB[3] = {
       "uid": "fr-03-036",
       "q": "L'AICD (Autonomous Inflow Control Device) dans un puits horizontal :",
       "opts": [
-        "Produit un flux constant quelle que soit la nature du fluide entrant dans le puits",
+        "Produit un flux constant pour l'huile, l'eau et le gaz entrant dans le puits",
         "Réduit automatiquement le flux d'eau et de gaz par rapport à celui de l'huile, sans contrôle actif",
         "Maximise volontairement le débit d'eau produite pour dépressuriser rapidement le réservoir",
         "Perfore automatiquement le casing pour créer de nouveaux points d'entrée de fluide"
@@ -439,16 +439,16 @@ QDB[3] = {
       "e": "L'AICD utilise une géométrie passive préférentiellement restrictive pour les fluides de faible viscosité (eau, gaz) par rapport à l'huile, sans nécessiter de contrôle actif. Il permet de niveler le profil de production le long d'un puits horizontal."
     },
     {
-      "uid": "fr-03-037",
-      "q": "La récupération primaire par entraînement au gaz dissous (solution-gas drive) donne typiquement :",
+      "uid": "fr-03-051",
+      "q": "Dans un réservoir à entraînement par aquifère actif (water drive), qu'observe-t-on généralement pendant la production ?",
       "opts": [
-        "60-80% : typique d'un gisement de gaz sous expansion élastique pure avec aquifère fort",
-        "40-60% : typique d'un waterflooding très efficace dans un réservoir homogène bien balayé",
-        "5-15% : récupération primaire typique par dépressurisation et gaz en solution",
-        "1-3% : typique des huiles très lourdes (bitumes, 8-14°API) sans stimulation thermique"
+        "Une pression assez bien maintenue et une montée progressive de la production d'eau",
+        "Une chute rapide de la pression et une hausse continue du rapport gaz-huile",
+        "Une hausse de la pression liée au refroidissement du réservoir par l'huile",
+        "Une production de gaz sec, puis une solidification de l'huile restante"
       ],
-      "c": 2,
-      "e": "Solutiongasdrive seul : FR=5-15% pour les huiles moyennement visqueuses. D'où l'importance du maintien de pression."
+      "c": 0,
+      "e": "L'aquifère se détend et envahit la zone à huile. Il soutient la pression, ce qui donne une meilleure récupération que l'expansion des gaz dissous, mais les puits finissent par produire de plus en plus d'eau."
     },
     {
       "uid": "fr-03-038",
@@ -480,7 +480,7 @@ QDB[3] = {
       "opts": [
         "Le pli se forme avant la faille, qui recoupe ensuite ses deux flancs en extension",
         "Le pli résulte du fluage d’un diapir de sel situé sous la couverture",
-        "La faille recoupe systématiquement le pli déjà formé au préalable, sans relation de propagation synchrone",
+        "La faille recoupe le pli déjà formé au préalable, sans relation de propagation synchrone",
         "Le pli se développe au voisinage de la terminaison d’une faille inverse en propagation"
       ],
       "c": 3,
@@ -516,7 +516,7 @@ QDB[3] = {
       "uid": "fr-03-043",
       "q": "L'optimisation du développement d'un champ maximise le VPN en :",
       "opts": [
-        "Produisant systématiquement à débit maximal, sans tenir compte des contraintes économiques",
+        "Produisant à débit maximal dès la première année, puis en fermant les puits",
         "Forant le plus grand nombre possible de puits dès la première année",
         "Adaptant les puits et le calendrier aux contraintes techniques et économiques",
         "En minimisant volontairement l'estimation du STOIIP pour réduire les investissements engagés"
@@ -565,8 +565,8 @@ QDB[3] = {
       "q": "L'optimisation par machine learning des puits de fracturation consiste à :",
       "opts": [
         "Appliquer une solution analytique de fracture à un réservoir homogène",
-        "Réduire systématiquement le nombre de stages afin de limiter les coûts globaux du traitement",
-        "Simplement augmenter le volume de fluide injecté, indépendamment des données des puits voisins",
+        "Réduire le nombre d'étages de fracturation afin de limiter le coût global du traitement",
+        "Simplement augmenter le volume de fluide injecté",
         "Apprendre des relations dans les données historiques pour prédire la production"
       ],
       "c": 3,

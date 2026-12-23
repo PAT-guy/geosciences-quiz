@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { answerCues, validateBanks, exerciseErrors } from '../scripts/check.mjs';
+import { answerCues, courseLinkErrors, validateBanks, exerciseErrors } from '../scripts/check.mjs';
 
 function fixture() {
   return Object.fromEntries(['fr', 'en'].map((lang) => [lang, { 0: { 0: [{
@@ -74,4 +74,25 @@ test('un exercice sans formule, sans variable ou avec des doublons est refusé',
   assert.match(exerciseErrors({ ...num, calc: () => NaN })[0], /résultat inutilisable/);
   assert.match(exerciseErrors({ type: 'ordre', items: ['a', 'b', 'a'] })[0], /distincts/);
   assert.match(exerciseErrors({ type: 'assoc', pairs: [['a', '1'], ['b', '2'], ['c', '1']] })[0], /paires/);
+});
+test('compte les propositions catégoriques sans confondre les mots voisins', () => {
+  const q = { opts: ['A', 'Elle est strictement constante', 'Elle vaut 3, quelle que soit la roche', 'Une identité'], c: 0 };
+  assert.equal(answerCues(q, 'fr').catégoriques, 2);
+  assert.equal(answerCues({ ...q, opts: ['A', 'It is systematically zero', 'An identity', 'D'] }, 'en').catégoriques, 1);
+});
+test('exige une source cliquable en fin d’explication', () => {
+  const errors = (e) => { const banks = fixture(); banks.fr[0][0][0].e = e; return check(banks).errors.length; };
+  assert.equal(errors('Texte. Source : https://example.org/a'), 0);
+  assert.equal(errors('Texte. Source : https://example.org/a puis du texte'), 1);
+  assert.equal(errors('Texte. Source : un manuel'), 1);
+});
+test('refuse un lien de cours vers une section ou une question absente', () => {
+  const bank = fixture().fr;
+  const sheets = { 0: { 0: '<h4>Titre</h4>' } };
+  const errors = (links) => courseLinkErrors({ 0: links }, sheets, bank).length;
+  assert.equal(errors({ Titre: ['fr-00-001'] }), 0);
+  assert.equal(errors({ '': ['fr-00-001'] }), 0);
+  assert.equal(errors({ Autre: ['fr-00-001'] }), 1);
+  assert.equal(errors({ Titre: ['fr-00-999'] }), 1);
+  assert.equal(errors({ Titre: ['fr-00-001'], '': ['fr-00-001'] }), 1);
 });

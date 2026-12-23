@@ -10,7 +10,7 @@ QDB_EN[12] = {
         "The minimum metal grade at which extraction is economically profitable",
         "The average metal grade measured over all samples from the deposit",
         "The weighted average grade of the entire deposit, all blocks combined, without economic consideration",
-        "The minimum grade uniformly imposed by the JORC reporting standard, regardless of context"
+        "The minimum grade uniformly imposed by the JORC reporting standard"
       ],
       "c": 0,
       "e": "Cut-off depends on the metal price, extraction costs, and metallurgical recovery rate — it defines the reserve/waste boundary."
@@ -127,7 +127,7 @@ QDB_EN[12] = {
         "A metal mined and processed in the country where the deposit is located",
         "A metal present in nature as a pure, uncombined element",
         "A metal refined in a plant to above 99.9% purity by electrolysis",
-        "A metal whose grade systematically exceeds 90% in the host rock"
+        "A metal whose grade exceeds 90% in the host rock"
       ],
       "c": 1,
       "e": "Native gold and copper occur as pure elements (Au, Cu) in nature, unlike most metals, which are combined into oxides, sulfides, or silicates."
@@ -509,7 +509,7 @@ QDB_EN[12] = {
         "Crystallize first in early ferromagnesian minerals such as olivine",
         "Are preferentially expelled toward the oceanic crust during submarine volcanism",
         "Concentrate in the remaining melt",
-        "Precipitate immediately as metal sulfides as soon as crystallization begins"
+        "Precipitate as metal sulfides as soon as crystallization begins"
       ],
       "c": 2,
       "e": "Incompatible elements have an ionic radius or charge poorly suited to the crystal lattices of early minerals (olivine, pyroxene): they become progressively enriched in the residual magmatic liquid."
@@ -544,7 +544,7 @@ QDB_EN[12] = {
       "opts": [
         "A primary anomaly, linked to in-place mineralized rock before weathering",
         "A secondary anomaly, resulting from the erosion and transport of material derived from an upstream source",
-        "A measurement artifact systematically linked to contamination of the sampling equipment",
+        "A measurement artifact linked to contamination of the sampling equipment",
         "A geophysical resistivity measurement, carried out by direct contact of electrodes with the sediment"
       ],
       "c": 1,
@@ -676,7 +676,7 @@ QDB_EN[12] = {
         "A written shareholder agreement with a commitment to purchase the metal",
         "Government certification renewed annually by the national mining authority",
         "A technical report signed by an accredited Qualified Person",
-        "A financial audit signed by a bank with a guarantee of profitability"
+        "A financial audit signed by a bank with a profitability calculation"
       ],
       "c": 2,
       "e": "The QP (a certified geologist or engineer) assumes professional responsibility for the accuracy of resource/reserve estimates."
@@ -817,7 +817,7 @@ QDB_EN[12] = {
       "uid": "en-12-062",
       "q": "Low-sulfidation and high-sulfidation epithermal deposits are mainly distinguished by:",
       "opts": [
-        "Their depth of formation, with high-sulfidation deposits systematically forming deeper than low-sulfidation deposits",
+        "Their depth of formation, with high-sulfidation deposits forming several kilometers deeper than low-sulfidation ones",
         "The acidity and oxidation state of the fluids: adularia-sericite for LS versus alunite-kaolinite for HS",
         "The age and depth of the intrusions: Precambrian for LS versus Cenozoic for HS",
         "The metal and host rock: gold in limestone for LS versus silver in sandstone for HS"
@@ -879,7 +879,7 @@ QDB_EN[12] = {
       "opts": [
         "Represent how tonnage and average grade change with the cut-off grade",
         "Calculate the future selling price of the metal on international markets",
-        "Determine the exact mine life independent of the chosen production rate",
+        "Determine the exact mine life",
         "Measure the estimation variance of the kriging used to build the block model"
       ],
       "c": 0,
@@ -930,10 +930,10 @@ QDB_EN[12] = {
       "uid": "en-12-022",
       "q": "Stochastic geostatistical simulation (SGSIM) versus ordinary kriging differs in that:",
       "opts": [
-        "Geostatistical simulation is systematically faster to compute than conventional ordinary kriging",
+        "Geostatistical simulation is faster to compute than conventional ordinary kriging",
         "Simulations represent possible realizations of conditional variability, whereas kriging provides a smoothed estimate",
         "Simulations provide a smoothed average of grades, whereas kriging represents several equiprobable realizations of the variability",
-        "Stochastic simulation does not honor well data, unlike kriging, which strictly respects it"
+        "Stochastic simulation does not honor well data, unlike kriging, which respects it"
       ],
       "c": 1,
       "e": "A geostatistical realization is not known actual variability: it honors data and the selected probabilistic model."
@@ -975,7 +975,7 @@ QDB_EN[12] = {
         "A high oxidation state of the magma, delaying sulfide saturation and preserving the budget of chalcophile metals",
         "A very low water content of the magma, preventing the formation of a fluid phase and keeping metals in the melt",
         "Early sulfide saturation, trapping chalcophile metals in deep crustal cumulates",
-        "A minimal silica content of the magma, with mafic magmas being systematically the most fertile"
+        "A minimal silica content of the magma, with mafic magmas being the most fertile"
       ],
       "c": 0,
       "e": "An oxidized magma (high fO2) retains sulfur as dissolved sulfate rather than precipitating early sulfides that would sequester Cu and Au, thereby preserving these metals for efficient exsolution into the fluid phase."

@@ -210,7 +210,7 @@ QDB_EN[16] = {
         "Random arrangement of the atoms",
         "An abnormal crystal defect resulting from thermodynamic disequilibrium during crystallization",
         "Preservation of electrical charge balance",
-        "A post-crystallization diffusion phenomenon, independent of the initial crystal structure"
+        "A post-crystallization diffusion phenomenon"
       ],
       "c": 2,
       "e": "Coupled substitutions allow the formation of extended solid solutions (An-Ab, Mg-Fe in olivine) while maintaining the electrical neutrality of the crystal lattice."
@@ -314,7 +314,7 @@ QDB_EN[16] = {
       "uid": "en-16-005",
       "q": "The Rb/Sr ratio is used in geochronology because:",
       "opts": [
-        "Rb and Sr are both perfectly stable isotopes, neither radiogenic nor radioactive over time",
+        "Rb and Sr are both stable isotopes, neither radiogenic nor radioactive over time",
         "⁸⁷Rb decays to ⁸⁷Sr with a half-life of ~49 Ga, allowing Rb-rich rocks to be dated",
         "The Rb/Sr ratio measures the equilibrium formation temperature of the parent magma",
         "⁸⁷Sr decays to ⁸⁷Rb with a half-life of ~5,730 years, making it possible to date recent soils"
@@ -467,7 +467,7 @@ QDB_EN[16] = {
         "Increasing with magma age: an old lava contains more than a recent lava",
         "Inversely proportional to CO₂ partial pressure: it exsolves at high pressure and dissolves at low pressure",
         "Related to CO₂ pressure under conditions where Henry’s approximation applies",
-        "Independent of CO₂ partial pressure: the dissolved content stays the same from source to surface"
+        "Fixed by melt temperature, with CO₂ pressure having a negligible effect"
       ],
       "c": 2,
       "e": "Henry's law for CO₂: X_CO₂ = K_Henry × P_CO₂. Degassing during magma ascent controls eruption explosivity (vesiculation)."
@@ -562,7 +562,7 @@ QDB_EN[16] = {
       "opts": [
         "Temperature-dependent silica solubility",
         "Silica solubility decreases as deep reservoir temperature rises",
-        "The silica content systematically decreases with depth",
+        "The silica content decreases with depth",
         "Dissolved silica comes from rainwater and traces recharge altitude"
       ],
       "c": 0,
@@ -633,7 +633,7 @@ QDB_EN[16] = {
       "opts": [
         "Darcy's law or Fick's law, depending on sample porosity",
         "Ideal mixing and nonideal interactions",
-        "Raoult's law for all solutions, whether perfectly ideal or non-ideal",
+        "Raoult's law for all solutions, whether ideal or non-ideal",
         "The Debye-Hückel model, originally developed for dilute aqueous electrolyte solutions"
       ],
       "c": 1,
@@ -708,7 +708,7 @@ QDB_EN[16] = {
       "opts": [
         "Redox processes that require the analyzed phase to be specified",
         "Enrichment in light rare earth elements relative to heavy rare earth elements in the spectrum analyzed",
-        "High salinity concentrating cerium, regardless of the phase",
+        "High salinity concentrating cerium",
         "High temperature volatilizing cerium from surface water"
       ],
       "c": 0,
@@ -778,9 +778,9 @@ QDB_EN[16] = {
       "uid": "en-16-061",
       "q": "A conservative two-end-member mixing model, applied to a hydrogeological system, assumes that:",
       "opts": [
-        "The tracer elements behave non-conservatively and systematically precipitate",
+        "The tracer elements behave non-conservatively and precipitate",
         "Nonreactive tracer mixing between two end members",
-        "The temperature of the two mixing end members is necessarily identical",
+        "The temperature of the two mixing end members is identical",
         "The tracer degrades at a constant rate, and mixing follows an exponential law between two end-members"
       ],
       "c": 1,
@@ -906,7 +906,7 @@ QDB_EN[16] = {
         "The age and rate of continental crust differentiation in the Archean",
         "The composition and thickness of the atmosphere before the Moon formed",
         "The origin and amount of siderophile material added after core formation",
-        "Whether the composition of the late veneer is strictly identical to that of the lunar mantle sampled by Apollo"
+        "Whether the composition of the late veneer is identical to that of the lunar mantle sampled by Apollo"
       ],
       "c": 2,
       "e": "The standard model predicts a PGE-depleted mantle from core segregation — the observed excess requires 0.5% by mass of chondritic material added late."
@@ -1010,7 +1010,7 @@ QDB_EN[16] = {
       "opts": [
         "Chemical homogeneity of the mantle since the Archean",
         "Mantle heterogeneity and chemically distinct source regions",
-        "That MORB is systematically contaminated by assimilation of the continental crust it passes through",
+        "That MORB is contaminated by assimilation of the continental crust it passes through",
         "A common source for MORB and ocean island basalts"
       ],
       "c": 1,
@@ -1047,7 +1047,7 @@ QDB_EN[16] = {
         "The B(OH)4-/B(OH)3 ratio of seawater, whose isotopic fractionation depends on pH",
         "The shell Mg/Ca ratio, whose value increases with temperature",
         "The seawater Cl/Br ratio, whose value depends on salinity",
-        "Boron fractionation is identical regardless of the chemical species in solution"
+        "The total boron content of seawater, which increases as the ocean acidifies"
       ],
       "c": 0,
       "e": "Boron speciation (boric acid B(OH)3 vs borate B(OH)4-) is pH-dependent, with different isotopic fractionation between the two species; foraminifera incorporating B(OH)4- thereby record past ocean pH."
@@ -1130,7 +1130,7 @@ QDB_EN[16] = {
       "opts": [
         "Rising CO2 and temperature accelerate silicate weathering, which consumes CO2",
         "Warming slows the weathering that consumes CO₂",
-        "A decrease in atmospheric CO2 systematically accelerates continental silicate weathering",
+        "A decrease in atmospheric CO2 accelerates silicate weathering on the continents",
         "Cooling stimulates weathering and lowers CO₂"
       ],
       "c": 0,

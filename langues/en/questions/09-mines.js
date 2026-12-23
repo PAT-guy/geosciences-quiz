@@ -54,7 +54,7 @@ QDB_EN[9] = {
       "opts": [
         "Cuts the ore in descending slices, with the roof caving behind the face",
         "Leaves ore pillars to support the roof, creating extraction rooms",
-        "Systematically uses cemented backfill to fill every extracted room",
+        "Uses cemented backfill to fill every extracted room",
         "Dissolves the ore in place, with the solution pumped to the surface"
       ],
       "c": 1,
@@ -100,7 +100,7 @@ QDB_EN[9] = {
         "It minimizes error variance among unbiased linear estimators",
         "It is markedly faster to compute than polygonal estimation methods",
         "It does not require sampling data, unlike other methods",
-        "It systematically yields higher grades than other estimation methods"
+        "It yields higher grades than other estimation methods"
       ],
       "c": 0,
       "e": "Kriging optimality is conditional on assumptions, data and covariance model. It does not extend to every possible estimator."
@@ -151,19 +151,16 @@ QDB_EN[9] = {
       "e": "NPV = Σ[FCFt/(1+r)^t] - I0. NPV > 0 → the project creates value. IRR = the rate r at which NPV = 0."
     },
     {
-      "tid": 9,
-      "lvl": 0,
-      "idx": 10,
-      "uid": "en-09-011",
-      "q": "Open-pit mining is preferable to underground mining when:",
+      "uid": "en-09-061",
+      "q": "In open-pit mining, what does the stripping ratio express?",
       "opts": [
-        "The deposit is very rich but located deep below the surface",
-        "The host rock is very unstable, requiring heavy and costly ground support",
-        "The extracted ore is naturally radioactive, requiring containment",
-        "The deposit is shallow and wide, with a favorable overburden-to-ore ratio"
+        "The share of metal recovered in the final concentrate",
+        "The depth of the pit relative to its width",
+        "The number of trucks needed for each shovel",
+        "The amount of waste moved per tonne of ore extracted"
       ],
       "c": 3,
-      "e": "The critical stripping ratio (m³ waste/t ore) depends on the metal price and extraction costs — beyond about 5:1 to 10:1, underground mining often becomes more economical."
+      "e": "This ratio tends to rise as the pit deepens. Beyond an economic threshold, the pit is stopped or mining moves underground."
     },
     {
       "tid": 9,
@@ -203,7 +200,7 @@ QDB_EN[9] = {
       "q": "Slope stability in an open-pit mine is assessed by:",
       "opts": [
         "The average ore grade and rock color",
-        "The nature of the ore being mined, independent of the mechanical properties of the rock",
+        "The nature and grade of the ore being mined, as recorded on each bench of the pit",
         "Equipment power and tire width",
         "The balance between resisting and driving forces, including the effect of water"
       ],
@@ -226,19 +223,16 @@ QDB_EN[9] = {
       "e": "Flotation (used for two-thirds of the world's base-metal processing) relies on collectors (xanthates) that render sulfides hydrophobic and frothers (MIBC) that stabilize the bubbles."
     },
     {
-      "tid": 9,
-      "lvl": 0,
-      "idx": 15,
-      "uid": "en-09-016",
-      "q": "Acid mine drainage (AMD) forms when:",
+      "uid": "en-09-062",
+      "q": "How can limestone help treat acid mine drainage?",
       "opts": [
-        "Mine water remains permanently alkaline, buffered by carbonates",
-        "Sulfide minerals oxidize in contact with water and oxygen, generating acidity",
-        "Carbonate minerals are present in excess, neutralizing all the acidity generated",
-        "Carbonates in waste rock dissolve in the presence of rainwater and release bicarbonate"
+        "Calcite dissolves and neutralizes part of the acid",
+        "Calcite absorbs oxygen and cools the acidic water",
+        "Limestone turns sulfates into stable quartz",
+        "Limestone holds back the water and stops flow"
       ],
-      "c": 1,
-      "e": "AMD is the primary environmental risk at sulfide mines — its pH can drop below 2, mobilizing heavy metals (Cu, Zn, As, Pb) into the receiving waters."
+      "c": 0,
+      "e": "Dissolving CaCO₃ consumes H⁺ ions. Efficiency drops when iron hydroxides coat the grains, which is why oxygen-poor drains are often used."
     },
     {
       "tid": 9,
@@ -312,7 +306,7 @@ QDB_EN[9] = {
         "Steeply dipping deposits, mined at great depth by gravity caving",
         "Mining gently dipping deposits while leaving pillars to support the roof",
         "Stockwork-type deposits, with disseminated mineralization in a network of veinlets",
-        "Mining of mechanically very resistant ores, regardless of their dip"
+        "Mining narrow, steeply dipping veins that are backfilled as mining advances"
       ],
       "c": 1,
       "e": "The room and pillar method leaves 30–50% of the ore in pillars — recovery is improved by pillar recovery (progressive retreat pillar extraction) but at the risk of subsidence."
@@ -372,7 +366,7 @@ QDB_EN[9] = {
         "The drift network minimizing haulage distance between stopes",
         "The pit boundary that maximizes economic value under constraints",
         "The grind size maximizing metal recovery in flotation",
-        "The optimal location of access ramps, independent of ore value"
+        "The optimal location of access ramps"
       ],
       "c": 1,
       "e": "LG (and its modern implementations: Whittle, Datamine) finds the 3D container of maximum value subject to slope-angle constraints — the foundation of every open-pit mining project."
@@ -887,7 +881,7 @@ QDB_EN[9] = {
       "opts": [
         "Water is not needed to process copper ore, flotation being a dry process",
         "Seawater is denser there and damages the mills",
-        "Water consumption per tonne of ore processed is strictly identical across all climate zones",
+        "Water consumption per tonne of ore processed is identical in humid, temperate and arid regions",
         "Water demand in a dry region creates competition among mining, communities and ecosystems"
       ],
       "c": 3,

@@ -175,7 +175,7 @@ QDB[21] = {
         "Elle découvrit les propriétés magnétiques rémanentes conservées dans les roches volcaniques, exploitées ensuite en paléomagnétisme",
         "La radioactivité fournit des horloges isotopiques pour dater les roches",
         "Elle inventa la sismographie moderne utilisée pour localiser les séismes, à l'origine de la sismologie globale",
-        "Elle classa systématiquement les minéraux selon leur structure cristallographique, prolongeant les travaux de Haüy"
+        "Elle classa les minéraux selon leur structure cristallographique, prolongeant les travaux de Haüy"
       ],
       "c": 1,
       "e": "Ernest Rutherford proposa dès 1905 d'utiliser la désintégration radioactive pour dater les roches — Arthur Holmes réalisa les premières datations Pb en 1911, établissant l'âge de la Terre à environ 4 Ga."
@@ -303,16 +303,16 @@ QDB[21] = {
       "e": "En analysant des sismogrammes, Mohorovičić détecte un changement brusque de vitesse sismique marquant la base de la croûte (Moho). Précision : La discontinuité entre croûte et manteau (le Moho)."
     },
     {
-      "uid": "fr-21-026",
-      "q": "Quelle est la contribution décisive d'Arthur Holmes (1913, 1928) ?",
+      "uid": "fr-21-097",
+      "q": "Quel fut l'apport d'Inge Lehmann en 1936 ?",
       "opts": [
-        "La datation radiométrique et l’hypothèse de courants de convection",
-        "La découverte du noyau interne solide à partir des ondes sismiques PKP",
-        "La première cartographie détaillée du relief du fond des océans",
-        "La définition de l'échelle logarithmique de magnitude des séismes"
+        "La découverte de la graine, à partir d'ondes P inattendues",
+        "La mesure de la gravité au-dessus des fosses océaniques",
+        "La première carte géologique d'un pays entier",
+        "La datation des plus vieilles roches par l'uranium"
       ],
       "c": 0,
-      "e": "Holmes donne le premier âge radiométrique fiable (>1,6 Ga) et propose en 1928 la convection mantellique comme moteur de la dérive — anticipant la tectonique des plaques."
+      "e": "En étudiant des arrivées d'ondes P dans la zone d'ombre du noyau, Inge Lehmann a proposé l'existence d'un noyau interne aux propriétés différentes du noyau externe."
     },
     {
       "uid": "fr-21-027",
@@ -411,16 +411,16 @@ QDB[21] = {
       "e": "Inge Lehmann découvrit le noyau interne solide (graine) en 1936 en analysant les ondes PKiKP — une découverte faite uniquement par analyse des sismogrammes, sans aucun accès direct à cette profondeur de 5100 km."
     },
     {
-      "uid": "fr-21-035",
-      "q": "Harry Hammond Hess (1906–1969) proposa en 1962 :",
+      "uid": "fr-21-096",
+      "q": "Quel apport doit-on à Marie Tharp dans les années 1950 ?",
       "opts": [
-        "La contraction du globe à partir de son noyau",
-        "L’expansion des fonds océaniques à partir des dorsales",
-        "La théorie des points chauds, à l’origine d’îles comme Hawaï",
-        "La classification des magmas selon leur teneur en silice"
+        "La première échelle de dureté des minéraux à dix degrés",
+        "La découverte de l'iridium à la limite Crétacé-Paléogène",
+        "La mise en évidence d'une vallée axiale sur la dorsale médio-atlantique",
+        "La construction du premier sismographe à enregistrement continu"
       ],
-      "c": 1,
-      "e": "L'article de Hess 'History of Ocean Basins' (1962) est l'un des plus importants de l'histoire de la géologie — il préfigure directement la tectonique des plaques et explique le mécanisme que Wegener n'avait pas pu fournir. Précision : L'expansion des fonds océaniques (seafloor spreading) — les dorsales créent de la nouvelle croûte qui s'éloigne de part et d'autre, plongeant dans les fosses de subduction."
+      "c": 2,
+      "e": "En traçant les profils bathymétriques de l'Atlantique avec Bruce Heezen, Marie Tharp a repéré un rift au sommet de la dorsale. Cette observation a servi ensuite l'idée d'expansion océanique."
     },
     {
       "uid": "fr-21-036",
@@ -949,9 +949,9 @@ QDB[21] = {
       "q": "La formulation mathématique de la tectonique des plaques (Morgan-McKenzie-Parker, 1967-68) utilise le théorème d'Euler. Qu'implique ce cadre géométrique pour la prédiction des mouvements de plaques ?",
       "opts": [
         "La rotation autour d’un pôle d’Euler détermine directement vitesse et direction en chaque point",
-        "La rotation impose que toutes les plaques se déplacent nécessairement à la même vitesse angulaire absolue, quel que soit leur pôle d'Euler propre",
+        "La rotation impose à toutes les plaques la même vitesse angulaire autour d'un pôle commun",
         "La translation le long d’une droite donne à la plaque une vitesse identique en chaque point",
-        "La géométrie sphérique rendrait la vitesse de déplacement uniforme en tout point d'une même plaque, quelle que soit sa distance au pôle de rotation"
+        "La géométrie sphérique rendrait la vitesse de déplacement uniforme en tout point d'une même plaque"
       ],
       "c": 0,
       "e": "Connaissant le pôle et la vitesse angulaire relative ω, la vitesse linéaire vaut ωR sin(θ), où θ est la distance angulaire au pôle. Le mouvement est tangent aux petits cercles centrés sur ce pôle, que suivent les failles transformantes entre plaques rigides."

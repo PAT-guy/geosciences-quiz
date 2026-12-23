@@ -106,8 +106,8 @@ QDB_EN[13] = {
       "uid": "en-13-048",
       "q": "A slope becomes unstable when:",
       "opts": [
-        "Its gradient is less than 5°, regardless of the nature of the ground in place",
-        "Resisting forces exceed driving forces along a bedding plane",
+        "Its gradient is less than 5°",
+        "The resisting forces exceed the driving forces along a bedding plane",
         "The water table lies far below the potential failure surface",
         "The driving forces exceed the resisting forces along a failure surface"
       ],
@@ -266,7 +266,7 @@ QDB_EN[13] = {
       "uid": "en-13-004",
       "q": "Consolidation of a clay soil in the Terzaghi sense corresponds to:",
       "opts": [
-        "The instantaneous elastic settlement that occurs immediately upon loading, without expulsion of water",
+        "The instantaneous elastic settlement that occurs upon loading, without expulsion of the pore water",
         "Shear failure along a slip surface when the stress exceeds the soil's strength",
         "The increase in soil permeability due to particle rearrangement under cyclic loading",
         "The progressive dissipation of excess pore pressure under load, with settlement delayed in time"
@@ -356,7 +356,7 @@ QDB_EN[13] = {
       "uid": "en-13-021",
       "q": "The Mohr-Coulomb failure criterion in terms of effective stress is written:",
       "opts": [
-        "τ = Cu = constant, independent of the normal stress applied on the failure plane",
+        "τ = Cu = constant",
         "τ = c' + σ'n × tan(φ') where c' is the effective cohesion and φ' the effective friction angle",
         "τ = c' − σ'n × tan(φ') where c' is effective cohesion and φ' the dilation angle of the soil",
         "τ = E × γ, where E is Young's modulus and γ the angular strain of the soil"
@@ -386,10 +386,10 @@ QDB_EN[13] = {
       "uid": "en-13-030",
       "q": "A geotechnical investigation program for a 5,000 m² building must include:",
       "opts": [
-        "A program fixed at one borehole per floor, regardless of ground and loads",
+        "A program fixed at one borehole per floor",
         "A program adapted to geology, footprint, loads and project risks",
         "A program limited to the analysis of aerial photographs and the land register",
-        "Boreholes every 100 m² systematically, regardless of local geological context"
+        "Boreholes every 100 m², with the same grid used at every site"
       ],
       "c": 1,
       "e": "A universal borehole count cannot be specified from building area alone. Investigation objectives determine methods, depth and distribution."
@@ -584,7 +584,7 @@ QDB_EN[13] = {
       "q": "The at-rest earth pressure coefficient K₀ for a normally consolidated soil is:",
       "opts": [
         "K₀ = 1 − sin(φ'), an empirical Jaky formula valid for normally consolidated soils",
-        "K₀ = 1 for all soils, regardless of their stress history or friction angle",
+        "K₀ = 1 for all soils",
         "K₀ = tan²(45−φ'/2), a formula used for Rankine's active earth pressure coefficient",
         "K₀ = Cu / σ'v, the ratio of undrained cohesion to effective vertical stress"
       ],
@@ -631,7 +631,7 @@ QDB_EN[13] = {
         "The ratio between building height and street width in dense urban districts",
         "The impedance contrast (ρ×Vs) between the rock substratum and the overlying loose deposits",
         "Reducing S-wave amplitude by energy dissipation in the loose deposits",
-        "Being independent of the depth of the deposits and the nature of the rock substratum"
+        "The density of the surface layer, whatever the nature of the underlying bedrock"
       ],
       "c": 1,
       "e": "Maximum seismic amplification occurs at the fundamental frequency f₀ = Vs/4H — catastrophic when f₀ coincides with the natural frequency of structures."
@@ -885,7 +885,7 @@ QDB_EN[13] = {
       "uid": "en-13-028",
       "q": "Newmark analysis for co-seismic landslides calculates:",
       "opts": [
-        "The shear stress at failure, independent of the applied seismic acceleration",
+        "The shear stress at failure",
         "The volume of the unstable mass by multiplying earthquake magnitude by epicentral distance",
         "Accumulated sliding displacement above a critical acceleration",
         "The water saturation at the time of failure, unrelated to the earthquake's acceleration"
@@ -997,7 +997,7 @@ QDB_EN[13] = {
       "q": "Bishop's effective stress equation for unsaturated soils introduces:",
       "opts": [
         "A parameter χ weighting the matric suction according to the degree of saturation",
-        "An air pressure systematically neglected relative to the water pressure",
+        "An air pressure neglected relative to the water pressure",
         "A coefficient identical to the one used for conventional saturated soils",
         "A parameter χ weighting effective cohesion according to grain size"
       ],
@@ -1083,7 +1083,7 @@ QDB_EN[13] = {
         "An expansion of exposed areas and more frequent droughts",
         "An expected decrease in risk thanks to increased winter precipitation",
         "A gradual disappearance of the phenomenon within a few decades",
-        "A strictly neutral effect, since RGA is independent of climatic conditions"
+        "A neutral effect, since clay swelling does not depend on climate"
       ],
       "c": 0,
       "e": "Climate studies (BRGM, Météo-France) anticipate more frequent and intense droughts, likely to geographically extend the zones with moderate-to-high RGA hazard and to worsen the associated damage claims — an active topic of research and public policy."

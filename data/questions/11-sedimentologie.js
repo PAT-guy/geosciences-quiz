@@ -212,7 +212,7 @@ QDB[11] = {
       "opts": [
         "Une pente douce au vent et une pente raide sous le vent",
         "Une pente raide au vent et une pente douce sous le vent",
-        "Deux pentes identiques et parfaitement symétriques, quelle que soit la direction du vent",
+        "Deux pentes identiques, symétriques de part et d'autre de la crête",
         "Deux pentes douces de même inclinaison"
       ],
       "c": 0,
@@ -222,7 +222,7 @@ QDB[11] = {
       "uid": "fr-11-018",
       "q": "Un till glaciaire se distingue des autres sédiments détritiques par :",
       "opts": [
-        "Un tri granulométrique parfait, tous les grains présentant une taille strictement identique",
+        "Un tri granulométrique parfait, avec des grains tous de même taille, déposés par un courant régulier",
         "Un mélange bien trié de sables arrondis, déposé par le vent en avant du glacier",
         "Un mélange non trié de blocs, graviers, sables et argiles, déposé directement par la glace",
         "Une stratification fine et régulière, typique d'un dépôt lacustre calme et profond"
@@ -284,8 +284,8 @@ QDB[11] = {
       "opts": [
         "Dans une succession concordante sans hiatus majeur, des faciès superposés peuvent représenter des milieux initialement adjacents",
         "Dans une succession marquée par une discordance, des faciès superposés représentent des milieux qui étaient voisins",
-        "La compaction mécanique est strictement proportionnelle à la profondeur d'enfouissement atteinte",
-        "Les faciès présentant la même couleur partagent nécessairement le même âge de dépôt"
+        "La compaction mécanique est proportionnelle à la profondeur d'enfouissement atteinte",
+        "Les faciès présentant la même couleur partagent le même âge de dépôt"
       ],
       "c": 0,
       "e": "La loi de Walther nécessite un contexte de succession continue ; elle ne s’applique pas sans précaution à travers une discordance ou une lacune importante."
@@ -371,7 +371,7 @@ QDB[11] = {
         "Des processus de dépôt comme le tri des grains ou l’arrangement initial des particules",
         "Des processus post-dépôt comme la dissolution de grains ou de ciment, ou la fracturation",
         "Des processus de cimentation comme la croissance du quartz ou de la calcite",
-        "La compaction mécanique, qui augmente systématiquement le volume poreux disponible après enfouissement"
+        "La compaction mécanique, qui augmente le volume poreux disponible au cours de l'enfouissement"
       ],
       "c": 1,
       "e": "La porosité secondaire (dissolution de feldspaths, de ciment carbonaté, fracturation) se développe après le dépôt, contrairement à la porosité primaire intergranulaire héritée du dépôt."
@@ -405,7 +405,7 @@ QDB[11] = {
       "q": "Par rapport à un delta, un estuaire se caractérise par :",
       "opts": [
         "Un embouchure envahie par la mer où se mêlent influences fluviales et marines",
-        "Une absence totale d'eau salée dans le système, quelle que soit la marée observée",
+        "Un apport fluvial dominant qui construit des lobes vers le large",
         "Une avancée du littoral vers le large sous l’effet d’apports fluviaux abondants",
         "Une étendue d’eau douce fermée, alimentée par la fonte d’un glacier"
       ],
@@ -431,7 +431,7 @@ QDB[11] = {
         "Lors d'une remontée rapide du niveau marin relatif, juste après la surface d'inondation maximale",
         "Pendant le bas niveau et le début de la remontée du niveau relatif, après la chute",
         "Pendant le haut niveau et le ralentissement de la montée du niveau relatif, avant la chute",
-        "Indépendamment de toute variation du niveau marin, sous un contrôle strictement tectonique local"
+        "Pendant le maximum d'inondation, quand les argiles condensées recouvrent la plate-forme"
       ],
       "c": 1,
       "e": "Dans un découpage à quatre cortèges, la régression forcée liée à la chute appartient au FSST. La géométrie du LST dépend aussi des apports sédimentaires et du bassin."
@@ -501,7 +501,7 @@ QDB[11] = {
       "q": "La diagenèse éogénétique se distingue de la mésogénèse par :",
       "opts": [
         "Une diagenèse superficielle précoce, distincte de celle d’enfouissement",
-        "La mésogénèse est systématiquement plus récente dans le temps géologique que l'éogénèse",
+        "La mésogénèse est plus récente dans le temps géologique que l'éogénèse",
         "Une diagenèse profonde et chaude, antérieure à celle de surface",
         "La mésogénèse opère précisément à l'interface eau-sédiment, dès les tout premiers centimètres"
       ],
@@ -624,7 +624,7 @@ QDB[11] = {
       "opts": [
         "Des couches parallèles de part et d’autre d’une surface d’érosion",
         "Des orientations différentes des couches de part et d’autre de la surface",
-        "Une paraconformité implique nécessairement un épisode de magmatisme associé, contrairement à la discordance angulaire",
+        "Une paraconformité implique un épisode de magmatisme associé, contrairement à la discordance angulaire",
         "Des fossiles identiques de part et d’autre de la surface"
       ],
       "c": 1,
@@ -793,9 +793,9 @@ QDB[11] = {
       "q": "Un écoulement hyperpycnal (hyperpycnal flow) se déclenche lorsque :",
       "opts": [
         "La densité de l'eau fluviale chargée en sédiments dépasse celle de l'eau marine réceptrice",
-        "La température de l'eau fluviale est strictement égale à celle de l'eau marine",
+        "La température de l'eau fluviale devient égale à celle de l'eau marine à l'embouchure du fleuve",
         "La densité de l’eau fluviale est inférieure à celle de l’eau marine, malgré les sédiments",
-        "La salinité de l'eau fluviale dépasse celle de l'eau marine, indépendamment de la charge sédimentaire"
+        "La salinité de l'eau fluviale dépasse celle de l'eau marine"
       ],
       "c": 0,
       "e": "Lorsque la concentration en sédiments en suspension rend l'eau fluviale plus dense que l'eau marine (souvent lors de crues exceptionnelles), le panache plonge et s'écoule le long du fond comme un courant de turbidité quasi-continu, à la différence des courants de turbidité classiques déclenchés par effondrement gravitaire."

@@ -100,7 +100,7 @@ QDB[13] = {
       "uid": "fr-13-015",
       "q": "Un talus devient instable lorsque :",
       "opts": [
-        "Sa pente est inférieure à 5°, quelle que soit la nature du terrain en place",
+        "Sa pente est inférieure à 5°",
         "Les forces résistantes dépassent les forces motrices le long d’un plan de litage",
         "La nappe se trouve loin sous la surface de rupture potentielle",
         "Les forces motrices dépassent les forces résistantes le long d'une surface de rupture"
@@ -246,10 +246,10 @@ QDB[13] = {
       "uid": "fr-13-023",
       "q": "Le programme de reconnaissance géotechnique pour un bâtiment de 5000 m² doit prévoir :",
       "opts": [
-        "Un programme fixé à un sondage par étage, indépendamment du terrain et des charges",
+        "Un programme fixé à un sondage par étage prévu, complété par une visite du terrain voisin",
         "Un programme adapté à la géologie, à l’emprise, aux charges et aux risques du projet",
         "Un programme limité à l’analyse des photographies aériennes et du cadastre",
-        "Des sondages tous les 100 m² systématiquement, quel que soit le contexte géologique local"
+        "Des sondages tous les 100 m², la maille étant la même sur tous les sites"
       ],
       "c": 1,
       "e": "Un nombre universel de sondages ne peut pas être fixé à partir de la seule surface du bâtiment. Leur nature, profondeur et répartition résultent des objectifs de reconnaissance."
@@ -296,7 +296,7 @@ QDB[13] = {
       "uid": "fr-13-007",
       "q": "Le concept de zone d'influence d'un pieu signifie que :",
       "opts": [
-        "Le pieu n'influence pas le sol au-delà de sa pointe, quelle que soit sa longueur",
+        "Le pieu n'influence pas le sol situé au-delà de sa pointe",
         "La zone d'influence est identique pour tous les types de sol, sableux ou argileux",
         "Le pieu modifie les contraintes dans le sol voisin, créant des interactions entre pieux proches",
         "Le pieu isole le sol voisin des charges, ce qui annule les interactions entre pieux"
@@ -416,8 +416,8 @@ QDB[13] = {
       "uid": "fr-13-035",
       "q": "Contrairement à la méthode traditionnelle (NATM), le tunnelier (TBM) :",
       "opts": [
-        "Nécessite un soutènement en béton projeté après chaque volée d'abattage",
-        "Excave à l’explosif ; le soutènement est identique quels que soient la machine et le terrain",
+        "Nécessite un soutènement en béton projeté, mis en place après chaque volée d'abattage au front",
+        "Excave à l’explosif ; le soutènement est posé avant chaque tir",
         "Excave mécaniquement ; le mode de soutènement dépend du type de machine et du terrain",
         "Exclut tout suivi des convergences pendant le creusement"
       ],
@@ -671,7 +671,7 @@ QDB[13] = {
       "q": "Le coefficient de poussée des terres au repos K₀ pour un sol normalement consolidé est :",
       "opts": [
         "K₀ = 1 – sin(φ'), formule empirique de Jaky valable pour les sols normalement consolidés",
-        "K₀ = 1 pour tous les sols, quelle que soit leur histoire de contrainte ou leur angle de frottement",
+        "K₀ = 1 pour tous les sols",
         "K₀ = tan²(45−φ'/2), formule utilisée pour le coefficient de poussée active de Rankine",
         "K₀ = Cu / σ'v, rapport entre la cohésion non drainée et la contrainte verticale effective"
       ],
@@ -793,7 +793,7 @@ QDB[13] = {
       "q": "L'équation de contrainte effective de Bishop pour les sols non saturés introduit :",
       "opts": [
         "Un paramètre χ pondérant la succion matricielle selon le degré de saturation",
-        "Une pression d'air systématiquement négligée devant la pression d'eau",
+        "Une pression d'air négligée devant la pression d'eau",
         "Un coefficient identique à celui utilisé pour les sols saturés classiques",
         "Un paramètre χ pondérant la cohésion effective selon la taille des grains"
       ],
@@ -830,7 +830,7 @@ QDB[13] = {
       "opts": [
         "Dater les fossiles, les argiles et les carbonates",
         "Prévoir les séismes, les crues et les éruptions",
-        "Mesurer leur perméabilité indépendamment de la température ambiante",
+        "Mesurer leur perméabilité sur un échantillon sec, à pression ambiante",
         "Coupler la température, la circulation de fluide et la déformation"
       ],
       "c": 3,
@@ -879,7 +879,7 @@ QDB[13] = {
         "Une extension des zones exposées et des sécheresses plus fréquentes",
         "Une diminution attendue du risque grâce à l'augmentation des précipitations hivernales",
         "Une disparition progressive du phénomène d'ici quelques décennies",
-        "Un effet strictement neutre, la RGA étant indépendante des conditions climatiques"
+        "Un effet neutre, la RGA étant indépendante des conditions climatiques"
       ],
       "c": 0,
       "e": "Les études climatiques (BRGM, Météo-France) anticipent des sécheresses plus fréquentes et intenses, susceptibles d'étendre géographiquement les zones à aléa RGA moyen à fort et d'aggraver la sinistralité associée — sujet de recherche et de politique publique actif."
@@ -912,7 +912,7 @@ QDB[13] = {
       "uid": "fr-13-076",
       "q": "L'analyse de Newmark pour les glissements cosismiques calcule :",
       "opts": [
-        "La contrainte de cisaillement en rupture, indépendamment de l'accélération sismique appliquée",
+        "La contrainte de cisaillement en rupture",
         "Le volume de la masse instable en multipliant la magnitude du séisme par la distance à l’épicentre",
         "Les déplacements permanents cumulés en intégrant l'accélération sismique dépassant l'accélération critique Ac",
         "La saturation en eau au moment de la rupture, sans lien avec l'accélération du séisme"

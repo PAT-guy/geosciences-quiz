@@ -37,7 +37,7 @@ QDB_EN[7] = {
       "uid": "en-07-003",
       "q": "Diagenetic cementation:",
       "opts": [
-        "Systematically increases porosity by dissolving detrital grains",
+        "Increases porosity by dissolving detrital grains",
         "Increases porosity and permeability by pushing grains apart",
         "Reduces porosity and permeability by filling the pore space",
         "Creates new open fractures, increasing fracture permeability"
@@ -67,7 +67,7 @@ QDB_EN[7] = {
       "uid": "en-07-005",
       "q": "Dolomitization can:",
       "opts": [
-        "Systematically reduce porosity, regardless of the diagenetic setting",
+        "Turn calcite into clay, which gradually clogs the pore network",
         "Create inter-crystalline porosity, significantly improving permeability",
         "Reduce grain density, by replacing dolomite with calcite",
         "Turn clays into quartz, strongly increasing radioactivity"
@@ -217,7 +217,7 @@ QDB_EN[7] = {
       "uid": "en-07-015",
       "q": "A carbonate reservoir differs from a sandstone reservoir because:",
       "opts": [
-        "Its primary porosity is systematically higher than that of an equivalent sandstone",
+        "Its primary porosity is higher than that of an equivalent sandstone",
         "Its porosity is primary and very homogeneous at field scale",
         "Its porosity is often secondary and spatially highly heterogeneous",
         "Its permeability depends on its detrital quartz content"
@@ -354,7 +354,7 @@ QDB_EN[7] = {
       "uid": "en-07-024",
       "q": "Relative permeability (kr) depends mainly on:",
       "opts": [
-        "The absolute pressure prevailing in the reservoir, independent of saturation",
+        "The absolute pressure prevailing in the reservoir",
         "Fluid saturation, pore geometry, and rock wettability",
         "The age of the reservoir, well depth, and the geothermal gradient",
         "Grain density, rock color, and radioactivity"
@@ -384,7 +384,7 @@ QDB_EN[7] = {
       "uid": "en-07-026",
       "q": "The displacement pressure Pd of a cap rock controls:",
       "opts": [
-        "The viscosity of the in-place oil, independent of the cap rock properties",
+        "The viscosity of the in-place oil",
         "The intrinsic permeability of the reservoir, unrelated to the impermeable cap rock",
         "The maximum production rate of the reservoir through the well: q_max = Pd×k/µ",
         "The maximum hydrocarbon column height retained by the seal: h_max = Pd/[(ρwater-ρHC)g]"
@@ -567,7 +567,7 @@ QDB_EN[7] = {
         "It sets the reservoir temperature and the rate of oil maturation",
         "It affects fluid distribution and displacement within pores",
         "It determines the age of the reservoir and its maximum burial depth",
-        "It is strictly identical across all producing petroleum reservoirs"
+        "It is identical across all producing petroleum reservoirs"
       ],
       "c": 1,
       "e": "Oil-wet or mixed-wet reservoirs (after prolonged contact with oil) have higher residual oil saturation and require EOR strategies different from those used in water-wet reservoirs."
@@ -614,7 +614,7 @@ QDB_EN[7] = {
         "Hysteresis caused by grain compaction and thermal expansion of the reservoir fluids",
         "The hysteresis caused by rock wettability and the complex geometry of the pore network",
         "The viscosity of the in-place fluids, which controls mobility but not the shape of the Pc curves",
-        "The compressibility of the dry rock (cm = 1/M_dry), independent of the saturation state"
+        "The compressibility of the dry rock (cm = 1/M_dry)"
       ],
       "c": 1,
       "e": "Pc hysteresis: drainage → Swi (irreducible water), imbibition → Sor (residual oil). The gap between the curves reflects fluid trapping."
@@ -695,19 +695,16 @@ QDB_EN[7] = {
       "e": "Effective stress: σ' = σ - αPp. High pore pressure (overpressure) helps preserve porosity by reducing effective compaction."
     },
     {
-      "tid": 7,
-      "lvl": 2,
-      "idx": 6,
-      "uid": "en-07-047",
-      "q": "Static geological modeling of a reservoir integrates:",
+      "uid": "en-07-083",
+      "q": "In a reservoir model, what does the range of a porosity variogram describe?",
       "opts": [
-        "Historical rates and pressures within a calculation of flow through time",
-        "Well costs and expected revenues within an economic schedule",
-        "Stresses and strains within a wellbore-stability calculation",
-        "Well data and seismic data in a 3D geological model"
+        "The depth at which compaction reduces porosity to zero",
+        "The distance beyond which values are no longer correlated",
+        "The mean porosity value measured on the cores",
+        "The number of wells needed to cover the field"
       ],
-      "c": 3,
-      "e": "The static (geocellular) model combines seismic interpretation (geometry, facies), well logs (lithology, porosity, saturation), core data (petrography), and geostatistics (kriging, sequential Gaussian simulation) to produce a 3D spatial distribution of reservoir properties."
+      "c": 1,
+      "e": "The variogram measures variability as a function of the distance between two points. The range guides interpolation and often differs with direction, for example along a channel."
     },
     {
       "tid": 7,
@@ -806,7 +803,7 @@ QDB_EN[7] = {
       "uid": "en-07-054",
       "q": "The Dykstra-Parsons coefficient Vdp measures:",
       "opts": [
-        "The spatial variation of total porosity, independent of the permeability distribution",
+        "The spatial variation of total porosity",
         "The lateral distribution of fluids in the reservoir, measured by resistivity logs",
         "The tortuosity of the pore throats, derived from the capillary pressure curve (MICP)",
         "The spread of the permeability distribution"
@@ -837,9 +834,9 @@ QDB_EN[7] = {
       "q": "Decline Curve Analysis (DCA) using the Arps method is limited because:",
       "opts": [
         "Extrapolating transient flow as stabilized decline can overestimate recovery",
-        "It systematically underestimates reserves, regardless of the flow regime observed",
+        "It underestimates reserves",
         "Extending a stabilized decline with an exponential law leads to infinite recovery",
-        "It guarantees a precision of ±1% on reserves, regardless of well maturity"
+        "It requires a core porosity measurement at each time step"
       ],
       "c": 0,
       "e": "For tight oil/shale wells, the standard Arps DCA (transient b=1 to 2, then b→0) fails to converge — adapted models (SEPD, Duong) or numerical simulations are required."
@@ -884,7 +881,7 @@ QDB_EN[7] = {
         "Tensile fractures open parallel to the minimum principal stress",
         "Tensile fractures open perpendicular to the least principal stress",
         "Tensile fractures propagate toward the highest temperature",
-        "Fractures systematically propagate along sedimentary bedding planes"
+        "Tensile fractures propagate along the sedimentary bedding planes"
       ],
       "c": 1,
       "e": "The orientation of hydraulic fractures is controlled by the in-situ stress regime — in sedimentary basins under a normal stress regime, vertical fractures propagate along SHmax, which guides the orientation of horizontal well completions."

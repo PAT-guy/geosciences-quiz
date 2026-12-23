@@ -245,6 +245,9 @@ function nextSM2(previous, grade, now = Date.now()) {
   return e;
 }
 function updateSM2(q, correct) {
+  // Réussir avant l'échéance ne prouve pas que la mémoire a tenu l'intervalle :
+  // le calendrier reste inchangé. Une erreur, elle, compte à tout moment.
+  if (correct && state.sm2[q.uid]?.due > Date.now()) return;
   if (q.uid) state.sm2[q.uid] = nextSM2(state.sm2[q.uid], correct ? 4 : 1);
 }
 // Après une bonne réponse en répétition espacée, l'utilisateur peut préciser

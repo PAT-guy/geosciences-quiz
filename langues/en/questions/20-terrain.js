@@ -393,19 +393,16 @@ QDB_EN[20] = {
       "e": "The clinometer measures vertical angles (dip). The compass measures horizontal azimuths (strike)."
     },
     {
-      "tid": 20,
-      "lvl": 1,
-      "idx": 6,
-      "uid": "en-20-027",
-      "q": "What is the safety rule below a cliff?",
+      "uid": "en-20-098",
+      "q": "Before leaving for the field alone, what information should be left with someone?",
       "opts": [
-        "Wear safety goggles and work close to the face with your back turned",
-        "Work quickly to minimize the time spent below the rock face",
-        "Approach from the base of the cliff and stay there for a better view",
-        "Assess rockfall risk and limit exposure with appropriate protection"
+        "The list of minerals you hope to find during the day",
+        "The scale of the map and the color code of the formations",
+        "The planned route, the return time and what to do if you are late",
+        "The brand of the hammer and the weight of the samples"
       ],
-      "c": 3,
-      "e": "A cliff means an ongoing rockfall hazard. Triple rule: not alone + helmet + prior risk assessment."
+      "c": 2,
+      "e": "A precise route and a time after which to raise the alarm shorten rescue. Working in pairs remains preferable, and phone coverage should not be assumed."
     },
     {
       "tid": 20,
@@ -476,7 +473,7 @@ QDB_EN[20] = {
       "opts": [
         "Integrating georeferenced observations and base maps into an editable mapping project",
         "Deduce the age and lithology of formations from the color of satellite images",
-        "Automatically dating the mapped geological formations, without sampling or laboratory analysis",
+        "Assigning ages to the mapped geological formations without sampling or laboratory analysis",
         "Measure the mechanical strength of rocks from topographic base maps"
       ],
       "c": 0,
@@ -564,7 +561,7 @@ QDB_EN[20] = {
       "uid": "en-20-038",
       "q": "What does the hydrochloric acid test (10% HCl) in the field allow you to identify?",
       "opts": [
-        "The complete identification of every mineral making up a rock, regardless of its chemical nature",
+        "The full set of minerals in a rock, from the color of the bubbles formed",
         "Carbonates, with calcite usually reacting more readily than cold dolomite",
         "Sulfides, recognizable by a characteristic foul-smelling release of hydrogen sulfide gas (H₂S) on contact",
         "Silicates, through a rapid, effervescent partial dissolution reaction on contact with the acid"
@@ -777,7 +774,7 @@ QDB_EN[20] = {
       "q": "The emergency protocol during a thunderstorm at altitude in the field requires:",
       "opts": [
         "Seek a safe shelter, leave ridges and avoid high points and isolated trees",
-        "Continuing the field survey as normal, since lightning is considered statistically rare in the mountains, regardless of the altitude reached",
+        "Continuing the field survey, since lightning is considered statistically rare in the mountains",
         "Shelter at the entrance of a cave or under an isolated tree until the storm passes",
         "Lying flat on the ground, feet together, to minimize the contact surface exposed to a possible direct strike"
       ],
@@ -881,7 +878,7 @@ QDB_EN[20] = {
       "uid": "en-20-059",
       "q": "How does a 1:250,000 reconnaissance geological survey differ from a 1:10,000 detailed survey?",
       "opts": [
-        "By a description precision and observation density that are strictly identical regardless of the chosen scale",
+        "An equivalent density of observations, with the map simply printed at a smaller size",
         "More closely spaced observations and a more detailed local representation",
         "More widely spaced observations and a more generalized regional representation",
         "Deeper observations and a representation of cultivated soils"
@@ -1202,8 +1199,8 @@ QDB_EN[20] = {
       "opts": [
         "Protocol-appropriate purging with monitoring of field-parameter stabilization",
         "Sampling as soon as the borehole is opened, with parameters measured in the laboratory",
-        "Systematically filter the sample through a 0.45 µm membrane before analysis",
-        "Pump for 5 minutes, regardless of the actual volume of the water column"
+        "Filter the sample through a 0.45 µm membrane before analysis",
+        "Pump for 5 minutes"
       ],
       "c": 0,
       "e": "A fixed number of volumes is not suitable for every well. Method, flow rate and stabilization criteria depend on objectives and hydrogeological conditions."

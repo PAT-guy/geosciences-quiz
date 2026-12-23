@@ -96,7 +96,7 @@ QDB_EN[17] = {
       "opts": [
         "A fixed unit of length imposed by the image's export format",
         "The smallest unit of the image, carrying a radiometric value",
-        "An urban area automatically recognized by an image classification algorithm",
+        "An urban area recognized by an image classification algorithm",
         "The digitized outline of a geological object traced on the topographic map"
       ],
       "c": 1,
@@ -554,7 +554,7 @@ QDB_EN[17] = {
         "Computes a weighted average of the 16 nearest neighboring pixels of the target pixel",
         "Interpolates a smoothed value from the 4 nearest surrounding pixels",
         "Assigns each pixel the exact value of the nearest source pixel, without interpolation",
-        "Necessarily requires an associated digital elevation model to work correctly"
+        "Requires an associated digital elevation model to work correctly"
       ],
       "c": 2,
       "e": "Nearest neighbor does not create new values (unlike bilinear or cubic resampling), which is preferable for categorical data (classification, land cover)."
@@ -587,9 +587,9 @@ QDB_EN[17] = {
       "uid": "en-17-058",
       "q": "In GIS spatial analysis, a buffer operation around a river makes it possible to:",
       "opts": [
-        "Automatically classify land cover within a band close to the watercourse",
+        "Classify land cover within a band close to the watercourse",
         "Generate a polygon at constant distance around the river",
-        "Automatically correct the topological geometry of a poorly digitized river",
+        "Correct the topological geometry of a poorly digitized river",
         "Convert the river's vector data into equivalent raster data"
       ],
       "c": 1,
@@ -612,7 +612,7 @@ QDB_EN[17] = {
       "q": "Georeferencing a scanned map in GIS software consists of:",
       "opts": [
         "Modifying the native radiometric resolution of the scanned image before its integration",
-        "Automatically applying a standard atmospheric correction to the scanned image",
+        "Applying a standard atmospheric correction to the scanned image",
         "Reclassifying all the colors of the image according to a standardized color palette",
         "Assigning it a coordinate system by aligning it to known control points"
       ],
@@ -643,7 +643,7 @@ QDB_EN[17] = {
       "uid": "en-17-016",
       "q": "Principal component analysis (PCA) in remote sensing is used to:",
       "opts": [
-        "Automatically classify images without training data",
+        "Classify images without training data",
         "Correct topographic effects related to rugged relief",
         "Fuse LiDAR data with multispectral optical imagery",
         "Reduce correlations between spectral bands"
@@ -688,10 +688,10 @@ QDB_EN[17] = {
       "uid": "en-17-025",
       "q": "The SAVI index was introduced because:",
       "opts": [
-        "NDVI does not work correctly over snow-covered surfaces",
+        "NDVI fails over snow-covered surfaces and over shaded slopes",
         "It reduces the influence of soil brightness on vegetation estimates",
         "NDVI is invalid in the thermal infrared domain",
-        "NDVI systematically confuses vegetation with water surfaces"
+        "NDVI confuses vegetation with water surfaces"
       ],
       "c": 1,
       "e": "On bare soil, NDVI is biased by soil reflectance. SAVI (standard L=0.5) corrects for this effect in arid areas."
@@ -784,8 +784,8 @@ QDB_EN[17] = {
       "uid": "en-17-063",
       "q": "Speckle, a characteristic noise of SAR radar images, is usually reduced by:",
       "opts": [
-        "The addition of a thermal band measuring ground temperature",
-        "Systematically increasing the carrier frequency of the radar sensor used",
+        "Adding a thermal band that measures the temperature of the ground",
+        "Increasing the carrier frequency of the radar sensor used",
         "The conversion of the radar image to natural colors",
         "Applying adaptive filters that exploit the local statistics of the signal"
       ],
@@ -809,9 +809,9 @@ QDB_EN[17] = {
       "q": "Object-based image analysis (OBIA), compared to pixel-by-pixel classification, offers the advantage of:",
       "opts": [
         "Classify each pixel from its isolated value, without considering shape or neighborhood",
-        "Systematically ignoring the texture information present in the processed image",
+        "Ignoring the texture information present in the processed image",
         "Classifies segments using their shape, texture and context",
-        "Necessarily requiring SAR radar data in addition to optical data"
+        "Requiring SAR radar data in addition to optical data"
       ],
       "c": 2,
       "e": "OBIA first groups pixels into objects (segmentation), then classifies these objects based on spectral, textural, geometric, and contextual criteria, reducing the \"salt and pepper\" effect of pixel-by-pixel classification on very high resolution images."
@@ -869,8 +869,8 @@ QDB_EN[17] = {
       "q": "Compared to conventional airborne LiDAR, drone-mounted (UAV) LiDAR generally offers:",
       "opts": [
         "Much greater spatial coverage per flight, at an equivalent cost",
-        "Vegetation penetration that is strictly impossible, unlike airborne LiDAR",
-        "An elevation resolution systematically lower than that of airborne LiDAR",
+        "A lack of vegetation penetration, unlike airborne LiDAR",
+        "An elevation resolution lower than that of airborne LiDAR",
         "A higher point density, but more limited coverage per flight"
       ],
       "c": 3,
@@ -903,7 +903,7 @@ QDB_EN[17] = {
         "The temperatures associated with target colors",
         "Map surface temperature from the raw backscattered radar signal",
         "Scattering processes related to target properties",
-        "Automatically fuse optical and radar images that were acquired separately over time"
+        "Fuse optical and radar images that were acquired separately over time"
       ],
       "c": 2,
       "e": "Polarimetric decomposition (Pauli, Freeman-Durden) distinguishes man-made targets (double-bounce) from forested areas (volume scattering) and smooth surfaces."
@@ -918,7 +918,7 @@ QDB_EN[17] = {
         "Learn complex features, with performance dependent on data and validation",
         "Read rock ages, with precision dependent on image color and brightness",
         "Correct atmospheric effects, with physics replaced by a fixed lookup table",
-        "Learn features without examples, with performance independent of the data"
+        "Learn features without examples, using a fixed list of spectral rules"
       ],
       "c": 0,
       "e": "A deep network is not invariably better than another classifier. Independent evaluation must suit the classes, sites and available data."
@@ -974,7 +974,7 @@ QDB_EN[17] = {
       "opts": [
         "Using very stable point reflectors suited to urban areas with a high building density",
         "Exploits subsets of interferograms with small baselines, suited to areas of partial coherence",
-        "Is systematically limited to a single pair of SAR images acquired on two dates",
+        "Is limited to a single pair of SAR images acquired on two dates",
         "Uses the backscattered amplitude of the sea surface, suited to monitoring oil slicks"
       ],
       "c": 1,
@@ -984,7 +984,7 @@ QDB_EN[17] = {
       "uid": "en-17-072",
       "q": "The N-FINDR and Pixel Purity Index (PPI) algorithms, used in hyperspectral processing, aim to:",
       "opts": [
-        "Automatically correct residual atmospheric effects across all spectral bands",
+        "Correct residual atmospheric effects across all spectral bands",
         "Precisely calculate the optimal radiometric resolution of the hyperspectral sensor used",
         "Reclassify all spectral bands in order of increasing wavelength",
         "Identify the \"purest\" pixels in the image, representing the endmember spectra"
@@ -1047,7 +1047,7 @@ QDB_EN[17] = {
         "Provide, in addition to the predicted class, a confidence measure guiding field validation",
         "Artificially improve the spatial resolution of the geological maps produced by the model",
         "Provide, in place of the predicted class, an elevation map guiding the flight",
-        "Systematically reduce the overall error rate of the final model to zero"
+        "Bring the overall error rate of the final model down to zero"
       ],
       "c": 0,
       "e": "Uncertainty estimation (class probabilities, confidence intervals) makes it possible to distinguish well-constrained areas from ambiguous ones, directing field verification campaigns toward the least reliable sectors."
@@ -1081,7 +1081,7 @@ QDB_EN[17] = {
       "q": "The Yamaguchi four-component polarimetric decomposition, which extends the Freeman-Durden decomposition, adds an additional scattering mechanism corresponding to:",
       "opts": [
         "Thermal emission radiated by heated artificial surfaces",
-        "The pure specular reflection characteristic of perfectly calm water bodies",
+        "The pure specular reflection characteristic of calm water bodies and roads",
         "Atmospheric absorption of the radar signal caused by water vapor",
         "Helix scattering, characteristic of urban areas with asymmetric reflection"
       ],

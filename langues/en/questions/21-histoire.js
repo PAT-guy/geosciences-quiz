@@ -220,7 +220,7 @@ QDB_EN[21] = {
         "She discovered the remanent magnetic properties preserved in volcanic rocks, later exploited in paleomagnetism",
         "Radioactive decay supplies isotope clocks for dating rocks",
         "She invented modern seismography, used to locate earthquakes, giving rise to global seismology",
-        "She systematically classified minerals by their crystallographic structure, extending Haüy's work"
+        "She classified minerals by their crystallographic structure, extending Haüy's work"
       ],
       "c": 1,
       "e": "As early as 1905, Ernest Rutherford proposed using radioactive decay to date rocks — Arthur Holmes carried out the first Pb datings in 1911, putting the age of the Earth at about 4 Ga."
@@ -378,19 +378,16 @@ QDB_EN[21] = {
       "e": "By analyzing seismograms, Mohorovičić detected an abrupt change in seismic velocity marking the base of the crust (the Moho)."
     },
     {
-      "tid": 21,
-      "lvl": 1,
-      "idx": 5,
-      "uid": "en-21-026",
-      "q": "What was Arthur Holmes's decisive contribution (1913, 1928)?",
+      "uid": "en-21-097",
+      "q": "What was Inge Lehmann's contribution in 1936?",
       "opts": [
-        "Radiometric dating and the hypothesis of convection currents",
-        "The discovery of the solid inner core from PKP seismic waves",
-        "The first detailed mapping of the ocean floor's relief",
-        "The definition of the logarithmic earthquake magnitude scale"
+        "The first measurement of gravity over ocean trenches",
+        "The discovery of the inner core, from unexpected P-waves",
+        "The first geological map of an entire country",
+        "The dating of the oldest rocks with uranium"
       ],
-      "c": 0,
-      "e": "Holmes gave the first reliable radiometric age (>1.6 Ga) and, in 1928, proposed mantle convection as the driver of drift — anticipating plate tectonics."
+      "c": 1,
+      "e": "By studying P-wave arrivals in the core shadow zone, Inge Lehmann proposed the existence of an inner core with properties different from the outer core."
     },
     {
       "tid": 21,
@@ -513,19 +510,16 @@ QDB_EN[21] = {
       "e": "Inge Lehmann discovered the solid inner core in 1936 by analyzing PKiKP waves — a discovery made purely through seismogram analysis, with no direct access to that depth of 5,100 km."
     },
     {
-      "tid": 21,
-      "lvl": 1,
-      "idx": 14,
-      "uid": "en-21-035",
-      "q": "In 1962, Harry Hammond Hess (1906–1969) proposed:",
+      "uid": "en-21-096",
+      "q": "What contribution did Marie Tharp make in the 1950s?",
       "opts": [
-        "The contraction of the globe from its core",
-        "Seafloor spreading from mid-ocean ridges",
-        "Hot-spot theory, explaining volcanic island chains like Hawaii, proposed by Wilson a few years later",
-        "The classification of magmas by silica content"
+        "Creating the first ten-step mineral hardness scale",
+        "Discovering iridium at the Cretaceous-Paleogene boundary",
+        "Building the first continuously recording seismograph",
+        "Revealing an axial valley along the Mid-Atlantic Ridge"
       ],
-      "c": 1,
-      "e": "Hess's paper 'History of Ocean Basins' (1962) is one of the most important in the history of geology — it directly foreshadows plate tectonics and supplies the mechanism Wegener had been unable to provide."
+      "c": 3,
+      "e": "While drawing Atlantic bathymetric profiles with Bruce Heezen, Marie Tharp spotted a rift at the crest of the ridge. This observation later supported the idea of seafloor spreading."
     },
     {
       "tid": 21,
@@ -1186,7 +1180,7 @@ QDB_EN[21] = {
       "q": "The mathematical formulation of plate tectonics (Morgan-McKenzie-Parker, 1967-68) uses Euler's theorem. What does this geometric framework imply for predicting plate motions?",
       "opts": [
         "Rotation about an Euler pole gives the direction and speed of motion at each point",
-        "The rotation requires that all plates necessarily move at the same absolute angular velocity, regardless of their own Euler pole",
+        "The rotation gives all plates the same angular velocity about a common pole",
         "Translation along a straight line gives the plate an identical velocity at each point",
         "The spherical shape gives the plate an identical velocity at every point"
       ],

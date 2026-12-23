@@ -229,6 +229,33 @@ describe('exercices', { concurrency: 4 }, () => {
     await reply(page);
     assert.equal(await page.locator('.course-btn').count(), 0);
   });
+  test('le corrigé propose sa source, un signalement et la section reliée à la main', async (t) => {
+    for (const [lang, bank, report] of [['fr', 'QDB', 'Signaler une erreur'], ['en', 'QDB_EN', 'Report an error']]) {
+      const { page } = await open(t, { lang });
+      await page.waitForFunction((bank) => questionList(eval(bank)).length > 1000, bank);
+      const uid = await page.evaluate((bank) => {
+        const q = questionList(eval(bank)).find((q) => !q.type && /Source\s?: https/.test(q.e));
+        startQuizWith([{ ...q }], 'express', 'Test');
+        return q.uid;
+      }, bank);
+      await reply(page);
+      assert.match(await page.locator('.expl-source').getAttribute('href'), /^https:/);
+      await page.getByText(report, { exact: true }).click();
+      const link = new URL(await page.locator('.report a').getAttribute('href'));
+      assert.equal(link.pathname, '/pat-guy/geosciences-quiz/issues/new');
+      assert.ok(link.searchParams.get('body').includes(uid));
+      await page.evaluate(() => loadPack(langPack('fiches')));
+      const [found, expected, none] = await page.evaluate((bank) => {
+        const links = ficheData().links;
+        const [title, [uid]] = Object.entries(links[1]).find(([title]) => title);
+        const all = questionList(eval(bank));
+        const wrong = Object.values(links).flatMap((s) => s[''] || [])[0];
+        return [findCourseSection(all.find((q) => q.uid === uid)).title, title, findCourseSection(all.find((q) => q.uid === wrong))];
+      }, bank);
+      assert.equal(found, expected);
+      assert.equal(none, null);
+    }
+  });
 });
 
 describe('chargement à la demande', { concurrency: 4 }, () => {
@@ -378,7 +405,7 @@ describe('examen', { concurrency: 4 }, () => {
     assert.match(dialogs.at(-1), /sans réponse : 4/);
     assert.equal(await page.locator('#r-score').textContent(), '4/10');
     assert.match(await page.locator('#exam-review h3').textContent(), /8\.0\/20/);
-    assert.equal(await page.locator('#exam-review details').count(), 10);
+    assert.equal(await page.locator('#exam-review details:not(.report)').count(), 10);
     const data = await stored(page);
     assert.equal(data.stats.total, 6);
     assert.equal(data.errors.length, 2);

@@ -370,7 +370,7 @@ QDB[16] = {
       "opts": [
         "La solubilité de la silice augmente avec la température de l'eau du réservoir profond",
         "La solubilité de la silice diminue avec la température du réservoir profond",
-        "La teneur en silice diminue systématiquement avec la profondeur",
+        "La teneur en silice diminue avec la profondeur",
         "La silice dissoute provient de l’eau de pluie et trace l’altitude de recharge"
       ],
       "c": 0,
@@ -416,7 +416,7 @@ QDB[16] = {
       "uid": "fr-16-031",
       "q": "Le rapport Rb/Sr est utilisé en géochronologie car :",
       "opts": [
-        "Rb et Sr sont tous deux des isotopes parfaitement stables, non radiogéniques et non radioactifs dans le temps",
+        "⁸⁷Rb et ⁸⁷Sr sont deux isotopes stables, dont le rapport reste constant depuis la formation de la Terre",
         "⁸⁷Rb se désintègre en ⁸⁷Sr avec une période de ~49 Ga, permettant de dater les roches riches en Rb",
         "Le rapport Rb/Sr mesure la température de formation du magma parent à l'équilibre",
         "⁸⁷Sr se désintègre en ⁸⁷Rb avec une période de ~5 730 ans, permettant de dater les sols récents"
@@ -538,9 +538,9 @@ QDB[16] = {
       "uid": "fr-16-041",
       "q": "Un modèle de mélange conservatif à deux composantes, appliqué à un système hydrogéologique, suppose que :",
       "opts": [
-        "Les éléments traceurs se comportent de façon non conservative et précipitent systématiquement",
+        "Les éléments traceurs se comportent de façon non conservative et précipitent",
         "Le traceur utilisé ne réagit pas chimiquement, et son mélange suit une relation linéaire entre deux pôles",
-        "La température des deux pôles de mélange est nécessairement identique",
+        "La température des deux pôles de mélange est identique",
         "Le traceur utilisé se dégrade à vitesse constante, et son mélange suit une loi exponentielle entre deux pôles"
       ],
       "c": 1,
@@ -696,7 +696,7 @@ QDB[16] = {
       "opts": [
         "La loi de Darcy ou la loi de Fick, selon la porosité de l’échantillon",
         "Le modèle de Margules ou le modèle idéal de Raoult, selon le degré de substitution",
-        "La loi de Raoult pour toutes les solutions, qu'elles soient parfaitement idéales ou non idéales",
+        "La loi de Raoult pour toutes les solutions, qu'elles soient idéales ou non idéales",
         "Le modèle de Debye-Hückel, initialement développé pour les électrolytes en solution aqueuse diluée"
       ],
       "c": 1,
@@ -819,7 +819,7 @@ QDB[16] = {
         "Le rapport B(OH)4-/B(OH)3 de l'eau de mer, dont le fractionnement isotopique dépend du pH",
         "Le rapport Mg/Ca de la coquille, dont la valeur augmente avec la température",
         "Le rapport Cl/Br de l’eau de mer, dont la valeur dépend de la salinité",
-        "Le fractionnement du bore est identique quelle que soit l'espèce chimique en solution"
+        "La teneur totale en bore de l'eau de mer, qui augmente quand l'océan s'acidifie"
       ],
       "c": 0,
       "e": "La spéciation du bore (acide borique B(OH)3 vs borate B(OH)4-) est pH-dépendante, avec un fractionnement isotopique différent entre les deux espèces ; les foraminifères incorporant B(OH)4- enregistrent ainsi le pH océanique passé."
@@ -902,7 +902,7 @@ QDB[16] = {
       "opts": [
         "Un réchauffement peut stimuler une altération consommatrice de CO₂",
         "Un réchauffement ralentit l’altération qui consomme le CO₂",
-        "Une baisse du CO2 atmosphérique accélère systématiquement l'altération silicatée continentale",
+        "Une baisse du CO2 atmosphérique accélère l'altération silicatée continentale",
         "Un refroidissement stimule l’altération et abaisse le CO₂"
       ],
       "c": 0,
@@ -914,7 +914,7 @@ QDB[16] = {
       "opts": [
         "Des processus redox affectant le cérium, à interpréter selon la phase analysée",
         "Un enrichissement en terres rares légères par rapport aux terres rares lourdes du spectre analysé",
-        "Une forte salinité concentrant le cérium, indépendamment de la phase",
+        "Une forte salinité concentrant le cérium",
         "Une température élevée volatilisant le cérium de l’eau de surface"
       ],
       "c": 0,
@@ -927,7 +927,7 @@ QDB[16] = {
         "L’âge et la vitesse de la différenciation de la croûte continentale à l’Archéen",
         "La composition et l’épaisseur de l’atmosphère avant la formation de la Lune",
         "L’origine et la quantité des éléments sidérophiles apportés après la formation du noyau",
-        "Si la composition de la late veneer est strictement identique à celle du manteau lunaire échantillonné par Apollo"
+        "Si la composition de la late veneer est identique à celle du manteau lunaire échantillonné par Apollo"
       ],
       "c": 2,
       "e": "Le modèle standard prédit un manteau appauvri en PGE lors de la ségrégation du noyau — l'excès observé nécessite 0,5% de masse de chondrites ajoutées tardivement."
@@ -1010,7 +1010,7 @@ QDB[16] = {
       "opts": [
         "Une homogénéité chimique du manteau depuis l’Archéen",
         "Une hétérogénéité chimique et des réservoirs mantelliques distincts",
-        "Que les MORB sont systématiquement contaminés par assimilation de la croûte continentale qu'ils traversent",
+        "Que les MORB sont contaminés par assimilation de la croûte continentale qu'ils traversent",
         "Une même source pour les MORB et les basaltes d’îles"
       ],
       "c": 1,

@@ -90,7 +90,7 @@ QDB[20] = {
       "opts": [
         "Prélever la surface altérée, plus représentative de la roche saine",
         "Laver la roche à l’eau de rivière puis la sécher au soleil",
-        "Emballer systématiquement l'échantillon dans du papier aluminium dès le prélèvement",
+        "Prélever la croûte d'altération, plus facile à détacher et plus riche en minéraux",
         "Prélever la roche fraîche, pas la surface altérée ou couverte de lichens"
       ],
       "c": 3,
@@ -271,7 +271,7 @@ QDB[20] = {
       "q": "Quelle différence entre épaisseur vraie et épaisseur apparente ?",
       "opts": [
         "Vraie = mesurée le long du versant ; apparente = perpendiculaire aux surfaces",
-        "Vraie systématiquement supérieure à l'épaisseur apparente, quelle que soit la coupe",
+        "Vraie supérieure à l'épaisseur apparente",
         "Vraie = perpendiculaire aux surfaces ; apparente dépend de l'angle de coupe",
         "Vraie = épaisseur avant compaction ; apparente = épaisseur après compaction"
       ],
@@ -320,7 +320,7 @@ QDB[20] = {
       "opts": [
         "Porter des lunettes de protection et travailler dos à la paroi pour surveiller la sortie",
         "Travailler rapidement pour limiter au minimum le temps passé sous la paroi",
-        "S'approcher systématiquement par le bas de la falaise pour mieux l'observer",
+        "S'approcher par le bas de la falaise pour mieux l'observer",
         "Ne jamais travailler seul, casque obligatoire, évaluer le risque avant de s'approcher"
       ],
       "c": 3,
@@ -368,7 +368,7 @@ QDB[20] = {
       "opts": [
         "Tracer une ligne horizontale quelconque sur la carte, sans se soucier de son orientation par rapport aux structures observées",
         "Dessiner les couches visibles à main levée en donnant aux contacts une inclinaison identique",
-        "Reporter en surface des données sismiques acquises indépendamment de toute observation de terrain",
+        "Reporter en surface des données sismiques sans observation de terrain",
         "Mesurer les couches et reporter les contacts à l’échelle en tenant compte du pendage et du relief"
       ],
       "c": 3,
@@ -380,7 +380,7 @@ QDB[20] = {
       "opts": [
         "Intégrer les observations géoréférencées et les fonds de carte dans un document modifiable",
         "Déduire l’âge et la lithologie des formations de la couleur des images satellites",
-        "Dater automatiquement les formations géologiques cartographiées, sans prélèvement ni analyse en laboratoire",
+        "Dater les formations géologiques cartographiées, sans prélèvement ni analyse en laboratoire",
         "Mesurer la résistance mécanique des roches à partir des fonds topographiques"
       ],
       "c": 0,
@@ -416,8 +416,8 @@ QDB[20] = {
       "opts": [
         "Traverser le plus rapidement possible en ligne directe, sans évaluer au préalable la profondeur ni la vitesse du courant",
         "Évaluer courant et profondeur, choisir un passage sûr et renoncer si les conditions sont dangereuses",
-        "Traverser systématiquement en groupe compact, sans reconnaissance préalable du point de passage ni évaluation du courant",
-        "Attendre systématiquement l'arrivée d'une embarcation de secours, quelle que soit la rivière, sa largeur ou la saison"
+        "Traverser en groupe compact, sans reconnaissance préalable du point de passage ni évaluation du courant",
+        "Attendre une embarcation de secours, même pour un ruisseau peu profond et sans courant"
       ],
       "c": 1,
       "e": "Avant une traversée, évaluer la météo et le bassin versant, le courant, la profondeur et les possibilités de sortie. Un passage jugé dangereux doit être contourné ou abandonné. La préparation et la formation aux techniques adaptées font partie de la gestion des risques."
@@ -450,7 +450,7 @@ QDB[20] = {
       "uid": "fr-20-038",
       "q": "Le test à l'acide chlorhydrique (HCl 10%) sur le terrain permet d'identifier :",
       "opts": [
-        "L'identification de la totalité des minéraux composant une roche, quelle que soit leur nature chimique",
+        "La totalité des minéraux d'une roche, d'après la couleur des bulles formées",
         "Les carbonates, par une effervescence généralement plus nette pour la calcite que pour la dolomite à froid",
         "Les sulfures, reconnaissables à un dégagement caractéristique et malodorant de gaz sulfuré (H₂S) au contact",
         "Les silicates, par une réaction de dissolution partielle rapide et effervescente au contact de l'acide"
@@ -621,8 +621,8 @@ QDB[20] = {
       "q": "Le protocole d'urgence lors d'un orage en altitude sur le terrain impose :",
       "opts": [
         "Rejoindre un abri sûr, quitter les crêtes et éviter les points hauts et arbres isolés",
-        "De continuer normalement le levé de terrain, la foudre étant jugée statistiquement rare en montagne, quelle que soit l'altitude atteinte",
-        "De se réfugier systématiquement sous un surplomb rocheux ou une grotte jusqu'à la fin de l'orage, même en cas de ruissellement important",
+        "De continuer le levé de terrain, la foudre étant jugée statistiquement rare en montagne",
+        "De se réfugier sous un surplomb rocheux ou à l'entrée d'une grotte jusqu'à la fin de l'orage",
         "De s'allonger complètement au sol, pieds joints, pour réduire au maximum la surface de contact exposée à un éventuel impact direct"
       ],
       "c": 0,
@@ -704,7 +704,7 @@ QDB[20] = {
       "uid": "fr-20-059",
       "q": "Le levé géologique de reconnaissance à l'échelle 1/250 000 se distingue du levé de détail 1/10 000 par :",
       "opts": [
-        "Une précision de description et une densité d'observations strictement identiques quelle que soit l'échelle choisie",
+        "Une densité d'observations équivalente, la carte étant imprimée en plus petit",
         "Des observations plus serrées et une représentation locale plus détaillée",
         "Des observations plus espacées et une représentation régionale plus généralisée",
         "Des observations plus profondes et une représentation des sols cultivés"
@@ -935,7 +935,7 @@ QDB[20] = {
       "q": "La technique du bruit sismique ambiant en réseau (SPAC / array microtremor) permet de :",
       "opts": [
         "Mesurer la densité des roches en profondeur à partir de tirs d’explosifs",
-        "Remplacer intégralement les sondages ERT, quel que soit le contexte géologique ou la nature des sédiments",
+        "Remplacer les sondages électriques pour mesurer la résistivité des nappes et des argiles",
         "Localiser les nappes profondes à partir de leur conductivité électrique",
         "Estimer les vitesses des ondes de cisaillement en profondeur à partir du bruit ambiant"
       ],
@@ -962,8 +962,8 @@ QDB[20] = {
       "opts": [
         "Une purge adaptée au protocole, avec suivi de la stabilisation des paramètres de terrain",
         "Un prélèvement dès l’ouverture du forage, avec mesure des paramètres au laboratoire",
-        "Filtrer systématiquement l'échantillon sur une membrane de 0,45 µm avant analyse",
-        "Pomper pendant 5 minutes, indépendamment du volume réel de la colonne d'eau"
+        "Filtrer l'échantillon sur une membrane de 0,45 µm avant analyse",
+        "Pomper pendant 5 minutes"
       ],
       "c": 0,
       "e": "Un nombre fixe de volumes ne convient pas à tous les ouvrages. La méthode, le débit et les critères de stabilisation dépendent des objectifs et du contexte hydrogéologique."
@@ -1056,7 +1056,7 @@ QDB[20] = {
       "uid": "fr-20-088",
       "q": "La géologie de l'extrême (cryosphère, abysses, zones de conflit) confronte le géologue à :",
       "opts": [
-        "Des conditions jugées identiques à celles des terrains tempérés habituels, avec un équipement standard jugé partout suffisant, sans formation polaire spécifique",
+        "Des conditions comparables à celles des terrains tempérés, accessibles avec un équipement standard",
         "Des protocoles de sécurité et des méthodes d’observation adaptés au terrain",
         "Une absence quasi totale de risque spécifique dès lors que l'équipe dispose déjà d'une solide expérience de terrain tempéré, sans formation particulière dédiée",
         "Des itinéraires balisés et des méthodes d’observation identiques à celles des plaines"
@@ -1082,7 +1082,7 @@ QDB[20] = {
       "opts": [
         "L’identification des lithologies, des fractures et de leur pendage sur les images de carottes",
         "La mesure de la perméabilité, de la porosité et de la teneur en eau sur les images de carottes",
-        "Obtenir une précision strictement identique à l'œil humain expert, pour toutes les lithologies rencontrées sans exception ni supervision",
+        "Remplacer l'examen d'un géologue pour les lithologies rares, sans données d'apprentissage",
         "La datation des lithologies, des fractures et de leur remplissage sur les images de carottes"
       ],
       "c": 0,

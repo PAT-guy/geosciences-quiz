@@ -807,7 +807,7 @@ QDB_EN[18] = {
       "opts": [
         "One equilibrium state, returning to the same flow after each freshwater input",
         "Several stable equilibrium states, able to switch between active and shutdown modes",
-        "A total insensitivity to freshwater inputs, regardless of their intensity",
+        "A total insensitivity to freshwater inputs",
         "A regular 24-hour oscillation driven by lunar tides"
       ],
       "c": 1,
@@ -1071,7 +1071,7 @@ QDB_EN[18] = {
         "Orbital forcing sets the tempo of glacial terminations without being their direct cause",
         "Orbital cycles instantaneously and linearly cause every variation in ice volume",
         "Ice volume changes Earth's orbit and sets the length of the seasons",
-        "Glacial terminations occur at perfectly regular 100,000-year intervals"
+        "Glacial terminations occur at regular 100,000-year intervals"
       ],
       "c": 0,
       "e": "The pacing hypothesis suggests that orbital insolation synchronizes (paces) glacial terminations without directly triggering them, the climate system's response (ice sheets, CO₂, ocean) being strongly nonlinear."

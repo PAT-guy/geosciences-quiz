@@ -2514,6 +2514,12 @@ header, .hero { background: #112f36; }
 #format-submit { align-self: flex-start; min-height: 44px; border: 1px solid #47787a; background: #112f36; color: #ffda92; }
 #format-submit:disabled { opacity: .5; cursor: default; }
 .course-btn { display: block; min-height: 44px; margin-top: 12px; }
+.expl-source { display: inline-block; padding: 4px 0; color: var(--ink); overflow-wrap: anywhere; }
+.report { margin-top: 10px; color: var(--muted); font-size: .8rem; }
+.report summary { display: flex; align-items: center; width: fit-content; min-height: 44px; text-decoration: underline; cursor: pointer; }
+.report p { margin: 0 0 10px; }
+.report .btn-s { display: inline-flex; align-items: center; min-height: 44px; margin: 0 8px 8px 0; text-decoration: none; }
+.report textarea { display: block; width: 100%; min-height: 140px; box-sizing: border-box; }
 .course-dialog { width: min(720px,calc(100vw - 24px)); max-height: 85vh; margin: auto; padding: 18px; border: 1px solid var(--border); border-radius: 14px; background: var(--card-bg); color: var(--ink); }
 .course-dialog[open] { display: flex; flex-direction: column; gap: 12px; }
 .course-dialog::backdrop { background: #0009; }

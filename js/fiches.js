@@ -1,8 +1,8 @@
 // Cours de la langue affichée. Le lot langPack("fiches") doit être chargé.
 function ficheData() {
   return state.lang === "en"
-    ? { v1: window.FICHES_EN, v2: window.FICHES_V2_EN }
-    : { v1: window.FICHES, v2: window.FICHES_V2 };
+    ? { v1: window.FICHES_EN, v2: window.FICHES_V2_EN, links: window.COURSE_LINKS_EN }
+    : { v1: window.FICHES, v2: window.FICHES_V2, links: window.COURSE_LINKS_FR };
 }
 function getFicheContent(tid, lvl) {
   const { v1: FICHES, v2: FICHES_V2 } = ficheData();
@@ -40,6 +40,9 @@ function courseWords(html) {
 }
 function findCourseSection(q) {
   const sections = courseSections(q.tid);
+  // Un lien relu à la main passe avant la recherche par mots communs.
+  const manual = Object.entries(ficheData().links?.[q.tid] || {}).find(([, uids]) => uids.includes(q.uid));
+  if (manual) return sections.find((s) => s.title === manual[0]) || null;
   const bags = sections.map((s) => courseWords(s.html));
   // L'énoncé d'un calcul nomme rarement la loi utilisée : lire aussi le corrigé.
   const words = [...courseWords(`${q.q} ${correctText(q)} ${q.type === "num" ? q.e : ""}`)];

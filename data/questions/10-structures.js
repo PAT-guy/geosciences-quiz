@@ -115,7 +115,7 @@ QDB[10] = {
         "La direction perpendiculaire à l'étirement, parallèle au plan de foliation",
         "La direction d’étirement maximal enregistrée par la roche",
         "La direction de la contrainte intermédiaire σ₂, ni maximale σ₁ ni minimale σ₃",
-        "L'orientation de la foliation principale, indépendamment du sens de cisaillement"
+        "L'orientation de la foliation principale"
       ],
       "c": 1,
       "e": "Une linéation ne donne pas seule le sens du mouvement. Son parallélisme avec le transport et l’axe X de la déformation dépend du mécanisme et de l’histoire de déformation."
@@ -137,7 +137,7 @@ QDB[10] = {
       "q": "Un pli anticlinal est défini par :",
       "opts": [
         "Une courbure convexe vers le bas des couches, avec les plus jeunes au cœur (synclinal)",
-        "Des couches strictement horizontales, non affectées par la déformation tectonique",
+        "Des couches horizontales, non affectées par la déformation tectonique",
         "Des couches redressées à la verticale, sans courbure ni fermeture périclinale",
         "Une courbure convexe vers le haut des couches, les plus anciennes se trouvant au cœur"
       ],
@@ -175,7 +175,7 @@ QDB[10] = {
         "Les roches sont en fusion partielle, formant un magma capable de fluer sans rupture",
         "La sollicitation excède la résistance dans des conditions favorables à la rupture cassante",
         "La température locale dépasse le solidus, entraînant un comportement visqueux",
-        "La pression dépasse 2 GPa, indépendamment de la température ou du taux de déformation"
+        "La pression dépasse 2 GPa"
       ],
       "c": 1,
       "e": "La frontière fragile-ductile (zone de transition sismogène) correspond à ~300–350°C pour les roches granitiques — au-dessus, la déformation est accommodée par fluage plastique."
@@ -259,8 +259,8 @@ QDB[10] = {
       "q": "Que vérifie une coupe équilibrée lorsque les hypothèses de conservation de longueur et d’aire sont applicables ?",
       "opts": [
         "La longueur des couches et l'aire des sections restent constantes avant et après déformation",
-        "La coupe reste strictement plane et verticale tout au long de sa construction",
-        "Les couches restent horizontales dans la coupe, quelle que soit la déformation",
+        "La coupe reste plane et verticale tout au long de sa construction",
+        "Les couches restent horizontales dans la coupe",
         "L’épaisseur des couches et leur pendage restent identiques avant et après déformation"
       ],
       "c": 0,
@@ -327,16 +327,16 @@ QDB[10] = {
       "e": "L'inversion tectonique (ex. Bassin de Paris aux Pyrénées, mer du Nord en compression) réactive les failles normales en failles inverses — les axes d'anticlinal d'inversion contiennent de nombreux pièges pétroliers."
     },
     {
-      "uid": "fr-10-028",
-      "q": "La linéation d'étirement (stretching lineation) dans une zone de cisaillement indique :",
+      "uid": "fr-10-061",
+      "q": "Dans une zone de cisaillement ductile, à quoi servent les structures C-S ?",
       "opts": [
-        "La direction d’étirement maximal enregistrée par la roche",
-        "La direction de la compression maximale, perpendiculaire au plan de cisaillement",
-        "L'orientation de la foliation principale, indépendamment du sens de transport",
-        "La direction perpendiculaire au plan de cisaillement principal de la zone ductile"
+        "À mesurer la profondeur du Moho",
+        "À dater le début de la sédimentation",
+        "À déterminer le sens du cisaillement",
+        "À calculer la porosité de la roche"
       ],
-      "c": 0,
-      "e": "Une linéation ne donne pas seule le sens du mouvement. Son parallélisme avec le transport et l’axe X de la déformation dépend du mécanisme et de l’histoire de déformation."
+      "c": 2,
+      "e": "Les plans S (schistosité) sont obliques sur les plans C (cisaillement). Le sens de leur obliquité indique le sens du mouvement, à condition d'observer une section parallèle à la linéation et perpendiculaire à la foliation."
     },
     {
       "uid": "fr-10-029",
@@ -413,16 +413,16 @@ QDB[10] = {
       "e": "Une linéation ne donne pas seule le sens du mouvement. Son parallélisme avec le transport et l’axe X de la déformation dépend du mécanisme et de l’histoire de déformation."
     },
     {
-      "uid": "fr-10-035",
-      "q": "Les pseudotachylytes sont des roches formées par :",
+      "uid": "fr-10-062",
+      "q": "Dans une faille, que distingue une cataclasite d'une mylonite ?",
       "opts": [
-        "Recristallisation hydrothermal le long des failles à haute P-T dans les zones de subduction profondes",
-        "Métamorphisme de contact autour d'une intrusion basaltique traversant une zone de faille préexistante",
-        "Dissolution sous contrainte (pressure solution) le long des joints de stylolites dans les calcaires compactés",
-        "Fusion de frottement (frictional melting) lors d'un séisme, produisant une veine vitreuse sur le plan de faille"
+        "La cataclasite résulte d'un dépôt, la mylonite d'une évaporation",
+        "La cataclasite se forme dans l'eau de mer, la mylonite dans un lac",
+        "La cataclasite résulte surtout d'une fracturation, la mylonite d'un fluage",
+        "La cataclasite contient des fossiles, la mylonite des bulles de gaz"
       ],
-      "c": 3,
-      "e": "Pseudotachylytes : friction séismique → T° locale > 1000°C → fusion → verre → injection veines. Indicateur paléoséisme."
+      "c": 2,
+      "e": "La cataclasite se forme dans la croûte supérieure cassante. La mylonite se forme plus en profondeur, là où des minéraux comme le quartz se déforment de façon ductile et recristallisent."
     },
     {
       "uid": "fr-10-036",
@@ -541,7 +541,7 @@ QDB[10] = {
         "La température T de la croûte selon une loi exponentielle : W ∝ exp(−T/T₀) (T₀ ≈ 300 °C)",
         "La longueur de rupture du dernier séisme majeur sur la faille selon Wells & Coppersmith (1994)",
         "Le déplacement cumulé D sur la faille selon la loi de puissance : W ∝ D^n (n ≈ 0,5-1)",
-        "L'âge de la faille : les failles plus anciennes ont des zones d'influence plus larges indépendamment du déplacement"
+        "L'âge de la faille : les failles plus anciennes ont des zones d'influence plus larges"
       ],
       "c": 2,
       "e": "Damage zone width W ∝ D^n (Faulkner 2011). Pour D = 10 km → W ≈ 1 km. Inclut fractures secondaires, veines, brèches."
@@ -708,7 +708,7 @@ QDB[10] = {
       "uid": "fr-10-059",
       "q": "La segmentation des failles actives (fault segmentation) est importante pour l'aléa sismique car :",
       "opts": [
-        "Chaque segment produit systématiquement des séismes de magnitude identique et prévisible",
+        "Chaque segment produit des séismes de magnitude identique et prévisible",
         "La longueur des segments fixe la période de retour, identique pour les failles d’une même région",
         "Les limites entre segments produisent les séismes, tandis que les segments glissent sans secousse",
         "La longueur de rupture dépend des segments mobilisés, qui peuvent rompre ensemble lors d’un séisme"

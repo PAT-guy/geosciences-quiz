@@ -125,7 +125,7 @@ QDB[8] = {
       "q": "La sismique réflexion repose sur le principe que :",
       "opts": [
         "Les ondes acoustiques changent de fréquence aux interfaces entre formations de températures différentes (Z=ρ/T)",
-        "La réflexion sismique ne se produit qu'aux surfaces parfaitement planes et horizontales",
+        "La réflexion sismique ne se produit qu'aux surfaces planes et horizontales",
         "Les ondes P se transmettent intégralement à travers toutes les interfaces géologiques rencontrées",
         "Les ondes acoustiques se réfléchissent aux interfaces entre formations d'impédances acoustiques différentes (Z=ρ×Vp)"
       ],
@@ -258,7 +258,7 @@ QDB[8] = {
       "uid": "fr-08-022",
       "q": "La déconvolution sismique (Wiener) vise à :",
       "opts": [
-        "Amplifier uniformément tous les réflecteurs sismiques, quelle que soit leur profondeur",
+        "Amplifier uniformément tous les réflecteurs sismiques",
         "Compresser l'ondelette sismique source pour améliorer la résolution temporelle du signal",
         "Convertir les temps de trajet en profondeurs à partir des vitesses mesurées en puits",
         "Convertir le temps de trajet en profondeur, à l'aide d'un modèle de vitesse externe"
@@ -315,16 +315,16 @@ QDB[8] = {
       "e": "Gassmann (1951) prédit comment K_sat varie lors d'un changement de fluide saturant (eau → gaz), à partir de K_dry, K_fluid et de la porosité : c'est la base de la substitution de fluides en sismique (AVO, sismique 4D)."
     },
     {
-      "uid": "fr-08-027",
-      "q": "La magnétotellurique (MT) mesure :",
+      "uid": "fr-08-071",
+      "q": "En sismique réfraction, dans quelle condition une onde conique (head wave) se forme-t-elle à une interface ?",
       "opts": [
-        "Le gradient géothermique local, mesuré par thermométrie directe en forage profond",
-        "Le champ de gravité terrestre, lié aux contrastes de densité des formations profondes",
-        "Les fluctuations naturelles des champs EM en surface, pour imager la résistivité profonde via la skin-depth",
-        "La vitesse des ondes sismiques P et S dans un milieu saturé, domaine réservé à la sismique active"
+        "La couche inférieure est plus rapide que la couche supérieure",
+        "La couche inférieure est plus lente que la couche supérieure",
+        "Les deux couches ont la même vitesse et la même densité",
+        "La source est placée à la verticale du dernier géophone"
       ],
-      "c": 2,
-      "e": "MT : les champs EM naturels (éclairs, ionosphère) induisent des courants dans la Terre. E/H (impédance) → profil de résistivité profonde."
+      "c": 0,
+      "e": "Au-delà de l'angle critique, l'onde se propage le long du toit de la couche rapide et renvoie de l'énergie vers la surface. Une couche lente située sous une couche rapide n'est donc pas détectée par cette méthode."
     },
     {
       "uid": "fr-08-028",
@@ -368,7 +368,7 @@ QDB[8] = {
       "opts": [
         "L'attraction de la dalle de roche entre le point de mesure et le datum, en plus de la correction d'altitude",
         "L’attraction de la Lune et du Soleil au point de mesure, en plus de la dérive instrumentale du gravimètre",
-        "L'attraction gravitationnelle des corps denses en profondeur, indépendamment de l'altitude du point",
+        "L'attraction gravitationnelle des corps denses en profondeur",
         "La variation de g avec la latitude, due à l'aplatissement et à la rotation de la Terre"
       ],
       "c": 0,
@@ -402,7 +402,7 @@ QDB[8] = {
       "uid": "fr-08-034",
       "q": "Le log de neutron-densité croisé permet de :",
       "opts": [
-        "Mesurer la résistivité électrique des formations, indépendamment de leur porosité",
+        "Mesurer la résistivité électrique des formations",
         "Estimer la porosité et interpréter les écarts entre les réponses neutron et densité",
         "Identifier les failles traversant le réservoir, par rupture nette du log de gamma-ray",
         "Dater les formations traversées, par comptage des isotopes radioactifs en présence"
@@ -569,28 +569,28 @@ QDB[8] = {
       "e": "Love (SH horizontal, Love=SH guidée dans couche lente), Rayleigh (P+SV, mouvement elliptique rétrograde)."
     },
     {
-      "uid": "fr-08-048",
-      "q": "La méthode MASW (Multichannel Analysis of Surface Waves) en géotechnique mesure :",
+      "uid": "fr-08-072",
+      "q": "Que mesure la méthode H/V (rapport spectral horizontal sur vertical) à partir du bruit ambiant ?",
       "opts": [
-        "La résistivité apparente ρa (Ω.m) par injection de courant et mesure de potentiel multiélectrodes",
-        "L'impédance acoustique Z=ρVp des couches superficielles par réflexion de hautes fréquences (>100 Hz)",
-        "La perméabilité hydraulique K (m/s) par essai de pompage multi-niveaux en forage géotechnique",
-        "La courbe de dispersion des ondes de Rayleigh Vs(f) pour calculer le profil Vs(z) par inversion"
+        "La teneur en eau exacte des argiles saturées",
+        "La profondeur du foyer des séismes régionaux",
+        "La fréquence de résonance du terrain meuble",
+        "La vitesse des ondes P dans le manteau supérieur"
       ],
-      "c": 3,
-      "e": "MASW : multichannel record → dispersion curve (Vr vs f) → inversion → Vs(z). Classe de sol EC8 : Vs30."
+      "c": 2,
+      "e": "Le pic du rapport H/V est proche de la fréquence fondamentale du site quand le contraste d'impédance avec le rocher est fort. L'amplitude du pic ne donne pas directement le facteur d'amplification."
     },
     {
-      "uid": "fr-08-049",
-      "q": "La déconvolution sismique de Wiener-Levinson vise à :",
+      "uid": "fr-08-073",
+      "q": "En traitement sismique, à quoi sert la migration ?",
       "opts": [
-        "Amplifier les basses fréquences pour améliorer la résolution verticale des réflecteurs profonds",
-        "Comprimer l'ondelette sismique vers un spike en minimisant l'erreur quadratique : W⁻¹ × d = r",
-        "Éliminer les réflexions multiples inter-couches par soustraction adaptative dans le domaine τ-p",
-        "Convertir les données sismiques de l'espace-offset vers l'espace intercept-gradient (AVO analysis)"
+        "À convertir les ondes P en ondes S avant la sommation",
+        "À supprimer le bruit du vent enregistré par les géophones de surface",
+        "À replacer les réflecteurs inclinés et à focaliser les diffractions",
+        "À mesurer la densité des roches traversées par le puits"
       ],
-      "c": 1,
-      "e": "Déconvolution Wiener : filtre optimal W_opt = R_sd/R_dd minimisant ||d_obs - W*r_desired||². Compression ondelette."
+      "c": 2,
+      "e": "Sans migration, un réflecteur incliné apparaît décalé et moins pentu, et un point diffractant dessine une hyperbole. Le résultat dépend de la qualité du modèle de vitesse."
     },
     {
       "uid": "fr-08-050",
