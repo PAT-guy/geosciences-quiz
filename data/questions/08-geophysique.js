@@ -142,7 +142,7 @@ QDB[8] = {
         "La perméabilité des roches réservoirs, contrôlant l'écoulement des fluides souterrains"
       ],
       "c": 0,
-      "e": "L'anomalie de Bouguer (après corrections de terrain, d'altitude et de marée) révèle les contrastes de densité — les bassins sédimentaires (densité faible) donnent des anomalies négatives."
+      "e": "L'anomalie de Bouguer s'obtient après correction de la marée, de la latitude, de l'altitude, de la dalle de roche et du relief. Les bassins sédimentaires, peu denses, donnent des anomalies négatives."
     },
     {
       "uid": "fr-08-013",
@@ -166,7 +166,7 @@ QDB[8] = {
         "La radioactivité gamma naturelle émise par les isotopes radioactifs des roches"
       ],
       "c": 1,
-      "e": "La résistivité ρ (Ω·m) varie de <1 (argiles saturées) à >10⁶ (roches cristallines sèches). Elle permet de cartographier les aquifères, les argiles et les zones minéralisées."
+      "e": "La résistivité ρ s'exprime en Ω·m : environ 0,2 pour l'eau de mer, 1 à 20 pour beaucoup d'argiles, plus de 10⁴ pour des roches cristallines sèches. Les plages se recouvrent, donc une valeur seule n'identifie pas une roche. Source : https://epa.gov/environmental-geophysics/electrical-methods"
     },
     {
       "uid": "fr-08-015",
@@ -288,7 +288,7 @@ QDB[8] = {
         "Classifier les réflecteurs et détecter les anomalies de fluides"
       ],
       "c": 3,
-      "e": "AVO : les anomalies de classe I, II, III identifient les zones à gaz ('bright spots') et les changements de lithologie/fluides. Précision : Classifier les réflecteurs (classes I-IV de Rutherford-Williams) et détecter les anomalies de fluides."
+      "e": "Les classes I à IV de Rutherford-Williams décrivent la réponse d'un sable selon son impédance. Le « bright spot » typique d'un sable à gaz peu consolidé correspond à la classe III. Une anomalie AVO n'est pas une preuve de gaz : la lithologie peut en produire une."
     },
     {
       "uid": "fr-08-025",
@@ -372,7 +372,7 @@ QDB[8] = {
         "La variation de g avec la latitude, due à l'aplatissement et à la rotation de la Terre"
       ],
       "c": 0,
-      "e": "La correction d'air libre (-0,3086 mGal/m) corrige la distance au centre de la Terre. La correction de Bouguer (-0,0419 × ρ × h mGal) retire l'effet de la masse de roche interposée."
+      "e": "g diminue avec l'altitude : la correction à l'air libre ajoute donc 0,3086 mGal par mètre au-dessus de la référence. La correction de Bouguer retranche ensuite 0,0419 × ρ × h mGal (ρ en g/cm³, h en m), l'attraction de la roche interposée. Source : https://help.seequent.com/Oasismontaj/2024.1/Content/gxhelp/g/geosoft_gx_gravity_FreeAirandBouguerAnomaly.htm"
     },
     {
       "uid": "fr-08-032",
@@ -384,7 +384,7 @@ QDB[8] = {
         "La profondeur des sources à partir des longueurs d’onde des anomalies"
       ],
       "c": 3,
-      "e": "La profondeur à la source magnétique peut être estimée par la méthode de la demi-largeur (rule of thumb : demi-largeur ≈ profondeur pour un corps sphérique)."
+      "e": "Plus une source est profonde, plus les courtes longueurs d'onde de son anomalie sont atténuées. Sur le logarithme du spectre de puissance, la pente donne une profondeur moyenne des sources (méthode de Spector et Grant, 1970). C'est une estimation statistique, peu précise localement. Source : https://publish.csiro.au/eg/EG13096"
     },
     {
       "uid": "fr-08-033",
@@ -408,7 +408,7 @@ QDB[8] = {
         "Dater les formations traversées, par comptage des isotopes radioactifs en présence"
       ],
       "c": 1,
-      "e": "Le croisement neutron-densité identifie les gaz (effet fishook : neutron diminue, densité augmente en zone à gaz), les évaporites (croisement caractéristique) et la lithologie."
+      "e": "Dans une zone à gaz, la porosité neutron baisse, car le gaz contient peu d'hydrogène. La densité mesurée baisse aussi, ce qui fait monter la porosité densité. Les deux courbes se croisent. La lithologie peut produire un écart semblable, d'où l'intérêt d'autres diagraphies. Source : https://petrowiki.spe.org/Multiple_log_interpretation"
     },
     {
       "uid": "fr-08-035",
@@ -420,7 +420,7 @@ QDB[8] = {
         "Les variations lentes de la pesanteur (marées, nappes) dont le suivi donne les transferts de masse"
       ],
       "c": 0,
-      "e": "La microsismicité induite par la fracturation hydraulique cartographie les fractures créées en 3D — un déplacement de quelques mm suffit pour générer un événement détectable (M<0)."
+      "e": "Localiser les microséismes induits par une fracturation hydraulique aide à cartographier en 3D la zone stimulée. Ces événements sont le plus souvent de magnitude négative et ne sont pas ressentis en surface."
     },
     {
       "uid": "fr-08-036",
@@ -480,7 +480,7 @@ QDB[8] = {
         "Une mesure directe de la perméabilité de fracture, exprimée en millidarcys"
       ],
       "c": 0,
-      "e": "Le FMI (Schlumberger) couvre ~80% de la paroi avec 192 boutons de résistivité à 2,5 mm de résolution — il permet l'analyse structurale du puits et l'identification des fractures naturelles."
+      "e": "Le FMI de Schlumberger mesure la microrésistivité avec 192 électrodes. Sa résolution est d'environ 5 mm et il couvre près de 80 % de la paroi dans un puits de 8 pouces. Il sert à repérer les fractures, les pendages et les structures sédimentaires. Source : https://www.slb.com/products-and-services/innovating-in-oil-and-gas/reservoir-characterization/surface-and-downhole-logging/wireline-openhole-logging/fmi-fullbore-formation-microimager"
     }
   ],
   "2": [
@@ -518,7 +518,7 @@ QDB[8] = {
         "Des traces de surface vers les traces virtuelles profondes par interpolation régularisation"
       ],
       "c": 2,
-      "e": "Migration (Claerbout 1971) : défocalisation → sommets de diffracteurs. Kirhhoff, FK, RTM (Reverse Time Migration)."
+      "e": "La migration ramène l'énergie des hyperboles de diffraction à leur sommet et redresse les réflecteurs inclinés. Méthodes courantes : Kirchhoff, f-k et RTM (Reverse Time Migration)."
     },
     {
       "uid": "fr-08-044",
@@ -530,7 +530,7 @@ QDB[8] = {
         "Corrigeant la valeur mesurée des effets d'altitude (correction à l'air libre), de plateau (Bouguer) et de terrain"
       ],
       "c": 3,
-      "e": "Anomalie de Bouguer = g_mesurée - g_théorique + correction air libre - correction Bouguer - correction terrain."
+      "e": "Anomalie de Bouguer = g mesurée − g théorique + correction à l'air libre − correction de Bouguer + correction de terrain. Cette dernière s'ajoute toujours : une montagne voisine tire vers le haut, et une vallée est un vide que la dalle avait compté comme de la roche. Source : https://epsc.wustl.edu/~epsc454/grav-corrections.html"
     },
     {
       "uid": "fr-08-045",
@@ -680,15 +680,15 @@ QDB[8] = {
     },
     {
       "uid": "fr-08-057",
-      "q": "La méthode SEISMIC INTERFEROMETRY utilise :",
+      "q": "L'interférométrie sismique utilise :",
       "opts": [
-        "Des sources sismiques actives (explosifs, vibroseis) corrélées par inter-corrélation pour améliorer le rapport S/N",
-        "La cross-corrélation du bruit sismique ambiant entre deux récepteurs pour reconstruire la fonction de Green",
+        "Des sources sismiques actives (explosifs, vibroseis) corrélées entre elles pour améliorer le rapport signal/bruit",
+        "La corrélation du bruit sismique ambiant entre deux récepteurs pour reconstruire la fonction de Green",
         "La corrélation des ondes de coda (trains d'ondes longues post-S) pour surveiller les changements de vitesse",
         "La corrélation temporelle entre plusieurs sources actives pour améliorer la résolution verticale"
       ],
       "c": 1,
-      "e": "Interferometry sismique (Claerbout 1968) : C_AB(τ) = ∫u_A(t)×u_B(t+τ)dt ≈ G(A,B,τ). Bruit → onde virtuelle."
+      "e": "La corrélation du bruit enregistré par deux stations fait apparaître la réponse du milieu entre elles, à un facteur d'amplitude près et après dérivation en temps. Une station joue alors le rôle de source virtuelle. L'idée remonte à Claerbout (1968)."
     },
     {
       "uid": "fr-08-058",
@@ -742,7 +742,7 @@ QDB[8] = {
     },
     {
       "uid": "fr-08-062",
-      "q": "La 'crustal thickness' du Moho sismique est typiquement déterminée par :",
+      "q": "Comment estime-t-on couramment l'épaisseur de la croûte sous une station sismique ?",
       "opts": [
         "L’analyse des ondes de surface réfléchies (houle, marées) identifiant la conversion S→P au noyau",
         "La mesure du champ magnétique crustal (levés aéroportés) identifiant la base des séries sédimentaires",
@@ -826,7 +826,7 @@ QDB[8] = {
     },
     {
       "uid": "fr-08-069",
-      "q": "La tomographie de coda-Q (Aki & Chouet 1975) mesure :",
+      "q": "L'analyse de la coda sismique (Aki & Chouet, 1975) mesure :",
       "opts": [
         "La vitesse de groupe des ondes de surface par analyse temps-fréquence (FTAN) de la coda des séismes locaux",
         "Le coefficient de qualité apparent Q_c des ondes de coda : indicateur de l'hétérogénéité et atténuation crustale",
@@ -834,7 +834,7 @@ QDB[8] = {
         "La magnitude locale ML des séismes à partir de la décroissance temporelle de l'enveloppe de la coda"
       ],
       "c": 1,
-      "e": "Coda-Q (Qc) : ln[A(t)] = const - π×f×t/Qc. Renseigne sur l'hétérogénéité diffusive (Qsc) et l'absorption (Qi)."
+      "e": "Dans le modèle de diffusion simple, l'amplitude de la coda décroît comme A(t) ∝ t⁻¹ × exp(−πft/Qc) pour des ondes de volume. On ajuste donc ln[A(t) × t] par une droite de pente −πf/Qc. Qc mêle diffusion et absorption. Source : https://pubs.usgs.gov/publication/70209149"
     }
   ]
 };

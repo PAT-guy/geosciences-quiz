@@ -205,7 +205,7 @@ QDB_EN[8] = {
         "The natural gamma radioactivity emitted by radioactive isotopes in the rocks"
       ],
       "c": 1,
-      "e": "Resistivity ρ (Ω·m) ranges from <1 (saturated clays) to >10⁶ (dry crystalline rocks). It is used to map aquifers, clays, and mineralized zones."
+      "e": "Resistivity ρ is expressed in Ω·m: about 0.2 for seawater, 1 to 20 for many clays, more than 10⁴ for dry crystalline rocks. The ranges overlap, so a single value does not identify a rock. Source: https://epa.gov/environmental-geophysics/electrical-methods"
     },
     {
       "tid": 8,
@@ -357,7 +357,7 @@ QDB_EN[8] = {
         "Classify reflectors and detect fluid anomalies"
       ],
       "c": 3,
-      "e": "AVO: class I, II, and III anomalies identify gas zones ('bright spots') and lithology/fluid changes. Detail: Classify reflectors (Rutherford-Williams classes I-IV) and detect fluid anomalies."
+      "e": "Rutherford-Williams classes I to IV describe the response of a sand according to its impedance. The \"bright spot\" typical of a poorly consolidated gas sand is class III. An AVO anomaly does not prove gas: lithology can produce one."
     },
     {
       "tid": 8,
@@ -459,7 +459,7 @@ QDB_EN[8] = {
         "The variation of g with latitude, due to the Earth's flattening and rotation"
       ],
       "c": 0,
-      "e": "The free-air correction (-0.3086 mGal/m) corrects for the distance to the Earth's center. The Bouguer correction (-0.0419 × ρ × h mGal) removes the effect of the intervening rock mass."
+      "e": "g decreases with elevation, so the free-air correction adds 0.3086 mGal per meter above the reference level. The Bouguer correction then subtracts 0.0419 × ρ × h mGal (ρ in g/cm³, h in m), the attraction of the rock in between. Source: https://help.seequent.com/Oasismontaj/2024.1/Content/gxhelp/g/geosoft_gx_gravity_FreeAirandBouguerAnomaly.htm"
     },
     {
       "tid": 8,
@@ -474,7 +474,7 @@ QDB_EN[8] = {
         "Source depth from the wavelength content of magnetic anomalies"
       ],
       "c": 3,
-      "e": "The depth to a magnetic source can be estimated by the half-width method (rule of thumb: half-width ≈ depth for a spherical body)."
+      "e": "The deeper a source, the more the short wavelengths of its anomaly are attenuated. On the logarithm of the power spectrum, the slope gives an average source depth (Spector and Grant method, 1970). It is a statistical estimate with poor local accuracy. Source: https://publish.csiro.au/eg/EG13096"
     },
     {
       "tid": 8,
@@ -504,7 +504,7 @@ QDB_EN[8] = {
         "Date the formations penetrated, by counting the radioactive isotopes present"
       ],
       "c": 1,
-      "e": "The neutron-density crossover identifies gas (the fishook effect: neutron porosity drops, density increases in a gas zone), evaporites (a characteristic crossover), and lithology."
+      "e": "In a gas zone, neutron porosity drops because gas contains little hydrogen. Measured bulk density drops too, which raises density porosity. The two curves cross over. Lithology can produce a similar separation, so other logs are needed. Source: https://petrowiki.spe.org/Multiple_log_interpretation"
     },
     {
       "tid": 8,
@@ -519,7 +519,7 @@ QDB_EN[8] = {
         "Slow variations of gravity (tides, groundwater), whose tracking gives mass transfers"
       ],
       "c": 0,
-      "e": "Microseismicity induced by hydraulic fracturing maps the created fractures in 3D — a displacement of just a few mm is enough to generate a detectable event (M<0)."
+      "e": "Locating the microearthquakes induced by hydraulic fracturing helps map the stimulated zone in 3D. These events usually have negative magnitudes and are not felt at the surface."
     },
     {
       "tid": 8,
@@ -594,7 +594,7 @@ QDB_EN[8] = {
         "A direct measurement of fracture permeability, expressed in millidarcys"
       ],
       "c": 0,
-      "e": "The FMI (Schlumberger) covers ~80% of the borehole wall with 192 resistivity buttons at 2.5 mm resolution — it enables structural analysis of the well and identification of natural fractures."
+      "e": "Schlumberger’s FMI measures microresistivity with 192 electrodes. Its resolution is about 5 mm and it covers nearly 80% of the wall in an 8-inch borehole. It is used to identify fractures, dips and sedimentary structures. Source: https://www.slb.com/products-and-services/innovating-in-oil-and-gas/reservoir-characterization/surface-and-downhole-logging/wireline-openhole-logging/fmi-fullbore-formation-microimager"
     }
   ],
   "2": [
@@ -656,7 +656,7 @@ QDB_EN[8] = {
         "Accounting for latitude, elevation, terrain and topographic mass effects"
       ],
       "c": 3,
-      "e": "Bouguer anomaly = g_measured - g_theoretical + free-air correction - Bouguer correction - terrain correction."
+      "e": "Bouguer anomaly = measured g − theoretical g + free-air correction − Bouguer correction + terrain correction. The last term is always added: a nearby mountain pulls upward, and a valley is a void that the slab had counted as rock. Source: https://epsc.wustl.edu/~epsc454/grav-corrections.html"
     },
     {
       "tid": 8,
@@ -839,7 +839,7 @@ QDB_EN[8] = {
       "lvl": 3,
       "idx": 6,
       "uid": "en-08-057",
-      "q": "The SEISMIC INTERFEROMETRY method uses:",
+      "q": "Seismic interferometry uses:",
       "opts": [
         "Active seismic sources (explosives, vibroseis) cross-correlated to improve the S/N ratio",
         "The cross-correlation of ambient seismic noise between two receivers to reconstruct the Green's function",
@@ -847,7 +847,7 @@ QDB_EN[8] = {
         "The temporal correlation between several active sources to improve vertical resolution"
       ],
       "c": 1,
-      "e": "Seismic interferometry (Claerbout 1968): C_AB(τ) = ∫u_A(t)×u_B(t+τ)dt ≈ G(A,B,τ). Noise is turned into a virtual source wavefield."
+      "e": "Correlating the noise recorded at two stations brings out the response of the medium between them, up to an amplitude factor and after a time derivative. One station then acts as a virtual source. The idea goes back to Claerbout (1968)."
     },
     {
       "tid": 8,
@@ -916,7 +916,7 @@ QDB_EN[8] = {
       "lvl": 4,
       "idx": 2,
       "uid": "en-08-062",
-      "q": "The 'crustal thickness' at the seismic Moho is typically determined by:",
+      "q": "How is crustal thickness beneath a seismic station commonly estimated?",
       "opts": [
         "Analysis of reflected surface waves (swell, tides), identifying the S→P conversion at the core",
         "Measurement of the crustal magnetic field (airborne surveys), identifying the base of the sediments",
@@ -1021,7 +1021,7 @@ QDB_EN[8] = {
       "lvl": 4,
       "idx": 9,
       "uid": "en-08-069",
-      "q": "Coda-Q tomography (Aki & Chouet 1975) measures:",
+      "q": "Seismic coda analysis (Aki & Chouet, 1975) measures:",
       "opts": [
         "The group velocity of surface waves by time-frequency analysis (FTAN) of the coda of local earthquakes",
         "The apparent quality coefficient Q_c of coda waves: an indicator of crustal heterogeneity and attenuation",
@@ -1029,7 +1029,7 @@ QDB_EN[8] = {
         "The local magnitude ML of earthquakes from the temporal decay of the coda envelope"
       ],
       "c": 1,
-      "e": "Coda-Q (Qc): ln[A(t)] = const - π×f×t/Qc. It provides information on scattering heterogeneity (Qsc) and intrinsic absorption (Qi)."
+      "e": "In the single-scattering model, coda amplitude decays as A(t) ∝ t⁻¹ × exp(−πft/Qc) for body waves. ln[A(t) × t] is therefore fitted with a line of slope −πf/Qc. Qc combines scattering and absorption. Source: https://pubs.usgs.gov/publication/70209149"
     }
   ]
 };

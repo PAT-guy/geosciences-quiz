@@ -205,7 +205,7 @@ QDB_EN[16] = {
       "lvl": 0,
       "idx": 38,
       "uid": "en-16-039",
-      "q": "Coupled substitutions in minerals (e.g., Al³⁺+Na⁺ → Si⁴⁺+Ca²⁺ in plagioclase) illustrate:",
+      "q": "Coupled substitutions in minerals (e.g., Na⁺ + Si⁴⁺ → Ca²⁺ + Al³⁺ in plagioclase) illustrate:",
       "opts": [
         "Random arrangement of the atoms",
         "An abnormal crystal defect resulting from thermodynamic disequilibrium during crystallization",
@@ -213,7 +213,7 @@ QDB_EN[16] = {
         "A post-crystallization diffusion phenomenon"
       ],
       "c": 2,
-      "e": "Coupled substitutions allow the formation of extended solid solutions (An-Ab, Mg-Fe in olivine) while maintaining the electrical neutrality of the crystal lattice."
+      "e": "The total charge is the same on both sides (1 + 4 = 2 + 3), so the lattice stays neutral. Plagioclase thus forms a series between albite and anorthite. In olivine, Mg²⁺ and Fe²⁺ carry the same charge: the substitution is simple, not coupled. Source: https://users.earth.ox.ac.uk/~davewa/pt/pt02_pl.html"
     },
     {
       "uid": "en-16-042",
@@ -305,7 +305,7 @@ QDB_EN[16] = {
         "A reducing sedimentary depositional environment favorable to organic matter preservation"
       ],
       "c": 0,
-      "e": "Eu²⁺ substitutes for Ca²⁺ in plagioclase — a strong negative Eu anomaly signals plagioclase fractionation; a positive anomaly indicates a plagioclase cumulate."
+      "e": "Eu²⁺ substitutes for Ca²⁺ in plagioclase. A strong negative anomaly indicates that plagioclase was removed from the liquid by fractional crystallization, or stayed in the melting residue. A positive anomaly suggests plagioclase accumulation."
     },
     {
       "tid": 16,
@@ -342,12 +342,12 @@ QDB_EN[16] = {
       "lvl": 0,
       "idx": 7,
       "uid": "en-16-008",
-      "q": "Stable sulfur isotopes (δ³⁴S) allow one to distinguish:",
+      "q": "What are stable sulfur isotopes (δ³⁴S) used for?",
       "opts": [
-        "Constrain sulfur sources and transformations together with geochemical context",
-        "Measure the emplacement depth of magmas without knowing the geological context",
-        "Date the crystallization of sulfides by measuring their natural radioactive decay",
-        "Sources of dissolved oxygen in water, deduced from associated oxygen isotope fractionation"
+        "Constraining sulfur sources and transformations together with geochemical context",
+        "Measuring the emplacement depth of magmas without knowing the geological context",
+        "Dating the crystallization of sulfides by measuring their natural radioactive decay",
+        "Identifying sources of dissolved oxygen in water from oxygen isotope fractionation"
       ],
       "c": 0,
       "e": "δ³⁴S ranges can overlap. Fractionation, mixing and temporal change preclude universal attribution using three fixed thresholds."
@@ -357,12 +357,12 @@ QDB_EN[16] = {
       "lvl": 0,
       "idx": 9,
       "uid": "en-16-010",
-      "q": "Chlorofluorocarbon (CFC) transport in groundwater allows dating of:",
+      "q": "What do dissolved chlorofluorocarbons (CFCs) provide in groundwater studies?",
       "opts": [
-        "Apparent dating of recent groundwater based on atmospheric equilibration",
-        "Water older than 50,000 years, thanks to the chemical stability of CFCs underground",
-        "Absolute dating of water older than 10,000 years based on radioactive decay",
-        "Dating of the host rock based on its chlorine and fluorine content"
+        "An apparent age for recent groundwater, based on atmospheric equilibration",
+        "An age for water older than 50,000 years, based on the chemical stability of CFCs",
+        "An absolute age for water older than 10,000 years, based on radioactive decay",
+        "An age for the host rock, based on its chlorine and fluorine content"
       ],
       "c": 0,
       "e": "CFCs can constrain recharge since the mid-20th century. Mixing, contamination, degradation and non-monotonic atmospheric histories limit interpretation and precision."
@@ -395,7 +395,7 @@ QDB_EN[16] = {
         "MORB and OIB are geochemically identical in every respect, the distinction being purely tectonic"
       ],
       "c": 1,
-      "e": "Discrimination diagrams (TAS, Winchester) and Nb/Y, Th/Ta ratios separate basalts from different tectonic environments."
+      "e": "OIB are generally richer in incompatible elements than normal MORB, which come from a depleted mantle. Ratios such as Nb/Y or Th/Ta help discriminate tectonic settings. The TAS diagram names volcanic rocks; it does not identify their tectonic setting."
     },
     {
       "tid": 16,
@@ -440,7 +440,7 @@ QDB_EN[16] = {
         "Analyze fluid flow velocity within deep volcanic conduits"
       ],
       "c": 1,
-      "e": "Volcanic gas ratios (e.g., rising SO₂/CO₂ = system opening up) are precursor indicators of eruptive activity — measured by FTIR, MultiGAS, and UV sensors."
+      "e": "CO₂ escapes from magma at greater depth than SO₂. A rising CO₂/SO₂ ratio can therefore signal the arrival of deep magma, as observed at Etna before eruptions. The signal is not systematic. Measurements use MultiGAS, FTIR or UV sensors. Source: https://pages.mtu.edu/~scarn/teaching/VolcanoTimeSeries/aiuppa_Geology07_EtnaSO2CO2.pdf"
     },
     {
       "tid": 16,
@@ -482,7 +482,7 @@ QDB_EN[16] = {
         "The intrinsic permeability of a sedimentary aquifer"
       ],
       "c": 1,
-      "e": "CIA = [Al2O3/(Al2O3+CaO*+Na2O+K2O)]×100. A high CIA (close to 100) indicates intense weathering, with loss of mobile cations (Ca, Na, K) in favor of residual Al in clays."
+      "e": "CIA = [Al₂O₃/(Al₂O₃+CaO*+Na₂O+K₂O)]×100, calculated in molar proportions; CaO* is the calcium held in silicates only. A CIA close to 100 indicates intense weathering, with loss of Ca, Na and K and residual concentration of aluminum in clays."
     },
     {
       "uid": "en-16-052",
@@ -614,15 +614,15 @@ QDB_EN[16] = {
       "lvl": 0,
       "idx": 14,
       "uid": "en-16-015",
-      "q": "Neodymium isotope geochemistry (εNd) characterizes sediment sources because:",
+      "q": "What does the neodymium isotope composition (εNd) of a sediment reveal?",
       "opts": [
-        "εNd measures the depositional temperature of the sediments at the time of formation",
-        "εNd does not vary significantly from one geological source to another",
-        "Contrasting isotope signatures of crustal and mantle-derived sources",
+        "The depositional temperature of the sediments at the time of formation",
+        "The depth of the basin when the sediments were deposited",
+        "The crustal or mantle-derived signature of its sources",
         "Water temperature at the time of deposition"
       ],
       "c": 2,
-      "e": "Sm-Nd coupling (TDM model age) dates continental crust and traces sediment provenance — combined with εSr, it maps source tectonic provinces."
+      "e": "Old continental crust has a strongly negative εNd, while material recently derived from the depleted mantle has a positive one. The εNd of a sediment therefore reflects the average of its sources. The TDM model age estimates when that material left the mantle."
     },
     {
       "tid": 16,
@@ -727,7 +727,7 @@ QDB_EN[16] = {
         "Reef-type mineralization in layered intrusions and at K-Pg anomalies"
       ],
       "c": 3,
-      "e": "PGE are strongly siderophile — enriched in Earth's core. Their concentration in layered intrusions (Bushveld = 80% of world Pt reserves) is fundamental. Detail: Reef-type mineralization in layered intrusions (Bushveld, Great Dyke) and at K-Pg (meteoritic) anomalies."
+      "e": "PGE are strongly siderophile and concentrate in the core. Near the surface, the main reserves lie in layered intrusions, first of all the Bushveld in South Africa. The iridium of the Cretaceous-Paleogene boundary is of meteoritic origin. Source: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf"
     },
     {
       "tid": 16,
@@ -772,7 +772,7 @@ QDB_EN[16] = {
         "The age of the trapped magma, determined from radiogenic isotopes present in the inclusion"
       ],
       "c": 1,
-      "e": "Glass inclusions protect magmatic volatiles from decompression — they reveal H₂O (0.1–3%) and CO₂ (100–3000 ppm) contents impossible to measure in degassed lavas."
+      "e": "Olivine isolates the trapped liquid and limits its degassing. MORB inclusions most often contain a few tenths of a percent of water and roughly 100 to 2,000 ppm of CO₂. Water can diffuse after trapping and part of the CO₂ moves into the bubble, so the values need corrections. Source: https://par.nsf.gov/servlets/purl/10536605"
     },
     {
       "uid": "en-16-061",
@@ -1042,7 +1042,7 @@ QDB_EN[16] = {
     },
     {
       "uid": "en-16-073",
-      "q": "The reconstruction of paleo-ocean pH using boron isotopes (δ11B of foraminifera) relies on the principle that:",
+      "q": "The reconstruction of paleo-ocean pH using boron isotopes (δ11B of foraminifera) relies on:",
       "opts": [
         "The B(OH)4-/B(OH)3 ratio of seawater, whose isotopic fractionation depends on pH",
         "The shell Mg/Ca ratio, whose value increases with temperature",
@@ -1114,11 +1114,11 @@ QDB_EN[16] = {
     },
     {
       "uid": "en-16-079",
-      "q": "\"Clumped isotopes\" of carbonate (Δ47) present a major advantage in paleothermometry because:",
+      "q": "What does \"clumped isotope\" thermometry (Δ47) of carbonates provide?",
       "opts": [
         "A temperature without measuring isotope masses",
-        "They give a formation temperature independent of the parent water's isotopic composition",
-        "They give a water salinity independent of the carbonate's trace-element content",
+        "A formation temperature independent of the parent water's isotopic composition",
+        "A water salinity independent of the carbonate's trace-element content",
         "An absolute age without reservoir correction"
       ],
       "c": 1,

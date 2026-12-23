@@ -232,12 +232,12 @@ QDB[16] = {
     },
     {
       "uid": "fr-16-016",
-      "q": "Les migrations des chlorofluorocarbones (CFC) dans les eaux souterraines permettent de dater :",
+      "q": "Que fournissent les chlorofluorocarbones (CFC) dissous dans une eau souterraine ?",
       "opts": [
         "Une datation apparente des eaux récentes, fondée sur leur mise en équilibre avec l’atmosphère",
-        "Les eaux plus anciennes que 50 000 ans, grâce à la stabilité chimique des CFC dans le sous-sol",
+        "Une datation des eaux de plus de 50 000 ans, fondée sur la stabilité chimique des CFC",
         "Une datation absolue des eaux de plus de 10 000 ans, fondée sur leur décroissance radioactive",
-        "Les eaux profondes situées bien sous la nappe phréatique, isolées de tout échange atmosphérique"
+        "Une mesure de la profondeur de la nappe, fondée sur la pression des gaz dissous"
       ],
       "c": 0,
       "e": "Les CFC peuvent contraindre une recharge depuis le milieu du XXe siècle. Mélange, contamination, dégradation et évolution non monotone du signal atmosphérique limitent l’interprétation et la précision."
@@ -268,7 +268,7 @@ QDB[16] = {
     },
     {
       "uid": "fr-16-019",
-      "q": "Les substitutions couplées dans les minéraux (ex. Al³⁺+Na⁺ → Si⁴⁺+Ca²⁺ dans le plagioclase) illustrent :",
+      "q": "Les substitutions couplées dans les minéraux (ex. Na⁺ + Si⁴⁺ → Ca²⁺ + Al³⁺ dans le plagioclase) illustrent :",
       "opts": [
         "Le hasard de l’arrangement des atomes",
         "Un défaut cristallin anormal, résultant d'un déséquilibre thermodynamique lors de la cristallisation",
@@ -276,7 +276,7 @@ QDB[16] = {
         "Un phénomène de diffusion post-cristallisation, indépendant de la structure cristalline initiale"
       ],
       "c": 2,
-      "e": "Les substitutions couplées permettent la formation de solutions solides étendues (An-Ab, Mg-Fe dans l'olivine) en maintenant la neutralité électrique du réseau cristallin."
+      "e": "La charge totale est la même des deux côtés (1 + 4 = 2 + 3) : le réseau reste neutre. Le plagioclase forme ainsi une série entre l'albite et l'anorthite. Dans l'olivine, Mg²⁺ et Fe²⁺ ont la même charge : la substitution y est simple, sans couplage. Source : https://users.earth.ox.ac.uk/~davewa/pt/pt02_pl.html"
     }
   ],
   "2": [
@@ -290,7 +290,7 @@ QDB[16] = {
         "La perméabilité intrinsèque d'un aquifère sédimentaire"
       ],
       "c": 1,
-      "e": "CIA = [Al2O3/(Al2O3+CaO*+Na2O+K2O)]×100. Un CIA élevé (proche de 100) indique une altération intense, avec perte des cations mobiles (Ca, Na, K) au profit de l'Al résiduel dans les argiles."
+      "e": "CIA = [Al₂O₃/(Al₂O₃+CaO*+Na₂O+K₂O)]×100, calculé en proportions molaires ; CaO* désigne le calcium des silicates seulement. Un CIA proche de 100 indique une altération intense, avec perte de Ca, Na et K et concentration résiduelle de l'aluminium dans les argiles."
     },
     {
       "uid": "fr-16-021",
@@ -410,7 +410,7 @@ QDB[16] = {
         "Un environnement réducteur de dépôt sédimentaire, favorable à la préservation de la matière organique"
       ],
       "c": 0,
-      "e": "Eu²⁺ substitue Ca²⁺ dans le plagioclase — une forte anomalie Eu négative signale une fracturation de plagioclase ; une anomalie positive indique un cumulat de plagioclase."
+      "e": "Eu²⁺ remplace Ca²⁺ dans le plagioclase. Une anomalie négative marquée indique que du plagioclase a été retiré du liquide par cristallisation fractionnée, ou qu'il est resté dans le résidu de fusion. Une anomalie positive suggère une accumulation de plagioclase."
     },
     {
       "uid": "fr-16-031",
@@ -438,12 +438,12 @@ QDB[16] = {
     },
     {
       "uid": "fr-16-033",
-      "q": "Les isotopes stables du soufre (δ³⁴S) permettent de distinguer :",
+      "q": "À quoi servent les isotopes stables du soufre (δ³⁴S) ?",
       "opts": [
         "Contraindre les sources et transformations du soufre en les combinant au contexte géochimique",
         "Mesurer la profondeur de mise en place des magmas sans connaître le contexte géologique",
         "Dater la cristallisation des sulfures en mesurant leur décroissance radioactive naturelle",
-        "Les sources d'oxygène dissous dans l'eau, déduites du fractionnement isotopique de l'oxygène associé"
+        "Identifier les sources d'oxygène dissous dans l'eau par le fractionnement de l'oxygène associé"
       ],
       "c": 0,
       "e": "Les domaines de δ³⁴S peuvent se recouvrir. Fractionnement, mélange et évolution temporelle empêchent une attribution universelle à partir de trois seuils fixes."
@@ -470,7 +470,7 @@ QDB[16] = {
         "MORB et OIB sont géochimiquement identiques en tous points, la distinction n'étant que d'ordre purement tectonique"
       ],
       "c": 1,
-      "e": "Les diagrammes de discrimination (TAS, Winchester) et les ratios Nb/Y, Th/Ta séparent les basaltes des différents environnements tectoniques."
+      "e": "Les OIB sont en général plus riches en éléments incompatibles que les MORB normaux, issus d'un manteau appauvri. Des rapports comme Nb/Y ou Th/Ta aident à discriminer les contextes. Le diagramme TAS sert à nommer les roches volcaniques, pas à identifier leur contexte tectonique."
     },
     {
       "uid": "fr-16-036",
@@ -668,15 +668,15 @@ QDB[16] = {
     },
     {
       "uid": "fr-16-052",
-      "q": "La géochimie isotopique du néodyme (εNd) caractérise les sources de sédiments car :",
+      "q": "Que renseigne la composition isotopique du néodyme (εNd) d'un sédiment ?",
       "opts": [
-        "εNd mesure la température de dépôt des sédiments au moment de leur formation",
-        "εNd ne varie pas de façon significative d'une source géologique à l'autre, quelle qu'elle soit",
+        "La température de dépôt des sédiments au moment de leur formation",
+        "La profondeur du bassin au moment où les sédiments se sont déposés",
         "La signature des sources crustales ou mantelliques",
         "La température de l’eau au moment du dépôt"
       ],
       "c": 2,
-      "e": "Le couplage Sm-Nd (TDM model age) date les croûtes continentales et trace la provenance des sédiments — couplé à εSr, il cartographie les provinces tectoniques source."
+      "e": "Une croûte continentale ancienne a un εNd très négatif, un matériau issu récemment du manteau appauvri un εNd positif. L'εNd d'un sédiment reflète donc la moyenne de ses sources. L'âge modèle TDM estime l'époque d'extraction de ce matériau du manteau."
     },
     {
       "uid": "fr-16-053",
@@ -688,19 +688,19 @@ QDB[16] = {
         "L'analyse de la vitesse d'écoulement des fluides dans les conduits volcaniques profonds"
       ],
       "c": 1,
-      "e": "Les ratios de gaz volcanique (ex. SO₂/CO₂ croissant = ouverture du système) sont des indicateurs précurseurs d'activité éruptive — mesurés par FTIR, MultiGAS et capteurs UV."
+      "e": "Le CO₂ s'échappe du magma plus profondément que le SO₂. Une hausse du rapport CO₂/SO₂ peut donc signaler l'arrivée de magma profond, comme observé à l'Etna avant des éruptions. Ce signal n'est pas systématique. Les mesures se font par MultiGAS, FTIR ou capteurs UV. Source : https://pages.mtu.edu/~scarn/teaching/VolcanoTimeSeries/aiuppa_Geology07_EtnaSO2CO2.pdf"
     },
     {
       "uid": "fr-16-054",
       "q": "La thermodynamique des solutions solides en minéralogie est décrite par :",
       "opts": [
         "La loi de Darcy ou la loi de Fick, selon la porosité de l’échantillon",
-        "Le modèle de Margules ou le modèle idéal de Raoult, selon le degré de substitution",
+        "Un modèle idéal, ou celui de Margules si le mélange s'écarte de l'idéalité",
         "La loi de Raoult pour toutes les solutions, qu'elles soient idéales ou non idéales",
         "Le modèle de Debye-Hückel, initialement développé pour les électrolytes en solution aqueuse diluée"
       ],
       "c": 1,
-      "e": "Les solutions solides pyroxène (Mg-Fe), plagioclase (An-Ab), grenat (Pyr-Alm-Grs) nécessitent des modèles thermodynamiques calibrés pour la géothermobarométrie. Précision : Le modèle de Margules (interactions non idéales) ou le modèle idéal de Raoult, selon le degré de substitution."
+      "e": "Une solution idéale suit une loi de type Raoult. Quand les ions mélangés diffèrent par la taille ou la charge, des termes d'interaction, comme ceux de Margules, décrivent l'écart à l'idéalité. Ces modèles servent en géothermobarométrie pour les pyroxènes, plagioclases et grenats."
     },
     {
       "uid": "fr-16-055",
@@ -760,7 +760,7 @@ QDB[16] = {
         "Certains gisements magmatiques et horizons enrichis d’origine météoritique"
       ],
       "c": 3,
-      "e": "Les PGE sont fortement sidérophiles — enrichis dans le noyau terrestre. Leur concentration dans les intrusions laminées (Bushveld = 80% des réserves mondiales de Pt) est fondamentale."
+      "e": "Les PGE sont très sidérophiles et se concentrent dans le noyau. En surface, les principales réserves se trouvent dans des intrusions litées, d'abord le Bushveld en Afrique du Sud. L'iridium de la limite Crétacé-Paléogène est d'origine météoritique. Source : https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-platinum-group.pdf"
     },
     {
       "uid": "fr-16-060",
@@ -814,7 +814,7 @@ QDB[16] = {
     },
     {
       "uid": "fr-16-064",
-      "q": "La reconstruction du paléo-pH océanique par les isotopes du bore (δ11B des foraminifères) repose sur le principe que :",
+      "q": "La reconstruction du paléo-pH océanique par les isotopes du bore (δ11B des foraminifères) repose sur :",
       "opts": [
         "Le rapport B(OH)4-/B(OH)3 de l'eau de mer, dont le fractionnement isotopique dépend du pH",
         "Le rapport Mg/Ca de la coquille, dont la valeur augmente avec la température",
@@ -886,11 +886,11 @@ QDB[16] = {
     },
     {
       "uid": "fr-16-070",
-      "q": "Les \"clumped isotopes\" du carbonate (Δ47) présentent un avantage majeur en paléothermométrie car :",
+      "q": "Que fournit la thermométrie des « clumped isotopes » du carbonate (Δ47) ?",
       "opts": [
         "Une température sans mesurer la masse des isotopes",
         "Une température sans connaître le δ¹⁸O de l’eau",
-        "Ils ne peuvent être mesurés que sur des carbonates très récents",
+        "Une température valable surtout pour les carbonates actuels",
         "Un âge absolu sans correction de réservoir"
       ],
       "c": 1,
@@ -990,7 +990,7 @@ QDB[16] = {
         "L'âge du magma piégé, déterminé à partir des isotopes radiogéniques présents dans l'inclusion"
       ],
       "c": 1,
-      "e": "Les inclusions vitreuses protègent les volatils magmatiques de la décompression — elles révèlent des teneurs en H₂O (0,1–3%) et CO₂ (100–3000 ppm) impossibles à mesurer dans les laves dégazées."
+      "e": "L'olivine isole le liquide piégé et limite son dégazage. Les inclusions des MORB contiennent le plus souvent quelques dixièmes de pour cent d'eau et de l'ordre de 100 à 2 000 ppm de CO₂. L'eau peut diffuser après le piégeage et une partie du CO₂ passe dans la bulle : les valeurs demandent des corrections. Source : https://par.nsf.gov/servlets/purl/10536605"
     },
     {
       "uid": "fr-16-079",
