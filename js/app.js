@@ -61,9 +61,35 @@ document.addEventListener("DOMContentLoaded", () => {
 (function () {
   if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol))
     return;
+  // Une page déjà servie par le cache affiche encore l'ancienne version quand la
+  // nouvelle prend la main : on propose de recharger, sans interrompre un quiz.
+  if (navigator.serviceWorker.controller)
+    navigator.serviceWorker.addEventListener("controllerchange", offerReload);
+  function offerReload() {
+    if (document.getElementById("maj")) return;
+    const english = state.lang === "en";
+    const bar = document.createElement("div");
+    bar.id = "maj";
+    bar.setAttribute("role", "status");
+    const text = document.createElement("span");
+    text.textContent = english
+      ? "A new version is ready."
+      : "Une nouvelle version est prête.";
+    const button = document.createElement("button");
+    button.className = "btn-p";
+    button.textContent = english ? "Reload" : "Recharger";
+    button.onclick = () => location.reload();
+    bar.append(text, button);
+    document.body.append(bar);
+  }
   window.addEventListener("load", function () {
     navigator.serviceWorker
       .register("./sw.js", { updateViaCache: "none" })
+      .then((registration) =>
+        document.addEventListener("visibilitychange", () => {
+          if (!document.hidden) registration.update().catch(() => {});
+        }),
+      )
       .catch(function (err) {
         console.warn(
           "SW registration échouée (normal si sw.js n'est pas hébergé à côté de cette page) :",

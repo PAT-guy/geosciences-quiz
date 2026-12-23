@@ -2553,3 +2553,22 @@ select, input:not([type="checkbox"], [type="radio"], [type="range"]), .gloss-sea
 .sis-steps b { display: block; margin-bottom: 6px; }
 .sis-steps b::before { content: counter(sis) ". "; }
 .sis-steps span { font-size: .87rem; color: var(--muted); line-height: 1.55; }
+
+#maj {
+  position: fixed;
+  left: 50%;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  padding: 10px 12px 10px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background: var(--card-bg);
+  color: var(--ink);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.3);
+}

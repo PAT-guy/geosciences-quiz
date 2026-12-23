@@ -7,6 +7,8 @@ const paths = new Set(
 );
 
 self.addEventListener("install", (event) => {
+  // Sans cela, la nouvelle version attend la fermeture de tous les onglets.
+  self.skipWaiting();
   event.waitUntil(
     caches
       .open(cacheName)

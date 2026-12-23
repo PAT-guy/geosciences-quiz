@@ -13,13 +13,17 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
 
 let browser, server, site;
+// Simule une mise en ligne : même site, autre numéro de version.
+let published = '';
 before(async () => {
   server = createServer(async (request, response) => {
     const name = decodeURIComponent(new URL(request.url, 'http://x').pathname);
     const file = path.join(root, name === '/' ? 'index.html' : name);
     try {
       if (!file.startsWith(root + path.sep)) throw new Error('hors du site');
-      const body = await readFile(file);
+      let body = await readFile(file);
+      if (published && name === '/assets.js') body = String(body).replace(/version = "/, `$&${published}`);
+      if (published && name === '/index.html') body = String(body).replace('<title>', `$&${published} `);
       response.writeHead(200, { 'content-type': types[path.extname(file)] || 'application/octet-stream' });
       response.end(body);
     } catch {
@@ -338,6 +342,23 @@ describe('chargement à la demande', { concurrency: 4 }, () => {
     await page.reload();
     await page.evaluate(() => { go('courses'); setLanguage('en'); });
     await page.waitForFunction(() => state.lang === 'en' && document.querySelector('#courses-home [role=button]'), null, { timeout: 10000 });
+  });
+});
+
+describe('mise à jour', { concurrency: 1 }, () => {
+  test('une nouvelle version est proposée puis affichée, même avec un autre onglet ouvert', async (t) => {
+    const context = await browser.newContext();
+    t.after(async () => { published = ''; await context.close(); });
+    const other = await context.newPage();
+    await other.goto(site);
+    await other.evaluate(() => navigator.serviceWorker.ready);
+    const page = await context.newPage();
+    await page.goto(site);
+    published = 'suite';
+    await page.reload();
+    await page.locator('#maj button').click({ timeout: 10000 });
+    await page.waitForFunction(() => document.title.startsWith('suite'), null, { timeout: 10000 });
+    assert.equal(await page.locator('#maj').count(), 0);
   });
 });
 
