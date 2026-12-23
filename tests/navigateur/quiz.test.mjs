@@ -430,7 +430,7 @@ test('chaque page garde les marges communes et un titre', async (t) => {
 test('chaque icône existe et le menu change de langue sans la perdre', async (t) => {
   const { page } = await open(t);
   const missing = () => page.evaluate(() => [...document.querySelectorAll('use')].map((u) => u.getAttribute('href')).filter((id) => !document.querySelector(id)));
-  const known = await page.evaluate(() => [...THEMES, ...EXERCISE_KINDS.map((k) => ({ icon: k[1] }))].filter((x) => !ICONS[x.icon]));
+  const known = await page.evaluate(() => [...THEMES, ...CAREERS, ...EXERCISE_KINDS.map((k) => ({ icon: k[1] }))].filter((x) => !ICONS[x.icon]));
   assert.deepEqual(known, []);
   for (const lang of ['fr', 'en', 'fr']) {
     await page.evaluate((l) => setLanguage(l), lang);

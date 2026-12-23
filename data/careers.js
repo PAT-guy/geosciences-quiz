@@ -2,7 +2,7 @@ var CAREERS = [
   {
     "id": "geo-petro",
     "domain": "Exploration pétrolière",
-    "icon": "🛢",
+    "icon": "petroleum",
     "title": "Géologue pétrolier",
     "location": "Paris, Aberdeen, Houston, Dubaï, Doha, Stavanger",
     "formation": "Bac+5 géosciences option pétrolière ; UniLaSalle filière Ressources",
@@ -27,7 +27,7 @@ var CAREERS = [
   {
     "id": "geophys-petro",
     "domain": "Exploration pétrolière",
-    "icon": "📡",
+    "icon": "waves",
     "title": "Géophysicien sismique",
     "location": "Grandes métropoles pétrolières, offshore",
     "formation": "Bac+5 géophysique ou géosciences",
@@ -52,7 +52,7 @@ var CAREERS = [
   {
     "id": "ingenieur-reservoir",
     "domain": "Exploration pétrolière",
-    "icon": "⚙️",
+    "icon": "reservoir",
     "title": "Ingénieur de réservoir",
     "location": "Paris, Aberdeen, Houston, Dubaï",
     "formation": "Bac+5 ingénierie pétrolière ou géosciences",
@@ -77,7 +77,7 @@ var CAREERS = [
   {
     "id": "geo-minier",
     "domain": "Mines & Carrières",
-    "icon": "⛏",
+    "icon": "hammer",
     "title": "Géologue minier",
     "location": "France, Canada, Australie, Afrique subsaharienne, Amérique latine",
     "formation": "Bac+5 géosciences option mines ; UniLaSalle filière Géosciences",
@@ -102,7 +102,7 @@ var CAREERS = [
   {
     "id": "ingenieur-mines",
     "domain": "Mines & Carrières",
-    "icon": "🏗",
+    "icon": "cart",
     "title": "Ingénieur exploitation minière",
     "location": "France, Belgique, Afrique, Canada, Australie",
     "formation": "Bac+5 ingénierie mines ou génie civil minier",
@@ -127,7 +127,7 @@ var CAREERS = [
   {
     "id": "geo-carrieres",
     "domain": "Mines & Carrières",
-    "icon": "🪨",
+    "icon": "rock",
     "title": "Géologue carrières / granulats",
     "location": "France toutes régions, Europe",
     "formation": "Bac+3 à Bac+5 géologie ou géotechnique",
@@ -152,7 +152,7 @@ var CAREERS = [
   {
     "id": "hydrogeologue",
     "domain": "Hydrogéologie & Eau",
-    "icon": "💧",
+    "icon": "water",
     "title": "Hydrogéologue",
     "location": "France toutes régions, international ONG/agences",
     "formation": "Bac+5 hydrogéologie ou géosciences option eau ; UniLaSalle filière Eau",
@@ -177,7 +177,7 @@ var CAREERS = [
   {
     "id": "hydrogeologue-agree",
     "domain": "Hydrogéologie & Eau",
-    "icon": "🏛",
+    "icon": "history",
     "title": "Hydrogéologue agréé",
     "location": "France (agrément par département)",
     "formation": "Bac+5 + expérience en hydrogéologie + agrément de l'ARS, délivré pour cinq ans",
@@ -202,7 +202,7 @@ var CAREERS = [
   {
     "id": "ingenieur-geo",
     "domain": "Géotechnique & BTP",
-    "icon": "🏗",
+    "icon": "crane",
     "title": "Ingénieur géotechnicien",
     "location": "France toutes grandes villes, Europe",
     "formation": "Bac+5 géotechnique ou géologie de l'ingénieur ; UniLaSalle filière GEI",
@@ -227,7 +227,7 @@ var CAREERS = [
   {
     "id": "expert-fondations",
     "domain": "Géotechnique & BTP",
-    "icon": "🏛",
+    "icon": "building",
     "title": "Ingénieur fondations spéciales",
     "location": "France, Europe, marchés émergents",
     "formation": "Bac+5 géotechnique ou génie civil",
@@ -252,7 +252,7 @@ var CAREERS = [
   {
     "id": "geo-tunnel",
     "domain": "Géotechnique & BTP",
-    "icon": "🚇",
+    "icon": "tunnel",
     "title": "Géotechnicien tunnel",
     "location": "Grand Paris, Lyon, Bordeaux, international",
     "formation": "Bac+5 géotechnique ou géologie de l'ingénieur",
@@ -277,7 +277,7 @@ var CAREERS = [
   {
     "id": "ingenieur-geothermie",
     "domain": "Géothermie & Stockage",
-    "icon": "♨️",
+    "icon": "thermo",
     "title": "Ingénieur géothermie",
     "location": "France (Alsace, IDF, Auvergne), Islande, Kenya, Italie",
     "formation": "Bac+5 géosciences ou énergie avec spécialisation géothermie",
@@ -302,7 +302,7 @@ var CAREERS = [
   {
     "id": "geo-stockage",
     "domain": "Géothermie & Stockage",
-    "icon": "🏭",
+    "icon": "store",
     "title": "Géologue stockage souterrain",
     "location": "France, Pays-Bas, Allemagne, Norvège",
     "formation": "Bac+5 géosciences ou ingénierie pétrolière",
@@ -327,7 +327,7 @@ var CAREERS = [
   {
     "id": "geo-environnement",
     "domain": "Environnement & Risques",
-    "icon": "🌿",
+    "icon": "plant",
     "title": "Géologue environnement / dépollution",
     "location": "France toutes régions, Europe",
     "formation": "Bac+5 géosciences, hydrogéologie ou environnement",
@@ -352,7 +352,7 @@ var CAREERS = [
   {
     "id": "expert-risques",
     "domain": "Environnement & Risques",
-    "icon": "⚡",
+    "icon": "warning",
     "title": "Expert risques naturels",
     "location": "France (DDT, CEREMA), international (UNDP, banques mondiales)",
     "formation": "Bac+5 géosciences, géomorphologie ou géotechnique",
@@ -377,7 +377,7 @@ var CAREERS = [
   {
     "id": "geo-offshore",
     "domain": "Géologie Marine & Offshore",
-    "icon": "🌊",
+    "icon": "rig",
     "title": "Géologue offshore",
     "location": "Mer du Nord, Atlantique, Golfe persique, Afrique de l'Ouest",
     "formation": "Bac+5 géosciences marines ou géologie pétrolière",
@@ -402,7 +402,7 @@ var CAREERS = [
   {
     "id": "chercheur-cnrs",
     "domain": "Enseignement & Recherche",
-    "icon": "🔬",
+    "icon": "microscope",
     "title": "Chercheur / Maître de conférences",
     "location": "Toutes grandes villes universitaires ; international valorisé",
     "formation": "Bac+8 (doctorat + post-doc) ; publications et projets ANR",
@@ -427,7 +427,7 @@ var CAREERS = [
   {
     "id": "chercheur-applique",
     "domain": "Enseignement & Recherche",
-    "icon": "🧪",
+    "icon": "flask",
     "title": "Ingénieur R&D géosciences",
     "location": "Paris, Lyon, Pau, Grenoble ; centres R&D privés",
     "formation": "Bac+5 à Bac+8 géosciences ; expertise technique pointue",
@@ -452,7 +452,7 @@ var CAREERS = [
   {
     "id": "geo-sig",
     "domain": "Cartographie & SIG",
-    "icon": "🗺",
+    "icon": "map",
     "title": "Ingénieur SIG géosciences",
     "location": "France (BRGM, agences, collectivités), Europe",
     "formation": "Bac+5 géosciences ou géographie option SIG (ArcGIS, QGIS, Python)",
@@ -477,7 +477,7 @@ var CAREERS = [
   {
     "id": "teledetection",
     "domain": "Cartographie & SIG",
-    "icon": "🛰",
+    "icon": "satellite",
     "title": "Ingénieur télédétection",
     "location": "Toulouse (CNES, Airbus), Paris, Sophia Antipolis",
     "formation": "Bac+5 géosciences, géographie ou informatique spécialisée",
@@ -502,7 +502,7 @@ var CAREERS = [
   {
     "id": "prof-svt",
     "domain": "Enseignement & Recherche",
-    "icon": "📚",
+    "icon": "library",
     "title": "Professeur SVT",
     "location": "France entière (mutation en début de carrière)",
     "formation": "CAPES SVT ouvert dès la licence depuis la session 2026, puis deux ans de master rémunérés ; agrégation à bac+5",
@@ -527,7 +527,7 @@ var CAREERS = [
   {
     "id": "enseignant-sup",
     "domain": "Enseignement & Recherche",
-    "icon": "🏫",
+    "icon": "course",
     "title": "Enseignant-chercheur",
     "location": "Beauvais (UniLaSalle), Paris, toutes villes universitaires",
     "formation": "Bac+8 (doctorat) + qualification CNU + concours",
@@ -552,7 +552,7 @@ var CAREERS = [
   {
     "id": "cosmogeologue",
     "domain": "Enseignement & Recherche",
-    "icon": "🪐",
+    "icon": "planet",
     "title": "Géologue planétaire",
     "location": "Paris (IPGP), Toulouse (CNES), Houston (NASA), Göttingen",
     "formation": "Bac+8 géosciences + planétologie ; publications et réseau international",
@@ -577,7 +577,7 @@ var CAREERS = [
   {
     "id": "consultant-geosciences",
     "domain": "Conseil & Numérique",
-    "icon": "💼",
+    "icon": "career",
     "title": "Consultant géosciences",
     "location": "Paris, Londres, Houston, Genève",
     "formation": "Bac+5 géosciences + 5-10 ans d'expérience sectorielle",
@@ -602,7 +602,7 @@ var CAREERS = [
   {
     "id": "geo-nucleaire",
     "domain": "Spécialités",
-    "icon": "☢️",
+    "icon": "nuclear",
     "title": "Géologue stockage nucléaire",
     "location": "Bure (Meuse), Olkiluoto (Finlande), Forsmark (Suède)",
     "formation": "Bac+5 géosciences, géologie de l'ingénieur ou hydrogéologie",
@@ -627,7 +627,7 @@ var CAREERS = [
   {
     "id": "geo-maritime",
     "domain": "Géologie Marine & Offshore",
-    "icon": "⚓",
+    "icon": "ship",
     "title": "Géologue offshore sous-marin",
     "location": "Brest, Toulon, Aberdeen, Bergen",
     "formation": "Bac+5 géosciences marines, géotechnique ou génie océanique",
@@ -652,7 +652,7 @@ var CAREERS = [
   {
     "id": "geo-administration",
     "domain": "Administration & International",
-    "icon": "🏛",
+    "icon": "history",
     "title": "Géologue en administration",
     "location": "France (DREAL, DDT, ARS, BRGM, Agences de l'eau)",
     "formation": "Bac+5 géosciences + concours fonction publique catégorie A",
@@ -677,7 +677,7 @@ var CAREERS = [
   {
     "id": "geo-energie-transition",
     "domain": "Mines & Carrières",
-    "icon": "⚡",
+    "icon": "battery",
     "title": "Ingénieur ressources critiques",
     "location": "Paris, Europe, Amérique latine, Australie",
     "formation": "Bac+5 géosciences option mines ou géologie économique",
@@ -702,7 +702,7 @@ var CAREERS = [
   {
     "id": "geo-desastre",
     "domain": "Environnement & Risques",
-    "icon": "🆘",
+    "icon": "warning",
     "title": "Expert post-catastrophe",
     "location": "France, international (ONU, banques mondiales)",
     "formation": "Bac+5 géosciences + expérience risques naturels",
@@ -727,7 +727,7 @@ var CAREERS = [
   {
     "id": "geo-eau-internationale",
     "domain": "Administration & International",
-    "icon": "🌍",
+    "icon": "globe",
     "title": "Hydrogéologue coopération internationale",
     "location": "Afrique subsaharienne, Asie du Sud, Amérique latine, Moyen-Orient",
     "formation": "Bac+5 hydrogéologie + expérience terrain international ; langues",
@@ -752,7 +752,7 @@ var CAREERS = [
   {
     "id": "geo-patrimoine",
     "domain": "Enseignement & Recherche",
-    "icon": "🏛",
+    "icon": "history",
     "title": "Géologue patrimoine / médiation",
     "location": "France (parcs naturels, musées, collectivités)",
     "formation": "Bac+5 géosciences + compétences pédagogiques",
@@ -777,7 +777,7 @@ var CAREERS = [
   {
     "id": "geo-forensic",
     "domain": "Spécialités",
-    "icon": "🔍",
+    "icon": "search",
     "title": "Géologue forensique",
     "location": "France (gendarmerie, laboratoires), Royaume-Uni, États-Unis",
     "formation": "Bac+5 géosciences + spécialisation forensique",
@@ -802,7 +802,7 @@ var CAREERS = [
   {
     "id": "geo-agro",
     "domain": "Spécialités",
-    "icon": "🌱",
+    "icon": "plant",
     "title": "Pédologue / géologue agronome",
     "location": "France (Chambres agriculture, INRAE), Europe",
     "formation": "Bac+5 géosciences ou sciences du sol ; spécialisation pédologie",
@@ -827,7 +827,7 @@ var CAREERS = [
   {
     "id": "geo-mining-finance",
     "domain": "Conseil & Numérique",
-    "icon": "💰",
+    "icon": "coin",
     "title": "Analyste financier secteur minier",
     "location": "Paris, Londres, Toronto, Sydney",
     "formation": "Bac+5 géosciences + CFA ou formation finance ; double diplôme",
@@ -852,7 +852,7 @@ var CAREERS = [
   {
     "id": "geo-nucleaire-2",
     "domain": "Spécialités",
-    "icon": "⚛️",
+    "icon": "atom",
     "title": "Géologue uranium / ressources nucléaires",
     "location": "France (Orano, CEA), Kazakhstan, Canada, Namibie",
     "formation": "Bac+5 géosciences option mines ou ressources",
@@ -877,7 +877,7 @@ var CAREERS = [
   {
     "id": "hydrogeologue-urbain",
     "domain": "Géotechnique & BTP",
-    "icon": "🏙",
+    "icon": "building",
     "title": "Hydrogéologue urbain",
     "location": "Grandes métropoles françaises, Europe",
     "formation": "Bac+5 hydrogéologie ou géotechnique",
@@ -902,7 +902,7 @@ var CAREERS = [
   {
     "id": "geo-carriere-industrie",
     "domain": "Mines & Carrières",
-    "icon": "🏭",
+    "icon": "factory",
     "title": "Géologue industrie minérale",
     "location": "France toutes régions avec gisements, Europe",
     "formation": "Bac+5 géologie ou géologie appliquée",
@@ -927,7 +927,7 @@ var CAREERS = [
   {
     "id": "geo-metallurgiste",
     "domain": "Mines & Carrières",
-    "icon": "⚗️",
+    "icon": "factory",
     "title": "Ingénieur métallurgiste / traitement du minerai",
     "location": "Sites miniers (Nouvelle-Calédonie, Afrique, Amérique du Sud), sièges (Eramet, Imerys, Umicore)",
     "formation": "Bac+5 génie des procédés / métallurgie extractive ou géosciences option minier",
@@ -952,7 +952,7 @@ var CAREERS = [
   {
     "id": "geo-petrophysicien",
     "domain": "Exploration pétrolière",
-    "icon": "📊",
+    "icon": "chart",
     "title": "Pétrophysicien",
     "location": "Sièges Paris/Pau (TotalEnergies), Houston, Londres, Moyen-Orient",
     "formation": "Bac+5 géosciences ou géophysique, spécialisation pétrophysique/réservoir",
@@ -977,7 +977,7 @@ var CAREERS = [
   {
     "id": "geo-barrages",
     "domain": "Géotechnique & BTP",
-    "icon": "🏞",
+    "icon": "dam",
     "title": "Ingénieur sûreté des barrages",
     "location": "France (EDF, CNR), international",
     "formation": "Bac+5 géotechnique ou génie civil",
@@ -1002,7 +1002,7 @@ var CAREERS = [
   {
     "id": "geo-decharges",
     "domain": "Environnement & Risques",
-    "icon": "♻️",
+    "icon": "trash",
     "title": "Hydrogéologue installations de stockage",
     "location": "France, Europe",
     "formation": "Bac+5 hydrogéologie ou environnement",
@@ -1027,7 +1027,7 @@ var CAREERS = [
   {
     "id": "ingenieur-eau-potable",
     "domain": "Hydrogéologie & Eau",
-    "icon": "🚰",
+    "icon": "tap",
     "title": "Ingénieur eau potable (AEP)",
     "location": "France (collectivités, syndicats des eaux), Afrique, Asie",
     "formation": "Bac+5 hydrogéologie, eau ou génie civil option eau",
@@ -1052,7 +1052,7 @@ var CAREERS = [
   {
     "id": "geo-karst",
     "domain": "Hydrogéologie & Eau",
-    "icon": "🕳",
+    "icon": "cave",
     "title": "Hydrogéologue karstique",
     "location": "France (Massif Central, Causses, Pyrénées, Jura), Méditerranée",
     "formation": "Bac+5 hydrogéologie avec spécialisation karst",
@@ -1077,7 +1077,7 @@ var CAREERS = [
   {
     "id": "geo-cote",
     "domain": "Environnement & Risques",
-    "icon": "🌊",
+    "icon": "sea",
     "title": "Géomorphologue côtier",
     "location": "Bretagne, Normandie, Aquitaine, DROM-COM, international",
     "formation": "Bac+5 géomorphologie, géographie physique ou sciences de la mer",
@@ -1102,7 +1102,7 @@ var CAREERS = [
   {
     "id": "hydro-agri",
     "domain": "Hydrogéologie & Eau",
-    "icon": "🌾",
+    "icon": "plant",
     "title": "Hydrogéologue agricole / irrigation",
     "location": "France (zones agricoles), Espagne, Maroc, Afrique subsaharienne",
     "formation": "Bac+5 hydrogéologie ou agronomie avec compétences eau",
@@ -1127,7 +1127,7 @@ var CAREERS = [
   {
     "id": "ingenieur-mines-souterrain",
     "domain": "Mines & Carrières",
-    "icon": "⛏",
+    "icon": "cart",
     "title": "Ingénieur exploitation minière souterraine",
     "location": "France, Afrique subsaharienne, Canada, Scandinavie",
     "formation": "Bac+5 ingénierie mines ou génie minier",
@@ -1152,7 +1152,7 @@ var CAREERS = [
   {
     "id": "geo-minier-data",
     "domain": "Mines & Carrières",
-    "icon": "📊",
+    "icon": "chart",
     "title": "Géologue ressources / modélisation de gisement",
     "location": "France, Canada, Australie, Afrique",
     "formation": "Bac+5 géosciences + maîtrise des logiciels (Leapfrog, Vulcan, GEMS)",
@@ -1177,7 +1177,7 @@ var CAREERS = [
   {
     "id": "geo-recycling",
     "domain": "Mines & Carrières",
-    "icon": "♻️",
+    "icon": "recycle",
     "title": "Ingénieur mines urbaines / recyclage",
     "location": "France, Allemagne, Pays-Bas, Belgique",
     "formation": "Bac+5 géosciences mines, métallurgie ou matériaux",
@@ -1202,7 +1202,7 @@ var CAREERS = [
   {
     "id": "geo-lithium",
     "domain": "Mines & Carrières",
-    "icon": "🔋",
+    "icon": "battery",
     "title": "Ingénieur lithium / minéraux de batterie",
     "location": "France (Alsace, lithium géothermal), Chili, Australie, Portugal",
     "formation": "Bac+5 géosciences option mines ou géologie économique + anglais courant",
@@ -1227,7 +1227,7 @@ var CAREERS = [
   {
     "id": "geo-H2",
     "domain": "Géothermie & Stockage",
-    "icon": "💨",
+    "icon": "molecule",
     "title": "Géologue hydrogène souterrain (H2)",
     "location": "France, Australie, États-Unis, Pays Bas",
     "formation": "Bac+5 géosciences ou ingénierie pétrolière/géothermie",
@@ -1252,7 +1252,7 @@ var CAREERS = [
   {
     "id": "geo-CO2",
     "domain": "Géothermie & Stockage",
-    "icon": "🌿",
+    "icon": "store",
     "title": "Ingénieur CCS (Stockage CO₂)",
     "location": "Norvège, Pays-Bas, Royaume-Uni, États-Unis, France",
     "formation": "Bac+5 géosciences ou ingénierie pétrolière",
@@ -1277,7 +1277,7 @@ var CAREERS = [
   {
     "id": "geo-sismique-risque",
     "domain": "Environnement & Risques",
-    "icon": "📡",
+    "icon": "seismic",
     "title": "Ingénieur aléa sismique (PSHA)",
     "location": "France (ASNR, CEREMA, bureaux d'études), Japon, États-Unis",
     "formation": "Bac+5 géophysique, géologie structurale ou sismologie",
@@ -1302,7 +1302,7 @@ var CAREERS = [
   {
     "id": "geo-inondation",
     "domain": "Environnement & Risques",
-    "icon": "💧",
+    "icon": "drop",
     "title": "Hydrologue / expert crues et inondations",
     "location": "France (DREAL, bureaux d'études), international",
     "formation": "Bac+5 hydrologie, hydraulique ou géosciences option eau",
@@ -1327,7 +1327,7 @@ var CAREERS = [
   {
     "id": "geo-glissement",
     "domain": "Environnement & Risques",
-    "icon": "⛰",
+    "icon": "landslide",
     "title": "Expert glissements de terrain",
     "location": "France (Alpes, Pyrénées, Massif central), international",
     "formation": "Bac+5 géotechnique, géologie ou géomorphologie",
@@ -1352,7 +1352,7 @@ var CAREERS = [
   {
     "id": "geo-petrographie-labo",
     "domain": "Conseil & Numérique",
-    "icon": "🔬",
+    "icon": "microscope",
     "title": "Géologue pétrographe / analyste laboratoire",
     "location": "France (laboratoires, universités), Moyen-Orient, international",
     "formation": "Bac+5 pétrologie, géologie ou géosciences + maîtrise de la microscopie optique",
@@ -1377,7 +1377,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-forage",
     "domain": "Exploration pétrolière",
-    "icon": "🔩",
+    "icon": "derrick",
     "title": "Ingénieur forage (Drilling Engineer)",
     "location": "Mer du Nord, Golfe du Mexique, Moyen-Orient, Afrique",
     "formation": "Bac+5 ingénierie pétrolière ou mécanique + certifications IWCF/IADC",
@@ -1402,7 +1402,7 @@ var CAREERS = [
   {
     "id": "geo-mud-logger",
     "domain": "Exploration pétrolière",
-    "icon": "📋",
+    "icon": "clipboard",
     "title": "Mud logger / Géologue de boue",
     "location": "Plateformes pétrolières, forages terrestres",
     "formation": "Bac+3 à Bac+5 géosciences + formation mud logging",
@@ -1427,7 +1427,7 @@ var CAREERS = [
   {
     "id": "geo-telecom",
     "domain": "Cartographie & SIG",
-    "icon": "📡",
+    "icon": "hammer",
     "title": "Ingénieur géotechnique réseaux / télécoms",
     "location": "France, Europe, Afrique",
     "formation": "Bac+5 géotechnique ou géologie de l'ingénieur",
@@ -1452,7 +1452,7 @@ var CAREERS = [
   {
     "id": "geo-digital-twin",
     "domain": "Conseil & Numérique",
-    "icon": "🖥",
+    "icon": "laptop",
     "title": "Ingénieur modélisation géologique 3D / jumeau numérique",
     "location": "Paris, Pau, Toulouse, Stavanger, Houston",
     "formation": "Bac+5 géosciences + Petrel / SKUA-GOCAD / Leapfrog / Python",
@@ -1477,7 +1477,7 @@ var CAREERS = [
   {
     "id": "geo-eolien-offshore",
     "domain": "Géologie Marine & Offshore",
-    "icon": "💨",
+    "icon": "turbine",
     "title": "Géotechnicien éolien offshore",
     "location": "Bretagne, Normandie, Méditerranée, Mer du Nord, Danemark",
     "formation": "Bac+5 géotechnique ou géosciences marines",
@@ -1502,7 +1502,7 @@ var CAREERS = [
   {
     "id": "geo-GIS-analyst",
     "domain": "Cartographie & SIG",
-    "icon": "🌐",
+    "icon": "map",
     "title": "Analyste SIG / Géodonnées",
     "location": "Paris, Lyon, Toulouse, toute France (télétravail possible)",
     "formation": "Bac+5 géographie-géomatique ou géosciences option SIG + Python/R",
@@ -1527,7 +1527,7 @@ var CAREERS = [
   {
     "id": "geo-hydrologie-isotopes",
     "domain": "Conseil & Numérique",
-    "icon": "⚗️",
+    "icon": "flask",
     "title": "Géochimiste / Hydrogéochimiste",
     "location": "Nancy, Strasbourg, Paris, Grenoble, international",
     "formation": "Bac+5 géochimie, chimie ou géosciences option géochimie",
@@ -1552,7 +1552,7 @@ var CAREERS = [
   {
     "id": "geo-communication",
     "domain": "Enseignement & Recherche",
-    "icon": "📢",
+    "icon": "megaphone",
     "title": "Communicant sciences / journaliste géosciences",
     "location": "Paris (médias), Lyon, Bordeaux, ou en freelance",
     "formation": "Bac+5 géosciences + master journalisme scientifique ou communication",
@@ -1577,7 +1577,7 @@ var CAREERS = [
   {
     "id": "geo-auditeur",
     "domain": "Conseil & Numérique",
-    "icon": "📑",
+    "icon": "clipboard",
     "title": "Auditeur technique / Due diligence géosciences",
     "location": "Paris, Londres, Genève, Houston",
     "formation": "Bac+5 géosciences + 8-12 ans d'expérience sectorielle",
@@ -1602,7 +1602,7 @@ var CAREERS = [
   {
     "id": "geo-volcanologue",
     "domain": "Environnement & Risques",
-    "icon": "🌋",
+    "icon": "volcano",
     "title": "Volcanologue",
     "location": "IPGP Paris, OVPF Réunion, OVSG Guadeloupe, Naples, Reykjavik",
     "formation": "Bac+8 géosciences spécialité volcanologie + terrain",
@@ -1627,7 +1627,7 @@ var CAREERS = [
   {
     "id": "geo-pedologue",
     "domain": "Environnement & Risques",
-    "icon": "🌱",
+    "icon": "layers",
     "title": "Pédologue / Géologue des sols",
     "location": "France rurale et périurbaine, Afrique, Amérique latine",
     "formation": "Bac+5 géosciences, agronomie ou sciences de la Terre option sols",
@@ -1652,7 +1652,7 @@ var CAREERS = [
   {
     "id": "geo-cosmo",
     "domain": "Enseignement & Recherche",
-    "icon": "☄️",
+    "icon": "planet",
     "title": "Cosmochimiste / Géochimiste isotopique",
     "location": "Paris (IPGP, ENS), Lyon, Clermont-Ferrand, Zurich, Paris",
     "formation": "Bac+8 géochimie isotopique, TIMS/MC-ICP-MS",
@@ -1677,7 +1677,7 @@ var CAREERS = [
   {
     "id": "geo-paleontologue",
     "domain": "Enseignement & Recherche",
-    "icon": "🦕",
+    "icon": "ammonite",
     "title": "Paléontologue",
     "location": "Paris (MNHN), Lyon, Montpellier, Bordeaux, musées",
     "formation": "Bac+8 paléontologie, évolution, systématique",
@@ -1702,7 +1702,7 @@ var CAREERS = [
   {
     "id": "geo-hydrochimiste",
     "domain": "Hydrogéologie & Eau",
-    "icon": "🧪",
+    "icon": "flask",
     "title": "Hydrochimiste / Qualité des eaux",
     "location": "France toutes régions, ONG internationale",
     "formation": "Bac+5 hydrogéologie, chimie des eaux ou géochimie",
@@ -1727,7 +1727,7 @@ var CAREERS = [
   {
     "id": "geo-geomorphologue",
     "domain": "Environnement & Risques",
-    "icon": "🏔",
+    "icon": "mountain",
     "title": "Géomorphologue",
     "location": "France montagne et littoral, universités, bureaux études",
     "formation": "Bac+5 à Bac+8 géographie physique ou géosciences",
@@ -1752,7 +1752,7 @@ var CAREERS = [
   {
     "id": "geo-tectonicien",
     "domain": "Enseignement & Recherche",
-    "icon": "🌍",
+    "icon": "fold",
     "title": "Tectonicien / Géologue structural",
     "location": "Paris, Toulouse, Grenoble, Montpellier, international",
     "formation": "Bac+5 à Bac+8 géologie structurale et tectonique",
@@ -1777,7 +1777,7 @@ var CAREERS = [
   {
     "id": "geo-glaciologue",
     "domain": "Environnement & Risques",
-    "icon": "🧊",
+    "icon": "glacier",
     "title": "Glaciologue",
     "location": "Grenoble (IGE), Paris, Toulouse, Tromsø, Berne",
     "formation": "Bac+8 glaciologie, climatologie ou géophysique",
@@ -1802,7 +1802,7 @@ var CAREERS = [
   {
     "id": "geo-sismologue",
     "domain": "Environnement & Risques",
-    "icon": "📡",
+    "icon": "seismic",
     "title": "Sismologue",
     "location": "Paris (IPGP, CEA), Grenoble, Strasbourg, international",
     "formation": "Bac+5 à Bac+8 géophysique spécialité sismologie",
@@ -1827,7 +1827,7 @@ var CAREERS = [
   {
     "id": "geo-geochimiste-env",
     "domain": "Environnement & Risques",
-    "icon": "⚗️",
+    "icon": "flask",
     "title": "Géochimiste environnemental",
     "location": "France, Belgique, Suisse, bureaux études, labo",
     "formation": "Bac+5 géochimie, chimie analytique ou géosciences",
@@ -1852,7 +1852,7 @@ var CAREERS = [
   {
     "id": "geo-drone",
     "domain": "Cartographie & SIG",
-    "icon": "🚁",
+    "icon": "drone",
     "title": "Géomaticien drone / LiDAR",
     "location": "France toutes régions, construction, énergie, carrières",
     "formation": "Bac+3 à Bac+5 géomatique, topographie ou géosciences + télépilote DGAC",
@@ -1877,7 +1877,7 @@ var CAREERS = [
   {
     "id": "geo-enseignant",
     "domain": "Enseignement & Recherche",
-    "icon": "📚",
+    "icon": "library",
     "title": "Enseignant SVT / Géosciences",
     "location": "France toutes régions",
     "formation": "CAPES dès la licence (depuis 2026) puis master rémunéré, agrégation à bac+5, ou Bac+5 + poste en école ingénieurs",
@@ -1902,7 +1902,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-eau",
     "domain": "Hydrogéologie & Eau",
-    "icon": "🚰",
+    "icon": "tap",
     "title": "Ingénieur ressource en eau / AEP",
     "location": "France (syndicats, régies), Afrique, Moyen-Orient",
     "formation": "Bac+5 hydrogéologie, hydraulique ou génie de l'eau",
@@ -1927,7 +1927,7 @@ var CAREERS = [
   {
     "id": "geo-geothermie-profonde",
     "domain": "Géothermie & Stockage",
-    "icon": "🔥",
+    "icon": "flame",
     "title": "Géologue géothermie profonde (EGS)",
     "location": "Alsace, Auvergne, Islande, Pays-Bas, Allemagne",
     "formation": "Bac+5 géosciences avec spécialité géothermie ou réservoir",
@@ -1952,7 +1952,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-nuc",
     "domain": "Géotechnique & BTP",
-    "icon": "☢️",
+    "icon": "nuclear",
     "title": "Géologue / Géotechnicien nucléaire",
     "location": "Paris, Cherbourg, Lyon, Genève (AIEA)",
     "formation": "Bac+5 géotechnique, géologie de l'ingénieur ou hydrogéologie",
@@ -1977,7 +1977,7 @@ var CAREERS = [
   {
     "id": "geo-consultant-minier",
     "domain": "Conseil & Numérique",
-    "icon": "💼",
+    "icon": "career",
     "title": "Consultant géosciences / conseil stratégique minier",
     "location": "Paris, Londres, Melbourne, Toronto, Johannesburg",
     "formation": "Bac+5 géosciences + 5-15 ans d'expérience terrain/exploration",
@@ -2002,7 +2002,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-carrieres-env",
     "domain": "Environnement & Risques",
-    "icon": "🌳",
+    "icon": "tree",
     "title": "Ingénieur réhabilitation sites / carrières",
     "location": "France toutes régions, Europe du Nord",
     "formation": "Bac+5 géosciences, géotechnique ou environnement",
@@ -2027,7 +2027,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-forage-eau",
     "domain": "Hydrogéologie & Eau",
-    "icon": "💦",
+    "icon": "water",
     "title": "Ingénieur forages d'eau",
     "location": "France, Afrique francophone, Moyen-Orient",
     "formation": "Bac+3 à Bac+5 hydrogéologie ou BTS forages",
@@ -2052,7 +2052,7 @@ var CAREERS = [
   {
     "id": "geo-ing-geospatial",
     "domain": "Cartographie & SIG",
-    "icon": "🌐",
+    "icon": "globe",
     "title": "Ingénieur géospatial / données géographiques",
     "location": "Paris, Lyon, Toulouse, Bordeaux, télétravail possible",
     "formation": "Bac+5 géomatique, informatique géographique ou géosciences",
@@ -2077,7 +2077,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-barrage",
     "domain": "Géotechnique & BTP",
-    "icon": "🏞",
+    "icon": "dam",
     "title": "Ingénieur géotechnicien barrages",
     "location": "France (EDF), Afrique, Asie du Sud-Est, Amérique latine",
     "formation": "Bac+5 géotechnique ou géologie de l'ingénieur",
@@ -2102,7 +2102,7 @@ var CAREERS = [
   {
     "id": "geo-data-scientist",
     "domain": "Conseil & Numérique",
-    "icon": "🤖",
+    "icon": "chip",
     "title": "Data scientist géosciences / IA",
     "location": "Paris, Pau, Toulouse, Lyon, télétravail",
     "formation": "Bac+5 géosciences + formation ML/data science ou double cursus",
@@ -2127,7 +2127,7 @@ var CAREERS = [
   {
     "id": "geo-aero-geophysique",
     "domain": "Cartographie & SIG",
-    "icon": "✈️",
+    "icon": "plane",
     "title": "Géophysicien aéroporté",
     "location": "Australie, Canada, Afrique, Amérique latine (missions)",
     "formation": "Bac+5 géophysique + compétences traitement signaux",
@@ -2152,7 +2152,7 @@ var CAREERS = [
   {
     "id": "geo-specialiste-argile",
     "domain": "Géotechnique & BTP",
-    "icon": "🏺",
+    "icon": "layers",
     "title": "Spécialiste minéralogie des argiles",
     "location": "Paris, Orléans, Nancy, Toulouse (industrie céramique, nucléaire)",
     "formation": "Bac+5 à Bac+8 minéralogie, sciences du sol ou géosciences",
@@ -2177,7 +2177,7 @@ var CAREERS = [
   {
     "id": "geo-manager-hse",
     "domain": "Mines & Carrières",
-    "icon": "🦺",
+    "icon": "helmet",
     "title": "Responsable HSE géosciences / mines",
     "location": "France, Afrique, Canada, Australie",
     "formation": "Bac+5 géosciences ou ingénierie mines + formation HSE",
@@ -2202,7 +2202,7 @@ var CAREERS = [
   {
     "id": "geo-traceur-isotope",
     "domain": "Enseignement & Recherche",
-    "icon": "🔭",
+    "icon": "hourglass",
     "title": "Spécialiste géochronologie / thermochronologie",
     "location": "Paris, Rennes, Grenoble, Lausanne, international",
     "formation": "Bac+8 géochimie isotopique U-Pb, Ar-Ar, AFT",
@@ -2227,7 +2227,7 @@ var CAREERS = [
   {
     "id": "geo-ing-littoral",
     "domain": "Géologie Marine & Offshore",
-    "icon": "🏖",
+    "icon": "sea",
     "title": "Ingénieur géologie littorale / trait de côte",
     "location": "Brest, Bordeaux, Nantes, Montpellier, Caen",
     "formation": "Bac+5 géosciences marines, géomorphologie ou hydraulique côtière",
@@ -2252,7 +2252,7 @@ var CAREERS = [
   {
     "id": "geo-geomeca",
     "domain": "Géotechnique & BTP",
-    "icon": "⚙️",
+    "icon": "fold",
     "title": "Ingénieur géomécanique",
     "location": "Paris, Pau, Toulouse, international minier et pétrolier",
     "formation": "Bac+5 géotechnique, géologie de l'ingénieur ou mécanique des roches",
@@ -2277,7 +2277,7 @@ var CAREERS = [
   {
     "id": "geo-ing-dechet",
     "domain": "Géotechnique & BTP",
-    "icon": "🗑",
+    "icon": "trash",
     "title": "Géologue / géotechnicien déchets (ISDND)",
     "location": "France toutes régions",
     "formation": "Bac+5 géotechnique, hydrogéologie ou environnement",
@@ -2302,7 +2302,7 @@ var CAREERS = [
   {
     "id": "geo-manager-projet",
     "domain": "Conseil & Numérique",
-    "icon": "📊",
+    "icon": "folder",
     "title": "Chef de projet géosciences",
     "location": "Paris, grandes métropoles, international",
     "formation": "Bac+5 géosciences + expérience terrain + compétences management (PMP)",
@@ -2327,7 +2327,7 @@ var CAREERS = [
   {
     "id": "geo-astrobiologue",
     "domain": "Enseignement & Recherche",
-    "icon": "🔭",
+    "icon": "planet",
     "title": "Astrobiologiste / Géologue planétaire",
     "location": "Paris (IPGP, CEA), Toulouse (CNES), ESA Noordwijk",
     "formation": "Bac+8 géosciences ou astrophysique spécialité planétologie",
@@ -2352,7 +2352,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-pipeline",
     "domain": "Exploration pétrolière",
-    "icon": "🔧",
+    "icon": "pipe",
     "title": "Ingénieur intégrité pipeline / ouvrages linéaires",
     "location": "Paris, Pau, Mer du Nord, Moyen-Orient, Afrique",
     "formation": "Bac+5 génie civil, géotechnique ou géosciences",
@@ -2377,7 +2377,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-sol-contamine",
     "domain": "Environnement & Risques",
-    "icon": "🧯",
+    "icon": "layers",
     "title": "Ingénieur SSP (Sites et Sols Pollués)",
     "location": "France toutes grandes villes, BE spécialisés",
     "formation": "Bac+5 géosciences, hydrogéologie ou environnement",
@@ -2402,7 +2402,7 @@ var CAREERS = [
   {
     "id": "geo-specialiste-karst",
     "domain": "Hydrogéologie & Eau",
-    "icon": "🕳",
+    "icon": "cave",
     "title": "Spécialiste hydrogéologie karstique",
     "location": "Sud de la France, Jura, Causses, Alpes, international",
     "formation": "Bac+5 hydrogéologie ou géologie avec spécialité karst",
@@ -2427,7 +2427,7 @@ var CAREERS = [
   {
     "id": "geo-expert-judicial",
     "domain": "Conseil & Numérique",
-    "icon": "⚖️",
+    "icon": "scales",
     "title": "Expert judiciaire en géosciences",
     "location": "France, Belgique, Suisse (tribunaux)",
     "formation": "Bac+5 + 10-20 ans d'expérience + inscription listes cours d'appel",
@@ -2452,7 +2452,7 @@ var CAREERS = [
   {
     "id": "geo-chef-projet-minier",
     "domain": "Mines & Carrières",
-    "icon": "🗂",
+    "icon": "folder",
     "title": "Chef de projet exploration minière junior",
     "location": "Paris, Vancouver, Perth, Johannesburg, Lima",
     "formation": "Bac+5 géosciences option mines ou ressources",
@@ -2477,7 +2477,7 @@ var CAREERS = [
   {
     "id": "geo-consultant-esg",
     "domain": "Environnement & Risques",
-    "icon": "🌿",
+    "icon": "plant",
     "title": "Consultant ESG géosciences",
     "location": "Paris, Lyon, grandes métropoles",
     "formation": "Bac+5 géosciences + formation ESG/développement durable ou master RSE",
@@ -2502,7 +2502,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-methodes-forage",
     "domain": "Exploration pétrolière",
-    "icon": "🔩",
+    "icon": "drill",
     "title": "Ingénieur méthodes & fluides de forage",
     "location": "Paris, Pau, Aberdeen, Houston, offshore",
     "formation": "Bac+5 géosciences, génie civil ou ingénierie pétrolière + spécialisation forage",
@@ -2527,7 +2527,7 @@ var CAREERS = [
   {
     "id": "geo-hydrogeo-conseil",
     "domain": "Hydrogéologie & Eau",
-    "icon": "🧪",
+    "icon": "water",
     "title": "Hydrogéologue conseil agréé",
     "location": "Toute la France, Afrique francophone",
     "formation": "Bac+5 hydrogéologie + agrément hydrogéologue (procédure ARS) recommandé",
@@ -2552,7 +2552,7 @@ var CAREERS = [
   {
     "id": "geo-charge-risques-collec",
     "domain": "Environnement & Risques",
-    "icon": "🏛",
+    "icon": "building",
     "title": "Chargé de mission risques naturels (collectivité)",
     "location": "France entière : DREAL, DDT, collectivités",
     "formation": "Bac+5 géosciences ou géographie physique, orientation risques naturels",
@@ -2577,7 +2577,7 @@ var CAREERS = [
   {
     "id": "geo-patrimoine-naturel",
     "domain": "Enseignement & Recherche",
-    "icon": "🏞",
+    "icon": "mountain",
     "title": "Géologue chargé de patrimoine naturel",
     "location": "France entière : parcs naturels, musées, collectivités",
     "formation": "Bac+5 géosciences + formation médiation scientifique ou muséologie",
@@ -2602,7 +2602,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-devops-geo",
     "domain": "Cartographie & SIG",
-    "icon": "⚙️",
+    "icon": "gear",
     "title": "Ingénieur DevOps géospatial",
     "location": "Grandes métropoles, remote partiel",
     "formation": "Bac+5 géosciences ou géographie + formation développement (Python, SQL, cloud) ou ingénierie informatique + géosciences",
@@ -2627,7 +2627,7 @@ var CAREERS = [
   {
     "id": "geo-analyste-credit-minier",
     "domain": "Mines & Carrières",
-    "icon": "💹",
+    "icon": "coin",
     "title": "Analyste crédit & financement minier",
     "location": "Paris, Londres, Toronto, New York",
     "formation": "Bac+5 géosciences + MBA ou master finance, ou double diplôme mines-finance",
@@ -2652,7 +2652,7 @@ var CAREERS = [
   {
     "id": "geo-ssp-senior",
     "domain": "Environnement & Risques",
-    "icon": "🧹",
+    "icon": "layers",
     "title": "Chef de projet Sites & Sols Pollués (SSP)",
     "location": "France entière",
     "formation": "Bac+5 géosciences, hydrogéologie ou génie de l'environnement + formation SSP (ADEME, INERIS)",
@@ -2677,7 +2677,7 @@ var CAREERS = [
   {
     "id": "geo-crm-critiques-eu",
     "domain": "Administration & International",
-    "icon": "🇪🇺",
+    "icon": "mineral",
     "title": "Expert matières premières critiques (Commission européenne / JRC)",
     "location": "Bruxelles, Ispra (Italie), Luxembourg",
     "formation": "Bac+5/8 géosciences économiques ou ressources minérales + concours EPSO ou détachement national",
@@ -2702,7 +2702,7 @@ var CAREERS = [
   {
     "id": "geo-inspecteur-icpe",
     "domain": "Administration & International",
-    "icon": "🛡️",
+    "icon": "clipboard",
     "title": "Inspecteur des installations classées (DREAL/DDPP)",
     "location": "France entière (DREAL régionales, DDPP)",
     "formation": "Bac+5 géosciences, environnement ou génie des procédés + concours ingénieur (IIM) ou contractuel",
@@ -2727,7 +2727,7 @@ var CAREERS = [
   {
     "id": "geo-apres-mine",
     "domain": "Administration & International",
-    "icon": "🕳️",
+    "icon": "cart",
     "title": "Ingénieur après-mine (GEODERIS)",
     "location": "Nancy, Metz, Alès, Lens, Marseille (anciens bassins miniers)",
     "formation": "Bac+5 géosciences, géotechnique ou mines",
@@ -2752,7 +2752,7 @@ var CAREERS = [
   {
     "id": "geo-ipef",
     "domain": "Administration & International",
-    "icon": "🎓",
+    "icon": "course",
     "title": "Ingénieur des Ponts, des Eaux et des Forêts (IPEF)",
     "location": "Paris, DREAL régionales, ministères, international (ambassades)",
     "formation": "Bac+5/6 (Polytechnique, AgroParisTech, écoles d'ingénieur) + concours IPEF ou intégration",
@@ -2777,7 +2777,7 @@ var CAREERS = [
   {
     "id": "geo-expert-extractif-international",
     "domain": "Administration & International",
-    "icon": "🌍",
+    "icon": "globe",
     "title": "Expert technique international secteur extractif (AFD / Banque mondiale)",
     "location": "Paris, Washington, Afrique de l'Ouest, Amérique latine, Asie centrale",
     "formation": "Bac+5/8 géosciences option mines + expérience terrain internationale ; anglais et souvent une 2e langue",
@@ -2802,7 +2802,7 @@ var CAREERS = [
   {
     "id": "geo-hydrographe",
     "domain": "Géologie Marine & Offshore",
-    "icon": "🧭",
+    "icon": "ship",
     "title": "Ingénieur hydrographe",
     "location": "Brest (SHOM), Toulon, ports français, missions embarquées mondiales",
     "formation": "Bac+5 hydrographie/géomatique marine (ENSTA, campus de Brest, écoles navales) ou géosciences + spécialisation",
@@ -2827,7 +2827,7 @@ var CAREERS = [
   {
     "id": "geo-cables-sous-marins",
     "domain": "Géologie Marine & Offshore",
-    "icon": "🔌",
+    "icon": "cable",
     "title": "Ingénieur études de routes pour câbles sous-marins",
     "location": "Paris, Nantes, Calais, Londres, Singapour",
     "formation": "Bac+5 géosciences marines ou génie océanique",
@@ -2852,7 +2852,7 @@ var CAREERS = [
   {
     "id": "geo-pilote-rov",
     "domain": "Géologie Marine & Offshore",
-    "icon": "🤖",
+    "icon": "rov",
     "title": "Pilote ROV / Ingénieur robotique sous-marine",
     "location": "Brest, Marseille, Aberdeen, Singapour, Afrique de l'Ouest",
     "formation": "Bac+2 à Bac+5 (BTS/école spécialisée pilotage ROV, ou géosciences + formation robotique sous-marine)",
@@ -2877,7 +2877,7 @@ var CAREERS = [
   {
     "id": "geo-irm-sous-marine",
     "domain": "Géologie Marine & Offshore",
-    "icon": "🔧",
+    "icon": "tools",
     "title": "Ingénieur IRM sous-marine (Inspection-Réparation-Maintenance)",
     "location": "Aberdeen, Marseille, Afrique de l'Ouest, Golfe persique, Brésil",
     "formation": "Bac+5 génie océanique, géosciences marines ou ingénierie offshore",
@@ -2902,7 +2902,7 @@ var CAREERS = [
   {
     "id": "geo-gemmologue",
     "domain": "Spécialités",
-    "icon": "💎",
+    "icon": "gem",
     "title": "Gemmologue",
     "location": "Paris, Anvers, Genève, Bangkok, Hong Kong",
     "formation": "Bac+5 géosciences (minéralogie/cristallographie) + diplôme de gemmologie (FGA, DUG, GIA)",
@@ -2927,7 +2927,7 @@ var CAREERS = [
   {
     "id": "geo-archeologue",
     "domain": "Spécialités",
-    "icon": "🏺",
+    "icon": "vase",
     "title": "Géoarchéologue (INRAP)",
     "location": "France entière (fouilles préventives), centres INRAP régionaux",
     "formation": "Bac+5/8 géosciences (sédimentologie, pédologie) + spécialisation archéologie préventive",
@@ -2952,7 +2952,7 @@ var CAREERS = [
   {
     "id": "geo-cat-modeler",
     "domain": "Spécialités",
-    "icon": "📉",
+    "icon": "chart",
     "title": "Modélisateur de risques catastrophiques (CAT Modeler)",
     "location": "Paris, Londres, Zurich, Munich, New York",
     "formation": "Bac+5 géosciences (risques naturels, géophysique) + compétences statistiques/programmation",
@@ -2977,7 +2977,7 @@ var CAREERS = [
   {
     "id": "geo-terroir-viticole",
     "domain": "Spécialités",
-    "icon": "🍇",
+    "icon": "grape",
     "title": "Géologue de terroir viticole",
     "location": "Bourgogne, Bordeaux, Champagne, Vallée du Rhône, Alsace",
     "formation": "Bac+5 géosciences (pétrographie, pédologie) + expérience en cartographie de terroir",
@@ -3002,7 +3002,7 @@ var CAREERS = [
   {
     "id": "geo-reseau-chaleur-geothermie",
     "domain": "Géothermie & Stockage",
-    "icon": "🌡️",
+    "icon": "pipe",
     "title": "Ingénieur exploitation réseau de chaleur géothermique",
     "location": "Île-de-France (Chevilly-Larue, Bobigny), Alsace, Auvergne, Aquitaine",
     "formation": "Bac+5 géosciences, énergétique ou génie thermique",
@@ -3027,7 +3027,7 @@ var CAREERS = [
   {
     "id": "geo-etudes-geothermie-surface",
     "domain": "Géothermie & Stockage",
-    "icon": "🏠",
+    "icon": "home",
     "title": "Ingénieur d'études géothermie de surface (pompes à chaleur géothermiques)",
     "location": "France toutes régions (marché résidentiel et tertiaire)",
     "formation": "Bac+5 géosciences ou génie énergétique, spécialisation géothermie de surface",
@@ -3052,7 +3052,7 @@ var CAREERS = [
   {
     "id": "geo-foreur-geothermie-surface",
     "domain": "Géothermie & Stockage",
-    "icon": "🪚",
+    "icon": "drill",
     "title": "Foreur / Technicien de forage géothermique de surface",
     "location": "France entière (chantiers résidentiels et tertiaires)",
     "formation": "Bac+2/3 (BTS géologie appliquée, sondages, ou CQP foreur) ; formation interne fréquente",
@@ -3077,7 +3077,7 @@ var CAREERS = [
   {
     "id": "geo-sondeur-geotechnique",
     "domain": "Géotechnique & BTP",
-    "icon": "🛠️",
+    "icon": "drill",
     "title": "Sondeur / Foreur géotechnique",
     "location": "France entière (chantiers de bureaux d'études géotechniques)",
     "formation": "Bac+2/3 (BTS géologie appliquée, CQP sondeur) ou expérience terrain",
@@ -3102,7 +3102,7 @@ var CAREERS = [
   {
     "id": "geo-technicien-labo-geotechnique",
     "domain": "Géotechnique & BTP",
-    "icon": "🧫",
+    "icon": "flask",
     "title": "Technicien de laboratoire géotechnique",
     "location": "France entière (laboratoires régionaux des bureaux d'études)",
     "formation": "Bac+2/3 (BTS géologie appliquée, DUT génie civil) ; formation aux normes NF P94",
@@ -3127,7 +3127,7 @@ var CAREERS = [
   {
     "id": "geo-diagnostic-rga",
     "domain": "Géotechnique & BTP",
-    "icon": "🏚️",
+    "icon": "crack",
     "title": "Ingénieur diagnostic géotechnique retrait-gonflement des argiles (RGA)",
     "location": "France entière (zones d'aléa argiles fort/moyen : Île-de-France, Occitanie, Nouvelle-Aquitaine)",
     "formation": "Bac+5 géotechnique ou géologie de l'ingénieur",
@@ -3152,7 +3152,7 @@ var CAREERS = [
   {
     "id": "geo-foreur-exploration-miniere",
     "domain": "Mines & Carrières",
-    "icon": "⛓️",
+    "icon": "drill",
     "title": "Foreur / Sondeur d'exploration minière",
     "location": "Canada, Australie, Afrique de l'Ouest, Amérique latine",
     "formation": "Formation professionnelle de foreur diamant ou CQP, expérience de chantier ; formations spécifiques (Boart Longyear, Foraco)",
@@ -3177,7 +3177,7 @@ var CAREERS = [
   {
     "id": "geo-geometre-minier",
     "domain": "Mines & Carrières",
-    "icon": "📐",
+    "icon": "theodolite",
     "title": "Géomètre-topographe minier",
     "location": "Sites miniers et carrières (France, Afrique, Amérique du Sud, Australie)",
     "formation": "Bac+3/5 topographie/géomatique (école de géomètres) + spécialisation minière",
@@ -3202,7 +3202,7 @@ var CAREERS = [
   {
     "id": "geo-photogrammetre",
     "domain": "Cartographie & SIG",
-    "icon": "🛩️",
+    "icon": "plane",
     "title": "Ingénieur photogrammètre / traitement d'images aériennes",
     "location": "Paris, Toulouse, Saint-Mandé (IGN), Europe",
     "formation": "Bac+5 géomatique/géosciences, spécialisation photogrammétrie et traitement d'images",
@@ -3227,7 +3227,7 @@ var CAREERS = [
   {
     "id": "geo-cartographe-terrain",
     "domain": "Cartographie & SIG",
-    "icon": "🗺️",
+    "icon": "compass",
     "title": "Géologue cartographe (levés de terrain, cartes géologiques)",
     "location": "France entière (missions BRGM par région)",
     "formation": "Bac+5 géosciences, solide expérience de cartographie de terrain",
@@ -3252,7 +3252,7 @@ var CAREERS = [
   {
     "id": "geo-support-logiciels",
     "domain": "Conseil & Numérique",
-    "icon": "🖥️",
+    "icon": "laptop",
     "title": "Ingénieur support applicatif logiciels géosciences",
     "location": "Paris, Pau, Londres, Houston",
     "formation": "Bac+5 géosciences + compétences informatiques (support logiciel, scripting)",
@@ -3277,7 +3277,7 @@ var CAREERS = [
   {
     "id": "geo-commercial-geosciences",
     "domain": "Conseil & Numérique",
-    "icon": "🤝",
+    "icon": "handshake",
     "title": "Ingénieur commercial / Technico-commercial géosciences",
     "location": "Paris, Pau, Londres, Houston, Dubaï",
     "formation": "Bac+5 géosciences + appétence commerciale ou double compétence école de commerce",
@@ -3302,7 +3302,7 @@ var CAREERS = [
   {
     "id": "geo-puits-wellsite",
     "domain": "Exploration pétrolière",
-    "icon": "🛢️",
+    "icon": "derrick",
     "title": "Géologue de puits (Wellsite Geologist)",
     "location": "Bases opérationnelles pétrolières mondiales (offshore et onshore)",
     "formation": "Bac+5 géosciences + expérience de terrain forage (souvent débuté comme mud logger)",
@@ -3327,7 +3327,7 @@ var CAREERS = [
   {
     "id": "geo-foreur-eau",
     "domain": "Hydrogéologie & Eau",
-    "icon": "🚿",
+    "icon": "drill",
     "title": "Foreur d'eau (puits et forages)",
     "location": "France entière, Afrique subsaharienne, Asie du Sud (missions internationales)",
     "formation": "Bac+2/3 (CQP foreur d'eau, BTS géologie appliquée) ou expérience de chantier",
@@ -3352,7 +3352,7 @@ var CAREERS = [
   {
     "id": "geo-diagnostic-gaz-sol",
     "domain": "Environnement & Risques",
-    "icon": "☣️",
+    "icon": "gasleak",
     "title": "Ingénieur diagnostic gaz du sol (radon, biogaz, COV)",
     "location": "France entière (zones à potentiel radon élevé, friches industrielles)",
     "formation": "Bac+5 géosciences, environnement ou hygiène-sécurité",
@@ -3377,7 +3377,7 @@ var CAREERS = [
   {
     "id": "geo-wellbore-stability",
     "domain": "Exploration pétrolière",
-    "icon": "🛢",
+    "icon": "drill",
     "title": "Ingénieur géomécanique puits (Wellbore Stability Engineer)",
     "location": "Pau, Aberdeen, Houston, Dubaï",
     "formation": "Bac+5 géosciences ou génie pétrolier, spécialisation géomécanique",
@@ -3402,7 +3402,7 @@ var CAREERS = [
   {
     "id": "geo-processing-engineer",
     "domain": "Mines & Carrières",
-    "icon": "⛏",
+    "icon": "gear",
     "title": "Ingénieur préparation du minerai (Processing Engineer)",
     "location": "Sites miniers France/international (Amérique du Sud, Afrique, Australie)",
     "formation": "Bac+5 génie des procédés minéraux ou minéralurgie",
@@ -3427,7 +3427,7 @@ var CAREERS = [
   {
     "id": "geo-groundwater-modeler",
     "domain": "Hydrogéologie & Eau",
-    "icon": "💧",
+    "icon": "laptop",
     "title": "Hydrogéologue modélisateur (Groundwater Modeler)",
     "location": "Bureaux d'études partout en France, international",
     "formation": "Bac+5 hydrogéologie, master modélisation hydrogéologique",
@@ -3452,7 +3452,7 @@ var CAREERS = [
   {
     "id": "geo-ingenieur-vrd",
     "domain": "Géotechnique & BTP",
-    "icon": "🚧",
+    "icon": "road",
     "title": "Ingénieur d'études VRD (Voirie et Réseaux Divers)",
     "location": "Bureaux d'études partout en France",
     "formation": "Bac+5 génie civil ou géotechnique",
@@ -3477,7 +3477,7 @@ var CAREERS = [
   {
     "id": "geo-charge-affaires-geothermie",
     "domain": "Géothermie & Stockage",
-    "icon": "🌡",
+    "icon": "thermo",
     "title": "Chargé d'affaires géothermie",
     "location": "Île-de-France, Alsace, Aquitaine, international",
     "formation": "Bac+5 géosciences ou ingénieur, appétence commerciale",
@@ -3502,7 +3502,7 @@ var CAREERS = [
   {
     "id": "geo-compensation-ecologique",
     "domain": "Environnement & Risques",
-    "icon": "🌱",
+    "icon": "plant",
     "title": "Ingénieur biodiversité / compensation écologique",
     "location": "Bureaux d'études environnement partout en France",
     "formation": "Bac+5 environnement/géosciences, spécialisation écologie",
@@ -3527,7 +3527,7 @@ var CAREERS = [
   {
     "id": "geo-fondations-eolien-offshore",
     "domain": "Géologie Marine & Offshore",
-    "icon": "🌊",
+    "icon": "turbine",
     "title": "Ingénieur géotechnique fondations éoliennes offshore",
     "location": "Nantes, Brest, Le Havre, Écosse, Danemark",
     "formation": "Bac+5 géotechnique offshore ou génie civil maritime",
@@ -3552,7 +3552,7 @@ var CAREERS = [
   {
     "id": "geo-charge-recherche-cnrs",
     "domain": "Enseignement & Recherche",
-    "icon": "🔬",
+    "icon": "microscope",
     "title": "Chargé de recherche (CNRS / IRD / BRGM)",
     "location": "Laboratoires universitaires partout en France, missions terrain internationales",
     "formation": "Doctorat + post-doctorat(s), concours chercheur",
@@ -3577,7 +3577,7 @@ var CAREERS = [
   {
     "id": "geo-fullstack-geospatial",
     "domain": "Cartographie & SIG",
-    "icon": "🗺️",
+    "icon": "laptop",
     "title": "Développeur géospatial (Full-stack SIG)",
     "location": "Paris, Toulouse, Grenoble, télétravail fréquent",
     "formation": "Bac+5 géomatique ou informatique, double compétence géosciences",
@@ -3602,7 +3602,7 @@ var CAREERS = [
   {
     "id": "geo-guide-geotourisme",
     "domain": "Spécialités",
-    "icon": "🥾",
+    "icon": "boot",
     "title": "Guide géologique / accompagnateur géotourisme",
     "location": "Massifs et Géoparcs UNESCO (Chablais, Luberon, Beaujolais, Causses)",
     "formation": "Bac+3/5 géosciences + diplôme d'accompagnateur en moyenne montagne ou guide-interprète",
@@ -3627,7 +3627,7 @@ var CAREERS = [
   {
     "id": "geo-unep-mission",
     "domain": "Administration & International",
-    "icon": "🌍",
+    "icon": "globe",
     "title": "Chargé de mission ressources naturelles (ONU-Environnement / UNEP)",
     "location": "Nairobi, Genève, missions terrain multi-pays",
     "formation": "Bac+5/8 géosciences + relations internationales, expérience terrain Sud",
@@ -3652,7 +3652,7 @@ var CAREERS = [
   {
     "id": "geo-qse-minier",
     "domain": "Mines & Carrières",
-    "icon": "🦺",
+    "icon": "helmet",
     "title": "Responsable QSE site minier (Qualité Sécurité Environnement)",
     "location": "Sites miniers France et international",
     "formation": "Bac+5 QSE ou géosciences + spécialisation sécurité industrielle",
@@ -3677,7 +3677,7 @@ var CAREERS = [
   {
     "id": "geo-technicien-forage-eau",
     "domain": "Hydrogéologie & Eau",
-    "icon": "💧",
+    "icon": "drill",
     "title": "Technicien de forage d'eau",
     "location": "Chantiers de forage partout en France",
     "formation": "Bac+2/3 (BTS géologie appliquée, BP forage) ou formation interne",
@@ -3702,7 +3702,7 @@ var CAREERS = [
   {
     "id": "geo-business-analyst-geospatial",
     "domain": "Conseil & Numérique",
-    "icon": "📊",
+    "icon": "chart",
     "title": "Business Analyst données géospatiales",
     "location": "Paris, Lyon, télétravail",
     "formation": "Bac+5 géosciences/data + compétences en analyse de données",
