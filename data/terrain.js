@@ -1,7 +1,7 @@
 var TERRAIN = [
   {
     "titre": "Équipement de base",
-    "icon": "🎒",
+    "icon": "backpack",
     "items": [
       "Carnet de terrain étanche + crayon HB (jamais stylo — s'efface sous la pluie)",
       "Boussole-clinomètre (Brunton ou Freiberger) : direction + pendage des couches",
@@ -16,7 +16,7 @@ var TERRAIN = [
   },
   {
     "titre": "Mesure de pendage et direction (strike & dip)",
-    "icon": "🧭",
+    "icon": "compass",
     "items": [
       "Poser la boussole à plat sur la surface — bulles de niveau centrées",
       "Lire l'azimut de la direction : N000-360° (parallèle à la ligne horizontale du plan)",
@@ -30,7 +30,7 @@ var TERRAIN = [
   },
   {
     "titre": "Description d'un affleurement",
-    "icon": "📋",
+    "icon": "clipboard",
     "items": [
       "Localisation GPS précise (WGS84) + numéro dans le carnet",
       "Lithologie : couleur (fraîche + altérée), grain, texture, minéraux identifiables",
@@ -45,7 +45,7 @@ var TERRAIN = [
   },
   {
     "titre": "Prélèvement d'échantillons",
-    "icon": "🪨",
+    "icon": "hammer",
     "items": [
       "Toujours prélever sur la roche fraîche — exclure la surface altérée et les lichens",
       "Taille minimale pour lame mince : 10×10×5 cm",
@@ -59,7 +59,7 @@ var TERRAIN = [
   },
   {
     "titre": "Sécurité sur le terrain",
-    "icon": "⚠️",
+    "icon": "warning",
     "items": [
       "Informer TOUJOURS un tiers de l'itinéraire et de l'heure de retour prévue",
       "Ne jamais travailler seul sous une falaise, en carrière active, ou en terrain instable",
@@ -75,7 +75,7 @@ var TERRAIN = [
   },
   {
     "titre": "Log stratigraphique",
-    "icon": "📊",
+    "icon": "layers",
     "items": [
       "Choisir une échelle adaptée à l'épaisseur totale (1/20 à 1/200 selon le cas)",
       "Colonnes standards : lithologie | épaisseur | couleur | contacts | structures | fossiles | remarques",
@@ -88,7 +88,7 @@ var TERRAIN = [
   },
   {
     "titre": "Outils numériques terrain",
-    "icon": "📱",
+    "icon": "phone",
     "items": [
       "FieldMove (Petex) : saisie structurale numérique, photos géoréférencées, export SIG",
       "Mergin Maps + QGIS : formulaires personnalisables, synchronisation bureau en temps réel",
@@ -101,7 +101,7 @@ var TERRAIN = [
   },
   {
     "titre": "Description d'une roche",
-    "icon": "🪨",
+    "icon": "rock",
     "items": [
       "Couleur : utiliser la charte Munsell sec et mouillé",
       "Texture : grenue (cristaux visibles) / microgrenue / vitreuse / clastique — noter la taille des éléments",
@@ -113,7 +113,7 @@ var TERRAIN = [
   },
   {
     "titre": "Levé de coupe stratigraphique",
-    "icon": "📐",
+    "icon": "scroll",
     "items": [
       "Choisir un affleurement continu et représentatif — noter les coordonnées GPS début et fin",
       "Mesurer les épaisseurs cumulées couche par couche au ruban métrique ou jalon gradué",
@@ -125,7 +125,7 @@ var TERRAIN = [
   },
   {
     "titre": "Cartographie géologique",
-    "icon": "🗺",
+    "icon": "map",
     "items": [
       "Support : carte topo 1/25000 ou photo aérienne imprimée + GPS",
       "Reporter chaque affleurement : numéro, coordonnées, lithologie, pendage/direction (symbole standard)",
@@ -137,7 +137,7 @@ var TERRAIN = [
   },
   {
     "titre": "Sécurité terrain et éthique",
-    "icon": "⛑",
+    "icon": "helmet",
     "items": [
       "Casque obligatoire sous toute falaise ou front de taille actif",
       "Ne jamais travailler seul sous une surplombe — toujours avertir quelqu'un",

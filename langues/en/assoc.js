@@ -1,6 +1,7 @@
 window.ASSOC_EN = [
   {
     "g": "Students",
+    "icon": "course",
     "items": [
       {
         "n": "Géode — UniLaSalle Geosciences Student Association",
@@ -36,6 +37,7 @@ window.ASSOC_EN = [
   },
   {
     "g": "France",
+    "icon": "flag",
     "items": [
       {
         "n": "Société Géologique de France (SGF)",
@@ -55,7 +57,7 @@ window.ASSOC_EN = [
       {
         "n": "Fédération Française de Minéralogie et de Paléontologie (FFMP)",
         "u": "https://www.ffmp.fr",
-        "d": "French Federation of Mineralogy and Paleontology — network of regional clubs (name/acronym corrected: \"FFMF\" is not the real acronym)"
+        "d": "French Federation of Mineralogy and Paleontology — network of regional clubs"
       },
       {
         "n": "Société des Sciences Naturelles (SSN)",
@@ -66,6 +68,7 @@ window.ASSOC_EN = [
   },
   {
     "g": "Europe",
+    "icon": "europe",
     "items": [
       {
         "n": "European Geosciences Union (EGU)",
@@ -86,6 +89,7 @@ window.ASSOC_EN = [
   },
   {
     "g": "International",
+    "icon": "web",
     "items": [
       {
         "n": "American Association of Petroleum Geologists (AAPG)",
@@ -111,6 +115,7 @@ window.ASSOC_EN = [
   },
   {
     "g": "Hydrogeology & Water",
+    "icon": "water",
     "items": [
       {
         "n": "International Association of Hydrogeologists (IAH)",
@@ -136,6 +141,7 @@ window.ASSOC_EN = [
   },
   {
     "g": "Mining & Economic Geology",
+    "icon": "cart",
     "items": [
       {
         "n": "IOM3 — Institute of Materials, Minerals and Mining",
@@ -161,6 +167,7 @@ window.ASSOC_EN = [
   },
   {
     "g": "Geotechnics & Civil Engineering",
+    "icon": "crane",
     "items": [
       {
         "n": "ISSMGE — Geotechnics",
@@ -191,6 +198,7 @@ window.ASSOC_EN = [
   },
   {
     "g": "Geophysics & Seismology",
+    "icon": "seismic",
     "items": [
       {
         "n": "AGU — American Geophysical Union",
@@ -210,12 +218,13 @@ window.ASSOC_EN = [
       {
         "n": "Réseau National de Surveillance Sismique",
         "u": "https://renass.unistra.fr",
-        "d": "RéNaSS — seismic monitoring of French territory with real-time data (URL corrected: the previous one pointed to the Belgian seismological observatory, wrong country)"
+        "d": "RéNaSS — seismic monitoring of French territory with real-time data"
       }
     ]
   },
   {
     "g": "Paleontology",
+    "icon": "ammonite",
     "items": [
       {
         "n": "SVP — Society of Vertebrate Paleontology",
@@ -241,6 +250,7 @@ window.ASSOC_EN = [
   },
   {
     "g": "Planetary Science & Earth Sciences",
+    "icon": "planet",
     "items": [
       {
         "n": "SFPT — Planetary Science",

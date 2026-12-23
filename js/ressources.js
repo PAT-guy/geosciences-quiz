@@ -4,13 +4,13 @@ function renderLinks() {
   el.innerHTML = LINKS.map(
     (sec) => `
 <div style="margin-bottom:22px">
-<p class="sec-hdr" style="font-size:1.15rem">${sec.cat}</p>
+<p class="sec-hdr" style="font-size:1.15rem">${svgIcon(sec.icon)} ${sec.cat}</p>
 <div style="display:grid;gap:7px">
 ${sec.items
   .map(
     (l) => `
 <a href="${l.u}" target="_blank" rel="noopener" class="card">
-<div style="font-family:var(--serif);font-weight:700;font-size:.88rem;color:var(--ink);margin-bottom:3px">${l.n} ↗</div>
+<div style="font-family:var(--serif);font-weight:700;font-size:.88rem;color:var(--ink);margin-bottom:3px">${l.n} ${svgIcon("out")}</div>
 <div style="font-size:.8rem;color:var(--muted)">${l.d}</div>
 </a>`,
   )
@@ -22,22 +22,16 @@ ${sec.items
 function renderAssoc() {
   const el = document.getElementById("assoc-content");
   if (!el) return;
-  const flags = {
-    France: "🇫🇷",
-    Europe: "🇪🇺",
-    International: "🌍",
-    Étudiants: "🎓",
-  };
   el.innerHTML = ASSOC.map(
     (sec) => `
 <div style="margin-bottom:22px">
-<p class="sec-hdr" style="font-size:1.15rem">${flags[sec.g] || ""} ${sec.g}</p>
+<p class="sec-hdr" style="font-size:1.15rem">${svgIcon(sec.icon)} ${sec.g}</p>
 <div style="display:grid;gap:7px">
 ${sec.items
   .map(
     (a) => `
 <a href="${a.u}" target="_blank" rel="noopener" class="card">
-<div style="font-family:var(--serif);font-weight:700;font-size:.88rem;color:var(--ink);margin-bottom:3px">${a.n} ↗</div>
+<div style="font-family:var(--serif);font-weight:700;font-size:.88rem;color:var(--ink);margin-bottom:3px">${a.n} ${svgIcon("out")}</div>
 <div style="font-size:.8rem;color:var(--muted)">${a.d}</div>
 </a>`,
   )
@@ -52,7 +46,7 @@ function renderTerrain() {
   el.innerHTML = TERRAIN.map(
     (sec, i) => `
 <div style="margin-bottom:20px">
-<p class="sec-hdr" style="font-size:1.15rem">${sec.icon} ${sec.titre}</p>
+<p class="sec-hdr" style="font-size:1.15rem">${svgIcon(sec.icon)} ${sec.titre}</p>
 <div class="card">
 ${COURSE_DRAWINGS.field(i, sec.titre)}
 <ul style="padding-left:1.2em;margin:0">

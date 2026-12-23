@@ -1,10 +1,10 @@
 window.BIBLIO_STRUCT_EN = [
   {
     "cat": "General Geology & Planet Earth",
-    "icon": "🌍",
+    "icon": "globe",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Allègre C.",
         "titre": "Introduction à une histoire naturelle — La Terre à nu",
         "ed": "Fayard, 2006",
@@ -12,7 +12,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Press F., Siever R., Grotzinger J., Jordan T.",
         "titre": "Understanding Earth",
         "ed": "W.H. Freeman, 7e éd. 2014",
@@ -20,7 +20,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Condie K.",
         "titre": "Earth as an Evolving Planetary System",
         "ed": "Elsevier, 3e éd. 2016",
@@ -28,7 +28,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "USGS",
         "titre": "Geology of the National Parks",
         "ed": "USGS, en ligne",
@@ -36,7 +36,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.nps.gov/subjects/geology/index.htm"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Tarbuck E., Lutgens F.",
         "titre": "Earth: An Introduction to Physical Geology",
         "ed": "Pearson, 13e éd. 2020",
@@ -47,10 +47,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Petrology & Mineralogy",
-    "icon": "🪨",
+    "icon": "rock",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Deer W.A., Howie R.A., Zussman J.",
         "titre": "An Introduction to the Rock-Forming Minerals",
         "ed": "Longman, 3e éd. 2013",
@@ -58,7 +58,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Best M.G.",
         "titre": "Igneous and Metamorphic Petrology",
         "ed": "Blackwell, 2e éd. 2003",
@@ -66,7 +66,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Le Maître R.W. (éd.)",
         "titre": "Igneous Rocks: A Classification and Glossary of Terms (IUGS)",
         "ed": "Cambridge UP, 2e éd. 2002",
@@ -74,7 +74,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Klein C., Dutrow B.",
         "titre": "Manual of Mineral Science",
         "ed": "Wiley, 23e éd. 2007",
@@ -82,7 +82,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Mindat.org",
         "titre": "Mineralogy Database",
         "ed": "en ligne",
@@ -90,7 +90,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.mindat.org"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Webmineral.com",
         "titre": "Mineralogy Database",
         "ed": "en ligne",
@@ -101,10 +101,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Geochemistry & Geochronology",
-    "icon": "⚗️",
+    "icon": "flask",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Faure G., Mensing T.M.",
         "titre": "Isotopes: Principles and Applications",
         "ed": "Wiley, 3e éd. 2005",
@@ -112,7 +112,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "White W.M.",
         "titre": "Geochemistry",
         "ed": "Wiley-Blackwell, 2013",
@@ -120,7 +120,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Goldschmidt V.M.",
         "titre": "Geochemistry",
         "ed": "Oxford UP, 1954",
@@ -128,7 +128,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "GEOROC",
         "titre": "Geochemistry of Rocks of the Oceans and Continents",
         "ed": "MPI Mainz, en ligne",
@@ -136,7 +136,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://georoc.eu"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Steiger R.H., Jäger E.",
         "titre": "Subcommission on Geochronology: Convention on the use of decay constants",
         "ed": "Earth Planet. Sci. Lett. 36, 1977",
@@ -147,10 +147,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Stratigraphy & Paleontology",
-    "icon": "⏳",
+    "icon": "layers",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Gradstein F.M., Ogg J.G., Schmitz M., Ogg G. (éds)",
         "titre": "The Geologic Time Scale 2020",
         "ed": "Elsevier, 2020",
@@ -158,7 +158,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Benton M.J.",
         "titre": "Vertebrate Palaeontology",
         "ed": "Blackwell, 4e éd. 2014",
@@ -166,7 +166,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Prothero D.R.",
         "titre": "Bringing Fossils to Life",
         "ed": "Columbia UP, 3e éd. 2013",
@@ -174,7 +174,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "ICS — International Commission on Stratigraphy",
         "titre": "Chart stratigraphique internationale",
         "ed": "en ligne",
@@ -182,7 +182,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.stratigraphy.org"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Paleobiology Database",
         "titre": "PBDB — Fossil Occurrences",
         "ed": "en ligne",
@@ -190,7 +190,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://paleobiodb.org"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Alroy J. et al.",
         "titre": "Phanerozoic trends in the global diversity of marine invertebrates",
         "ed": "Science 321, 2008",
@@ -201,10 +201,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Structural Geology & Tectonics",
-    "icon": "🌋",
+    "icon": "fold",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Twiss R.J., Moores E.M.",
         "titre": "Structural Geology",
         "ed": "W.H. Freeman, 2e éd. 2007",
@@ -212,7 +212,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Davis G.H., Reynolds S.J., Kluth C.",
         "titre": "Structural Geology of Rocks and Regions",
         "ed": "Wiley, 3e éd. 2011",
@@ -220,7 +220,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Kearey P., Klepeis K., Vine F.",
         "titre": "Global Tectonics",
         "ed": "Wiley-Blackwell, 3e éd. 2009",
@@ -228,7 +228,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Hess H.H.",
         "titre": "History of ocean basins",
         "ed": "in Petrologic Studies (Engel et al. éds), GSA, 1962",
@@ -236,7 +236,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Vine F.J., Matthews D.H.",
         "titre": "Magnetic anomalies over oceanic ridges",
         "ed": "Nature 199, 1963",
@@ -247,10 +247,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Hydrogeology & Water Resources",
-    "icon": "💧",
+    "icon": "water",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Fetter C.W.",
         "titre": "Applied Hydrogeology",
         "ed": "Pearson, 4e éd. 2001",
@@ -258,7 +258,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Marsily G. de",
         "titre": "Hydrogéologie quantitative",
         "ed": "Masson, 1981",
@@ -266,7 +266,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Custodio E., Llamas M.R.",
         "titre": "Hidrología Subterránea",
         "ed": "Omega, 2e éd. 1983",
@@ -274,7 +274,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "BRGM",
         "titre": "Infoterre — portail de données hydrogéologiques",
         "ed": "en ligne",
@@ -282,7 +282,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://infoterre.brgm.fr"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "USGS Water Resources",
         "titre": "National Water Information System",
         "ed": "en ligne",
@@ -290,7 +290,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://waterdata.usgs.gov"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Theis C.V.",
         "titre": "The relation between the lowering of the piezometric surface and the rate and duration of discharge of a well",
         "ed": "Trans. AGU 16, 1935",
@@ -301,10 +301,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Petroleum Geology & Reservoirs",
-    "icon": "🛢",
+    "icon": "petroleum",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Selley R.C.",
         "titre": "Elements of Petroleum Geology",
         "ed": "Elsevier, 3e éd. 2014",
@@ -312,7 +312,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Miall A.D.",
         "titre": "The Geology of Stratigraphic Sequences",
         "ed": "Springer, 2e éd. 2010",
@@ -320,7 +320,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Tissot B.P., Welte D.H.",
         "titre": "Petroleum Formation and Occurrence",
         "ed": "Springer, 2e éd. 1984",
@@ -328,7 +328,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Rider M., Kennedy M.",
         "titre": "The Geological Interpretation of Well Logs",
         "ed": "Rider-French Consulting, 3e éd. 2011",
@@ -336,7 +336,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Magoon L.B., Dow W.G.",
         "titre": "The petroleum system — from source to trap",
         "ed": "AAPG Memoir 60, 1994",
@@ -347,10 +347,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Mineral Resources & Mining",
-    "icon": "⛏",
+    "icon": "hammer",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Evans A.M.",
         "titre": "Ore Geology and Industrial Minerals",
         "ed": "Blackwell, 3e éd. 1993",
@@ -358,7 +358,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Pirajno F.",
         "titre": "Hydrothermal Mineral Deposits",
         "ed": "Springer, 2009",
@@ -366,7 +366,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Sinclair A.J., Blackwell G.H.",
         "titre": "Applied Mineral Inventory Estimation",
         "ed": "Cambridge UP, 2002",
@@ -374,7 +374,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "USGS Mineral Resources",
         "titre": "Mineral Resources Data System (MRDS)",
         "ed": "en ligne",
@@ -382,7 +382,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://mrdata.usgs.gov"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Kesler S.E., Simon A.C.",
         "titre": "Mineral Resources, Economics and the Environment",
         "ed": "Cambridge UP, 2e éd. 2015",
@@ -390,7 +390,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "AIE — Agence Internationale de l'Énergie",
         "titre": "Critical Minerals Report 2023",
         "ed": "IEA, en ligne",
@@ -401,10 +401,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Geotechnical Engineering & Natural Hazards",
-    "icon": "⚠️",
+    "icon": "warning",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Craig R.F.",
         "titre": "Craig's Soil Mechanics",
         "ed": "CRC Press, 9e éd. 2017",
@@ -412,7 +412,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Das B.M.",
         "titre": "Principles of Geotechnical Engineering",
         "ed": "Cengage, 9e éd. 2018",
@@ -420,7 +420,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Fell R., MacGregor P., Stapledon D., Bell G.",
         "titre": "Geotechnical Engineering of Dams",
         "ed": "CRC Press, 2e éd. 2015",
@@ -428,7 +428,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "BRGM — Géorisques",
         "titre": "Portail national des risques naturels",
         "ed": "en ligne",
@@ -436,7 +436,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.georisques.gouv.fr"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Bieniawski Z.T.",
         "titre": "Engineering Rock Mass Classifications",
         "ed": "Wiley, 1989",
@@ -444,7 +444,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Barton N., Lien R., Lunde J.",
         "titre": "Engineering classification of rock masses for the design of tunnel support",
         "ed": "Rock Mechanics 6(4), 1974",
@@ -455,10 +455,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Geophysics & Remote Sensing",
-    "icon": "📡",
+    "icon": "waves",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Sheriff R.E., Geldart L.P.",
         "titre": "Exploration Seismology",
         "ed": "Cambridge UP, 2e éd. 1995",
@@ -466,7 +466,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Telford W.M., Geldart L.P., Sheriff R.E.",
         "titre": "Applied Geophysics",
         "ed": "Cambridge UP, 2e éd. 1990",
@@ -474,7 +474,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Jensen J.R.",
         "titre": "Remote Sensing of the Environment",
         "ed": "Pearson, 2e éd. 2007",
@@ -482,7 +482,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "ESA Copernicus",
         "titre": "Open Access Hub — Données Sentinel",
         "ed": "en ligne",
@@ -490,7 +490,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://scihub.copernicus.eu"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "USGS Earth Explorer",
         "titre": "Archives Landsat et données satellitaires",
         "ed": "en ligne",
@@ -501,10 +501,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Paleoclimatology & Climate Change",
-    "icon": "🌡",
+    "icon": "thermo",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Bradley R.S.",
         "titre": "Paleoclimatology: Reconstructing Climates of the Quaternary",
         "ed": "Elsevier, 3e éd. 2015",
@@ -512,7 +512,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Ruddiman W.F.",
         "titre": "Earth's Climate: Past and Future",
         "ed": "W.H. Freeman, 3e éd. 2013",
@@ -520,7 +520,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "NOAA Paleoclimatology",
         "titre": "World Data Service for Paleoclimatology",
         "ed": "en ligne",
@@ -528,7 +528,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.ncdc.noaa.gov/data-access/paleoclimatology-data"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Lisiecki L.E., Raymo M.E.",
         "titre": "A Pliocene-Pleistocene stack of 57 globally distributed benthic δ18O records",
         "ed": "Paleoceanography 20, 2005",
@@ -536,7 +536,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "EPICA Community Members",
         "titre": "Eight glacial cycles from an Antarctic ice core",
         "ed": "Nature 429, 2004",
@@ -547,10 +547,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "French Textbooks — Prep School & First Year",
-    "icon": "🇫🇷",
+    "icon": "library",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Foucault A., Raoult J.F.",
         "titre": "Dictionnaire de Géologie",
         "ed": "Dunod, 8e éd. 2014",
@@ -558,7 +558,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Renard M., Lagabrielle Y., Martin E.",
         "titre": "Éléments de Géologie",
         "ed": "Dunod, 16e éd. 2018",
@@ -566,7 +566,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Cuvelier G. et al.",
         "titre": "Géologie — Classes préparatoires BCPST",
         "ed": "Belin, 2e éd. 2017",
@@ -574,7 +574,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Gélard J.P., Colchen M.",
         "titre": "Introduction à la géologie",
         "ed": "Masson, 1997",
@@ -582,7 +582,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Boulvain F., Coen-Aubert M.",
         "titre": "Géologie sédimentaire",
         "ed": "Presses Univ. Liège, 2013",
@@ -590,7 +590,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://orbi.uliege.be/handle/2268/158589"
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Nicolas A.",
         "titre": "Principes de Tectonique",
         "ed": "Masson, 1995",
@@ -601,10 +601,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Scientific Journals to Know",
-    "icon": "📰",
+    "icon": "journal",
     "refs": [
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Société Géologique de France",
         "titre": "BSGF — Bulletin de la Société Géologique de France",
         "ed": "EDP Sciences",
@@ -612,7 +612,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.bsgf.fr"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "BRGM & SGF",
         "titre": "Géochronique",
         "ed": "BRGM, trimestriel",
@@ -620,7 +620,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.brgm.fr/fr/publications-ouvrages/geochroniquejournal"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Mineralogical Society of America",
         "titre": "Elements",
         "ed": "MSA, bimestriel",
@@ -628,7 +628,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://elementsmagazine.org"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Geological Society of America",
         "titre": "Geology",
         "ed": "GSA, mensuel",
@@ -636,7 +636,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://pubs.geoscienceworld.org/gsa/geology"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "European Geosciences Union",
         "titre": "Solid Earth / HESS",
         "ed": "EGU, open access",
@@ -644,7 +644,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.solid-earth.net"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "AAPG",
         "titre": "AAPG Bulletin",
         "ed": "AAPG, mensuel",
@@ -655,10 +655,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Podcasts & Video Channels",
-    "icon": "🎙",
+    "icon": "mic",
     "refs": [
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "SGF",
         "titre": "Les podcasts de la Société Géologique de France",
         "ed": "Spotify / Apple",
@@ -666,7 +666,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.sgf.fr/fr/actions/podcasts.html"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "BRGM",
         "titre": "Dessous des terres — Podcast BRGM",
         "ed": "Spotify / Deezer",
@@ -674,7 +674,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.brgm.fr/fr/publications-ouvrages/podcast"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "AGU",
         "titre": "Third Pod from the Sun",
         "ed": "AGU, Spotify / Apple",
@@ -682,7 +682,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://thirdpodfromthesun.com"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "CNRS Images",
         "titre": "Chaîne YouTube CNRS",
         "ed": "YouTube",
@@ -693,10 +693,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Online Resources — Training & Tools",
-    "icon": "🎓",
+    "icon": "web",
     "refs": [
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "BRGM",
         "titre": "Infoterre, BSS (Banque du Sous-Sol), Géorisques",
         "ed": "en ligne",
@@ -704,7 +704,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.brgm.fr"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "GeoLearning — MIT OpenCourseWare",
         "titre": "Earth, Atmospheric and Planetary Sciences",
         "ed": "MIT, en ligne",
@@ -712,7 +712,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://ocw.mit.edu/course-lists/earth-atmospheric-and-planetary-sciences/"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Seismic Portal EMSC",
         "titre": "European Mediterranean Seismological Centre",
         "ed": "en ligne",
@@ -720,7 +720,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.emsc-csem.org"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "IRIS — Incorporated Research Institutions for Seismology",
         "titre": "Earthquake Browser & Seismic Monitor",
         "ed": "en ligne",
@@ -728,7 +728,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.iris.edu"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "GeoMapApp (LDEO)",
         "titre": "Marine geology & geophysics data viewer",
         "ed": "en ligne",
@@ -736,7 +736,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.geomapapp.org"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Copernicus Land Service",
         "titre": "Corine Land Cover & données thématiques",
         "ed": "en ligne",
@@ -744,7 +744,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://land.copernicus.eu"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "PANGAEA",
         "titre": "Publisher for Earth & Environmental Science",
         "ed": "en ligne",
@@ -752,7 +752,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.pangaea.de"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "UniLaSalle Beauvais",
         "titre": "Ressources pédagogiques géosciences",
         "ed": "en ligne",
@@ -763,10 +763,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "French Textbooks — Prep School & First/Second Year",
-    "icon": "🇫🇷",
+    "icon": "library",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Foucault A., Raoult J.-F.",
         "titre": "Dictionnaire de géologie",
         "ed": "Dunod, 8e éd. 2014",
@@ -774,7 +774,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Cuvelier G.",
         "titre": "Géologie — cours et exercices résolus (BCPST)",
         "ed": "Dunod, 2018",
@@ -782,7 +782,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Renard M., Lagabrielle Y., Martin E., de Rafélis M.",
         "titre": "Éléments de géologie",
         "ed": "Dunod, 16e éd. 2018",
@@ -790,7 +790,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Mattauer M.",
         "titre": "Ce que disent les pierres",
         "ed": "Belin, 2002",
@@ -798,7 +798,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Dercourt J., Paquet J.",
         "titre": "Géologie — objets, méthodes et modèles",
         "ed": "Dunod, 12e éd. 2007",
@@ -806,7 +806,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Pellerin J., Helluin M.",
         "titre": "Les roches et leur observation",
         "ed": "Belin, 2009",
@@ -817,10 +817,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Geoscience Podcasts & Media",
-    "icon": "🎙",
+    "icon": "mic",
     "refs": [
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Société Géologique de France",
         "titre": "Géosciences en baladodiffusion — SGF Podcast",
         "ed": "SGF, en ligne",
@@ -828,7 +828,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.sgfpodcast.fr"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "BRGM",
         "titre": "BRGM Podcast — Les géosciences pour la société",
         "ed": "BRGM, en ligne",
@@ -836,7 +836,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://podcast.ausha.co/brgm"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "AGU — American Geophysical Union",
         "titre": "Third Pod from the Sun",
         "ed": "AGU, en ligne",
@@ -844,7 +844,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://thirdpodfromthesun.com"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "CNRS",
         "titre": "Cambrousse — le podcast terrain du CNRS",
         "ed": "CNRS, en ligne",
@@ -852,7 +852,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.cnrs.fr/fr/podcast/cambrousse"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Météo-France / ONERC",
         "titre": "Le Podcast Climat",
         "ed": "en ligne",
@@ -863,10 +863,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Fossils & Paleontology",
-    "icon": "🦕",
+    "icon": "ammonite",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Benton M.J.",
         "titre": "Vertebrate Palaeontology",
         "ed": "Wiley-Blackwell, 4e éd. 2014",
@@ -874,7 +874,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Prothero D.R.",
         "titre": "Bringing Fossils to Life",
         "ed": "Columbia UP, 3e éd. 2013",
@@ -882,7 +882,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Clarkson E.N.K.",
         "titre": "Invertebrate Palaeontology and Evolution",
         "ed": "Blackwell, 4e éd. 1998",
@@ -890,7 +890,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Raup D.M., Sepkoski J.J.",
         "titre": "Mass extinctions in the marine fossil record",
         "ed": "Science 215, 1982",
@@ -898,7 +898,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Alvarez W. et al.",
         "titre": "Extraterrestrial cause for the Cretaceous-Tertiary extinction",
         "ed": "Science 208, 1980",
@@ -906,7 +906,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Paleobiology Database",
         "titre": "PBDB — Fossil Occurrences",
         "ed": "en ligne",
@@ -914,7 +914,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://paleobiodb.org"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Fossilworks",
         "titre": "Interface Paleobiology Database",
         "ed": "en ligne",
@@ -925,10 +925,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Volcanism & Geodynamics",
-    "icon": "🌋",
+    "icon": "volcano",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Cas R.A.F., Wright J.V.",
         "titre": "Volcanic Successions — Modern and Ancient",
         "ed": "Chapman & Hall, 1987",
@@ -936,7 +936,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Schmincke H.-U.",
         "titre": "Volcanism",
         "ed": "Springer, 2004",
@@ -944,7 +944,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Turcotte D.L., Schubert G.",
         "titre": "Geodynamics",
         "ed": "Cambridge UP, 3e éd. 2014",
@@ -952,7 +952,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Morgan W.J.",
         "titre": "Rises, trenches, great faults and crustal blocks",
         "ed": "J. Geophys. Res. 73, 1968",
@@ -960,7 +960,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Smithsonian Institution",
         "titre": "Global Volcanism Program",
         "ed": "en ligne",
@@ -968,7 +968,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://volcano.si.edu"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "IPGP",
         "titre": "Observatoires volcanologiques français",
         "ed": "en ligne",
@@ -979,10 +979,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Glaciology & Quaternary Paleoclimates",
-    "icon": "🧊",
+    "icon": "glacier",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Bradley R.S.",
         "titre": "Paleoclimatology: Reconstructing Climates of the Quaternary",
         "ed": "Elsevier, 3e éd. 2015",
@@ -990,7 +990,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Lowe J.J., Walker M.J.C.",
         "titre": "Reconstructing Quaternary Environments",
         "ed": "Routledge, 3e éd. 2014",
@@ -998,7 +998,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Lisiecki L.E., Raymo M.E.",
         "titre": "A Plio-Pleistocene stack of 57 benthic δ18O records",
         "ed": "Paleoceanography 20, 2005",
@@ -1006,7 +1006,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "EPICA Community Members",
         "titre": "Eight glacial cycles from an Antarctic ice core",
         "ed": "Nature 429, 2004",
@@ -1014,7 +1014,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "WGMS",
         "titre": "World Glacier Monitoring Service",
         "ed": "en ligne",
@@ -1022,7 +1022,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://wgms.ch"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "NOAA Paleoclimatology",
         "titre": "World Data Service for Paleoclimatology",
         "ed": "en ligne",
@@ -1033,10 +1033,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Geochemistry & Analytical Mineralogy",
-    "icon": "⚗️",
+    "icon": "microscope",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Deer W.A., Howie R.A., Zussman J.",
         "titre": "An Introduction to the Rock-Forming Minerals",
         "ed": "Longman, 3e éd. 2013",
@@ -1044,7 +1044,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Klein C., Dutrow B.",
         "titre": "Manual of Mineral Science",
         "ed": "Wiley, 23e éd. 2007",
@@ -1052,7 +1052,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Rollinson H.",
         "titre": "Using Geochemical Data: Evaluation, Presentation, Interpretation",
         "ed": "Longman, 1993",
@@ -1060,7 +1060,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Mindat.org",
         "titre": "Mineralogy Database",
         "ed": "en ligne",
@@ -1068,7 +1068,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.mindat.org"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "RRUFF Project",
         "titre": "Raman & IR Spectra Database",
         "ed": "en ligne",
@@ -1076,7 +1076,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://rruff.info"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Webmineral.com",
         "titre": "Crystallographic Mineral Data",
         "ed": "en ligne",
@@ -1087,10 +1087,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Volcanology & Geodynamics",
-    "icon": "🌋",
+    "icon": "volcano",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Sigurdsson H. et al.",
         "titre": "Encyclopedia of Volcanoes",
         "ed": "Academic Press, 2e éd. 2015",
@@ -1098,7 +1098,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Francis P., Oppenheimer C.",
         "titre": "Volcanoes",
         "ed": "Oxford UP, 2e éd. 2004",
@@ -1106,7 +1106,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Global Volcanism Program",
         "titre": "Smithsonian Institution — Volcanoes of the World",
         "ed": "Smithsonian, en ligne",
@@ -1114,7 +1114,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://volcano.si.edu"
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "OVSG-IPGP",
         "titre": "Observatoire Volcanologique de Guadeloupe",
         "ed": "IPGP, en ligne",
@@ -1122,7 +1122,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.ipgp.fr/fr/ovsg"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Le Bas M.J. et al.",
         "titre": "A chemical classification of volcanic rocks based on the total alkali-silica content",
         "ed": "J. Petrol. 27(3), 1986",
@@ -1133,10 +1133,10 @@ window.BIBLIO_STRUCT_EN = [
   },
   {
     "cat": "Geomechanics & Advanced Geotechnical Engineering",
-    "icon": "🏗",
+    "icon": "crane",
     "refs": [
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Hoek E., Bray J.W.",
         "titre": "Rock Slope Engineering",
         "ed": "Institution of Mining and Metallurgy, 4e éd. 2005",
@@ -1144,7 +1144,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Terzaghi K., Peck R.B., Mesri G.",
         "titre": "Soil Mechanics in Engineering Practice",
         "ed": "Wiley, 3e éd. 1996",
@@ -1152,7 +1152,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "📖",
+        "type": "themes",
         "auteurs": "Barton N.",
         "titre": "Rock Quality, Seismic Velocity, Attenuation and Anisotropy",
         "ed": "Taylor & Francis, 2006",
@@ -1160,7 +1160,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": ""
       },
       {
-        "type": "🌐",
+        "type": "web",
         "auteurs": "Rocscience",
         "titre": "RS2, Slide, Unwedge — logiciels géotechnique",
         "ed": "Rocscience, en ligne",
@@ -1168,7 +1168,7 @@ window.BIBLIO_STRUCT_EN = [
         "lien": "https://www.rocscience.com"
       },
       {
-        "type": "📄",
+        "type": "article",
         "auteurs": "Hoek E., Brown E.T.",
         "titre": "Empirical strength criterion for rock masses",
         "ed": "J. Geotech. Eng. ASCE 106, 1980",

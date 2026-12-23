@@ -13,7 +13,7 @@ function renderTools() {
   const TOOLS_FR = [
     {
       cat: "SIG & Cartographie",
-      icon: "🗺",
+      icon: "map",
       tools: [
         {
           n: "QGIS",
@@ -67,7 +67,7 @@ function renderTools() {
     },
     {
       cat: "Géologie 3D & Modélisation de bassins",
-      icon: "🏔",
+      icon: "mountain",
       tools: [
         {
           n: "Leapfrog Geo (viewer)",
@@ -113,7 +113,7 @@ function renderTools() {
     },
     {
       cat: "Hydrogéologie & Environnement",
-      icon: "💧",
+      icon: "water",
       tools: [
         {
           n: "MODFLOW / MODFLOW 6",
@@ -159,7 +159,7 @@ function renderTools() {
     },
     {
       cat: "Géophysique",
-      icon: "📡",
+      icon: "waves",
       tools: [
         {
           n: "SeisWare",
@@ -205,7 +205,7 @@ function renderTools() {
     },
     {
       cat: "Pétrologie & Géochimie",
-      icon: "⚗️",
+      icon: "flask",
       tools: [
         {
           n: "CIPW Norm Calculator",
@@ -251,7 +251,7 @@ function renderTools() {
     },
     {
       cat: "Télédétection & Données spatiales",
-      icon: "🛰",
+      icon: "satellite",
       tools: [
         {
           n: "Google Earth Engine",
@@ -297,7 +297,7 @@ function renderTools() {
     },
     {
       cat: "Programmation & Data Science géo",
-      icon: "💻",
+      icon: "laptop",
       tools: [
         {
           n: "Python + GeoPandas",
@@ -343,7 +343,7 @@ function renderTools() {
     },
     {
       cat: "Applications mobiles terrain",
-      icon: "📱",
+      icon: "phone",
       tools: [
         {
           n: "FieldMove Clino (Petex)",
@@ -398,9 +398,9 @@ function renderTools() {
   const filterBar = `
 <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px;align-items:center">
 <span style="font-size:.8rem;color:var(--muted);margin-right:4px">${_EN ? "Filter:" : "Filtrer :"}</span>
-<button class="chip${_toolFilter === "free" ? " on" : ""}" onclick="_toolFilter='free';renderTools()">${_EN ? "✓ Free" : "✓ Gratuits"}</button>
-<button class="chip${_toolFilter === "mobile" ? " on" : ""}" onclick="_toolFilter='mobile';renderTools()">📱 Mobile</button>
-<button class="chip${_toolFilter === "debutant" ? " on" : ""}" onclick="_toolFilter='debutant';renderTools()">${_EN ? "🟢 Beginner" : "🟢 Débutant"}</button>
+<button class="chip${_toolFilter === "free" ? " on" : ""}" onclick="_toolFilter='free';renderTools()">${svgIcon("check")} ${_EN ? "Free" : "Gratuits"}</button>
+<button class="chip${_toolFilter === "mobile" ? " on" : ""}" onclick="_toolFilter='mobile';renderTools()">${svgIcon("phone")} Mobile</button>
+<button class="chip${_toolFilter === "debutant" ? " on" : ""}" onclick="_toolFilter='debutant';renderTools()">${levelDot("🟢")} ${_EN ? "Beginner" : "Débutant"}</button>
 <button class="chip${_toolFilter === "all" ? " on" : ""}" onclick="_toolFilter='all';renderTools()">${_EN ? "All" : "Tous"}</button>
 </div>`;
 
@@ -419,7 +419,7 @@ function renderTools() {
 
     html += `<div style="margin-bottom:22px">
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;border-bottom:2px solid var(--border);padding-bottom:8px">
-<span style="font-size:1.3rem">${cat.icon}</span>
+<span class="cat-icon">${svgIcon(cat.icon)}</span>
 <span style="font-family:var(--serif);font-size:1rem;font-weight:700;color:var(--ink)">${cat.cat}</span>
 <span style="font-family:var(--sans);font-size:.75rem;color:var(--muted);margin-left:auto">${tools.length} ${_EN ? "tools" : "outils"}</span>
 </div>
@@ -433,12 +433,12 @@ ${tools
 <div style="font-family:var(--serif);font-weight:700;font-size:.9rem;color:var(--ink)">${t.n}</div>
 <div style="font-size:.8rem;color:var(--muted);margin-top:2px;line-height:1.4">${t.desc}</div>
 </div>
+${t.lien ? `<a href="${t.lien}" target="_blank" rel="noopener" aria-label="${_EN ? "Open the site: " : "Ouvrir le site : "}${t.n}" style="flex:none;color:var(--rust)">${svgIcon("out")}</a>` : ""}
 </div>
 <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center">
-<span class="tag">${t.free ? (_EN ? "✓ Free" : "✓ Gratuit") : _EN ? "$ Paid" : "$ Payant"}</span>
+<span class="tag">${t.free ? svgIcon("check") + (_EN ? " Free" : " Gratuit") : svgIcon("coin") + (_EN ? " Paid" : " Payant")}</span>
 <span class="tag">${t.os}</span>
 <span class="tag">${t.level}</span>
-${t.lien ? `<a href="${t.lien}" target="_blank" rel="noopener" style="margin-left:auto;font-size:.75rem;color:var(--rust);text-decoration:none">↗</a>` : ""}
 </div>
 </div>`,
   )

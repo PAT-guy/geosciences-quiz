@@ -1,7 +1,7 @@
 window.TOOLS_EN = [
   {
     "cat": "GIS & Mapping",
-    "icon": "🗺",
+    "icon": "map",
     "tools": [
       {
         "n": "QGIS",
@@ -55,7 +55,7 @@ window.TOOLS_EN = [
   },
   {
     "cat": "3D Geology & Basin Modeling",
-    "icon": "🏔",
+    "icon": "mountain",
     "tools": [
       {
         "n": "Leapfrog Geo (viewer)",
@@ -101,7 +101,7 @@ window.TOOLS_EN = [
   },
   {
     "cat": "Hydrogeology & Environment",
-    "icon": "💧",
+    "icon": "water",
     "tools": [
       {
         "n": "MODFLOW / MODFLOW 6",
@@ -147,7 +147,7 @@ window.TOOLS_EN = [
   },
   {
     "cat": "Geophysics",
-    "icon": "📡",
+    "icon": "waves",
     "tools": [
       {
         "n": "SeisWare",
@@ -193,7 +193,7 @@ window.TOOLS_EN = [
   },
   {
     "cat": "Petrology & Geochemistry",
-    "icon": "⚗️",
+    "icon": "flask",
     "tools": [
       {
         "n": "CIPW Norm Calculator",
@@ -239,7 +239,7 @@ window.TOOLS_EN = [
   },
   {
     "cat": "Remote Sensing & Spatial Data",
-    "icon": "🛰",
+    "icon": "satellite",
     "tools": [
       {
         "n": "Google Earth Engine",
@@ -285,7 +285,7 @@ window.TOOLS_EN = [
   },
   {
     "cat": "Programming & Geo Data Science",
-    "icon": "💻",
+    "icon": "laptop",
     "tools": [
       {
         "n": "Python + GeoPandas",
@@ -331,7 +331,7 @@ window.TOOLS_EN = [
   },
   {
     "cat": "Mobile Field Apps",
-    "icon": "📱",
+    "icon": "phone",
     "tools": [
       {
         "n": "FieldMove Clino (Petex)",

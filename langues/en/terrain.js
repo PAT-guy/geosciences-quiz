@@ -1,7 +1,7 @@
 window.TERRAIN_EN = [
   {
     "titre": "Basic equipment",
-    "icon": "🎒",
+    "icon": "backpack",
     "items": [
       "Waterproof field notebook + HB pencil (never a pen — it smears in the rain)",
       "Compass-clinometer (Brunton or Freiberger): strike + dip of beds",
@@ -16,7 +16,7 @@ window.TERRAIN_EN = [
   },
   {
     "titre": "Measuring dip and strike",
-    "icon": "🧭",
+    "icon": "compass",
     "items": [
       "Place the compass flat on the surface — level bubbles centered",
       "Read the strike azimuth: N000–360° (parallel to the horizontal line of the plane)",
@@ -30,7 +30,7 @@ window.TERRAIN_EN = [
   },
   {
     "titre": "Describing an outcrop",
-    "icon": "📋",
+    "icon": "clipboard",
     "items": [
       "Precise GPS location (WGS84) + entry number in the notebook",
       "Lithology: color (fresh + weathered), grain size, texture, identifiable minerals",
@@ -45,7 +45,7 @@ window.TERRAIN_EN = [
   },
   {
     "titre": "Sample collection",
-    "icon": "🪨",
+    "icon": "hammer",
     "items": [
       "Always sample from fresh rock — exclude the weathered surface and lichen cover",
       "Minimum size for thin section: 10×10×5 cm",
@@ -59,7 +59,7 @@ window.TERRAIN_EN = [
   },
   {
     "titre": "Field safety",
-    "icon": "⚠️",
+    "icon": "warning",
     "items": [
       "ALWAYS tell a third party your route and expected return time",
       "Never work alone below a cliff, in an active quarry, or on unstable ground",
@@ -75,7 +75,7 @@ window.TERRAIN_EN = [
   },
   {
     "titre": "Stratigraphic log",
-    "icon": "📊",
+    "icon": "layers",
     "items": [
       "Choose a scale suited to the total thickness (1/20 to 1/200 depending on the case)",
       "Standard columns: lithology | thickness | color | contacts | structures | fossils | remarks",
@@ -88,7 +88,7 @@ window.TERRAIN_EN = [
   },
   {
     "titre": "Digital field tools",
-    "icon": "📱",
+    "icon": "phone",
     "items": [
       "FieldMove (Petex): digital structural data entry, geotagged photos, GIS export",
       "Mergin Maps + QGIS: customizable forms, real-time desktop synchronization",
@@ -101,7 +101,7 @@ window.TERRAIN_EN = [
   },
   {
     "titre": "Describing a rock",
-    "icon": "🪨",
+    "icon": "rock",
     "items": [
       "Color: use the Munsell chart, dry and wet",
       "Texture: coarse-grained (visible crystals) / fine-grained / glassy / clastic — note grain size",
@@ -113,7 +113,7 @@ window.TERRAIN_EN = [
   },
   {
     "titre": "Measuring a stratigraphic section",
-    "icon": "📐",
+    "icon": "scroll",
     "items": [
       "Choose a continuous, representative outcrop — note the GPS coordinates of start and end",
       "Measure cumulative thicknesses bed by bed with a tape measure or graduated staff",
@@ -125,7 +125,7 @@ window.TERRAIN_EN = [
   },
   {
     "titre": "Geological mapping",
-    "icon": "🗺",
+    "icon": "map",
     "items": [
       "Base map: 1/25,000 topographic map or printed aerial photo + GPS",
       "Record each outcrop: number, coordinates, lithology, dip/strike (standard symbol)",
@@ -137,7 +137,7 @@ window.TERRAIN_EN = [
   },
   {
     "titre": "Field safety and ethics",
-    "icon": "⛑",
+    "icon": "helmet",
     "items": [
       "Helmet mandatory below any cliff or active working face",
       "Never work alone under an overhang — always tell someone",
