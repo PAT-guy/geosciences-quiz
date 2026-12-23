@@ -610,32 +610,6 @@ var CAREERS = [
     "mode": "certitude",
     "role": "Apporte une expertise géoscientifique à des clients (majors, fonds, banques) pour due diligences, évaluations de gisements et stratégies d'exploration.",
     "contraintes": "Pression sur les délais · Déplacements fréquents · Nécessite une expertise reconnue · Relation client exigeante",
-    "entreprises": "Wood Mackenzie, Gaffney Cline, IHS Markit, EY, McKinsey Énergie",
-    "profile": {
-      "terrain": 3,
-      "bureau": 9,
-      "labo": 1,
-      "certitude": 7,
-      "exploration": 4,
-      "contact": 8,
-      "mobilite": 8,
-      "impact": 5
-    },
-    "competences": "Rapports expertise · Due diligence · Modélisation financière · Anglais"
-  },
-  {
-    "id": "consultant-geosciences",
-    "domain": "Conseil & Numérique",
-    "icon": "💼",
-    "title": "Consultant géosciences",
-    "salary": "45–120 k€/an (selon séniorité)",
-    "location": "Paris, Londres, Houston, Genève",
-    "formation": "Bac+5 géosciences + 5-10 ans d'expérience sectorielle",
-    "type": "bureau",
-    "env": "equipe",
-    "mode": "certitude",
-    "role": "Apporte une expertise géoscientifique à des clients (majors, fonds, banques) pour due diligences, évaluations de gisements et stratégies d'exploration.",
-    "contraintes": "Pression sur les délais · Déplacements fréquents · Nécessite une expertise reconnue · Relation client exigeante",
     "entreprises": "Wood Mackenzie, Gaffney Cline, S&P Global Commodity Insights (ex-IHS Markit), EY, McKinsey Énergie",
     "profile": {
       "terrain": 3,
@@ -1557,7 +1531,7 @@ var CAREERS = [
     "role": "Construit des modèles géologiques 3D haute résolution pour l'exploration pétrolière, minière ou la gestion des eaux souterraines. Intègre données de puits, sismique, affleurements et géostatistique. Développe des jumeaux numériques de réservoirs.",
     "contraintes": "Forte dépendance aux logiciels commerciaux · Mise à jour permanente des compétences numériques · Travail solitaire intense devant les écrans · Résultats difficiles à valider sans données terrain",
     "entreprises": "SLB, Emerson, TotalEnergies, BRGM, Itasca, consultants",
-    "competences": "Petrel / SKUA-GOCAD / Move · Modélisation stratigraphique 3D · Incertitude géologique · Python (subsurface) · Intégration données multi-sources"
+    "competences": "Petrel / SKUA-GOCAD / Move · Modélisation stratigraphique 3D · Incertitude géologique · Python (données géologiques) · Intégration données multi-sources"
   },
   {
     "id": "geo-eolien-offshore",

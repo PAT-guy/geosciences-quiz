@@ -174,5 +174,10 @@ window.UI_DICT = {
   "Thèmes inclus": "Themes included",
   "Nb de questions": "Number of questions",
   "Durée": "Duration",
-  "Sans limite": "No limit"
+  "Sans limite": "No limit",
+  "Salaires": "Salaries",
+  "Ordres de grandeur, sans source ni date vérifiées. Avant de négocier ou de choisir, compare avec ces organismes :": "Rough figures, mostly for France, with no verified source or date. Before negotiating or choosing, compare with these organizations:",
+  "questions, puis six métiers à explorer et la raison de chaque proposition.": "questions, then six careers to explore and the reason for each suggestion.",
+  "À savoir": "Good to know",
+  "Ce quiz aide à réfléchir, ce n'est pas un test psychométrique validé. Les profils des métiers sont des estimations. Pour décider, parles-en à un conseiller ou à l'équipe pédagogique d'UniLaSalle.": "This quiz helps you think; it is not a validated psychometric test. Career profiles are estimates. Before deciding, talk to a careers adviser or the UniLaSalle teaching team."
 };

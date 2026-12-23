@@ -739,3 +739,58 @@ test('analyse sismique : chaque section se résout au toucher et au clavier', as
     assert.equal(await page.locator('#courses-module h2, #courses-module .back-btn').first().isVisible(), true);
   }
 });
+
+test('métiers : fiches uniques, complètes et identiques dans les deux langues', async (t) => {
+  const { page } = await open(t, { lang: 'en' });
+  await page.waitForFunction(() => state.lang === 'en');
+  const found = await page.evaluate(() => {
+    const words = ['title', 'domain', 'salary', 'location', 'formation', 'role', 'contraintes', 'entreprises', 'competences'];
+    const problems = [];
+    for (const [lang, list] of [['fr', CAREERS_FR], ['en', CAREERS_EN]]) {
+      if (new Set(list.map((c) => c.id)).size !== list.length) problems.push(`${lang} : identifiant en double`);
+      for (const c of list) {
+        if (words.some((k) => !c[k]) || Object.keys(c.profile).length !== 8) problems.push(`${lang} ${c.id} : champ vide`);
+        if (![c.type, c.mode, c.env].every((k) => CAREER_TAGS[k])) problems.push(`${lang} ${c.id} : étiquette inconnue`);
+      }
+    }
+    for (const fr of CAREERS_FR) {
+      const en = CAREERS_EN.find((c) => c.id === fr.id);
+      if (!en) problems.push(`${fr.id} : sans traduction`);
+      else if (en.role === fr.role || JSON.stringify(en.profile) !== JSON.stringify(fr.profile)) problems.push(`${fr.id} : texte ou profil incohérent`);
+    }
+    for (const q of CAREER_QUIZ_V2.questions) if (CAREER_QUIZ_EN[q.id]?.length !== 5) problems.push(`${q.id} : question sans traduction`);
+    return problems;
+  });
+  assert.deepEqual(found, []);
+  await page.evaluate(() => { go('careers'); showCareer(CAREERS.find((c) => c.type === 'mixte').id); });
+  const sheet = await page.locator('#career-modal-box').textContent();
+  assert.match(sheet, /Salary[\s\S]*Typical employers[\s\S]*Mixed/);
+  assert.doesNotMatch(sheet, /Salaire|Employeurs/);
+});
+
+test("orientation : les réponses proches d'un métier le font ressortir, sans pourcentage", async (t) => {
+  const { page } = await open(t);
+  const { hits, total } = await page.evaluate(() => {
+    let hits = 0;
+    for (const c of CAREERS) {
+      const picks = CAREER_QUIZ_V2.questions.map((q) => {
+        const far = q.opts.map((o) => q.dims.reduce((s, d, j) => s + (o.scores[j] - c.profile[d]) ** 2, 0));
+        return far.indexOf(Math.min(...far));
+      });
+      if (CAREER_MATCH.rank(CAREER_MATCH.profile(picks)).slice(0, 6).some((m) => m.career === c)) hits++;
+    }
+    return { hits, total: CAREERS.length };
+  });
+  assert.ok(hits / total > 0.75, `${hits} métiers retrouvés sur ${total}`);
+  await page.evaluate(() => go('career-quiz'));
+  const area = page.locator('#career-quiz-area');
+  const count = await page.evaluate(() => CAREER_QUIZ_V2.questions.length);
+  for (let i = 0; i < count; i++) await area.locator('button').first().click();
+  assert.equal(await area.locator('.orient-jobs button').count(), 6);
+  const levels = await area.locator('.orient-level').evaluateAll((all) => all.map((e) => +e.dataset.level));
+  assert.deepEqual(levels, levels.toSorted(), 'les plus proches d’abord');
+  assert.doesNotMatch(await area.textContent(), /%|match|undefined|NaN/);
+  assert.match(await area.textContent(), /critères sur 8 concordent/);
+  await area.locator('.orient-jobs button').first().click();
+  assert.equal(await page.locator('#career-modal').isVisible(), true);
+});
