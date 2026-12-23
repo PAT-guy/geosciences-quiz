@@ -44,16 +44,10 @@ const COURSE_FIGURES = {
     D.l(207, 170, 207, 70, CREAM, 1.5, "4 4") + D.c(207, 170, 6, RED) + D.c(207, 70, 6, GOLD) + D.p("M330 70V52H350V70", TEAL) + D.p("M207 170Q300 150 340 72", "none", GOLD, 1.5, "3 4") +
     D.t(207, 54, L("Épicentre", "Epicentre"), "middle", GOLD, 13) + D.t(262, 190, L("Hypocentre (foyer)", "Hypocentre (focus)"), "start") + D.t(340, 42, L("Station", "Station")) + D.t(112, 112, L("Faille", "Fault")) + D.t(259, 110, L("ondes P puis S", "P then S waves"), "middle", GOLD),
   "terre-couches 1.0": (L) =>
-    L(
-      D.p("M10 170Q100 130 190 170Z", BROWN) + D.p("M96 170V142H104V170", RED) + D.p("M100 143Q130 144 164 160M100 143Q66 146 40 158", "none", RED, 4) + D.t(100, 34, "Effusive", "middle", GOLD, 14) + D.t(100, 54, "magma fluide|45 à 52 % de silice", "middle", CREAM, 11) + D.t(100, 192, "volcan bouclier, coulées|Kilauea, Islande", "middle", CREAM, 11) +
-        D.p("M218 170L288 96H312L382 170Z", BROWN) + D.p("M294 170V104H306V170", RED) + D.p("M294 98Q290 82 270 84Q252 74 268 64Q272 50 292 56Q304 46 316 56Q338 52 336 68Q350 80 328 84Q310 82 306 98Z", STONE) + D.grains([[260, 100, 2.5], [342, 98, 3], [350, 112, 2], [250, 114, 2]], CORAL) + D.t(300, 24, "Explosive", "middle", GOLD, 14) + D.t(300, 40, "magma visqueux, plus de 60 %", "middle", CREAM, 11) + D.t(300, 192, "stratovolcan, cendres|Pinatubo, Krakatoa", "middle", CREAM, 11) + D.t(200, 228, "Plus le magma est visqueux, plus les gaz restent piégés", "middle", GOLD),
-      D.p("M20 90H56L60 78L65 102L70 84L74 94L78 90H170L178 48L188 132L198 56L208 126L218 68L228 112L238 80L246 90H262L276 74L290 106L304 78L318 100L332 86L346 92H380", "none", CREAM, 2) + D.a(56, 40, 56, 72, TEAL) + D.t(56, 32, "P arrives first", "middle", TEAL) + D.a(170, 40, 170, 72, RED) + D.t(170, 32, "S follows, larger", "middle", RED) + D.a(113, 150, 58, 150, GOLD) + D.a(113, 150, 168, 150, GOLD) + D.t(113, 170, "S − P delay", "middle", GOLD, 13) + D.a(20, 190, 380, 190) + D.t(200, 208, "Time") + D.t(200, 230, "The longer the delay, the farther the epicentre", "middle", GOLD),
-    ),
+    D.p("M10 170Q100 130 190 170Z", BROWN) + D.p("M96 170V142H104V170", RED) + D.p("M100 143Q130 144 164 160M100 143Q66 146 40 158", "none", RED, 4) + D.t(100, 34, "Effusive", "middle", GOLD, 14) + D.t(100, 54, L("magma fluide|45 à 52 % de silice", "fluid magma|45 to 52% silica"), "middle", CREAM, 11) + D.t(100, 192, L("volcan bouclier, coulées|Kilauea, Islande", "shield volcano, flows|Kilauea, Iceland"), "middle", CREAM, 11) +
+      D.p("M218 170L288 96H312L382 170Z", BROWN) + D.p("M294 170V104H306V170", RED) + D.p("M294 98Q290 82 270 84Q252 74 268 64Q272 50 292 56Q304 46 316 56Q338 52 336 68Q350 80 328 84Q310 82 306 98Z", STONE) + D.grains([[260, 100, 2.5], [342, 98, 3], [350, 112, 2], [250, 114, 2]], CORAL) + D.t(300, 24, "Explosive", "middle", GOLD, 14) + D.t(300, 40, L("magma visqueux, plus de 60 %", "viscous magma, over 60%"), "middle", CREAM, 11) + D.t(300, 192, L("stratovolcan, cendres|Pinatubo, Krakatoa", "stratovolcano, ash|Pinatubo, Krakatoa"), "middle", CREAM, 11) + D.t(200, 228, L("Plus le magma est visqueux, plus les gaz restent piégés", "The more viscous the magma, the more gas stays trapped"), "middle", GOLD),
   "risques-amenagement 1.0": (L) =>
-    L(
-      D.axes(60, 180, 320, 160) + D.curve((x) => 180 - 136 / (1 + Math.exp(-(x - 150) / 17)), 62, 360, RED, 3) + D.curve((x) => 180 - 136 / (1 + Math.exp(-(x - 250) / 20)), 62, 366, TEAL, 3) + D.l(60, 44, 370, 44, CREAM, 1, "3 4") + D.t(52, 48, "1", "end") + D.t(52, 184, "0", "end") + D.t(74, 34, "destruction totale", "start", CREAM, 11) + D.t(66, 88, "bâti|fragile", "start", RED) + D.t(282, 118, "bâti renforcé", "start", TEAL) + D.t(212, 200, "Intensité de l’aléa") + D.t(66, 16, "Dommage", "start", CREAM, 11) + D.t(200, 226, "À intensité égale, le dommage dépend de la vulnérabilité", "middle", GOLD),
-      D.r(16, 50, 240, 24, STONE) + D.r(16, 74, 240, 46, GOLD) + D.r(16, 120, 240, 54, CORAL) + D.r(16, 174, 240, 46, BROWN) + D.l(16, 92, 256, 92, SEA, 2.5, "7 5") + D.r(70, 32, 8, 132, INK) + D.r(166, 32, 8, 152, INK) + D.t(74, 24, "SPT") + D.t(170, 24, "Pressuremeter") + D.t(264, 66, "Fill, topsoil", "start") + D.t(264, 92, "Sandy alluvium|N = 10 to 20", "start") + D.t(264, 144, "Soft clay|cu = 15 to 30 kPa", "start") + D.t(264, 194, "Bedrock|RQD above 70%", "start") + D.t(122, 88, "water table", "middle", INK, 11),
-    ),
+    D.axes(60, 180, 320, 160) + D.curve((x) => 180 - 136 / (1 + Math.exp(-(x - 150) / 17)), 62, 360, RED, 3) + D.curve((x) => 180 - 136 / (1 + Math.exp(-(x - 250) / 20)), 62, 366, TEAL, 3) + D.l(60, 44, 370, 44, CREAM, 1, "3 4") + D.t(52, 48, "1", "end") + D.t(52, 184, "0", "end") + D.t(74, 34, L("destruction totale", "total destruction"), "start", CREAM, 11) + D.t(66, 88, L("bâti|fragile", "fragile|buildings"), "start", RED) + D.t(282, 118, L("bâti renforcé", "reinforced"), "start", TEAL) + D.t(212, 200, L("Intensité de l’aléa", "Hazard intensity")) + D.t(66, 16, L("Dommage", "Damage"), "start", CREAM, 11) + D.t(200, 226, L("À intensité égale, le dommage dépend de la vulnérabilité", "At equal intensity, damage depends on vulnerability"), "middle", GOLD),
   "terre-couches 1.1": (L) => {
     const w = [16, 14, 26, 12, 30, 20, 34], art = [];
     let x = 0;
@@ -262,33 +256,36 @@ const COURSE_FIGURES = {
     const h = [[2, 3, 4, 3], [3, 6, 7, 4], [3, 7, 9, 5], [2, 4, 5, 3]], cell = (x0, f, lab) => h.map((row, r) => row.map((v, c) => D.r(x0 + c * 27, 60 + r * 27, 27, 27, f(v, r, c), INK) + (lab ? D.t(x0 + 13.5 + c * 27, 78 + r * 27, v * 100, "middle", INK, 9.5) : "")).join("")).join(""), get = (r, c) => h[Math.max(0, Math.min(3, r))][Math.max(0, Math.min(3, c))], mix = (k) => `hsl(42 60% ${Math.round(20 + 68 * k)}%)`;
     const dx = (r, c) => get(r, c + 1) - get(r, c - 1), dy = (r, c) => get(r + 1, c) - get(r - 1, c);
     return cell(14, () => GOLD, true) + cell(146, (v, r, c) => `hsl(18 60% ${Math.round(82 - 8 * Math.hypot(dx(r, c), dy(r, c)))}%)`) + cell(278, (v, r, c) => mix(Math.max(0, Math.min(1, 0.5 + 0.09 * (dx(r, c) + dy(r, c)))))) + D.a(124, 114, 143, 114) + D.a(256, 114, 275, 114) + D.c(266, 34, 8, GOLD) + D.a(274, 42, 290, 58, GOLD) +
-      [[68, L("MNT", "DEM"), L("altitudes, en m", "elevations, in m")], [200, L("Pente", "Slope"), L("plus foncé = plus raide", "darker = steeper")], [332, L("Ombrage", "Hillshade"), L("soleil au nord-ouest", "sun in the north-west")]].map(([x, a, b]) => D.t(x, 48, a, "middle", GOLD, 14) + D.t(x, 188, b, "middle", CREAM, 11)).join("") + D.t(200, 216, L("Une seule grille d’altitudes, plusieurs cartes dérivées", "One elevation grid, several derived maps"));
+      [[68, L("MNT", "DTM"), L("altitudes, en m", "elevations, in m")], [200, L("Pente", "Slope"), L("plus foncé = plus raide", "darker = steeper")], [332, L("Ombrage", "Hillshade"), L("soleil au nord-ouest", "sun in the north-west")]].map(([x, a, b]) => D.t(x, 48, a, "middle", GOLD, 14) + D.t(x, 188, b, "middle", CREAM, 11)).join("") + D.t(200, 216, L("Une seule grille d’altitudes, plusieurs cartes dérivées", "One elevation grid, several derived maps"));
   },
   "sedimentologie 0.0": (L) =>
     D.p("M10 226V110L56 40L92 84L118 100Q200 140 280 168H390V226Z", BROWN) + D.p("M280 168Q320 200 390 204V168Z", SEA) + D.p("M280 168Q320 200 390 204V214Q310 212 268 174Z", GOLD) + D.p("M118 97Q200 137 282 165", "none", TEAL, 5) + D.p("M50 52L58 70L48 84M64 56L72 74M34 78L40 96", "none", INK, 2) + D.p("M80 70l10 -4l6 8l-7 7l-9 -3Z", CORAL) + D.p("M98 82l8 -3l5 7l-6 6l-8 -3Z", CORAL) + D.grains([[150, 106, 5.5], [184, 120, 4.5], [216, 133, 3.5], [246, 145, 2.5], [272, 154, 2]], CORAL) +
     [[56, 24, L("1. Altération", "1. Weathering")], [142, 74, L("2. Érosion", "2. Erosion")], [220, 104, L("3. Transport", "3. Transport")], [338, 150, L("4. Dépôt", "4. Deposition")]].map(([x, y, s]) => D.t(x, y, s, "middle", GOLD, 13)).join("") + D.t(290, 120, L("grains plus petits|et plus arrondis", "smaller and|rounder grains"), "start", CREAM, 11) + D.t(120, 206, L("roche mère", "parent rock")),
 };
 
-// Sections où le cours anglais traite un autre sujet que le cours français à la
-// même position : elles ont leur propre dessin, ou aucun (null).
+// Sections propres au cours anglais, placées après celles qui suivent le cours
+// français.
 const ENGLISH_FIGURES = {
-  "terre-couches 1.1": null,
-  "terre-couches 2.0": () =>
+  "terre-couches 1.3": () =>
+    D.p("M20 90H56L60 78L65 102L70 84L74 94L78 90H170L178 48L188 132L198 56L208 126L218 68L228 112L238 80L246 90H262L276 74L290 106L304 78L318 100L332 86L346 92H380", "none", CREAM, 2) + D.a(56, 40, 56, 72, TEAL) + D.t(56, 32, "P arrives first", "middle", TEAL) + D.a(170, 40, 170, 72, RED) + D.t(170, 32, "S follows, larger", "middle", RED) + D.a(113, 150, 58, 150, GOLD) + D.a(113, 150, 168, 150, GOLD) + D.t(113, 170, "S − P delay", "middle", GOLD, 13) + D.a(20, 190, 380, 190) + D.t(200, 208, "Time") + D.t(200, 230, "The longer the delay, the farther the epicentre", "middle", GOLD),
+  "terre-couches 2.3": () =>
     D.r(20, 60, 250, 16, STONE) + D.r(20, 76, 250, 120, BROWN) + D.r(20, 196, 250, 26, CORAL) + D.p("M126 196Q140 150 138 112Q104 104 108 88Q112 76 145 76Q178 76 182 88Q186 104 152 112Q150 150 164 196Z", RED) + D.p("M145 76V56", "none", RED, 4) + D.p("M128 60L145 38L162 60Z", BROWN) + D.p("M88 60L99 48L110 60Z", BROWN) + D.p("M54 60L62 54L70 60Z", BROWN) + D.a(110, 26, 50, 26, GOLD) + D.t(116, 30, "plate motion", "start", GOLD, 11) + D.t(278, 46, "Hotspot volcano,|then older islands", "start", CREAM, 11) + D.t(278, 77, "Lithosphere", "start") + D.t(278, 112, "Convecting mantle|Tp about 1,350 °C", "start", CREAM, 11) + D.t(278, 158, "Plume, 1,500|to 1,600 °C", "start", RED, 11) + D.l(270, 196, 278, 196) + D.t(282, 200, "2,900 km", "start") + D.t(145, 214, "Outer core", "middle", INK),
-  "roches-mineraux 1.0": () =>
+  "roches-mineraux 1.3": () =>
     D.box(100, 14, 200, 34, "Crystals visible to the eye?", GOLD, INK) + D.a(150, 50, 104, 76) + D.a(250, 50, 296, 76) + D.t(112, 62, "yes", "end") + D.t(288, 62, "no") + D.box(40, 78, 120, 34, "Plutonic") + D.box(240, 78, 120, 34, "Volcanic") + D.a(80, 114, 56, 142) + D.a(120, 114, 144, 142) + D.a(280, 114, 256, 142) + D.a(320, 114, 344, 142) + D.t(58, 130, "quartz", "end", CREAM, 11) + D.t(142, 130, "no quartz", "start", CREAM, 11) + D.t(258, 130, "dark", "end", CREAM, 11) + D.t(342, 130, "light", "start", CREAM, 11) +
     [[10, "Granite", CORAL], [106, "Gabbro", STONE], [212, "Basalt", STONE], [308, "Rhyolite", CORAL]].map(([x, s, f]) => D.box(x, 144, 82, 32, s, f, INK)).join("") + D.t(200, 204, "Key for igneous rocks only", "middle", GOLD) + D.t(200, 224, "Fizzing with dilute HCl points to a carbonate rock instead", "middle", CREAM, 11),
-  "roches-mineraux 2.0": () => {
+  "roches-mineraux 2.3": () => {
     const pt = (q, r) => { const l = 70 + 130 * q, w = 260 * (1 - q); return `${(l + w * r).toFixed(1)} ${(196 - 170 * q).toFixed(1)}`; };
     const field = (q0, q1, r0, r1, f) => D.p(`M${pt(q0, r0)}L${pt(q0, r1)}L${pt(q1, r1)}L${pt(q1, r0)}Z`, f);
     return D.p("M70 196H330L200 26Z", BROWN) + field(0.2, 0.6, 0.1, 0.65, CORAL) + field(0.2, 0.6, 0.65, 0.9, GOLD) + field(0.2, 0.6, 0.9, 1, TEAL) + field(0, 0.2, 0.1, 0.35, STONE) + field(0, 0.2, 0.35, 0.65, SEA) + D.t(200, 18, "Q", "middle", GOLD, 15) + D.t(54, 202, "A", "middle", GOLD, 15) + D.t(346, 202, "P", "middle", GOLD, 15) + D.t(182, 134, "Granite", "middle", INK, 13) +
       D.l(246, 126, 296, 86, CREAM, 1) + D.t(300, 88, "Granodiorite", "start") + D.l(284, 142, 316, 126, CREAM, 1) + D.t(320, 130, "Tonalite", "start") + D.t(134, 184, "Syenite", "middle", INK, 11) + D.t(200, 184, "Monzonite", "middle", CREAM, 11) + D.t(200, 220, "Q quartz, A alkali feldspar, P plagioclase", "middle") + D.t(200, 235, "Lower triangle (feldspathoids, F) not shown", "middle", CREAM, 10);
   },
-  "temps-geologique 1.0": COURSE_FIGURES["temps-geologique 2.0"],
-  "temps-geologique 2.0": () =>
+  "temps-geologique 1.3": COURSE_FIGURES["temps-geologique 2.0"],
+  "temps-geologique 2.3": () =>
     D.p("M20 104L160 114L240 170L380 192V222H20Z", BROWN) + D.p("M20 66L236 72L330 142L380 172V182L300 152L226 136L150 106L20 100Z", GOLD) + D.p("M20 100L150 106L226 136L300 152L380 182L300 160L222 157L160 114L20 104Z", TEAL) + D.p("M222 157L300 160L380 182V192L240 170Z", CORAL) + D.p("M110 69Q150 84 172 112M160 70Q206 92 236 136M200 71Q256 104 290 148", "none", INK, 1.2) + D.p("M20 104L160 114L240 170L380 192", "none", RED, 3) + D.p("M20 100L150 106L226 136L300 152L380 182", "none", SEA, 3) +
     D.t(82, 88, "HST", "middle", INK, 13) + D.l(306, 150, 326, 112, CREAM, 1) + D.t(330, 110, "MFS", "start") + D.l(288, 157, 296, 84, CREAM, 1) + D.t(296, 78, "TST", "middle", TEAL, 13) + D.l(290, 168, 276, 198, CREAM, 1) + D.t(272, 212, "LST", "middle", CORAL, 13) + D.t(104, 158, "SB, basal unconformity", "middle", RED) + D.l(104, 146, 104, 113, RED, 1) + D.t(20, 24, "Land", "start") + D.t(380, 24, "Basin", "end") + D.a(60, 20, 330, 20) + D.t(200, 48, "LST lowstand, TST transgression, HST highstand", "middle", GOLD) + D.t(20, 236, "MFS: maximum flooding surface, often a condensed section", "start", CREAM, 11),
-  "risques-amenagement 2.0": COURSE_FIGURES["teledetection-sig 2.1"],
+  "risques-amenagement 1.3": () =>
+    D.r(16, 50, 240, 24, STONE) + D.r(16, 74, 240, 46, GOLD) + D.r(16, 120, 240, 54, CORAL) + D.r(16, 174, 240, 46, BROWN) + D.l(16, 92, 256, 92, SEA, 2.5, "7 5") + D.r(70, 32, 8, 132, INK) + D.r(166, 32, 8, 152, INK) + D.t(74, 24, "SPT") + D.t(170, 24, "Pressuremeter") + D.t(264, 66, "Fill, topsoil", "start") + D.t(264, 92, "Sandy alluvium|N = 10 to 20", "start") + D.t(264, 144, "Soft clay|cu = 15 to 30 kPa", "start") + D.t(264, 194, "Bedrock|RQD above 70%", "start") + D.t(122, 88, "water table", "middle", INK, 11),
+  "risques-amenagement 2.3": COURSE_FIGURES["teledetection-sig 2.1"],
 };
 
 const FIELD_FIGURES = [
@@ -344,5 +341,5 @@ function courseFigure(key, title) {
 function fieldFigure(i, title) {
   return FIELD_FIGURES[i] ? drawing(FIELD_FIGURES[i](figureText), title) : "";
 }
-return { keys: Object.keys(COURSE_FIGURES), fields: FIELD_FIGURES.length, course: courseFigure, field: fieldFigure };
+return { keys: Object.keys(COURSE_FIGURES), english: Object.keys(ENGLISH_FIGURES), fields: FIELD_FIGURES.length, course: courseFigure, field: fieldFigure };
 })();

@@ -134,41 +134,80 @@ window.COURSES_EN = [
         "icon": "🟡",
         "sections": [
           {
-            "title": "Earthquakes: From Fault to Seismogram",
-            "content": "An earthquake originates in the <strong>brittle lithosphere</strong> when tectonic stress exceeds rock strength. The rupture releases elastic energy as <strong>seismic waves</strong>. The <strong>focus</strong> (hypocenter) is the point of rupture at depth; the <strong>epicenter</strong> is the point on the surface directly above it. <strong>P</strong> waves (primary, compressional) arrive first; <strong>S</strong> waves (secondary, shear) follow. Magnitude (Mw) measures the energy released — each unit represents ~30× more energy.",
+            "title": "Volcanism: magmas, viscosity and eruption styles",
+            "content": "The style of a volcanic eruption depends above all on the <strong>viscosity of the magma</strong>, itself controlled by its silica content (SiO₂) and its dissolved gas content (H₂O, CO₂, SO₂). <strong>Basaltic</strong> magmas (45–52% SiO₂) are fluid and let gases escape gradually: they produce <strong>effusive</strong> eruptions with steady lava flows, typical of shield volcanoes such as Kilauea or those of Iceland. <strong>Andesitic to rhyolitic</strong> magmas (>60% SiO₂) are viscous: dissolved gases cannot escape easily during ascent, and internal pressure rises until the magma fragments violently into ash and pumice. This is the <strong>explosive</strong>, Plinian type of eruption, characteristic of subduction-zone stratovolcanoes (Pinatubo 1991, Krakatoa 1883). Eruption size is measured by the <strong>Volcanic Explosivity Index (VEI)</strong>, a logarithmic scale from 0 to 8 based mainly on the volume of erupted material: each step represents roughly a tenfold increase in volume. Pinatubo (1991) reached VEI 6 (~10 km³ of erupted material), while the largest known eruptions, called supereruptions (Toba, about 74,000 years ago), reach VEI 8 (>1,000 km³).",
             "quiz": [
               {
-                "q": "Which seismic wave arrives first at the recording station?",
+                "q": "Why does a rhyolitic magma tend to erupt more explosively than a basaltic magma?",
                 "opts": [
-                  "The S wave",
-                  "The surface wave",
-                  "The P wave",
-                  "The Love wave"
+                  "Because it rises more slowly, which cools it before the eruption",
+                  "Because it contains no dissolved gas",
+                  "Because it is always hotter than basaltic magma",
+                  "Because it is richer in silica and therefore more viscous, which traps dissolved gases and lets pressure build up"
                 ],
-                "c": 2,
-                "e": "The P wave (primary, compressional) travels at ~6–8 km/s in the crust. The S wave (secondary) arrives later because it is slower (~3.5–4.5 km/s)."
+                "c": 3,
+                "e": "High silica content greatly increases the viscosity of rhyolitic magma. Dissolved gases (H₂O, CO₂, SO₂) cannot escape easily during ascent, so pressure builds until the magma fragments violently. Fluid basaltic magma, by contrast, lets its gases escape gradually."
               },
               {
-                "q": "When Mw magnitude increases by one unit, the energy released is multiplied by:",
+                "q": "The Volcanic Explosivity Index (VEI) is a logarithmic scale. What does going from VEI 5 to VEI 6 actually mean?",
                 "opts": [
-                  "2",
-                  "10",
-                  "30",
-                  "100"
+                  "The number of casualties is multiplied by 6",
+                  "The volume of erupted material is multiplied by about 10",
+                  "The volume of erupted material only doubles",
+                  "The magma temperature increases by 100°C"
                 ],
-                "c": 2,
-                "e": "Each additional magnitude unit corresponds to ~31.6× more energy. An M7 releases ~1,000× more energy than an M5."
+                "c": 1,
+                "e": "Each VEI step corresponds to roughly a tenfold increase in erupted volume: a VEI 6 eruption such as Pinatubo in 1991 represents about 10 km³ of material, compared with about 1 km³ for a VEI 5."
               },
               {
-                "q": "What is the focal depth of an earthquake?",
+                "q": "Which type of volcano is typically built by effusive eruptions of fluid basaltic magma?",
                 "opts": [
-                  "The height of the destroyed buildings",
-                  "The distance to the nearest station",
-                  "The depth of the focus below the surface",
-                  "The intensity at the epicenter"
+                  "A shield volcano, such as Kilauea in Hawaii",
+                  "Only a giant caldera-type supervolcano",
+                  "Only a phreatomagmatic maar",
+                  "An explosive stratovolcano in a subduction zone"
                 ],
-                "c": 2,
-                "e": "Focal depth (10–700 km) affects the damage caused: a shallow earthquake (<30 km) is more destructive than a deep one of the same magnitude."
+                "c": 0,
+                "e": "Fluid basaltic magma that traps little gas spreads out in fairly regular flows and builds a gently sloping edifice, the shield volcano. Kilauea in Hawaii is the classic example, in contrast to the explosive stratovolcanoes built by viscous magmas in subduction zones."
+              }
+            ]
+          },
+          {
+            "title": "Earth's magnetic field and paleomagnetism",
+            "content": "Earth's magnetic field is generated by the <strong>geodynamo</strong>: convection of liquid iron in the outer core, coupled with Earth's rotation, sustains a broadly dipolar field. This field is not fixed. It reverses irregularly over geological time, alternating between <strong>normal</strong> polarity (as today) and <strong>reversed</strong> polarity, in chrons lasting from a few tens of thousands to several million years. When basaltic magma cools at a mid-ocean ridge, its magnetic minerals (magnetite) align with the ambient field and record it: this is <strong>paleomagnetism</strong>. The result is a set of <strong>symmetrical magnetic stripes</strong> on either side of the ridge axis, alternating normal and reversed polarity like a barcode. This pattern, explained by the <strong>Vine, Matthews and Morley hypothesis (1963)</strong>, provided decisive evidence for seafloor spreading and therefore for plate tectonics. The width of each stripe, combined with the known duration of the corresponding chron, even gives the <strong>spreading rate</strong> of the ridge.",
+            "quiz": [
+              {
+                "q": "What generates Earth's magnetic field?",
+                "opts": [
+                  "Solar radiation absorbed by the atmosphere",
+                  "Convection of liquid iron in the outer core, coupled with Earth's rotation (the geodynamo)",
+                  "Friction between the oceanic crust and the mantle",
+                  "Melting of the upper mantle beneath mid-ocean ridges"
+                ],
+                "c": 1,
+                "e": "Earth's magnetic field results from the geodynamo: convection currents in the liquid iron of the outer core, combined with the effect of Earth's rotation, generate and sustain a broadly dipolar field."
+              },
+              {
+                "q": "How did the symmetrical magnetic stripes on either side of a mid-ocean ridge provide decisive evidence for plate tectonics?",
+                "opts": [
+                  "They show that the seafloor formed gradually at the ridge axis, recording successive reversals of the magnetic field as it spread",
+                  "They show that Earth's core is entirely solid",
+                  "They prove that Earth's magnetic field has never changed polarity",
+                  "They indicate that the continents are fixed and do not move"
+                ],
+                "c": 0,
+                "e": "The Vine, Matthews and Morley hypothesis explains the symmetry of the stripes by the progressive recording of field reversals in new oceanic crust created at the ridge axis. The farther a stripe lies from the axis, the older it is, which directly demonstrates continuous seafloor spreading."
+              },
+              {
+                "q": "What can be calculated from the width of an oceanic magnetic stripe and the known duration of the corresponding chron?",
+                "opts": [
+                  "The exact chemical composition of the basalt",
+                  "The exact temperature of the magma as it cooled",
+                  "The depth of the nearest earthquake focus",
+                  "The spreading rate of the mid-ocean ridge"
+                ],
+                "c": 3,
+                "e": "Dividing the width of a magnetic stripe (distance) by the duration of its polarity chron (time) directly gives the spreading rate of the ridge at that location, a principle used to reconstruct the opening history of ocean basins."
               }
             ]
           },
@@ -210,6 +249,45 @@ window.COURSES_EN = [
                 "e": "Crustal extension in a rift is accommodated by normal faults, which drop blocks (grabens) down relative to areas that remain higher (horsts)."
               }
             ]
+          },
+          {
+            "title": "Earthquakes: From Fault to Seismogram",
+            "content": "An earthquake originates in the <strong>brittle lithosphere</strong> when tectonic stress exceeds rock strength. The rupture releases elastic energy as <strong>seismic waves</strong>. The <strong>focus</strong> (hypocenter) is the point of rupture at depth; the <strong>epicenter</strong> is the point on the surface directly above it. <strong>P</strong> waves (primary, compressional) arrive first; <strong>S</strong> waves (secondary, shear) follow. Magnitude (Mw) measures the energy released — each unit represents ~30× more energy.",
+            "quiz": [
+              {
+                "q": "Which seismic wave arrives first at the recording station?",
+                "opts": [
+                  "The S wave",
+                  "The surface wave",
+                  "The P wave",
+                  "The Love wave"
+                ],
+                "c": 2,
+                "e": "The P wave (primary, compressional) travels at ~6–8 km/s in the crust. The S wave (secondary) arrives later because it is slower (~3.5–4.5 km/s)."
+              },
+              {
+                "q": "When Mw magnitude increases by one unit, the energy released is multiplied by:",
+                "opts": [
+                  "2",
+                  "10",
+                  "30",
+                  "100"
+                ],
+                "c": 2,
+                "e": "Each additional magnitude unit corresponds to ~31.6× more energy. An M7 releases ~1,000× more energy than an M5."
+              },
+              {
+                "q": "What is the focal depth of an earthquake?",
+                "opts": [
+                  "The height of the destroyed buildings",
+                  "The distance to the nearest station",
+                  "The depth of the focus below the surface",
+                  "The intensity at the epicenter"
+                ],
+                "c": 2,
+                "e": "Focal depth (10–700 km) affects the damage caused: a shallow earthquake (<30 km) is more destructive than a deep one of the same magnitude."
+              }
+            ]
           }
         ]
       },
@@ -218,41 +296,80 @@ window.COURSES_EN = [
         "icon": "🔴",
         "sections": [
           {
-            "title": "Mantle Rheology and Dynamics",
-            "content": "The mantle is solid on a human timescale but <strong>ductile on a geological timescale</strong>. Its viscosity (~10²⁰–10²¹ Pa·s) allows slow convection (~cm/yr) that drives the plates. <strong>Dynamic topography</strong> results from surface uplift or subsidence caused by mantle density anomalies. <strong>Mantle plumes</strong> rise from the core-mantle boundary (2,900 km) and feed hotspots (Hawaii, Iceland, Réunion). The key parameter is the <strong>potential temperature Tp</strong> (~1,350°C for normal mantle, ~1,500–1,600°C for plumes).",
+            "title": "Seismic tomography and mantle discontinuities",
+            "content": "<strong>Seismic tomography</strong> reconstructs the three-dimensional structure of Earth's interior from the travel times and residuals of seismic waves recorded by a worldwide network of stations: a wave crossing a hotter (and so less rigid) region slows down slightly, while a wave crossing a colder region speeds up. Statistical inversion of thousands of ray paths maps these velocity anomalies at depth. The mantle is structured by several major <strong>mineralogical discontinuities</strong>, caused by phase transitions and not by changes in chemical composition: at <strong>410 km</strong>, olivine transforms into wadsleyite; at <strong>660 km</strong>, ringwoodite breaks down into silicate perovskite (bridgmanite) and ferropericlase, marking the boundary between the upper and lower mantle. Near the base of the mantle (~2,700–2,900 km), the <strong>D'' layer</strong> is marked by the post-perovskite transition and hosts the <strong>LLSVPs</strong> (Large Low Shear Velocity Provinces), two vast hot structures beneath Africa and the Pacific identified by a strong drop in shear-wave velocity and probably the source of many mantle plumes.",
             "quiz": [
               {
-                "q": "The viscosity of the mantle is on the order of:",
+                "q": "What physical principle allows seismic tomography to map temperature anomalies in the mantle?",
                 "opts": [
-                  "10⁻³ Pa·s (water)",
-                  "10⁶ Pa·s (bitumen)",
-                  "10²¹ Pa·s",
-                  "10³⁵ Pa·s"
+                  "Seismic waves can only travel through the cold regions of the mantle",
+                  "Only compressional P waves are sensitive to temperature, never S waves",
+                  "Seismic wave velocity does not depend on the temperature of the rocks crossed",
+                  "A seismic wave crossing a hotter (and so less rigid) region travels slightly more slowly than one crossing a colder region"
                 ],
-                "c": 2,
-                "e": "10²¹ Pa·s — millions of trillions of times more viscous than water. This is what allows the mantle to be solid in the short term but flow over millions of years."
+                "c": 3,
+                "e": "A hotter region is generally less rigid, which slightly slows the seismic waves passing through it. Statistical inversion of many travel-time residuals, recorded by a worldwide network of stations, maps these velocity anomalies and therefore temperature anomalies at depth."
               },
               {
-                "q": "Where do mantle plumes originate from?",
+                "q": "What does the seismic discontinuity at 660 km depth represent?",
                 "opts": [
-                  "The continental crust",
-                  "The upper mantle",
-                  "The core-mantle boundary at 2,900 km",
-                  "The inner core"
+                  "The breakdown of ringwoodite into silicate perovskite and ferropericlase, marking the boundary between the upper and lower mantle",
+                  "A major change in chemical composition between two separate reservoirs",
+                  "The transformation of liquid iron into solid iron in the core",
+                  "The boundary between continental crust and oceanic crust"
                 ],
-                "c": 2,
-                "e": "Mantle plumes rise from the D'' layer at the core-mantle boundary (CMB, 2,900 km) and ascend over ~100 Ma to feed hotspots."
+                "c": 0,
+                "e": "At 660 km, a mineral phase transition (not a change in chemical composition) turns ringwoodite into an assemblage of silicate perovskite (bridgmanite) and ferropericlase. By convention, this discontinuity marks the boundary between the upper and lower mantle."
               },
               {
-                "q": "The potential temperature Tp of a mantle plume is:",
+                "q": "What are the LLSVPs (Large Low Shear Velocity Provinces) identified near the base of the mantle?",
                 "opts": [
-                  "~800°C",
-                  "~1,350°C (identical to normal mantle)",
-                  "~1,500–1,600°C",
-                  "~3,500°C (close to the core)"
+                  "Remnants of oceanic crust never subducted since Earth formed",
+                  "Zones where the mantle has no convection at all",
+                  "Two vast hot structures, beneath Africa and the Pacific, marked by a strong drop in shear-wave velocity",
+                  "Pockets of liquid iron isolated in the lower mantle"
                 ],
                 "c": 2,
-                "e": "Tp is the temperature the material would have at the surface without adiabatic cooling. Plumes (~1,500°C) are hotter than normal mantle (~1,350°C) — so they melt more easily."
+                "e": "LLSVPs are two vast provinces near the base of the mantle, beneath Africa and the Pacific, where shear waves travel markedly more slowly. They probably consist of hot and/or chemically distinct material and are thought to be the source of many mantle plumes rising towards the surface."
+              }
+            ]
+          },
+          {
+            "title": "Subduction: slab dynamics and arc volcanism",
+            "content": "Subduction is the main driver of plate tectonics: the <strong>slab pull</strong> force, caused by the negative buoyancy of cold, old oceanic lithosphere relative to the surrounding mantle, far exceeds the ridge push force. The geometry of the subducting plate is revealed by the <strong>Wadati-Benioff zone</strong>, an alignment of earthquake foci that deepens (down to ~700 km) along the sinking slab. The dip angle depends on the age, and so on the density, of the subducted lithosphere: an old, cold plate dips steeply, while a young plate dips at a shallower angle. This geometry can also evolve through <strong>slab rollback</strong>, which opens extensional back-arc basins. As it descends, the slab gradually dehydrates (breakdown of hydrous minerals such as serpentine or the amphiboles of altered oceanic crust). The water released migrates into the overlying <strong>mantle wedge</strong> and lowers its melting point, triggering <strong>flux melting</strong> even without any rise in temperature. The resulting magma, generally andesitic, feeds the arc volcanoes that outline the Pacific Ring of Fire.",
+            "quiz": [
+              {
+                "q": "Which force is considered the main driver of plate tectonics?",
+                "opts": [
+                  "Earth's rotation about its axis",
+                  "The Moon's gravitational pull on the tectonic plates",
+                  "The push at mid-ocean ridges (ridge push), which far outweighs all other forces",
+                  "The pull of the sinking slab (slab pull), due to the negative buoyancy of cold oceanic lithosphere relative to the mantle"
+                ],
+                "c": 3,
+                "e": "As it cools with age, oceanic lithosphere becomes denser than the underlying mantle. This negative buoyancy creates a pulling force (slab pull) that far exceeds ridge push and is the main driver of plate tectonics."
+              },
+              {
+                "q": "What is the Wadati-Benioff zone?",
+                "opts": [
+                  "An alignment of earthquake foci that deepens along the subducting lithospheric slab",
+                  "A continuous partially molten layer beneath mid-ocean ridges",
+                  "The fault plane of an extending mid-ocean ridge",
+                  "The boundary between the upper and lower mantle at 660 km"
+                ],
+                "c": 0,
+                "e": "The Wadati-Benioff zone is defined by the alignment of earthquake foci, from the surface down to several hundred kilometres, which traces the path of the subducted slab through the mantle."
+              },
+              {
+                "q": "How does dehydration of the subducted slab trigger arc volcanism without any rise in temperature?",
+                "opts": [
+                  "The subducted slab melts directly to form the magma that feeds arc volcanoes",
+                  "The water released reacts chemically to turn the magma into pure granite",
+                  "Dehydration cools the mantle and prevents any melting",
+                  "Water released by the slab's hydrous minerals lowers the melting point of the overlying mantle wedge, causing flux melting"
+                ],
+                "c": 3,
+                "e": "Adding water to a rock lowers its melting point. When the subducted slab releases the water held in its hydrous minerals, that water migrates into the overlying mantle wedge and triggers partial melting (flux melting) at a lower temperature than in dry mantle, producing the magmas of arc volcanoes."
               }
             ]
           },
@@ -292,6 +409,45 @@ window.COURSES_EN = [
                 ],
                 "c": 1,
                 "e": "The Himalayas formed through the continental collision between the Indian and Eurasian plates, which began around 50 million years ago and is still active today."
+              }
+            ]
+          },
+          {
+            "title": "Mantle Rheology and Dynamics",
+            "content": "The mantle is solid on a human timescale but <strong>ductile on a geological timescale</strong>. Its viscosity (~10²⁰–10²¹ Pa·s) allows slow convection (~cm/yr) that drives the plates. <strong>Dynamic topography</strong> results from surface uplift or subsidence caused by mantle density anomalies. <strong>Mantle plumes</strong> rise from the core-mantle boundary (2,900 km) and feed hotspots (Hawaii, Iceland, Réunion). The key parameter is the <strong>potential temperature Tp</strong> (~1,350°C for normal mantle, ~1,500–1,600°C for plumes).",
+            "quiz": [
+              {
+                "q": "The viscosity of the mantle is on the order of:",
+                "opts": [
+                  "10⁻³ Pa·s (water)",
+                  "10⁶ Pa·s (bitumen)",
+                  "10²¹ Pa·s",
+                  "10³⁵ Pa·s"
+                ],
+                "c": 2,
+                "e": "10²¹ Pa·s — millions of trillions of times more viscous than water. This is what allows the mantle to be solid in the short term but flow over millions of years."
+              },
+              {
+                "q": "Where do mantle plumes originate from?",
+                "opts": [
+                  "The continental crust",
+                  "The upper mantle",
+                  "The core-mantle boundary at 2,900 km",
+                  "The inner core"
+                ],
+                "c": 2,
+                "e": "Mantle plumes rise from the D'' layer at the core-mantle boundary (CMB, 2,900 km) and ascend over ~100 Ma to feed hotspots."
+              },
+              {
+                "q": "The potential temperature Tp of a mantle plume is:",
+                "opts": [
+                  "~800°C",
+                  "~1,350°C (identical to normal mantle)",
+                  "~1,500–1,600°C",
+                  "~3,500°C (close to the core)"
+                ],
+                "c": 2,
+                "e": "Tp is the temperature the material would have at the surface without adiabatic cooling. Plumes (~1,500°C) are hotter than normal mantle (~1,350°C) — so they melt more easily."
               }
             ]
           }
@@ -473,41 +629,80 @@ window.COURSES_EN = [
         "icon": "🟡",
         "sections": [
           {
-            "title": "Identifying a Rock in the Field",
-            "content": "In the field, identification relies on <strong>5 criteria</strong> observable without equipment. <strong>Texture</strong>: coarse-grained (visible crystals) → plutonic; microlithic (fine texture) → volcanic; graded → turbidite. <strong>Color</strong>: dark (mafic, Fe-Mg-rich) vs. light (felsic, Si-Al-rich). <strong>Visible minerals</strong>: quartz (vitreous), feldspar (white/pink, brittle), mica (shiny), pyroxene (dull black), olivine (green). <strong>Reaction to HCl</strong>: effervescence = carbonate. <strong>Hardness</strong>: fingernail < 2.5 < glass < 5.5 < steel < 7 (quartz).",
+            "title": "Clastic sedimentary rocks: grain size and maturity",
+            "content": "<strong>Clastic</strong> (or detrital) sedimentary rocks form from accumulated fragments eroded from pre-existing rocks. They are classified first by grain size, using the <strong>Wentworth scale</strong>: boulders (>256 mm), cobbles and pebbles (4–256 mm), granules (2–4 mm), sand (0.0625–2 mm), silt (0.004–0.0625 mm) and clay (<0.004 mm). Grain size directly reflects the energy of the transport and depositional environment: the stronger the current, the coarser the particles it carries. Two criteria describe the <strong>maturity</strong> of a clastic sediment. <strong>Textural</strong> maturity covers <strong>sorting</strong> (how uniform the grain sizes are) and <strong>rounding</strong> (acquired by abrasion during prolonged transport): a well-sorted, well-rounded sand has undergone long, energetic transport (desert dune, beach). <strong>Mineralogical</strong> maturity assesses the proportion of quartz, a very stable mineral, relative to feldspar and lithic fragments, which are more fragile and more easily weathered. A <strong>quartz arenite</strong> (>95% quartz) is mineralogically very mature, whereas an <strong>arkose</strong> (rich in feldspar, from rapid erosion of nearby granitic basement) or a <strong>greywacke</strong> (rich in lithic fragments and clay matrix, rapidly deposited by turbidity currents) is immature, a sign of brief erosion and transport.",
             "quiz": [
               {
-                "q": "Which rock reacts with hydrochloric acid?",
+                "q": "What does a well-sorted, well-rounded sand tell us about its transport history?",
                 "opts": [
-                  "Granite",
-                  "Basalt",
-                  "Limestone",
-                  "Gneiss"
+                  "Prolonged, energetic transport, as on a beach or a desert dune",
+                  "An exclusively volcanic origin",
+                  "Cementation by calcite only",
+                  "Immediate deposition with no transport"
                 ],
-                "c": 2,
-                "e": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ — effervescence is characteristic of carbonates (limestone, dolomite). Quick and reliable in the field."
+                "c": 0,
+                "e": "Good sorting (uniform grain size) and good rounding (grains smoothed by abrasion) are acquired gradually during long, energetic transport, typical of beaches and desert dunes where grains are constantly reworked."
               },
               {
-                "q": "A mineral that scratches glass has a hardness of:",
+                "q": "Why is an arkose, rich in feldspar, considered mineralogically immature?",
                 "opts": [
-                  "< 2.5 (fingernail)",
-                  "< 5.5 (glass)",
-                  "> 5.5 (harder than glass)",
-                  "Equal to that of iron"
+                  "Because feldspar, chemically less stable than quartz, survives in large amounts only if erosion and transport were rapid, close to a granitic basement",
+                  "Because it is always older than quartz arenites",
+                  "Because it never contains quartz",
+                  "Because it forms only by contact metamorphism"
                 ],
-                "c": 2,
-                "e": "The Mohs scale runs from 1 (talc) to 10 (diamond). Glass is ~5.5. A mineral that scratches glass is hard (quartz=7, feldspar=6, pyroxene=6)."
+                "c": 0,
+                "e": "Feldspar weathers chemically more easily than quartz. Its preservation in large proportions in an arkose indicates rapid erosion and transport from a nearby source (often granitic basement), without enough time for extensive weathering, hence its low mineralogical maturity."
               },
               {
-                "q": "Olivine is characterized by:",
+                "q": "On the Wentworth scale, which grain-size class does a 0.5 mm particle belong to?",
                 "opts": [
-                  "Its white color and pearly luster",
-                  "Its green color and lack of cleavage (conchoidal fracture)",
-                  "Its black color and silvery sheen",
-                  "Its pink color and vitreous luster"
+                  "Sand",
+                  "Clay",
+                  "Pebble",
+                  "Silt"
                 ],
-                "c": 1,
-                "e": "Olivine ((Mg,Fe)₂SiO₄) is typically green to yellow-green, with no distinct cleavage. It is abundant in basalts and peridotites (mantle)."
+                "c": 0,
+                "e": "The Wentworth scale places sand between 0.0625 and 2 mm. A 0.5 mm particle is therefore sand: coarser than silt (0.004–0.0625 mm) and much finer than pebbles and cobbles (4–256 mm)."
+              }
+            ]
+          },
+          {
+            "title": "Regional metamorphism: zones, isograds and the Barrovian sequence",
+            "content": "In a pile of pelitic (clay-rich) rocks undergoing progressive regional metamorphism, as in the Scottish Highlands studied by <strong>George Barrow</strong> around the turn of the 20th century, rising temperature and pressure make new <strong>index minerals</strong> appear one after another: chlorite, then biotite, garnet, staurolite, and finally kyanite or sillimanite at the highest grades. The line on a map joining the points where an index mineral first appears is called an <strong>isograd</strong>. The area between two successive isograds defines a <strong>metamorphic zone</strong> (chlorite zone, biotite zone, etc.), so that metamorphic intensity can be mapped on a regional scale. This <strong>Barrovian sequence</strong> corresponds to a moderate P/T gradient, typical of the internal zones of collisional mountain belts. <strong>Regional metamorphism</strong>, which affects vast volumes of crust during orogeny, is distinguished from <strong>contact metamorphism</strong>, which is localised and limited in extent (an <strong>aureole</strong> a few hundred metres to a few kilometres wide) around an igneous intrusion. There, pressure stays low but temperature can be very high near the contact, typically producing <strong>hornfels</strong>.",
+            "quiz": [
+              {
+                "q": "What is an isograd in metamorphic petrology?",
+                "opts": [
+                  "A type of plutonic igneous rock",
+                  "A normal fault associated with crustal extension",
+                  "A direct measurement of a rock's cooling rate",
+                  "A line on a map joining the points where an index mineral first appears"
+                ],
+                "c": 3,
+                "e": "An isograd marks on a map the first appearance of an index mineral characteristic of a given metamorphic grade. It is used to delimit metamorphic zones of increasing intensity, as in Barrow's pioneering work in the Scottish Highlands."
+              },
+              {
+                "q": "Which sequence of index minerals characterises the Barrovian sequence in pelitic rocks, from lowest to highest metamorphic grade?",
+                "opts": [
+                  "Calcite, dolomite, gypsum, halite",
+                  "Quartz, feldspar, olivine, pyroxene",
+                  "Chlorite, biotite, garnet, staurolite, kyanite/sillimanite",
+                  "Hematite, magnetite, pyrite, chalcopyrite"
+                ],
+                "c": 2,
+                "e": "The Barrovian sequence describes the successive appearance, with increasing grade, of chlorite, biotite, garnet, staurolite, and finally kyanite or sillimanite under the most intense conditions. It is associated with a moderate P/T gradient typical of the internal zones of a collisional belt."
+              },
+              {
+                "q": "How does contact metamorphism around an igneous intrusion typically differ from regional metamorphism?",
+                "opts": [
+                  "It never produces new minerals",
+                  "It always requires active subduction",
+                  "It always affects thousands of square kilometres of continental crust",
+                  "It is confined to a narrow aureole, with pressure staying low but temperature potentially very high near the contact"
+                ],
+                "c": 3,
+                "e": "Contact metamorphism is confined to an aureole a few hundred metres to a few kilometres wide around the intrusion. Pressure stays generally low, but heat from the magma can be intense near the contact, producing hornfels. Regional metamorphism, by contrast, affects vast volumes of crust under high pressure and temperature during orogeny."
               }
             ]
           },
@@ -549,6 +744,45 @@ window.COURSES_EN = [
                 "e": "Evaporites (gypsum, halite) precipitate when evaporation greatly exceeds water input, typically in lagoons or confined basins under an arid climate."
               }
             ]
+          },
+          {
+            "title": "Identifying a Rock in the Field",
+            "content": "In the field, identification relies on <strong>5 criteria</strong> observable without equipment. <strong>Texture</strong>: coarse-grained (visible crystals) → plutonic; microlithic (fine texture) → volcanic; graded → turbidite. <strong>Color</strong>: dark (mafic, Fe-Mg-rich) vs. light (felsic, Si-Al-rich). <strong>Visible minerals</strong>: quartz (vitreous), feldspar (white/pink, brittle), mica (shiny), pyroxene (dull black), olivine (green). <strong>Reaction to HCl</strong>: effervescence = carbonate. <strong>Hardness</strong>: fingernail < 2.5 < glass < 5.5 < steel < 7 (quartz).",
+            "quiz": [
+              {
+                "q": "Which rock reacts with hydrochloric acid?",
+                "opts": [
+                  "Granite",
+                  "Basalt",
+                  "Limestone",
+                  "Gneiss"
+                ],
+                "c": 2,
+                "e": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ — effervescence is characteristic of carbonates (limestone, dolomite). Quick and reliable in the field."
+              },
+              {
+                "q": "A mineral that scratches glass has a hardness of:",
+                "opts": [
+                  "< 2.5 (fingernail)",
+                  "< 5.5 (glass)",
+                  "> 5.5 (harder than glass)",
+                  "Equal to that of iron"
+                ],
+                "c": 2,
+                "e": "The Mohs scale runs from 1 (talc) to 10 (diamond). Glass is ~5.5. A mineral that scratches glass is hard (quartz=7, feldspar=6, pyroxene=6)."
+              },
+              {
+                "q": "Olivine is characterized by:",
+                "opts": [
+                  "Its white color and pearly luster",
+                  "Its green color and lack of cleavage (conchoidal fracture)",
+                  "Its black color and silvery sheen",
+                  "Its pink color and vitreous luster"
+                ],
+                "c": 1,
+                "e": "Olivine ((Mg,Fe)₂SiO₄) is typically green to yellow-green, with no distinct cleavage. It is abundant in basalts and peridotites (mantle)."
+              }
+            ]
           }
         ]
       },
@@ -557,41 +791,80 @@ window.COURSES_EN = [
         "icon": "🔴",
         "sections": [
           {
-            "title": "QAPF Classification and Thermodynamics",
-            "content": "The <strong>QAPF</strong> classification (Streckeisen) classifies plutonic rocks according to the modal proportions of Quartz (Q), Alkali Feldspar (A), Plagioclase (P), and Feldspathoid (F). Bowen's reaction series predicts the order of crystallization: olivine → pyroxene → amphibole → biotite (discontinuous series) and An100 → Ab100 (plagioclases, continuous series). <strong>Oxygen fugacity</strong> fO₂ controls the Fe²⁺/Fe³⁺ ratio and the crystallization of oxides. A basalt's liquidus temperature (~1,200°C) is ~400°C higher than a granite's (~800°C) because basalts have lower SiO₂ contents — the less polymerized silicate network lowers viscosity and the solidus.",
+            "title": "Binary phase diagrams and fractional crystallisation",
+            "content": "A <strong>binary phase diagram</strong> shows, as a function of the temperature and composition of a two-component mixture, the stability fields of liquid, solid, and both together. In a <strong>simple eutectic</strong> system (for example diopside-anorthite), the <strong>liquidus</strong> curves descending from the melting points of the pure end-members meet at the <strong>eutectic point</strong> E, the lowest temperature at which liquid can exist. Below the <strong>solidus</strong> (a horizontal line), everything is solid. When a magma of intermediate composition cools, it first crystallises the mineral whose liquidus is reached first. The residual liquid is then enriched in the other component until it reaches the eutectic, where both phases crystallise together. In a <strong>continuous solid solution</strong> such as the plagioclases (albite-anorthite), the composition of the crystals in equilibrium with the liquid changes continuously along the <strong>solidus</strong> as cooling proceeds (Bowen's continuous series): the first crystals are richer in anorthite (the calcic end-member, with the higher melting temperature), the last ones richer in albite. <strong>Fractional crystallisation</strong>, in which early crystals are removed from the liquid by gravity (settling in a magma chamber) before reacting fully with it, moves the system away from equilibrium and produces marked magmatic differentiation, as shown by the <strong>layered cumulates</strong> of great layered intrusions such as Skaergaard (Greenland) or the Bushveld (South Africa).",
             "quiz": [
               {
-                "q": "A granite contains >35% modal quartz and A/(A+P) > 0.65. What is it called in the QAPF classification?",
+                "q": "In a simple eutectic binary phase diagram, what does the eutectic point E represent?",
                 "opts": [
-                  "Granodiorite",
-                  "Granite s.s. (sensu stricto)",
-                  "Syenogranite",
-                  "Monzogranite"
+                  "The lowest temperature at which liquid can exist in the system, where both solid phases crystallise simultaneously",
+                  "The melting temperature of the more refractory pure component",
+                  "The point where liquid and solid have identical compositions in a continuous solid solution",
+                  "A pressure invariant only, unrelated to temperature"
                 ],
-                "c": 1,
-                "e": "In the QAPF diagram, granite s.s. has Q between 20–60% and A/(A+P) > 0.65. When A/(A+P) is between 0.35 and 0.65, it is a monzogranite."
+                "c": 0,
+                "e": "The eutectic point is where the two liquidus curves meet. It is the lowest temperature at which liquid can still exist in this binary system, and at that exact point both solid phases crystallise together in fixed proportions."
               },
               {
-                "q": "Bowen's series predicts that olivine crystallizes first because:",
+                "q": "In the continuous plagioclase series (albite-anorthite), what is the composition of the first crystals to form as a magma cools?",
                 "opts": [
-                  "It is the most abundant mineral in the magma",
-                  "Its melting point (~1,890°C) is the highest of the ferromagnesian silicates",
-                  "It is the least dense of the magmatic minerals",
-                  "It becomes enriched in silica during crystallization"
+                  "They have exactly the same composition as the initial liquid, with no change",
+                  "They never contain any calcium or sodium",
+                  "They are richer in albite, the sodic end-member",
+                  "They are richer in anorthite, the calcic end-member with the higher melting temperature"
                 ],
-                "c": 1,
-                "e": "Bowen's discontinuous series is an order of thermal crystallization — olivine crystallizes above 1,600°C, biotite around 700°C."
+                "c": 3,
+                "e": "In a continuous solid solution such as plagioclase, the end-member with the higher melting temperature (calcium-rich anorthite) crystallises preferentially first. As cooling continues, the composition of the solid in equilibrium shifts continuously towards the sodic end-member (albite)."
               },
               {
-                "q": "Why are basalts less viscous than rhyolites?",
+                "q": "Why does fractional crystallisation, through gravitational removal of early crystals, produce marked magmatic differentiation?",
                 "opts": [
-                  "Because they contain more water",
-                  "Because their SiO₂ content (~50%) creates a less polymerized silicate network than rhyolites (~75%)",
-                  "Because they are simply hotter",
-                  "Because they crystallize faster"
+                  "Because removing crystals from contact with the liquid prevents any further equilibrium reaction, which strongly changes the composition of the residual liquid",
+                  "Because it instantly freezes the liquid at its initial composition",
+                  "Because it prevents any layered cumulate from forming",
+                  "Because it affects only granitic magmas and never basaltic ones"
                 ],
-                "c": 1,
-                "e": "Viscosity increases exponentially with SiO₂ and decreases with T° and H₂O. η(basalt) ≈ 10¹–10³ Pa·s vs. η(rhyolite) ≈ 10⁸–10¹⁴ Pa·s."
+                "c": 0,
+                "e": "When early crystals (often denser) settle to the floor of the magma chamber and are isolated from the liquid, they can no longer react with it to restore equilibrium. The residual liquid is gradually enriched in incompatible elements, producing strong differentiation, visible in the layered cumulates of intrusions such as Skaergaard or the Bushveld."
+              }
+            ]
+          },
+          {
+            "title": "Geothermobarometry and P-T-t paths in metamorphic petrology",
+            "content": "<strong>Geothermobarometry</strong> quantifies the pressure and temperature at which a metamorphic rock reached equilibrium, using the chemical composition of coexisting minerals. A <strong>geothermometer</strong> relies on an exchange reaction sensitive mainly to temperature: Fe-Mg exchange between garnet and biotite, for example, depends strongly on T but little on P. A <strong>geobarometer</strong> relies on a reaction much more sensitive to pressure: the <strong>GASP</strong> equilibrium (Garnet-Al₂SiO₅-Quartz-Plagioclase) is one of the most widely used for pelitic rocks. Together, these tools reconstruct a <strong>P-T-t path</strong> (pressure-temperature-time) that traces the full tectonic and metamorphic history of a rock. In a collisional orogen, the path is typically <strong>clockwise</strong>: rapid burial (pressure rises faster than temperature, low geothermal gradient at depth), then the metamorphic peak, then <strong>near-isothermal decompression</strong> during tectonic exhumation (the rock rises faster than it cools). The three aluminium silicate polymorphs, andalusite (low P), kyanite (high P) and sillimanite (high T), have stability limits that provide an essential P-T reference for placing a metamorphic path on a diagram. Thermodynamic modelling software such as <strong>THERMOCALC</strong> can now calculate complete <strong>petrogenetic grids</strong> instead of isolated equilibria.",
+            "quiz": [
+              {
+                "q": "What is the fundamental difference between a geothermometer and a geobarometer in metamorphic petrology?",
+                "opts": [
+                  "A geothermometer directly measures the age of the rock, a geobarometer its bulk chemical composition",
+                  "Both measure exactly the same physical quantity",
+                  "A geothermometer relies on an exchange reaction sensitive mainly to temperature, while a geobarometer relies on a reaction much more sensitive to pressure",
+                  "A geobarometer can be applied only to igneous rocks, never to metamorphic rocks"
+                ],
+                "c": 2,
+                "e": "A geothermometer, such as garnet-biotite Fe-Mg exchange, depends strongly on temperature and little on pressure. A geobarometer, such as the GASP equilibrium (garnet-Al₂SiO₅-quartz-plagioclase), is much more sensitive to pressure. Used together, they constrain both T and P."
+              },
+              {
+                "q": "What typically happens during the near-isothermal decompression stage of a clockwise P-T-t path in a collisional orogen?",
+                "opts": [
+                  "No change in pressure or temperature is recorded after the peak",
+                  "Pressure and temperature rise together at the same rate",
+                  "The rock rises (pressure falls) faster than it cools, so temperature stays almost constant during exhumation",
+                  "The rock continues to be buried after the metamorphic peak"
+                ],
+                "c": 2,
+                "e": "On a clockwise P-T-t path typical of continental collision, tectonic exhumation brings the rock towards the surface faster than it can lose heat by conduction. Pressure therefore drops sharply while temperature stays almost constant, hence the term near-isothermal decompression."
+              },
+              {
+                "q": "What are the stability limits between andalusite, kyanite and sillimanite on a P-T diagram used for?",
+                "opts": [
+                  "They directly measure the rate of subduction",
+                  "They apply only to carbonate rocks",
+                  "They provide an essential reference for placing and constraining a metamorphic path, since each aluminium silicate polymorph is stable in a distinct P-T field",
+                  "They indicate only the radiometric age of the rock"
+                ],
+                "c": 2,
+                "e": "Andalusite (low pressure), kyanite (high pressure) and sillimanite (high temperature) are three polymorphs with the same composition (Al₂SiO₅) but different P-T stability fields. Their stability limits, well constrained by experiment, are key references for placing an observed metamorphic path on a P-T diagram."
               }
             ]
           },
@@ -631,6 +904,45 @@ window.COURSES_EN = [
                 ],
                 "c": 1,
                 "e": "QAPF modal estimation requires distinguishing and counting minerals; for a fine-grained or glassy volcanic rock, a chemical classification such as the TAS diagram is used instead."
+              }
+            ]
+          },
+          {
+            "title": "QAPF Classification and Thermodynamics",
+            "content": "The <strong>QAPF</strong> classification (Streckeisen) classifies plutonic rocks according to the modal proportions of Quartz (Q), Alkali Feldspar (A), Plagioclase (P), and Feldspathoid (F). Bowen's reaction series predicts the order of crystallization: olivine → pyroxene → amphibole → biotite (discontinuous series) and An100 → Ab100 (plagioclases, continuous series). <strong>Oxygen fugacity</strong> fO₂ controls the Fe²⁺/Fe³⁺ ratio and the crystallization of oxides. A basalt's liquidus temperature (~1,200°C) is ~400°C higher than a granite's (~800°C) because basalts have lower SiO₂ contents — the less polymerized silicate network lowers viscosity and the solidus.",
+            "quiz": [
+              {
+                "q": "A granite contains >35% modal quartz and A/(A+P) > 0.65. What is it called in the QAPF classification?",
+                "opts": [
+                  "Granodiorite",
+                  "Granite s.s. (sensu stricto)",
+                  "Syenogranite",
+                  "Monzogranite"
+                ],
+                "c": 1,
+                "e": "In the QAPF diagram, granite s.s. has Q between 20–60% and A/(A+P) > 0.65. When A/(A+P) is between 0.35 and 0.65, it is a monzogranite."
+              },
+              {
+                "q": "Bowen's series predicts that olivine crystallizes first because:",
+                "opts": [
+                  "It is the most abundant mineral in the magma",
+                  "Its melting point (~1,890°C) is the highest of the ferromagnesian silicates",
+                  "It is the least dense of the magmatic minerals",
+                  "It becomes enriched in silica during crystallization"
+                ],
+                "c": 1,
+                "e": "Bowen's discontinuous series is an order of thermal crystallization — olivine crystallizes above 1,600°C, biotite around 700°C."
+              },
+              {
+                "q": "Why are basalts less viscous than rhyolites?",
+                "opts": [
+                  "Because they contain more water",
+                  "Because their SiO₂ content (~50%) creates a less polymerized silicate network than rhyolites (~75%)",
+                  "Because they are simply hotter",
+                  "Because they crystallize faster"
+                ],
+                "c": 1,
+                "e": "Viscosity increases exponentially with SiO₂ and decreases with T° and H₂O. η(basalt) ≈ 10¹–10³ Pa·s vs. η(rhyolite) ≈ 10⁸–10¹⁴ Pa·s."
               }
             ]
           }
@@ -734,41 +1046,80 @@ window.COURSES_EN = [
         "icon": "🟡",
         "sections": [
           {
-            "title": "Absolute Dating: Radiochronology",
-            "content": "<strong>Radiochronology</strong> uses radioactive decay to measure the absolute age of rocks. An unstable parent isotope decays into a stable daughter isotope at a known rate (half-life t½). By measuring the parent/daughter ratio with a <strong>mass spectrometer</strong>, the age can be calculated. Common systems include: <strong>U-Pb on zircon</strong> (t½ = 4.47 Ga for ²³⁸U→²⁰⁶Pb) — the most precise, ±0.1%; <strong>K-Ar and Ar-Ar</strong> for volcanic rocks (t½ = 1.25 Ga); <strong>¹⁴C</strong> for recent organic matter (<50,000 years, t½ = 5,730 years); <strong>Rb-Sr and Sm-Nd</strong> for metamorphic rocks and eclogites.",
+            "title": "The principles of relative dating",
+            "content": "Long before radiometric methods, geologists were already building reliable chronologies using three principles. The <strong>principle of superposition</strong> (Steno, 1669): in an undisturbed sequence, each layer is younger than the one it rests on. The <strong>principle of cross-cutting relationships</strong>: a structure that cuts another (dyke, fault) is necessarily younger than what it cuts. The <strong>principle of faunal succession</strong> (William Smith, ~1815): fossil assemblages follow one another in a fixed, recognisable order, so layers hundreds of kilometres apart can be correlated without direct contact.<br><br>In practice, these principles are combined into a chain of reasoning. For example, layers A, B and then C are deposited in that order (superposition); a granite dyke cuts A, B and C, so it is younger than C; a fault then cuts the dyke, so it is the most recent event. This relative logic, with no date in years, is still the first step of any field analysis before radiometric ages are added.",
             "quiz": [
               {
-                "q": "Why is zircon ideal for U-Pb dating?",
+                "q": "According to Steno's principle of superposition, in an undisturbed sedimentary sequence:",
                 "opts": [
-                  "It is very abundant in all rock types",
-                  "It incorporates U but excludes Pb during crystallization, and resists thermal diffusion up to >900°C",
-                  "It has a very short half-life, allowing recent events to be dated",
-                  "It crystallizes only in volcanic basalts"
+                  "Each layer is younger than the one it rests on",
+                  "The youngest layer lies at the base of the sequence",
+                  "All the layers were deposited simultaneously",
+                  "The age of the layers depends only on their mineral composition"
                 ],
-                "c": 1,
-                "e": "Zircon (ZrSiO₄) incorporates U (similar to Zr) but excludes Pb during crystallization — all measured Pb comes from decay. Its high closure temperature (>900°C) preserves the system even through metamorphism."
+                "c": 0,
+                "e": "The principle of superposition states that, unless later disturbed by tectonics, a layer always rests on an older one: vertical order directly reflects the chronological order of deposition."
               },
               {
-                "q": "¹⁴C dating can be used for materials up to:",
+                "q": "A granite dyke cuts through three sedimentary layers A, B and C. What can be concluded with certainty?",
                 "opts": [
-                  "500 years",
-                  "10,000 years",
-                  "~50,000 years",
-                  "500,000 years"
+                  "The age of the dyke is unrelated to that of the layers it cuts",
+                  "The dyke is older than A, B and C",
+                  "The dyke was emplaced at the same time as C",
+                  "The dyke is younger than A, B and C"
                 ],
-                "c": 2,
-                "e": "The half-life of ¹⁴C is 5,730 years — after ~8–10 half-lives (~50,000 years), the residual amount is too small to measure precisely, even by AMS."
+                "c": 3,
+                "e": "The principle of cross-cutting relationships states that a structure cutting through layers necessarily formed after they were deposited: the dyke cannot be older than what it cuts."
               },
               {
-                "q": "What is the half-life of an isotope?",
+                "q": "The principle of faunal succession, formulated by William Smith, is mainly used to:",
                 "opts": [
-                  "The time for the isotope to completely disappear",
-                  "The time for half of the parent atoms to decay into daughter atoms",
-                  "The formation time of the rock",
-                  "The average age of the studied rock"
+                  "Calculate the sedimentation rate of a basin",
+                  "Correlate geographically separate layers using the recognisable order of fossil assemblages",
+                  "Determine the chemical composition of the fossils found",
+                  "Directly measure the age of a layer in millions of years"
                 ],
                 "c": 1,
-                "e": "The half-life is constant and independent of temperature, pressure, and chemical environment — which is what makes radiochronology a reliable clock."
+                "e": "Fossil assemblages follow one another in a fixed order on a regional or even global scale, so the same stratigraphic level can be recognised in distant outcrops without absolute dating."
+              }
+            ]
+          },
+          {
+            "title": "Unconformities: gaps in the sedimentary record",
+            "content": "An <strong>unconformity</strong> marks a break in sedimentation, often accompanied by erosion, and therefore represents a time gap (hiatus) in the stratigraphic record. Three types are distinguished: the <strong>disconformity</strong> (parallel layers, where the break shows only in detail, through an erosion surface or a change in fauna); the <strong>angular unconformity</strong> (lower layers folded or tilted, then eroded before horizontal layers were deposited); and the <strong>nonconformity</strong> (sediments resting directly on old igneous or metamorphic basement).<br><br>The length of the hiatus varies greatly, from a few thousand years to several hundred million years. The <strong>Great Unconformity</strong> of the Grand Canyon separates basement dated here at ~1.4 Ga from Cambrian sediments deposited around 525 Ma: a gap of about 900 million years with no rock preserved locally. An unconformity that goes unnoticed can seriously distort estimates of sedimentation or erosion rates.",
+            "quiz": [
+              {
+                "q": "What is an angular unconformity?",
+                "opts": [
+                  "A surface separating folded and eroded lower layers from horizontal upper layers",
+                  "A fault that cuts vertically through the entire sedimentary sequence",
+                  "A surface where horizontal layers rest on igneous basement with no visible break",
+                  "A surface where two sedimentary layers remain perfectly parallel with no erosion"
+                ],
+                "c": 0,
+                "e": "An angular unconformity records an episode of deformation (folding or tilting) followed by erosion, before new layers were deposited that remained horizontal. The angle between the two sets of layers is the signature of this event."
+              },
+              {
+                "q": "In terms of time, what does an unconformity in a sedimentary sequence represent?",
+                "opts": [
+                  "A zone where radiometric dating is impossible",
+                  "A change in chemical composition with no break in time",
+                  "A brief acceleration of sedimentation",
+                  "A gap in the record, corresponding to a break in deposition and often to erosion"
+                ],
+                "c": 3,
+                "e": "An unconformity corresponds to a hiatus: a period for which no deposit was preserved (erosion or non-deposition), and so a lack of information in the stratigraphic column."
+              },
+              {
+                "q": "The Great Unconformity of the Grand Canyon, between ~1.4 Ga basement and ~525 Ma Cambrian sediments, represents a time gap of about:",
+                "opts": [
+                  "900 million years",
+                  "9 billion years",
+                  "9 million years",
+                  "90,000 years"
+                ],
+                "c": 0,
+                "e": "1,400 Ma − 525 Ma ≈ 875 Ma, rounded to about 900 million years: one of the most spectacular stratigraphic gaps documented anywhere in the world."
               }
             ]
           },
@@ -810,6 +1161,45 @@ window.COURSES_EN = [
                 "e": "Biostratigraphy remains a key tool in petroleum exploration for establishing reliable correlations between distant wells, relying notably on microfossils (foraminifera, palynomorphs)."
               }
             ]
+          },
+          {
+            "title": "Absolute Dating: Radiochronology",
+            "content": "<strong>Radiochronology</strong> uses radioactive decay to measure the absolute age of rocks. An unstable parent isotope decays into a stable daughter isotope at a known rate (half-life t½). By measuring the parent/daughter ratio with a <strong>mass spectrometer</strong>, the age can be calculated. Common systems include: <strong>U-Pb on zircon</strong> (t½ = 4.47 Ga for ²³⁸U→²⁰⁶Pb) — the most precise, ±0.1%; <strong>K-Ar and Ar-Ar</strong> for volcanic rocks (t½ = 1.25 Ga); <strong>¹⁴C</strong> for recent organic matter (<50,000 years, t½ = 5,730 years); <strong>Rb-Sr and Sm-Nd</strong> for metamorphic rocks and eclogites.",
+            "quiz": [
+              {
+                "q": "Why is zircon ideal for U-Pb dating?",
+                "opts": [
+                  "It is very abundant in all rock types",
+                  "It incorporates U but excludes Pb during crystallization, and resists thermal diffusion up to >900°C",
+                  "It has a very short half-life, allowing recent events to be dated",
+                  "It crystallizes only in volcanic basalts"
+                ],
+                "c": 1,
+                "e": "Zircon (ZrSiO₄) incorporates U (similar to Zr) but excludes Pb during crystallization — all measured Pb comes from decay. Its high closure temperature (>900°C) preserves the system even through metamorphism."
+              },
+              {
+                "q": "¹⁴C dating can be used for materials up to:",
+                "opts": [
+                  "500 years",
+                  "10,000 years",
+                  "~50,000 years",
+                  "500,000 years"
+                ],
+                "c": 2,
+                "e": "The half-life of ¹⁴C is 5,730 years — after ~8–10 half-lives (~50,000 years), the residual amount is too small to measure precisely, even by AMS."
+              },
+              {
+                "q": "What is the half-life of an isotope?",
+                "opts": [
+                  "The time for the isotope to completely disappear",
+                  "The time for half of the parent atoms to decay into daughter atoms",
+                  "The formation time of the rock",
+                  "The average age of the studied rock"
+                ],
+                "c": 1,
+                "e": "The half-life is constant and independent of temperature, pressure, and chemical environment — which is what makes radiochronology a reliable clock."
+              }
+            ]
           }
         ]
       },
@@ -818,41 +1208,80 @@ window.COURSES_EN = [
         "icon": "🔴",
         "sections": [
           {
-            "title": "Sequence Stratigraphy and Cyclostratigraphy",
-            "content": "<strong>Sequence stratigraphy</strong> (Vail, 1977) analyzes sedimentary sequences bounded by discontinuities (unconformities) controlled by eustasy, tectonics, and sediment supply. A sequence is divided into: the <strong>LST</strong> (Lowstand Systems Tract), the <strong>TST</strong> (Transgressive Systems Tract), and the <strong>HST</strong> (Highstand Systems Tract). <strong>Cyclostratigraphy</strong> calibrates sequences against Milankovitch cycles — eccentricity (100 ka, 405 ka), obliquity (41 ka), precession (21 ka) — allowing a precision of ±20 ka over the last 65 Ma. The maximum flooding surface (MFS) is often a <strong>condensed section</strong> rich in organic matter (a potential petroleum seal or source).",
+            "title": "Radiometric clocks: half-life, resolution and closure temperature",
+            "content": "Radiometric dating relies on the law N = N₀ · (1/2)^(t/t½), where t½ is the <strong>half-life</strong> of the parent isotope. The daughter/parent isotope ratio is measured to work out the age. The <strong>U-Pb zircon</strong> method combines two independent decay chains (²³⁸U→²⁰⁶Pb, t½ = 4.47 Ga; ²³⁵U→²⁰⁷Pb, t½ = 704 Ma) that must agree on a concordia diagram, giving an internal check and a precision of up to ±0.1%. The <strong>K-Ar / Ar-Ar</strong> method (t½ = 1.25 Ga), used on volcanic rocks, has a weakness: argon is a gas and can escape during reheating.<br><br>This leakage depends on a <strong>closure temperature</strong> specific to each mineral (~350°C for biotite): above it, the clock is reset to zero. A single sample can therefore give different ages depending on the minerals dated, revealing how the rock cooled (thermochronology) and not only when it crystallised. Resolution also depends on the fraction of a half-life that has elapsed: a rock that is too young has not accumulated enough daughter isotope to be measured accurately. Conversely, ¹⁴C (t½ = 5,730 years) decays so fast that its use is limited to the last 50,000 years.",
             "quiz": [
               {
-                "q": "In sequence stratigraphy, the maximum flooding surface (MFS) marks:",
+                "q": "Why does U-Pb dating of zircon offer a reliability check that other methods lack?",
                 "opts": [
-                  "The base of the sequence (unconformity)",
-                  "The lowest sea level",
-                  "The moment when the rate of sea-level rise exceeds the sedimentation rate — the point of maximum transgression",
-                  "The boundary between the TST and the LST"
+                  "Because zircon never contains any initial uranium",
+                  "Because radiogenic lead is visible under an optical microscope",
+                  "Because two independent decay chains (²³⁸U→²⁰⁶Pb and ²³⁵U→²⁰⁷Pb) must give concordant ages for the same sample",
+                  "Because the half-life of uranium is shorter than that of potassium"
                 ],
                 "c": 2,
-                "e": "The MFS separates the TST (transgression) from the HST (regression). It is often represented by a condensed section rich in organic matter — a potential petroleum source rock."
+                "e": "The two U-Pb chains decay at different rates but must yield the same age if the system has stayed closed. Disagreement between the two results reveals a disturbance (lead loss, later reheating, etc.)."
               },
               {
-                "q": "The 100 ka Milankovitch cycle corresponds to:",
+                "q": "What is the 'closure temperature' of a mineral in geochronology?",
                 "opts": [
-                  "The precession of the equinoxes",
-                  "The obliquity of Earth's axis",
-                  "The eccentricity of Earth's orbit",
-                  "Variation in the solar constant"
+                  "The crystallisation temperature of the parent magma",
+                  "The temperature at which the mineral melts and loses all trace of radioactivity",
+                  "The ambient temperature during laboratory measurement",
+                  "The threshold below which the daughter isotope stays trapped in the crystal lattice, allowing the isotopic clock to run"
+                ],
+                "c": 3,
+                "e": "Above the closure temperature, the daughter isotope (often a gas, such as argon) diffuses out of the mineral and the clock is reset to zero. Below it, the isotope stays trapped and the measured age can be interpreted."
+              },
+              {
+                "q": "Why is K-Ar poorly suited to dating a volcanic rock only 20,000 years old?",
+                "opts": [
+                  "Because volcanic rocks never contain potassium",
+                  "Because potassium is unstable and decays too quickly",
+                  "Because argon is a radioactive isotope of potassium",
+                  "Because the amount of argon accumulated is too small, given the 1.25 Ga half-life, to be measured accurately"
+                ],
+                "c": 3,
+                "e": "With a half-life of 1.25 billion years, the argon accumulated in only 20,000 years is minute and lost in the analytical uncertainty. Other methods (¹⁴C, uranium series) are better suited to very recent ages."
+              }
+            ]
+          },
+          {
+            "title": "The GSSP: formally defining the boundaries of geological time",
+            "content": "The boundaries between stages, periods or eras are not set arbitrarily. They are formalised through the International Commission on Stratigraphy (ICS) as a <strong>GSSP</strong> (Global Boundary Stratotype Section and Point), a physical reference point chosen in a specific outcrop. A good GSSP candidate has continuous sedimentation, a marker recognisable worldwide (index fossil, magnetic reversal, isotopic anomaly) and an accessible site so that it can be checked. The base of the Quaternary is thus fixed at the Monte San Nicola GSSP (Sicily) at 2.58 Ma, tied to the Gauss-Matuyama magnetic reversal, close to the start of the major glacial cycles.<br><br>Some very old boundaries, especially in the Precambrian, have no continuous rock section suitable for a GSSP. They are instead defined by a <strong>GSSA</strong> (Global Standard Stratigraphic Age), a numerical age set by convention, for example the base of the Proterozoic at 2,500 Ma. A GSSP anchors time boundaries in a real geological object that can be checked, while a GSSA anchors them in a number, for lack of an adequate rock record.",
+            "quiz": [
+              {
+                "q": "What is a GSSP in international stratigraphy?",
+                "opts": [
+                  "A radiometric dating method used only on Precambrian basement",
+                  "An instrument for measuring Earth's magnetic field",
+                  "A physical reference point in a specific outcrop, ratified internationally, marking the base of a chronostratigraphic unit",
+                  "A numerical age set by convention where no suitable rock section exists"
                 ],
                 "c": 2,
-                "e": "Eccentricity (the shape of the orbit, ~100 ka and ~405 ka) is the most recognizable cycle in Pleistocene marine sedimentary records."
+                "e": "A GSSP (Global Boundary Stratotype Section and Point) is a precise place and level, chosen in a real outcrop, that officially marks the boundary between two units of geological time."
               },
               {
-                "q": "What does GSSP mean in stratigraphy?",
+                "q": "Which criterion is the GSSP for the base of the Quaternary (Monte San Nicola, Sicily, 2.58 Ma) tied to?",
                 "opts": [
-                  "Global Stratigraphic Standard Point",
-                  "Global Boundary Stratotype Section and Point — the \"golden spike\" defining a chronostratigraphic boundary",
-                  "Geological Survey of Stratigraphic Profiles",
-                  "Global Sedimentation and Sequence Program"
+                  "The first appearance of the human species",
+                  "The Gauss-Matuyama magnetic reversal, associated with the start of the major glacial cycles",
+                  "The start of sedimentation in the Mediterranean basin",
+                  "A global peak in atmospheric CO₂ concentration"
                 ],
                 "c": 1,
-                "e": "GSSPs are ratified by the ICS and define the boundaries between geological stages in physical reference sections, with a precise marker (bio-, chemo-, or magnetostratigraphic)."
+                "e": "This GSSP is calibrated on the Gauss-Matuyama magnetic field reversal, a globally synchronous marker that is almost instantaneous on the geological scale and coincides with the intensification of Quaternary glacial cycles."
+              },
+              {
+                "q": "Why are some Precambrian boundaries defined by a GSSA instead of a GSSP?",
+                "opts": [
+                  "Because a GSSA is always more precise than a GSSP",
+                  "Because the law forbids using Precambrian outcrops as references",
+                  "Because Precambrian rocks are too recent to be dated",
+                  "Because no continuous, globally recognisable rock section exists for these very ancient events"
+                ],
+                "c": 3,
+                "e": "Without a continuous sedimentary record that can be traced worldwide for these very ancient events, a conventional numerical age (GSSA) is set instead of a physical stratotype point."
               }
             ]
           },
@@ -892,6 +1321,45 @@ window.COURSES_EN = [
                 ],
                 "c": 0,
                 "e": "The symmetric magnetic anomaly stripes recorded in oceanic crust on either side of mid-ocean ridges allowed the geomagnetic polarity time scale to be reconstructed and calibrated, in addition to providing major evidence for seafloor spreading."
+              }
+            ]
+          },
+          {
+            "title": "Sequence Stratigraphy and Cyclostratigraphy",
+            "content": "<strong>Sequence stratigraphy</strong> (Vail, 1977) analyzes sedimentary sequences bounded by discontinuities (unconformities) controlled by eustasy, tectonics, and sediment supply. A sequence is divided into: the <strong>LST</strong> (Lowstand Systems Tract), the <strong>TST</strong> (Transgressive Systems Tract), and the <strong>HST</strong> (Highstand Systems Tract). <strong>Cyclostratigraphy</strong> calibrates sequences against Milankovitch cycles — eccentricity (100 ka, 405 ka), obliquity (41 ka), precession (21 ka) — allowing a precision of ±20 ka over the last 65 Ma. The maximum flooding surface (MFS) is often a <strong>condensed section</strong> rich in organic matter (a potential petroleum seal or source).",
+            "quiz": [
+              {
+                "q": "In sequence stratigraphy, the maximum flooding surface (MFS) marks:",
+                "opts": [
+                  "The base of the sequence (unconformity)",
+                  "The lowest sea level",
+                  "The moment when the rate of sea-level rise exceeds the sedimentation rate — the point of maximum transgression",
+                  "The boundary between the TST and the LST"
+                ],
+                "c": 2,
+                "e": "The MFS separates the TST (transgression) from the HST (regression). It is often represented by a condensed section rich in organic matter — a potential petroleum source rock."
+              },
+              {
+                "q": "The 100 ka Milankovitch cycle corresponds to:",
+                "opts": [
+                  "The precession of the equinoxes",
+                  "The obliquity of Earth's axis",
+                  "The eccentricity of Earth's orbit",
+                  "Variation in the solar constant"
+                ],
+                "c": 2,
+                "e": "Eccentricity (the shape of the orbit, ~100 ka and ~405 ka) is the most recognizable cycle in Pleistocene marine sedimentary records."
+              },
+              {
+                "q": "What does GSSP mean in stratigraphy?",
+                "opts": [
+                  "Global Stratigraphic Standard Point",
+                  "Global Boundary Stratotype Section and Point — the \"golden spike\" defining a chronostratigraphic boundary",
+                  "Geological Survey of Stratigraphic Profiles",
+                  "Global Sedimentation and Sequence Program"
+                ],
+                "c": 1,
+                "e": "GSSPs are ratified by the ICS and define the boundaries between geological stages in physical reference sections, with a precise marker (bio-, chemo-, or magnetostratigraphic)."
               }
             ]
           }
@@ -1256,41 +1724,80 @@ window.COURSES_EN = [
         "icon": "🟡",
         "sections": [
           {
-            "title": "Geotechnics and Soil Investigation",
-            "content": "<strong>Geotechnics</strong> studies the mechanical behavior of soils and rocks for construction. The <strong>G1</strong> mission (preliminary study) precedes G2 (design), G3 (construction monitoring) under the French NF P 94-500 standard. Key tests: the <strong>SPT</strong> (Standard Penetration Test, N blows per 30 cm, correlated with sand strength), the <strong>Ménard pressuremeter</strong> (modulus EM and limit pressure pL for foundations), and the <strong>CPT/CPTU</strong> (static cone penetrometer, continuous profile). <strong>Terzaghi's consolidation theory</strong> describes the delayed settlement of clays under load. <strong>Liquefaction</strong> of saturated sands during an earthquake eliminates effective stress and destroys shear strength.",
+            "title": "Hazard, exposure, vulnerability: formalising the risk equation",
+            "content": "Hazard itself has two components: its <strong>intensity</strong> (seismic acceleration, water depth, landslide volume) and its <strong>probability of occurrence</strong> (its statistical frequency). <strong>Exposure</strong> refers to what lies in harm's way (people, buildings, networks, activities), while <strong>vulnerability</strong> expresses the degree of damage expected for a given intensity. It is formalised by a <strong>vulnerability curve</strong>, which relates intensity to a damage fraction between 0 (no damage) and 1 (total destruction) for a given building type.<br><br>Risk then results from combining these three terms and can be expressed in two complementary ways: <strong>deterministic risk</strong>, which assesses the consequences of a single unfavourable scenario (for example the reference flood used in a French risk prevention plan, or PPR), and <strong>probabilistic risk</strong>, which combines all possible scenarios weighted by their probability to obtain an <strong>expected average annual loss</strong>. This indicator is increasingly used in insurance and land-use planning to compare different kinds of risk objectively.",
             "quiz": [
               {
-                "q": "Terzaghi's consolidation theory describes:",
+                "q": "What does a vulnerability curve used in risk analysis show?",
                 "opts": [
-                  "The instantaneous strength of a clay under load",
-                  "The delayed settlement of a saturated clay due to the progressive dissipation of excess pore pressure",
-                  "The liquefaction of sands during an earthquake",
-                  "The swelling of smectitic clays upon rewetting"
+                  "It gives the total cost of repair work after a disaster",
+                  "It traces the geographical path of a natural phenomenon over time",
+                  "It measures only the probability of a hazard occurring, regardless of exposure",
+                  "It relates the intensity of a phenomenon to the expected damage fraction, between 0 and 1, for a given building type"
                 ],
-                "c": 1,
-                "e": "Consolidation (Terzaghi, 1923) is the progressive transfer of load from pore water to the solid skeleton. In a low-permeability clay, this process can take years or even decades."
+                "c": 3,
+                "e": "The curve formalises vulnerability: for a given intensity, it gives the expected damage fraction (from 0, no damage, to 1, total destruction) for a category of building or infrastructure."
               },
               {
-                "q": "The factor of safety (FS) of a slope is:",
+                "q": "What is the difference between deterministic and probabilistic risk?",
                 "opts": [
-                  "Always equal to 2 for natural terrain",
-                  "The ratio of resisting forces to driving forces — FS < 1 = failure, FS > 1.3 = stable depending on the application",
-                  "The shear strength of the rock in MPa",
-                  "The percentage of clay in the soil"
+                  "Deterministic risk assesses a single unfavourable scenario, while probabilistic risk combines all possible scenarios weighted by their probability",
+                  "Deterministic risk ignores vulnerability entirely, while probabilistic risk always includes it",
+                  "Deterministic risk applies only to earthquakes, probabilistic risk only to floods",
+                  "The two notions are strictly equivalent and interchangeable"
                 ],
-                "c": 1,
-                "e": "FS = available shear strength / mobilized shear stress. FS = 1: limit-equilibrium state. FS = 1.3 is generally required for road embankments; FS = 1.5 for dams."
+                "c": 0,
+                "e": "Deterministic risk focuses on a reference scenario (often the most unfavourable one considered), while probabilistic risk aggregates all possible scenarios into an indicator such as the expected average annual loss."
               },
               {
-                "q": "The RQD index measures:",
+                "q": "Intensity and probability of occurrence are two components of which term in the risk equation?",
                 "opts": [
-                  "The compressive strength of rocks",
-                  "The quality of the rock mass: % of core pieces > 10 cm over the drilled length",
-                  "The porosity of the rock",
-                  "The water content of the soil"
+                  "The factor of safety",
+                  "Hazard",
+                  "Exposure",
+                  "Vulnerability"
                 ],
                 "c": 1,
-                "e": "RQD (Deere, 1963): 0–25% = very poor, 25–50% = poor, 50–75% = fair, 75–90% = good, 90–100% = excellent. Used in the RMR and Q classifications to design support systems for underground structures."
+                "e": "Hazard describes the natural phenomenon itself through its physical intensity (water depth, acceleration, etc.) and its statistical frequency, regardless of what is exposed (exposure) or how fragile it is (vulnerability)."
+              }
+            ]
+          },
+          {
+            "title": "Return periods and probabilistic hazard maps",
+            "content": "The <strong>return period</strong> T of an event is the average time between two occurrences of equal or greater intensity. It is estimated by fitting an extreme-value statistical law (Gumbel's law for flood discharge) to historical and palaeo-records. It never guarantees that an event will not recur within T years: the probability that it occurs at least once in n years is <strong>P = 1 − (1 − 1/T)ⁿ</strong>. A 100-year flood (T = 100 years) therefore has about a <strong>26%</strong> chance of occurring at least once in 30 years, which is far from negligible for a mortgage of that length.<br><br>For earthquakes, Eurocode 8 defines the <strong>reference acceleration</strong> of a zone for a return period of <strong>475 years</strong>, that is, a 10% probability of exceedance in 50 years (the conventional design life of a building). The hazard maps in French <strong>PPRs</strong> (risk prevention plans) combine a probabilistic reference scenario (often the 100-year event) with the available historical and geomorphological data to delimit low, medium and high hazard zones that determine building rules.",
+            "quiz": [
+              {
+                "q": "What is the approximate probability that a flood with a 100-year return period will occur at least once in 30 years?",
+                "opts": [
+                  "About 26%",
+                  "About 100%",
+                  "About 3%",
+                  "About 50%"
+                ],
+                "c": 0,
+                "e": "With P = 1 − (1 − 1/100)³⁰ ≈ 1 − 0.74 ≈ 0.26, or about 26%. A 100-year return period does not mean 'one event exactly every 100 years' but an annual probability of 1%."
+              },
+              {
+                "q": "Under Eurocode 8, the reference seismic acceleration of a zone corresponds to a return period of:",
+                "opts": [
+                  "50 years",
+                  "475 years",
+                  "1,000 years",
+                  "100 years"
+                ],
+                "c": 1,
+                "e": "Eurocode 8 uses a 475-year return period for the reference acceleration, equivalent to a 10% probability of exceedance in 50 years, the conventional design life of an ordinary building."
+              },
+              {
+                "q": "What is a probabilistic hazard map used in a French PPR mainly based on?",
+                "opts": [
+                  "The average property price in the area concerned",
+                  "Only the soil colour observed by satellite",
+                  "A statistical reference scenario (for example the 100-year event) combined with available historical and geomorphological data",
+                  "Only expert opinion, with no historical data"
+                ],
+                "c": 2,
+                "e": "PPR hazard maps combine a probabilistic reference scenario (e.g. the 100-year flood) with analysis of past events and geomorphological evidence to delimit low, medium and high hazard zones."
               }
             ]
           },
@@ -1332,6 +1839,45 @@ window.COURSES_EN = [
                 "e": "Once approved, a PPR is directly enforceable: it can legally justify refusing a building permit or impose specific technical requirements."
               }
             ]
+          },
+          {
+            "title": "Geotechnics and Soil Investigation",
+            "content": "<strong>Geotechnics</strong> studies the mechanical behavior of soils and rocks for construction. The <strong>G1</strong> mission (preliminary study) precedes G2 (design), G3 (construction monitoring) under the French NF P 94-500 standard. Key tests: the <strong>SPT</strong> (Standard Penetration Test, N blows per 30 cm, correlated with sand strength), the <strong>Ménard pressuremeter</strong> (modulus EM and limit pressure pL for foundations), and the <strong>CPT/CPTU</strong> (static cone penetrometer, continuous profile). <strong>Terzaghi's consolidation theory</strong> describes the delayed settlement of clays under load. <strong>Liquefaction</strong> of saturated sands during an earthquake eliminates effective stress and destroys shear strength.",
+            "quiz": [
+              {
+                "q": "Terzaghi's consolidation theory describes:",
+                "opts": [
+                  "The instantaneous strength of a clay under load",
+                  "The delayed settlement of a saturated clay due to the progressive dissipation of excess pore pressure",
+                  "The liquefaction of sands during an earthquake",
+                  "The swelling of smectitic clays upon rewetting"
+                ],
+                "c": 1,
+                "e": "Consolidation (Terzaghi, 1923) is the progressive transfer of load from pore water to the solid skeleton. In a low-permeability clay, this process can take years or even decades."
+              },
+              {
+                "q": "The factor of safety (FS) of a slope is:",
+                "opts": [
+                  "Always equal to 2 for natural terrain",
+                  "The ratio of resisting forces to driving forces — FS < 1 = failure, FS > 1.3 = stable depending on the application",
+                  "The shear strength of the rock in MPa",
+                  "The percentage of clay in the soil"
+                ],
+                "c": 1,
+                "e": "FS = available shear strength / mobilized shear stress. FS = 1: limit-equilibrium state. FS = 1.3 is generally required for road embankments; FS = 1.5 for dams."
+              },
+              {
+                "q": "The RQD index measures:",
+                "opts": [
+                  "The compressive strength of rocks",
+                  "The quality of the rock mass: % of core pieces > 10 cm over the drilled length",
+                  "The porosity of the rock",
+                  "The water content of the soil"
+                ],
+                "c": 1,
+                "e": "RQD (Deere, 1963): 0–25% = very poor, 25–50% = poor, 50–75% = fair, 75–90% = good, 90–100% = excellent. Used in the RMR and Q classifications to design support systems for underground structures."
+              }
+            ]
           }
         ]
       },
@@ -1340,41 +1886,80 @@ window.COURSES_EN = [
         "icon": "🔴",
         "sections": [
           {
-            "title": "Topography, GIS, and Hazard Mapping",
-            "content": "<strong>Digital topography</strong> (national LiDAR, 1 m resolution, >5 points/m²) reveals micro-relief hidden beneath vegetation — old landslides, faults, karst dolines. <strong>Bare-earth LiDAR</strong> has revolutionized hazard mapping by identifying thousands of previously unmapped dormant landslides. <strong>InSAR</strong> (Sentinel-1 radar interferometry) measures surface deformation with a sensitivity of a few mm/year across millions of pixels simultaneously. In France, the seismic hazard map (<strong>PS92 zoning</strong>, later EC8, zones 1 to 5) classifies the territory according to the design ground acceleration ag. <strong>Hydraulic modeling</strong> (HEC-RAS 2D) simulates floods for flood risk prevention plans (PPRi).",
+            "title": "Seismic microzonation and site effects",
+            "content": "The same earthquake can cause very different damage depending on local geology: this is the <strong>site effect</strong>. The impedance contrast between soft sediments and bedrock amplifies and prolongs shaking. The resonance frequency of a soft layer is estimated with the quarter-wavelength approximation: <strong>f₀ = Vs / (4H)</strong>, where Vs is the shear-wave velocity and H the layer thickness. Shaking from the 1985 Mexico City earthquake (M 8.1), whose epicentre was ~400 km away, was amplified by a factor of 4 to 5 in the lake clays beneath the city centre, selectively destroying buildings whose natural frequency matched that of the ground.<br><br>To map these effects without waiting for an earthquake, the <strong>H/V</strong> method uses ambient seismic noise to estimate f₀ at any point. <strong>Seismic microzonation</strong> combines these response classes, defined by Eurocode 8's <strong>Vs30</strong> (average velocity over the top 30 metres, classes A to E), with the regional hazard to produce an amplification map that locally calibrates design spectra.",
             "quiz": [
               {
-                "q": "Bare-earth LiDAR is revolutionizing hazard mapping because:",
+                "q": "What is a site effect in seismology?",
                 "opts": [
-                  "It measures the chemical composition of the soil",
-                  "It reveals topography beneath vegetation at 1 m resolution, identifying old landslides and hidden geological structures",
-                  "It entirely replaces geotechnical studies",
-                  "It measures only floods"
+                  "A drilling technique used in oil exploration",
+                  "A method of earthquake retrofitting for existing buildings",
+                  "A phenomenon that occurs only at the exact location of the epicentre",
+                  "A change in the amplitude and duration of shaking caused by local geology (soft sediments versus bedrock)"
                 ],
-                "c": 1,
-                "e": "The national LiDAR survey (IGN, >5 pts/m²) has made it possible to identify thousands of dormant landslides in France that are not visible in satellite imagery or under forest cover. Combined with InSAR, it reveals active deformation at the millimeter-per-year scale."
+                "c": 3,
+                "e": "A site effect is the amplification and prolongation of seismic shaking caused by the impedance contrast between soft surface sediments and the underlying bedrock, regardless of distance from the epicentre."
               },
               {
-                "q": "Sentinel-1 InSAR measures ground deformation with a sensitivity of:",
+                "q": "Why did the 1985 Mexico City earthquake cause selective destruction about 400 km from its epicentre?",
                 "opts": [
-                  "±10 m",
-                  "±1 m",
-                  "A few mm/year",
-                  "±10 cm (standard GPS level)"
+                  "Because all the buildings in the city had the same natural frequency",
+                  "Because the lake clays beneath the city centre amplified shaking by a factor of 4 to 5, in resonance with certain buildings",
+                  "Because the earthquake generated a tsunami that reached the city",
+                  "Because the epicentre gradually moved towards the capital"
+                ],
+                "c": 1,
+                "e": "The impedance contrast between the soft lake clays and the bedrock strongly amplified the shaking, and damage was concentrated in buildings whose natural frequency matched the resonance frequency of the ground."
+              },
+              {
+                "q": "What does the H/V (Horizontal-to-Vertical Spectral Ratio) method used in seismic microzonation measure?",
+                "opts": [
+                  "The resonance frequency of the ground from ambient seismic noise, without waiting for an earthquake",
+                  "The depth of the earthquake focus in kilometres",
+                  "The mechanical strength of the buildings' reinforced concrete",
+                  "The exact magnitude of the next expected earthquake"
+                ],
+                "c": 0,
+                "e": "The H/V method uses ambient vibrations (background noise) to estimate a site's resonance frequency f₀, so site effects can be mapped without recording an actual earthquake."
+              }
+            ]
+          },
+          {
+            "title": "Mapping ground movements and clay shrink-swell in French risk prevention plans",
+            "content": "The French method for mapping ground movements in <strong>PPRs</strong> (risk prevention plans) combines three approaches: a <strong>historical inventory</strong> of past events (the national BDMvt database), <strong>geomorphological analysis</strong> (using aerial photographs and LiDAR data to identify the scars, benches and bulges left by old landslides) and <strong>geotechnical modelling</strong>, which calculates the factor of safety of a slope from its geometry, the mechanical properties of the ground and groundwater conditions, to produce low, medium and high hazard zones.<br><br><strong>Clay shrink-swell</strong> (RGA in French) is by itself the leading item of natural disaster compensation in France apart from flooding, with more than 10 billion euros in cumulative claims since 1989. Its map, produced by the French geological survey (BRGM), combines <strong>clay mineralogy</strong> (the proportion of swelling clays such as smectite) with exposure to alternating dry and wet cycles to establish a low, medium or high hazard level. Since 2020, under the ELAN law, selling building land or building a detached house in a medium or high hazard zone requires a geotechnical study (the French G1 then G2 assignments), so that foundation depth can be adapted to the expected ground movement.",
+            "quiz": [
+              {
+                "q": "Which three approaches does the French method for mapping ground movements in PPRs rely on?",
+                "opts": [
+                  "Very high resolution satellite imagery alone",
+                  "Only numerical modelling by artificial intelligence",
+                  "A historical inventory, geomorphological analysis and geotechnical modelling of the factor of safety",
+                  "Only accounts from local residents, with no instrumental data"
                 ],
                 "c": 2,
-                "e": "SAR interferometry (phase difference between 2 satellite passes 6–12 days apart) detects displacements of a few millimeters — enabling monitoring of active landslides, subsidence, and volcanic activity."
+                "e": "The method combines recorded past events (BDMvt), geomorphological reading of the terrain (aerial photographs, LiDAR) and geotechnical stability calculations to produce reliable hazard zoning."
               },
               {
-                "q": "The EC8 (Eurocode 8) seismic zoning in France classifies the territory into:",
+                "q": "Why is clay shrink-swell considered the leading item of natural disaster compensation in France apart from flooding?",
                 "opts": [
-                  "2 zones (seismic / non-seismic)",
-                  "5 zones (1 = very low to 5 = high) based on the design ground acceleration ag for earthquake-resistant construction",
-                  "10 risk levels calibrated on historical earthquakes",
-                  "Zones by département with no intensity gradient"
+                  "Because it always causes the total collapse of the buildings affected",
+                  "Because it affects only a very small number of isolated municipalities",
+                  "Because it has generated more than 10 billion euros in cumulative claims since 1989, as swelling clays go through alternating dry and wet cycles",
+                  "Because no insurance covers it, which artificially inflates the statistics"
                 ],
-                "c": 1,
-                "e": "EC8 zones (ag from 0.4 m/s² in zone 1 to >3.0 m/s² in zone 5) govern the earthquake-resistant building codes — the Antilles (zone 5), the Alps, and the Pyrenees (zones 3–4) are the most exposed areas of France."
+                "c": 2,
+                "e": "Clay shrink-swell damages foundations through differential ground movement as clays shrink (drought) and swell (moisture). It is a diffuse but very costly phenomenon nationally: more than 10 billion euros since 1989."
+              },
+              {
+                "q": "Since 2020, under France's ELAN law, what is required to build a detached house in a medium or high clay shrink-swell hazard zone?",
+                "opts": [
+                  "Special authorisation from the Ministry of the Environment",
+                  "Nothing can be built: construction is banned in these zones",
+                  "A prior geotechnical study (G1 then G2 assignments) to adapt foundation depth",
+                  "The exclusive use of wooden foundations"
+                ],
+                "c": 2,
+                "e": "Since 2020, the ELAN law has required a geotechnical study before a detached house is built, or building land sold, in a medium or high clay hazard zone, so that foundation design can be adapted to local risk."
               }
             ]
           },
@@ -1414,6 +1999,45 @@ window.COURSES_EN = [
                 ],
                 "c": 1,
                 "e": "Risk results from the combination of hazard × vulnerability × exposed assets: for the same seismic hazard, a country with poorly built structures and high population density will suffer far heavier consequences than one with strict earthquake-resistant codes."
+              }
+            ]
+          },
+          {
+            "title": "Topography, GIS, and Hazard Mapping",
+            "content": "<strong>Digital topography</strong> (national LiDAR, 1 m resolution, >5 points/m²) reveals micro-relief hidden beneath vegetation — old landslides, faults, karst dolines. <strong>Bare-earth LiDAR</strong> has revolutionized hazard mapping by identifying thousands of previously unmapped dormant landslides. <strong>InSAR</strong> (Sentinel-1 radar interferometry) measures surface deformation with a sensitivity of a few mm/year across millions of pixels simultaneously. In France, the seismic hazard map (<strong>PS92 zoning</strong>, later EC8, zones 1 to 5) classifies the territory according to the design ground acceleration ag. <strong>Hydraulic modeling</strong> (HEC-RAS 2D) simulates floods for flood risk prevention plans (PPRi).",
+            "quiz": [
+              {
+                "q": "Bare-earth LiDAR is revolutionizing hazard mapping because:",
+                "opts": [
+                  "It measures the chemical composition of the soil",
+                  "It reveals topography beneath vegetation at 1 m resolution, identifying old landslides and hidden geological structures",
+                  "It entirely replaces geotechnical studies",
+                  "It measures only floods"
+                ],
+                "c": 1,
+                "e": "The national LiDAR survey (IGN, >5 pts/m²) has made it possible to identify thousands of dormant landslides in France that are not visible in satellite imagery or under forest cover. Combined with InSAR, it reveals active deformation at the millimeter-per-year scale."
+              },
+              {
+                "q": "Sentinel-1 InSAR measures ground deformation with a sensitivity of:",
+                "opts": [
+                  "±10 m",
+                  "±1 m",
+                  "A few mm/year",
+                  "±10 cm (standard GPS level)"
+                ],
+                "c": 2,
+                "e": "SAR interferometry (phase difference between 2 satellite passes 6–12 days apart) detects displacements of a few millimeters — enabling monitoring of active landslides, subsidence, and volcanic activity."
+              },
+              {
+                "q": "The EC8 (Eurocode 8) seismic zoning in France classifies the territory into:",
+                "opts": [
+                  "2 zones (seismic / non-seismic)",
+                  "5 zones (1 = very low to 5 = high) based on the design ground acceleration ag for earthquake-resistant construction",
+                  "10 risk levels calibrated on historical earthquakes",
+                  "Zones by département with no intensity gradient"
+                ],
+                "c": 1,
+                "e": "EC8 zones (ag from 0.4 m/s² in zone 1 to >3.0 m/s² in zone 5) govern the earthquake-resistant building codes — the Antilles (zone 5), the Alps, and the Pyrenees (zones 3–4) are the most exposed areas of France."
               }
             ]
           }
@@ -3366,340 +3990,340 @@ window.COURSES_EN = [
     "id": "hydrogeologie",
     "icon": "💧",
     "color": "#1565c0",
-    "title": "Hydrogéologie",
-    "desc": "Écoulements souterrains, loi de Darcy, essais de pompage et protection des captages : comprendre et gérer la ressource en eau souterraine",
+    "title": "Hydrogeology",
+    "desc": "Groundwater flow, Darcy's law, pumping tests and wellhead protection: understanding and managing groundwater resources",
     "modules": [
       {
-        "level": "Découverte",
+        "level": "Discovery",
         "icon": "🟢",
         "sections": [
           {
-            "title": "Qu'est-ce qu'un aquifère ?",
-            "content": "Sous nos pieds, la roche et le sol contiennent souvent de l'eau : c'est ce qu'on appelle un <strong>aquifère</strong>, une couche capable de stocker de l'eau dans ses pores ou ses fissures et de la laisser circuler. La première nappe rencontrée sous la surface s'appelle la <strong>nappe phréatique</strong>. Sa limite supérieure est la surface libre : au-dessus, le sol contient à la fois de l'air et de l'eau, c'est la zone non saturée ; au-dessous, tous les vides sont remplis d'eau, c'est la zone saturée. Cette eau ne vient pas de nulle part : dans le <strong>cycle de l'eau</strong>, une partie de la pluie s'infiltre lentement à travers le sol jusqu'à atteindre la nappe, un processus appelé <strong>recharge</strong>. C'est cette réserve souterraine, invisible mais immense, qui alimente les puits, les sources naturelles et une grande partie de l'eau potable consommée dans le monde.",
+            "title": "What is an aquifer?",
+            "content": "Beneath our feet, rock and soil often contain water. An <strong>aquifer</strong> is a layer able to store water in its pores or fractures and let it flow. The first body of groundwater met below the surface is called the <strong>unconfined groundwater</strong>, and its upper limit is the water table. Above it, the soil contains both air and water: this is the unsaturated zone. Below it, every void is filled with water: this is the saturated zone. This water does not come from nowhere. In the <strong>water cycle</strong>, part of the rain slowly infiltrates through the soil until it reaches the groundwater, a process called <strong>recharge</strong>. This underground reserve, invisible but immense, feeds wells, natural springs and much of the world's drinking water.",
             "quiz": [
               {
-                "q": "Qu'appelle-t-on un aquifère ?",
+                "q": "What is an aquifer?",
                 "opts": [
-                  "Un lac souterrain entièrement vide entre deux couches de roche imperméable",
-                  "Une rivière qui coule uniquement sous la surface du sol",
-                  "Une couche de roche ou de sol capable de stocker de l'eau et de la laisser circuler",
-                  "Un réservoir artificiel construit pour stocker l'eau potable"
+                  "A completely empty underground lake between two impermeable rock layers",
+                  "A river that flows only beneath the ground surface",
+                  "A layer of rock or soil able to store water and let it flow",
+                  "An artificial reservoir built to store drinking water"
                 ],
                 "c": 2,
-                "e": "Un aquifère est une formation géologique (sable, grès, calcaire fracturé...) dont les pores ou les fissures sont suffisamment nombreux et connectés pour stocker de l'eau et permettre son écoulement, contrairement à une roche imperméable."
+                "e": "An aquifer is a geological formation (sand, sandstone, fractured limestone, etc.) whose pores or fractures are numerous and connected enough to store water and let it flow, unlike an impermeable rock."
               },
               {
-                "q": "Que représente la surface libre de la nappe phréatique ?",
+                "q": "What does the water table represent?",
                 "opts": [
-                  "La quantité totale d'eau douce disponible sur un continent",
-                  "La profondeur maximale à laquelle un puits peut être creusé",
-                  "La couche de roche imperméable qui empêche toute infiltration",
-                  "La limite supérieure de la zone saturée en eau, sous laquelle tous les vides sont remplis d'eau"
+                  "The total amount of fresh water available on a continent",
+                  "The maximum depth to which a well can be dug",
+                  "The impermeable rock layer that prevents any infiltration",
+                  "The upper limit of the saturated zone, below which every void is filled with water"
                 ],
                 "c": 3,
-                "e": "Au-dessus de la surface libre, le sol contient de l'air et de l'eau (zone non saturée) ; au-dessous, tous les vides sont remplis d'eau (zone saturée). C'est cette limite que touche un puits qui commence à donner de l'eau."
+                "e": "Above the water table, the soil contains air and water (unsaturated zone); below it, every void is filled with water (saturated zone). This is the limit a well reaches when it starts to yield water."
               },
               {
-                "q": "Comment l'eau de pluie rejoint-elle généralement une nappe souterraine ?",
+                "q": "How does rainwater generally reach groundwater?",
                 "opts": [
-                  "Elle rejoint directement la nappe uniquement par les cours d'eau de surface",
-                  "Elle ruisselle toujours vers la mer sans jamais s'infiltrer dans le sol",
-                  "Elle s'infiltre lentement à travers le sol jusqu'à atteindre la nappe, lors de la recharge",
-                  "Elle s'évapore systématiquement avant de pouvoir atteindre le sous-sol"
+                  "It reaches groundwater directly, and only through surface streams",
+                  "It always runs off to the sea without ever infiltrating the soil",
+                  "It slowly infiltrates through the soil until it reaches the groundwater, during recharge",
+                  "It always evaporates before it can reach the ground below"
                 ],
                 "c": 2,
-                "e": "La recharge correspond à l'infiltration lente d'une partie des précipitations à travers le sol et la zone non saturée ; c'est ce mécanisme, réparti sur l'ensemble du territoire, qui renouvelle en permanence les réserves souterraines."
+                "e": "Recharge is the slow infiltration of part of the precipitation through the soil and the unsaturated zone. This mechanism, spread over the whole land surface, continually renews underground reserves."
               }
             ]
           },
           {
-            "title": "Le cycle de l'eau et la recharge des nappes",
-            "content": "Le <strong>cycle de l'eau</strong> décrit le mouvement continu de l'eau entre l'atmosphère, la surface et le sous-sol. Une partie des précipitations ruisselle vers les rivières, une autre s'évapore ou est absorbée par les plantes (évapotranspiration), et une dernière partie s'<strong>infiltre</strong> dans le sol pour rejoindre, en profondeur, la <strong>nappe d'eau souterraine</strong> — c'est la <strong>recharge</strong>. Cette part infiltrée dépend fortement de la nature du sol (perméable ou imperméable), de la pente du terrain, de la végétation et de l'intensité des pluies. Une nappe se recharge donc lentement, souvent sur plusieurs mois voire plusieurs années entre la pluie et son arrivée effective dans l'aquifère, ce qui explique l'inertie caractéristique des ressources en eau souterraine face aux sécheresses ou aux pluies exceptionnelles.",
+            "title": "The water cycle and groundwater recharge",
+            "content": "The <strong>water cycle</strong> describes the continuous movement of water between the atmosphere, the surface and the ground below. Part of the precipitation runs off into rivers, another part evaporates or is taken up by plants (evapotranspiration), and a final part <strong>infiltrates</strong> the soil and reaches <strong>groundwater</strong> at depth: this is <strong>recharge</strong>. How much infiltrates depends strongly on the soil type (permeable or impermeable), the slope of the land, the vegetation and the intensity of the rain. Groundwater therefore recharges slowly, often taking several months or even years between rainfall and its actual arrival in the aquifer, which explains the characteristic inertia of groundwater resources in the face of droughts or exceptional rainfall.",
             "quiz": [
               {
-                "q": "Que désigne la 'recharge' d'une nappe d'eau souterraine ?",
+                "q": "What does groundwater 'recharge' mean?",
                 "opts": [
-                  "Le pompage de l'eau pour l'irrigation",
-                  "L'infiltration de l'eau de pluie qui rejoint la nappe en profondeur",
-                  "L'évaporation de l'eau de surface",
-                  "La pollution progressive de l'aquifère"
+                  "Pumping water for irrigation",
+                  "Infiltration of rainwater that reaches the groundwater at depth",
+                  "Evaporation of surface water",
+                  "Gradual pollution of the aquifer"
                 ],
                 "c": 1,
-                "e": "La recharge correspond à la part des précipitations qui s'infiltre à travers le sol et atteint la nappe souterraine, réalimentant ainsi le réservoir en eau."
+                "e": "Recharge is the part of the precipitation that infiltrates through the soil and reaches the groundwater, replenishing the reservoir."
               },
               {
-                "q": "De quoi dépend principalement la part des précipitations qui s'infiltre dans le sol ?",
+                "q": "What does the share of precipitation that infiltrates the soil mainly depend on?",
                 "opts": [
-                  "Uniquement de la température de l'air",
-                  "De la nature du sol, de la pente, de la végétation et de l'intensité des pluies",
-                  "Uniquement de la couleur du sol",
-                  "De la position géographique par rapport à l'équateur uniquement"
+                  "Only the air temperature",
+                  "Soil type, slope, vegetation and rainfall intensity",
+                  "Only the colour of the soil",
+                  "Only the geographical position relative to the equator"
                 ],
                 "c": 1,
-                "e": "L'infiltration dépend de plusieurs facteurs combinés : perméabilité du sol, pente du terrain, couverture végétale et intensité des précipitations — un sol imperméable ou une pluie très intense favorisent plutôt le ruissellement."
+                "e": "Infiltration depends on several factors combined: soil permeability, slope, plant cover and rainfall intensity. An impermeable soil or very intense rain favours runoff instead."
               },
               {
-                "q": "Pourquoi les nappes souterraines réagissent-elles avec un temps de retard aux sécheresses ou aux fortes pluies ?",
+                "q": "Why does groundwater respond to droughts or heavy rain with a time lag?",
                 "opts": [
-                  "Parce que l'eau souterraine ne bouge jamais",
-                  "Parce que l'infiltration et le trajet de l'eau vers la nappe prennent du temps, parfois plusieurs mois à plusieurs années",
-                  "Parce que les nappes sont totalement indépendantes du climat",
-                  "Parce que la recharge se produit instantanément, sans aucun délai"
+                  "Because groundwater never moves",
+                  "Because infiltration and the water's journey to the aquifer take time, sometimes several months to several years",
+                  "Because groundwater is completely independent of climate",
+                  "Because recharge happens instantly, with no delay"
                 ],
                 "c": 1,
-                "e": "L'eau infiltrée met du temps à traverser la zone non saturée avant d'atteindre la nappe : ce délai, qui peut s'étendre sur plusieurs mois ou années, donne aux ressources souterraines une inertie caractéristique face aux variations climatiques."
+                "e": "Infiltrated water takes time to cross the unsaturated zone before reaching the groundwater. This delay, which can last months or years, gives groundwater resources their characteristic inertia in the face of climate variations."
               }
             ]
           }
         ]
       },
       {
-        "level": "Lycée / Prépa",
+        "level": "High School / Prep",
         "icon": "🔵",
         "sections": [
           {
-            "title": "Aquifères libres, captifs et perchés",
-            "content": "Tous les aquifères ne se comportent pas de la même façon. Un <strong>aquifère libre</strong> (ou phréatique) a sa surface supérieure directement en contact avec l'air à travers le sol : c'est le cas le plus courant, celui des nappes peu profondes. Un <strong>aquifère captif</strong> est au contraire coincé entre deux couches imperméables et reste sous pression ; un forage qui l'atteint peut voir l'eau y remonter, parfois jaillir seule si la pression est suffisante. Un <strong>aquifère perché</strong> désigne une petite poche d'eau retenue temporairement par une lentille imperméable, au-dessus de la nappe principale. Ces trois types partagent deux propriétés essentielles mais bien distinctes : la <strong>porosité</strong>, qui mesure le volume de vides pouvant stocker de l'eau, et la <strong>perméabilité</strong>, qui mesure la facilité avec laquelle cette eau peut circuler à travers la roche. Une argile est ainsi très poreuse mais peu perméable, tandis qu'un gravier est moins poreux mais bien plus perméable.",
+            "title": "Unconfined, confined and perched aquifers",
+            "content": "Not all aquifers behave in the same way. In an <strong>unconfined aquifer</strong> (or water-table aquifer), the upper surface is in contact with the air through the soil: this is the most common case, that of shallow groundwater. A <strong>confined aquifer</strong>, by contrast, is trapped between two impermeable layers and remains under pressure. In a borehole that reaches it, water may rise, and sometimes even flow out unaided if the pressure is high enough. A <strong>perched aquifer</strong> is a small pocket of water held temporarily by an impermeable lens above the main groundwater body. All three types share two essential but quite distinct properties: <strong>porosity</strong>, which measures the volume of voids that can store water, and <strong>permeability</strong>, which measures how easily that water can flow through the rock. Clay is thus very porous but barely permeable, whereas gravel is less porous but far more permeable.",
             "quiz": [
               {
-                "q": "Qu'est-ce qui distingue un aquifère captif d'un aquifère libre ?",
+                "q": "What distinguishes a confined aquifer from an unconfined aquifer?",
                 "opts": [
-                  "L'aquifère captif se trouve toujours à moins de cinq mètres de profondeur",
-                  "L'aquifère captif ne peut être exploité que par des sources naturelles en surface",
-                  "L'aquifère captif ne peut jamais contenir d'eau douce potable",
-                  "L'aquifère captif est emprisonné sous pression entre deux couches imperméables, contrairement à l'aquifère libre"
+                  "A confined aquifer is always less than five metres deep",
+                  "A confined aquifer can be tapped only through natural surface springs",
+                  "A confined aquifer can never contain fresh drinking water",
+                  "A confined aquifer is trapped under pressure between two impermeable layers, unlike an unconfined aquifer"
                 ],
                 "c": 3,
-                "e": "Un aquifère libre a sa surface en contact avec l'air à travers le sol, alors qu'un aquifère captif est coincé entre deux couches imperméables et reste sous pression, ce qui peut le rendre artésien lors d'un forage."
+                "e": "The surface of an unconfined aquifer is in contact with the air through the soil, whereas a confined aquifer is trapped between two impermeable layers and stays under pressure, which can make it artesian when drilled."
               },
               {
-                "q": "Un aquifère perché se caractérise par quoi ?",
+                "q": "What characterises a perched aquifer?",
                 "opts": [
-                  "Une lentille imperméable qui retient temporairement une poche d'eau au-dessus de la nappe principale",
-                  "Une nappe unique qui s'étend uniformément sur plusieurs centaines de kilomètres",
-                  "Un aquifère qui n'existe qu'en haute montagne, au-dessus de deux mille mètres",
-                  "Une couche rocheuse totalement imperméable qui ne contient jamais d'eau"
+                  "An impermeable lens that temporarily holds a pocket of water above the main groundwater body",
+                  "A single body of groundwater extending uniformly over hundreds of kilometres",
+                  "An aquifer that exists only in high mountains, above two thousand metres",
+                  "A totally impermeable rock layer that never contains water"
                 ],
                 "c": 0,
-                "e": "Une lentille imperméable de faible extension peut retenir localement une poche d'eau au-dessus du niveau de la nappe principale : c'est un aquifère perché, souvent temporaire et de faible volume."
+                "e": "An impermeable lens of limited extent can hold a local pocket of water above the main groundwater level: this is a perched aquifer, often temporary and small in volume."
               },
               {
-                "q": "Quelle est la différence fondamentale entre porosité et perméabilité ?",
+                "q": "What is the fundamental difference between porosity and permeability?",
                 "opts": [
-                  "La porosité mesure le volume de vides pouvant stocker l'eau, la perméabilité mesure la facilité de circulation de cette eau",
-                  "La porosité et la perméabilité désignent exactement la même propriété physique du matériau",
-                  "La porosité ne s'applique qu'aux roches dures, la perméabilité uniquement aux sols meubles",
-                  "La porosité mesure la vitesse d'écoulement, la perméabilité mesure le volume d'eau stocké"
+                  "Porosity measures the volume of voids that can store water, permeability measures how easily that water flows",
+                  "Porosity and permeability are exactly the same physical property of the material",
+                  "Porosity applies only to hard rocks, permeability only to loose soils",
+                  "Porosity measures flow velocity, permeability measures the volume of water stored"
                 ],
                 "c": 0,
-                "e": "Une argile a une porosité élevée (beaucoup de vides) mais une perméabilité très faible car ces vides sont mal connectés ; un gravier a l'inverse une porosité plus modeste mais une excellente perméabilité, l'eau y circulant facilement."
+                "e": "Clay has high porosity (many voids) but very low permeability because water can barely move through its tiny, poorly connected pores. Gravel, conversely, has more modest porosity but excellent permeability, and water flows through it easily."
               }
             ]
           },
           {
-            "title": "Puits, rabattement et sources",
-            "content": "Quand on pompe de l'eau dans un puits, le niveau de la nappe baisse localement autour de l'ouvrage : c'est le <strong>rabattement</strong>, qui dessine un entonnoir invisible appelé cône de dépression. Plus le pompage est intense, plus ce cône s'élargit et s'approfondit, jusqu'à atteindre un équilibre entre l'eau prélevée et l'eau apportée par l'aquifère environnant. Une <strong>source</strong> fonctionne à l'inverse d'un puits : c'est un point où l'eau souterraine émerge naturellement à la surface, parce que la nappe rencontre une topographie qui l'oblige à ressortir, par exemple au contact entre une roche perméable et une couche imperméable sous-jacente. Sur un versant, l'alignement de plusieurs sources à la même altitude trahit souvent une limite géologique invisible autrement.",
+            "title": "Wells, drawdown and springs",
+            "content": "When water is pumped from a well, the groundwater level falls locally around it: this is <strong>drawdown</strong>, which forms an invisible funnel called the cone of depression. The more intense the pumping, the wider and deeper the cone becomes, until a balance is reached between the water withdrawn and the water supplied by the surrounding aquifer. A <strong>spring</strong> works the opposite way to a well: it is a point where groundwater emerges naturally at the surface because it meets topography that forces it out, for example at the contact between a permeable rock and an underlying impermeable layer. On a hillside, several springs lined up at the same elevation often reveal a geological boundary that would otherwise be invisible.",
             "quiz": [
               {
-                "q": "Qu'appelle-t-on le rabattement d'un puits en cours de pompage ?",
+                "q": "What is drawdown in a well being pumped?",
                 "opts": [
-                  "La baisse locale du niveau de la nappe autour du puits, formant un cône de dépression",
-                  "La quantité totale d'eau extraite depuis la mise en service du puits",
-                  "La profondeur totale du forage jusqu'à la roche imperméable sous-jacente",
-                  "La remontée du niveau d'eau dans le puits après l'arrêt du pompage"
+                  "The local fall in groundwater level around the well, forming a cone of depression",
+                  "The total amount of water extracted since the well came into service",
+                  "The total depth of the borehole down to the underlying impermeable rock",
+                  "The rise in water level in the well after pumping stops"
                 ],
                 "c": 0,
-                "e": "Le pompage fait baisser localement le niveau piézométrique autour de l'ouvrage, dessinant un cône de dépression dont l'ampleur dépend du débit prélevé et des propriétés de l'aquifère."
+                "e": "Pumping locally lowers the groundwater level around the well, forming a cone of depression whose size depends on the pumping rate and the properties of the aquifer."
               },
               {
-                "q": "Comment se forme le plus souvent une source naturelle ?",
+                "q": "How does a natural spring most often form?",
                 "opts": [
-                  "Là où l'eau souterraine rencontre une topographie ou un contact géologique qui l'oblige à ressortir en surface",
-                  "Uniquement au sommet des montagnes, là où la pression atmosphérique est la plus faible",
-                  "Exclusivement le long des failles actives au moment précis d'un séisme",
-                  "Par évaporation de l'eau de pluie qui retomberait ensuite sous forme liquide au même endroit"
+                  "Where groundwater meets topography or a geological contact that forces it out at the surface",
+                  "Only at mountain summits, where atmospheric pressure is lowest",
+                  "Exclusively along active faults at the exact moment of an earthquake",
+                  "By evaporation of rainwater that then falls back as liquid in the same place"
                 ],
                 "c": 0,
-                "e": "Une source apparaît souvent au contact entre une roche perméable et une couche imperméable sous-jacente, ou lorsque la topographie recoupe le niveau de la nappe, forçant l'eau souterraine à émerger."
+                "e": "A spring often appears at the contact between a permeable rock and an underlying impermeable layer, or where the land surface intersects the water table, forcing groundwater to emerge."
               },
               {
-                "q": "Que se passe-t-il généralement si l'on augmente fortement le débit de pompage d'un puits ?",
+                "q": "What generally happens if the pumping rate of a well is greatly increased?",
                 "opts": [
-                  "Aucun changement n'est jamais observable sur le niveau piézométrique environnant",
-                  "Le niveau de la nappe remonte immédiatement tout autour du puits concerné",
-                  "La perméabilité de l'aquifère augmente proportionnellement au débit prélevé",
-                  "Le cône de dépression s'élargit et s'approfondit jusqu'à un nouvel équilibre avec l'aquifère environnant"
+                  "No change can ever be observed in the surrounding groundwater level",
+                  "The groundwater level immediately rises all around the well",
+                  "The permeability of the aquifer increases in proportion to the pumping rate",
+                  "The cone of depression widens and deepens until a new balance with the surrounding aquifer is reached"
                 ],
                 "c": 3,
-                "e": "Un débit plus élevé accentue le déséquilibre entre l'eau prélevée et l'eau apportée par l'aquifère : le cône de dépression s'étend, en surface comme en profondeur, jusqu'à ce qu'un nouvel équilibre s'installe."
+                "e": "A higher rate increases the imbalance between the water withdrawn and the water supplied by the aquifer. The cone of depression spreads outwards and downwards until a new balance is established."
               }
             ]
           }
         ]
       },
       {
-        "level": "Licence",
+        "level": "Bachelor's",
         "icon": "🟠",
         "sections": [
           {
-            "title": "La loi de Darcy : calculer un débit souterrain",
-            "content": "La <strong>loi de Darcy</strong>, établie en 1856 par l'ingénieur Henry Darcy en étudant les fontaines de Dijon, relie le débit d'un écoulement souterrain aux propriétés du milieu qu'il traverse : Q = -K × A × (dh/dl). Le débit Q dépend de la <strong>conductivité hydraulique</strong> K du matériau (grande pour un gravier, très faible pour une argile), de la section A traversée par l'écoulement et du <strong>gradient hydraulique</strong> dh/dl, c'est-à-dire de la pente de la nappe entre deux points. Le signe négatif rappelle simplement que l'eau s'écoule des charges hydrauliques élevées vers les charges plus faibles, jamais l'inverse. Pour un aquifère d'épaisseur saturée b, on définit la <strong>transmissivité</strong> T = K × b, qui représente le débit que peut transmettre toute l'épaisseur de l'aquifère pour un gradient donné : c'est cette grandeur que les hydrogéologues mesurent réellement sur le terrain, car elle intègre à la fois la nature de la roche et sa géométrie réelle.",
+            "title": "Darcy's law: calculating groundwater flow",
+            "content": "<strong>Darcy's law</strong>, established in 1856 by the engineer Henry Darcy while working on the public fountains of Dijon, relates groundwater flow to the properties of the medium it crosses: Q = -K × A × (dh/dl). The flow rate Q depends on the <strong>hydraulic conductivity</strong> K of the material (high for gravel, very low for clay), on the cross-sectional area A of the flow and on the <strong>hydraulic gradient</strong> dh/dl, that is, the slope of the water table between two points. The minus sign simply indicates that water flows from high to low hydraulic head, never the reverse. For an aquifer of saturated thickness b, <strong>transmissivity</strong> is defined as T = K × b. It represents the flow that the full thickness of the aquifer can transmit, per unit width, for a unit gradient. This is the quantity hydrogeologists actually determine in the field, because it takes into account both the nature of the rock and its real geometry.",
             "quiz": [
               {
-                "q": "Que représente le terme K dans la loi de Darcy Q = -K × A × (dh/dl) ?",
+                "q": "What does the term K represent in Darcy's law Q = -K × A × (dh/dl)?",
                 "opts": [
-                  "La différence de charge hydraulique entre deux points de mesure",
-                  "La conductivité hydraulique du matériau traversé par l'écoulement souterrain",
-                  "Le volume total d'eau contenu dans l'ensemble de l'aquifère",
-                  "La section transversale de l'aquifère perpendiculaire à l'écoulement"
+                  "The difference in hydraulic head between two measuring points",
+                  "The hydraulic conductivity of the material the groundwater flows through",
+                  "The total volume of water contained in the whole aquifer",
+                  "The cross-section of the aquifer perpendicular to flow"
                 ],
                 "c": 1,
-                "e": "K, la conductivité hydraulique (en m/s), traduit la facilité avec laquelle l'eau traverse un matériau donné : elle est très élevée pour un gravier et extrêmement faible pour une argile."
+                "e": "K, the hydraulic conductivity (in m/s), expresses how easily water passes through a given material: it is very high for gravel and extremely low for clay."
               },
               {
-                "q": "Pourquoi la loi de Darcy comporte-t-elle un signe négatif ?",
+                "q": "Why does Darcy's law contain a minus sign?",
                 "opts": [
-                  "Parce que le débit calculé par cette loi n'a aucune réalité physique mesurable",
-                  "Parce que l'eau s'écoule des zones de charge hydraulique élevée vers les zones de charge plus faible",
-                  "Parce que la conductivité hydraulique est par convention toujours négative",
-                  "Parce que l'écoulement souterrain s'effectue nécessairement vers le haut"
+                  "Because the flow rate it calculates has no measurable physical reality",
+                  "Because water flows from zones of high hydraulic head to zones of lower head",
+                  "Because hydraulic conductivity is always negative by convention",
+                  "Because groundwater necessarily flows upwards"
                 ],
                 "c": 1,
-                "e": "Le gradient dh/dl est orienté dans le sens des charges croissantes, alors que l'écoulement réel se fait des charges hautes vers les charges basses : le signe négatif rend la loi cohérente avec ce sens physique."
+                "e": "The gradient dh/dl points in the direction of increasing head, whereas actual flow runs from high to low head: the minus sign makes the law consistent with this physical direction."
               },
               {
-                "q": "Pourquoi les hydrogéologues préfèrent-ils mesurer la transmissivité T plutôt que la seule conductivité hydraulique K ?",
+                "q": "Why do hydrogeologists prefer to determine transmissivity T instead of hydraulic conductivity K alone?",
                 "opts": [
-                  "Parce que T se mesure directement en laboratoire sur un simple échantillon de roche",
-                  "Parce que T est toujours numériquement égale à K, quelle que soit l'épaisseur de l'aquifère",
-                  "Parce que T ne dépend d'aucune propriété du matériau, contrairement à K",
-                  "Parce que T = K × b intègre à la fois la nature du matériau et l'épaisseur réelle de l'aquifère traversée"
+                  "Because T is measured directly in the laboratory on a simple rock sample",
+                  "Because T is always numerically equal to K, whatever the thickness of the aquifer",
+                  "Because T does not depend on any property of the material, unlike K",
+                  "Because T = K × b takes into account both the nature of the material and the actual thickness of the aquifer"
                 ],
                 "c": 3,
-                "e": "La transmissivité combine la conductivité hydraulique et l'épaisseur saturée de l'aquifère : deux aquifères de même K mais d'épaisseurs différentes n'auront pas la même capacité à transmettre un débit."
+                "e": "Transmissivity combines hydraulic conductivity and the saturated thickness of the aquifer: two aquifers with the same K but different thicknesses do not have the same capacity to transmit flow."
               }
             ]
           },
           {
-            "title": "Essais de pompage et transport des contaminants",
-            "content": "Sur le terrain, on ne mesure jamais directement la transmissivité T et le <strong>coefficient d'emmagasinement</strong> S d'un aquifère : on les déduit d'un <strong>essai de pompage</strong>. On pompe un puits à débit constant pendant plusieurs heures ou plusieurs jours, tout en mesurant le rabattement dans des piézomètres voisins au fil du temps. La forme de la courbe de rabattement, comparée à des courbes théoriques comme celle de Theis, permet de retrouver T et S sans avoir à creuser l'ensemble de l'aquifère. Une fois l'eau souterraine mise en mouvement, un polluant dissous ne reste jamais parfaitement groupé : il se déplace par <strong>advection</strong>, entraîné à la vitesse moyenne de l'écoulement, mais il s'étale aussi progressivement autour de cette trajectoire moyenne, un phénomène appelé <strong>dispersion</strong>. Résultat : un panache de pollution s'allonge et s'élargit avec le temps, ce qui complique à la fois sa détection et son traitement, longtemps après le rejet initial du polluant.",
+            "title": "Pumping tests and contaminant transport",
+            "content": "In the field, the transmissivity T and <strong>storage coefficient</strong> S of an aquifer are never measured directly: they are deduced from a <strong>pumping test</strong>. A well is pumped at a constant rate for several hours or days while drawdown is measured over time in neighbouring observation wells. Comparing the shape of the drawdown curve with theoretical curves such as Theis's gives T and S without excavating the whole aquifer. Once groundwater is moving, a dissolved pollutant never stays neatly grouped. It travels by <strong>advection</strong>, carried at the average flow velocity, but it also gradually spreads around this average path, a phenomenon called <strong>dispersion</strong>. As a result, a pollution plume lengthens and widens over time, which complicates both its detection and its treatment long after the initial release.",
             "quiz": [
               {
-                "q": "À quoi sert principalement un essai de pompage mené sur un aquifère ?",
+                "q": "What is the main purpose of a pumping test on an aquifer?",
                 "opts": [
-                  "À vider complètement l'aquifère afin d'en mesurer directement le volume total",
-                  "À déduire la transmissivité et le coefficient d'emmagasinement de l'aquifère à partir de la courbe de rabattement mesurée",
-                  "À déterminer uniquement la composition chimique de l'eau souterraine pompée",
-                  "À remplacer la construction de piézomètres autour du site étudié"
+                  "To empty the aquifer completely so its total volume can be measured directly",
+                  "To deduce the aquifer's transmissivity and storage coefficient from the measured drawdown curve",
+                  "To determine only the chemical composition of the pumped groundwater",
+                  "To replace the installation of observation wells around the site"
                 ],
                 "c": 1,
-                "e": "En comparant l'évolution mesurée du rabattement à des courbes théoriques comme celle de Theis, on retrouve les paramètres T et S de l'aquifère sans avoir besoin de le mettre à nu."
+                "e": "Comparing the measured drawdown over time with theoretical curves such as Theis's gives the aquifer parameters T and S without having to expose it."
               },
               {
-                "q": "Qu'appelle-t-on l'advection dans le transport d'un polluant dissous en aquifère ?",
+                "q": "What is advection in the transport of a dissolved pollutant in an aquifer?",
                 "opts": [
-                  "L'étalement progressif du polluant tout autour de sa trajectoire moyenne",
-                  "La dégradation chimique du polluant par les micro-organismes du sous-sol",
-                  "La fixation définitive et irréversible du polluant sur les grains de la roche",
-                  "Le déplacement du polluant entraîné à la vitesse moyenne de l'écoulement souterrain"
+                  "The gradual spreading of the pollutant around its average path",
+                  "The chemical breakdown of the pollutant by underground micro-organisms",
+                  "The permanent, irreversible binding of the pollutant to rock grains",
+                  "The movement of the pollutant carried along at the average velocity of groundwater flow"
                 ],
                 "c": 3,
-                "e": "L'advection correspond au simple entraînement du polluant par l'écoulement moyen de l'eau souterraine ; elle se distingue de la dispersion, qui décrit l'étalement autour de cette trajectoire moyenne."
+                "e": "Advection is the simple transport of the pollutant by the average groundwater flow. It differs from dispersion, which describes spreading around this average path."
               },
               {
-                "q": "Pourquoi un panache de pollution s'élargit-il et s'allonge-t-il avec le temps ?",
+                "q": "Why does a pollution plume widen and lengthen over time?",
                 "opts": [
-                  "Parce que le débit de la nappe s'inverse périodiquement au fil des saisons",
-                  "Parce que la dispersion étale progressivement le polluant autour de la trajectoire moyenne imposée par l'advection",
-                  "Parce que le polluant remonte systématiquement vers la surface sous l'effet de la gravité",
-                  "Parce que la conductivité hydraulique de l'aquifère diminue continuellement avec le temps"
+                  "Because groundwater flow periodically reverses with the seasons",
+                  "Because dispersion gradually spreads the pollutant around the average path set by advection",
+                  "Because the pollutant always rises to the surface under the effect of gravity",
+                  "Because the hydraulic conductivity of the aquifer steadily decreases over time"
                 ],
                 "c": 1,
-                "e": "L'advection déplace le centre du panache, tandis que la dispersion hydrodynamique l'étale progressivement autour de cette trajectoire, ce qui explique l'allongement et l'élargissement observés avec le temps."
+                "e": "Advection moves the centre of the plume, while hydrodynamic dispersion gradually spreads it around that path, which explains the lengthening and widening observed over time."
               }
             ]
           }
         ]
       },
       {
-        "level": "Master / Ingénieur",
+        "level": "Master's / Engineering",
         "icon": "🟣",
         "sections": [
           {
-            "title": "Modéliser un aquifère : mailles et conditions aux limites",
-            "content": "Pour prévoir l'effet d'un pompage, d'une sécheresse ou d'un aménagement sur un aquifère réel, l'ingénieur construit un <strong>modèle numérique</strong>. Le domaine étudié est découpé en un maillage de cellules (différences finies, comme dans le logiciel MODFLOW) ou d'éléments (éléments finis), chacun recevant ses propres valeurs de conductivité hydraulique, de porosité et de recharge. Le logiciel résout ensuite, cellule par cellule, l'équation qui relie ces paramètres à la charge hydraulique, pour reconstituer l'écoulement sur l'ensemble du domaine. Un modèle n'a de sens que si ses <strong>conditions aux limites</strong> sont bien choisies : une limite à charge imposée fixe le niveau de la nappe sur un bord (par exemple au contact d'une rivière), une limite à flux imposé fixe un débit entrant ou sortant (comme une zone de recharge), et une limite étanche interdit tout échange d'eau à travers elle (comme un massif rocheux imperméable). Mal poser une seule de ces limites peut fausser l'ensemble des résultats du modèle, même si le maillage intérieur est parfaitement calé sur les mesures de terrain disponibles.",
+            "title": "Modelling an aquifer: grids and boundary conditions",
+            "content": "To predict the effect of pumping, drought or development on a real aquifer, engineers build a <strong>numerical model</strong>. The study area is divided into a grid of cells (finite differences, as in the MODFLOW software) or a mesh of elements (finite elements), each assigned its own values of hydraulic conductivity, porosity and recharge. The software then solves, cell by cell, the equation linking these parameters to hydraulic head, to reconstruct flow across the whole area. A model is meaningful only if its <strong>boundary conditions</strong> are well chosen: a specified-head boundary fixes the groundwater level along an edge (for example where it meets a river), a specified-flux boundary fixes an inflow or outflow (such as a recharge zone), and a no-flow boundary prevents any exchange of water across it (such as an impermeable rock mass). Setting just one of these boundaries incorrectly can distort all the model's results, even if the interior grid is perfectly calibrated to the available field measurements.",
             "quiz": [
               {
-                "q": "Dans un modèle numérique d'aquifère du type MODFLOW, à quoi correspond le maillage du domaine étudié ?",
+                "q": "In a numerical aquifer model such as MODFLOW, what is the grid of the study area?",
                 "opts": [
-                  "Une simple photographie aérienne du site géoréférencée à l'intérieur du logiciel",
-                  "Un découpage en cellules, chacune affectée de ses propres valeurs de conductivité hydraulique, de porosité et de recharge",
-                  "Un tableau des débits mesurés lors des essais de pompage passés sur le site",
-                  "Une liste des puits existants sans aucune information géologique associée"
+                  "A simple aerial photograph of the site georeferenced in the software",
+                  "A division into cells, each assigned its own values of hydraulic conductivity, porosity and recharge",
+                  "A table of the flow rates measured during past pumping tests on the site",
+                  "A list of existing wells with no associated geological information"
                 ],
                 "c": 1,
-                "e": "Le maillage découpe le domaine en cellules ou en éléments, chacun portant ses propres paramètres hydrogéologiques ; le logiciel résout ensuite l'équation d'écoulement cellule par cellule pour reconstituer la charge hydraulique sur tout le domaine."
+                "e": "The grid divides the area into cells or elements, each with its own hydrogeological parameters. The software then solves the flow equation cell by cell to reconstruct hydraulic head across the whole area."
               },
               {
-                "q": "Que fixe une condition aux limites de type \"charge imposée\" dans un modèle d'aquifère ?",
+                "q": "What does a \"specified-head\" boundary condition fix in an aquifer model?",
                 "opts": [
-                  "Un débit d'eau entrant ou sortant constant tout au long de la simulation",
-                  "Le niveau de la nappe sur un bord du domaine, par exemple au contact d'une rivière",
-                  "La valeur moyenne de la conductivité hydraulique sur l'ensemble du domaine",
-                  "L'interdiction totale de tout échange d'eau à travers cette limite"
+                  "A constant inflow or outflow of water throughout the simulation",
+                  "The groundwater level along one edge of the area, for example where it meets a river",
+                  "The average hydraulic conductivity over the whole area",
+                  "A complete ban on any water exchange across that boundary"
                 ],
                 "c": 1,
-                "e": "Une limite à charge imposée impose directement le niveau piézométrique sur un bord du modèle, à la différence d'une limite à flux imposé (qui fixe un débit) ou d'une limite étanche (qui interdit tout échange)."
+                "e": "A specified-head boundary directly sets the groundwater level along an edge of the model, unlike a specified-flux boundary (which fixes a flow rate) or a no-flow boundary (which prevents any exchange)."
               },
               {
-                "q": "Pourquoi le choix des conditions aux limites est-il aussi déterminant que le maillage intérieur d'un modèle d'aquifère ?",
+                "q": "Why is the choice of boundary conditions as decisive as the interior grid of an aquifer model?",
                 "opts": [
-                  "Parce qu'une limite mal posée peut fausser l'ensemble des résultats, même avec un maillage intérieur bien calé sur les mesures de terrain",
-                  "Parce que les conditions aux limites remplacent entièrement le besoin de mesures de terrain",
-                  "Parce qu'un modèle sans conditions aux limites converge toujours plus vite qu'un modèle correctement posé",
-                  "Parce qu'elles déterminent seules la porosité totale de l'aquifère modélisé"
+                  "Because a badly set boundary can distort all the results, even with an interior grid well calibrated to field measurements",
+                  "Because boundary conditions entirely replace the need for field measurements",
+                  "Because a model without boundary conditions always converges faster than a properly set up one",
+                  "Because they alone determine the total porosity of the modelled aquifer"
                 ],
                 "c": 0,
-                "e": "Les conditions aux limites fixent le comportement de l'aquifère sur les bords du domaine simulé ; une erreur à ce niveau se propage à l'ensemble de la solution, quelle que soit la qualité du maillage intérieur."
+                "e": "Boundary conditions determine how the aquifer behaves at the edges of the simulated area. An error there propagates through the whole solution, however good the interior grid is."
               }
             ]
           },
           {
-            "title": "Intrusion saline, recharge artificielle et protection réglementaire",
-            "content": "Sur le littoral, l'eau douce d'un aquifère flotte sur l'eau de mer plus dense, l'interface entre les deux se situant en profondeur selon le rapport de leurs densités respectives. Un pompage excessif abaisse le niveau de la nappe douce et permet à l'eau salée de progresser vers l'intérieur des terres : c'est l'<strong>intrusion saline</strong>, qui peut rendre un captage définitivement impropre à la consommation. Pour restaurer des aquifères surexploités sans attendre la seule recharge naturelle, on pratique parfois la <strong>recharge artificielle des nappes</strong> (MAR) : injection d'eau traitée par puits, infiltration par bassins ou plaines inondables aménagées à cet effet. En France, la gestion de la ressource en eau souterraine s'inscrit dans le cadre des <strong>SDAGE</strong> (schémas directeurs d'aménagement et de gestion des eaux), déclinés par grand bassin hydrographique. Autour de chaque <strong>captage</strong> d'eau potable, la loi impose des <strong>périmètres de protection</strong> : un périmètre immédiat, clos et inaccessible au public, un périmètre rapproché où certaines activités polluantes sont interdites, et parfois un périmètre éloigné pour surveiller les usages du sol environnant. Ce dispositif réglementaire vise à sécuriser durablement l'alimentation en eau potable des populations desservies.",
+            "title": "Saltwater intrusion, artificial recharge and regulatory protection",
+            "content": "Along the coast, the fresh water of an aquifer floats on denser seawater, with the interface between them lying at a depth set by the ratio of their densities. Excessive pumping lowers the freshwater level and lets salt water advance inland: this is <strong>saltwater intrusion</strong>, which can make a well permanently unfit for drinking water. To restore overexploited aquifers without waiting for natural recharge alone, <strong>managed aquifer recharge</strong> (MAR) is sometimes used: injection of treated water through wells, or infiltration through basins or floodplains developed for this purpose. In France, groundwater resources are managed within the framework of the <strong>SDAGE</strong> (master plans for water development and management), one for each major river basin. Around each drinking water <strong>abstraction point</strong>, the law requires <strong>protection zones</strong>: an immediate zone, fenced and closed to the public, an inner zone where certain polluting activities are prohibited, and sometimes an outer zone where surrounding land use is monitored. These rules are designed to secure the drinking water supply over the long term.",
             "quiz": [
               {
-                "q": "Que déclenche un pompage excessif dans un aquifère côtier proche du littoral ?",
+                "q": "What does excessive pumping trigger in an aquifer close to the coast?",
                 "opts": [
-                  "Une augmentation immédiate de la porosité totale de l'aquifère pompé",
-                  "Une remontée automatique du niveau de la nappe douce au-dessus de son niveau initial",
-                  "Une intrusion saline, l'eau de mer plus dense progressant vers l'intérieur des terres à mesure que la nappe douce s'abaisse",
-                  "Une diminution progressive de la densité de l'eau de mer environnante"
+                  "An immediate increase in the total porosity of the pumped aquifer",
+                  "An automatic rise of the freshwater level above its initial level",
+                  "Saltwater intrusion, with denser seawater advancing inland as the freshwater level falls",
+                  "A gradual decrease in the density of the surrounding seawater"
                 ],
                 "c": 2,
-                "e": "L'eau douce et l'eau salée d'un aquifère côtier restent en équilibre selon leurs densités respectives ; abaisser la nappe douce par surpompage déplace cet équilibre et laisse l'eau salée progresser vers l'intérieur."
+                "e": "Fresh and salt water in a coastal aquifer stay in balance according to their respective densities. Lowering the freshwater level by overpumping shifts this balance and lets salt water advance inland."
               },
               {
-                "q": "Quel est l'objectif principal de la recharge artificielle des nappes (MAR) ?",
+                "q": "What is the main aim of managed aquifer recharge (MAR)?",
                 "opts": [
-                  "Augmenter durablement la salinité d'un aquifère côtier pour stabiliser l'interface eau douce/eau salée",
-                  "Restaurer les réserves d'un aquifère surexploité en y injectant ou en y infiltrant volontairement de l'eau",
-                  "Remplacer entièrement les réseaux existants de distribution d'eau potable",
-                  "Réduire la conductivité hydraulique naturelle de l'aquifère traité"
+                  "To permanently increase the salinity of a coastal aquifer to stabilise the freshwater/saltwater interface",
+                  "To restore the reserves of an overexploited aquifer by deliberately injecting or infiltrating water into it",
+                  "To replace existing drinking water distribution networks entirely",
+                  "To reduce the natural hydraulic conductivity of the treated aquifer"
                 ],
                 "c": 1,
-                "e": "La recharge artificielle (injection par puits, infiltration par bassins ou plaines inondables aménagées) apporte volontairement de l'eau à un aquifère, pour compenser un déficit lié à une exploitation trop intense."
+                "e": "Managed recharge (injection through wells, infiltration through basins or adapted floodplains) deliberately adds water to an aquifer to offset a deficit caused by overexploitation."
               },
               {
-                "q": "Autour d'un captage d'eau potable en France, à quoi correspond le périmètre de protection immédiat ?",
+                "q": "Around a drinking water abstraction point in France, what is the immediate protection zone?",
                 "opts": [
-                  "Une zone où seules les activités industrielles les plus lourdes sont interdites",
-                  "L'ensemble du bassin versant alimentant l'aquifère, sans aucune restriction d'usage",
-                  "Une zone clôturée et inaccessible au public, directement autour de l'ouvrage de captage",
-                  "Le périmètre défini par le SDAGE pour l'ensemble du bassin hydrographique concerné"
+                  "A zone where only the heaviest industrial activities are prohibited",
+                  "The whole catchment feeding the aquifer, with no restriction on use",
+                  "A fenced zone closed to the public, directly around the abstraction works",
+                  "The perimeter set by the SDAGE for the whole river basin concerned"
                 ],
                 "c": 2,
-                "e": "Le périmètre de protection immédiat, clos et propriété du maître d'ouvrage, protège l'ouvrage lui-même ; les périmètres rapproché et éloigné, plus vastes, encadrent les activités susceptibles de polluer la ressource."
+                "e": "The immediate protection zone, fenced and owned by the operator, protects the abstraction works themselves. The larger inner and outer zones regulate activities likely to pollute the resource."
               }
             ]
           }
@@ -3711,340 +4335,340 @@ window.COURSES_EN = [
     "id": "geophysique",
     "icon": "📡",
     "color": "#00838f",
-    "title": "Géophysique",
-    "desc": "Mesurer depuis la surface pour imager, sans creuser, la structure et les propriétés physiques du sous-sol",
+    "title": "Geophysics",
+    "desc": "Measuring from the surface to image, without digging, the structure and physical properties of what lies underground",
     "modules": [
       {
-        "level": "Découverte",
+        "level": "Discovery",
         "icon": "🟢",
         "sections": [
           {
-            "title": "Voir sous la surface sans creuser",
-            "content": "La <strong>géophysique</strong> consiste à explorer le sous-sol sans creuser, en mesurant depuis la surface des grandeurs physiques qui varient selon les roches et les fluides rencontrés en profondeur : vitesse d'une onde, intensité de la gravité, champ magnétique ou capacité à conduire le courant électrique. On distingue quatre grandes familles de méthodes. La <strong>sismique</strong> envoie des ondes dans le sol et enregistre leurs échos. La <strong>gravimétrie</strong> détecte de minuscules variations de gravité liées à la densité des roches. Le <strong>magnétisme</strong> repère les minéraux magnétiques comme la magnétite. L'<strong>électrique</strong> exploite la façon dont chaque roche conduit, ou non, le courant. <br><br>Ces méthodes servent aussi bien à l'exploration pétrolière et minière qu'aux études de sol en génie civil, par exemple pour détecter une cavité avant de construire, ou à l'archéologie, pour repérer des vestiges enfouis sans fouille destructrice.",
+            "title": "Seeing underground without digging",
+            "content": "<strong>Geophysics</strong> explores what lies underground without digging, by measuring from the surface physical quantities that vary with the rocks and fluids present at depth: the speed of a wave, the strength of gravity, the magnetic field, or the ability to conduct electric current. There are four main families of methods. <strong>Seismic</strong> methods send waves into the ground and record their echoes. <strong>Gravity</strong> surveys detect tiny variations in gravity linked to rock density. <strong>Magnetic</strong> surveys locate magnetic minerals such as magnetite. <strong>Electrical</strong> methods exploit the way each rock conducts current, or does not. <br><br>These methods are used in oil and mineral exploration as well as in ground investigations for civil engineering, for example to detect a cavity before building, and in archaeology, to locate buried remains without destructive excavation.",
             "quiz": [
               {
-                "q": "Quel est le principe commun à toutes les méthodes géophysiques ?",
+                "q": "What principle do all geophysical methods share?",
                 "opts": [
-                  "Analyser uniquement la composition chimique des roches en laboratoire",
-                  "Mesurer depuis la surface une grandeur physique qui varie selon les roches en profondeur",
-                  "Forer systématiquement un puits avant toute mesure",
-                  "Observer la végétation de surface pour en déduire la roche sous-jacente"
+                  "Analysing only the chemical composition of rocks in the laboratory",
+                  "Measuring from the surface a physical quantity that varies with the rocks at depth",
+                  "Always drilling a well before taking any measurement",
+                  "Observing surface vegetation to infer the underlying rock"
                 ],
                 "c": 1,
-                "e": "La géophysique explore le sous-sol sans creuser en mesurant en surface des grandeurs physiques (vitesse d'onde, gravité, champ magnétique, résistivité électrique) sensibles à la nature des roches rencontrées."
+                "e": "Geophysics explores the ground without digging by measuring at the surface physical quantities (wave speed, gravity, magnetic field, electrical resistivity) that are sensitive to the nature of the rocks below."
               },
               {
-                "q": "Sur quelle propriété des roches la méthode gravimétrique est-elle fondée ?",
+                "q": "Which rock property is the gravity method based on?",
                 "opts": [
-                  "La conductivité électrique",
-                  "La susceptibilité magnétique",
-                  "La densité",
-                  "La vitesse des ondes sismiques"
+                  "Electrical conductivity",
+                  "Magnetic susceptibility",
+                  "Density",
+                  "Seismic wave velocity"
                 ],
                 "c": 2,
-                "e": "La gravimétrie mesure de très faibles variations locales de la gravité, provoquées par des contrastes de densité entre les roches du sous-sol."
+                "e": "Gravity surveys measure very small local variations in gravity caused by density contrasts between rocks at depth."
               },
               {
-                "q": "Laquelle de ces situations illustre un usage typique de la géophysique en génie civil ?",
+                "q": "Which of these situations is a typical use of geophysics in civil engineering?",
                 "opts": [
-                  "Compter le nombre d'espèces végétales présentes sur un terrain",
-                  "Peser directement un échantillon de roche au laboratoire",
-                  "Mesurer la température de l'air en surface",
-                  "Détecter une cavité souterraine avant de construire un bâtiment"
+                  "Counting the plant species present on a site",
+                  "Weighing a rock sample directly in the laboratory",
+                  "Measuring air temperature at the surface",
+                  "Detecting an underground cavity before constructing a building"
                 ],
                 "c": 3,
-                "e": "Repérer une cavité ou une zone de sol dégradé avant travaux est une application courante des méthodes géophysiques (souvent électrique ou sismique) en reconnaissance de site."
+                "e": "Locating a cavity or a zone of weakened ground before works begin is a common application of geophysical methods (often electrical or seismic) in site investigation."
               }
             ]
           },
           {
-            "title": "Les grandes familles de méthodes géophysiques : un aperçu",
-            "content": "La géophysique regroupe des méthodes très variées, chacune sensible à une <strong>propriété physique</strong> différente du sous-sol. Les méthodes <strong>sismiques</strong> exploitent la propagation d'ondes mécaniques pour imager les structures géologiques. Les méthodes <strong>potentielles</strong> (gravimétrie, magnétisme) mesurent des variations naturelles de la gravité ou du champ magnétique liées à la densité ou à la composition des roches. Les méthodes <strong>électriques et électromagnétiques</strong> exploitent la résistivité des roches, très sensible à la présence d'eau, d'argile ou de minerais conducteurs. Enfin, les <strong>diagraphies</strong> mesurent directement les propriétés physiques le long d'un forage. Le choix d'une méthode — ou souvent leur combinaison — dépend de la question posée, de la profondeur visée et du contraste physique recherché entre la cible et son environnement.",
+            "title": "The main families of geophysical methods: an overview",
+            "content": "Geophysics covers a wide variety of methods, each sensitive to a different <strong>physical property</strong> of the ground. <strong>Seismic</strong> methods use the propagation of mechanical waves to image geological structures. <strong>Potential field</strong> methods (gravity, magnetics) measure natural variations in gravity or the magnetic field linked to the density or composition of rocks. <strong>Electrical and electromagnetic</strong> methods exploit the resistivity of rocks, which is very sensitive to the presence of water, clay or conductive minerals. Finally, <strong>well logs</strong> measure physical properties directly along a borehole. The choice of a method, or often of a combination of them, depends on the question asked, the target depth and the physical contrast expected between the target and its surroundings.",
             "quiz": [
               {
-                "q": "Sur quoi reposent les méthodes géophysiques dites 'potentielles' comme la gravimétrie et le magnétisme ?",
+                "q": "What are 'potential field' geophysical methods such as gravity and magnetics based on?",
                 "opts": [
-                  "La propagation d'ondes mécaniques dans le sous-sol",
-                  "Les variations naturelles de la gravité ou du champ magnétique liées aux roches",
-                  "La résistivité électrique des roches",
-                  "Les mesures réalisées uniquement à l'intérieur d'un forage"
+                  "The propagation of mechanical waves underground",
+                  "Natural variations in gravity or the magnetic field linked to the rocks",
+                  "The electrical resistivity of rocks",
+                  "Measurements made only inside a borehole"
                 ],
                 "c": 1,
-                "e": "Les méthodes potentielles mesurent des variations de champs naturels (gravité, magnétisme) causées par des contrastes de densité ou de composition minéralogique dans le sous-sol, sans qu'il soit nécessaire d'émettre un signal actif."
+                "e": "Potential field methods measure variations in natural fields (gravity, magnetism) caused by contrasts in density or mineral composition at depth, with no need to emit an active signal."
               },
               {
-                "q": "À quoi les méthodes électriques et électromagnétiques sont-elles particulièrement sensibles ?",
+                "q": "What are electrical and electromagnetic methods particularly sensitive to?",
                 "opts": [
-                  "À la couleur des roches en surface",
-                  "À la résistivité des roches, influencée notamment par la présence d'eau ou d'argile",
-                  "Uniquement à la température du sous-sol",
-                  "À la vitesse de rotation de la Terre"
+                  "The colour of rocks at the surface",
+                  "The resistivity of rocks, influenced in particular by the presence of water or clay",
+                  "Only the temperature of the ground",
+                  "Earth's rotation speed"
                 ],
                 "c": 1,
-                "e": "Les méthodes électriques et électromagnétiques exploitent les contrastes de résistivité des roches, qui varient fortement selon leur teneur en eau, en argile ou en minéraux conducteurs comme certains sulfures métalliques."
+                "e": "Electrical and electromagnetic methods exploit contrasts in rock resistivity, which varies strongly with the content of water, clay or conductive minerals such as certain metal sulphides."
               },
               {
-                "q": "Qu'est-ce qui distingue une diagraphie des autres méthodes géophysiques citées ?",
+                "q": "What distinguishes a well log from the other geophysical methods mentioned?",
                 "opts": [
-                  "Elle mesure les propriétés physiques directement le long d'un forage, et non depuis la surface",
-                  "Elle ne peut jamais être combinée à d'autres méthodes",
-                  "Elle ne s'applique qu'à l'exploration spatiale",
-                  "Elle mesure uniquement la couleur des roches en profondeur"
+                  "It measures physical properties directly along a borehole, not from the surface",
+                  "It can never be combined with other methods",
+                  "It applies only to space exploration",
+                  "It measures only the colour of rocks at depth"
                 ],
                 "c": 0,
-                "e": "Contrairement aux méthodes de surface (sismique, gravimétrie, électrique), la diagraphie descend un capteur dans un forage pour mesurer directement les propriétés physiques des formations traversées, avec une résolution verticale très fine."
+                "e": "Unlike surface methods (seismic, gravity, electrical), well logging lowers a sensor into a borehole to measure the physical properties of the formations directly, with very fine vertical resolution."
               }
             ]
           }
         ]
       },
       {
-        "level": "Lycée / Prépa",
+        "level": "High School / Prep",
         "icon": "🔵",
         "sections": [
           {
-            "title": "Ondes P, ondes S : sonder le sous-sol par le son",
-            "content": "Une source sismique (marteau, explosif, vibrateur) envoie dans le sol deux grandes familles d'ondes. L'<strong>onde P</strong> (de compression) fait vibrer la matière dans le sens de sa propagation, comme un accordéon ; elle traverse aussi bien les solides que les fluides et arrive toujours la première. L'<strong>onde S</strong> (de cisaillement) fait vibrer la matière perpendiculairement à sa direction de propagation ; elle ne peut pas traverser les fluides, qui n'opposent aucune résistance au cisaillement. <br><br>Chaque onde voyage à une vitesse qui dépend de la rigidité et de la densité du milieu. À une interface entre deux couches de vitesses différentes, une partie de l'énergie se <strong>réfléchit</strong> vers la surface et une partie se <strong>réfracte</strong>, comme un rayon lumineux passant de l'air à l'eau : ce contraste de vitesse rend les couches visibles sur un enregistrement sismique.",
+            "title": "P waves and S waves: probing the ground with sound",
+            "content": "A seismic source (hammer, explosive, vibrator) sends two main families of waves into the ground. The <strong>P wave</strong> (compressional) makes matter vibrate in the direction the wave travels, like an accordion. It passes through both solids and fluids and always arrives first. The <strong>S wave</strong> (shear) makes matter vibrate perpendicular to its direction of travel. It cannot pass through fluids, which offer no resistance to shear. <br><br>Each wave travels at a speed that depends on the stiffness and density of the medium. At an interface between two layers with different velocities, part of the energy is <strong>reflected</strong> towards the surface and part is <strong>refracted</strong>, like a light ray passing from air to water: this velocity contrast is what makes layers visible on a seismic record.",
             "quiz": [
               {
-                "q": "Pourquoi l'onde P arrive-t-elle toujours avant l'onde S à un même récepteur ?",
+                "q": "Why does the P wave always reach a given receiver before the S wave?",
                 "opts": [
-                  "Parce qu'elle est émise plusieurs secondes avant l'onde S",
-                  "Parce que l'onde S ne se propage que la nuit",
-                  "Parce qu'elle parcourt toujours un trajet plus court",
-                  "Parce qu'elle se propage à une vitesse supérieure dans un même milieu"
+                  "Because it is emitted several seconds before the S wave",
+                  "Because the S wave travels only at night",
+                  "Because it always follows a shorter path",
+                  "Because it travels faster in the same medium"
                 ],
                 "c": 3,
-                "e": "Dans un même milieu, l'onde de compression (P) se propage toujours plus vite que l'onde de cisaillement (S), ce qui explique son arrivée systématiquement plus précoce."
+                "e": "In a given medium, the compressional wave (P) always travels faster than the shear wave (S), which explains why it always arrives earlier."
               },
               {
-                "q": "Pourquoi l'onde S ne peut-elle pas traverser un fluide comme l'eau ou le pétrole ?",
+                "q": "Why can an S wave not pass through a fluid such as water or oil?",
                 "opts": [
-                  "Parce qu'un fluide absorbe totalement toute onde sismique",
-                  "Parce qu'un fluide n'oppose aucune résistance au cisaillement",
-                  "Parce que la vitesse d'une onde S y devient infinie",
-                  "Parce que la densité d'un fluide est toujours nulle"
+                  "Because a fluid completely absorbs every seismic wave",
+                  "Because a fluid offers no resistance to shear",
+                  "Because the speed of an S wave becomes infinite in it",
+                  "Because the density of a fluid is always zero"
                 ],
                 "c": 1,
-                "e": "L'onde S nécessite une résistance au cisaillement pour se propager ; un fluide se déforme librement sous cisaillement sans opposer de force de rappel, l'onde S ne peut donc pas s'y propager."
+                "e": "An S wave needs resistance to shear in order to propagate. A fluid deforms freely under shear with no restoring force, so the S wave cannot travel through it."
               },
               {
-                "q": "Que se produit-il lorsqu'une onde sismique rencontre une interface séparant deux couches de vitesses différentes ?",
+                "q": "What happens when a seismic wave meets an interface between two layers with different velocities?",
                 "opts": [
-                  "Une partie de l'énergie se réfléchit et une partie se réfracte",
-                  "Elle se transforme intégralement en onde électromagnétique",
-                  "Elle continue sa route sans aucun changement",
-                  "Elle disparaît totalement"
+                  "Part of the energy is reflected and part is refracted",
+                  "It turns entirely into an electromagnetic wave",
+                  "It continues on its way unchanged",
+                  "It disappears completely"
                 ],
                 "c": 0,
-                "e": "Comme un rayon lumineux passant d'un milieu à un autre, l'onde sismique partage son énergie entre une composante réfléchie vers la surface et une composante réfractée qui change de direction."
+                "e": "Like a light ray passing from one medium to another, the seismic wave splits its energy between a component reflected towards the surface and a refracted component that changes direction."
               }
             ]
           },
           {
-            "title": "Gravimétrie et magnétisme : peser et aimanter le sous-sol",
-            "content": "La <strong>gravimétrie</strong> mesure de minuscules variations de l'intensité de la gravité terrestre. Une roche plus dense que son environnement produit une légère surintensité de gravité ; une roche moins dense (cavité, sel) produit un déficit. Avant d'interpréter ces variations, il faut retirer les effets sans lien géologique : c'est le rôle de la <strong>correction de Bouguer</strong>, qui compense l'altitude du point de mesure et la masse de roche interposée, pour ne garder que l'<strong>anomalie de Bouguer</strong>, liée aux contrastes de densité en profondeur. <br><br>La méthode <strong>magnétique</strong> suit une logique proche : elle mesure les faibles distorsions du champ magnétique dues à des roches riches en minéraux magnétiques comme la magnétite, dont la <strong>susceptibilité magnétique</strong> dépasse largement celle des roches voisines. Rapides et peu coûteuses, ces deux méthodes localisent souvent une cible avant de la sonder plus finement.",
+            "title": "Gravity and magnetics: weighing and magnetising the ground",
+            "content": "<strong>Gravity surveys</strong> measure tiny variations in the strength of Earth's gravity. A rock denser than its surroundings produces a slight excess of gravity; less dense material (a cavity, salt) produces a deficit. Before interpreting these variations, effects unrelated to the geology must be removed. This is the role of the <strong>free-air and Bouguer corrections</strong>, which compensate for the elevation of the measuring point and the mass of rock in between, leaving only the <strong>Bouguer anomaly</strong>, linked to density contrasts at depth. <br><br>The <strong>magnetic</strong> method follows a similar logic: it measures small distortions of the magnetic field caused by rocks rich in magnetic minerals such as magnetite, whose <strong>magnetic susceptibility</strong> far exceeds that of neighbouring rocks. Fast and inexpensive, these two methods are often used to locate a target before probing it in more detail.",
             "quiz": [
               {
-                "q": "Qu'est-ce que l'anomalie de Bouguer met en évidence, une fois les corrections appliquées ?",
+                "q": "What does the Bouguer anomaly reveal once the corrections have been applied?",
                 "opts": [
-                  "La température moyenne du sous-sol",
-                  "Les seuls effets de l'altitude du point de mesure",
-                  "Les contrastes de densité des roches en profondeur",
-                  "La composition chimique exacte des roches en surface"
+                  "The average temperature of the ground",
+                  "Only the effects of the elevation of the measuring point",
+                  "Density contrasts between rocks at depth",
+                  "The exact chemical composition of surface rocks"
                 ],
                 "c": 2,
-                "e": "Après avoir retiré les effets liés à l'altitude et à la masse de roche interposée, l'anomalie de Bouguer résiduelle reflète les variations de densité du sous-sol, la grandeur réellement recherchée."
+                "e": "Once the effects of elevation and of the intervening rock mass have been removed, the remaining Bouguer anomaly reflects density variations at depth, the quantity actually being sought."
               },
               {
-                "q": "Que mesure une prospection magnétique appliquée à un terrain géologique ?",
+                "q": "What does a magnetic survey of a geological area measure?",
                 "opts": [
-                  "Les variations de la pesanteur terrestre",
-                  "Les distorsions du champ magnétique terrestre liées à la susceptibilité magnétique des roches",
-                  "La résistance électrique du sol au passage du courant",
-                  "La vitesse de propagation des ondes de compression"
+                  "Variations in Earth's gravity",
+                  "Distortions of Earth's magnetic field linked to the magnetic susceptibility of rocks",
+                  "The electrical resistance of the ground to current flow",
+                  "The speed of compressional waves"
                 ],
                 "c": 1,
-                "e": "Les roches riches en minéraux magnétiques, comme la magnétite, présentent une susceptibilité magnétique élevée qui déforme localement le champ magnétique terrestre mesuré en surface."
+                "e": "Rocks rich in magnetic minerals such as magnetite have a high magnetic susceptibility, which locally distorts Earth's magnetic field as measured at the surface."
               },
               {
-                "q": "Pourquoi la correction de Bouguer est-elle nécessaire avant d'interpréter une mesure gravimétrique ?",
+                "q": "Why are corrections such as the Bouguer correction needed before interpreting a gravity measurement?",
                 "opts": [
-                  "Pour convertir la mesure de gravité en mesure magnétique",
-                  "Pour amplifier artificiellement le signal mesuré",
-                  "Pour retirer les effets liés à l'altitude et à la masse de roche entre le point de mesure et un niveau de référence",
-                  "Pour éliminer tout effet de la densité des roches"
+                  "To convert the gravity measurement into a magnetic measurement",
+                  "To artificially amplify the measured signal",
+                  "To remove the effects of elevation and of the rock mass between the measuring point and a reference level",
+                  "To eliminate every effect of rock density"
                 ],
                 "c": 2,
-                "e": "Sans cette correction, l'altitude du point de mesure et la masse de roche sous-jacente fausseraient la lecture ; la corriger permet d'isoler la seule anomalie liée aux contrastes de densité profonds."
+                "e": "Without these corrections, the elevation of the measuring point and the mass of underlying rock would distort the reading. Correcting for them isolates the anomaly linked to deep density contrasts."
               }
             ]
           }
         ]
       },
       {
-        "level": "Licence",
+        "level": "Bachelor's",
         "icon": "🟠",
         "sections": [
           {
-            "title": "Réflexion et réfraction sismique : deux usages des mêmes ondes",
-            "content": "La <strong>sismique réflexion</strong> et la <strong>sismique réfraction</strong> exploitent les mêmes ondes, avec des géométries d'acquisition et des objectifs différents. En réflexion, les récepteurs restent proches de la source et l'on s'intéresse aux ondes qui reviennent vers la surface après avoir rebondi sur les interfaces profondes ; le temps d'aller-retour de chaque écho permet de reconstituer, couche après couche, la géométrie du sous-sol sur plusieurs kilomètres. C'est la méthode de référence de l'exploration pétrolière. <br><br>En réfraction, on éloigne beaucoup plus les récepteurs de la source : au-delà d'une certaine distance, l'onde ayant voyagé le long d'une interface profonde et rapide arrive avant l'onde directe, un phénomène appelé <strong>réfraction critique</strong>. Sur un diagramme temps-distance, la pente de chaque segment donne l'inverse de la vitesse de la couche traversée, et le croisement de deux segments renseigne sur la profondeur de l'interface. Plus légère à mettre en œuvre, la réfraction est surtout utilisée en génie civil pour caractériser les premiers mètres du sous-sol, par exemple pour localiser le toit du rocher sain sous des sols meubles.",
+            "title": "Seismic reflection and refraction: two uses of the same waves",
+            "content": "<strong>Seismic reflection</strong> and <strong>seismic refraction</strong> use the same waves, with different acquisition geometries and different aims. In reflection, receivers stay close to the source and the focus is on waves that return to the surface after bouncing off deep interfaces. The two-way travel time of each echo is used to reconstruct, layer after layer, the geometry of the ground down to several kilometres. This is the reference method in oil exploration. <br><br>In refraction, receivers are placed much farther from the source. Beyond a certain distance, the wave that has travelled along a deep, fast interface arrives before the direct wave, a phenomenon based on <strong>critical refraction</strong>. On a time-distance graph, the slope of each segment gives the inverse of the velocity of the layer crossed, and the crossover between two segments gives information on the depth of the interface. Lighter to deploy, refraction is mainly used in civil engineering to characterise the first metres or tens of metres of ground, for example to locate the top of sound bedrock beneath soft soils.",
             "quiz": [
               {
-                "q": "Quelle information la sismique réflexion permet-elle de reconstituer à partir du temps d'aller-retour des échos ?",
+                "q": "What information does seismic reflection reconstruct from the two-way travel time of echoes?",
                 "opts": [
-                  "La température des roches en profondeur",
-                  "La composition chimique exacte du sous-sol",
-                  "La géométrie détaillée des couches du sous-sol",
-                  "L'âge absolu des roches traversées"
+                  "The temperature of rocks at depth",
+                  "The exact chemical composition of the ground",
+                  "The detailed geometry of the layers below ground",
+                  "The absolute age of the rocks crossed"
                 ],
                 "c": 2,
-                "e": "En mesurant le temps d'aller-retour de l'écho renvoyé par chaque interface, on reconstitue progressivement, couche après couche, la géométrie du sous-sol le long du profil."
+                "e": "By measuring the two-way travel time of the echo returned by each interface, the geometry of the ground along the profile is gradually reconstructed, layer after layer."
               },
               {
-                "q": "Sur quel phénomène repose la sismique réfraction pour déterminer la vitesse d'une couche profonde ?",
+                "q": "Which phenomenon does seismic refraction rely on to determine the velocity of a deep layer?",
                 "opts": [
-                  "La réfraction critique, où l'onde ayant voyagé le long d'une interface rapide dépasse l'onde directe au-delà d'une certaine distance",
-                  "La conversion systématique de toute onde P en onde S à l'interface",
-                  "L'absorption complète de l'énergie sismique par la couche profonde",
-                  "La disparition totale de l'onde directe dès la source"
+                  "Critical refraction, in which the wave travelling along a fast interface overtakes the direct wave beyond a certain distance",
+                  "The systematic conversion of every P wave into an S wave at the interface",
+                  "The complete absorption of seismic energy by the deep layer",
+                  "The total disappearance of the direct wave right at the source"
                 ],
                 "c": 0,
-                "e": "Au-delà d'une certaine distance source-récepteur, l'onde réfractée le long d'une interface rapide arrive plus tôt que l'onde directe ; ce croisement des temps d'arrivée est la base de la méthode."
+                "e": "Beyond a certain source-receiver distance, the wave refracted along a fast interface arrives earlier than the direct wave. This crossover of arrival times is the basis of the method."
               },
               {
-                "q": "Que représente la pente d'un segment sur un diagramme temps-distance en sismique réfraction ?",
+                "q": "What does the slope of a segment represent on a time-distance graph in seismic refraction?",
                 "opts": [
-                  "La profondeur absolue de la surface du sol",
-                  "La susceptibilité magnétique moyenne du sous-sol",
-                  "La densité de la couche traversée",
-                  "L'inverse de la vitesse de la couche traversée par cette onde"
+                  "The absolute depth of the ground surface",
+                  "The average magnetic susceptibility of the ground",
+                  "The density of the layer crossed",
+                  "The inverse of the velocity of the layer crossed by that wave"
                 ],
                 "c": 3,
-                "e": "Sur un diagramme temps-distance, chaque segment correspond à une onde ayant voyagé à vitesse constante ; sa pente est l'inverse de cette vitesse, ce qui permet de la déduire directement."
+                "e": "On a time-distance graph, each segment corresponds to a wave that travelled at constant velocity. Its slope is the inverse of that velocity, which can therefore be read off directly."
               }
             ]
           },
           {
-            "title": "La résistivité électrique : dispositifs Wenner et Schlumberger",
-            "content": "La <strong>méthode de résistivité électrique</strong> consiste à injecter un courant dans le sol par deux électrodes (A et B) et à mesurer la différence de potentiel qui en résulte entre deux autres électrodes (M et N). La résistivité apparente calculée dépend de la résistivité réelle des terrains traversés : une nappe conductrice fait chuter fortement la résistivité, tandis qu'une cavité vide ou un massif sain la fait au contraire fortement augmenter. <br><br>Deux dispositifs d'électrodes sont particulièrement utilisés. Le dispositif <strong>Wenner</strong> place les quatre électrodes à intervalles réguliers et égaux ; il est simple et sensible aux variations verticales. Le dispositif <strong>Schlumberger</strong> garde M et N rapprochées du centre tandis que A et B s'écartent progressivement ; cette géométrie demande moins de déplacements d'électrodes et offre souvent une meilleure résolution verticale. Dans les deux cas, augmenter l'écartement fait pénétrer le courant plus profondément, ce qui permet de sonder des profondeurs croissantes et de localiser, par exemple, le sommet d'une nappe aquifère ou une cavité karstique.",
+            "title": "Electrical resistivity: Wenner and Schlumberger arrays",
+            "content": "The <strong>electrical resistivity method</strong> injects a current into the ground through two electrodes (A and B) and measures the resulting potential difference between two other electrodes (M and N). The calculated apparent resistivity depends on the true resistivity of the ground crossed: conductive groundwater lowers resistivity sharply, whereas an empty cavity or sound rock mass raises it sharply. <br><br>Two electrode arrays are particularly common. The <strong>Wenner</strong> array places the four electrodes at equal, regular intervals; it is simple and sensitive to vertical variations. The <strong>Schlumberger</strong> array keeps M and N close to the centre while A and B are gradually moved apart; this geometry requires fewer electrode moves and is well suited to vertical soundings. In both cases, increasing the spacing makes the current penetrate deeper, so that increasing depths can be probed to locate, for example, the top of an aquifer or a karst cavity.",
             "quiz": [
               {
-                "q": "Que mesure-t-on entre les électrodes M et N dans un dispositif de résistivité électrique ?",
+                "q": "What is measured between electrodes M and N in an electrical resistivity array?",
                 "opts": [
-                  "La susceptibilité magnétique du terrain",
-                  "L'intensité du courant injecté",
-                  "La température du sol à cet endroit",
-                  "La différence de potentiel résultant de l'injection de courant par les électrodes A et B"
+                  "The magnetic susceptibility of the ground",
+                  "The strength of the injected current",
+                  "The temperature of the soil at that point",
+                  "The potential difference resulting from current injection through electrodes A and B"
                 ],
                 "c": 3,
-                "e": "Le courant est injecté par A et B ; la différence de potentiel mesurée entre M et N permet de calculer la résistivité apparente du sous-sol traversé par les lignes de courant."
+                "e": "Current is injected through A and B. The potential difference measured between M and N is used to calculate the apparent resistivity of the ground crossed by the current lines."
               },
               {
-                "q": "Quelle différence géométrique distingue principalement le dispositif Schlumberger du dispositif Wenner ?",
+                "q": "What is the main geometrical difference between the Schlumberger and Wenner arrays?",
                 "opts": [
-                  "Wenner ne permet aucune mesure de résistivité en profondeur",
-                  "Dans Schlumberger, les électrodes de mesure restent proches du centre alors que les électrodes d'injection s'écartent progressivement",
-                  "Schlumberger n'utilise que deux électrodes au total",
-                  "Schlumberger injecte du courant alternatif uniquement"
+                  "Wenner does not allow any resistivity measurement at depth",
+                  "In Schlumberger, the measuring electrodes stay close to the centre while the injection electrodes are gradually moved apart",
+                  "Schlumberger uses only two electrodes in total",
+                  "Schlumberger injects alternating current only"
                 ],
                 "c": 1,
-                "e": "Contrairement au Wenner, où les quatre électrodes restent régulièrement espacées, le Schlumberger garde M et N rapprochées du centre pendant que A et B s'écartent, ce qui limite les déplacements d'électrodes."
+                "e": "Unlike Wenner, in which the four electrodes stay evenly spaced, Schlumberger keeps M and N close to the centre while A and B are moved apart, which limits electrode moves."
               },
               {
-                "q": "Pourquoi la présence d'une nappe aquifère conductrice fait-elle chuter la résistivité apparente mesurée en surface ?",
+                "q": "Why does the presence of conductive groundwater lower the apparent resistivity measured at the surface?",
                 "opts": [
-                  "Parce que l'eau souterraine facilite la circulation du courant électrique dans les terrains saturés",
-                  "Parce que l'eau bloque totalement le passage du courant",
-                  "Parce que l'eau augmente systématiquement la susceptibilité magnétique du sol",
-                  "Parce que l'eau annule tout signal sismique dans la zone"
+                  "Because groundwater makes it easier for electric current to flow through saturated ground",
+                  "Because water completely blocks the flow of current",
+                  "Because water always increases the magnetic susceptibility of the soil",
+                  "Because water cancels out any seismic signal in the area"
                 ],
                 "c": 0,
-                "e": "L'eau, surtout chargée en sels dissous, conduit bien mieux le courant que la roche sèche environnante, ce qui fait chuter localement la résistivité apparente mesurée en surface."
+                "e": "Water, especially when it contains dissolved salts, conducts current much better than the surrounding dry rock, which locally lowers the apparent resistivity measured at the surface."
               }
             ]
           }
         ]
       },
       {
-        "level": "Master / Ingénieur",
+        "level": "Master's / Engineering",
         "icon": "🟣",
         "sections": [
           {
-            "title": "Inversion sismique et modélisation de corps minéralisés",
-            "content": "Là où l'interprétation sismique classique se contente de repérer la position des réflecteurs, l'<strong>inversion sismique</strong> va plus loin : elle cherche, à partir des amplitudes enregistrées, les propriétés physiques des roches elles-mêmes (impédance acoustique, puis porosité ou lithologie). Le principe est de construire un modèle du sous-sol, de simuler la réponse qu'il produirait, puis d'ajuster ce modèle jusqu'à ce que la réponse simulée colle aux données mesurées : c'est un <strong>problème inverse</strong>, généralement mal posé, qui nécessite des contraintes additionnelles pour converger vers une solution géologiquement raisonnable. <br><br>Le même raisonnement s'applique en gravimétrie et en magnétisme pour modéliser un <strong>corps minéralisé</strong> : on construit un modèle de sous-sol (forme, densité ou susceptibilité magnétique d'un corps supposé), on calcule l'anomalie théorique qu'il produirait, puis on ajuste ses propriétés jusqu'à retrouver l'anomalie observée. Cette inversion n'a toutefois jamais de solution unique : des corps de forme et de profondeur différentes peuvent produire une anomalie quasiment identique, un problème de <strong>non-unicité</strong> qui impose de contraindre le modèle par d'autres informations géologiques.",
+            "title": "Seismic inversion and modelling of ore bodies",
+            "content": "Conventional seismic interpretation merely locates reflectors. <strong>Seismic inversion</strong> goes further: it uses the recorded amplitudes to estimate the physical properties of the rocks themselves (acoustic impedance, then porosity or lithology). The principle is to build a model of the ground, simulate the response it would produce, then adjust the model until the simulated response matches the measured data. This is an <strong>inverse problem</strong>, generally ill-posed, which needs additional constraints to converge on a geologically reasonable solution. <br><br>The same reasoning applies in gravity and magnetics to model an <strong>ore body</strong>: a model is built (shape, density or magnetic susceptibility of an assumed body), the theoretical anomaly it would produce is calculated, and its properties are adjusted until the observed anomaly is reproduced. This inversion never has a unique solution, however: bodies of different shapes and depths can produce almost identical anomalies, a problem of <strong>non-uniqueness</strong> that means the model must be constrained by other geological information.",
             "quiz": [
               {
-                "q": "En quoi l'inversion sismique va-t-elle plus loin que la simple interprétation des réflecteurs ?",
+                "q": "How does seismic inversion go further than simply interpreting reflectors?",
                 "opts": [
-                  "Elle remplace entièrement l'acquisition sismique par des mesures gravimétriques",
-                  "Elle se limite à positionner les réflecteurs dans l'espace",
-                  "Elle cherche à estimer les propriétés physiques des roches à partir des amplitudes enregistrées",
-                  "Elle ne s'applique qu'aux données de puits, jamais aux données de surface"
+                  "It entirely replaces seismic acquisition with gravity measurements",
+                  "It is limited to positioning reflectors in space",
+                  "It seeks to estimate the physical properties of rocks from the recorded amplitudes",
+                  "It applies only to well data, never to surface data"
                 ],
                 "c": 2,
-                "e": "Plutôt que de se limiter à la position des réflecteurs, l'inversion exploite les amplitudes sismiques pour estimer des propriétés physiques comme l'impédance acoustique, base de déductions ultérieures sur la lithologie ou la porosité."
+                "e": "Instead of stopping at the position of reflectors, inversion uses seismic amplitudes to estimate physical properties such as acoustic impedance, from which lithology or porosity can then be inferred."
               },
               {
-                "q": "Pourquoi l'inversion gravimétrique ou magnétique d'un corps minéralisé n'aboutit-elle jamais à une solution unique ?",
+                "q": "Why does gravity or magnetic inversion of an ore body never lead to a unique solution?",
                 "opts": [
-                  "Parce que la gravité terrestre change trop vite pour être mesurée",
-                  "Parce qu'un corps minéralisé ne produit jamais d'anomalie mesurable",
-                  "Parce que les gravimètres modernes sont trop imprécis pour toute mesure fiable",
-                  "Parce que plusieurs géométries et propriétés différentes peuvent produire une anomalie de surface quasiment identique"
+                  "Because Earth's gravity changes too quickly to be measured",
+                  "Because an ore body never produces a measurable anomaly",
+                  "Because modern gravimeters are too imprecise for any reliable measurement",
+                  "Because several different geometries and properties can produce an almost identical surface anomaly"
                 ],
                 "c": 3,
-                "e": "C'est le problème de non-unicité : des corps de forme, profondeur ou propriétés différentes peuvent reproduire la même anomalie observée en surface, d'où le besoin de contraintes géologiques additionnelles."
+                "e": "This is the problem of non-uniqueness: bodies with different shapes, depths or properties can reproduce the same anomaly observed at the surface, hence the need for additional geological constraints."
               },
               {
-                "q": "Que fait-on concrètement pour tester un modèle de sous-sol dans une démarche d'inversion ?",
+                "q": "In practice, how is a model of the ground tested during inversion?",
                 "opts": [
-                  "On remplace le modèle par une moyenne statistique des mesures voisines",
-                  "On ignore les données mesurées et on ne retient que le modèle théorique",
-                  "On simule la réponse géophysique que ce modèle produirait, puis on la compare aux données mesurées",
-                  "On mesure directement la composition minéralogique du corps supposé par forage systématique"
+                  "The model is replaced with a statistical average of neighbouring measurements",
+                  "The measured data are ignored and only the theoretical model is kept",
+                  "The geophysical response the model would produce is simulated, then compared with the measured data",
+                  "The mineral composition of the assumed body is measured directly by systematic drilling"
                 ],
                 "c": 2,
-                "e": "L'inversion ajuste itérativement un modèle de sous-sol en comparant la réponse qu'il produirait par simulation à la réponse réellement observée, jusqu'à convergence vers un ajustement satisfaisant."
+                "e": "Inversion iteratively adjusts a model by comparing the response it would produce in simulation with the response actually observed, until a satisfactory fit is reached."
               }
             ]
           },
           {
-            "title": "Diagraphies de puits et inversion conjointe",
-            "content": "Une fois un puits foré, on peut y descendre des sondes qui mesurent en continu des propriétés physiques des roches traversées : ce sont les <strong>diagraphies</strong> (ou logs de puits). Le <strong>log de densité</strong> déduit la densité de la roche de l'atténuation d'un rayonnement gamma ; le <strong>log de résistivité</strong> mesure la résistance des terrains au courant, très sensible à la présence d'eau ou d'hydrocarbures dans les pores ; le <strong>log sonique</strong> mesure le temps que met une onde acoustique à traverser un intervalle de roche, ce qui donne accès à sa vitesse et, indirectement, à sa porosité. Combinées, ces diagraphies caractérisent un réservoir au droit exact du puits : zones poreuses et perméables, saturation en fluides, réservoir productif ou roche stérile. <br><br>Mais un puits ne renseigne qu'un point du sous-sol, alors que la sismique de surface couvre un grand volume avec une résolution plus grossière. L'<strong>inversion conjointe</strong> combine ces deux échelles dans un même processus : les diagraphies calibrent localement le modèle de vitesse et de densité utilisé pour l'inversion sismique, tandis que la sismique propage cette information à l'ensemble du réservoir. Le résultat, plus contraint que chaque méthode prise séparément, réduit la non-unicité et donne une image plus fiable du réservoir entre les puits forés.",
+            "title": "Well logs and joint inversion",
+            "content": "Once a well has been drilled, tools can be lowered into it to measure continuously the physical properties of the rocks crossed: these records are <strong>well logs</strong>. The <strong>density log</strong> derives rock density from the attenuation of gamma radiation. The <strong>resistivity log</strong> measures how strongly the formations resist current, which is very sensitive to the presence of water or hydrocarbons in the pores. The <strong>sonic log</strong> measures the time an acoustic wave takes to cross an interval of rock, which gives its velocity and, indirectly, its porosity. Together, these logs characterise a reservoir exactly at the well: porous and permeable zones, fluid saturation, productive reservoir or barren rock. <br><br>But a well samples only one point, whereas surface seismic covers a large volume at coarser resolution. <strong>Joint inversion</strong> combines these two scales in a single process: the logs locally calibrate the velocity and density model used for seismic inversion, while the seismic data extend this information to the whole reservoir. The result is better constrained than either method taken separately, reduces non-uniqueness and gives a more reliable image of the reservoir between wells.",
             "quiz": [
               {
-                "q": "Que mesure un log sonique lors d'une diagraphie de puits ?",
+                "q": "What does a sonic log measure in a well?",
                 "opts": [
-                  "Le temps que met une onde acoustique à traverser un intervalle de roche",
-                  "La température exacte du fluide dans le puits",
-                  "L'intensité du champ magnétique terrestre à cette profondeur",
-                  "La composition chimique complète du fluide de forage"
+                  "The time an acoustic wave takes to cross an interval of rock",
+                  "The exact temperature of the fluid in the well",
+                  "The strength of Earth's magnetic field at that depth",
+                  "The complete chemical composition of the drilling fluid"
                 ],
                 "c": 0,
-                "e": "Le log sonique mesure le temps de parcours d'une onde acoustique sur un intervalle donné, ce qui permet de calculer la vitesse de la roche et, indirectement, sa porosité."
+                "e": "The sonic log measures the travel time of an acoustic wave over a given interval, from which the velocity of the rock and, indirectly, its porosity can be calculated."
               },
               {
-                "q": "Pourquoi le log de résistivité est-il particulièrement utile pour caractériser un réservoir pétrolier ?",
+                "q": "Why is the resistivity log particularly useful for characterising a petroleum reservoir?",
                 "opts": [
-                  "Parce qu'il est très sensible à la présence d'eau ou d'hydrocarbures dans les pores de la roche",
-                  "Parce qu'il donne la composition minéralogique exacte de la roche",
-                  "Parce qu'il mesure directement la pression du réservoir",
-                  "Parce qu'il ne dépend jamais de la salinité de l'eau de formation"
+                  "Because it is very sensitive to the presence of water or hydrocarbons in the rock's pores",
+                  "Because it gives the exact mineral composition of the rock",
+                  "Because it directly measures reservoir pressure",
+                  "Because it never depends on the salinity of the formation water"
                 ],
                 "c": 0,
-                "e": "L'eau salée conduit bien le courant alors que les hydrocarbures sont peu conducteurs ; le contraste de résistivité qui en résulte aide à distinguer les zones à hydrocarbures des zones aquifères."
+                "e": "Salt water conducts current well, whereas hydrocarbons are poor conductors. The resulting resistivity contrast helps distinguish hydrocarbon zones from water-bearing zones."
               },
               {
-                "q": "Quel est l'apport principal de l'inversion conjointe combinant diagraphies de puits et sismique de surface ?",
+                "q": "What is the main benefit of joint inversion combining well logs and surface seismic data?",
                 "opts": [
-                  "Elle remplace totalement le besoin de forer de nouveaux puits",
-                  "Elle calibre localement le modèle sismique grâce aux puits, puis propage cette information calibrée à l'ensemble du réservoir, réduisant la non-unicité",
-                  "Elle ne s'applique qu'à la prospection minière, jamais aux réservoirs pétroliers",
-                  "Elle élimine toute incertitude sur la porosité du réservoir"
+                  "It completely removes the need to drill new wells",
+                  "It calibrates the seismic model locally using the wells, then extends this calibrated information to the whole reservoir, reducing non-uniqueness",
+                  "It applies only to mineral exploration, never to petroleum reservoirs",
+                  "It eliminates all uncertainty about reservoir porosity"
                 ],
                 "c": 1,
-                "e": "En combinant l'information ponctuelle mais précise des puits avec la couverture spatiale de la sismique, l'inversion conjointe contraint mieux le modèle final et réduit l'ambiguïté propre à chaque méthode prise isolément."
+                "e": "By combining precise but localised well information with the spatial coverage of seismic data, joint inversion better constrains the final model and reduces the ambiguity inherent in each method used alone."
               }
             ]
           }
@@ -4056,340 +4680,340 @@ window.COURSES_EN = [
     "id": "teledetection-sig",
     "icon": "🛰️",
     "color": "#303f9f",
-    "title": "Télédétection & SIG",
-    "desc": "Observer, mesurer et cartographier la surface terrestre depuis l'espace : capteurs optiques et radar, indices spectraux et systèmes d'information géographique au service de la géologie",
+    "title": "Remote Sensing & GIS",
+    "desc": "Observing, measuring and mapping Earth's surface from space: optical and radar sensors, spectral indices and geographic information systems for geology",
     "modules": [
       {
-        "level": "Découverte",
+        "level": "Discovery",
         "icon": "🟢",
         "sections": [
           {
-            "title": "Voir et cartographier la Terre à distance",
-            "content": "La <strong>télédétection</strong> consiste à observer et mesurer la surface de la Terre sans contact direct, en captant le rayonnement électromagnétique réfléchi ou émis par le sol, l'eau ou la végétation depuis un satellite, un avion ou un drone. Un <strong>SIG</strong> (système d'information géographique) est le logiciel qui organise ensuite ces observations en <strong>couches</strong> superposées et géoréférencées — topographie, géologie, hydrographie, occupation du sol — que l'on peut croiser pour répondre à une question spatiale.<br><br>En géologie, ces outils permettent de cartographier de vastes zones inaccessibles à pied, de repérer des affleurements ou des failles depuis l'espace, de surveiller un volcan ou un glissement de terrain dans le temps, et de préparer une mission de terrain en ciblant à l'avance les secteurs les plus intéressants.",
+            "title": "Seeing and mapping Earth from a distance",
+            "content": "<strong>Remote sensing</strong> means observing and measuring Earth's surface without direct contact, by capturing the electromagnetic radiation reflected or emitted by soil, water or vegetation from a satellite, aircraft or drone. A <strong>GIS</strong> (geographic information system) is the software that then organises these observations into stacked, georeferenced <strong>layers</strong> (topography, geology, hydrography, land cover) that can be combined to answer a spatial question.<br><br>In geology, these tools are used to map vast areas that cannot be reached on foot, spot outcrops or faults from space, monitor a volcano or landslide over time, and prepare fieldwork by identifying the most promising areas in advance.",
             "quiz": [
               {
-                "q": "La télédétection consiste principalement à :",
+                "q": "Remote sensing mainly consists of:",
                 "opts": [
-                  "Analyser en laboratoire la composition chimique d'un échantillon de roche prélevé sur le terrain",
-                  "Capter à distance, depuis un satellite, un avion ou un drone, le rayonnement réfléchi ou émis par la surface terrestre",
-                  "Simuler par ordinateur l'évolution du climat sans utiliser aucune donnée d'observation réelle",
-                  "Mesurer directement au sol la position d'un point à l'aide d'un récepteur GPS"
+                  "Analysing in the laboratory the chemical composition of a rock sample collected in the field",
+                  "Capturing from a distance, by satellite, aircraft or drone, the radiation reflected or emitted by Earth's surface",
+                  "Simulating climate change by computer without using any real observations",
+                  "Measuring the position of a point directly on the ground with a GPS receiver"
                 ],
                 "c": 1,
-                "e": "La télédétection observe la surface terrestre sans contact direct, en mesurant le rayonnement électromagnétique reçu par un capteur embarqué."
+                "e": "Remote sensing observes Earth's surface without direct contact, by measuring the electromagnetic radiation received by an airborne or spaceborne sensor."
               },
               {
-                "q": "Un système d'information géographique (SIG) sert avant tout à :",
+                "q": "A geographic information system (GIS) is used above all to:",
                 "opts": [
-                  "Stocker uniquement des photographies aériennes, sans possibilité d'analyse supplémentaire",
-                  "Calculer automatiquement l'âge d'une roche à partir de sa seule position géographique",
-                  "Remplacer entièrement les missions de terrain par des simulations numériques",
-                  "Superposer et croiser plusieurs couches de données géoréférencées pour répondre à une question spatiale"
+                  "Store aerial photographs only, with no possibility of further analysis",
+                  "Automatically calculate the age of a rock from its geographical position alone",
+                  "Entirely replace fieldwork with numerical simulations",
+                  "Overlay and combine several layers of georeferenced data to answer a spatial question"
                 ],
                 "c": 3,
-                "e": "Le SIG organise les données en couches (géologie, hydrographie, occupation du sol...) que l'on peut combiner et interroger spatialement."
+                "e": "A GIS organises data into layers (geology, hydrography, land cover, etc.) that can be combined and queried spatially."
               },
               {
-                "q": "Parmi ces applications, laquelle relève typiquement de la télédétection en géologie ?",
+                "q": "Which of these applications is typical of remote sensing in geology?",
                 "opts": [
-                  "La datation radiométrique précise d'un échantillon prélevé en affleurement",
-                  "L'analyse pétrographique d'une lame mince observée au microscope polarisant",
-                  "La surveillance, sur de vastes zones difficiles d'accès, des mouvements de terrain dans le temps",
-                  "La mesure directe de la porosité d'une carotte de forage en laboratoire"
+                  "Precise radiometric dating of a sample collected from an outcrop",
+                  "Petrographic analysis of a thin section under a polarising microscope",
+                  "Monitoring ground movement over time across vast areas that are hard to reach",
+                  "Direct laboratory measurement of the porosity of a drill core"
                 ],
                 "c": 2,
-                "e": "La télédétection excelle pour suivre dans le temps de grandes surfaces peu accessibles, comme des versants instables ou des édifices volcaniques."
+                "e": "Remote sensing excels at tracking large, hard-to-reach areas over time, such as unstable slopes or volcanoes."
               }
             ]
           },
           {
-            "title": "Qu'est-ce qu'un SIG ? Superposer des cartes pour comprendre un territoire",
-            "content": "Un <strong>Système d'Information Géographique (SIG)</strong> est un logiciel qui organise, superpose et analyse des données <strong>géoréférencées</strong> — c'est-à-dire localisées précisément sur Terre grâce à des coordonnées. Chaque type d'information (géologie, relief, hydrographie, routes, zones à risque) forme une <strong>couche</strong> indépendante ; en superposant plusieurs couches, un SIG permet de croiser des informations qui seraient invisibles séparément, par exemple pour identifier les zones où un aléa géologique recoupe une zone urbanisée. Contrairement à une simple image ou carte papier, chaque objet d'un SIG (un point, une ligne, un polygone) est associé à une <strong>base de données attributaire</strong> : on peut ainsi interroger la carte (\"quelles communes sont en zone inondable ?\") et pas seulement la regarder.",
+            "title": "What is a GIS? Overlaying maps to understand an area",
+            "content": "A <strong>geographic information system (GIS)</strong> is software that organises, overlays and analyses <strong>georeferenced</strong> data, that is, data precisely located on Earth by coordinates. Each type of information (geology, relief, hydrography, roads, hazard zones) forms an independent <strong>layer</strong>. By overlaying several layers, a GIS brings together information whose links would be invisible separately, for example to identify where a geological hazard overlaps an urban area. Unlike a simple image or paper map, each object in a GIS (a point, a line, a polygon) is linked to an <strong>attribute table</strong>: the map can be queried (\"which towns lie in a flood zone?\") and not just looked at.",
             "quiz": [
               {
-                "q": "Que signifie 'géoréférencé' pour une donnée utilisée dans un SIG ?",
+                "q": "What does 'georeferenced' mean for data used in a GIS?",
                 "opts": [
-                  "La donnée est stockée au format image uniquement",
-                  "La donnée est localisée précisément sur Terre grâce à un système de coordonnées",
-                  "La donnée provient obligatoirement d'un satellite",
-                  "La donnée ne peut pas être modifiée une fois créée"
+                  "The data are stored only in image format",
+                  "The data are precisely located on Earth through a coordinate system",
+                  "The data must come from a satellite",
+                  "The data cannot be changed once created"
                 ],
                 "c": 1,
-                "e": "Une donnée géoréférencée est associée à des coordonnées géographiques précises, ce qui lui permet d'être positionnée correctement et superposée à d'autres données dans un même espace."
+                "e": "Georeferenced data are associated with precise geographic coordinates, so they can be positioned correctly and overlaid with other data in the same space."
               },
               {
-                "q": "Quel est l'intérêt principal de superposer plusieurs couches dans un SIG ?",
+                "q": "What is the main benefit of overlaying several layers in a GIS?",
                 "opts": [
-                  "Réduire la taille des fichiers informatiques",
-                  "Croiser des informations qui seraient invisibles si on les regardait séparément",
-                  "Remplacer entièrement le travail de terrain",
-                  "Améliorer uniquement l'esthétique de la carte"
+                  "Reducing the size of computer files",
+                  "Bringing together information whose links would be invisible if each layer were viewed separately",
+                  "Entirely replacing fieldwork",
+                  "Improving only the appearance of the map"
                 ],
                 "c": 1,
-                "e": "En superposant des couches indépendantes (géologie, relief, occupation du sol, zones à risque...), un SIG révèle des relations spatiales qui ne seraient pas visibles en observant chaque couche isolément."
+                "e": "By overlaying independent layers (geology, relief, land cover, hazard zones, etc.), a GIS reveals spatial relationships that would not be visible when looking at each layer alone."
               },
               {
-                "q": "Qu'est-ce qui distingue fondamentalement un SIG d'une simple carte papier ?",
+                "q": "What fundamentally distinguishes a GIS from a simple paper map?",
                 "opts": [
-                  "Un SIG associe à chaque objet une base de données attributaire interrogeable",
-                  "Un SIG ne peut représenter qu'une seule couche d'information à la fois",
-                  "Une carte papier contient toujours plus d'informations qu'un SIG",
-                  "Un SIG ne peut pas représenter le relief"
+                  "A GIS links each object to an attribute table that can be queried",
+                  "A GIS can show only one layer of information at a time",
+                  "A paper map always contains more information than a GIS",
+                  "A GIS cannot represent relief"
                 ],
                 "c": 0,
-                "e": "Dans un SIG, chaque objet géographique est lié à des attributs stockés dans une base de données : on peut interroger la carte (filtrer, sélectionner, croiser des critères), ce qu'une carte papier statique ne permet pas."
+                "e": "In a GIS, each geographic object is linked to attributes stored in a database. The map can be queried (filtering, selecting, combining criteria), which a static paper map does not allow."
               }
             ]
           }
         ]
       },
       {
-        "level": "Lycée / Prépa",
+        "level": "High School / Prep",
         "icon": "🔵",
         "sections": [
           {
-            "title": "Le spectre électromagnétique : des couleurs invisibles à l'œil",
-            "content": "Un capteur de télédétection n'enregistre pas qu'une image en couleurs naturelles : il mesure l'énergie réfléchie ou émise par la surface dans différentes portions du <strong>spectre électromagnétique</strong>, classées par longueur d'onde croissante. Le <strong>visible</strong> restitue les couleurs perçues par l'œil ; le <strong>proche infrarouge (PIR)</strong> est fortement réfléchi par la végétation saine, contrairement au sol nu ou à la roche ; l'<strong>infrarouge à ondes courtes (SWIR)</strong> et l'<strong>infrarouge thermique</strong> renseignent respectivement sur la composition minérale et la température de surface ; les <strong>micro-ondes</strong> (radar) traversent les nuages.<br><br>Une roche claire et un sol sombre, même exposés au même soleil, restituent la chaleur emmagasinée le jour à des vitesses différentes la nuit : cette <strong>inertie thermique</strong> propre à chaque matériau est une signature supplémentaire exploitable en infrarouge thermique.",
+            "title": "The electromagnetic spectrum: colours invisible to the eye",
+            "content": "A remote sensing sensor does not just record a natural-colour image: it measures the energy reflected or emitted by the surface in different parts of the <strong>electromagnetic spectrum</strong>, ordered by increasing wavelength. The <strong>visible</strong> range reproduces the colours seen by the eye. <strong>Near infrared (NIR)</strong> is strongly reflected by healthy vegetation, unlike bare soil or rock. <strong>Shortwave infrared (SWIR)</strong> and <strong>thermal infrared</strong> provide information on mineral composition and surface temperature respectively. <strong>Microwaves</strong> (radar) pass through clouds.<br><br>A pale rock and a dark soil exposed to the same sunshine release the heat stored during the day at different rates at night: this <strong>thermal inertia</strong>, specific to each material, is an additional signature that can be used in thermal infrared.",
             "quiz": [
               {
-                "q": "Une roche calcaire claire et un sol sombre humide, exposés au même ensoleillement, présentent souvent une signature très différente en infrarouge thermique la nuit car :",
+                "q": "A pale limestone and a dark, moist soil exposed to the same sunshine often show very different thermal infrared signatures at night because:",
                 "opts": [
-                  "Le sol humide émet systématiquement un signal radar plus intense que la roche calcaire",
-                  "Leur inertie thermique diffère : ils emmagasinent et restituent la chaleur du jour à des vitesses différentes",
-                  "Seule la roche calcaire réfléchit la lumière visible reçue pendant la journée",
-                  "Le sol humide absorbe la totalité des micro-ondes émises par un capteur radar"
+                  "Moist soil always emits a stronger radar signal than limestone",
+                  "Their thermal inertia differs: they store and release the day's heat at different rates",
+                  "Only limestone reflects the visible light received during the day",
+                  "Moist soil absorbs all the microwaves emitted by a radar sensor"
                 ],
                 "c": 1,
-                "e": "L'inertie thermique, propre à chaque matériau, explique les écarts de température de surface observés en infrarouge thermique nocturne entre deux matériaux exposés au même soleil."
+                "e": "Thermal inertia, specific to each material, explains the surface temperature differences seen in night-time thermal infrared between two materials exposed to the same sunshine."
               },
               {
-                "q": "Sur une image satellite dans le proche infrarouge (PIR), une végétation saine apparaît généralement :",
+                "q": "On a near-infrared (NIR) satellite image, healthy vegetation generally appears:",
                 "opts": [
-                  "Beaucoup plus sombre qu'un sol nu ou qu'un affleurement rocheux voisin",
-                  "Avec la même valeur de réflectance qu'un plan d'eau libre adjacent",
-                  "Nettement plus claire (forte réflectance) qu'un sol nu ou qu'un affleurement rocheux voisin",
-                  "Invisible, car la chlorophylle n'a aucune influence dans cette bande spectrale"
+                  "Much darker than bare soil or a neighbouring rock outcrop",
+                  "With the same reflectance as an adjacent body of open water",
+                  "Distinctly brighter (high reflectance) than bare soil or a neighbouring rock outcrop",
+                  "Invisible, because leaves have no influence in this spectral band"
                 ],
                 "c": 2,
-                "e": "La structure cellulaire des feuilles saines réfléchit fortement le proche infrarouge, contrairement au sol nu ou à la roche, moins réfléchissants dans cette bande."
+                "e": "The cell structure of healthy leaves strongly reflects near infrared, unlike bare soil or rock, which are less reflective in this band."
               },
               {
-                "q": "Un capteur satellite conçu pour une résolution spatiale très fine (par exemple 0,3 m) doit le plus souvent accepter en contrepartie :",
+                "q": "A satellite sensor designed for very fine spatial resolution (for example 0.3 m) must usually accept as a trade-off:",
                 "opts": [
-                  "Une couverture nuageuse permanente empêchant toute acquisition optique",
-                  "Un nombre de bandes spectrales enregistrées réduit ou une fréquence de revisite plus faible",
-                  "L'impossibilité totale d'être orthorectifié après acquisition",
-                  "Une orbite exclusivement géostationnaire à 36 000 km d'altitude"
+                  "Permanent cloud cover preventing any optical acquisition",
+                  "Fewer recorded spectral bands or a narrower field of view, which limits coverage",
+                  "The complete impossibility of being orthorectified after acquisition",
+                  "An exclusively geostationary orbit at 36,000 km altitude"
                 ],
                 "c": 1,
-                "e": "Les capteurs à très haute résolution spatiale limitent souvent leurs bandes spectrales ou leur fréquence de revisite, faute de pouvoir tout optimiser simultanément."
+                "e": "Very high spatial resolution sensors often limit their spectral bands or the width of ground covered (and so how often the same area is mapped), since not everything can be optimised at once."
               }
             ]
           },
           {
-            "title": "Résolutions et systèmes de coordonnées : lire une image correctement",
-            "content": "Comparer deux images ou mesurer une surface exige de connaître plusieurs paramètres du capteur : la <strong>résolution spatiale</strong> (taille du pixel au sol), <strong>spectrale</strong> (nombre et largeur des bandes), <strong>temporelle</strong> (fréquence de revisite) et <strong>radiométrique</strong> (nombre de niveaux d'intensité distinguables). Ces résolutions ne sont pas indépendantes : un même capteur peut avoir une résolution spatiale différente selon la bande considérée.<br><br>Une fois l'image acquise, sa position doit être exprimée dans un <strong>système de coordonnées</strong> : le système <strong>géographique</strong> (latitude/longitude, en degrés sur un ellipsoïde) situe un point sur le globe, tandis qu'un système <strong>projeté</strong> (comme l'UTM, en mètres) le reporte sur un plan, seul moyen de calculer directement des distances et des surfaces sans déformation excessive.",
+            "title": "Resolution and coordinate systems: reading an image correctly",
+            "content": "To compare two images or measure an area, several sensor parameters must be known: <strong>spatial</strong> resolution (pixel size on the ground), <strong>spectral</strong> resolution (number and width of bands), <strong>temporal</strong> resolution (revisit frequency) and <strong>radiometric</strong> resolution (number of distinguishable intensity levels). These are not independent of one another, and a single sensor may have a different spatial resolution depending on the band.<br><br>Once the image has been acquired, its position must be expressed in a <strong>coordinate system</strong>. A <strong>geographic</strong> system (latitude/longitude, in degrees on an ellipsoid) locates a point on the globe, while a <strong>projected</strong> system (such as UTM, in metres) transfers it onto a plane, which makes it possible to calculate distances and areas directly without excessive distortion.",
             "quiz": [
               {
-                "q": "On ne peut pas calculer directement une surface en km² à partir de simples coordonnées en latitude/longitude parce que :",
+                "q": "An area in km² cannot be calculated directly from simple latitude/longitude coordinates because:",
                 "opts": [
-                  "Les coordonnées géographiques ne sont définies que pour l'hémisphère nord",
-                  "Le SIG ne peut afficher que des données raster, jamais des entités vectorielles",
-                  "Un degré de longitude ne correspond pas à une distance constante au sol : il diminue en s'approchant des pôles",
-                  "La latitude et la longitude ne sont exprimées qu'en unités radar, incompatibles avec un calcul de surface"
+                  "Geographic coordinates are defined only for the northern hemisphere",
+                  "A GIS can display only raster data, never vector features",
+                  "A degree of longitude does not correspond to a constant ground distance: it shrinks towards the poles",
+                  "Latitude and longitude are expressed only in radar units, incompatible with area calculations"
                 ],
                 "c": 2,
-                "e": "Sur un ellipsoïde, un degré de longitude représente une distance au sol variable selon la latitude, contrairement à une projection métrique comme l'UTM."
+                "e": "On an ellipsoid, a degree of longitude represents a ground distance that varies with latitude, unlike a metric projection such as UTM."
               },
               {
-                "q": "La différence essentielle entre un système de coordonnées géographique (WGS84 en degrés) et un système projeté (UTM en mètres) est que :",
+                "q": "The essential difference between a geographic coordinate system (WGS84 in degrees) and a projected system (UTM in metres) is that:",
                 "opts": [
-                  "Le système géographique n'existe que pour des cartes topographiques anciennes, jamais pour des données numériques",
-                  "Le système géographique repère la position en angles sur une sphère ou un ellipsoïde, le système projeté la reporte sur un plan en unités métriques",
-                  "Le système projeté ne peut être utilisé que pour des données radar, jamais pour des images optiques",
-                  "Les deux systèmes désignent en réalité exactement la même notion, sans aucune différence pratique"
+                  "The geographic system exists only for old topographic maps, never for digital data",
+                  "The geographic system gives position as angles on a sphere or ellipsoid, while the projected system transfers it onto a plane in metric units",
+                  "The projected system can be used only for radar data, never for optical images",
+                  "The two systems are in fact exactly the same notion, with no practical difference"
                 ],
                 "c": 1,
-                "e": "Un système géographique localise un point par des angles sur un ellipsoïde de référence ; un système projeté le reporte sur un plan, permettant des mesures métriques directes."
+                "e": "A geographic system locates a point by angles on a reference ellipsoid. A projected system transfers it onto a plane, allowing direct metric measurements."
               },
               {
-                "q": "Le capteur Sentinel-2 acquiert certaines bandes à 10 m de résolution spatiale et d'autres, dans le SWIR, à 20 m. Cela illustre le fait que :",
+                "q": "The Sentinel-2 sensor acquires some bands at 10 m spatial resolution and others, in the SWIR, at 20 m. This illustrates the fact that:",
                 "opts": [
-                  "La résolution spatiale d'un capteur ne dépend que de son altitude orbitale, jamais de la bande spectrale considérée",
-                  "Toutes les bandes d'un même capteur ont nécessairement la même résolution spatiale",
-                  "La résolution spectrale et la résolution spatiale désignent exactement la même caractéristique du capteur",
-                  "La résolution spatiale d'un capteur peut varier d'une bande spectrale à l'autre, et non être une valeur unique"
+                  "A sensor's spatial resolution depends only on its orbital altitude, never on the spectral band",
+                  "All bands of a given sensor necessarily have the same spatial resolution",
+                  "Spectral resolution and spatial resolution are exactly the same characteristic of the sensor",
+                  "A sensor's spatial resolution can vary from one spectral band to another, and need not be a single value"
                 ],
                 "c": 3,
-                "e": "Un même satellite peut offrir des résolutions spatiales différentes selon les bandes ; la résolution spatiale n'est donc pas toujours une valeur unique pour tout un capteur."
+                "e": "The same satellite can offer different spatial resolutions depending on the band, so spatial resolution is not always a single value for a whole sensor."
               }
             ]
           }
         ]
       },
       {
-        "level": "Licence",
+        "level": "Bachelor's",
         "icon": "🟠",
         "sections": [
           {
-            "title": "Des indices spectraux pour cartographier les minéraux",
-            "content": "Certains rapports entre bandes spectrales, appelés <strong>indices</strong>, mettent en évidence une propriété précise de la surface. Le plus connu, le <strong>NDVI</strong> (PIR−Rouge)/(PIR+Rouge), quantifie la vigueur de la végétation à partir du contraste entre forte réflectance en proche infrarouge et faible réflectance dans le rouge, absorbé par la chlorophylle ; ses valeurs élevées trahissent une couverture végétale dense et saine.<br><br>Pour la géologie, des indices équivalents exploitent le <strong>SWIR</strong> : un <strong>indice d'argile</strong> compare deux bandes SWIR pour repérer les minéraux argileux et l'altération hydrothermale, tandis qu'un <strong>indice d'oxyde de fer</strong> (rapport rouge/bleu ou rouge/vert) souligne les zones oxydées, souvent associées à des gisements métalliques ou à des zones de faille altérées. Combinés sur une même carte, ces indices orientent efficacement une campagne de prospection minière avant même la première mission de terrain.",
+            "title": "Spectral indices for mapping minerals",
+            "content": "Certain combinations of spectral bands, called <strong>indices</strong>, highlight a specific property of the surface. The best known, <strong>NDVI</strong>, (NIR−Red)/(NIR+Red), quantifies vegetation vigour from the contrast between high reflectance in the near infrared and low reflectance in the red, which is absorbed by chlorophyll. High values indicate dense, healthy plant cover.<br><br>For geology, equivalent indices use the <strong>SWIR</strong>: a <strong>clay index</strong> compares two SWIR bands to detect clay minerals and hydrothermal alteration, while an <strong>iron oxide index</strong> (red/blue or red/green ratio) highlights oxidised zones, often associated with metal deposits or altered fault zones. Combined on a single map, these indices effectively guide a mineral exploration campaign even before the first field visit.",
             "quiz": [
               {
-                "q": "Une valeur de NDVI proche de zéro, voire négative, sur une image satellite correspond en général à :",
+                "q": "An NDVI value close to zero, or even negative, on a satellite image generally corresponds to:",
                 "opts": [
-                  "Une forêt tropicale dense en pleine croissance",
-                  "Une culture agricole en plein développement végétatif",
-                  "Une surface sans végétation active : sol nu, roche, eau libre ou zone bâtie",
-                  "Un couvert nuageux épais masquant totalement le sol"
+                  "A dense tropical forest in full growth",
+                  "An agricultural crop in full vegetative development",
+                  "A surface without active vegetation: bare soil, rock, open water or built-up area",
+                  "Thick cloud cover completely hiding the ground"
                 ],
                 "c": 2,
-                "e": "Le NDVI est bas ou négatif quand la réflectance rouge et proche infrarouge sont proches, ce qui caractérise l'absence de végétation active (sol nu, roche, eau, bâti)."
+                "e": "NDVI is low when red and near-infrared reflectance are similar, and negative when near infrared is the lower of the two. Both cases indicate a lack of active vegetation (bare soil, rock, water, buildings)."
               },
               {
-                "q": "Un indice construit à partir de deux bandes SWIR, utilisé pour repérer les argiles et l'altération hydrothermale, est utile en prospection minière parce que :",
+                "q": "An index built from two SWIR bands, used to detect clays and hydrothermal alteration, is useful in mineral exploration because:",
                 "opts": [
-                  "L'altération argileuse hydrothermale accompagne fréquemment la formation de certains gisements métalliques",
-                  "Toutes les roches, sans exception, contiennent la même proportion d'argile en profondeur",
-                  "Le SWIR ne fournit d'information que sur la température de surface, jamais sur la minéralogie",
-                  "Cet indice remplace entièrement l'analyse chimique des échantillons prélevés sur le terrain"
+                  "Hydrothermal clay alteration often accompanies the formation of certain metal deposits",
+                  "All rocks, without exception, contain the same proportion of clay at depth",
+                  "SWIR provides information only on surface temperature, never on mineralogy",
+                  "This index entirely replaces chemical analysis of samples collected in the field"
                 ],
                 "c": 0,
-                "e": "L'altération argileuse hydrothermale est souvent un indicateur indirect de systèmes minéralisés, ce que l'indice SWIR permet de cartographier à distance."
+                "e": "Hydrothermal clay alteration is often an indirect indicator of mineralised systems, which the SWIR index can map from a distance."
               },
               {
-                "q": "Avant une campagne de prospection minérale, on combine souvent plusieurs indices spectraux (végétation, argile, oxyde de fer) sur une même carte afin de :",
+                "q": "Before a mineral exploration campaign, several spectral indices (vegetation, clay, iron oxide) are often combined on a single map in order to:",
                 "opts": [
-                  "Remplacer totalement la nécessité d'envoyer une équipe sur le terrain",
-                  "Cibler à l'avance les secteurs anormaux les plus prometteurs et limiter le temps passé sur le terrain",
-                  "Réduire artificiellement la résolution spatiale des images utilisées pour l'analyse",
-                  "Uniformiser la couleur de l'ensemble de la carte avant son impression finale"
+                  "Completely remove the need to send a team into the field",
+                  "Target the most promising anomalous areas in advance and limit time spent in the field",
+                  "Artificially reduce the spatial resolution of the images used for the analysis",
+                  "Make the colour of the whole map uniform before final printing"
                 ],
                 "c": 1,
-                "e": "La combinaison d'indices permet de prioriser les zones anormales à vérifier, rendant la campagne de terrain plus efficace et ciblée."
+                "e": "Combining indices helps prioritise the anomalous zones to be checked, making the field campaign more efficient and better targeted."
               }
             ]
           },
           {
-            "title": "Du MNT à la carte : pente, courbure et ombrage du relief",
-            "content": "Un <strong>modèle numérique de terrain (MNT)</strong> est une grille régulière de valeurs d'altitude, obtenue par photogrammétrie, LiDAR ou interférométrie radar. À partir de cette seule grille, un SIG dérive automatiquement plusieurs cartes utiles : la <strong>pente</strong> (variation d'altitude entre pixels voisins, en degrés ou en pourcentage), essentielle pour repérer les secteurs instables ; la <strong>courbure</strong> du terrain, qui distingue les zones convexes des zones concaves où l'eau et les matériaux tendent à s'accumuler ; et l'<strong>ombrage</strong> (hillshade), une image en niveaux de gris simulant l'éclairement du relief sous un angle solaire choisi, qui fait ressortir visuellement les failles, les crêtes et les vallées masquées sur une carte topographique classique.<br><br>Ces produits dérivés, une fois superposés dans un SIG à la géologie de surface, guident directement l'identification des zones à risque de mouvement de terrain.",
+            "title": "From DTM to map: slope, curvature and hillshade",
+            "content": "A <strong>digital terrain model (DTM)</strong> is a regular grid of elevation values, obtained by photogrammetry, LiDAR or radar interferometry. From this grid alone, a GIS automatically derives several useful maps: <strong>slope</strong> (change in elevation between neighbouring pixels, in degrees or per cent), essential for spotting unstable areas; terrain <strong>curvature</strong>, which distinguishes convex zones from concave zones where water and materials tend to accumulate; and <strong>hillshade</strong>, a greyscale image simulating the illumination of the relief from a chosen sun angle, which brings out faults, ridges and valleys that are hard to see on a conventional topographic map.<br><br>Once overlaid in a GIS with the surface geology, these derived products directly guide the identification of areas prone to ground movement.",
             "quiz": [
               {
-                "q": "Une carte de pente dérivée d'un MNT est calculée pour chaque pixel à partir de :",
+                "q": "A slope map derived from a DTM is calculated for each pixel from:",
                 "opts": [
-                  "La densité de points LiDAR ayant servi à construire le MNT à cet endroit",
-                  "La seule valeur d'altitude absolue de ce pixel, indépendamment de ses voisins",
-                  "La résolution spectrale du capteur ayant fourni les données d'altitude",
-                  "La variation d'altitude entre ce pixel et ses pixels voisins immédiats"
+                  "The density of LiDAR points used to build the DTM at that location",
+                  "Only the absolute elevation of that pixel, regardless of its neighbours",
+                  "The spectral resolution of the sensor that supplied the elevation data",
+                  "The change in elevation between that pixel and its immediate neighbours"
                 ],
                 "c": 3,
-                "e": "La pente mesure le taux de variation d'altitude entre un pixel et son voisinage immédiat sur la grille du MNT."
+                "e": "Slope measures the rate of change of elevation between a pixel and its immediate neighbourhood on the DTM grid."
               },
               {
-                "q": "Une carte d'ombrage (hillshade) dérivée d'un MNT est principalement utilisée pour :",
+                "q": "A hillshade map derived from a DTM is mainly used to:",
                 "opts": [
-                  "Mesurer directement la température de surface du terrain représenté",
-                  "Faire apparaître visuellement le relief (failles, crêtes, vallées) sous un éclairage artificiel choisi",
-                  "Remplacer systématiquement la carte de pente dans les calculs de stabilité",
-                  "Corriger automatiquement les erreurs d'altitude présentes dans le MNT d'origine"
+                  "Directly measure the surface temperature of the terrain shown",
+                  "Bring out the relief visually (faults, ridges, valleys) under a chosen artificial light",
+                  "Always replace the slope map in stability calculations",
+                  "Automatically correct the elevation errors in the original DTM"
                 ],
                 "c": 1,
-                "e": "Le hillshade simule un éclairage du relief pour en révéler visuellement les structures, souvent invisibles sur une carte topographique plane."
+                "e": "Hillshade simulates light falling on the relief to reveal its structures visually, many of which are hard to see on a flat topographic map."
               },
               {
-                "q": "Sur un MNT, une zone de courbure concave (en forme de creux) est généralement associée à :",
+                "q": "On a DTM, a zone of concave curvature (a hollow) is generally associated with:",
                 "opts": [
-                  "Une roche systématiquement plus résistante à l'érosion que ses alentours",
-                  "Une valeur de pente obligatoirement nulle en tout point de cette zone",
-                  "Une tendance à l'accumulation de l'eau et des matériaux transportés",
-                  "Une résolution spatiale automatiquement réduite à cet endroit du MNT"
+                  "Rock that is always more resistant to erosion than its surroundings",
+                  "A slope value that must be zero at every point of the zone",
+                  "A tendency for water and transported materials to accumulate",
+                  "Spatial resolution that is automatically reduced at that place in the DTM"
                 ],
                 "c": 2,
-                "e": "Les zones concaves du relief favorisent la convergence des écoulements et l'accumulation de matériaux, contrairement aux zones convexes qui les dispersent."
+                "e": "Concave parts of the relief favour converging flow and the accumulation of materials, unlike convex zones, which disperse them."
               }
             ]
           }
         ]
       },
       {
-        "level": "Master / Ingénieur",
+        "level": "Master's / Engineering",
         "icon": "🟣",
         "sections": [
           {
-            "title": "L'InSAR : mesurer des déformations millimétriques depuis l'espace",
-            "content": "L'<strong>interférométrie radar (InSAR)</strong> compare la phase de deux images radar acquises depuis la même orbite à des dates différentes : tout déplacement du sol entre les deux passages — même de quelques millimètres — modifie légèrement le trajet parcouru par l'onde et se traduit par un décalage de phase mesurable. Cette technique cartographie ainsi la <strong>subsidence</strong> de bassins sédimentaires ou de zones minières, le glissement lent de versants instables, ou le gonflement d'un édifice volcanique avant une éruption, sur de vastes surfaces et sans capteur au sol.<br><br>Sa limite principale est la <strong>décorrélation</strong> : lorsque la surface change trop entre deux acquisitions (végétation, labour, neige), le signal perd sa cohérence et la mesure devient impossible. Les approches multi-temporelles combinent alors de nombreuses paires d'images pour isoler des pixels stables dans le temps et suivre leur déformation sur plusieurs années avec une précision millimétrique, même lorsque des interférogrammes isolés restent bruités.",
+            "title": "InSAR: measuring millimetre-scale deformation from space",
+            "content": "<strong>Radar interferometry (InSAR)</strong> compares the phase of two radar images acquired from nearly the same orbit on different dates: any ground movement between the two passes, even a few millimetres, slightly changes the path travelled by the wave and shows up as a measurable phase shift. The technique can map the <strong>subsidence</strong> of sedimentary basins or mining areas, the slow sliding of unstable slopes, or the swelling of a volcano before an eruption, over vast areas and with no sensor on the ground.<br><br>Its main limitation is <strong>decorrelation</strong>: when the surface changes too much between two acquisitions (vegetation, ploughing, snow), the signal loses its coherence and measurement becomes impossible. Multi-temporal approaches then combine many pairs of images to isolate pixels that stay stable over time and track their deformation over several years with millimetre precision, even when individual interferograms remain noisy.",
             "quiz": [
               {
-                "q": "Le principe physique à la base d'une mesure InSAR repose sur :",
+                "q": "The physical principle behind an InSAR measurement is:",
                 "opts": [
-                  "La comparaison de la phase de deux ondes radar réfléchies depuis la même zone à deux dates différentes",
-                  "La comparaison de deux images optiques en couleurs naturelles prises à des dates différentes",
-                  "La mesure directe de la température de surface entre deux passages successifs du satellite",
-                  "Le comptage du nombre de pixels ayant changé de classe d'occupation du sol entre deux dates"
+                  "Comparing the phase of two radar waves reflected from the same area on two different dates",
+                  "Comparing two natural-colour optical images taken on different dates",
+                  "Directly measuring surface temperature between two successive satellite passes",
+                  "Counting the pixels whose land cover class changed between two dates"
                 ],
                 "c": 0,
-                "e": "L'InSAR exploite le décalage de phase entre deux acquisitions radar de la même zone pour détecter un déplacement du sol, même millimétrique."
+                "e": "InSAR uses the phase shift between two radar acquisitions of the same area to detect ground movement, even on a millimetre scale."
               },
               {
-                "q": "Une mesure InSAR devient peu fiable ou impossible entre deux acquisitions lorsque :",
+                "q": "An InSAR measurement becomes unreliable or impossible between two acquisitions when:",
                 "opts": [
-                  "Le satellite radar est passé exactement à la même heure solaire lors des deux acquisitions",
-                  "La zone étudiée est parfaitement plane et dépourvue de tout relief",
-                  "La surface a trop changé entre les deux dates (végétation, neige, labour), ce qui fait perdre la cohérence du signal",
-                  "Les deux images ont été acquises par le tout même satellite radar"
+                  "The radar satellite passed over at exactly the same solar time for both acquisitions",
+                  "The study area is perfectly flat and has no relief",
+                  "The surface changed too much between the two dates (vegetation, snow, ploughing), so the signal lost its coherence",
+                  "Both images were acquired by the very same radar satellite"
                 ],
                 "c": 2,
-                "e": "La décorrélation temporelle survient quand la surface se modifie trop entre deux passages, empêchant une mesure de phase fiable."
+                "e": "Temporal decorrelation occurs when the surface changes too much between two passes, preventing a reliable phase measurement."
               },
               {
-                "q": "Un gonflement progressif détecté par InSAR à la surface d'un édifice volcanique traduit typiquement :",
+                "q": "Gradual swelling detected by InSAR at the surface of a volcano typically indicates:",
                 "opts": [
-                  "Un tassement du sol dû exclusivement à l'extraction d'eau souterraine environnante",
-                  "Une accumulation de magma ou de fluides en profondeur, pouvant précéder une éruption",
-                  "Une simple erreur de calibration récurrente du capteur radar utilisé",
-                  "Un phénomène de subsidence minière totalement indépendant de l'activité volcanique"
+                  "Ground settlement due solely to extraction of the surrounding groundwater",
+                  "An accumulation of magma or fluids at depth, which may precede an eruption",
+                  "A simple recurring calibration error in the radar sensor used",
+                  "Mining subsidence completely unrelated to volcanic activity"
                 ],
                 "c": 1,
-                "e": "Le gonflement (inflation) d'un volcan mesuré par InSAR reflète généralement une accumulation de magma ou de fluides en profondeur, signe précurseur possible."
+                "e": "Swelling (inflation) of a volcano measured by InSAR generally reflects an accumulation of magma or fluids at depth, a possible warning sign."
               }
             ]
           },
           {
-            "title": "Hyperspectral, apprentissage automatique et chaîne géorisque intégrée",
-            "content": "L'imagerie <strong>hyperspectrale</strong> multiplie les bandes spectrales étroites et contiguës (parfois plusieurs centaines), donnant à chaque pixel un spectre de réflectance quasi continu suffisamment détaillé pour identifier directement certains minéraux par leur signature d'absorption, là où l'imagerie multispectrale classique ne fait que les suggérer.<br><br>Les algorithmes d'<strong>apprentissage automatique</strong> (forêts aléatoires, réseaux de neurones) exploitent ces signatures conjointement à d'autres couches — géologie connue, MNT, indices spectraux — pour produire des cartes de probabilité lithologique ou de susceptibilité aux mouvements de terrain, plus rapides à mettre à jour qu'une cartographie manuelle.<br><br>Une évaluation de géorisque complète assemble ainsi, dans un même SIG, l'imagerie optique et radar, l'InSAR pour la déformation active, le MNT et ses dérivées pour la morphologie, et la classification automatique pour la lithologie — chaque couche contraignant et validant les autres avant qu'une équipe ne se rende sur le terrain pour vérifier les secteurs jugés les plus critiques.",
+            "title": "Hyperspectral imaging, machine learning and integrated geohazard assessment",
+            "content": "<strong>Hyperspectral</strong> imaging uses many narrow, contiguous spectral bands (sometimes several hundred), giving each pixel an almost continuous reflectance spectrum detailed enough to identify certain minerals directly by their absorption signature, where conventional multispectral imaging can only suggest them.<br><br><strong>Machine learning</strong> algorithms (random forests, neural networks) use these signatures together with other layers (known geology, DTM, spectral indices) to produce maps of lithological probability or landslide susceptibility that are quicker to update than manual mapping.<br><br>A complete geohazard assessment thus brings together, in a single GIS, optical and radar imagery, InSAR for active deformation, the DTM and its derivatives for morphology, and automatic classification for lithology. Each layer constrains and validates the others before a team goes into the field to check the areas judged most critical.",
             "quiz": [
               {
-                "q": "L'imagerie hyperspectrale permet d'identifier directement certains minéraux parce que :",
+                "q": "Hyperspectral imaging can identify certain minerals directly because:",
                 "opts": [
-                  "Elle acquiert systématiquement les images de nuit à l'aide d'un capteur thermique dédié",
-                  "Elle remplace toute nécessité de connaître au préalable la géologie de la zone étudiée",
-                  "Elle mesure uniquement la déformation du sol entre deux dates d'acquisition successives",
-                  "Elle mesure un spectre de réflectance quasi continu sur des centaines de bandes étroites, suffisant pour distinguer des signatures d'absorption spécifiques"
+                  "It always acquires images at night using a dedicated thermal sensor",
+                  "It removes any need for prior knowledge of the geology of the study area",
+                  "It measures only ground deformation between two successive acquisition dates",
+                  "It measures an almost continuous reflectance spectrum over hundreds of narrow bands, enough to distinguish specific absorption signatures"
                 ],
                 "c": 3,
-                "e": "Les centaines de bandes contiguës de l'hyperspectral fournissent un spectre détaillé permettant de reconnaître des minéraux par leur signature d'absorption propre."
+                "e": "The hundreds of contiguous bands of hyperspectral imaging provide a detailed spectrum in which minerals can be recognised by their own absorption signature."
               },
               {
-                "q": "Dans une carte de susceptibilité aux mouvements de terrain produite par apprentissage automatique, les données d'entrée typiques comprennent :",
+                "q": "In a landslide susceptibility map produced by machine learning, typical input data include:",
                 "opts": [
-                  "Uniquement la fréquence de revisite du satellite ayant acquis les images utilisées",
-                  "Exclusivement des mesures ponctuelles de température de l'air relevées au sol",
-                  "Des variables dérivées du MNT (pente, courbure), des indices spectraux et la géologie connue de la zone",
-                  "Uniquement des archives historiques, sans intégrer aucune donnée récente"
+                  "Only the revisit frequency of the satellite that acquired the images used",
+                  "Exclusively point measurements of air temperature taken on the ground",
+                  "Variables derived from the DTM (slope, curvature), spectral indices and the known geology of the area",
+                  "Only historical archives, with no recent data"
                 ],
                 "c": 2,
-                "e": "Ces modèles combinent typiquement des variables topographiques, spectrales et géologiques comme variables explicatives de la susceptibilité."
+                "e": "These models typically combine topographic, spectral and geological variables to explain susceptibility."
               },
               {
-                "q": "Dans une évaluation de géorisque intégrée combinant plusieurs couches de télédétection dans un SIG, l'objectif principal de croiser ces couches est de :",
+                "q": "In an integrated geohazard assessment combining several remote sensing layers in a GIS, the main aim of combining these layers is to:",
                 "opts": [
-                  "Remplacer totalement la nécessité d'une visite de terrain, quelle que soit la situation étudiée",
-                  "Réduire artificiellement le nombre de bandes spectrales nécessaires à l'analyse finale",
-                  "Uniformiser automatiquement la résolution spatiale de toutes les couches utilisées",
-                  "Faire converger plusieurs sources d'information indépendantes pour prioriser les secteurs à vérifier sur le terrain"
+                  "Completely remove the need for a field visit, whatever the situation studied",
+                  "Artificially reduce the number of spectral bands needed for the final analysis",
+                  "Automatically make the spatial resolution of all the layers uniform",
+                  "Bring together several independent sources of information to prioritise the areas to be checked in the field"
                 ],
                 "c": 3,
-                "e": "Le croisement de couches indépendantes (optique, radar, InSAR, MNT) renforce la confiance dans les zones anormales et oriente efficacement les vérifications de terrain."
+                "e": "Combining independent layers (optical, radar, InSAR, DTM) strengthens confidence in the anomalous zones identified and effectively guides field checks."
               }
             ]
           }
