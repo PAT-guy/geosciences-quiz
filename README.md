@@ -1,4 +1,4 @@
-# GéoSciences Quiz
+# RévisTerre, le quiz des géosciences
 
 Ouvrir index.html avec ses dossiers voisins ou lancer `python3 -m http.server 8080` puis visiter http://localhost:8080/. En HTTPS et sur localhost, le site met ses ressources en cache après une première visite complète.
 

@@ -297,7 +297,7 @@ function importData(file) {
       (data.app && data.app !== "geosciences_quiz")
     ) {
       alert(
-        "❌ Ce fichier ne semble pas être une sauvegarde du GéoSciences Quiz.",
+        "❌ Ce fichier ne semble pas être une sauvegarde de RévisTerre.",
       );
       return;
     }

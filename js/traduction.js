@@ -193,6 +193,7 @@
       }
       translateNode(document.getElementById("sidebar"));
       translateNode(document.querySelector("header"));
+      translateNode(document.querySelector("title"));
       var activeNb = document.querySelector(".nb.active");
       if (activeNb) {
         go(activeNb.id.replace("nb-", ""));

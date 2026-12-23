@@ -1,6 +1,6 @@
 {
-  "name": "GéoSciences Quiz — UniLaSalle Beauvais",
-  "short_name": "GéoSciences Quiz",
+  "name": "RévisTerre, le quiz des géosciences",
+  "short_name": "RévisTerre",
   "description": "Outil de révision hors ligne pour les géosciences : 1810 questions, 22 thèmes, fiches de cours, glossaire et fiches métiers.",
   "start_url": ".",
   "display": "standalone",

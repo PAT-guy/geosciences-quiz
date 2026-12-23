@@ -551,6 +551,7 @@ main {
   color: rgba(242, 236, 224, 0.32);
   font-style: italic;
 }
+:lang(en) .gw-text:empty::before { content: "Click to set yourself a goal…"; }
 
 .gw-input {
   flex: 1;
