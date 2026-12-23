@@ -1182,6 +1182,45 @@ var COURSES = [
                 "e": "La Terre produit ~47 TW de chaleur — radioactivité des éléments U, Th, K dans la croûte (~50%) + chaleur primordiale de formation (~50%). Ce flux est exploitable par géothermie."
               }
             ]
+          },
+          {
+            "title": "Roches industrielles et matériaux de construction : les ressources du quotidien",
+            "content": "À côté des métaux et des hydrocarbures, les <strong>roches et minéraux industriels</strong> sont les ressources géologiques consommées au quotidien dans les plus grands volumes. Le <strong>calcaire</strong> et l'<strong>argile</strong> servent à fabriquer le ciment ; le <strong>sable</strong> et le <strong>gravier</strong> (granulats) composent le béton et les routes ; le <strong>gypse</strong> devient du plâtre ; le <strong>sel gemme</strong> (halite) alimente l'industrie chimique. Extraits le plus souvent en carrière et non dans des mines profondes, ces matériaux pèsent lourd : un habitant d'un pays industrialisé consomme en moyenne plusieurs tonnes de granulats par an, rien que pour les bâtiments et les infrastructures. C'est une ressource invisible, mais indispensable.",
+            "quiz": [
+              {
+                "q": "Quelles roches utilise-t-on principalement pour fabriquer le ciment ?",
+                "opts": [
+                  "Le calcaire et l'argile",
+                  "L'or et l'argent",
+                  "Le pétrole et le gaz naturel",
+                  "Le diamant et le corindon"
+                ],
+                "c": 0,
+                "e": "Le ciment s'obtient en cuisant à haute température un mélange de calcaire (source de calcium) et d'argile (source de silice, d'alumine et de fer)."
+              },
+              {
+                "q": "Que désigne le terme « granulats » en géologie des ressources ?",
+                "opts": [
+                  "Des cristaux de quartz automorphes",
+                  "Des sables et graviers utilisés pour le béton et les routes",
+                  "Des minerais métalliques bruts",
+                  "Des roches ornementales polies"
+                ],
+                "c": 1,
+                "e": "Les granulats (sable, gravier, pierre concassée) sont des matériaux inertes extraits en carrière, indispensables à la fabrication du béton et à la construction des routes."
+              },
+              {
+                "q": "Comment les roches industrielles comme le calcaire sont-elles généralement extraites ?",
+                "opts": [
+                  "Par forage pétrolier profond",
+                  "Dans des carrières à ciel ouvert",
+                  "Par dragage sous-marin, dans tous les cas",
+                  "Par dissolution chimique sur place, dans tous les cas"
+                ],
+                "c": 1,
+                "e": "Consommées en très grands volumes, les roches industrielles proviennent le plus souvent de carrières à ciel ouvert, proches des lieux de consommation pour limiter le coût du transport."
+              }
+            ]
           }
         ]
       },
@@ -1227,6 +1266,45 @@ var COURSES = [
                 "e": "L'ERS (méthodologie INERIS/BRGM) quantifie l'exposition aux polluants selon les voies de transfert (inhalation, ingestion, contact dermique) et compare aux valeurs de référence toxicologiques."
               }
             ]
+          },
+          {
+            "title": "L'exploration minière : des indices géochimiques au forage",
+            "content": "Trouver un gisement exploitable est une démarche par étapes, qui réduit peu à peu l'incertitude. Elle commence par une <strong>reconnaissance régionale</strong> (cartographie géologique, imagerie satellite, géophysique aéroportée) pour repérer les zones favorables. Vient ensuite l'<strong>échantillonnage géochimique</strong> des sols, des sédiments de ruisseau ou des roches, à la recherche d'anomalies en éléments indicateurs. Des <strong>levés géophysiques</strong> au sol (magnétisme, gravimétrie, polarisation provoquée) précisent alors la cible en profondeur. Le <strong>forage d'exploration</strong>, carotté ou destructif avec prélèvement de débris (cuttings), confirme ou écarte la présence du corps minéralisé et mesure son épaisseur et sa teneur. C'est la seule preuve directe en profondeur, celle qui permet de passer d'une cible prometteuse à une ressource chiffrée selon les normes internationales.",
+            "quiz": [
+              {
+                "q": "Dans quel ordre se déroule habituellement une campagne d'exploration minière ?",
+                "opts": [
+                  "Forages, puis cartographie régionale, puis géochimie",
+                  "Cartographie régionale, puis géochimie, puis géophysique, puis forages",
+                  "Géophysique uniquement, sans aucune autre étape",
+                  "Forages uniquement, sans reconnaissance préalable"
+                ],
+                "c": 1,
+                "e": "L'exploration va du général au particulier : reconnaissance régionale, échantillonnage géochimique, levés géophysiques ciblés, puis forages pour confirmer et chiffrer la cible."
+              },
+              {
+                "q": "Pourquoi le forage d'exploration est-il considéré comme la seule preuve directe d'un gisement en profondeur ?",
+                "opts": [
+                  "Parce qu'il prélève physiquement la roche en profondeur et permet d'en mesurer la teneur réelle",
+                  "Parce qu'il coûte moins cher que la géophysique de surface",
+                  "Parce qu'il remplace entièrement la cartographie géologique",
+                  "Parce qu'il ne nécessite aucune analyse en laboratoire"
+                ],
+                "c": 0,
+                "e": "La géochimie de surface et la géophysique ne donnent que des indices indirects. Le forage remonte des échantillons (carottes ou cuttings) sur lesquels on mesure directement la teneur et l'épaisseur en profondeur."
+              },
+              {
+                "q": "Qu'est-ce qu'une anomalie géochimique en exploration ?",
+                "opts": [
+                  "Une teneur en éléments indicateurs nettement supérieure au fond régional",
+                  "Une erreur de mesure systématique qu'il faut corriger",
+                  "Un type rare de roche magmatique",
+                  "Une zone où le magnétisme est nul"
+                ],
+                "c": 0,
+                "e": "Une anomalie géochimique est une concentration d'éléments indicateurs (cuivre, or ou arsenic, par exemple) nettement supérieure au fond géochimique local, qui suggère la proximité d'une source minéralisée."
+              }
+            ]
           }
         ]
       },
@@ -1270,6 +1348,45 @@ var COURSES = [
                 ],
                 "c": 1,
                 "e": "Le projet de Bâle (Suisse, 2006) a dû être stoppé après un M3,4 induit par la stimulation — compromettant tout le projet. La surveillance microsismique et les protocoles \"traffic light\" sont maintenant obligatoires."
+              }
+            ]
+          },
+          {
+            "title": "Empreinte environnementale et cycle de vie des matières premières",
+            "content": "L'<strong>analyse du cycle de vie (ACV)</strong> évalue l'impact environnemental d'une matière première depuis son extraction jusqu'à la fin de vie du produit, en passant par le raffinage, la transformation, l'usage et le transport (« du berceau à la tombe »). Pour un métal, cette empreinte comprend l'<strong>énergie grise</strong> nécessaire à l'extraction et à la métallurgie, la consommation d'eau, la production de stériles et de résidus miniers, ainsi que les émissions de gaz à effet de serre. Le recyclage change radicalement ce bilan : produire de l'aluminium à partir de déchets recyclés consomme environ 95 % d'énergie en moins qu'à partir de bauxite. L'ACV oriente ainsi les choix industriels entre extraction primaire, recyclage et substitution par des matériaux moins polluants.",
+            "quiz": [
+              {
+                "q": "Que signifie l'expression « du berceau à la tombe » dans l'analyse du cycle de vie ?",
+                "opts": [
+                  "L'analyse ne porte que sur la phase d'extraction",
+                  "L'analyse couvre toutes les étapes, de l'extraction à la fin de vie du produit",
+                  "L'analyse ne concerne que les déchets miniers",
+                  "L'analyse se limite au transport du minerai"
+                ],
+                "c": 1,
+                "e": "Une ACV « du berceau à la tombe » prend en compte tout le cycle de vie d'un matériau : extraction, transformation, usage et fin de vie, afin d'évaluer son impact environnemental global."
+              },
+              {
+                "q": "Pourquoi le recyclage de l'aluminium consomme-t-il beaucoup moins d'énergie que la production primaire ?",
+                "opts": [
+                  "Parce que l'aluminium recyclé diffère chimiquement de l'aluminium primaire",
+                  "Parce qu'il évite l'électrolyse très énergivore de l'alumine tirée de la bauxite",
+                  "Parce que le recyclage ne demande aucune fusion du métal",
+                  "Parce que la bauxite est plus rare que l'aluminium recyclé"
+                ],
+                "c": 1,
+                "e": "La production primaire exige une électrolyse très énergivore pour réduire l'alumine extraite de la bauxite. Le recyclage se contente de refondre un métal déjà réduit, ce qui économise environ 95 % de l'énergie."
+              },
+              {
+                "q": "Qu'appelle-t-on l'« énergie grise » d'un métal ?",
+                "opts": [
+                  "Uniquement l'électricité consommée lors de son usage final",
+                  "L'énergie totale nécessaire à son extraction, à sa transformation et à son acheminement",
+                  "L'énergie perdue sous forme de chaleur pendant le transport",
+                  "Une unité de mesure de la teneur en métal"
+                ],
+                "c": 1,
+                "e": "L'énergie grise désigne toute l'énergie consommée au cours du cycle de production d'un matériau (extraction, transformation, transport), avant même son utilisation."
               }
             ]
           }
