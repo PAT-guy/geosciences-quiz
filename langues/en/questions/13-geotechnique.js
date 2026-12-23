@@ -28,7 +28,7 @@ QDB_EN[13] = {
         "Small-magnitude earthquakes induced by volume changes within clay deposits"
       ],
       "c": 1,
-      "e": "Shrink-swell clay hazard (smectite, kaolinite) costs ~€500 million/year in France — drought causes shrinkage (facade cracking) and rain causes swelling. Mapped by the BRGM."
+      "e": "Swelling clays, mainly smectites, shrink during drought and swell when rain returns; kaolinite is not very sensitive. According to the French reinsurer CCR, average claims rose from €375 million a year (1995-2015) to about €1.5 billion a year (2018-2022). Source: https://www.ecologie.gouv.fr/politiques-publiques/retrait-gonflement-argiles-construction"
     },
     {
       "uid": "en-13-041",
@@ -148,7 +148,7 @@ QDB_EN[13] = {
       "lvl": 0,
       "idx": 1,
       "uid": "en-13-002",
-      "q": "The coefficient of permeability k of a fine sand is typically on the order of:",
+      "q": "The coefficient of permeability k of a clean, medium to coarse sand is typically on the order of:",
       "opts": [
         "10⁻⁹ to 10⁻⁷ m/s (clayey silt)",
         "10⁻¹ to 10⁻² m/s (clean gravel)",
@@ -156,7 +156,7 @@ QDB_EN[13] = {
         "10⁻¹² m/s (dense plastic clay)"
       ],
       "c": 2,
-      "e": "k ranges from 10⁻¹¹ (clay) to 10⁻¹ m/s (gravel) — a fine sand has k ~ 10⁻⁵–10⁻³ m/s."
+      "e": "Fine sand goes lower, from 2 × 10⁻⁷ to 2 × 10⁻⁴ m/s. Gravels range from 3 × 10⁻⁴ to 3 × 10⁻² m/s and clays from 10⁻¹¹ to 5 × 10⁻⁹ m/s (Domenico and Schwartz, 1990). Source: https://www.aqtesolv.com/aquifer-tests/aquifer_properties.htm"
     },
     {
       "tid": 13,
@@ -186,7 +186,7 @@ QDB_EN[13] = {
         "Material magnetism and radioactivity"
       ],
       "c": 0,
-      "e": "The GTR (LCPC-SETRA 1992) classifies materials into A (fine soils), B (coarse soils), C (organic soils), R (rock), F (sensitive fine soils)."
+      "e": "GTR (1992): A, fine soils; B, sandy and gravelly soils with fines; C, soils with fines and coarse elements; D, water-insensitive soils; R, rock materials; F, organic soils and industrial by-products. The 2023 edition of the guide adopts the European classification. Source: https://www.techniques-ingenieur.fr/en/resources/article/ti254/material-classification-c5361/v1/introducing-gtr-1"
     },
     {
       "tid": 13,
@@ -201,17 +201,17 @@ QDB_EN[13] = {
         "G1: low risk; G2: moderate risk; G3: high risk and evacuation; G4: disaster; G5: reconstruction"
       ],
       "c": 1,
-      "e": "NF P 94-500 defines these geotechnical assignments. Their prescription depends on the project, regulations and contracts."
+      "e": "NF P 94-500 defines these geotechnical assignments. The contractor is responsible for G3, the client for G4. Their prescription depends on the project, regulations and contracts. Source: https://www.syntec-ingenierie.fr/app/uploads/2015/01/2015-05-07.Guide-eco-application-norme-nfp94-500-missions-geotechniques.pdf"
     },
     {
       "tid": 13,
       "lvl": 0,
       "idx": 9,
       "uid": "en-13-010",
-      "q": "The natural angle of repose of a soil corresponds to:",
+      "q": "The angle of repose of a dry granular material corresponds to:",
       "opts": [
         "The maximum angle of a fault plane in a rock mass, depending on depth",
-        "The maximum stable slope angle without support, depending on φ' and c'",
+        "The maximum stable slope angle without support, close to φ' in the loose state",
         "The 45° angle formed by fine or coarse soil, dry or saturated, after stripping",
         "The slope at which runoff begins to infiltrate the soil"
       ],
@@ -279,15 +279,15 @@ QDB_EN[13] = {
       "lvl": 0,
       "idx": 5,
       "uid": "en-13-006",
-      "q": "The undrained shear strength Cu of a soft clay is typically:",
+      "q": "Which orders of magnitude of undrained shear strength Cu separate soft, firm and stiff clays?",
       "opts": [
-        "<250 kPa for soft clays, 250–750 kPa for firm clays, >750 kPa for stiff clays",
-        ">75 kPa for soft clays, 25–75 kPa for firm clays, <25 kPa for stiff clays",
+        "<400 kPa for soft clays, 400–750 kPa for firm clays, >750 kPa for stiff clays",
+        ">75 kPa for soft clays, 40–75 kPa for firm clays, <40 kPa for stiff clays",
         "Near 0 kPa for soft clays, 5 kPa for firm clays, 10 kPa for stiff clays",
-        "<25 kPa for soft clays, 25–75 kPa for firm clays, >75 kPa for stiff clays"
+        "<40 kPa for soft clays, 40–75 kPa for firm clays, >75 kPa for stiff clays"
       ],
       "c": 3,
-      "e": "Cu governs the bearing capacity of shallow foundations: qd = (π+2) × Cu for a foundation at the surface of a homogeneous clay."
+      "e": "Limits vary between standards: ISO 14688-2 classes Cu as low (20–40 kPa), medium (40–75 kPa) and high strength (75–150 kPa). Cu governs the bearing capacity of shallow foundations: qd = (π+2) × Cu for a foundation at the surface of a homogeneous clay. Source: https://www.geocentrix.co.uk/help/content/references/iso14688/undrained_shear_strength_of_fine_soils.htm"
     },
     {
       "tid": 13,
@@ -332,7 +332,7 @@ QDB_EN[13] = {
         "The product of pile weight (γ × volume) and concrete modulus (E), divided by pile length (L)"
       ],
       "c": 1,
-      "e": "Pile bearing capacity (EC7, fascicule 62) combines skin friction and end-bearing resistance — it depends on soil type and drilling method."
+      "e": "Pile bearing capacity (NF P 94-262, the French application standard of Eurocode 7, which replaced Fascicule 62) combines skin friction and end-bearing resistance — it depends on soil type and drilling method. Source: https://www.techniques-ingenieur.fr/en/resources/article/ti541/geotechnical-design-according-to-eurocode-7-and-its-application-standards-c240/v2/dimensioning-deep-foundations-norme-nf-p-94-262-3"
     },
     {
       "tid": 13,
@@ -404,10 +404,10 @@ QDB_EN[13] = {
         "Heating of the rock mass, which turns compressive stresses into tensile stresses",
         "Increasing the tunnel cross-section, to reduce tensile stresses at the wall",
         "Using weaker explosive charges, to limit damage to the surrounding rock mass",
-        "Support systems that convert tensile stresses into compressive stresses"
+        "Support systems that limit movements and redistribute stresses"
       ],
       "c": 3,
-      "e": "Rocks (granite, limestone) have Tc ≈ Rc/10. Underground excavations use support to place the crown in compression and avoid tensile failure. Detail: Support systems (bolts, shotcrete) that convert tensile stresses into compressive stresses."
+      "e": "Tensile strength of rock is often about one tenth of its compressive strength. Bolts and shotcrete confine the rock mass, limit block movements and redistribute stresses. They do not turn all tension into compression."
     },
     {
       "tid": 13,
@@ -437,7 +437,7 @@ QDB_EN[13] = {
         "The pile densifies the soil below its tip, lifting neighboring piles"
       ],
       "c": 2,
-      "e": "Pile group interactions (group efficiency factor η) reduce unit bearing capacity — this must be systematically accounted for in pile networks."
+      "e": "In a group of closely spaced piles, stresses overlap. Group capacity can be lower than the sum of single piles, especially in clay. In loose sand, driving densifies the soil and can instead increase it."
     },
     {
       "uid": "en-13-051",
@@ -596,15 +596,15 @@ QDB_EN[13] = {
       "lvl": 0,
       "idx": 13,
       "uid": "en-13-014",
-      "q": "The finite element method (FEM) in geotechnics allows one to:",
+      "q": "What does the finite element method (FEM) calculate in geotechnics?",
       "opts": [
         "The age and origin of the deposits crossed",
-        "Replace laboratory testing with a purely theoretical simulation of soil behavior",
-        "The mineral composition of clays",
-        "Calculate deformations and stresses in complex media with nonlinear laws"
+        "The natural water content of a soil sample",
+        "The mineral composition of the clays",
+        "The stresses and strains of a meshed medium"
       ],
       "c": 3,
-      "e": "FEM (software such as Plaxis, Abaqus, Phase2) is indispensable for coupled problems (deformation-consolidation) and complex geometries."
+      "e": "FEM divides the ground into elements and calculates stresses and strains. It is used for complex geometries and coupled consolidation. Its results depend on parameters measured in the laboratory and in situ, which it does not replace."
     },
     {
       "tid": 13,
@@ -646,10 +646,10 @@ QDB_EN[13] = {
         "Neglecting all interslice forces, as in the Fellenius method",
         "By a rigid block sliding on an inclined plane whose basal friction is neglected",
         "By the ratio of slope height to the water-table depth measured in boreholes",
-        "Balancing resisting and driving forces on slices, with interslice forces"
+        "A method of slices satisfying moment equilibrium with interslice assumptions"
       ],
       "c": 3,
-      "e": "Simplified Bishop (1955) assumes zero horizontal interslice forces — widely used because it gives accurate FS values for circular failures."
+      "e": "Simplified Bishop (1955) assumes that interslice forces are horizontal, so their vertical shear component is neglected. The method satisfies moment and vertical equilibrium, but not horizontal equilibrium. Its FS stays close to more complete methods for a circular failure. Source: https://faculty.ksu.edu.sa/sites/default/files/CE%20481%20Slope%20Stability%20First%201448%20%284%29.pdf"
     },
     {
       "tid": 13,
@@ -746,7 +746,7 @@ QDB_EN[13] = {
       "lvl": 0,
       "idx": 39,
       "uid": "en-13-040",
-      "q": "The alkali-aggregate reactivity coefficient can be evaluated by:",
+      "q": "How can the alkali reactivity of concrete aggregates be evaluated?",
       "opts": [
         "Expansion tests on mortar and concrete",
         "Measurements of the flow rate and temperature of fresh concrete",
@@ -850,7 +850,7 @@ QDB_EN[13] = {
         "The stage at which partial factors apply to actions and resistances"
       ],
       "c": 3,
-      "e": "EC7's Design Approaches DA1, DA2 and DA3 differ in how the partial factors are applied — to the actions, to the material properties or to the resistances — and at which stage of the calculation."
+      "e": "EC7's Design Approaches DA1, DA2 and DA3 differ in how the partial factors are applied — to the actions, to the material properties or to the resistances — and at which stage of the calculation. The second generation replaces them with verification cases VC1 to VC4. Source: https://www.issmge.org/uploads/publications/51/127/ARCSMGE2024-269.pdf"
     },
     {
       "uid": "en-13-069",
@@ -891,7 +891,7 @@ QDB_EN[13] = {
         "The water saturation at the time of failure, unrelated to the earthquake's acceleration"
       ],
       "c": 2,
-      "e": "Ac = g × (tan φ' − tan α) for a simple dry slope. Newmark displacement predicts whether the slide will be shallow or catastrophic."
+      "e": "Critical acceleration: Ac = (FS − 1) × g × sin α, where FS is the static factor of safety and α the angle of the sliding surface. The calculated displacement is an index of how the slope is likely to perform, not an exact prediction of movement. Source: https://pubs.usgs.gov/of/1998/ofr-98-113/ofr98-113.html"
     },
     {
       "tid": 13,
@@ -958,15 +958,15 @@ QDB_EN[13] = {
       "lvl": 0,
       "idx": 37,
       "uid": "en-13-038",
-      "q": "The Eurocode 7 reform (EC7 2024-2025) introduces as its main change:",
+      "q": "What change does the second generation of Eurocode 7 (2024-2025) bring?",
       "opts": [
         "The abandonment of limit-state design in favor of a purely deterministic approach",
         "The elimination of partial factors, replaced by a single global safety factor",
         "A simpler soil classification, reduced to two main categories",
-        "Better consideration of reliability and ground conditions"
+        "A standard in three parts, with verification cases VC1 to VC4"
       ],
       "c": 3,
-      "e": "EC7 rev. 2024-2025 strengthens the probabilistic approach, simplifies the design approaches (from 3 to 2), and improves the handling of geological uncertainty."
+      "e": "EN 1997 now covers general rules (Part 1), ground properties (Part 2) and geotechnical structures (Part 3). The basis of design moves to EN 1990. Partial factors remain, and reliability-based design is one option among four methods. Source: https://www.issmge.org/uploads/publications/51/127/ARCSMGE2024-269.pdf"
     },
     {
       "uid": "en-13-071",
@@ -1086,7 +1086,7 @@ QDB_EN[13] = {
         "A neutral effect, since clay swelling does not depend on climate"
       ],
       "c": 0,
-      "e": "Climate studies (BRGM, Météo-France) anticipate more frequent and intense droughts, likely to geographically extend the zones with moderate-to-high RGA hazard and to worsen the associated damage claims — an active topic of research and public policy."
+      "e": "More frequent and intense droughts are expected to extend the affected areas. The French Court of Auditors (2022) expects costs to rise sharply over the next thirty years. Source: https://www.vie-publique.fr/rapport/283821-sols-argileux-et-catastrophes-naturelles-prevention-et-indemnisation"
     }
   ]
 };

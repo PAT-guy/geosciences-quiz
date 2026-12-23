@@ -34,7 +34,7 @@ QDB[5] = {
         "1 m/s (graviers propres)"
       ],
       "c": 1,
-      "e": "K des argiles : ~10⁻¹² à 10⁻⁹ m/s. Très faible perméabilité malgré une forte porosité."
+      "e": "K des argiles : environ 10⁻¹¹ à 5 × 10⁻⁹ m/s. Très faible perméabilité malgré une forte porosité. Source : https://www.aqtesolv.com/aquifer-tests/aquifer_properties.htm"
     },
     {
       "uid": "fr-05-004",
@@ -106,7 +106,7 @@ QDB[5] = {
         "La tendance de l’eau à s’évaporer (IS>0) ou à geler (IS<0), selon la température et la pression de l’air"
       ],
       "c": 2,
-      "e": "IS = pH mesuré - pH saturation calcite. IS > 0 → eau entartrante, IS < 0 → eau corrosive."
+      "e": "IS = pH mesuré - pH saturation calcite. IS > 0 → eau entartrante, IS < 0 → eau agressive : elle dissout le calcaire. L'indice ne mesure pas à lui seul la corrosion des métaux."
     },
     {
       "uid": "fr-05-010",
@@ -202,7 +202,7 @@ QDB[5] = {
         "Une carte de la qualité chimique de l'eau, établie à partir d'analyses physico-chimiques"
       ],
       "c": 1,
-      "e": "Les courbes isopièzes (équipotentielles) sont perpendiculaires aux lignes d'écoulement — le gradient hydraulique i = ΔH/ΔL indique la pente de la nappe."
+      "e": "Les courbes isopièzes (équipotentielles) sont perpendiculaires aux lignes d'écoulement si l'aquifère est isotrope — le gradient hydraulique i = ΔH/ΔL indique la pente de la nappe."
     },
     {
       "uid": "fr-05-018",
@@ -218,15 +218,15 @@ QDB[5] = {
     },
     {
       "uid": "fr-05-019",
-      "q": "L'intrusion saline dans les aquifères côtiers est causée par :",
+      "q": "Quelle action humaine provoque le plus souvent une intrusion saline dans un aquifère côtier ?",
       "opts": [
-        "La montée du niveau marin global, phénomène purement climatique sans lien avec le pompage",
-        "L'évaporation intense de la nappe côtière sous l'effet d'un climat aride prolongé",
-        "Le surpompage, qui abaisse la nappe douce et laisse l'eau de mer plus dense progresser vers l'intérieur",
-        "La dissolution progressive d'évaporites présentes au sein des formations aquifères traversées"
+        "L'irrigation excédentaire, qui élève la nappe et repousse l'eau de mer vers le large",
+        "La construction de digues, qui isole la nappe douce et bloque l'eau de mer en surface",
+        "Le surpompage, qui abaisse la nappe douce et laisse l'eau de mer avancer vers l'intérieur",
+        "Le reboisement des dunes, qui dissout des évaporites et concentre le sel dans la nappe"
       ],
       "c": 2,
-      "e": "La relation de Ghyben-Herzberg : l'interface eau douce/eau salée est à une profondeur de 40 × le niveau de la nappe douce au-dessus de la mer (rapport 1/0,025 entre les densités eau douce ρ=1,000 et eau salée ρ=1,025)."
+      "e": "La hausse du niveau marin et la baisse de la recharge y contribuent aussi. Relation de Ghyben-Herzberg : l'interface eau douce/eau salée est à une profondeur de 40 × le niveau de la nappe douce au-dessus de la mer (rapport 1/0,025 entre les densités eau douce ρ=1,000 et eau salée ρ=1,025)."
     },
     {
       "uid": "fr-05-020",
@@ -276,7 +276,7 @@ QDB[5] = {
         "La conduction thermique, la convection de l’air et le rayonnement"
       ],
       "c": 2,
-      "e": "EAD : ∂C/∂t = -v×∂C/∂x + D×∂²C/∂x² ± R(C). Combine transport convectif, étalement et réactions. Précision : L'advection (flux de Darcy), la dispersion hydrodynamique et les réactions chimiques."
+      "e": "EAD : ∂C/∂t = -v×∂C/∂x + D×∂²C/∂x² ± R(C). L'advection se fait à la vitesse moyenne dans les pores, v = q/ne, plus élevée que le flux de Darcy q. La dispersion étale le panache ; les réactions retardent ou transforment le soluté."
     },
     {
       "uid": "fr-05-024",
@@ -297,10 +297,10 @@ QDB[5] = {
         "Les eaux de moins de 100 ans, dites modernes ou sub-actuelles, non datables par cette méthode",
         "Les eaux de plus de 1 million d'années, hors de portée de la méthode radiocarbone classique",
         "Les eaux de 1 à 50 ans, avec corrections pour la dilution du tritium par les pluies récentes",
-        "Les eaux de 100 à environ 40 000 ans, avec corrections pour l'échange de carbone avec la matrice"
+        "Les eaux d'environ 1 000 à 30 000 ans, avec corrections pour l'échange de carbone avec la matrice"
       ],
       "c": 3,
-      "e": "¹⁴C (t½=5 730 ans) : datation des eaux souterraines de 100-40 000 ans. Corrections pour l'échange avec la matrice carbonatée."
+      "e": "¹⁴C (t½ = 5 730 ans) : l'USGS retient un domaine courant de 1 000 à 30 000 ans. Au-delà, il reste trop peu de ¹⁴C. Le carbone sans ¹⁴C issu des carbonates vieillit l'âge apparent et doit être corrigé. Source : https://www.usgs.gov/mission-areas/water-resources/science/groundwater-age"
     },
     {
       "uid": "fr-05-026",
@@ -312,7 +312,7 @@ QDB[5] = {
         "L’âge isotopique de l’eau et la durée de vie des forages"
       ],
       "c": 1,
-      "e": "DRASTIC est l'acronyme de ses 7 facteurs (Depth, Recharge, Aquifer, Soil, Topography, Impact, Conductivity) : méthode d'évaluation de la vulnérabilité intrinsèque des aquifères combinant 7 facteurs hydrogéologiques pondérés."
+      "e": "DRASTIC est l'acronyme de ses 7 facteurs (Depth, Recharge, Aquifer, Soil, Topography, Impact, Conductivity) : méthode d'évaluation de la vulnérabilité intrinsèque des aquifères combinant 7 facteurs hydrogéologiques pondérés. Selon l'USGS, l'indice ne suffit pas à prédire une contamination. Source : https://pubs.usgs.gov/publication/ofr92297"
     },
     {
       "uid": "fr-05-027",
@@ -324,7 +324,7 @@ QDB[5] = {
         "La profondeur de la nappe sous le sol, selon la relation h_c = z/2"
       ],
       "c": 2,
-      "e": "Remontée capillaire : plus les pores sont fins, plus la remontée est élevée. Dans les sables grossiers : quelques cm. Dans les silts : 0,5-3 m. Dans les argiles : jusqu'à 10-30 m."
+      "e": "Remontée capillaire : plus les pores sont fins, plus la remontée est élevée. Dans les sables grossiers : quelques cm. Dans les silts : 0,5-3 m. Dans les argiles, la formule donne plus de 10 m, une hauteur théorique rarement atteinte car l'eau y monte très lentement."
     },
     {
       "uid": "fr-05-028",
@@ -336,7 +336,7 @@ QDB[5] = {
         "Les temps de transit y sont très rapides, sans filtration efficace des polluants"
       ],
       "c": 3,
-      "e": "Karst : temps de transit court via conduits, pas de filtration → polluants arrivent rapidement aux sources. Vulnérabilité intrinsèque maximale."
+      "e": "Karst : temps de transit court via conduits, pas de filtration → polluants arrivent rapidement aux sources. Vulnérabilité intrinsèque souvent très élevée, surtout sans couverture protectrice."
     },
     {
       "uid": "fr-05-029",
@@ -408,7 +408,7 @@ QDB[5] = {
         "Des méthodes multicritères intégrant profondeur, recharge, lithologie et type d'aquifère"
       ],
       "c": 3,
-      "e": "DRASTIC (Depth, Recharge, Aquifer, Soil, Topography, Impact vadose, Conductivity) produit un indice de vulnérabilité intrinsèque — utilisé dans les périmètres de protection des captages AEP. Précision : Des méthodes multicritères (DRASTIC, GOD) intégrant profondeur, recharge, lithologie et type d'aquifère."
+      "e": "DRASTIC et GOD donnent un indice de vulnérabilité intrinsèque, utile en cartographie régionale. En France, les périmètres de protection d'un captage ne découlent pas de cet indice : ils sont proposés par un hydrogéologue agréé, puis fixés par arrêté. Source : https://www.nouvelle-aquitaine.ars.sante.fr/protection-des-captages-0"
     },
     {
       "uid": "fr-05-035",
@@ -456,7 +456,7 @@ QDB[5] = {
         "Estimer la minéralisation de l’eau et repérer les intrusions salines"
       ],
       "c": 3,
-      "e": "La CE (µS/cm) varie de <100 (eaux météoriques pures) à >50 000 (saumures). Un seuil de 2500 µS/cm est la limite OMS pour l'eau potable. Précision : Estimer la minéralisation totale (TDS), repérer les intrusions salines et tracer les mélanges d'eaux."
+      "e": "La CE va de moins de 100 µS/cm (eaux très peu minéralisées) à plus de 50 000 µS/cm (saumures). La valeur de 2 500 µS/cm à 20 °C est un paramètre indicateur européen pour l'eau potable, et non une limite sanitaire de l'OMS. La CE aide aussi à tracer les mélanges d'eaux. Source : https://www.legislation.gov.uk/eudr/1998/83/annex/I/part/C/data.pdf"
     },
     {
       "uid": "fr-05-039",
@@ -480,7 +480,7 @@ QDB[5] = {
         "Le pompage des eaux souterraines effectué localement en période de basses eaux estivales"
       ],
       "c": 0,
-      "e": "Le débit de base (baseflow) représente 30–70% du débit annuel d'un cours d'eau en zone tempérée — il est directement lié au niveau des nappes et donc à la recharge hivernale."
+      "e": "La part du débit de base dans l'écoulement total (indice BFI) varie beaucoup selon la géologie : forte sur la craie, faible sur des argiles. Elle dépend du niveau des nappes, donc de la recharge. Source : https://pubs.usgs.gov/publication/ofr03263"
     }
   ],
   "2": [
@@ -506,7 +506,7 @@ QDB[5] = {
         "La méthode des éléments finis, pour discrétiser l'aquifère en mailles"
       ],
       "c": 3,
-      "e": "La modélisation discrétise l'aquifère par éléments finis (FEM) ou par différences finies (FD) sur des grilles 2D/3D représentant l'aquifère. Codes numériques : MODFLOW (différences finies, USGS), FEFLOW, TOUGH2 (éléments finis). Résolvent l'équation de diffusivité hydraulique. Précision : La méthode des éléments finis (ou des différences finies), pour discrétiser l'aquifère en mailles."
+      "e": "La modélisation découpe l'aquifère en mailles, puis résout l'équation d'écoulement. FEFLOW emploie les éléments finis, MODFLOW les différences finies et TOUGH2 les différences finies intégrales. Le choix dépend de la géométrie et des processus étudiés. Source : https://tough.lbl.gov/assets/files/02/support/TOUGH2_Introduction.pdf"
     },
     {
       "uid": "fr-05-043",
@@ -554,7 +554,7 @@ QDB[5] = {
         "Imager la résistivité électrique du sous-sol par inversion des mesures"
       ],
       "c": 3,
-      "e": "ERT : inversion de données de résistivité apparente → image 2D/3D de la résistivité vraie, corrélée à la lithologie, la saturation et la salinité."
+      "e": "ERT : inversion de données de résistivité apparente → image 2D/3D de la résistivité estimée (la solution n'est pas unique), corrélée à la lithologie, la saturation et la salinité."
     },
     {
       "uid": "fr-05-047",
@@ -566,7 +566,7 @@ QDB[5] = {
         "Entre 50 000 ans et plus d'un million d'années, grâce à sa longue demi-vie"
       ],
       "c": 3,
-      "e": "³⁶Cl (t½=301 000 ans) : produit cosmogénique atmosphérique. Dans les eaux isolées, décroît entre 50 000 et >1 Ma."
+      "e": "³⁶Cl (t½=301 000 ans) : produit cosmogénique atmosphérique. Sa décroissance lente convient aux eaux trop vieilles pour le ¹⁴C, au-delà de 30 000 ans environ. Le chlore ajouté par les roches ou les saumures peut fausser l'âge. Source : https://www.usgs.gov/mission-areas/water-resources/science/groundwater-age"
     },
     {
       "uid": "fr-05-048",
@@ -594,7 +594,7 @@ QDB[5] = {
     },
     {
       "uid": "fr-05-050",
-      "q": "L'équation de stockage d'un aquifère captif élastique (Biot) relie :",
+      "q": "L'équation de stockage d'un aquifère captif élastique relie :",
       "opts": [
         "La porosité totale à la perméabilité intrinsèque de la formation rocheuse : k = φ³/(1−φ)²",
         "Le gradient hydraulique à la vitesse d’écoulement dans le milieu poreux : q = −K×dh/dl",
@@ -626,7 +626,7 @@ QDB[5] = {
         "La capacité de rétention de l’eau par capillarité : une forte diffusivité traduit un sol argileux à drainage très lent"
       ],
       "c": 2,
-      "e": "La diffusivité D = T/S (m²/s) détermine le rayon d'influence d'un puits avec le temps : r = √(4Dt)."
+      "e": "La diffusivité D = T/S (m²/s) donne l'ordre de grandeur de la distance atteinte par une perturbation au temps t : r ≈ √(4Dt)."
     },
     {
       "uid": "fr-05-086",
@@ -650,7 +650,7 @@ QDB[5] = {
         "Identiques en tout point à ceux observés dans un aquifère gréseux homogène classique"
       ],
       "c": 0,
-      "e": "L'hydrogéologie karstique nécessite des modèles double-porosité (matrice + conduits) ou des modèles d'écoulement en conduits (SWMM, KARSIM) distincts des modèles Darcéens classiques. Précision : Mixtes : laminaires (Darcy) dans la matrice, turbulents (non-Darcy) dans les conduits karstiques."
+      "e": "La loi de Darcy convient à la matrice, mais pas aux conduits où l'écoulement devient turbulent. Le module CFP de MODFLOW couple un réseau de conduits à la matrice et traite les deux régimes, laminaire et turbulent. Source : https://www.usgs.gov/software/conduit-flow-process-cfp"
     },
     {
       "uid": "fr-05-055",
@@ -674,7 +674,7 @@ QDB[5] = {
         "La dissolution progressive et continue des niveaux carbonatés par l'eau pompée en profondeur"
       ],
       "c": 1,
-      "e": "La subsidence de Mexico City (>10 m depuis 1900) et de la vallée de San Joaquin (California, >8 m) résulte de la compaction irréversible des argiles lors du pompage excessif des nappes alluviales."
+      "e": "Dans la vallée de San Joaquin (Californie), le sol s'est abaissé d'environ 9 m entre 1925 et 1977 près de Mendota. À Mexico, la subsidence dépasse 10 m par endroits. Le tassement des niveaux argileux est en grande partie irréversible. Source : https://www.usgs.gov/media/images/location-maximum-land-subsidence-us-levels-1925-and-1977"
     },
     {
       "uid": "fr-05-057",
@@ -698,7 +698,7 @@ QDB[5] = {
         "L'absence totale d'impact direct sur les ressources en eaux souterraines, à toute échelle"
       ],
       "c": 1,
-      "e": "La recharge des aquifères dans les zones méditerranéennes pourrait diminuer de 30–70% d'ici 2100 selon les scénarios SSP5-8.5 — menaçant l'alimentation en eau potable de dizaines de millions de personnes."
+      "e": "Une revue de 262 études sur le bassin méditerranéen projette des effets négatifs sur la recharge des aquifères et une baisse moyenne d'environ 19 % de l'écoulement. L'ampleur varie beaucoup selon l'aquifère, le modèle et le scénario d'émissions. Source : https://edepot.wur.nl/689447"
     },
     {
       "uid": "fr-05-059",
@@ -760,7 +760,7 @@ QDB[5] = {
         "10⁻¹ à 3×10⁻¹ : drainage gravitaire des pores situés sous la nappe"
       ],
       "c": 1,
-      "e": "Aquifère captif : S = b(α+nβ)ρ_eau×g ≈ 10⁻⁵-10⁻³ (compressibilité élastique). Aquifère libre : Sy ≈ 0,1-0,3."
+      "e": "Aquifère captif : S = b(α+nβ)ρ_eau×g ≈ 10⁻⁵-10⁻³ (compressibilité élastique). Aquifère libre : Sy ≈ 0,05-0,30."
     },
     {
       "uid": "fr-05-064",
@@ -776,15 +776,15 @@ QDB[5] = {
     },
     {
       "uid": "fr-05-065",
-      "q": "La longueur de dispersion longitudinale αL en hydrogéologie est typiquement :",
+      "q": "D'après les données de terrain, la dispersivité longitudinale αL en hydrogéologie est typiquement :",
       "opts": [
-        "Proportionnelle à l'échelle d'observation L : αL ≈ 0,01-0,1 × L (effet d'échelle de Gelhar)",
+        "Croissante avec l'échelle d'observation L : souvent de l'ordre de 0,01 à 0,1 × L",
         "Égale à la perméabilité k en Darcy : αL = k est une propriété intrinsèque du milieu",
         "Constante, proche de 1 m, de l'éprouvette de laboratoire jusqu'au bassin",
         "Égale à la porosité efficace ne : αL = ne, relation empirique de Bear (1972)"
       ],
       "c": 0,
-      "e": "Effet d'échelle Gelhar et al. (1992) : αL augmente avec L, de cm (lab) à km (régional)."
+      "e": "Gelhar et al. (1992), sur 59 sites, observent que αL augmente avec l'échelle. La tendance est moins nette si l'on garde les seules données fiables, et une droite universelle n'est pas justifiée : 0,1 × L est une règle de départ, pas une loi. Source : https://doi.org/10.1029/92WR00607"
     },
     {
       "uid": "fr-05-066",
@@ -850,7 +850,7 @@ QDB[5] = {
   "4": [
     {
       "uid": "fr-05-071",
-      "q": "La déconvolution de Theis (1952) pour identifier les limites d'un aquifère utilise :",
+      "q": "La méthode des puits images, qui traite les limites d'un aquifère, utilise :",
       "opts": [
         "La transformée de Laplace de l'équation de diffusivité, pour calculer T et S simultanément",
         "La méthode ERT combinée à la tomographie sismique, pour imager les discontinuités de l'aquifère",
@@ -858,31 +858,31 @@ QDB[5] = {
         "L'analyse spectrale de Fourier des fluctuations piézométriques naturelles (marées, barrages)"
       ],
       "c": 2,
-      "e": "Pour un puits réel de pompage, l’image est un pompage de même débit à travers une limite étanche, et une recharge de même débit à travers une limite à charge constante. La superposition annule respectivement le flux normal et la variation de charge sur la limite."
+      "e": "Pour un puits réel de pompage, l’image est un pompage de même débit à travers une limite étanche, et une recharge de même débit à travers une limite à charge constante. La superposition annule respectivement le flux normal et la variation de charge sur la limite. Source : https://pubs.usgs.gov/wsp/wsp1536-E/pdf/wsp_1536-E_a.pdf"
     },
     {
       "uid": "fr-05-072",
-      "q": "Le modèle de Neuman (1972) pour aquifère libre avec drainage différé prédit :",
+      "q": "Que prédit le modèle de Neuman (1972) pour le rabattement d'un aquifère libre à drainage différé ?",
       "opts": [
         "Un comportement mono-pente identique à Theis car S = Sy à court terme comme à long terme",
         "Un comportement de double porosité (Warren-Root) avec plateau de transfert matrice-fracture",
         "Une pente unique mais variable, en fonction de la distance r séparant l'observation du puits de pompage",
-        "Deux pentes successives sur le graphe de Theis corrigé : S élastique à court terme, puis Sy à long terme"
+        "Deux courbes de Theis séparées par un palier : S élastique à court terme, puis Sy à long terme"
       ],
       "c": 3,
-      "e": "Neuman : phase 1 S (élastique, rapide), transition, phase 2 Sy (drainage gravitaire, lente). Courbe en S."
+      "e": "Au début, l'eau vient de la décompression élastique (S). Puis le drainage gravitaire de la nappe ralentit le rabattement et crée un palier. À long terme, la courbe rejoint une solution de Theis calculée avec Sy. Source : https://arxiv.org/pdf/1304.3987"
     },
     {
       "uid": "fr-05-073",
       "q": "L'analyse de la pression osmotique dans les argiles compactées (shales) montre que :",
       "opts": [
         "L'argile agit comme une membrane semi-perméable : Δπ = RT/V × Δln(activité eau) → surpressions osmotiques",
-        "Les argiles à faible CEC génèrent des surpressions osmotiques négligeables dans les bassins sédimentaires",
+        "L'argile agit comme un filtre inerte : elle laisse passer l'eau et les sels à la même vitesse",
         "La pression osmotique est négligeable (<1 kPa) devant la pression capillaire pour toutes les argiles",
         "La pression osmotique = pression mécanique de gonflement des smectites en couches 2:1"
       ],
       "c": 0,
-      "e": "Membranes osmotiques argileuses (Hanshaw & Coplen 1973) : migration préférentielle de l'eau pure à travers l'argile compactée, créant une surpression osmotique dans les shales profonds."
+      "e": "L'argile compactée freine les sels plus que l'eau. L'eau migre donc vers le côté le plus salé et y élève la pression. Neuzil (2000), par neuf ans de mesures dans le Pierre Shale, estime que l'écart peut atteindre 20 MPa. La membrane reste imparfaite : elle laisse passer une partie des sels. Source : https://pubs.usgs.gov/publication/70022524"
     },
     {
       "uid": "fr-05-074",
@@ -894,7 +894,7 @@ QDB[5] = {
         "Boulton utilise des éléments finis (FEM) pour résoudre l'écoulement ; Neuman des différences finies (FDM)"
       ],
       "c": 1,
-      "e": "Neuman 1972 est plus rigoureux : drainage vertical explicite avec Kz et Sy. Boulton : paramètre empirique α."
+      "e": "Neuman (1972) calcule l'écoulement vertical avec Kz et Sy, mais suppose que la nappe se draine instantanément. Boulton (1954) introduit un retard par le paramètre empirique α. L'USGS a combiné les deux approches (Moench, 1995). Source : https://pubs.usgs.gov/publication/70185367"
     },
     {
       "uid": "fr-05-075",
@@ -906,7 +906,7 @@ QDB[5] = {
         "Ss = Sy/b : coefficient d'emmagasinement de l'aquifère libre divisé par l'épaisseur"
       ],
       "c": 2,
-      "e": "Ss (m⁻¹) = ρg(αskel + nβeau). Typique : 10⁻⁶-10⁻⁵ m⁻¹. S = Ss×b pour aquifère confiné."
+      "e": "Ss (m⁻¹) = ρg(αskel + nβeau). Typique : 10⁻⁶ à 10⁻⁴ m⁻¹. S = Ss×b pour aquifère confiné."
     },
     {
       "uid": "fr-05-076",
@@ -915,10 +915,10 @@ QDB[5] = {
         "Les eaux de plus de 10 000 ans car ³H est produit par spallation cosmique continue",
         "Les eaux de 10 000 à 40 000 ans car ³He a une demi-vie de 5 730 ans",
         "Les eaux de 100 à 1000 ans car ³He s'accumule lentement dans les aquifères profonds",
-        "Les eaux de 0 à 40 ans car ³H a une demi-vie de 12,32 ans"
+        "Les eaux de 0 à environ 60 ans car ³H a une demi-vie de 12,32 ans"
       ],
       "c": 3,
-      "e": "³H (t½=12,32 a) → ³He. Pic tritium bombique 1963. Méthode idéale pour eaux récentes (<60 ans)."
+      "e": "³H se désintègre en ³He, stable, qui s'accumule dans l'eau isolée de l'atmosphère. Le rapport des deux donne l'âge des eaux rechargées depuis 1965 environ. L'erreur augmente pour celles du pic nucléaire des années 1960, à cause de la dispersion. Source : https://water.usgs.gov/lab/3h3he/background"
     },
     {
       "uid": "fr-05-077",
@@ -930,7 +930,7 @@ QDB[5] = {
         "La porosité totale φ par la méthode des facies séquentiels (GSLIB) avec variogramme sphérique"
       ],
       "c": 1,
-      "e": "MPS (Guardiano & Srivastava 1993, SNESIM) : image training → motifs géologiques reproduits sans variogramme."
+      "e": "MPS (Guardiano & Srivastava 1993, SNESIM) : image training → motifs géologiques reproduits sans variogramme. Source : https://doi.org/10.1023/A:1014009426274"
     },
     {
       "uid": "fr-05-078",
@@ -954,7 +954,7 @@ QDB[5] = {
         "Une eau volcanique riche en CO₂ magmatique ayant lessivé des roches basaltiques vacuolaires"
       ],
       "c": 2,
-      "e": "Ca-HCO₃ : CO₂ sol + H₂O → H₂CO₃ → CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻. Eau jeune douce à faible TDS."
+      "e": "Ca-HCO₃ : CO₂ sol + H₂O → H₂CO₃ → CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻. Eau souvent récente et peu salée, mais dure car riche en calcium."
     },
     {
       "uid": "fr-05-080",

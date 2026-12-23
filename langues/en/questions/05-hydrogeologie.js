@@ -43,7 +43,7 @@ QDB_EN[5] = {
         "1 m/s (clean gravel)"
       ],
       "c": 1,
-      "e": "K of clays: ~10⁻¹² to 10⁻⁹ m/s. Very low permeability despite high porosity."
+      "e": "K of clays: about 10⁻¹¹ to 5 × 10⁻⁹ m/s. Very low permeability despite high porosity. Source: https://www.aqtesolv.com/aquifer-tests/aquifer_properties.htm"
     },
     {
       "tid": 5,
@@ -133,7 +133,7 @@ QDB_EN[5] = {
         "The tendency of water to evaporate (LSI>0) or freeze (LSI<0), depending on air temperature and pressure"
       ],
       "c": 2,
-      "e": "LSI = measured pH - calcite saturation pH. LSI > 0 → scale-forming water, LSI < 0 → corrosive water."
+      "e": "LSI = measured pH - calcite saturation pH. LSI > 0 → scale-forming water, LSI < 0 → aggressive water, which dissolves calcite. The index alone does not measure metal corrosion."
     },
     {
       "tid": 5,
@@ -159,7 +159,7 @@ QDB_EN[5] = {
       "opts": [
         "The unconfined aquifer is held in fractured rocks and the confined aquifer in high-porosity unconsolidated sands",
         "The unconfined water table cannot be exploited by pumping, unlike the confined aquifer, which can",
-        "An unconfined aquifer has a water table rather than a fully confined saturated pressure surface",
+        "An unconfined aquifer has a free water table; a confined aquifer is under pressure beneath a low-permeability layer",
         "The unconfined aquifer holds recent fresh water and the confined aquifer ancient salt water trapped during sediment deposition"
       ],
       "c": 2,
@@ -250,7 +250,7 @@ QDB_EN[5] = {
         "A map of the chemical quality of the water, established from physicochemical analyses"
       ],
       "c": 1,
-      "e": "Contours of equal head (equipotential lines) are perpendicular to flow lines — the hydraulic gradient i = ΔH/ΔL indicates the slope of the water table."
+      "e": "Contours of equal head (equipotential lines) are perpendicular to flow lines if the aquifer is isotropic — the hydraulic gradient i = ΔH/ΔL indicates the slope of the water table."
     },
     {
       "tid": 5,
@@ -272,15 +272,15 @@ QDB_EN[5] = {
       "lvl": 0,
       "idx": 18,
       "uid": "en-05-019",
-      "q": "Saline intrusion in coastal aquifers is caused by:",
+      "q": "Which human activity most often causes saline intrusion in a coastal aquifer?",
       "opts": [
-        "Global sea-level rise, a purely climatic phenomenon unrelated to pumping",
-        "Intense evaporation of the coastal water table under a prolonged arid climate",
-        "Overpumping, which lowers the freshwater table and allows the denser seawater to advance inland",
-        "The progressive dissolution of evaporites present within the aquifer formations traversed"
+        "Excess irrigation, which raises the water table and pushes seawater offshore",
+        "Building sea walls, which isolates fresh groundwater and blocks seawater at the surface",
+        "Overpumping, which lowers the freshwater table and lets seawater advance inland",
+        "Replanting dunes, which dissolves evaporites and concentrates salt in the groundwater"
       ],
       "c": 2,
-      "e": "The Ghyben-Herzberg relation: the freshwater/saltwater interface lies at a depth of 40 × the level of the freshwater table above the sea (a ratio of 1/0.025 between the densities of freshwater, ρ=1.000, and saltwater, ρ=1.025)."
+      "e": "Sea-level rise and reduced recharge also contribute. Ghyben-Herzberg relation: the freshwater/saltwater interface lies at a depth of 40 × the level of the freshwater table above the sea (a ratio of 1/0.025 between the densities of freshwater, ρ=1.000, and saltwater, ρ=1.025)."
     },
     {
       "tid": 5,
@@ -342,7 +342,7 @@ QDB_EN[5] = {
         "Thermal conduction, air convection, and radiation"
       ],
       "c": 2,
-      "e": "ADE: ∂C/∂t = -v×∂C/∂x + D×∂²C/∂x² ± R(C). Combines convective transport, spreading, and reactions. Detail: Advection (Darcy flux), hydrodynamic dispersion, and chemical reactions."
+      "e": "ADE: ∂C/∂t = -v×∂C/∂x + D×∂²C/∂x² ± R(C). Advection occurs at the average pore velocity, v = q/ne, which is higher than the Darcy flux q. Dispersion spreads the plume; reactions retard or transform the solute."
     },
     {
       "tid": 5,
@@ -369,10 +369,10 @@ QDB_EN[5] = {
         "Water less than 100 years old, termed modern or sub-recent, which cannot be dated by this method",
         "Water more than 1 million years old, beyond the reach of the conventional radiocarbon method",
         "Waters 1 to 50 years old, with corrections for tritium dilution by recent rainfall",
-        "Water aged 100 to about 40,000 years, with corrections for carbon exchange with the matrix"
+        "Waters about 1,000 to 30,000 years old, with corrections for carbon exchange with the matrix"
       ],
       "c": 3,
-      "e": "¹⁴C (t½=5,730 years): dating of groundwater aged 100-40,000 years. Corrections for exchange with the carbonate matrix."
+      "e": "¹⁴C (t½ = 5,730 years): the USGS gives a common range of 1,000 to 30,000 years. Beyond it, too little ¹⁴C remains. ¹⁴C-free carbon from carbonates makes the apparent age too old and must be corrected for. Source: https://www.usgs.gov/mission-areas/water-resources/science/groundwater-age"
     },
     {
       "tid": 5,
@@ -387,7 +387,7 @@ QDB_EN[5] = {
         "The isotopic age of the water and the service life of the boreholes"
       ],
       "c": 1,
-      "e": "DRASTIC is the acronym for its 7 factors (Depth, Recharge, Aquifer, Soil, Topography, Impact, Conductivity): a method for assessing the intrinsic vulnerability of aquifers that combines 7 weighted hydrogeological factors."
+      "e": "DRASTIC is the acronym for its 7 factors (Depth, Recharge, Aquifer, Soil, Topography, Impact, Conductivity): a method for assessing the intrinsic vulnerability of aquifers that combines 7 weighted hydrogeological factors. According to the USGS, the index alone cannot adequately predict contamination. Source: https://pubs.usgs.gov/publication/ofr92297"
     },
     {
       "tid": 5,
@@ -402,7 +402,7 @@ QDB_EN[5] = {
         "The depth of the water table below ground, according to h_c = z/2"
       ],
       "c": 2,
-      "e": "Capillary rise: the finer the pores, the higher the rise. In coarse sands: a few cm. In silts: 0.5-3 m. In clays: up to 10-30 m."
+      "e": "Capillary rise: the finer the pores, the higher the rise. In coarse sands: a few cm. In silts: 0.5-3 m. In clays, the formula gives more than 10 m, a theoretical height rarely reached because water rises very slowly there."
     },
     {
       "tid": 5,
@@ -417,7 +417,7 @@ QDB_EN[5] = {
         "Transit times there are very rapid, with no effective filtration of pollutants"
       ],
       "c": 3,
-      "e": "Karst: short transit time through conduits, no filtration → pollutants reach springs rapidly. Maximum intrinsic vulnerability."
+      "e": "Karst: short transit time through conduits, no filtration → pollutants reach springs rapidly. Intrinsic vulnerability is often very high, especially without protective cover."
     },
     {
       "tid": 5,
@@ -504,7 +504,7 @@ QDB_EN[5] = {
         "Multicriteria methods integrating depth, recharge, lithology, and aquifer type"
       ],
       "c": 3,
-      "e": "DRASTIC (Depth, Recharge, Aquifer, Soil, Topography, Impact vadose, Conductivity) produces an intrinsic vulnerability index — used in the protection perimeters of public drinking-water intakes. Detail: Multicriteria methods (DRASTIC, GOD) integrating depth, recharge, lithology, and aquifer type."
+      "e": "DRASTIC and GOD give an intrinsic vulnerability index, useful for regional mapping. In France, wellhead protection areas do not follow from this index: an accredited hydrogeologist proposes them and an official order sets them. Source: https://www.nouvelle-aquitaine.ars.sante.fr/protection-des-captages-0"
     },
     {
       "tid": 5,
@@ -564,7 +564,7 @@ QDB_EN[5] = {
         "Estimate water mineralization and detect saline intrusions"
       ],
       "c": 3,
-      "e": "EC (µS/cm) ranges from <100 (pure meteoric waters) to >50,000 (brines). A threshold of 2500 µS/cm is the WHO limit for drinking water. Detail: Estimate total mineralization (TDS), detect saline intrusions, and trace water mixing."
+      "e": "EC ranges from below 100 µS/cm (very weakly mineralized water) to above 50,000 µS/cm (brines). The value of 2,500 µS/cm at 20 °C is a European indicator parameter for drinking water, not a WHO health limit. EC also helps trace water mixing. Source: https://www.legislation.gov.uk/eudr/1998/83/annex/I/part/C/data.pdf"
     },
     {
       "tid": 5,
@@ -594,7 +594,7 @@ QDB_EN[5] = {
         "Local groundwater pumping carried out during the summer low-water period"
       ],
       "c": 0,
-      "e": "Baseflow accounts for 30-70% of a stream's annual discharge in temperate zones — it is directly linked to water-table levels and hence to winter recharge."
+      "e": "The share of baseflow in total streamflow (the BFI index) varies greatly with geology: high on chalk, low on clay. It depends on water-table levels, and therefore on recharge. Source: https://pubs.usgs.gov/publication/ofr03263"
     }
   ],
   "2": [
@@ -626,7 +626,7 @@ QDB_EN[5] = {
         "The finite-element method, to discretize the aquifer into a grid"
       ],
       "c": 3,
-      "e": "Modeling discretizes the aquifer using finite elements (FEM) or finite differences (FD) on 2D/3D grids representing the aquifer. Numerical codes: MODFLOW (finite differences, USGS), FEFLOW, TOUGH2 (finite elements). They solve the hydraulic diffusivity equation. Detail: The finite-element method (or finite-difference method), to discretize the aquifer into a grid."
+      "e": "Modeling divides the aquifer into cells, then solves the flow equation. FEFLOW uses finite elements, MODFLOW finite differences and TOUGH2 integral finite differences. The choice depends on the geometry and processes studied. Source: https://tough.lbl.gov/assets/files/02/support/TOUGH2_Introduction.pdf"
     },
     {
       "tid": 5,
@@ -686,7 +686,7 @@ QDB_EN[5] = {
         "Image ground electrical resistivity by inverting the measurements"
       ],
       "c": 3,
-      "e": "ERT: inversion of apparent resistivity data → 2D/3D image of true resistivity, correlated with lithology, saturation, and salinity."
+      "e": "ERT: inversion of apparent resistivity data → 2D/3D image of estimated resistivity (the solution is not unique), correlated with lithology, saturation, and salinity."
     },
     {
       "tid": 5,
@@ -701,7 +701,7 @@ QDB_EN[5] = {
         "Between 50,000 years and more than a million years, thanks to its long half-life"
       ],
       "c": 3,
-      "e": "³⁶Cl (t½=301,000 years): an atmospheric cosmogenic product. In isolated waters, it decays over a range of 50,000 to >1 Myr."
+      "e": "³⁶Cl (t½=301,000 years): an atmospheric cosmogenic product. Its slow decay suits waters too old for ¹⁴C, beyond about 30,000 years. Chlorine added by rocks or brines can bias the age. Source: https://www.usgs.gov/mission-areas/water-resources/science/groundwater-age"
     },
     {
       "tid": 5,
@@ -738,7 +738,7 @@ QDB_EN[5] = {
       "lvl": 2,
       "idx": 9,
       "uid": "en-05-050",
-      "q": "The storage equation of an elastic confined aquifer (Biot) relates:",
+      "q": "The storage equation of an elastic confined aquifer relates:",
       "opts": [
         "Total porosity to the intrinsic permeability of the rock formation: k = φ³/(1−φ)²",
         "The hydraulic gradient to flow velocity in the porous medium: q = −K×dh/dl",
@@ -776,7 +776,7 @@ QDB_EN[5] = {
         "The capacity to hold water by capillarity: high diffusivity reflects a clayey soil that drains very slowly"
       ],
       "c": 2,
-      "e": "Diffusivity D = T/S (m²/s) determines a well's radius of influence over time: r = √(4Dt)."
+      "e": "Diffusivity D = T/S (m²/s) gives the order of magnitude of the distance a perturbation reaches at time t: r ≈ √(4Dt)."
     },
     {
       "uid": "en-05-086",
@@ -803,7 +803,7 @@ QDB_EN[5] = {
         "Identical at every point to those observed in a typical homogeneous sandstone aquifer"
       ],
       "c": 0,
-      "e": "Karst hydrogeology requires dual-porosity models (matrix + conduits) or conduit-flow models (SWMM, KARSIM), distinct from classical Darcian models. Detail: Mixed: laminar (Darcian) in the matrix, turbulent (non-Darcian) in the karstic conduits."
+      "e": "Darcy's law suits the matrix, but not conduits where flow becomes turbulent. MODFLOW's CFP module couples a conduit network to the matrix and handles both laminar and turbulent regimes. Source: https://www.usgs.gov/software/conduit-flow-process-cfp"
     },
     {
       "tid": 5,
@@ -833,7 +833,7 @@ QDB_EN[5] = {
         "The progressive, continuous dissolution of carbonate horizons by deeply pumped water"
       ],
       "c": 1,
-      "e": "Subsidence in Mexico City (>10 m since 1900) and in the San Joaquin Valley (California, >8 m) results from the irreversible compaction of clays during excessive pumping of alluvial aquifers."
+      "e": "In the San Joaquin Valley (California), the ground dropped by about 9 m between 1925 and 1977 near Mendota. In Mexico City, subsidence exceeds 10 m in places. Compaction of clay layers is largely irreversible. Source: https://www.usgs.gov/media/images/location-maximum-land-subsidence-us-levels-1925-and-1977"
     },
     {
       "tid": 5,
@@ -863,7 +863,7 @@ QDB_EN[5] = {
         "Changes in aquifer age, reduced water density, and uplift driven by falling sea level"
       ],
       "c": 1,
-      "e": "Aquifer recharge in Mediterranean zones could decrease by 30-70% by 2100 under SSP5-8.5 scenarios — threatening the drinking-water supply of tens of millions of people."
+      "e": "A review of 262 studies on the Mediterranean Basin projects negative effects on aquifer recharge and an average runoff decrease of about 19%. The magnitude varies widely with the aquifer, model and emission scenario. Source: https://edepot.wur.nl/689447"
     },
     {
       "tid": 5,
@@ -934,7 +934,7 @@ QDB_EN[5] = {
         "10⁻¹ to 3×10⁻¹: gravity drainage of the pores below the water table"
       ],
       "c": 1,
-      "e": "Confined aquifer: S = b(α+nβ)ρ_water×g ≈ 10⁻⁵-10⁻³ (elastic compressibility). Unconfined aquifer: Sy ≈ 0.1-0.3."
+      "e": "Confined aquifer: S = b(α+nβ)ρ_water×g ≈ 10⁻⁵-10⁻³ (elastic compressibility). Unconfined aquifer: Sy ≈ 0.05-0.30."
     },
     {
       "tid": 5,
@@ -956,15 +956,15 @@ QDB_EN[5] = {
       "lvl": 3,
       "idx": 3,
       "uid": "en-05-065",
-      "q": "The longitudinal dispersivity αL in hydrogeology is typically:",
+      "q": "Based on field data, the longitudinal dispersivity αL in hydrogeology is typically:",
       "opts": [
-        "Proportional to the observation scale L: αL ≈ 0.01-0.1 × L (the Gelhar scale effect)",
+        "Increasing with the observation scale L: often on the order of 0.01 to 0.1 × L",
         "Equal to the permeability k in darcys: αL = k, an intrinsic property of the medium",
         "Constant, close to 1 m, from laboratory columns up to whole basins",
         "Equal to the effective porosity ne: αL = ne, an empirical relation from Bear (1972)"
       ],
       "c": 0,
-      "e": "Gelhar et al. (1992) scale effect: αL increases with L, from cm (laboratory) to km (regional scale)."
+      "e": "Gelhar et al. (1992), from 59 sites, found that αL increases with scale. The trend is less clear when only reliable data are kept, and a single universal line is not justified: 0.1 × L is a starting rule, not a law. Source: https://doi.org/10.1029/92WR00607"
     },
     {
       "tid": 5,
@@ -1045,7 +1045,7 @@ QDB_EN[5] = {
       "lvl": 4,
       "idx": 0,
       "uid": "en-05-071",
-      "q": "Theis's deconvolution approach (1952) for identifying aquifer boundaries uses:",
+      "q": "The image-well method, used to handle aquifer boundaries, relies on:",
       "opts": [
         "The Laplace transform of the diffusivity equation, to compute T and S simultaneously",
         "ERT combined with seismic tomography, to image discontinuities within the aquifer",
@@ -1053,22 +1053,22 @@ QDB_EN[5] = {
         "Fourier spectral analysis of natural piezometric fluctuations (tides, dams)"
       ],
       "c": 2,
-      "e": "For a pumping well, mirror it as an equal pumping well across a no-flow boundary or as an equal injection well across a constant-head boundary. Superposition cancels normal flux or changes in head at the boundary, respectively."
+      "e": "For a pumping well, mirror it as an equal pumping well across a no-flow boundary or as an equal injection well across a constant-head boundary. Superposition cancels normal flux or changes in head at the boundary, respectively. Source: https://pubs.usgs.gov/wsp/wsp1536-E/pdf/wsp_1536-E_a.pdf"
     },
     {
       "tid": 5,
       "lvl": 4,
       "idx": 1,
       "uid": "en-05-072",
-      "q": "The Neuman (1972) model for an unconfined aquifer with delayed yield predicts:",
+      "q": "What does the Neuman (1972) model predict for drawdown in an unconfined aquifer with delayed yield?",
       "opts": [
         "A single-slope behavior identical to Theis, since S = Sy at both early and late time",
         "Dual-porosity behavior (Warren-Root) with a matrix-to-fracture transfer plateau",
         "A single but variable slope, depending on the distance r between the observation point and the pumping well",
-        "Two successive slopes on the corrected Theis-type curve: elastic S at early time, then Sy at late time"
+        "Two Theis curves separated by a plateau: elastic S at early time, then Sy at late time"
       ],
       "c": 3,
-      "e": "Neuman model: phase 1, elastic S (fast); transition; phase 2, Sy (slow gravity drainage). An S-shaped curve."
+      "e": "At first, water comes from elastic decompression (S). Gravity drainage of the water table then slows drawdown and creates a plateau. At late time, the curve joins a Theis solution calculated with Sy. Source: https://arxiv.org/pdf/1304.3987"
     },
     {
       "tid": 5,
@@ -1078,12 +1078,12 @@ QDB_EN[5] = {
       "q": "Analysis of osmotic pressure in compacted clays (shales) shows that:",
       "opts": [
         "Clay acts as a semi-permeable membrane: Δπ = RT/V × Δln(water activity) → osmotic overpressures",
-        "Clays with low CEC generate negligible osmotic overpressures in sedimentary basins",
+        "Clay acts as an inert filter: it lets water and salts through at the same speed",
         "Osmotic pressure is negligible (<1 kPa) compared with capillary pressure for all clays",
         "Osmotic pressure equals the mechanical swelling pressure of 2:1 layer smectites"
       ],
       "c": 0,
-      "e": "Osmotic clay membranes (Hanshaw & Coplen, 1973): preferential migration of pure water through compacted clay, creating osmotic overpressure in deep shales."
+      "e": "Compacted clay slows salts more than water. Water therefore migrates toward the saltier side and raises pressure there. From nine years of measurements in the Pierre Shale, Neuzil (2000) estimates anomalies of up to 20 MPa. The membrane is imperfect: it lets some salt through. Source: https://pubs.usgs.gov/publication/70022524"
     },
     {
       "tid": 5,
@@ -1098,7 +1098,7 @@ QDB_EN[5] = {
         "Boulton uses the finite element method (FEM) to solve the flow; Neuman uses finite differences (FDM)"
       ],
       "c": 1,
-      "e": "Neuman (1972) is more rigorous: explicit vertical drainage with Kz and Sy. Boulton: empirical parameter α."
+      "e": "Neuman (1972) calculates vertical flow with Kz and Sy, but assumes instantaneous drainage at the water table. Boulton (1954) introduces a delay through the empirical parameter α. The USGS combined both approaches (Moench, 1995). Source: https://pubs.usgs.gov/publication/70185367"
     },
     {
       "tid": 5,
@@ -1113,7 +1113,7 @@ QDB_EN[5] = {
         "Ss = Sy/b: the storage coefficient of an unconfined aquifer divided by the thickness"
       ],
       "c": 2,
-      "e": "Ss (m⁻¹) = ρg(αskeleton + nβwater). Typical range: 10⁻⁶-10⁻⁵ m⁻¹. S = Ss×b for a confined aquifer."
+      "e": "Ss (m⁻¹) = ρg(αskeleton + nβwater). Typical range: 10⁻⁶ to 10⁻⁴ m⁻¹. S = Ss×b for a confined aquifer."
     },
     {
       "tid": 5,
@@ -1125,10 +1125,10 @@ QDB_EN[5] = {
         "Water older than 10,000 years, since ³H is continuously produced by cosmic-ray spallation",
         "Waters 10,000 to 40,000 years old because ³He has a half-life of 5,730 years",
         "Water 100 to 1000 years old, since ³He accumulates slowly in deep aquifers",
-        "Water 0 to 40 years old, since bomb-derived ³H has a half-life of 12.32 years"
+        "Water 0 to about 60 years old, since ³H has a half-life of 12.32 years"
       ],
       "c": 3,
-      "e": "³H (t½=12.32 yr) decays to ³He. Bomb-tritium peak in 1963. Ideal method for recent waters (<60 years)."
+      "e": "³H decays to stable ³He, which accumulates in water isolated from the atmosphere. Their ratio gives the age of water recharged since about 1965. Errors grow for water from the 1960s bomb peak because of dispersion. Source: https://water.usgs.gov/lab/3h3he/background"
     },
     {
       "tid": 5,
@@ -1143,7 +1143,7 @@ QDB_EN[5] = {
         "Total porosity φ using the sequential facies method (GSLIB) with a spherical variogram"
       ],
       "c": 1,
-      "e": "MPS (Guardiano & Srivastava, 1993; SNESIM): training image → geological patterns reproduced without a variogram."
+      "e": "MPS (Guardiano & Srivastava, 1993; SNESIM): training image → geological patterns reproduced without a variogram. Source: https://doi.org/10.1023/A:1014009426274"
     },
     {
       "tid": 5,
@@ -1173,7 +1173,7 @@ QDB_EN[5] = {
         "Volcanic water rich in magmatic CO₂ that has leached vesicular basaltic rocks"
       ],
       "c": 2,
-      "e": "Ca-HCO₃: soil CO₂ + H₂O → H₂CO₃ → CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻. Young, fresh water with low TDS."
+      "e": "Ca-HCO₃: soil CO₂ + H₂O → H₂CO₃ → CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻. Often recent and low in salt, but hard because it is rich in calcium."
     },
     {
       "tid": 5,

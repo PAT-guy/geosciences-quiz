@@ -22,7 +22,7 @@ QDB[13] = {
         "Des séismes de faible magnitude induits par les variations de volume des argiles"
       ],
       "c": 1,
-      "e": "Le RGA (smectites, kaolinite) coûte ~500 M€/an en France — la sécheresse provoque le retrait (fissures en façades) et les pluies le gonflement. Cartographié par le BRGM."
+      "e": "Les argiles gonflantes, surtout les smectites, se rétractent en sécheresse et gonflent au retour des pluies ; la kaolinite y est peu sensible. Selon la CCR, le coût moyen des sinistres est passé de 375 M€ par an (1995-2015) à environ 1,5 Md€ par an (2018-2022). Source : https://www.ecologie.gouv.fr/politiques-publiques/retrait-gonflement-argiles-construction"
     },
     {
       "uid": "fr-13-008",
@@ -76,13 +76,13 @@ QDB[13] = {
       "uid": "fr-13-012",
       "q": "La nappe phréatique désigne :",
       "opts": [
-        "La surface supérieure d'une zone saturée en eau dans le sous-sol",
+        "La première nappe d'eau libre rencontrée sous la surface du sol",
         "Une couche de roche imperméable qui empêche toute infiltration d'eau",
         "Un cours d'eau souterrain canalisé artificiellement par l'homme",
         "Le réseau de drainage installé sous les fondations d'un bâtiment"
       ],
       "c": 0,
-      "e": "La nappe phréatique est le niveau libre de la première zone saturée en eau rencontrée dans le sous-sol ; sa position influence directement le comportement mécanique des sols."
+      "e": "La nappe phréatique est l'eau elle-même, contenue dans les pores du terrain. Son niveau supérieur s'appelle la surface libre. Sa position influence le comportement mécanique des sols. Source : https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17034450/nappe-phreatique"
     },
     {
       "uid": "fr-13-013",
@@ -136,10 +136,10 @@ QDB[13] = {
     },
     {
       "uid": "fr-13-003",
-      "q": "Le talus naturel d'un sol (angle de repos) correspond à :",
+      "q": "L'angle de repos d'un matériau granulaire sec correspond à :",
       "opts": [
         "L’angle maximal d’un plan de faille dans un massif rocheux, dépendant de la profondeur",
-        "L'angle maximal de la pente stable sans soutènement, dépendant de φ' et de c'",
+        "L'angle maximal de la pente stable sans soutènement, proche de φ' à l'état lâche",
         "L’angle de 45° formé par un sol fin ou grossier, sec ou saturé, après décapage",
         "La pente à laquelle l’eau de ruissellement commence à s’infiltrer dans le sol"
       ],
@@ -204,7 +204,7 @@ QDB[13] = {
         "L’aimantation et la radioactivité des matériaux"
       ],
       "c": 0,
-      "e": "La GTR (LCPC-SETRA 1992) classe en A (sols fins), B (sols grossiers), C (sols organiques), R (roches), F (sols fins sensibles)."
+      "e": "GTR (1992) : A, sols fins ; B, sols sableux et graveleux avec fines ; C, sols avec fines et gros éléments ; D, sols insensibles à l'eau ; R, matériaux rocheux ; F, sols organiques et sous-produits industriels. L'édition 2023 du guide intègre la classification européenne. Source : https://www.techniques-ingenieur.fr/en/resources/article/ti254/material-classification-c5361/v1/introducing-gtr-1"
     },
     {
       "uid": "fr-13-020",
@@ -216,7 +216,7 @@ QDB[13] = {
         "Des phases libres sans nomenclature normalisée, laissées à l'appréciation de chaque bureau d'études"
       ],
       "c": 1,
-      "e": "La NF P 94-500 définit ces missions géotechniques. Leur prescription dépend du projet, du cadre réglementaire et des contrats."
+      "e": "La NF P 94-500 définit ces missions géotechniques. G3 est à la charge de l'entreprise de travaux, G4 du maître d'ouvrage. Leur prescription dépend du projet, du cadre réglementaire et des contrats. Source : https://www.syntec-ingenierie.fr/app/uploads/2015/01/2015-05-07.Guide-eco-application-norme-nfp94-500-missions-geotechniques.pdf"
     },
     {
       "uid": "fr-13-021",
@@ -240,7 +240,7 @@ QDB[13] = {
         "La conformité aux normes d'accessibilité, sans vérification de la stabilité géotechnique"
       ],
       "c": 2,
-      "e": "Les eurocodes EC7 imposent la vérification aux ELU (stabilité) et ELS (déformations) — le contrôle des déformations est souvent dimensionnant en milieu contraint."
+      "e": "L'Eurocode 7 impose la vérification aux ELU (stabilité) et ELS (déformations) — le contrôle des déformations est souvent dimensionnant en milieu contraint."
     },
     {
       "uid": "fr-13-023",
@@ -264,7 +264,7 @@ QDB[13] = {
         "Des soutènements limitant les déplacements et redistribuant les efforts"
       ],
       "c": 3,
-      "e": "Les roches (granite, calcaire) ont Tc ≈ Rc/10. Les ouvrages souterrains utilisent le soutènement pour mettre la couronne en compression et éviter la rupture en traction."
+      "e": "La résistance en traction d'une roche vaut souvent autour du dixième de sa résistance en compression. Boulons et béton projeté confinent le massif, limitent le mouvement des blocs et redistribuent les efforts, sans supprimer toute traction."
     },
     {
       "uid": "fr-13-025",
@@ -302,7 +302,7 @@ QDB[13] = {
         "Le pieu isole le sol voisin des charges, ce qui annule les interactions entre pieux"
       ],
       "c": 2,
-      "e": "Les interactions de groupe de pieux (effet de groupe η) réduisent la capacité portante unitaire — à prendre en compte systématiquement pour les nappes de pieux."
+      "e": "Dans un groupe de pieux proches, les contraintes se superposent. La capacité du groupe peut être inférieure à la somme des pieux isolés, surtout dans l'argile. Dans un sable lâche, le battage densifie le sol et peut au contraire l'augmenter."
     },
     {
       "uid": "fr-13-026",
@@ -438,7 +438,7 @@ QDB[13] = {
     },
     {
       "uid": "fr-13-037",
-      "q": "Le coefficient de perméabilité k d'un sable fin est de l'ordre de :",
+      "q": "Le coefficient de perméabilité k d'un sable propre, moyen à grossier, est de l'ordre de :",
       "opts": [
         "10⁻⁹ à 10⁻⁷ m/s (silt argileux)",
         "10⁻¹ à 10⁻² m/s (gravier propre)",
@@ -446,7 +446,7 @@ QDB[13] = {
         "10⁻¹² m/s (argile plastique compacte)"
       ],
       "c": 2,
-      "e": "k varie de 10⁻¹¹ (argile) à 10⁻¹ m/s (gravier) — un sable fin a k ~ 10⁻⁵–10⁻³ m/s."
+      "e": "Un sable fin descend plus bas, entre 2 × 10⁻⁷ et 2 × 10⁻⁴ m/s. Les graviers vont de 3 × 10⁻⁴ à 3 × 10⁻² m/s et les argiles de 10⁻¹¹ à 5 × 10⁻⁹ m/s (Domenico et Schwartz, 1990). Source : https://www.aqtesolv.com/aquifer-tests/aquifer_properties.htm"
     },
     {
       "uid": "fr-13-038",
@@ -482,7 +482,7 @@ QDB[13] = {
         "Le produit du poids du pieu (γ × volume) et du module du béton (E), divisé par sa longueur (L)"
       ],
       "c": 1,
-      "e": "La portance des pieux (EC7, fascicule 62) combine le frottement latéral et la résistance en pointe — dépend de la nature du sol et de la méthode de forage."
+      "e": "La portance des pieux (NF P 94-262, norme française d'application de l'Eurocode 7, qui a remplacé le fascicule 62) combine le frottement latéral et la résistance en pointe — dépend de la nature du sol et de la méthode de forage. Source : https://www.techniques-ingenieur.fr/en/resources/article/ti541/geotechnical-design-according-to-eurocode-7-and-its-application-standards-c240/v2/dimensioning-deep-foundations-norme-nf-p-94-262-3"
     },
     {
       "uid": "fr-13-041",
@@ -510,7 +510,7 @@ QDB[13] = {
     },
     {
       "uid": "fr-13-043",
-      "q": "Le coefficient de réactivité alcalis-granulats peut être évalué par :",
+      "q": "Comment évaluer la réactivité alcaline des granulats d'un béton ?",
       "opts": [
         "Des essais d’expansion accélérés sur mortier et de performance sur béton",
         "Des mesures de vitesse d’écoulement et de température du béton frais",
@@ -616,7 +616,7 @@ QDB[13] = {
         "L’application de facteurs partiels aux actions et résistances"
       ],
       "c": 3,
-      "e": "Les Design Approaches DA1, DA2 et DA3 de l'EC7 se distinguent par la façon dont les coefficients partiels sont appliqués — sur les actions, sur les propriétés des matériaux ou sur les résistances — et à quel stade du calcul."
+      "e": "Les Design Approaches DA1, DA2 et DA3 de l'EC7 se distinguent par la façon dont les coefficients partiels sont appliqués — sur les actions, sur les propriétés des matériaux ou sur les résistances — et à quel stade du calcul. La seconde génération les remplace par des cas de vérification, VC1 à VC4. Source : https://www.issmge.org/uploads/publications/51/127/ARCSMGE2024-269.pdf"
     },
     {
       "uid": "fr-13-052",
@@ -644,15 +644,15 @@ QDB[13] = {
     },
     {
       "uid": "fr-13-054",
-      "q": "La résistance au cisaillement non drainée Cu d'une argile molle est typiquement :",
+      "q": "Quels ordres de grandeur de résistance au cisaillement non drainée Cu séparent les argiles molles, fermes et raides ?",
       "opts": [
-        "< 250 kPa pour les argiles molles, 250–750 kPa pour les argiles fermes, > 750 kPa pour les argiles raides",
-        "> 75 kPa pour les argiles molles, 25–75 kPa pour les argiles fermes, < 25 kPa pour les argiles raides",
+        "< 400 kPa pour les argiles molles, 400–750 kPa pour les argiles fermes, > 750 kPa pour les argiles raides",
+        "> 75 kPa pour les argiles molles, 40–75 kPa pour les argiles fermes, < 40 kPa pour les argiles raides",
         "Proche de 0 kPa pour les argiles molles, de 5 kPa pour les argiles fermes et de 10 kPa pour les raides",
-        "< 25 kPa pour les argiles molles, 25–75 kPa pour les argiles fermes, >75 kPa pour les argiles raides"
+        "< 40 kPa pour les argiles molles, 40–75 kPa pour les argiles fermes, > 75 kPa pour les argiles raides"
       ],
       "c": 3,
-      "e": "Cu conditionne la capacité portante des fondations superficielles : qd = (π+2) × Cu pour une fondation à la surface d'une argile homogène."
+      "e": "Les limites varient selon les normes : l'ISO 14688-2 classe Cu en résistance faible (20–40 kPa), moyenne (40–75 kPa) et élevée (75–150 kPa). Cu conditionne la capacité portante des fondations superficielles : qd = (π+2) × Cu pour une fondation à la surface d'une argile homogène. Source : https://www.geocentrix.co.uk/help/content/references/iso14688/undrained_shear_strength_of_fine_soils.htm"
     },
     {
       "uid": "fr-13-055",
@@ -664,7 +664,7 @@ QDB[13] = {
         "Δh = Cu × H / E, où Cu est la cohésion non drainée, H l'épaisseur et E le module d'Young du sol"
       ],
       "c": 2,
-      "e": "Cc est l'indice de compression, e₀ la porosité initiale, H l'épaisseur, σ'₀ la contrainte effective initiale et σ'f la contrainte finale."
+      "e": "Cc est l'indice de compression, e₀ l'indice des vides initial, H l'épaisseur, σ'₀ la contrainte effective initiale et σ'f la contrainte finale."
     },
     {
       "uid": "fr-13-056",
@@ -680,15 +680,15 @@ QDB[13] = {
     },
     {
       "uid": "fr-13-057",
-      "q": "La méthode des éléments finis (MEF) en géotechnique permet de :",
+      "q": "Que calcule la méthode des éléments finis (MEF) en géotechnique ?",
       "opts": [
-        "L’âge et l’origine des dépôts traversés",
-        "Remplacer les essais en laboratoire par une simulation purement théorique du comportement du sol",
+        "L'âge et l'origine des dépôts traversés",
+        "La teneur en eau naturelle d'un échantillon carotté",
         "La composition minéralogique des argiles",
-        "Les contraintes et déformations d’un milieu discrétisé"
+        "Les contraintes et déformations d’un terrain maillé"
       ],
       "c": 3,
-      "e": "La MEF (logiciels Plaxis, Abaqus, Phase2) est incontournable pour les problèmes couplés (déformation-consolidation) et les géométries complexes."
+      "e": "La MEF découpe le terrain en mailles et calcule contraintes et déformations. Elle sert pour les géométries complexes et la consolidation couplée. Ses résultats dépendent des paramètres mesurés en laboratoire et en place, qu'elle ne remplace pas."
     },
     {
       "uid": "fr-13-058",
@@ -712,7 +712,7 @@ QDB[13] = {
         "Par une méthode de tranches satisfaisant l’équilibre des moments avec des hypothèses intertranches"
       ],
       "c": 3,
-      "e": "Bishop simplifié (1955) suppose des forces inter-tranches horizontales nulles — très utilisé car il donne des FS précis pour les ruptures circulaires."
+      "e": "Bishop simplifié (1955) suppose que les forces entre tranches sont horizontales : leur composante de cisaillement, verticale, est donc négligée. La méthode vérifie l'équilibre des moments et l'équilibre vertical, mais pas l'équilibre horizontal. Son FS reste proche des méthodes plus complètes pour une rupture circulaire. Source : https://faculty.ksu.edu.sa/sites/default/files/CE%20481%20Slope%20Stability%20First%201448%20%284%29.pdf"
     },
     {
       "uid": "fr-13-060",
@@ -882,7 +882,7 @@ QDB[13] = {
         "Un effet neutre, la RGA étant indépendante des conditions climatiques"
       ],
       "c": 0,
-      "e": "Les études climatiques (BRGM, Météo-France) anticipent des sécheresses plus fréquentes et intenses, susceptibles d'étendre géographiquement les zones à aléa RGA moyen à fort et d'aggraver la sinistralité associée — sujet de recherche et de politique publique actif."
+      "e": "Des sécheresses plus fréquentes et plus intenses devraient étendre les zones touchées. La Cour des comptes (2022) prévoit une forte hausse des coûts dans les trente prochaines années. Source : https://www.vie-publique.fr/rapport/283821-sols-argileux-et-catastrophes-naturelles-prevention-et-indemnisation"
     },
     {
       "uid": "fr-13-074",
@@ -918,7 +918,7 @@ QDB[13] = {
         "La saturation en eau au moment de la rupture, sans lien avec l'accélération du séisme"
       ],
       "c": 2,
-      "e": "Ac = g × (tan φ' – tan α) pour une pente sèche simple. Le déplacement de Newmark prédit si le glissement sera superficiel ou catastrophique."
+      "e": "Accélération critique : Ac = (FS − 1) × g × sin α, où FS est le facteur de sécurité statique et α la pente de la surface de glissement. Le déplacement calculé est un indice du comportement probable de la pente, pas une prévision exacte du mouvement. Source : https://pubs.usgs.gov/of/1998/ofr-98-113/ofr98-113.html"
     },
     {
       "uid": "fr-13-077",
@@ -958,15 +958,15 @@ QDB[13] = {
     },
     {
       "uid": "fr-13-080",
-      "q": "La réforme Eurocode 7 (EC7 2024-2025) introduit comme principal changement :",
+      "q": "Quel changement apporte la seconde génération de l'Eurocode 7 (2024-2025) ?",
       "opts": [
         "L'abandon du calcul aux états limites au profit d'une approche purement déterministe",
         "La suppression des coefficients partiels, remplacés par un coefficient global unique",
         "Une classification plus simple des sols, réduite à deux catégories principales",
-        "Une meilleure prise en compte de la fiabilité et du terrain"
+        "Une norme en trois parties, avec des cas de vérification VC1 à VC4"
       ],
       "c": 3,
-      "e": "EC7 rev. 2024-2025 renforce l'approche probabiliste, simplifie les approches de calcul (de 3 à 2) et améliore la gestion des incertitudes géologiques."
+      "e": "L'EN 1997 comprend désormais les règles générales (partie 1), les propriétés du terrain (partie 2) et les ouvrages géotechniques (partie 3). Les bases du calcul passent dans l'EN 1990. Les coefficients partiels restent, et le calcul fondé sur la fiabilité est une option parmi quatre méthodes. Source : https://www.issmge.org/uploads/publications/51/127/ARCSMGE2024-269.pdf"
     }
   ]
 };
