@@ -2002,40 +2002,40 @@ const GISEMENTS_FR = [
 ];
 
 const GEO_TYPES_FR = {
-  oil: { label: "Pétrole & Gaz", color: "#c0392b", icon: "🛢" },
-  gas: { label: "Gaz naturel", color: "#e67e22", icon: "⛽" },
-  coal: { label: "Charbon", color: "#2c2c2c", icon: "⬛" },
-  copper: { label: "Cuivre", color: "#b87020", icon: "⛏" },
-  iron: { label: "Fer", color: "#7f8c8d", icon: "🔩" },
-  lithium: { label: "Lithium", color: "#27ae60", icon: "🔋" },
-  ree: { label: "Terres rares", color: "#8e44ad", icon: "💎" },
-  uranium: { label: "Uranium", color: "#f1c40f", icon: "☢" },
-  nickel: { label: "Nickel", color: "#16a085", icon: "🪙" },
-  gold: { label: "Or", color: "#b8933a", icon: "🟡" },
-  geo: { label: "Géothermie", color: "#e74c3c", icon: "🌡" },
-  other: { label: "Phosphates/Potasse", color: "#3498db", icon: "🌾" },
-  platinum: { label: "Platine (PGM)", color: "#5d6d7e", icon: "⚪" },
-  cobalt: { label: "Cobalt", color: "#2980b9", icon: "🔷" },
-  bauxite: { label: "Bauxite", color: "#a0522d", icon: "🟤" },
-  diamond: { label: "Diamant", color: "#00bcd4", icon: "💠" },
+  oil: { label: "Pétrole & Gaz", color: "#c0392b", icon: "derrick" },
+  gas: { label: "Gaz naturel", color: "#e67e22", icon: "flame" },
+  coal: { label: "Charbon", color: "#2c2c2c", icon: "coal" },
+  copper: { label: "Cuivre", color: "#b87020", icon: "cable" },
+  iron: { label: "Fer", color: "#7f8c8d", icon: "beam" },
+  lithium: { label: "Lithium", color: "#27ae60", icon: "battery" },
+  ree: { label: "Terres rares", color: "#8e44ad", icon: "magnet" },
+  uranium: { label: "Uranium", color: "#f1c40f", icon: "atom" },
+  nickel: { label: "Nickel", color: "#16a085", icon: "coin" },
+  gold: { label: "Or", color: "#b8933a", icon: "ingot" },
+  geo: { label: "Géothermie", color: "#e74c3c", icon: "thermo" },
+  other: { label: "Phosphates/Potasse", color: "#3498db", icon: "plant" },
+  platinum: { label: "Platine (PGM)", color: "#5d6d7e", icon: "ring" },
+  cobalt: { label: "Cobalt", color: "#2980b9", icon: "chip" },
+  bauxite: { label: "Bauxite", color: "#a0522d", icon: "can" },
+  diamond: { label: "Diamant", color: "#00bcd4", icon: "gem" },
 };
 const GEO_TYPES_EN = {
-  oil: { label: "Oil & Gas", color: "#c0392b", icon: "🛢" },
-  gas: { label: "Natural gas", color: "#e67e22", icon: "⛽" },
-  coal: { label: "Coal", color: "#2c2c2c", icon: "⬛" },
-  copper: { label: "Copper", color: "#b87020", icon: "⛏" },
-  iron: { label: "Iron", color: "#7f8c8d", icon: "🔩" },
-  lithium: { label: "Lithium", color: "#27ae60", icon: "🔋" },
-  ree: { label: "Rare earths", color: "#8e44ad", icon: "💎" },
-  uranium: { label: "Uranium", color: "#f1c40f", icon: "☢" },
-  nickel: { label: "Nickel", color: "#16a085", icon: "🪙" },
-  gold: { label: "Gold", color: "#b8933a", icon: "🟡" },
-  geo: { label: "Geothermal", color: "#e74c3c", icon: "🌡" },
-  other: { label: "Phosphates/Potash", color: "#3498db", icon: "🌾" },
-  platinum: { label: "Platinum (PGM)", color: "#5d6d7e", icon: "⚪" },
-  cobalt: { label: "Cobalt", color: "#2980b9", icon: "🔷" },
-  bauxite: { label: "Bauxite", color: "#a0522d", icon: "🟤" },
-  diamond: { label: "Diamond", color: "#00bcd4", icon: "💠" },
+  oil: { label: "Oil & Gas", color: "#c0392b", icon: "derrick" },
+  gas: { label: "Natural gas", color: "#e67e22", icon: "flame" },
+  coal: { label: "Coal", color: "#2c2c2c", icon: "coal" },
+  copper: { label: "Copper", color: "#b87020", icon: "cable" },
+  iron: { label: "Iron", color: "#7f8c8d", icon: "beam" },
+  lithium: { label: "Lithium", color: "#27ae60", icon: "battery" },
+  ree: { label: "Rare earths", color: "#8e44ad", icon: "magnet" },
+  uranium: { label: "Uranium", color: "#f1c40f", icon: "atom" },
+  nickel: { label: "Nickel", color: "#16a085", icon: "coin" },
+  gold: { label: "Gold", color: "#b8933a", icon: "ingot" },
+  geo: { label: "Geothermal", color: "#e74c3c", icon: "thermo" },
+  other: { label: "Phosphates/Potash", color: "#3498db", icon: "plant" },
+  platinum: { label: "Platinum (PGM)", color: "#5d6d7e", icon: "ring" },
+  cobalt: { label: "Cobalt", color: "#2980b9", icon: "chip" },
+  bauxite: { label: "Bauxite", color: "#a0522d", icon: "can" },
+  diamond: { label: "Diamond", color: "#00bcd4", icon: "gem" },
 };
 
 let _geoFilter = "all";
@@ -2302,7 +2302,7 @@ function renderGeoMap() {
   ${Object.entries(GEO_TYPES)
     .map(
       ([k, v]) =>
-        `<button class="chip${_geoFilter === k ? " on" : ""}" onclick="_geoFilter='${k}';renderGeoMap()">${v.icon} ${v.label}</button>`,
+        `<button class="chip${_geoFilter === k ? " on" : ""}" onclick="_geoFilter='${k}';renderGeoMap()">${svgIcon(v.icon)} ${v.label}</button>`,
     )
     .join("")}
 </div>`;
@@ -2376,14 +2376,14 @@ function renderGeoMap() {
         : "";
       detail = `<div class="geomap-detail-card" style="flex:1 1 280px;max-width:320px;min-width:230px;min-height:270px;align-self:flex-start;border-radius:12px;background:var(--card-bg);border:1px solid var(--lt-border);padding:14px 16px;overflow:visible">
       <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
-        <span style="font-size:1.5rem">${t.icon}</span>
+        <span class="cat-icon">${svgIcon(t.icon)}</span>
         <div>
           <div style="font-family:var(--serif);font-size:.95rem;font-weight:700;color:var(--ink)">${g.nom}</div>
           <div style="font-size:.8rem;color:var(--muted)">${g.pays} · ${t.label}</div>
         </div>
         <button onclick="_geoSelected=null;renderGeoMap()" style="margin-left:auto;border:none;background:transparent;font-size:1rem;cursor:pointer;color:var(--muted)">✕</button>
       </div>
-      <div style="font-size:.87rem;color:var(--rust);margin-bottom:6px;font-family:var(--sans)">⚡ ${g.prod}</div>
+      <div style="font-size:.87rem;color:var(--rust);margin-bottom:6px;font-family:var(--sans)">${svgIcon("chart")} ${g.prod}</div>
       <div style="font-size:.87rem;color:var(--ink);line-height:1.6">${g.desc}</div>
       ${extraHtml}
     </div>`;

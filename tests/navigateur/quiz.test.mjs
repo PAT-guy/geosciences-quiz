@@ -435,7 +435,7 @@ test('chaque icône existe et le menu change de langue sans la perdre', async (t
   for (const lang of ['fr', 'en', 'fr']) {
     await page.evaluate((l) => setLanguage(l), lang);
     await page.waitForFunction((l) => state.lang === l, lang);
-    for (const section of ['home', 'themes', 'courses', 'exercices', 'dashboard', 'strat', 'exam']) {
+    for (const section of ['home', 'themes', 'courses', 'exercices', 'dashboard', 'strat', 'exam', 'careers', 'links', 'assoc', 'terrain']) {
       await page.evaluate((s) => go(s), section);
       if (section === 'courses') await page.locator('#courses-home [role=button]').first().waitFor();
       assert.deepEqual(await missing(), [], `${lang} ${section}`);

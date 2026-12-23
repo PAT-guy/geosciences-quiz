@@ -2590,6 +2590,8 @@ symbol .f, symbol .q { stroke: none; }
 .theme-toggle-btn .ico { width: 22px; height: 22px; }
 .sec-hdr:has(> .ico) { gap: .4em; }
 .brand-logo { width: 25px; height: 37px; flex: none; }
+.cat-icon { flex: none; line-height: 0; color: var(--ink); }
+.cat-icon .ico { width: 30px; height: 30px; }
 .lvl-dot { display: inline-block; width: .7em; height: .7em; border-radius: 50%; }
 /* Métiers et quiz d'orientation */
 .career-note{background:var(--cream);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 14px;margin:0 0 16px;font-size:.8rem;line-height:1.6;color:var(--muted)}

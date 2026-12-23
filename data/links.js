@@ -1,6 +1,7 @@
 var LINKS = [
   {
     "cat": "Outils UniLaSalle",
+    "icon": "course",
     "items": [
       {
         "n": "Modélisation 3D",
@@ -21,6 +22,7 @@ var LINKS = [
   },
   {
     "cat": "Patrimoine géologique & Musées",
+    "icon": "history",
     "items": [
       {
         "n": "Musée virtuel UniLaSalle — Musée de l'Apparent",
@@ -41,6 +43,7 @@ var LINKS = [
   },
   {
     "cat": "Cartes & Données géologiques",
+    "icon": "map",
     "items": [
       {
         "n": "BRGM InfoTerre",
@@ -71,6 +74,7 @@ var LINKS = [
   },
   {
     "cat": "Stratigraphie & Temps géologique",
+    "icon": "hourglass",
     "items": [
       {
         "n": "ICS — Charte stratigraphique internationale",
@@ -91,6 +95,7 @@ var LINKS = [
   },
   {
     "cat": "Minéralogie & Pétrologie",
+    "icon": "mineral",
     "items": [
       {
         "n": "Mindat",
@@ -111,6 +116,7 @@ var LINKS = [
   },
   {
     "cat": "Géophysique & Sismologie",
+    "icon": "seismic",
     "items": [
       {
         "n": "IRIS Seismic Monitor",
@@ -131,6 +137,7 @@ var LINKS = [
   },
   {
     "cat": "Ressources pédagogiques",
+    "icon": "library",
     "items": [
       {
         "n": "GéoPortail IGN",
@@ -151,6 +158,7 @@ var LINKS = [
   },
   {
     "cat": "Revues scientifiques (accès libre)",
+    "icon": "journal",
     "items": [
       {
         "n": "Earth-Science Reviews",
@@ -171,6 +179,7 @@ var LINKS = [
   },
   {
     "cat": "Emploi & Formations",
+    "icon": "career",
     "items": [
       {
         "n": "APEC Géosciences",
@@ -191,6 +200,7 @@ var LINKS = [
   },
   {
     "cat": "Hydrogéologie & Eau",
+    "icon": "water",
     "items": [
       {
         "n": "BRGM Infoterre",
@@ -226,6 +236,7 @@ var LINKS = [
   },
   {
     "cat": "Mines & Ressources minérales",
+    "icon": "cart",
     "items": [
       {
         "n": "Mineralinfo",
@@ -261,6 +272,7 @@ var LINKS = [
   },
   {
     "cat": "Géologie pétrolière & Énergie",
+    "icon": "petroleum",
     "items": [
       {
         "n": "IFPEN Publications",
@@ -296,6 +308,7 @@ var LINKS = [
   },
   {
     "cat": "Géotechnique & Risques",
+    "icon": "crane",
     "items": [
       {
         "n": "Géorisques",
@@ -331,6 +344,7 @@ var LINKS = [
   },
   {
     "cat": "Paléontologie & Evolution",
+    "icon": "ammonite",
     "items": [
       {
         "n": "Paleobiology Database",
@@ -366,6 +380,7 @@ var LINKS = [
   },
   {
     "cat": "Logiciels & Données libres",
+    "icon": "laptop",
     "items": [
       {
         "n": "QGIS",
@@ -401,6 +416,7 @@ var LINKS = [
   },
   {
     "cat": "Fossiles & Paléontologie",
+    "icon": "shell",
     "items": [
       {
         "n": "Paleobiology Database",
@@ -436,6 +452,7 @@ var LINKS = [
   },
   {
     "cat": "Terrain & Cartographie",
+    "icon": "compass",
     "items": [
       {
         "n": "Géoportail IGN",
@@ -471,6 +488,7 @@ var LINKS = [
   },
   {
     "cat": "Géochimie & Isotopes",
+    "icon": "flask",
     "items": [
       {
         "n": "GEOROC Database",
@@ -506,6 +524,7 @@ var LINKS = [
   },
   {
     "cat": "Volcanisme & Géodynamique",
+    "icon": "volcano",
     "items": [
       {
         "n": "Smithsonian — Global Volcanism",
@@ -541,6 +560,7 @@ var LINKS = [
   },
   {
     "cat": "Glaciologie & Cryosphère",
+    "icon": "glacier",
     "items": [
       {
         "n": "NSIDC — Cryosphère",
