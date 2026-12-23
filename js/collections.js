@@ -63,14 +63,14 @@ function renderHistory() {
     HISTORY.map(
       (h, i) => `
 <div style="display:flex;gap:16px;margin-bottom:16px;align-items:flex-start">
-<div style="min-width:90px;text-align:right;font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--muted);padding-top:2px">${h.y}</div>
+<div style="min-width:90px;text-align:right;font-family:var(--sans);font-size:.8rem;color:var(--muted);padding-top:2px">${h.y}</div>
 <div style="width:3px;background:${colors[h.cat] || "var(--border)"};flex-shrink:0;margin-top:2px"></div>
-<div style="flex:1;background:var(--card-bg);border:1px solid var(--lt-border);padding:12px 14px">
+<div class="card" style="flex:1">
 <div style="display:flex;align-items:center;gap:8px;margin-bottom:5px">
-<span style="background:${colors[h.cat] || "var(--border)"};color:white;font-size:.55rem;padding:2px 6px;font-family:'JetBrains Mono',monospace;text-transform:uppercase">${h.cat}</span>
+<span style="background:${colors[h.cat] || "var(--border)"};border-radius:999px;color:white;font-size:.75rem;padding:2px 9px">${h.cat}</span>
 </div>
-<div style="font-family:'Playfair Display',serif;font-weight:700;font-size:.9rem;margin-bottom:5px">${h.e}</div>
-<div style="font-size:.8rem;color:var(--muted);line-height:1.6">${h.d}</div>
+<div style="font-family:var(--serif);font-weight:700;font-size:.9rem;margin-bottom:5px">${h.e}</div>
+<div style="font-size:.87rem;color:var(--muted);line-height:1.6">${h.d}</div>
 </div>
 </div>`,
     ).join("") +

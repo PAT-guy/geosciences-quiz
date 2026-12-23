@@ -69,11 +69,11 @@ function buildErrors(limit = ERRORS_PAGE) {
 <div class="ei-q">
 <strong>${THEMES[e.tid]?.icon || ""} ${THEMES[e.tid]?.name || (en ? "Topic " : "Thème ") + e.tid}</strong><br>
 ${questionHTML(e)}<br>
-<span style="color:var(--wrong);font-size:.72rem">✗ ${en ? "Your answer: " : "Votre réponse : "}${escapeText(e.wrongText || e.opts?.[e.wrong] || "?")}</span><br>
-<span style="color:var(--correct);font-size:.72rem">✓ ${en ? "Correct answer: " : "Bonne réponse : "}${correctText(e)}</span>
-${e.e ? `<br><span style="font-size:.71rem;color:var(--muted);font-style:italic">${e.e}</span>` : ""}
+<span style="color:var(--wrong);font-size:.8rem">✗ ${en ? "Your answer: " : "Votre réponse : "}${escapeText(e.wrongText || e.opts?.[e.wrong] || "?")}</span><br>
+<span style="color:var(--correct);font-size:.8rem">✓ ${en ? "Correct answer: " : "Bonne réponse : "}${correctText(e)}</span>
+${e.e ? `<br><span style="font-size:.8rem;color:var(--muted);font-style:italic">${e.e}</span>` : ""}
 </div>
-<div class="ei-meta">${LEVELS[e.lvl]?.name || "?"}<br><span style="font-size:.58rem">${new Date(e.ts).toLocaleDateString(en ? "en-GB" : "fr-FR")}</span>${e.n > 1 ? `<br><span class="ei-count">${en ? `missed ${e.n} times` : `ratée ${e.n} fois`}</span>` : ""}</div>
+<div class="ei-meta">${LEVELS[e.lvl]?.name || "?"}<br><span style="font-size:.75rem">${new Date(e.ts).toLocaleDateString(en ? "en-GB" : "fr-FR")}</span>${e.n > 1 ? `<br><span class="ei-count">${en ? `missed ${e.n} times` : `ratée ${e.n} fois`}</span>` : ""}</div>
 </div>`,
     )
     .join("");

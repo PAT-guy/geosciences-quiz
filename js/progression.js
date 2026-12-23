@@ -142,7 +142,7 @@ function buildDashboard() {
       .slice(0, 5)
       .map(row)
       .join("") ||
-    '<p style="font-size:.78rem;color:var(--muted);font-style:italic">Pas encore de données.</p>';
+    '<p style="font-size:.87rem;color:var(--muted);font-style:italic">Pas encore de données.</p>';
   document.getElementById("dash-weak").innerHTML =
     themeScores
       .filter((t) => t.pct < 70)
@@ -150,7 +150,7 @@ function buildDashboard() {
       .reverse()
       .map(row)
       .join("") ||
-    '<p style="font-size:.78rem;color:var(--muted);font-style:italic">Pas encore de données.</p>';
+    '<p style="font-size:.87rem;color:var(--muted);font-style:italic">Pas encore de données.</p>';
   const tgEl = document.getElementById("dash-themes-grid");
   if (tgEl) {
     var lvlC = ["#7a9e7e", "#5b8c5a", "#3d7a45", "#2c6032", "#1a4a22"];
@@ -191,16 +191,16 @@ function buildDashboard() {
         t.name +
         "\" onkeydown=\"if(event.key==='Enter'||event.key===' '){event.preventDefault();startTheme(" +
         t.id +
-        ')}" style="background:var(--card-bg);border:1px solid var(--lt-border);padding:10px 12px;cursor:pointer">';
+        ')}" class="card" style="cursor:pointer">';
       gridHtml +=
         '<div style="display:flex;align-items:center;gap:7px;margin-bottom:6px">';
       gridHtml += '<span style="font-size:1.05rem">' + t.icon + "</span>";
       gridHtml +=
-        '<b style="font-size:.78rem;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' +
+        '<b style="font-size:.87rem;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' +
         t.name +
         "</b>";
       gridHtml +=
-        '<span style="font-size:.62rem;color:var(--muted)">' + dc + "/5</span>";
+        '<span style="font-size:.75rem;color:var(--muted)">' + dc + "/5</span>";
       gridHtml += "</div>";
       gridHtml +=
         '<div style="height:4px;background:var(--lt-border);border-radius:2px;margin-bottom:6px;overflow:hidden">';

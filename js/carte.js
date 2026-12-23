@@ -2297,12 +2297,12 @@ function renderGeoMap() {
 
   // Filtres actifs
   const filterBar = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;align-items:center">
-  <span style="font-size:.7rem;color:var(--muted);margin-right:2px">${_EN ? "Filter:" : "Filtre :"}</span>
-  <button onclick="_geoFilter='all';renderGeoMap()" style="padding:3px 10px;border:1px solid var(--border);background:${_geoFilter === "all" ? "var(--ink)" : "white"};color:${_geoFilter === "all" ? "var(--gold)" : "var(--muted)"};font-size:.68rem;cursor:pointer;font-family:inherit">${_EN ? "All" : "Tout"}</button>
+  <span style="font-size:.8rem;color:var(--muted);margin-right:2px">${_EN ? "Filter:" : "Filtre :"}</span>
+  <button class="chip${_geoFilter === "all" ? " on" : ""}" onclick="_geoFilter='all';renderGeoMap()">${_EN ? "All" : "Tout"}</button>
   ${Object.entries(GEO_TYPES)
     .map(
       ([k, v]) =>
-        `<button onclick="_geoFilter='${k}';renderGeoMap()" style="padding:3px 10px;border:1px solid ${v.color};background:${_geoFilter === k ? v.color : "white"};color:${_geoFilter === k ? "white" : v.color};font-size:.68rem;cursor:pointer;font-family:inherit">${v.icon} ${v.label}</button>`,
+        `<button class="chip${_geoFilter === k ? " on" : ""}" onclick="_geoFilter='${k}';renderGeoMap()">${v.icon} ${v.label}</button>`,
     )
     .join("")}
 </div>`;
@@ -2371,20 +2371,20 @@ function renderGeoMap() {
         : null;
       const extraHtml = extra
         ? `
-      ${extraSince ? `<div style="font-size:.72rem;color:var(--muted);margin-top:8px">${_EN ? "In operation since" : "En exploitation depuis"} <strong style="color:var(--ink)">${extraSince}</strong></div>` : ""}
-      ${extra.operator_fr || extra.operator_en ? `<div style="font-size:.72rem;color:var(--muted);margin-top:3px">${_EN ? "Operated by" : "Exploité par"} <strong style="color:var(--ink)">${_EN ? extra.operator_en : extra.operator_fr}</strong></div>` : ""}`
+      ${extraSince ? `<div style="font-size:.8rem;color:var(--muted);margin-top:8px">${_EN ? "In operation since" : "En exploitation depuis"} <strong style="color:var(--ink)">${extraSince}</strong></div>` : ""}
+      ${extra.operator_fr || extra.operator_en ? `<div style="font-size:.8rem;color:var(--muted);margin-top:3px">${_EN ? "Operated by" : "Exploité par"} <strong style="color:var(--ink)">${_EN ? extra.operator_en : extra.operator_fr}</strong></div>` : ""}`
         : "";
-      detail = `<div class="geomap-detail-card" style="flex:1 1 280px;max-width:320px;min-width:230px;min-height:270px;align-self:flex-start;background:var(--card-bg);border:1px solid var(--lt-border);border-left:4px solid ${t.color};padding:14px 16px;overflow:visible">
+      detail = `<div class="geomap-detail-card" style="flex:1 1 280px;max-width:320px;min-width:230px;min-height:270px;align-self:flex-start;border-radius:12px;background:var(--card-bg);border:1px solid var(--lt-border);padding:14px 16px;overflow:visible">
       <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
         <span style="font-size:1.5rem">${t.icon}</span>
         <div>
-          <div style="font-family:'Playfair Display',serif;font-size:.95rem;font-weight:700;color:var(--ink)">${g.nom}</div>
-          <div style="font-size:.72rem;color:var(--muted)">${g.pays} · ${t.label}</div>
+          <div style="font-family:var(--serif);font-size:.95rem;font-weight:700;color:var(--ink)">${g.nom}</div>
+          <div style="font-size:.8rem;color:var(--muted)">${g.pays} · ${t.label}</div>
         </div>
         <button onclick="_geoSelected=null;renderGeoMap()" style="margin-left:auto;border:none;background:transparent;font-size:1rem;cursor:pointer;color:var(--muted)">✕</button>
       </div>
-      <div style="font-size:.78rem;color:var(--rust);margin-bottom:6px;font-family:'JetBrains Mono',monospace">⚡ ${g.prod}</div>
-      <div style="font-size:.8rem;color:var(--ink);line-height:1.6">${g.desc}</div>
+      <div style="font-size:.87rem;color:var(--rust);margin-bottom:6px;font-family:var(--sans)">⚡ ${g.prod}</div>
+      <div style="font-size:.87rem;color:var(--ink);line-height:1.6">${g.desc}</div>
       ${extraHtml}
     </div>`;
     }
@@ -2393,7 +2393,7 @@ function renderGeoMap() {
   el.innerHTML = `${filterBar}
 <div class="geomap-layout" style="display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start">
 <div style="position:relative;flex:3 1 420px;min-width:280px;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch">
-<svg viewBox="0 0 ${W} ${H}" style="width:100%;min-width:320px;background:linear-gradient(180deg,#d4e8f5 0%,#b8d4ea 60%,#a8c8e2 100%);display:block;border:1px solid var(--lt-border)" onclick="_geoSelected=null;renderGeoMap()">
+<svg viewBox="0 0 ${W} ${H}" style="width:100%;min-width:320px;background:linear-gradient(180deg,#d4e8f5 0%,#b8d4ea 60%,#a8c8e2 100%);display:block;border-radius:12px;border:1px solid var(--lt-border)" onclick="_geoSelected=null;renderGeoMap()">
 <!-- Grille légère -->
 <line x1="0" y1="${H / 2}" x2="${W}" y2="${H / 2}" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/>
 <line x1="${W / 2}" y1="0" x2="${W / 2}" y2="${H}" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/>
@@ -2418,7 +2418,7 @@ ${Object.entries(GEO_TYPES)
 </div>
 ${detail}
 </div>
-<p style="font-size:.65rem;color:var(--muted);margin-top:8px;text-align:right">${
+<p style="font-size:.75rem;color:var(--muted);margin-top:8px;text-align:right">${
     _EN
       ? `${gisementsFiltered.length} deposits shown out of ${GISEMENTS.length} · Click a marker for details · Horizontal scroll on mobile`
       : `${gisementsFiltered.length} gisements affichés sur ${GISEMENTS.length} · Cliquer sur un marqueur pour les détails · Scroll horizontal sur mobile`
