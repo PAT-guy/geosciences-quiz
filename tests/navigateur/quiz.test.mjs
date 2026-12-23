@@ -210,7 +210,7 @@ describe('exercices', { concurrency: 4 }, () => {
     await page.getByLabel('Question', { exact: true }).selectOption('0');
     assert.notEqual(await page.locator('#format-number').inputValue(), '');
     await page.getByLabel('Question', { exact: true }).selectOption('2');
-    await page.getByRole('button', { name: 'Terminer' }).click();
+    await page.getByRole('button', { name: 'Terminer', exact: true }).click();
     assert.match(dialogs.at(-1), /sans réponse : 0/);
     assert.equal(await page.locator('#r-score').textContent(), '3/3');
   });
@@ -401,7 +401,7 @@ describe('examen', { concurrency: 4 }, () => {
     }
     // Rien n'est compté avant la remise de la copie.
     assert.equal(await page.evaluate(() => state.stats.total), 0);
-    await page.getByRole('button', { name: 'Terminer' }).click();
+    await page.getByRole('button', { name: 'Terminer', exact: true }).click();
     assert.match(dialogs.at(-1), /sans réponse : 4/);
     assert.equal(await page.locator('#r-score').textContent(), '4/10');
     assert.match(await page.locator('#exam-review h3').textContent(), /8\.0\/20/);
