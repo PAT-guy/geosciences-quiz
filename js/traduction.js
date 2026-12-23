@@ -54,6 +54,13 @@
       : null;
   }
   window.translateNode = translateNode;
+  // Les messages du navigateur passent par le même dictionnaire que la page.
+  ["alert", "confirm"].forEach(function (kind) {
+    var native = window[kind].bind(window);
+    window[kind] = function (text) {
+      return native(_translateText(text) || text);
+    };
+  });
 
   var LANG_DATA_LOADED = false;
   function loadLangData() {
@@ -131,8 +138,9 @@
         ROCKS = ROCKS_EN;
         GLOSSARY = (function () {
           var tr = GLOSSARY_EN || [];
+          // « fr » : terme français traduit par la fiche, quand il s'écrit autrement.
           var trTerms = tr.map(function (g) {
-            return g.t.toLowerCase();
+            return (g.fr || g.t).toLowerCase();
           });
           var missing = (window.GLOSSARY_FR || []).filter(function (g) {
             return trTerms.indexOf(g.t.toLowerCase()) === -1;

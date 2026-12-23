@@ -231,8 +231,7 @@ function renderAbout() {
     themes: THEMES.length,
     questions: sum(Object.values(QDB).flatMap(Object.values)),
     levels: LEVELS.length,
-    // En anglais, GLOSSARY ajoute les fiches françaises non traduites : des notions y sont deux fois.
-    glossary: (window.GLOSSARY_FR || GLOSSARY).length,
+    glossary: GLOSSARY.length,
     minerals: MINERALS.length,
     rocks: ROCKS.length,
     fossils: FOSSILS.length,
