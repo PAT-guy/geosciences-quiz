@@ -6,7 +6,7 @@ document.addEventListener("keydown", (event) => {
   if (!area?.offsetParent || document.querySelector("dialog[open]")) return;
   // Un champ, une liste, un bouton ou un lien garde son comportement habituel.
   const target = event.target;
-  // Un calcul validé garde le focus dans son champ désactivé : Entrée continue.
+  // Un champ désactivé après validation ne bloque pas Entrée.
   if (target.closest("input:enabled, select:enabled, textarea, [contenteditable]")) return;
   if (event.key === "Enter") {
     if (target.closest("button, a, summary, [role=button]")) return;
