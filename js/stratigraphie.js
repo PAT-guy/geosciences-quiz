@@ -3,7 +3,7 @@ function buildStratChart() {
   if (!el) return;
   el.innerHTML = `
 <button class="back-btn" onclick="go('home')">← Accueil</button>
-<p class="sec-hdr">⏳ Échelle Stratigraphique Internationale</p>
+<h2 class="sec-hdr">⏳ Échelle Stratigraphique Internationale</h2>
 <p class="sec-sub">Commission Internationale de Stratigraphie (ICS) 2024 · 168 unités · Récent en haut · Cliquez pour les détails</p>
 <div style="display:flex;gap:9px;margin-bottom:12px;flex-wrap:wrap;align-items:flex-end">
 <div><label>Affichage</label>
@@ -20,14 +20,14 @@ function buildStratChart() {
 <option value="era">Éons + Ères</option>
 </select>
 </div>
-<div style="font-size:.68rem;color:var(--muted);padding-bottom:8px;font-style:italic">
+<div style="font-size:.8rem;color:var(--muted);padding-bottom:12px">
 🖱 Cliquez sur une unité pour les détails
 </div>
 </div>
 <div style="display:flex;gap:12px">
-<div id="strat-chart" style="overflow:auto;flex:1;border:1px solid var(--lt-border);background:var(--card-bg);min-height:400px"></div>
+<div id="strat-chart" style="overflow:auto;flex:1;border:1px solid var(--lt-border);border-radius:12px;background:var(--card-bg);min-height:400px"></div>
 <div id="strat-panel" style="width:260px;min-width:240px;display:none">
-<div id="strat-detail-box" style="background:var(--card-bg);border:1px solid var(--lt-border);padding:14px;font-size:.8rem;line-height:1.7;position:sticky;top:0"></div>
+<div id="strat-detail-box" class="card" style="font-size:.8rem;line-height:1.7;position:sticky;top:0"></div>
 </div>
 </div>`;
   renderStrat();
@@ -130,19 +130,19 @@ onmouseover="this.style.opacity=0.82" onmouseout="this.style.opacity=1"/>`;
       const name =
         d.n.length > maxChars ? d.n.slice(0, maxChars - 1) + "…" : d.n;
       labels += `<text x="${cx}" y="${cy}" text-anchor="middle" dominant-baseline="middle"
-fill="${textCol}" font-size="${fSize}" font-family="'Playfair Display',serif"
+fill="${textCol}" font-size="${fSize}" font-family="var(--serif)"
 font-weight="${fw}" style="pointer-events:none;user-select:none">${name}</text>`;
     }
   });
   let headers = "";
   visibleCols.forEach((c) => {
     headers += `<rect x="${colX[c.key]}" y="0" width="${c.w}" height="${HEADER_H}"
-fill="#1e1a14" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>`;
+fill="#12363c" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>`;
     headers += `<text x="${colX[c.key] + c.w / 2}" y="${HEADER_H / 2}" text-anchor="middle"
 dominant-baseline="middle" fill="#d4ab52" font-size="9.5"
-font-weight="bold" font-family="'Source Serif 4',serif">${c.label}</text>`;
+font-weight="bold" font-family="var(--sans)">${c.label}</text>`;
   });
-  headers += `<rect x="0" y="0" width="${LABEL_W}" height="${HEADER_H}" fill="#1e1a14"/>`;
+  headers += `<rect x="0" y="0" width="${LABEL_W}" height="${HEADER_H}" fill="#12363c"/>`;
   headers += `<text x="${LABEL_W / 2}" y="${HEADER_H / 2}" text-anchor="middle" dominant-baseline="middle"
 fill="#b8933a" font-size="8" font-family="JetBrains Mono,monospace">Ma</text>`;
   let bgCols = "";
@@ -153,14 +153,14 @@ fill="${c.key === "age" ? "#fafaf8" : c.key === "epoch" ? "#f8f8f4" : "#f5f5f0"}
   const SVG_H = CHART_H + HEADER_H + 16;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${SVG_W} ${SVG_H}"
 width="${SVG_W}" height="${SVG_H}" style="display:block">
-<rect width="${SVG_W}" height="${SVG_H}" fill="#f2ece0"/>
+<rect width="${SVG_W}" height="${SVG_H}" fill="#eceade"/>
 ${bgCols}
 ${tickLines}
 ${rects}
 ${labels}
 ${headers}
 <text x="${SVG_W / 2}" y="${SVG_H - 4}" text-anchor="middle" fill="#9a8060"
-font-size="8" font-style="italic" font-family="'Source Serif 4',serif">
+font-size="8" font-style="italic" font-family="var(--sans)">
 ICS 2024 — données simplifiées
 </text>
 </svg>`;
@@ -186,22 +186,22 @@ function stratClick(idx) {
   const lum = (0.299 * r2 + 0.587 * g3 + 0.114 * b2) / 255;
   const tc = lum > 0.6 ? "#1a1007" : "#ffffff";
   box.innerHTML = `
-<div style="background:${d.col};color:${tc};padding:10px 12px;margin:-14px -14px 12px;border-radius:0">
-<div style="font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;margin-bottom:2px">${d.n}</div>
-<div style="font-size:.67rem;opacity:.85;font-family:'JetBrains Mono',monospace">${rankLabels[d.rank] || d.rank}</div>
+<div style="background:${d.col};color:${tc};padding:10px 12px;margin:-14px -16px 12px;border-radius:11px 11px 0 0">
+<div style="font-family:var(--serif);font-size:1.05rem;font-weight:700;margin-bottom:2px">${d.n}</div>
+<div style="font-size:.67rem;opacity:.85;font-family:var(--sans)">${rankLabels[d.rank] || d.rank}</div>
 </div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px;font-size:.75rem">
-<div style="background:var(--cream);padding:6px 8px;border-radius:2px">
+<div style="border-radius:10px;background:var(--cream);padding:6px 8px;border-radius:2px">
 <div style="color:var(--muted);font-size:.62rem;text-transform:uppercase;letter-spacing:.05em">Début</div>
-<div style="font-family:'JetBrains Mono',monospace;font-weight:600">${d.s} Ma</div>
+<div style="font-family:var(--sans);font-weight:600">${d.s} Ma</div>
 </div>
-<div style="background:var(--cream);padding:6px 8px;border-radius:2px">
+<div style="border-radius:10px;background:var(--cream);padding:6px 8px;border-radius:2px">
 <div style="color:var(--muted);font-size:.62rem;text-transform:uppercase;letter-spacing:.05em">Fin</div>
-<div style="font-family:'JetBrains Mono',monospace;font-weight:600">${d.e} Ma</div>
+<div style="font-family:var(--sans);font-weight:600">${d.e} Ma</div>
 </div>
-<div style="background:var(--cream);padding:6px 8px;border-radius:2px;grid-column:1/-1">
+<div style="border-radius:10px;background:var(--cream);padding:6px 8px;border-radius:2px;grid-column:1/-1">
 <div style="color:var(--muted);font-size:.62rem;text-transform:uppercase;letter-spacing:.05em">Durée</div>
-<div style="font-family:'JetBrains Mono',monospace;font-weight:600">${dur} Ma = ${(dur * 1e6).toExponential(1)} ans</div>
+<div style="font-family:var(--sans);font-weight:600">${dur} Ma = ${(dur * 1e6).toExponential(1)} ans</div>
 </div>
 </div>
 <div style="font-size:.79rem;color:var(--muted);line-height:1.7;border-top:1px solid var(--lt-border);padding-top:10px">${d.ev}</div>

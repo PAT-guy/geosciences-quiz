@@ -387,7 +387,7 @@ function buildExpressSelects() {
   if (!el) return;
   el.innerHTML = THEMES.map(
     (t) => `
-<label style="display:flex;align-items:center;gap:5px;font-size:.72rem;cursor:pointer;text-transform:none;letter-spacing:0">
+<label style="display:flex;align-items:center;gap:5px;font-size:.8rem;cursor:pointer;text-transform:none;letter-spacing:0">
 <input type="checkbox" class="exp-cb" value="${t.id}" checked> ${t.icon} ${t.name}
 </label>`,
   ).join("");

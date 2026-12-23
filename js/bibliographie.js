@@ -1201,18 +1201,16 @@ function renderBiblio() {
 
   const filterBar = `
 <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px;align-items:center">
-  <span style="font-size:.72rem;color:var(--muted);margin-right:4px">${_EN ? "Filter:" : "Filtrer :"}</span>
+  <span style="font-size:.8rem;color:var(--muted);margin-right:4px">${_EN ? "Filter:" : "Filtrer :"}</span>
   ${Object.entries(TYPE_ICONS)
     .map(
       ([k, v]) => `
-    <button onclick="_biblioFilter='${k}';renderBiblio()"
-      style="padding:4px 12px;border:1px solid ${TYPE_COLORS[k]};background:transparent;color:${TYPE_COLORS[k]};font-size:.72rem;cursor:pointer;font-family:inherit">
+    <button class="chip${_biblioFilter === k ? " on" : ""}" onclick="_biblioFilter='${k}';renderBiblio()">
       ${k} ${v}
     </button>`,
     )
     .join("")}
-  <button onclick="_biblioFilter='all';renderBiblio()"
-    style="padding:4px 12px;border:1px solid var(--border);background:transparent;color:var(--muted);font-size:.72rem;cursor:pointer;font-family:inherit">
+  <button class="chip${_biblioFilter === "all" ? " on" : ""}" onclick="_biblioFilter='all';renderBiblio()">
     ${_EN ? "All" : "Tout"}
   </button>
 </div>`;
@@ -1228,23 +1226,23 @@ function renderBiblio() {
     html += `<div style="margin-bottom:24px">
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;border-bottom:2px solid var(--border);padding-bottom:8px">
 <span style="font-size:1.3rem">${cat.icon}</span>
-<span style="font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--ink)">${cat.cat}</span>
-<span style="font-family:'JetBrains Mono',monospace;font-size:.65rem;color:var(--muted);margin-left:auto">${refs.length} ${_EN ? "ref." : "réf."}</span>
+<span style="font-family:var(--serif);font-size:1rem;font-weight:700;color:var(--ink)">${cat.cat}</span>
+<span style="font-family:var(--sans);font-size:.75rem;color:var(--muted);margin-left:auto">${refs.length} ${_EN ? "ref." : "réf."}</span>
 </div>
 <div style="display:flex;flex-direction:column;gap:8px">
 ${refs
   .map(
     (r) => `
-<div style="background:var(--card-bg);border:1px solid var(--lt-border);border-left:3px solid ${TYPE_COLORS[r.type] || "var(--border)"};padding:12px 14px">
+<div class="card">
 <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:4px">
 <span title="${TYPE_ICONS[r.type] || ""}" style="font-size:1rem;flex-shrink:0">${r.type}</span>
 <div style="flex:1">
-<div style="font-family:'Playfair Display',serif;font-size:.88rem;font-weight:700;color:var(--ink)">${r.titre}</div>
-<div style="font-size:.72rem;color:var(--muted);margin-top:2px">${r.auteurs} — <em>${r.ed}</em></div>
+<div style="font-family:var(--serif);font-size:.88rem;font-weight:700;color:var(--ink)">${r.titre}</div>
+<div style="font-size:.8rem;color:var(--muted);margin-top:2px">${r.auteurs} — <em>${r.ed}</em></div>
 </div>
-${r.lien ? `<a href="${r.lien}" target="_blank" rel="noopener" style="flex-shrink:0;font-size:.65rem;color:var(--gold);border:1px solid var(--gold);padding:3px 8px;text-decoration:none;white-space:nowrap">↗ ${_EN ? "Access" : "Accès"}</a>` : ""}
+${r.lien ? `<a href="${r.lien}" target="_blank" rel="noopener" style="flex-shrink:0;font-size:.75rem;color:var(--rust);text-decoration:none;white-space:nowrap">↗ ${_EN ? "Access" : "Accès"}</a>` : ""}
 </div>
-<div style="font-size:.75rem;color:var(--muted);font-style:italic;padding-left:28px">${r.note}</div>
+<div style="font-size:.8rem;color:var(--muted);font-style:italic;padding-left:28px">${r.note}</div>
 </div>`,
   )
   .join("")}

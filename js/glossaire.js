@@ -10,12 +10,12 @@ function renderGlossary(filter = "") {
     const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
     const active = window._glossLetter || "";
     azEl.innerHTML =
-      `<button onclick="setGlossLetter('')" style="padding:4px 9px;border:1px solid var(--lt-border);background:${active === "" ? "var(--surface-dark)" : "var(--card-bg)"};color:${active === "" ? "var(--gold)" : "var(--ink)"};font-size:.7rem;cursor:pointer;font-family:inherit">Tous</button>` +
+      `<button class="chip${active ? "" : " on"}" onclick="setGlossLetter('')">${state.lang === "en" ? "All" : "Tous"}</button>` +
       letters
         .map((l) => {
           const has = present.has(l);
           const isActive = active === l;
-          return `<button ${has ? `onclick="setGlossLetter('${l}')"` : "disabled"} style="min-width:24px;padding:4px 6px;border:1px solid var(--lt-border);background:${isActive ? "var(--surface-dark)" : "var(--card-bg)"};color:${isActive ? "var(--gold)" : has ? "var(--ink)" : "var(--lt-border)"};font-size:.7rem;cursor:${has ? "pointer" : "default"};font-family:inherit;opacity:${has ? 1 : 0.4}">${l}</button>`;
+          return `<button ${has ? `onclick="setGlossLetter('${l}')"` : "disabled"} class="chip${isActive ? " on" : ""}">${l}</button>`;
         })
         .join("");
   }

@@ -725,24 +725,19 @@ function renderCareerQuestion() {
   const dimTag = q.dims.map((d) => dimLabels[d] || d).join(" · ");
   el.innerHTML = `
 <div style="margin-bottom:4px;display:flex;justify-content:space-between;align-items:center">
-<span style="font-size:.72rem;color:var(--muted);font-family:'JetBrains Mono',monospace">Question ${step + 1} / ${total}</span>
-<span style="font-size:.62rem;color:var(--gold);background:var(--surface-dark);padding:2px 8px;font-family:'JetBrains Mono',monospace">${dimTag}</span>
+<span style="font-size:.8rem;color:var(--muted);font-family:var(--sans)">Question ${step + 1} / ${total}</span>
+<span class="tag">${dimTag}</span>
 </div>
 <div style="background:var(--lt-border);border-radius:2px;height:4px;margin-bottom:20px">
 <div style="background:var(--gold);height:100%;width:${pct}%;transition:width .3s;border-radius:2px"></div>
 </div>
-<p style="font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:18px;line-height:1.5">${q.text}</p>
+<p style="font-family:var(--serif);font-size:1.05rem;font-weight:700;color:var(--ink);margin-bottom:18px;line-height:1.5">${q.text}</p>
 <div style="display:flex;flex-direction:column;gap:8px">
 ${q.opts
   .map(
     (o, i) => `
-<button onclick="_answerCareerQ(${i})"
-style="text-align:left;padding:13px 16px;background:var(--card-bg);border:1px solid var(--lt-border);
-cursor:pointer;font-size:.88rem;color:var(--ink);line-height:1.5;font-family:inherit;
-transition:all .12s"
-onmouseover="this.style.borderColor='var(--gold)';this.style.background='#fffbf2'"
-onmouseout="this.style.borderColor='var(--lt-border)';this.style.background='white'">
-<span style="display:inline-block;min-width:22px;font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--muted)">${["A", "B", "C", "D"][i]}.</span>
+<button class="card" onclick="_answerCareerQ(${i})" style="cursor:pointer;text-align:left;font:.94rem/1.45 var(--sans)">
+<span style="display:inline-block;min-width:22px;font-family:var(--sans);font-size:.8rem;color:var(--muted)">${["A", "B", "C", "D"][i]}.</span>
 ${o.txt}
 </button>`,
   )
@@ -845,31 +840,31 @@ function _showCareerResult() {
     .slice(0, 3)
     .map((d) => dimLabels.find((l) => l.key === d));
   el.innerHTML = `
-<div style="background:var(--surface-dark);color:var(--text-on-dark);padding:20px 22px;margin-bottom:20px;border-bottom:3px solid var(--gold)">
-<div style="font-size:.62rem;color:rgba(242,236,224,.45);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Ton profil géosciences</div>
+<div style="background:var(--surface-dark);color:var(--text-on-dark);padding:20px 22px;margin-bottom:20px;border-radius:12px">
+<div style="font-size:.75rem;color:rgba(242,236,224,.45);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Ton profil géosciences</div>
 <div style="display:flex;gap:8px;flex-wrap:wrap">
-${top3.map((d) => `<span style="background:rgba(184,147,58,.2);border:1px solid rgba(184,147,58,.35);padding:4px 11px;font-size:.74rem;color:var(--gold-lt);font-family:'JetBrains Mono',monospace">${d.icon} ${d.hi}</span>`).join("")}
+${top3.map((d) => `<span style="background:rgba(184,147,58,.2);border:1px solid rgba(184,147,58,.35);padding:4px 11px;font-size:.8rem;color:var(--gold-lt);font-family:var(--sans)">${d.icon} ${d.hi}</span>`).join("")}
 </div>
 </div>
 <div style="margin-bottom:20px">
-<div style="font-size:.75rem;color:var(--muted);margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em">Tes 8 dimensions</div>
+<div style="font-size:.8rem;color:var(--muted);margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em">Tes 8 dimensions</div>
 <div style="display:grid;gap:6px">
 ${dimLabels
   .map((d) => {
     const s = userScores[d.key] || 0;
     return `<div style="display:flex;align-items:center;gap:10px">
 <span style="min-width:22px;font-size:1rem">${d.icon}</span>
-<span style="min-width:75px;font-size:.72rem;color:var(--muted)">${d.label}</span>
+<span style="min-width:75px;font-size:.8rem;color:var(--muted)">${d.label}</span>
 <div style="flex:1;background:var(--lt-border);height:8px;border-radius:2px;overflow:hidden">
 <div style="background:${s >= 7 ? "var(--rust)" : s >= 4 ? "var(--gold)" : "var(--lt-border)"};height:100%;width:${s * 10}%;border-radius:2px;transition:width .5s"></div>
 </div>
-<span style="min-width:28px;font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--muted)">${s}/10</span>
+<span style="min-width:28px;font-family:var(--sans);font-size:.8rem;color:var(--muted)">${s}/10</span>
 </div>`;
   })
   .join("")}
 </div>
 </div>
-<div style="margin-bottom:8px;font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em">Métiers qui te correspondent</div>
+<div style="margin-bottom:8px;font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em">Métiers qui te correspondent</div>
 <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:22px">
 ${matches
   .map((m, i) => {
@@ -877,29 +872,29 @@ ${matches
     const col = DOMAIN_COLORS[c.domain] || "var(--rust)";
     return `
 <div onclick="showCareer('${c.id}')" role="button" tabindex="0" aria-label="Voir la fiche métier : ${c.title}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showCareer('${c.id}')}"
-style="background:var(--card-bg);border:1px solid var(--lt-border);border-left:4px solid ${col};
+class="card" style="
 padding:14px 16px;cursor:pointer;display:flex;align-items:center;gap:12px;
 transition:box-shadow .15s"
 onmouseover="this.style.boxShadow='0 2px 10px rgba(0,0,0,.09)'"
 onmouseout="this.style.boxShadow='none'">
-<div style="font-family:'JetBrains Mono',monospace;font-size:1.2rem;font-weight:700;color:${col};min-width:28px;text-align:center">${i + 1}</div>
+<div style="font-family:var(--sans);font-size:1.2rem;font-weight:700;color:${col};min-width:28px;text-align:center">${i + 1}</div>
 <span style="font-size:1.4rem">${c.icon}</span>
 <div style="flex:1">
-<div style="font-family:'Playfair Display',serif;font-weight:700;font-size:.95rem;color:var(--ink)">${c.title}</div>
-<div style="font-size:.68rem;color:${col};text-transform:uppercase;letter-spacing:.04em;margin-top:2px">${c.domain}</div>
-<div style="font-size:.74rem;color:var(--muted);margin-top:4px">💰 ${c.salary}</div>
+<div style="font-family:var(--serif);font-weight:700;font-size:.95rem;color:var(--ink)">${c.title}</div>
+<div style="font-size:.75rem;color:${col};text-transform:uppercase;letter-spacing:.04em;margin-top:2px">${c.domain}</div>
+<div style="font-size:.8rem;color:var(--muted);margin-top:4px">💰 ${c.salary}</div>
 </div>
 <div style="text-align:center;min-width:52px">
-<div style="font-size:1.1rem;font-weight:700;color:${m.score >= 75 ? "var(--correct)" : m.score >= 50 ? "var(--gold)" : "var(--muted)"};font-family:'JetBrains Mono',monospace">${m.score}%</div>
-<div style="font-size:.58rem;color:var(--muted);text-transform:uppercase">match</div>
+<div style="font-size:1.1rem;font-weight:700;color:${m.score >= 75 ? "var(--correct)" : m.score >= 50 ? "var(--gold)" : "var(--muted)"};font-family:var(--sans)">${m.score}%</div>
+<div style="font-size:.75rem;color:var(--muted);text-transform:uppercase">match</div>
 </div>
 </div>`;
   })
   .join("")}
 </div>
 <div style="display:flex;gap:10px;flex-wrap:wrap">
-<button onclick="startCareerQuiz()" class="btn-p" style="font-size:.82rem">↩ Recommencer</button>
-<button onclick="go('careers')" class="btn-s" style="font-size:.82rem">Voir tous les métiers →</button>
+<button onclick="startCareerQuiz()" class="btn-p" style="font-size:.87rem">↩ Recommencer</button>
+<button onclick="go('careers')" class="btn-s" style="font-size:.87rem">Voir tous les métiers →</button>
 </div>`;
 }
 var _careerFilter = "all";

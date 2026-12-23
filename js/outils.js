@@ -397,11 +397,11 @@ function renderTools() {
 
   const filterBar = `
 <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px;align-items:center">
-<span style="font-size:.72rem;color:var(--muted);margin-right:4px">${_EN ? "Filter:" : "Filtrer :"}</span>
-<button onclick="_toolFilter='free';renderTools()" style="padding:4px 12px;border:1px solid #4a7c59;background:transparent;color:#4a7c59;font-size:.72rem;cursor:pointer;font-family:inherit">${_EN ? "✓ Free" : "✓ Gratuits"}</button>
-<button onclick="_toolFilter='mobile';renderTools()" style="padding:4px 12px;border:1px solid #2c6e8a;background:transparent;color:#2c6e8a;font-size:.72rem;cursor:pointer;font-family:inherit">📱 Mobile</button>
-<button onclick="_toolFilter='debutant';renderTools()" style="padding:4px 12px;border:1px solid #4a7c59;background:transparent;color:#4a7c59;font-size:.72rem;cursor:pointer;font-family:inherit">${_EN ? "🟢 Beginner" : "🟢 Débutant"}</button>
-<button onclick="_toolFilter='all';renderTools()" style="padding:4px 12px;border:1px solid var(--border);background:transparent;color:var(--muted);font-size:.72rem;cursor:pointer;font-family:inherit">${_EN ? "All" : "Tous"}</button>
+<span style="font-size:.8rem;color:var(--muted);margin-right:4px">${_EN ? "Filter:" : "Filtrer :"}</span>
+<button class="chip${_toolFilter === "free" ? " on" : ""}" onclick="_toolFilter='free';renderTools()">${_EN ? "✓ Free" : "✓ Gratuits"}</button>
+<button class="chip${_toolFilter === "mobile" ? " on" : ""}" onclick="_toolFilter='mobile';renderTools()">📱 Mobile</button>
+<button class="chip${_toolFilter === "debutant" ? " on" : ""}" onclick="_toolFilter='debutant';renderTools()">${_EN ? "🟢 Beginner" : "🟢 Débutant"}</button>
+<button class="chip${_toolFilter === "all" ? " on" : ""}" onclick="_toolFilter='all';renderTools()">${_EN ? "All" : "Tous"}</button>
 </div>`;
 
   let html = filterBar;
@@ -420,25 +420,25 @@ function renderTools() {
     html += `<div style="margin-bottom:22px">
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;border-bottom:2px solid var(--border);padding-bottom:8px">
 <span style="font-size:1.3rem">${cat.icon}</span>
-<span style="font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--ink)">${cat.cat}</span>
-<span style="font-family:'JetBrains Mono',monospace;font-size:.65rem;color:var(--muted);margin-left:auto">${tools.length} ${_EN ? "tools" : "outils"}</span>
+<span style="font-family:var(--serif);font-size:1rem;font-weight:700;color:var(--ink)">${cat.cat}</span>
+<span style="font-family:var(--sans);font-size:.75rem;color:var(--muted);margin-left:auto">${tools.length} ${_EN ? "tools" : "outils"}</span>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px">
 ${tools
   .map(
     (t) => `
-<div style="background:var(--card-bg);border:1px solid var(--lt-border);padding:12px 14px;display:flex;flex-direction:column;gap:6px">
+<div class="card" style="display:flex;flex-direction:column;gap:6px">
 <div style="display:flex;align-items:flex-start;gap:8px">
 <div style="flex:1">
-<div style="font-family:'Playfair Display',serif;font-weight:700;font-size:.9rem;color:var(--ink)">${t.n}</div>
-<div style="font-size:.72rem;color:var(--muted);margin-top:2px;line-height:1.4">${t.desc}</div>
+<div style="font-family:var(--serif);font-weight:700;font-size:.9rem;color:var(--ink)">${t.n}</div>
+<div style="font-size:.8rem;color:var(--muted);margin-top:2px;line-height:1.4">${t.desc}</div>
 </div>
 </div>
 <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center">
-<span style="font-size:.62rem;padding:2px 7px;background:${t.free ? "#f0faf4" : "#fef5f5"};color:${t.free ? "#4a7c59" : "#c0392b"};border:1px solid ${t.free ? "#4a7c59" : "#c0392b"}">${t.free ? (_EN ? "✓ Free" : "✓ Gratuit") : _EN ? "$ Paid" : "$ Payant"}</span>
-<span style="font-size:.62rem;padding:2px 7px;background:var(--cream);border:1px solid var(--lt-border);color:var(--muted)">${t.os}</span>
-<span style="font-size:.62rem;padding:2px 7px;background:var(--cream);border:1px solid ${LEVEL_COLORS[t.level]};color:${LEVEL_COLORS[t.level]}">${t.level}</span>
-${t.lien ? `<a href="${t.lien}" target="_blank" rel="noopener" style="margin-left:auto;font-size:.62rem;color:var(--gold);border:1px solid var(--gold);padding:2px 8px;text-decoration:none">↗</a>` : ""}
+<span class="tag">${t.free ? (_EN ? "✓ Free" : "✓ Gratuit") : _EN ? "$ Paid" : "$ Payant"}</span>
+<span class="tag">${t.os}</span>
+<span class="tag">${t.level}</span>
+${t.lien ? `<a href="${t.lien}" target="_blank" rel="noopener" style="margin-left:auto;font-size:.75rem;color:var(--rust);text-decoration:none">↗</a>` : ""}
 </div>
 </div>`,
   )

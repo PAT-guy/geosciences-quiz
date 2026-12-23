@@ -34,7 +34,7 @@
     <div class="hdr-stat"><span class="sv" id="gs-streak">0</span><span class="sl">Streak</span></div>
   </div>
   <button class="theme-toggle-btn" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Basculer le mode sombre" title="Mode sombre / clair">🌙</button>
-  <button class="theme-toggle-btn" id="lang-toggle-btn" onclick="toggleLanguage()" aria-label="Switch to English" title="Français / English" style="font-size:.68rem;font-family:'JetBrains Mono',monospace;font-weight:700;min-width:50px">EN</button>
+  <button class="theme-toggle-btn" id="lang-toggle-btn" onclick="toggleLanguage()" aria-label="Switch to English" title="Français / English" style="font-size:.75rem;font-family:var(--sans);font-weight:700;min-width:50px">EN</button>
 </header>
 <div class="app-shell">
 <aside id="sidebar" class="sidebar" aria-label="Menu des sections">
@@ -207,11 +207,11 @@
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-revisions">
-        <button class="ia-btn" onclick="go('themes');if(event)event.stopPropagation()">🎯 Quiz par thème</button>
-        <button class="ia-btn ia-btn-primary" onclick="startSurprise();if(event)event.stopPropagation()">🎲 Thème surprise !</button>
-        <button class="ia-btn" onclick="go('express');if(event)event.stopPropagation()">⚡ Express (10 questions)</button>
-        <button class="ia-btn" onclick="go('daily');if(event)event.stopPropagation()">📅 Question du jour</button>
-        <button class="ia-btn" onclick="go('sm2');if(event)event.stopPropagation()">🧠 Répétition espacée</button>
+        <button class="ia-btn" onclick="go('themes');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🎯</span><span>Quiz par thème</span></button>
+        <button class="ia-btn" onclick="startSurprise();if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🎲</span><span>Thème surprise</span></button>
+        <button class="ia-btn" onclick="go('express');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">⚡</span><span>Express</span><small>10</small></button>
+        <button class="ia-btn" onclick="go('daily');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📅</span><span>Question du jour</span></button>
+        <button class="ia-btn" onclick="go('sm2');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🧠</span><span>Répétition espacée</span></button>
       </div>
     </div>
 
@@ -222,11 +222,11 @@
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-exercer">
-        <button class="ia-btn ia-btn-primary" onclick="go('exercices');if(event)event.stopPropagation()">🧪 Exercices</button>
-        <button class="ia-btn" onclick="go('flash');if(event)event.stopPropagation()">🃏 Flashcards</button>
-        <button class="ia-btn" onclick="go('errors');if(event)event.stopPropagation()">❌ Mes erreurs</button>
-        <button class="ia-btn" onclick="go('exam');if(event)event.stopPropagation()">🎓 Mode examen</button>
-        <button class="ia-btn" onclick="go('dashboard');if(event)event.stopPropagation()">📊 Mon tableau de bord</button>
+        <button class="ia-btn" onclick="go('exercices');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🧪</span><span>Exercices</span></button>
+        <button class="ia-btn" onclick="go('flash');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🃏</span><span>Flashcards</span></button>
+        <button class="ia-btn" onclick="go('errors');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">❌</span><span>Mes erreurs</span></button>
+        <button class="ia-btn" onclick="go('exam');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🎓</span><span>Mode examen</span></button>
+        <button class="ia-btn" onclick="go('dashboard');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📊</span><span>Mon tableau de bord</span></button>
       </div>
     </div>
 
@@ -237,15 +237,15 @@
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-fiches">
-        <button class="ia-btn" onclick="go('courses');if(event)event.stopPropagation()">🎓 Cours pas à pas</button>
-        <button class="ia-btn" onclick="go('fiches');if(event)event.stopPropagation()">📄 Fiches de cours</button>
-        <button class="ia-btn" onclick="go('glossary');if(event)event.stopPropagation()">📖 Glossaire (<span id="glossary-count-home">…</span> termes)</button>
-        <button class="ia-btn" onclick="go('strat');if(event)event.stopPropagation()">⏳ Charte stratigraphique</button>
-        <button class="ia-btn" onclick="go('minerals');if(event)event.stopPropagation()">💎 Minéraux (102)</button>
-        <button class="ia-btn" onclick="go('rocks');if(event)event.stopPropagation()">🪨 Roches (44)</button>
-        <button class="ia-btn" onclick="go('fossils');if(event)event.stopPropagation()">🦕 Fossiles guides</button>
-        <button class="ia-btn" onclick="go('geomap');if(event)event.stopPropagation()">🗺️ Carte mondiale (<span id="geomap-count-home">200</span>)</button>
-        <button class="ia-btn" onclick="go('terrain');if(event)event.stopPropagation()">⛏ Méthodes terrain</button>
+        <button class="ia-btn" onclick="go('courses');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🎓</span><span>Cours pas à pas</span></button>
+        <button class="ia-btn" onclick="go('fiches');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📄</span><span>Fiches de cours</span></button>
+        <button class="ia-btn" onclick="go('glossary');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📖</span><span>Glossaire</span><small><span id="glossary-count-home">…</span></small></button>
+        <button class="ia-btn" onclick="go('strat');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">⏳</span><span>Charte stratigraphique</span></button>
+        <button class="ia-btn" onclick="go('minerals');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">💎</span><span>Minéraux</span><small>102</small></button>
+        <button class="ia-btn" onclick="go('rocks');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🪨</span><span>Roches</span><small>44</small></button>
+        <button class="ia-btn" onclick="go('fossils');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🦕</span><span>Fossiles guides</span></button>
+        <button class="ia-btn" onclick="go('geomap');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🗺️</span><span>Carte mondiale</span><small><span id="geomap-count-home">200</span></small></button>
+        <button class="ia-btn" onclick="go('terrain');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">⛏</span><span>Méthodes terrain</span></button>
       </div>
     </div>
 
@@ -256,9 +256,9 @@
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-metiers">
-        <button class="ia-btn ia-btn-primary" onclick="go('career-quiz');if(event)event.stopPropagation()">🧭 Quiz d'orientation (28 questions)</button>
-        <button class="ia-btn" onclick="go('careers');if(event)event.stopPropagation()">💼 Fiches métiers (<span id="ia-metiers-count">108</span>)</button>
-        <button class="ia-btn" onclick="go('economy');if(event)event.stopPropagation()">📊 Économie des géosciences</button>
+        <button class="ia-btn" onclick="go('career-quiz');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🧭</span><span>Quiz d'orientation</span><small>28</small></button>
+        <button class="ia-btn" onclick="go('careers');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">💼</span><span>Fiches métiers</span><small><span id="ia-metiers-count">108</span></small></button>
+        <button class="ia-btn" onclick="go('economy');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📊</span><span>Économie des géosciences</span></button>
       </div>
     </div>
 
@@ -269,12 +269,12 @@
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-autres">
-        <button class="ia-btn" onclick="go('history');if(event)event.stopPropagation()">🏛 Histoire de la géologie</button>
-        <button class="ia-btn" onclick="go('biblio');if(event)event.stopPropagation()">📚 Bibliographie</button>
-        <button class="ia-btn" onclick="go('tools');if(event)event.stopPropagation()">🛠 Outils & Logiciels</button>
-        <button class="ia-btn" onclick="go('links');if(event)event.stopPropagation()">🔗 Liens utiles</button>
-        <button class="ia-btn" onclick="go('assoc');if(event)event.stopPropagation()">🤝 Associations</button>
-        <button class="ia-btn" onclick="go('about');if(event)event.stopPropagation()">ℹ️ À propos</button>
+        <button class="ia-btn" onclick="go('history');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🏛</span><span>Histoire de la géologie</span></button>
+        <button class="ia-btn" onclick="go('biblio');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📚</span><span>Bibliographie</span></button>
+        <button class="ia-btn" onclick="go('tools');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🛠</span><span>Outils & Logiciels</span></button>
+        <button class="ia-btn" onclick="go('links');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🔗</span><span>Liens utiles</span></button>
+        <button class="ia-btn" onclick="go('assoc');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🤝</span><span>Associations</span></button>
+        <button class="ia-btn" onclick="go('about');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">ℹ️</span><span>À propos</span></button>
       </div>
     </div>
 
@@ -285,7 +285,7 @@
 <!-- THEMES -->
 <div id="s-themes" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">Choisir une thématique</p>
+  <h2 class="sec-hdr">Choisir une thématique</h2>
   <div class="themes-grid" id="themes-grid2"></div>
 </div>
 
@@ -296,17 +296,17 @@
   <div class="qhdr" id="qhdr">
     <div><h2 id="q-title"></h2><span class="qbadge" id="q-badge"></span></div>
     <div id="qlvl-area">
-      <div style="font-size:.63rem;color:var(--muted);margin-bottom:4px;text-align:right">Niveau :</div>
+      <div style="font-size:.75rem;color:var(--muted);margin-bottom:4px;text-align:right">Niveau :</div>
       <div class="lvl-tabs" id="lvl-tabs"></div>
     </div>
   </div>
   <div class="exam-top" id="exam-top" style="display:none">
-    <span style="font-size:.67rem;color:rgba(242,236,224,.42);text-transform:uppercase;letter-spacing:.08em">Examen blanc</span>
+    <span style="font-size:.75rem;color:rgba(242,236,224,.42);text-transform:uppercase;letter-spacing:.08em">Examen blanc</span>
     <div class="exam-timer" id="exam-timer">--:--</div>
     <div class="exam-prog" id="exam-prog">Q 0/0</div>
   </div>
   <div id="q-area" style="display:none">
-    <div class="q-ctr-row"><span id="q-ctr">Q 1/10</span><span id="q-theme-badge" style="font-size:.65rem;color:var(--muted);font-family:'JetBrains Mono',monospace;padding:2px 7px;background:var(--cream);border:1px solid var(--lt-border)"></span><div class="sc-d">Score : <span id="live-sc">0</span>/<span id="live-tot">0</span></div></div>
+    <div class="q-ctr-row"><span id="q-ctr">Q 1/10</span><span id="q-theme-badge" style="font-size:.75rem;color:var(--muted);font-family:var(--sans);padding:2px 7px;background:var(--cream);border:1px solid var(--lt-border)"></span><div class="sc-d">Score : <span id="live-sc">0</span>/<span id="live-tot">0</span></div></div>
     <div class="prog"><div class="prog-f" id="prog-f" style="width:0%"></div></div>
     <div class="goal-gradient-hint" id="goal-hint" style="display:none"></div>
     <div class="qbox"><div class="qtxt" id="q-txt"></div></div>
@@ -344,9 +344,9 @@
 <!-- EXPRESS -->
 <div id="s-express" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">⚡ Révision Express</p>
+  <h2 class="sec-hdr">⚡ Révision Express</h2>
   <p class="sec-sub">Questions piochées aléatoirement dans toute la base de données</p>
-  <div style="background:var(--card-bg);border:1px solid var(--lt-border);padding:16px;margin-bottom:14px">
+  <div class="card" style="margin-bottom:14px">
     <div style="margin-bottom:11px"><label>Thèmes inclus</label>
       <div id="exp-sel" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:5px;margin-top:5px"></div>
     </div>
@@ -361,7 +361,7 @@
 <!-- EXERCICES -->
 <div id="s-exercices" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">🧪 Exercices</p>
+  <h2 class="sec-hdr">🧪 Exercices</h2>
   <p class="sec-sub">Figures, calculs, remises en ordre et associations. Ces exercices apparaissent aussi dans les quiz par thème et à l'examen.</p>
   <div id="exercise-kinds"></div>
 </div>
@@ -369,9 +369,9 @@
 <!-- EXAM -->
 <div id="s-exam" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">📋 Examen Blanc</p>
+  <h2 class="sec-hdr">📋 Examen Blanc</h2>
   <p class="sec-sub">Questions chronométrées · Bilan détaillé à la fin</p>
-  <div style="background:var(--card-bg);border:1px solid var(--lt-border);padding:18px">
+  <div class="card">
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:11px;margin-bottom:14px">
       <div><label>Questions</label><select id="exam-n"><option value="10">10</option><option value="20" selected>20</option><option value="30">30</option></select></div>
       <div><label>Durée</label><select id="exam-t"><option value="0">Sans limite</option><option value="20">20 min</option><option value="30">30 min</option><option value="45" selected>45 min</option><option value="60">60 min</option></select></div>
@@ -391,14 +391,14 @@
     <div class="streak-row" id="d-streak"></div>
     <div class="d-countdown" id="d-countdown"></div>
   </div>
-  <div id="d-done" style="display:none;background:var(--card-bg);border:1px solid var(--lt-border);border-left:4px solid var(--correct);padding:13px;margin-bottom:14px;font-size:.83rem;color:var(--correct)">✓ Défi du jour complété ! Revenez demain.</div>
+  <div id="d-done" style="display:none;background:var(--card-bg);border:1px solid var(--lt-border);border-left:4px solid var(--correct);padding:13px;margin-bottom:14px;font-size:.87rem;color:var(--correct)">✓ Défi du jour complété ! Revenez demain.</div>
   <button class="btn-p" id="d-btn" onclick="startDaily()">Relever le défi →</button>
 </div>
 
 <!-- ERRORS -->
 <div id="s-errors" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">📜 Historique des erreurs</p>
+  <h2 class="sec-hdr">📜 Historique des erreurs</h2>
   <p class="sec-sub">Vos questions ratées, avec la bonne réponse. Une question quitte la liste quand vous y répondez juste dans « Réviser mes erreurs ».</p>
   <div id="err-list"></div>
   <div id="err-empty" style="display:none;text-align:center;padding:32px;color:var(--muted);font-style:italic">Aucune erreur enregistrée. Continuez à pratiquer !</div>
@@ -411,7 +411,7 @@
 <!-- SM2 -->
 <div id="s-sm2" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">🔄 Répétition Espacée (SM-2)</p>
+  <h2 class="sec-hdr">🔄 Répétition Espacée (SM-2)</h2>
   <p class="sec-sub">Questions dues aujourd'hui selon l'algorithme d'Ebbinghaus</p>
   <div id="sm2-list" style="margin-bottom:14px"></div>
   <div id="sm2-empty" style="display:none;text-align:center;padding:30px;color:var(--muted);font-style:italic">🎉 Rien à réviser aujourd'hui !</div>
@@ -421,7 +421,7 @@
 <!-- FICHES -->
 <div id="s-fiches" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">📖 Fiches de Cours</p>
+  <h2 class="sec-hdr">📖 Fiches de Cours</h2>
   <p class="sec-sub">Résumés structurés · Sauvegardés automatiquement</p>
   <div style="display:flex;gap:9px;margin-bottom:14px;flex-wrap:wrap;align-items:flex-end">
     <div><label for="fiche-tid">Thème</label><select id="fiche-tid"><option value="">-- Choisir --</option></select></div>
@@ -435,7 +435,7 @@
 <!-- COURS PAS À PAS -->
 <div id="s-courses" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">🎓 Cours pas à pas</p>
+  <h2 class="sec-hdr">🎓 Cours pas à pas</h2>
   <p class="sec-sub">14 modules · Débutant à Avancé · Interactif</p>
   <div id="courses-home" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:8px"></div>
   <div id="courses-module" style="display:none"></div>
@@ -444,7 +444,7 @@
 <!-- FLASHCARDS -->
 <div id="s-flash" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">🃏 Flashcards</p>
+  <h2 class="sec-hdr">🃏 Flashcards</h2>
   <p class="sec-sub">Cliquez sur la carte pour révéler · Basées sur les questions de quiz</p>
   <div style="display:flex;gap:9px;align-items:flex-end;margin-bottom:14px;flex-wrap:wrap">
     <div><label>Thème</label><select id="fc-tid"><option value="">-- Choisir --</option></select></div>
@@ -458,7 +458,7 @@
 <!-- GLOSSAIRE -->
 <div id="s-glossary" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">📘 Glossaire Géologique</p>
+  <h2 class="sec-hdr">📘 Glossaire Géologique</h2>
   <p class="sec-sub"><span id="glossary-count-page">…</span> termes fondamentaux · Recherche instantanée</p>
   <input type="text" class="gloss-search" id="gloss-q" placeholder="Rechercher un terme…" oninput="filterGloss()">
   <div id="gloss-az" style="display:flex;flex-wrap:wrap;gap:4px;margin:10px 0 14px"></div>
@@ -478,7 +478,7 @@
 
 <div id="s-dashboard" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">📈 Mon tableau de bord</p>
+  <h2 class="sec-hdr">📈 Mon tableau de bord</h2>
   <div class="res-grid" id="dash-stats"></div>
   <div class="dash-card" id="dash-priorite"></div>
   <div class="dash-card" style="margin-bottom:12px"><h3>Progression par thème</h3><div id="dash-themes-grid"></div></div>
@@ -493,20 +493,20 @@
     <input type="file" id="import-file-input" accept="application/json" style="display:none" onchange="importData(this.files[0]);this.value=''">
     <button class="btn-s" style="color:var(--wrong);border-color:var(--wrong)" onclick="resetAll()">🗑 Réinitialiser</button>
   </div>
-  <p style="font-size:.72rem;color:var(--muted);margin-top:8px">💾 Exporte un fichier de sauvegarde (progression, séries, révisions espacées, objectif) que tu peux réimporter sur un autre appareil ou après avoir vidé le cache du navigateur.</p>
+  <p style="font-size:.8rem;color:var(--muted);margin-top:8px">💾 Exporte un fichier de sauvegarde (progression, séries, révisions espacées, objectif) que tu peux réimporter sur un autre appareil ou après avoir vidé le cache du navigateur.</p>
 </div>
 
-</main>
+
 
 
   <div id="s-rocks" style="display:none" class="atlas"></div>
 
   <div id="s-fossils" style="display:none" class="atlas"></div>
 
-  <div id="s-history" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:10px">🏛 Histoire de la Géologie</h2><div id="history-items"></div></div>
+  <div id="s-history" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">🏛 Histoire de la Géologie</h2><div id="history-items"></div></div>
   <div id="s-tools" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">🛠 Outils & Logiciels</p>
+  <h2 class="sec-hdr">🛠 Outils & Logiciels</h2>
   <div id="practical-tools"></div>
   <div id="tools-content"></div>
 </div>
@@ -514,90 +514,91 @@
 
   <div id="s-biblio" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">📚 Bibliographie</p>
+  <h2 class="sec-hdr">📚 Bibliographie</h2>
   <p class="sec-sub">Manuels, articles de référence et ressources en ligne par domaine</p>
   <div id="biblio-content"></div>
 </div>
 
 <div id="s-geomap" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <p class="sec-hdr">🗺️ Carte mondiale des ressources géologiques</p>
+  <h2 class="sec-hdr">🗺️ Carte mondiale des ressources géologiques</h2>
   <p class="sec-sub">Gisements énergétiques, miniers et minéraux — cliquer sur un marqueur pour les détails</p>
-  <p class="sec-sub" style="font-size:.7rem;opacity:.75">Sources : USGS (United States Geological Survey), données minières et pétrolières publiques, rapports d'opérateurs publics — données à visée pédagogique, non contractuelles.</p>
+  <p class="sec-sub" style="font-size:.8rem;opacity:.75">Sources : USGS (United States Geological Survey), données minières et pétrolières publiques, rapports d'opérateurs publics — données à visée pédagogique, non contractuelles.</p>
   <div id="geomap-content"></div>
 </div>
 
-<div id="s-links" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:10px">🔗 Liens utiles</h2><div id="links-content"></div></div>
-  <div id="s-assoc" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:10px">🤝 Associations</h2><div id="assoc-content"></div></div>
-  <div id="s-terrain" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:10px">⛏ Méthodes terrain</h2><div id="terrain-content"></div></div>
-  <div id="s-careers" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:6px">💼 Métiers</h2><p style="font-size:.82rem;color:var(--muted);margin-bottom:14px"><span id="careers-count">108</span> métiers — filtrables et recherchables.</p><div style="margin-bottom:14px"><button class="btn-p" onclick="go('career-quiz')">🧭 Quiz d'orientation</button></div><div id="careers-content" data-domain="all"></div></div>
+<div id="s-links" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">🔗 Liens utiles</h2><div id="links-content"></div></div>
+  <div id="s-assoc" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">🤝 Associations</h2><div id="assoc-content"></div></div>
+  <div id="s-terrain" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">⛏ Méthodes terrain</h2><div id="terrain-content"></div></div>
+  <div id="s-careers" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">💼 Métiers</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:14px"><span id="careers-count">108</span> métiers — filtrables et recherchables.</p><div style="margin-bottom:14px"><button class="btn-p" onclick="go('career-quiz')">🧭 Quiz d'orientation</button></div><div id="careers-content" data-domain="all"></div></div>
 <!-- Modale métier globale -->
-<div id="career-modal" role="dialog" aria-modal="true" aria-label="Détails du métier" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9999;align-items:center;justify-content:center;padding:20px" onclick="if(event.target===this)closeCareerModal()"><div id="career-modal-box" style="background:var(--paper);max-width:540px;width:100%;max-height:85vh;overflow-y:auto;padding:20px;border:1px solid var(--border)"></div></div>
+<div id="career-modal" role="dialog" aria-modal="true" aria-label="Détails du métier" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9999;align-items:center;justify-content:center;padding:20px" onclick="if(event.target===this)closeCareerModal()"><div id="career-modal-box" style="background:var(--paper);max-width:540px;width:100%;max-height:85vh;overflow-y:auto;padding:20px;border-radius:14px"></div></div>
 
-  <div id="s-career-quiz" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:6px">🧭 Quiz d'orientation</h2><p style="font-size:.82rem;color:var(--muted);margin-bottom:12px">24 questions · 8 dimensions · Top 5 métiers personnalisé.</p><div style="background:var(--cream);border-left:3px solid var(--gold);padding:9px 14px;font-size:.76rem;color:var(--muted);margin-bottom:16px;line-height:1.6"><strong style="color:var(--ink)">ℹ️ Note</strong> — Outil d'aide à la réflexion, pas un test psychométrique validé. Les profils sont indicatifs. Pour une orientation approfondie, consulte un conseiller ou les équipes pédagogiques d'UniLaSalle.</div><div id="career-quiz-area"></div></div>
-  <div id="s-economy" style="display:none"><h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:6px">📊 Économie</h2><p style="font-size:.82rem;color:var(--muted);margin-bottom:16px">Chiffres clés des 7 filières géoscientifiques.</p><div id="economy-content"></div></div>
-  <div id="s-map" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">🗺</div><div style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:12px">Carte des gisements</div><p style="font-size:.82rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement, à valider avec l'équipe pédagogique d'UniLaSalle Beauvais.</p></div></div>
-  <div id="s-schemas" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">📐</div><div style="font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:12px">Schémas de cours</div><p style="font-size:.82rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement — les schémas de cours seront ajoutés après validation par les enseignants de géosciences d'UniLaSalle Beauvais.</p></div></div>
+  <div id="s-career-quiz" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">🧭 Quiz d'orientation</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:12px">24 questions · 8 dimensions · Top 5 métiers personnalisé.</p><div style="background:var(--cream);border-radius:10px;padding:12px 16px;font-size:.8rem;color:var(--muted);margin-bottom:16px;line-height:1.6"><strong style="color:var(--ink)">ℹ️ Note</strong> — Outil d'aide à la réflexion, pas un test psychométrique validé. Les profils sont indicatifs. Pour une orientation approfondie, consulte un conseiller ou les équipes pédagogiques d'UniLaSalle.</div><div id="career-quiz-area"></div></div>
+  <div id="s-economy" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">📊 Économie</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:16px">Chiffres clés des 7 filières géoscientifiques.</p><div id="economy-content"></div></div>
+  <div id="s-map" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">🗺</div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Carte des gisements</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement, à valider avec l'équipe pédagogique d'UniLaSalle Beauvais.</p></div></div>
+  <div id="s-schemas" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">📐</div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Schémas de cours</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement — les schémas de cours seront ajoutés après validation par les enseignants de géosciences d'UniLaSalle Beauvais.</p></div></div>
   <div id="s-about" style="display:none">
-  <h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:20px">ℹ️ À propos</h2>
+  <button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">ℹ️ À propos</h2>
 
-  <div style="background:var(--surface-dark);color:var(--text-on-dark);padding:20px 22px;margin-bottom:16px;border-bottom:3px solid var(--gold)">
-    <div style="font-size:.58rem;color:rgba(242,236,224,.38);text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px;font-family:'JetBrains Mono',monospace">GéoSciences Quiz · v3.3</div>
-    <div style="font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--gold-lt);margin-bottom:8px">Ressource pédagogique libre pour les géosciences</div>
-    <div style="font-size:.8rem;color:rgba(242,236,224,.58);line-height:1.65">Conçu pour les étudiants de l’école UniLaSalle Beauvais — formation géosciences et ingénierie du sous-sol.</div>
+  <div style="background:var(--surface-dark);color:var(--text-on-dark);padding:20px 22px;margin-bottom:16px;border-radius:12px">
+    <div style="font-size:.75rem;color:rgba(242,236,224,.8);text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px;font-family:var(--sans)">GéoSciences Quiz · v3.3</div>
+    <div style="font-family:var(--serif);font-size:1.15rem;color:var(--gold-lt);margin-bottom:8px">Ressource pédagogique libre pour les géosciences</div>
+    <div style="font-size:.87rem;color:rgba(242,236,224,.8);line-height:1.65">Conçu pour les étudiants de l’école UniLaSalle Beauvais — formation géosciences et ingénierie du sous-sol.</div>
   </div>
 
   <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-bottom:16px">
-    <div style="background:var(--card-bg);border:1px solid var(--lt-border);padding:16px">
-      <div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">📊 Contenu</div>
-      <div style="display:flex;flex-direction:column;gap:5px;font-size:.82rem;color:var(--muted)">
-        <div style="display:flex;justify-content:space-between"><span>Thèmes de quiz</span><strong style="color:var(--ink);font-family:'JetBrains Mono',monospace">22</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Questions</span><strong style="color:var(--ink);font-family:'JetBrains Mono',monospace">1 715</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Niveaux par thème</span><strong style="color:var(--ink);font-family:'JetBrains Mono',monospace">5</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Termes de glossaire</span><strong style="color:var(--ink);font-family:'JetBrains Mono',monospace">181</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Minéraux</span><strong style="color:var(--ink);font-family:'JetBrains Mono',monospace">100</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Roches</span><strong style="color:var(--ink);font-family:'JetBrains Mono',monospace">44</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Fossiles guides</span><strong style="color:var(--ink);font-family:'JetBrains Mono',monospace">72</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Métiers décrits</span><strong style="color:var(--ink);font-family:'JetBrains Mono',monospace">108</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Périodes stratigraphiques</span><strong style="color:var(--ink);font-family:'JetBrains Mono',monospace">16</strong></div>
-        <div style="display:flex;justify-content:space-between"><span>Références bibliographiques</span><strong style="color:var(--ink);font-family:'JetBrains Mono',monospace">130</strong></div>
+    <div class="card">
+      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">📊 Contenu</div>
+      <div style="display:flex;flex-direction:column;gap:5px;font-size:.87rem;color:var(--muted)">
+        <div style="display:flex;justify-content:space-between"><span>Thèmes de quiz</span><strong style="color:var(--ink);font-family:var(--sans)">22</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Questions</span><strong style="color:var(--ink);font-family:var(--sans)">1 715</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Niveaux par thème</span><strong style="color:var(--ink);font-family:var(--sans)">5</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Termes de glossaire</span><strong style="color:var(--ink);font-family:var(--sans)">181</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Minéraux</span><strong style="color:var(--ink);font-family:var(--sans)">100</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Roches</span><strong style="color:var(--ink);font-family:var(--sans)">44</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Fossiles guides</span><strong style="color:var(--ink);font-family:var(--sans)">72</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Métiers décrits</span><strong style="color:var(--ink);font-family:var(--sans)">108</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Périodes stratigraphiques</span><strong style="color:var(--ink);font-family:var(--sans)">16</strong></div>
+        <div style="display:flex;justify-content:space-between"><span>Références bibliographiques</span><strong style="color:var(--ink);font-family:var(--sans)">130</strong></div>
       </div>
     </div>
-    <div style="background:var(--card-bg);border:1px solid var(--lt-border);padding:16px">
-      <div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">🎓 Thèmes couverts</div>
-      <div style="font-size:.78rem;color:var(--muted);line-height:1.8">
+    <div class="card">
+      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">🎓 Thèmes couverts</div>
+      <div style="font-size:.87rem;color:var(--muted);line-height:1.8">
         Géologie générale · Pétrologie · Stratigraphie · Tectonique · Géomorphologie · Hydrogéologie · Géotechnique · Géochimie · Minéralogie · Paléontologie · Géophysique · Sédimentologie · Géologie structurale · Volcanologie · Géologie pétrolière · Hydrogéologie appliquée · Risques naturels · Cartographie &amp; SIG · Géologie planétaire · Méthodes terrain &amp; sécurité · Histoire de la géologie
       </div>
     </div>
-    <div style="background:var(--card-bg);border:1px solid var(--lt-border);padding:16px">
-      <div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">⚖️ Licence &amp; utilisation</div>
-      <div style="font-size:.8rem;color:var(--muted);line-height:1.7;margin-bottom:10px">
+    <div class="card">
+      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">⚖️ Licence &amp; utilisation</div>
+      <div style="font-size:.87rem;color:var(--muted);line-height:1.7;margin-bottom:10px">
         <strong style="color:var(--ink)">Creative Commons BY-NC 4.0</strong><br>
         Utilisation libre pour l’enseignement non commercial. Partage autorisé avec attribution.
       </div>
-      <div style="font-size:.78rem;color:var(--muted);line-height:1.65">
+      <div style="font-size:.87rem;color:var(--muted);line-height:1.65">
         <strong style="color:var(--ink)">Disponibilité</strong><br>
         Fichier HTML auto-contenu — 100 % hors ligne, aucune installation requise, aucune donnée envoyée.
       </div>
     </div>
   </div>
 
-  <div style="background:var(--cream);border:1px solid var(--border);padding:16px 20px;margin-bottom:16px">
-    <div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">⚠️ Limites et avertissements</div>
-    <div style="font-size:.8rem;color:var(--muted);line-height:1.7;display:flex;flex-direction:column;gap:6px">
+  <div style="background:var(--cream);border-radius:12px;padding:16px 20px;margin-bottom:16px">
+    <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">⚠️ Limites et avertissements</div>
+    <div style="font-size:.87rem;color:var(--muted);line-height:1.7;display:flex;flex-direction:column;gap:6px">
       <div><strong style="color:var(--ink)">Contenu :</strong> Les questions, fiches et définitions ont été rédigés de manière collaborative. Malgré le soin apporté, des erreurs ou approximations peuvent subsister. En cas de doute, se référer aux manuels de référence listés en bibliographie.</div>
       <div><strong style="color:var(--ink)">Quiz orientation :</strong> Le quiz d’orientation métiers est un outil d’exploration indicatif, pas un test psychométrique validé. Les profils de compatibilité sont basés sur des correspondances subjectives entre préférences déclarées et caractéristiques des métiers.</div>
       <div><strong style="color:var(--ink)">Progression :</strong> Les données de progression sont stockées localement dans votre navigateur (localStorage). Elles peuvent être perdues si vous effacez le cache ou changez d’appareil.</div>
     </div>
   </div>
 
-  <div style="background:var(--card-bg);border:1px solid var(--lt-border);padding:16px 20px">
-    <div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">📧 Signaler une erreur ou proposer une amélioration</div>
-    <div style="font-size:.8rem;color:var(--muted);line-height:1.7">
+  <div class="card">
+    <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">📧 Signaler une erreur ou proposer une amélioration</div>
+    <div style="font-size:.87rem;color:var(--muted);line-height:1.7">
       Tu as trouvé une erreur factuelle, une question mal formulée, ou tu veux proposer du contenu supplémentaire ?<br>
       Contacte l’équipe via les enseignants de géosciences d’UniLaSalle Beauvais, ou via cette adresse mail : <a href="mailto:guylain.patry@etu.unilasalle.fr" style="color:var(--rust);font-weight:600">guylain.patry@etu.unilasalle.fr</a>
     </div>
   </div>
+</main>
 </div></div><!-- /.app-shell -->
 <script src="data/themes.js"></script>
 <script src="data/questions/00-mineralogie.js"></script>

@@ -373,7 +373,7 @@ function startSurprise() {
   }
   var toast = document.createElement("div");
   toast.style.cssText =
-    "position:fixed;top:70px;left:50%;transform:translateX(-50%);background:var(--surface-dark);color:var(--gold);font-family:'Playfair Display',serif;font-size:.95rem;padding:12px 22px;border:2px solid var(--gold);z-index:9999;border-radius:3px;box-shadow:0 4px 16px rgba(0,0,0,.3);text-align:center;pointer-events:none";
+    "position:fixed;top:70px;left:50%;transform:translateX(-50%);background:var(--surface-dark);color:var(--gold);font-family:var(--serif);font-size:.95rem;padding:12px 22px;border:2px solid var(--gold);z-index:9999;border-radius:3px;box-shadow:0 4px 16px rgba(0,0,0,.3);text-align:center;pointer-events:none";
   toast.textContent =
     t.icon +
     " " +

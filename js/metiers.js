@@ -38,8 +38,8 @@ function renderCareers() {
 <div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap;align-items:center">
 <input id="career-search" type="text" placeholder="${T.search}"
 autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
-style="padding:8px 12px;border:1px solid var(--border);background:var(--card-bg);font-family:inherit;font-size:.82rem;flex:1;min-width:180px;max-width:280px">
-<span id="career-count" style="font-size:.75rem;color:var(--muted)"></span>
+style="padding:8px 12px;border:1px solid var(--border);background:var(--card-bg);font-family:inherit;font-size:.87rem;flex:1;min-width:180px;max-width:280px">
+<span id="career-count" style="font-size:.8rem;color:var(--muted)"></span>
 </div>
 <div id="career-filters" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px"></div>
 <div id="career-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px"></div>`;
@@ -78,14 +78,12 @@ style="padding:8px 12px;border:1px solid var(--border);background:var(--card-bg)
           : " métier" + (filtered2.length > 1 ? "s" : ""));
     const flt = document.getElementById("career-filters");
     if (flt) {
-      flt.innerHTML = `<button onclick="_careerFilter='all';renderCareers()"
-style="padding:5px 12px;border:1px solid ${_careerFilter === "all" ? "var(--ink)" : "var(--border)"};background:${_careerFilter === "all" ? "var(--ink)" : "white"};color:${_careerFilter === "all" ? "var(--gold)" : "var(--muted)"};font-size:.74rem;cursor:pointer;font-family:inherit">
+      flt.innerHTML = `<button class="chip${_careerFilter === "all" ? " on" : ""}" onclick="_careerFilter='all';renderCareers()">
 ${T.all} (${CAREERS.length})</button>
 ${domains
   .map(
     (d) => `
-<button onclick="_careerFilter='${d.replace(/'/g, "\\'")}';renderCareers()"
-style="padding:5px 12px;border:1px solid ${_careerFilter === d ? "var(--ink)" : "var(--border)"};background:${_careerFilter === d ? "var(--ink)" : "white"};color:${_careerFilter === d ? "var(--gold)" : "var(--muted)"};font-size:.74rem;cursor:pointer;font-family:inherit">
+<button class="chip${_careerFilter === d ? " on" : ""}" onclick="_careerFilter='${d.replace(/'/g, "\\'")}';renderCareers()">
 ${d} (${CAREERS.filter((c) => c.domain === d).length})</button>`,
   )
   .join("")}`;
@@ -100,23 +98,20 @@ ${d} (${CAREERS.filter((c) => c.domain === d).length})</button>`,
               .map((c) => {
                 const col = DOMAIN_COLORS[c.domain] || "var(--rust)";
                 return `<div onclick="showCareer('${c.id}')" role="button" tabindex="0" aria-label="${T.view}${c.title}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showCareer('${c.id}')}"
-style="background:var(--card-bg);border:1px solid var(--lt-border);border-top:3px solid ${col};
-padding:16px;cursor:pointer;transition:box-shadow .15s"
-onmouseover="this.style.boxShadow='0 3px 12px rgba(0,0,0,.1)'"
-onmouseout="this.style.boxShadow='none'">
+class="card" style="cursor:pointer">
 <div style="display:flex;align-items:flex-start;gap:10px;margin-bottom:10px">
 <span style="font-size:1.5rem;flex-shrink:0">${c.icon}</span>
 <div style="flex:1;min-width:0">
-<div style="font-family:'Playfair Display',serif;font-weight:700;font-size:.95rem;color:var(--ink);margin-bottom:2px">${c.title}</div>
-<div style="font-size:.65rem;color:${col};text-transform:uppercase;letter-spacing:.05em">${c.domain}</div>
+<div style="font-family:var(--serif);font-weight:700;font-size:.95rem;color:var(--ink);margin-bottom:2px">${c.title}</div>
+<div style="font-size:.75rem;color:var(--muted)">${c.domain}</div>
 </div>
 </div>
-<div style="font-size:.76rem;color:var(--muted);margin-bottom:4px">💰 ${c.salary}</div>
-<div style="font-size:.74rem;color:var(--muted);margin-bottom:10px">📍 ${(c.location || "").split(",").slice(0, 3).join(", ")}</div>
+<div style="font-size:.8rem;color:var(--muted);margin-bottom:4px">💰 ${c.salary}</div>
+<div style="font-size:.8rem;color:var(--muted);margin-bottom:10px">📍 ${(c.location || "").split(",").slice(0, 3).join(", ")}</div>
 <div style="display:flex;gap:5px;flex-wrap:wrap">
-${c.type ? `<span style="background:var(--cream);border:1px solid var(--border);font-size:.62rem;padding:2px 6px;color:var(--muted);font-family:'JetBrains Mono',monospace">${typeIcon[c.type] || ""} ${c.type}</span>` : ""}
-${c.mode ? `<span style="background:var(--cream);border:1px solid var(--border);font-size:.62rem;padding:2px 6px;color:var(--muted);font-family:'JetBrains Mono',monospace">${modeIcon[c.mode] || ""} ${c.mode}</span>` : ""}
-${c.env ? `<span style="background:var(--cream);border:1px solid var(--border);font-size:.62rem;padding:2px 6px;color:var(--muted);font-family:'JetBrains Mono',monospace">${envIcon[c.env] || ""} ${c.env}</span>` : ""}
+${c.type ? `<span style="border-radius:999px;background:var(--cream);color:var(--muted);font-size:.75rem;padding:3px 10px">${typeIcon[c.type] || ""} ${c.type}</span>` : ""}
+${c.mode ? `<span style="border-radius:999px;background:var(--cream);color:var(--muted);font-size:.75rem;padding:3px 10px">${modeIcon[c.mode] || ""} ${c.mode}</span>` : ""}
+${c.env ? `<span style="border-radius:999px;background:var(--cream);color:var(--muted);font-size:.75rem;padding:3px 10px">${envIcon[c.env] || ""} ${c.env}</span>` : ""}
 </div>
 </div>`;
               })
@@ -132,47 +127,47 @@ function showCareer(id) {
   if (!modal || !box) return;
   const col = DOMAIN_COLORS[c.domain] || "var(--rust)";
   box.innerHTML = `
-<div style="border-top:4px solid ${col};padding-top:14px">
+<div style="">
 <div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:16px">
 <span style="font-size:2rem">${c.icon}</span>
 <div style="flex:1">
-<div style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--ink)">${c.title}</div>
-<div style="font-size:.68rem;color:${col};text-transform:uppercase;letter-spacing:.06em;margin-top:2px">${c.domain}</div>
+<div style="font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--ink)">${c.title}</div>
+<div style="font-size:.75rem;color:${col};text-transform:uppercase;letter-spacing:.06em;margin-top:2px">${c.domain}</div>
 </div>
 <button onclick="closeCareerModal()" aria-label="Fermer la fiche métier"
 style="background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--muted);padding:0;line-height:1">✕</button>
 </div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px">
-<div style="background:var(--cream);padding:10px 12px;grid-column:1/-1">
-<div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">💰 Salaire</div>
+<div style="border-radius:10px;background:var(--cream);padding:10px 12px;grid-column:1/-1">
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">💰 Salaire</div>
 <div style="font-size:.85rem;font-weight:600;color:var(--ink)">${c.salary}</div>
 </div>
-<div style="background:var(--cream);padding:10px 12px">
-<div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">📍 Localisation</div>
-<div style="font-size:.8rem;color:var(--ink)">${c.location}</div>
+<div style="border-radius:10px;background:var(--cream);padding:10px 12px">
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">📍 Localisation</div>
+<div style="font-size:.87rem;color:var(--ink)">${c.location}</div>
 </div>
-<div style="background:var(--cream);padding:10px 12px">
-<div style="font-size:.6rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">🎓 Formation</div>
-<div style="font-size:.8rem;color:var(--ink)">${c.formation}</div>
+<div style="border-radius:10px;background:var(--cream);padding:10px 12px">
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">🎓 Formation</div>
+<div style="font-size:.87rem;color:var(--ink)">${c.formation}</div>
 </div>
 </div>
 <div style="margin-bottom:12px">
-<div style="font-size:.62rem;text-transform:uppercase;letter-spacing:.06em;color:var(--rust);margin-bottom:6px;font-weight:600">Rôle & missions</div>
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--rust);margin-bottom:6px;font-weight:600">Rôle & missions</div>
 <div style="font-size:.85rem;color:var(--muted);line-height:1.65">${c.role}</div>
 </div>
-<div style="background:#fdf6f0;border-left:3px solid var(--rust);padding:10px 13px;margin-bottom:12px">
-<div style="font-size:.62rem;text-transform:uppercase;letter-spacing:.06em;color:var(--rust);margin-bottom:5px;font-weight:600">⚠️ Contraintes & réalités du métier</div>
-<div style="font-size:.82rem;color:var(--muted);line-height:1.6">${c.contraintes}</div>
+<div style="border-radius:10px;background:var(--cream);padding:10px 13px;margin-bottom:12px">
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--rust);margin-bottom:5px;font-weight:600">⚠️ Contraintes & réalités du métier</div>
+<div style="font-size:.87rem;color:var(--muted);line-height:1.6">${c.contraintes}</div>
 </div>
-${c.competences ? `<div style="margin-bottom:12px;background:#f5f9f2;border-left:3px solid var(--correct);padding:10px 13px"><div style="font-size:.62rem;text-transform:uppercase;letter-spacing:.06em;color:var(--correct);margin-bottom:4px;font-weight:600">🎓 Compétences clés</div><div style="font-size:.8rem;color:var(--ink);line-height:1.6">${c.competences}</div></div>` : ""}
+${c.competences ? `<div style="margin-bottom:12px;border-radius:10px;background:var(--cream);padding:10px 13px"><div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--correct);margin-bottom:4px;font-weight:600">🎓 Compétences clés</div><div style="font-size:.87rem;color:var(--ink);line-height:1.6">${c.competences}</div></div>` : ""}
 <div style="margin-bottom:14px">
-<div style="font-size:.62rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:5px;font-weight:600">🏢 Employeurs types</div>
-<div style="font-size:.82rem;color:var(--ink)">${c.entreprises}</div>
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:5px;font-weight:600">🏢 Employeurs types</div>
+<div style="font-size:.87rem;color:var(--ink)">${c.entreprises}</div>
 </div>
 <div style="display:flex;gap:6px;flex-wrap:wrap;border-top:1px solid var(--lt-border);padding-top:10px">
-${c.type ? `<span style="background:var(--cream);border:1px solid var(--border);font-size:.68rem;padding:3px 9px;color:var(--muted);font-family:'JetBrains Mono',monospace">${c.type === "terrain" ? "🥾 Terrain" : c.type === "bureau" ? "💻 Bureau" : "🔬 Labo"}</span>` : ""}
-${c.mode ? `<span style="background:var(--cream);border:1px solid var(--border);font-size:.68rem;padding:3px 9px;color:var(--muted);font-family:'JetBrains Mono',monospace">${c.mode === "certitude" ? "✅ Certitude" : "🔍 Exploration"}</span>` : ""}
-${c.env ? `<span style="background:var(--cream);border:1px solid var(--border);font-size:.68rem;padding:3px 9px;color:var(--muted);font-family:'JetBrains Mono',monospace">${c.env === "equipe" ? "👥 Équipe" : "🧍 Autonome"}</span>` : ""}
+${c.type ? `<span style="border-radius:999px;background:var(--cream);color:var(--muted);font-size:.75rem;padding:3px 10px">${c.type === "terrain" ? "🥾 Terrain" : c.type === "bureau" ? "💻 Bureau" : "🔬 Labo"}</span>` : ""}
+${c.mode ? `<span style="border-radius:999px;background:var(--cream);color:var(--muted);font-size:.75rem;padding:3px 10px">${c.mode === "certitude" ? "✅ Certitude" : "🔍 Exploration"}</span>` : ""}
+${c.env ? `<span style="border-radius:999px;background:var(--cream);color:var(--muted);font-size:.75rem;padding:3px 10px">${c.env === "equipe" ? "👥 Équipe" : "🧍 Autonome"}</span>` : ""}
 </div>
 </div>`;
   window._careerModalOpener = document.activeElement;

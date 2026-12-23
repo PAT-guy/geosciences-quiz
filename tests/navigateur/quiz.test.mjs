@@ -388,6 +388,22 @@ describe('clavier', { concurrency: 4 }, () => {
   });
 });
 
+test('chaque page garde les marges communes et un titre', async (t) => {
+  const { page } = await open(t);
+  const wrong = await page.evaluate(() =>
+    [...document.querySelectorAll('.sidebar [onclick*="go("]')]
+      .map((b) => b.getAttribute('onclick').match(/go\('([^']+)'/)?.[1])
+      .filter((id) => {
+        const section = document.getElementById('s-' + id);
+        return id && !section?.closest('main');
+      }),
+  );
+  assert.deepEqual(wrong, []);
+  await page.evaluate(() => toggleIntent('fiches'));
+  await page.locator('#ia-fiches').getByRole('button', { name: 'Glossaire' }).click();
+  assert.equal(await page.locator('#s-glossary h2').isVisible(), true);
+});
+
 describe('bilan de fin de quiz', { concurrency: 4 }, () => {
   test('un niveau validé ajoute sa couche et propose la suite', async (t) => {
     for (const [lang, next, text] of [['fr', '→ Niveau suivant', /1 niveau validé sur 5/], ['en', '→ Next level', /1 of 5 levels passed/]]) {

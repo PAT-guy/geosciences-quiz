@@ -1,4 +1,12 @@
 window.UI_DICT = {
+  "Liens utiles": "Useful links",
+  "Histoire de la géologie": "History of geology",
+  "Économie des géosciences": "Geoscience economy",
+  "Quiz d'orientation": "Career quiz",
+  "Fossiles guides": "Index fossils",
+  "Charte stratigraphique": "Stratigraphic chart",
+  "Mon tableau de bord": "My dashboard",
+  "Question du jour": "Question of the day",
   "Clavier : A à D pour répondre, Entrée pour continuer": "Keyboard: A to D to answer, Enter to continue",
   "Quiz par thème": "Quiz by theme",
   "Express": "Express",

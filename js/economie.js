@@ -102,30 +102,30 @@ function renderEconomy() {
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-bottom:24px">
 ${CHIFFRES.map(
   (c) => `
-<div style="background:var(--card-bg);border:1px solid var(--lt-border);padding:14px 12px;text-align:center">
-<div style="font-family:'JetBrains Mono',monospace;font-size:1.3rem;color:var(--gold);font-weight:700;margin-bottom:4px">${c.v}</div>
-<div style="font-size:.72rem;color:var(--muted);line-height:1.3">${c.l}</div>
+<div class="card" style="text-align:center">
+<div style="font-family:var(--sans);font-size:1.3rem;color:var(--rust);font-weight:700;margin-bottom:4px">${c.v}</div>
+<div style="font-size:.8rem;color:var(--muted);line-height:1.3">${c.l}</div>
 </div>`,
 ).join("")}
 </div>
 <div style="display:flex;flex-direction:column;gap:14px">
 ${SECTORS.map(
   (s) => `
-<div style="background:var(--card-bg);border:1px solid var(--lt-border);border-left:4px solid ${s.color};padding:16px">
+<div class="card">
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">
 <span style="font-size:1.4rem">${s.icon}</span>
 <div>
-<div style="font-family:'Playfair Display',serif;font-weight:700;font-size:.95rem;color:var(--ink)">${s.name}</div>
-<div style="font-size:.68rem;color:${s.color};font-family:'JetBrains Mono',monospace;margin-top:2px">${s.tendance}</div>
+<div style="font-family:var(--serif);font-weight:700;font-size:.95rem;color:var(--ink)">${s.name}</div>
+<div style="font-size:.75rem;color:var(--muted);font-family:var(--sans);margin-top:2px">${s.tendance}</div>
 </div>
 </div>
-<div style="font-size:.76rem;color:var(--muted);margin-bottom:6px">👥 <strong>${_EN ? "Jobs:" : "Emplois :"}</strong> ${s.emplois}</div>
-<div style="font-size:.76rem;color:var(--muted);margin-bottom:8px">💰 <strong>${_EN ? "Salaries:" : "Salaires :"}</strong> ${s.salaire}</div>
-<div style="font-size:.74rem;color:var(--ink);line-height:1.5;border-top:1px solid var(--lt-border);padding-top:8px">${s.marche}</div>
+<div style="font-size:.8rem;color:var(--muted);margin-bottom:6px">👥 <strong>${_EN ? "Jobs:" : "Emplois :"}</strong> ${s.emplois}</div>
+<div style="font-size:.8rem;color:var(--muted);margin-bottom:8px">💰 <strong>${_EN ? "Salaries:" : "Salaires :"}</strong> ${s.salaire}</div>
+<div style="font-size:.8rem;color:var(--ink);line-height:1.5;border-top:1px solid var(--lt-border);padding-top:8px">${s.marche}</div>
 </div>`,
 ).join("")}
 </div>
-<div style="margin-top:20px;padding:14px;background:var(--cream);border:1px solid var(--border);font-size:.75rem;color:var(--muted);line-height:1.6">
+<div style="margin-top:20px;padding:14px 16px;border-radius:10px;background:var(--cream);font-size:.8rem;color:var(--muted);line-height:1.6">
 ${
   _EN
     ? '<strong style="color:var(--ink)">Sources:</strong> GEMAS (French geosciences employment survey), IEA World Energy Outlook 2023, BRGM annual report, INSEE, S&P Global Market Intelligence (mining), Esri GIS Market Report 2023. Indicative data — markets evolve rapidly.'

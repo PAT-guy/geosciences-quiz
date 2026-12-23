@@ -282,15 +282,14 @@ function buildThemeGrid(id) {
     const hasCourse = Object.values(COURSE_THEME_MAP).includes(t.id);
     const doneCount = dones.filter(Boolean).length;
     const title = themeTitleFor(doneCount);
-    return `<div class="tc" onclick="startTheme(${t.id})" role="button" tabindex="0" aria-label="Quiz du thème ${t.name}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startTheme(${t.id})}" style="${hasCourse ? "border-top-color:var(--gold)" : ""}">
-${hasCourse ? `<div style="position:absolute;top:6px;left:8px;font-size:.58rem;color:var(--gold);font-family:'JetBrains Mono',monospace">📖 cours dispo</div>` : ""}
-<div class="tc-cat">${t.cat}</div>
-<div class="tc-icon">${t.icon}</div>
+    return `<div class="tc" onclick="startTheme(${t.id})" role="button" tabindex="0" aria-label="Quiz du thème ${t.name}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startTheme(${t.id})}">
+<div class="tc-top"><span class="tc-icon">${t.icon}</span><span class="tc-cat">${t.cat}</span></div>
 ${title ? `<div class="theme-title-badge">${title} en ${t.name}</div>` : ""}
 <div class="tc-name">${t.name}</div>
 <div class="tc-desc">${t.desc}</div>
+${hasCourse ? `<div class="tc-course">📖 ${state.lang === "en" ? "Course available" : "Cours disponible"}</div>` : ""}
 <div class="tc-dots">${dones.map((d, l) => `<div class="dot${d ? " done" : inProgress[l] ? " inprogress" : l === 0 || dones.slice(0, l).every(Boolean) ? " avail" : ""}" title="${d ? "Validé" : inProgress[l] ? "À reprendre" : ""}"></div>`).join("")}
-<span class="dot-pts">${pts}pts</span></div>
+<span class="dot-pts">${pts} pts</span></div>
 </div>`;
   }).join("");
 }
