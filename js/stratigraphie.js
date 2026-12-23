@@ -161,7 +161,7 @@ ${labels}
 ${headers}
 <text x="${SVG_W / 2}" y="${SVG_H - 4}" text-anchor="middle" fill="#9a8060"
 font-size="8" font-style="italic" font-family="var(--sans)">
-ICS 2024 — données simplifiées
+ICS 2024, données simplifiées
 </text>
 </svg>`;
   document.getElementById("strat-chart").innerHTML = svg;

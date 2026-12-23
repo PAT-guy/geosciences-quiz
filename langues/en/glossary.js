@@ -171,7 +171,7 @@ window.GLOSSARY_EN = [
   {
     "t": "Fluid inclusion",
     "fr": "Inclusion fluide",
-    "d": "Micro-volume of fluid trapped within a mineral during its growth — a record of past P-T conditions.",
+    "d": "Micro-volume of fluid trapped within a mineral during its growth: a record of past P-T conditions.",
     "c": "Mineralogy"
   },
   {
@@ -343,7 +343,7 @@ window.GLOSSARY_EN = [
   {
     "t": "S waves",
     "fr": "Ondes S",
-    "d": "Shear (secondary) seismic waves, propagating perpendicular to their direction of travel. Do NOT travel through liquids — proof that the outer core is liquid.",
+    "d": "Shear (secondary) seismic waves, propagating perpendicular to their direction of travel. Do NOT travel through liquids: proof that the outer core is liquid.",
     "c": "Geophysics"
   },
   {
@@ -567,7 +567,7 @@ window.GLOSSARY_EN = [
   },
   {
     "t": "MASW",
-    "d": "Multi-Channel Analysis of Surface Waves: inversion of the Rayleigh-wave dispersion curve to obtain the Vs velocity profile as a function of depth — a standard method in geotechnical engineering.",
+    "d": "Multi-Channel Analysis of Surface Waves: inversion of the Rayleigh-wave dispersion curve to obtain the Vs velocity profile as a function of depth, a standard method in geotechnical engineering.",
     "c": "Geophysics"
   },
   {
@@ -1834,5 +1834,4181 @@ window.GLOSSARY_EN = [
     "t": "Georges Cuvier",
     "d": "French naturalist (1769-1832), founder of comparative anatomy and modern paleontology and a proponent of catastrophism.",
     "c": "History of Geology"
+  },
+  {
+    "t": "Facies",
+    "fr": "Faciès",
+    "d": "The set of lithological and paleontological characteristics of a rock that reflect its depositional environment.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "TOC",
+    "d": "Total Organic Carbon: the total organic carbon content of a rock, expressed as % of dry weight.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Mineral cleavage",
+    "fr": "Clivage minéral",
+    "d": "Tendency of a mineral to break preferentially along defined crystallographic planes.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Transmissivity",
+    "fr": "Transmissivité",
+    "d": "T = K × b (hydraulic conductivity × saturated thickness). Key pumping parameter measured with the Theis test. Expressed in m²/s or m²/day.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "RQD",
+    "d": "Rock Quality Designation: percentage of core pieces >10 cm over the drilled length. <25% very poor, >90% excellent. Basis of the RMR and Q (Barton) geotechnical classifications.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Acid mine drainage",
+    "fr": "Drainage minier acide",
+    "d": "AMD: oxidation of sulfides (pyrite) in contact with water and O₂, producing H₂SO₄ and releasing heavy metals. Main environmental risk of sulfide mines.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Normal fault",
+    "fr": "Faille normale",
+    "d": "Fault whose hanging wall has moved down relative to the footwall under extension; associated with rifts and divergent margins.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Effective stress",
+    "fr": "Contrainte effective",
+    "d": "Difference between the total stress applied to a soil and the pore pressure of the water it contains (Terzaghi's law); it controls the shear strength of the soil.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Partial melting",
+    "fr": "Fusion partielle",
+    "d": "Incomplete melting of a rock, affecting only the minerals with the lowest melting points; it produces a magma whose composition differs from that of the source rock (anatexis in a crustal setting).",
+    "c": "Petrology"
+  },
+  {
+    "t": "Metamorphic facies",
+    "fr": "Faciès métamorphique",
+    "d": "Set of mineral assemblages characteristic of a given pressure and temperature range (e.g. greenschist, amphibolite, eclogite), reflecting the metamorphic conditions the rock has undergone.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Oil window",
+    "fr": "Fenêtre à huile",
+    "d": "Range of temperatures (about 60–150°C) and burial depths in which kerogen mainly generates liquid oil rather than gas.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Bubble point",
+    "fr": "Point de bulle",
+    "d": "Pressure at which the first gas bubble separates from an undersaturated oil during decompression; below this pressure, the reservoir becomes two-phase (oil + free gas).",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Kriging",
+    "fr": "Krigeage",
+    "d": "Geostatistical interpolation method that estimates the value of a variable (ore grade, layer thickness) at an unsampled point from the spatial structure of the surrounding data (variogram).",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "LIP (Large Igneous Province)",
+    "d": "Giant magmatic province formed by the outpouring of very large volumes of basaltic lava in a geologically short time (less than 1 Myr); linked to several mass extinctions (Siberian Traps, Deccan Traps).",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Index fossil",
+    "fr": "Fossile guide",
+    "d": "Fossil species with a wide geographic distribution, rapid evolution and short geological lifespan, used to date and correlate sedimentary layers.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Ichnofacies",
+    "fr": "Ichnofaciès",
+    "d": "Characteristic association of trace fossils (burrows, tracks) reflecting the conditions of a given depositional environment, regardless of whether the organisms themselves were preserved.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Vadose zone",
+    "fr": "Zone vadose",
+    "d": "Unsaturated zone between the ground surface and the water table, where the pores contain both air and infiltrating water.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "UCS (Unconfined Compressive Strength)",
+    "fr": "UCS (résistance en compression simple)",
+    "d": "Maximum stress that a rock or soil sample can withstand in unconfined axial compression before failure; basic parameter for classifying the mechanical strength of rocks.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Triaxial test",
+    "fr": "Essai triaxial",
+    "d": "Laboratory test measuring the shear strength of a soil or rock under different confining pressures, used to determine its cohesion and internal friction angle.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Plasticity index",
+    "fr": "Indice de plasticité",
+    "d": "Difference between the liquid limit and the plastic limit of a fine-grained soil (Atterberg limits), indicating the extent of its plastic range; high for swelling clays.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Stereographic projection",
+    "fr": "Projection stéréographique",
+    "d": "Graphical method (Wulff or Schmidt net) for representing the orientation of geological planes and lines (faults, folds, foliations) in two dimensions in order to analyze their statistical distribution.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Focal mechanism",
+    "fr": "Mécanisme au foyer",
+    "d": "Graphical representation (the \"beach ball\") of the type of movement on a seismic fault, derived from the polarity of the first P waves recorded by a seismometer network.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Metasomatism",
+    "fr": "Métasomatisme",
+    "d": "Chemical transformation of a rock by circulating fluids that change its composition without melting, by exchanging elements with the host rock.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "CEC (Cation Exchange Capacity)",
+    "fr": "CEC (Capacité d'Échange Cationique)",
+    "d": "Quantity of cations that a soil or clay can hold in exchangeable form on its surface, expressed in milliequivalents per 100 g; it controls soil fertility and the retention of metal pollutants.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Principle of superposition",
+    "fr": "Principe de superposition",
+    "d": "Fundamental principle stated by Nicolas Steno: in an undisturbed sedimentary series, each layer is younger than the one on which it rests.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Original horizontality",
+    "fr": "Horizontalité originelle",
+    "d": "Principle that sediments are initially deposited in roughly horizontal layers under gravity; any observed dip therefore results from deformation after deposition.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Cross-cutting relationships",
+    "fr": "Recoupement",
+    "d": "Principle that a geological structure (fault, vein, intrusion) cutting across another is necessarily younger than it, making it possible to establish a relative chronology of events.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Uniformitarianism",
+    "fr": "Actualisme",
+    "d": "Methodological principle that the geological processes observable today (erosion, sedimentation, volcanism) operated in a similar way in the past, so that ancient rocks can be interpreted (\"the present is the key to the past\").",
+    "c": "General Geology"
+  },
+  {
+    "t": "Room and pillar",
+    "fr": "Chambres et piliers",
+    "d": "Underground mining method in which ore is extracted in wide rooms, leaving pillars of rock in place to support the roof; used for shallow tabular deposits (coal, potash, limestone).",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Longwall mining",
+    "fr": "Taille chassante (longwall)",
+    "d": "Underground coal mining method in which a linear face advances continuously along a seam, with self-advancing supports that move forward and let the roof collapse behind them.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Drill string",
+    "fr": "Garniture de forage",
+    "d": "Assembly of steel pipes connecting the surface to the drill bit, transmitting rotation and carrying drilling mud to the bottom of the well. It includes drill pipes, drill collars and heavy-weight pipes, which control the weight on bit.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Drilling mud",
+    "fr": "Boue de forage",
+    "d": "Drilling fluid circulating in a closed loop in the well, with four essential functions: carrying rock cuttings to the surface, controlling formation pressure through its density, cooling and lubricating the bit, and stabilizing the borehole walls.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Well barrier (primary and secondary)",
+    "fr": "Barrière de puits (primaire et secondaire)",
+    "d": "Drilling safety principle based on two independent devices that prevent any uncontrolled influx of formation fluid (a kick): the primary barrier, the hydrostatic pressure of the mud column kept above formation pressure, and the secondary barrier, the BOP, activated if the first one fails.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Artificial lift",
+    "fr": "Activation artificielle (artificial lift)",
+    "d": "Set of mechanical or hydraulic techniques used to maintain or restart production from a well when reservoir pressure alone can no longer bring fluids to the surface (beam pump, electric submersible pump, or gas lift, which injects gas into the tubing to lighten the fluid column).",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Dual-porosity model (Warren-Root)",
+    "fr": "Modèle à double porosité (Warren-Root)",
+    "d": "Flow model for fractured reservoirs that distinguishes the matrix (low permeability, high storage) from the fractures (high permeability, low storage); its characteristic signature on a Horner plot is two parallel straight lines separated by an S-shaped transition corresponding to matrix-fracture fluid transfer.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Hydraulic fracturing",
+    "fr": "Fracturation hydraulique",
+    "d": "Stimulation technique that injects a mixture of water, sand (proppant) and additives at high pressure to create a network of artificial fractures in a low-permeability rock, allowing hydrocarbons to flow to the well. It is essential for producing unconventional resources (shale oil and gas), often combined with multistage horizontal drilling.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Shallow foundations",
+    "fr": "Fondations superficielles",
+    "d": "Foundations (isolated footings, strip footings, rafts) that transfer the load of a structure to near-surface soil layers, widening the contact base to spread the load and stay below the bearing capacity of the soil. They are suitable only if the strength and compressibility of the surface soil are compatible with the structure.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Deep foundations",
+    "fr": "Fondations profondes",
+    "d": "Foundations (piles) that transfer the load of a structure to a strong layer at depth when the surface soils are too compressible or too weak. The load is carried by two complementary mechanisms: skin friction mobilized along the shaft and direct end bearing of the tip on the strong layer.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Oedometer test",
+    "fr": "Essai oedométrique",
+    "d": "Laboratory test measuring the compressibility of a confined sample of fine-grained soil subjected to successive load steps while the pore water gradually drains. It provides the consolidation parameters used to predict the amount and rate of settlement.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Atterberg limits",
+    "fr": "Limites d'Atterberg",
+    "d": "Characteristic water contents marking the changes of state of a fine-grained soil: the liquid limit (wL, from plastic to liquid) and the plastic limit (wP, from solid to plastic). Their difference defines the plasticity index, used to classify and compare the behavior of clayey soils.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Convergence-confinement method",
+    "fr": "Méthode convergence-confinement",
+    "d": "Design method for underground gallery support that matches the ground reaction curve (relationship between wall deformation, or convergence, and released stress) with the support curve, in order to find the best installation time, limiting deformation without oversizing the support.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Rock bolts",
+    "fr": "Boulons d'ancrage",
+    "d": "Steel bars grouted radially into boreholes around an underground excavation, tying rock blocks together to directly strengthen the rock mass and limit its deformation (convergence). Along with shotcrete, they are one of the two main means of supporting galleries.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Shotcrete",
+    "fr": "Béton projeté (shotcrete)",
+    "d": "Concrete sprayed at high velocity directly onto the wall of an underground excavation, forming a thin layer that confines the surface, limits rockfall and complements rock bolts in tunnel support.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "CBR (California Bearing Ratio)",
+    "d": "Bearing index comparing the penetration resistance of a soil with that of a reference material, mainly used to size pavement and road layers according to the bearing capacity of the subgrade.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Hoek-Brown criterion",
+    "fr": "Critère de Hoek-Brown",
+    "d": "Empirical failure criterion describing the strength of fractured rock masses as a function of the principal stresses, with parameters derived from the GSI (Geological Strength Index) and the intact rock strength. It is widely used to design underground support and assess the stability of rock slopes.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Pressuremeter test",
+    "fr": "Pressiomètre (essai pressiométrique)",
+    "d": "In situ geotechnical test (Ménard pressuremeter) that directly measures the stress-strain response of the ground by inflating a cylindrical probe in a borehole, giving the pressuremeter modulus EM and the limit pressure pl used to design foundations with the French pressuremeter methods.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Stripping ratio",
+    "fr": "Rapport stérile/minerai (stripping ratio)",
+    "d": "Ratio of the volume (or tonnage) of waste rock to be removed to the volume of ore recovered in an open-pit mine. It increases with mining depth and is a key factor in choosing between open-pit and underground mining.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Block model",
+    "fr": "Modèle de blocs (block model)",
+    "d": "Numerical representation of a deposit divided into a large number of small volumes (blocks), each assigned an estimated grade and a net economic value. It is the basis of pit optimization and mine scheduling algorithms.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Lerchs-Grossmann algorithm",
+    "fr": "Algorithme de Lerchs-Grossman",
+    "d": "Historic algorithm (1965) that solves the optimal ultimate pit problem by recasting it as the search for a maximum-value cut in a directed graph linking each block of the economic model to the overlying blocks that must be removed to reach it at stable slope angles.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Pushback design (mine sequencing)",
+    "fr": "Séquencement d'exploitation (pushback design)",
+    "d": "Scheduling of open-pit extraction as successive nested phases (pushbacks), combining mathematical programming and metaheuristics to maximize net present value under processing capacity and slope angle constraints.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Sublevel stoping",
+    "fr": "Sous-niveaux abattus (sublevel stoping)",
+    "d": "Underground mining method using long holes drilled from regularly spaced intermediate galleries, allowing large volumes of ore to be blasted in subvertical veins before the broken ore is drawn from the base.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Cemented paste backfill (CPB)",
+    "fr": "Remblai cimenté en pâte (CPB)",
+    "d": "Backfill made by mixing ore processing residues (tailings) with a small percentage of binder (3 to 6%), pumped into mined-out stopes where it hardens. It supports the walls, limits subsidence, allows part of the ore left in neighboring pillars to be recovered, and reduces the risk of acid mine drainage by confining sulfide tailings underground.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Flotation (ore processing)",
+    "fr": "Flottation (traitement du minerai)",
+    "d": "Ore concentration process that exploits differences in hydrophobicity between minerals: chemical reagents make the valuable grains (copper, lead and zinc sulfides) selectively hydrophobic, so that they attach to air bubbles and float to the surface, while the hydrophilic gangue stays in the pulp.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Specific yield (Sy)",
+    "fr": "Porosité efficace (Sy)",
+    "d": "Fraction of the total porosity corresponding to the water released by gravity (drainable), and therefore truly recoverable; always lower than total porosity because of the water held by capillarity, especially in clays.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Theis method",
+    "fr": "Méthode de Theis",
+    "d": "Interpretation method for transient pumping tests that fits the observed drawdown curve to the well function W(u) to determine the transmissivity T and storage coefficient S of a confined aquifer.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Cooper-Jacob method",
+    "fr": "Méthode de Cooper-Jacob",
+    "d": "Semi-logarithmic simplification of the Theis solution, valid for sufficiently long pumping times, used to calculate T and S from the slope of the drawdown curve plotted against the logarithm of time.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Ghyben-Herzberg relation",
+    "fr": "Relation de Ghyben-Herzberg",
+    "d": "Relation linking the depth of the freshwater/saltwater interface below sea level (z) to the height of the fresh water table above sea level (h), z ≈ 40h, used to assess the risk of saltwater intrusion in coastal aquifers.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Wellhead protection area (WHPA)",
+    "fr": "Zone de capture (WHPA)",
+    "d": "Area enclosing all the groundwater flow paths converging toward a pumping well, calculated by tracing streamlines; used to define protection zones around drinking water wells.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Hydraulic diffusivity (D)",
+    "fr": "Diffusivité hydraulique (D)",
+    "d": "Ratio of the transmissivity T to the storage coefficient S (D=T/S) of an aquifer, which controls how fast a hydraulic head disturbance (pumping, recharge) propagates through it.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Advection-dispersion equation (ADE)",
+    "fr": "Équation d'advection-dispersion (EAD)",
+    "d": "Equation describing solute transport in a porous medium by combining advection by groundwater flow, hydrodynamic dispersion and any chemical or biological reactions.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Dispersivity (hydrogeology)",
+    "fr": "Dispersivité (hydrogéologie)",
+    "d": "Parameter, in meters, quantifying the spreading of a contaminant plume around its mean advective path due to the heterogeneity of flow velocities; it increases with distance traveled (Gelhar's scale effect).",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "LNAPL",
+    "d": "Organic liquid that is poorly miscible with water and less dense than it, such as petroleum hydrocarbons; it floats on the water table and forms a lens of contamination that fluctuates with the water level.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "DNAPL",
+    "d": "Organic liquid that is poorly miscible with water and denser than it, such as chlorinated solvents (TCE, PCE); it sinks through the aquifer and forms persistent residual pools that are very difficult to clean up.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Langelier Saturation Index (LSI)",
+    "fr": "Indice de Langelier (IS)",
+    "d": "Indicator of the scaling or aggressive nature of a water, calculated as the difference between its measured pH and the calcite saturation pH; LSI>0 indicates water that tends to precipitate calcium carbonate, LSI<0 corrosive water.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Tritium dating (³H)",
+    "fr": "Datation par tritium (³H)",
+    "d": "Method for dating recent groundwater, less than 60 years old, based on the radioactive decay of tritium (half-life 12.32 years), produced naturally in the atmosphere and massively by the atmospheric nuclear tests of the 1950s-60s.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Global Meteoric Water Line (GMWL)",
+    "fr": "Ligne météorique mondiale (GMWL)",
+    "d": "Linear relationship (δD = 8δ¹⁸O + 10, Craig 1961) between the hydrogen and oxygen isotope compositions of global precipitation, used as a reference to identify the meteoric, marine or evaporated origin of groundwater.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Warren-Root model",
+    "fr": "Modèle de Warren-Root",
+    "d": "Dual-porosity conceptual model representing a fractured aquifer or reservoir as the combination of a matrix with high storage capacity and low permeability and a fracture network with high permeability and low storage, linked by a transfer coefficient.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Electrical resistivity tomography (ERT)",
+    "fr": "Tomographie de résistivité électrique (ERT)",
+    "d": "Geophysical method that images the 2D/3D distribution of electrical resistivity in the ground by inverting apparent resistivity measurements, used in hydrogeology to map aquifers, saltwater intrusion or pollution plumes.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Baseflow",
+    "fr": "Débit de base (baseflow)",
+    "d": "Component of streamflow fed by the natural drainage of groundwater during dry periods, typically representing 30 to 70% of annual flow in temperate climates.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Method of images (hydrogeology)",
+    "fr": "Méthode des images (hydrogéologie)",
+    "d": "Analytical technique that accounts for the effect of aquifer boundaries, impermeable or constant-head, on a pumping test by superimposing on the real well a fictitious well whose effect reproduces that of the boundary.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Specific storage (Ss)",
+    "fr": "Emmagasinement spécifique (Ss)",
+    "d": "Volume of water released per unit volume of confined aquifer under a unit decline in hydraulic head, related to the elastic compressibility of the rock skeleton and of water; the storage coefficient S equals Ss multiplied by the saturated thickness b.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Neuman model",
+    "fr": "Modèle de Neuman",
+    "d": "Model describing the response of an unconfined aquifer to a pumping test in two stages: a rapid elastic release, comparable to a confined aquifer, then, after a transition phase, a slower gravity drainage governed by specific yield.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "SPT (Standard Penetration Test)",
+    "fr": "Essai SPT (Standard Penetration Test)",
+    "d": "Standardized in situ driving test that measures the number of blows N needed to drive a sampler 30 cm into the ground, empirically correlated with the friction angle of sands and the undrained cohesion of clays.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Lugeon test",
+    "fr": "Essai Lugeon",
+    "d": "Permeability test carried out in a borehole in rock, isolating a section between two packers and injecting pressurized water into it to quantify the fracture permeability of the rock mass.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Clay shrink-swell",
+    "fr": "Retrait-gonflement des argiles (RGA)",
+    "d": "Volume change of swelling clays, such as smectites, under alternating drought and rewetting, damaging individual houses; the leading natural hazard in compensation costs in France.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Alkali-aggregate reaction (AAR)",
+    "fr": "Réaction alcalis-granulats (RAG)",
+    "d": "Chemical reaction between the alkalis in cement and certain reactive siliceous aggregates, such as opal or some cherts, producing a swelling silica gel that cracks concrete from within.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "GTR classification",
+    "fr": "Classification GTR",
+    "d": "French classification (LCPC-SETRA) of earthwork materials by nature (fine soils, granular soils or rocks) and moisture state, determining whether they can be reused as fill.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "NF P 94-500 standard",
+    "fr": "Norme NF P 94-500",
+    "d": "French standard organizing the geotechnical studies of a construction project into phases G1 (preliminary studies) to G4 (supervision of execution), plus G5 (diagnosis), in order to reduce damage caused by poor site investigation.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "USCS classification",
+    "fr": "Classification USCS",
+    "d": "Unified Soil Classification System, based on grain size and plasticity; a high-plasticity clay, for example, is designated by the symbol CH.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Proctor test",
+    "fr": "Essai Proctor",
+    "d": "Laboratory test that determines the dry density/water content curve of a compacted soil, identifying the optimum water content and maximum dry density for fill control.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Diaphragm wall",
+    "fr": "Paroi moulée",
+    "d": "Retaining structure built by excavating panels in a trench stabilized by bentonite slurry and then concreting them, before any main excavation.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Soil nailing",
+    "fr": "Clouage (soutènement)",
+    "d": "Slope reinforcement technique in which passive inclusions (nails) are inserted into the ground and gradually put in tension by ground deformation as excavation proceeds.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Tunnel boring machine (TBM)",
+    "fr": "Tunnelier (TBM)",
+    "d": "Machine that simultaneously excavates the face and installs the final segmental lining of a tunnel in a continuous process, unlike the traditional method based on excavation/support cycles.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Barton's Q-index",
+    "fr": "Indice Q de Barton",
+    "d": "Empirical rock mass quality classification, Q = (RQD/Jn) × (Jr/Ja) × (Jw/SRF), combining fracturing, joint roughness and alteration, water pressure and in situ stress, used to design tunnel support.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Cam-Clay model",
+    "fr": "Modèle Cam-Clay",
+    "d": "Constitutive model for normally consolidated clays, a founding model of critical state soil mechanics, defining an evolving yield surface that couples volume change and shear strength.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Matric suction",
+    "fr": "Succion matricielle",
+    "d": "Negative pore water pressure in an unsaturated soil, due to capillary and adsorption forces; it controls the water content of the soil (retention curve) and contributes to its strength through Bishop's generalized effective stress.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Discrete element method (DEM)",
+    "fr": "Méthode des éléments discrets (DEM)",
+    "d": "Numerical method that models a granular medium as an assembly of individual particles interacting through contact laws, reproducing micromechanical phenomena, such as force chains or dilatancy, that continuum models cannot capture.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Negative skin friction (pile)",
+    "fr": "Frottement négatif (pieu)",
+    "d": "Parasitic downward force acting on the shaft of a pile when the surrounding soil, such as consolidating fill or soft clay, settles more than the pile, dragging it down and reducing its allowable load.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Piping",
+    "fr": "Renard hydraulique (piping)",
+    "d": "Progressive internal erosion of a soil when the exit hydraulic gradient of a flow exceeds a critical gradient, detaching particles and creating a conduit that can lead to the failure of an earth dam.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Newmark analysis",
+    "fr": "Analyse de Newmark",
+    "d": "Method that calculates the cumulative permanent displacement of a slope under seismic loading by integrating the episodes during which earthquake acceleration exceeds the critical acceleration of the slope.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Inclinometer",
+    "fr": "Inclinomètre",
+    "d": "Instrument lowered into a vertical casing to measure the profile of horizontal ground displacement with depth; a sharp break in this profile locates an active slip surface.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Secondary consolidation (creep)",
+    "fr": "Consolidation secondaire (fluage)",
+    "d": "Continuing settlement of a clayey or organic soil after the excess pore pressure of primary consolidation has fully dissipated, described by the secondary compression coefficient Cα and able to last for decades.",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Coefficient of earth pressure at rest (K₀)",
+    "fr": "Coefficient de poussée des terres au repos (K₀)",
+    "d": "Ratio of horizontal to vertical effective stress in a soil without lateral deformation; for a normally consolidated soil, it is estimated with Jaky's empirical formula, K₀ ≈ 1 − sin(φ').",
+    "c": "Geotechnical Engineering"
+  },
+  {
+    "t": "Mine ventilation",
+    "fr": "Ventilation minière",
+    "d": "System of main fans (shaft) and auxiliary fans (ducts) designed to dilute hazardous gases, such as CO, NO₂ or CH₄, and dust below regulatory limits, and to keep temperatures acceptable in underground workings.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Tailings storage facility",
+    "fr": "Parc à résidus miniers",
+    "d": "Surface facility storing the fine residues of ore processing (tailings), retained by a dam; its failure, releasing a mudflow, is one of the major environmental risks of the mining industry, as at Brumadinho in 2019.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Mining title",
+    "fr": "Titre minier",
+    "d": "Administrative authorization, exploration permit or mining concession, granted by the State, which owns the subsoil in most countries, giving an operator the limited right to explore or mine a deposit.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Shaft sinking",
+    "fr": "Fonçage de puits",
+    "d": "Excavation of a vertical access shaft to an underground mine, one of the most costly and risky operations in a mining project; its design must account for the geology crossed, water inflows and fractured zones, ventilation and lining.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Pillar recovery",
+    "fr": "Récupération des piliers",
+    "d": "Progressive retreat extraction of the support pillars left by room and pillar mining, which increases ore recovery but also the risk of subsidence.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Slope stability radar (SSR)",
+    "fr": "Radar de stabilité de talus (SSR)",
+    "d": "Scanning radar that detects millimeter-scale displacements on the surface of an open-pit slope, making it possible to anticipate a major failure and evacuate the site.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Mine closure",
+    "fr": "Fermeture de mine",
+    "d": "All the physical, chemical and biological rehabilitation work carried out on a mine site after production stops, planned and budgeted from the design stage and covered by a mandatory financial guarantee.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Smart mine",
+    "fr": "Mine intelligente (smart mine)",
+    "d": "Mining operation that uses the internet of things, big data and artificial intelligence to optimize production, predictive maintenance, safety and energy consumption in real time.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "International Cyanide Management Code (ICMC)",
+    "fr": "Code international de gestion du cyanure (ICMC)",
+    "d": "Voluntary international standard certifying gold mines that follow best practices for containing, handling and detoxifying the cyanide used in leaching.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Grade control",
+    "fr": "Contrôle de teneur (grade control)",
+    "d": "Set of measurements (short drill holes, portable XRF analysis, geostatistical methods) that determine the grade of extracted ore in real time, so that ore sent to the plant is accurately separated from waste.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Rock burst",
+    "fr": "Coup de terrain (rock burst)",
+    "d": "Sudden, violent failure of rock around a deep underground excavation, abruptly releasing stored elastic energy; the main induced seismicity hazard in deep mines.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Net present value (NPV) of a mine",
+    "fr": "Valeur actualisée nette (VAN) minière",
+    "d": "Sum of the future cash flows of a mining project, discounted at the discount rate, minus the initial investment; a project creates value if its NPV is positive.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Blast design",
+    "fr": "Plan de tir",
+    "d": "Design of the drilling pattern (burden and spacing) and of the firing sequence of explosives, optimizing ore fragmentation while limiting vibrations and flyrock.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Bond Work Index",
+    "fr": "Indice de broyabilité de Bond (Bond Work Index)",
+    "d": "Parameter measuring the energy needed to grind an ore to a given size, used to design grinding circuits, which account for 30 to 50% of a mine's energy consumption.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Cavability index (MRMR)",
+    "fr": "Indice de cavabilité (MRMR)",
+    "d": "Geomechanical classification index derived from the RMR, assessing how readily a rock mass breaks up naturally under its own weight; used to design block caving projects.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Mining water footprint",
+    "fr": "Empreinte hydrique minière",
+    "d": "Water consumption per tonne of ore mined and processed, around 0.5 to 5 m³/t; a critical issue for mines in arid areas, where it competes with domestic use and makes recycling and desalination necessary.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Mining CSR",
+    "fr": "RSE minière",
+    "d": "Commitment of a mining company to local communities (free, prior and informed consent, benefit sharing, transparency of payments to governments through the EITI) going beyond environmental obligations alone.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Drilling grid",
+    "fr": "Maille de forage (grid drilling)",
+    "d": "Spacing of exploration boreholes adjusted to the geostatistical variability of the deposit (range of the variogram); too wide a grid leaves high uncertainty on resources, too tight a grid leads to excessive exploration costs.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Autonomous mining trucks",
+    "fr": "Camions autonomes miniers",
+    "d": "Fleets of driverless haul trucks operating continuously by telemetry, reducing vehicle-pedestrian accidents and optimizing production cycles in open-pit mines.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Strike-slip fault",
+    "fr": "Faille décrochante",
+    "d": "Fault whose main movement is horizontal, with the two blocks sliding laterally past each other along a subvertical plane; it is sinistral or dextral depending on the apparent sense of displacement (e.g. the San Andreas Fault).",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Ductile shear zone",
+    "fr": "Zone de cisaillement ductile",
+    "d": "Band of continuous deformation, without brittle failure, in which displacement is spread gradually over a thickness of meters to kilometers in the deep crust; it produces mylonites and kinematic indicators (S-C foliation, porphyroclasts).",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Stretching lineation",
+    "fr": "Linéation d'étirement",
+    "d": "Linear structure formed by the elongation of grains or phenocrysts in a deformed rock, parallel to the direction of tectonic transport (X axis of the strain ellipsoid); a fundamental kinematic criterion in shear zones.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Balanced cross-section",
+    "fr": "Coupe équilibrée (balanced cross-section)",
+    "d": "Geological cross-section built on the principle of area (or volume) conservation between the present deformed state and a restored undeformed state, used to quantify the total shortening of a fold-and-thrust belt.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Stress tensor",
+    "fr": "Tenseur de contrainte",
+    "d": "Mathematical quantity describing the state of stress at a point by its three orthogonal principal stresses σ1 > σ2 > σ3 (maximum, intermediate, minimum); its orientation and shape control the tectonic regime (extensional, compressional, strike-slip) responsible for the observed deformation.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Striated fault inversion (Angelier)",
+    "fr": "Méthode d'inversion des failles striées (Angelier)",
+    "d": "Statistical method that reconstructs the regional stress tensor from a set of striated faults measured in the field, minimizing the misfit between the observed slip directions and those predicted by the tensor; widely used in active tectonics and seismotectonics.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Calcite twin paleopiezometry",
+    "fr": "Paléopiézométrie par macles de calcite",
+    "d": "Quantitative method for reconstructing differential paleostresses from the thickness of deformation twins in calcite crystals, empirically calibrated (thin twins for low stresses, thick twins for high stresses).",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Brittle-ductile transition zone",
+    "fr": "Zone de transition fragile-ductile",
+    "d": "Depth (and temperature) interval in which rock deformation changes from brittle fracturing to ductile flow by crystal creep; it controls the maximum depth of the seismogenic zone (about 300-350°C for quartz, deeper for feldspars).",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Rule of Vs",
+    "fr": "Règle des V",
+    "d": "Map-reading method in which the V-shaped trace of a layer crossing a valley indicates the direction and steepness of its dip: the V points downstream when the layer dips downstream more steeply than the valley floor, and upstream when it dips upstream or downstream less steeply than the valley floor.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Right dihedra method",
+    "fr": "Méthode des dièdres droits",
+    "d": "Method for analyzing earthquake focal mechanisms that uses the polarity (compression or dilatation) of the first P-wave arrivals recorded by a station network to delimit the quadrants compatible with the regional stress regime.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Dynamic recrystallization (BLG, SGR, GBM)",
+    "fr": "Recristallisation dynamique (BLG, SGR, GBM)",
+    "d": "Set of grain-size changing mechanisms in a hot deformed rock, the dominant one depending on temperature: grain boundary bulging (BLG, low T), subgrain rotation (SGR, intermediate T) and grain boundary migration (GBM, high T); characteristic of mylonite formation.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Weertman's law",
+    "fr": "Loi de Weertman",
+    "d": "Rheological law describing rock creep by dislocation motion under high stress, of the form ε̇ = A×(σ/μ)ⁿ×exp(-Q/RT); it governs the ductile deformation of olivine in the mantle and of quartz or feldspars in the deep crust.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Mohr-Coulomb criterion",
+    "fr": "Critère de Mohr-Coulomb",
+    "d": "Failure criterion relating the shear strength τ of a material to cohesion C, normal stress σn and internal friction angle φ through τ = C + σn×tan(φ); the basis for analyzing the stability of faults, slopes and rock masses.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Fault-propagation fold",
+    "fr": "Pli de propagation de faille (fault-propagation fold)",
+    "d": "Fold that develops at the tip of a propagating thrust, with the displacement on the fault gradually transferred into increasing folding toward the rupture tip; its kinematics preserve total displacement along the structure.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Fold-and-thrust belt",
+    "fr": "Chaîne plissée-chevauchée (fold-and-thrust belt)",
+    "d": "Set of folds and thrusts formed in the sedimentary cover of a mountain belt in response to crustal shortening, generally propagating in sequence from the interior of the belt toward its foreland.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Critically tapered wedge (Coulomb wedge)",
+    "fr": "Prisme de Coulomb (critically-tapered wedge)",
+    "d": "Mechanical model (Davis-Dahlen-Suppe) describing an accretionary prism or thrust belt as a material at critical Coulomb equilibrium, whose surface slope depends on basal strength: gentle for a clay décollement, steeper for a rocky one.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Kinematic vorticity",
+    "fr": "Vorticité cinématique",
+    "d": "Dimensionless parameter (Wk) quantifying the proportion of rotation relative to pure stretching in progressive deformation: Wk = 0 for pure shear (coaxial), Wk = 1 for simple shear (non-coaxial).",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Kamb method (pole contouring)",
+    "fr": "Méthode de Kamb (contourage de pôles)",
+    "d": "Statistical method for contouring pole densities on a stereogram, used to objectively identify sets of structural planes or lines (fractures, foliations) within a population of field measurements.",
+    "c": "Structural Geology"
+  },
+  {
+    "t": "Wadati-Benioff zone",
+    "fr": "Zone de Wadati-Benioff",
+    "d": "Inclined plane of earthquake foci marking a subducting lithospheric plate in the mantle, extending down to about 700 km; its geometry reveals the shape and dip angle of the subducted plate.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Accretionary prism",
+    "fr": "Prisme d'accrétion",
+    "d": "Stack of sediments scraped off the subducting plate at the front of a subduction zone and accreted to the upper plate, forming a deformed wedge of imbricated material (e.g. Barbados, Nankai); drilling and seismic data from it document seismic coupling at the subduction interface.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Salt tectonics (halokinesis)",
+    "fr": "Tectonique salifère (halocinèse)",
+    "d": "Deformation processes resulting from the ductile flow of evaporites (salt) under density contrasts or sedimentary loading, producing diapiric structures that control basin subsidence and form petroleum traps on their flanks.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Transform fault",
+    "fr": "Faille transformante",
+    "d": "Strike-slip fault linking two offset segments of an oceanic ridge, conserving plate area while offsetting magnetic anomalies; it differs from subduction zones by the absence of associated arc volcanism.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Oceanic fracture zone",
+    "fr": "Zone de fracture océanique",
+    "d": "Linear fossil trace of a transform fault, extending it on either side of the active ridge into older lithosphere, with no present relative motion between the two blocks.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Hotspot",
+    "fr": "Point chaud",
+    "d": "Zone of intraplate volcanism that is fixed relative to the deep mantle and fed by a mantle plume rising from the core-mantle boundary; the motion of the overlying plate above the hotspot lines up volcanic chains of increasing age (Hawaii, Réunion).",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Intraplate volcanism",
+    "fr": "Volcanisme intraplaque",
+    "d": "Magmatic activity far from any plate boundary, generally attributed to a rising deep mantle plume rather than to classic plate tectonics (subduction, ridge).",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Back-arc basin",
+    "fr": "Bassin arrière-arc (back-arc basin)",
+    "d": "Extensional oceanic basin formed on the continental side of an active volcanic arc, often in response to slab rollback; it can develop its own seafloor spreading.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Marine magnetic anomaly",
+    "fr": "Anomalie magnétique océanique",
+    "d": "Linear band of alternating (normal/reversed) magnetization recorded in oceanic crust when it formed at the ridge; its symmetry on either side of the axis provided direct proof of seafloor spreading and is used to date the ocean floor.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Continental rift",
+    "fr": "Rift continental",
+    "d": "Linear zone of crustal extension where thinning of the continental lithosphere comes with normal faults, subsidence and volcanism, and which may evolve into an ocean (e.g. East African Rift, Rhine Graben).",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Induced seismicity",
+    "fr": "Sismicité induite",
+    "d": "Seismic activity triggered or modified by human activity (fluid injection, hydraulic fracturing, hydrocarbon extraction, reservoir impoundment) that changes pore pressure, and therefore the effective stress on pre-existing faults, and can reactivate them.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Fault reactivation",
+    "fr": "Réactivation de faille",
+    "d": "Renewed movement of a pre-existing fault under a stress regime different from the one that created it, such as a normal fault reactivated as a thrust during tectonic inversion; its likelihood depends on the orientation of the fault in the new stress field.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Anderson-Byerlee criterion",
+    "fr": "Critère d'Anderson-Byerlee",
+    "d": "Mechanical criterion predicting whether a pre-existing fault can be reactivated under a new stress regime, based on its orientation relative to the principal stresses and on the typical friction coefficient of rocks (Byerlee's law); it explains the reactivation of normal faults as thrusts during tectonic inversion.",
+    "c": "Tectonics"
+  },
+  {
+    "t": "Watershed (drainage basin)",
+    "fr": "Bassin versant",
+    "d": "Area drained by a river and its tributaries, bounded by drainage divides; its relief, lithology and vegetation cover control the hydrological regime and sediment transport to the outlet.",
+    "c": "Geomorphology"
+  },
+  {
+    "t": "Braided river",
+    "fr": "Rivière à chenaux tressés (braided river)",
+    "d": "River made up of a network of unstable channels separated by sediment bars, characteristic of steep slopes and abundant coarse bedload; contrasts with the meandering river, which has a single sinuous channel and a finer load.",
+    "c": "Geomorphology"
+  },
+  {
+    "t": "Meander",
+    "fr": "Méandre",
+    "d": "Sinuous bend of a single-channel river, resulting from differential bank erosion (erosion on the concave bank, deposition on the convex bank); as it develops, it can be cut off (abandoned meander).",
+    "c": "Geomorphology"
+  },
+  {
+    "t": "Base level",
+    "fr": "Niveau de base",
+    "d": "Elevation controlling the lower limit of river incision (typically sea level, or a lake); any change in base level (tectonic or eustatic) alters the balance between erosion and sedimentation along the river profile.",
+    "c": "Geomorphology"
+  },
+  {
+    "t": "Hillslope diffusion (Culling equation)",
+    "fr": "Diffusion sédimentaire (équation de Culling)",
+    "d": "Model describing the evolution of relief by diffusive processes (creep, runoff) as a linear diffusion of topography, which gradually smooths slopes and slope breaks over time.",
+    "c": "Geomorphology"
+  },
+  {
+    "t": "Continental shelf",
+    "fr": "Plateau continental",
+    "d": "Shallow, submerged and very gently sloping edge of a continent, extending from the shoreline to the shelf break, where the continental slope begins.",
+    "c": "Geomorphology"
+  },
+  {
+    "t": "Continental slope",
+    "fr": "Talus continental",
+    "d": "Relatively steep slope connecting the edge of the continental shelf (shelf break) to the deep ocean, shaped by erosion and sediment transport through submarine canyons and turbidity currents.",
+    "c": "Geomorphology"
+  },
+  {
+    "t": "Continental rise",
+    "fr": "Glacis continental",
+    "d": "Extension of the continental slope with a very gentle gradient, where sediments carried from the continent, mainly by turbidity currents, accumulate before reaching the abyssal plain.",
+    "c": "Geomorphology"
+  },
+  {
+    "t": "Estuary",
+    "fr": "Estuaire",
+    "d": "River mouth where tides and marine currents rework river sediments, preventing progradation; contrasts with a delta, where river supply exceeds marine reworking.",
+    "c": "Geomorphology"
+  },
+  {
+    "t": "Cliff",
+    "fr": "Falaise",
+    "d": "Steep rock face resulting from erosion (marine, fluvial or glacial) or tectonic movement, whose instability (rockfalls, collapses) calls for specific safety rules during geological fieldwork.",
+    "c": "Geomorphology"
+  },
+  {
+    "t": "Epicenter",
+    "fr": "Épicentre",
+    "d": "Point on the Earth's surface directly above the focus of an earthquake, where shaking intensity is generally strongest and decreases with distance.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Earthquake focus",
+    "fr": "Foyer sismique",
+    "d": "Point at depth where rupture begins on the fault plane during an earthquake, also called the hypocenter; its depth, combined with magnitude, strongly influences the intensity felt at the surface.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Macroseismic intensity",
+    "fr": "Intensité macrosismique",
+    "d": "Measure of the effects felt and damage observed at a given place during an earthquake (Mercalli or EMS-98 scales), varying with distance from the epicenter, focal depth and ground type; unlike magnitude, it has no single value for a given earthquake.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "VEI (Volcanic Explosivity Index)",
+    "fr": "VEI (indice d'explosivité volcanique)",
+    "d": "Logarithmic scale from 0 to 8 that classifies volcanic eruptions mainly by the volume of tephra emitted and the height of the eruption column.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Hazard",
+    "fr": "Aléa",
+    "d": "Probability that a potentially damaging natural phenomenon (earthquake, landslide, flood) of a given intensity will occur within a set period of time; to be distinguished from vulnerability and exposure, which concern the possible consequences.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Vulnerability",
+    "fr": "Vulnérabilité",
+    "d": "Susceptibility to damage of an element exposed to a given hazard, expressing how far it could suffer losses; it differs from hazard (probability of the phenomenon) and exposure (the exposed elements themselves).",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Element at risk (exposure)",
+    "fr": "Enjeu",
+    "d": "Element (population, building, infrastructure) exposed to a natural hazard and liable to be damaged by it; risk results from the combination of the hazard, the exposed elements and their vulnerability.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Resilience",
+    "fr": "Résilience",
+    "d": "Ability of an exposed system (society, infrastructure, territory) to absorb a disturbance, adapt and rebuild after a natural disaster, going beyond simple physical resistance to the hazard (Sendai Framework, 2015).",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Levee effect",
+    "fr": "Effet des digues (levee effect)",
+    "d": "Paradox described by White (1945): physical protection against a natural hazard (a levee) creates a sense of safety that encourages building in the protected area, worsening the damage when an extreme event exceeds the protection.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Omori-Utsu law",
+    "fr": "Loi d'Omori-Utsu",
+    "d": "Empirical law describing how the rate of aftershocks decays over time after a mainshock, following a power law with an exponent p close to 1.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "ETAS model",
+    "fr": "Modèle ETAS",
+    "d": "Statistical model (Epidemic-Type Aftershock Sequence, Ogata 1988) that treats every earthquake as a potential trigger of a new generation of aftershocks, producing cascading sequences used for short-term probabilistic hazard estimates.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Coulomb stress transfer",
+    "fr": "Transfert de contrainte de Coulomb",
+    "d": "Static redistribution of stress on neighboring faults caused by an earthquake, which can bring some fault segments closer to failure (and move others away from it), helping to explain some cascading earthquake sequences.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Paleoseismology",
+    "fr": "Paléosismologie",
+    "d": "Study of the traces of ancient earthquakes preserved in the ground, in particular by digging trenches across an active fault to identify and date deformed horizons and so estimate the long-term recurrence of ruptures.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Tsunami earthquake",
+    "fr": "Séisme tsunamigène lent (tsunami earthquake)",
+    "d": "Earthquake with an abnormally slow rupture near a subduction trench, generating a tsunami that is disproportionately destructive compared with the relatively moderate shaking felt at the surface (e.g. Sanriku, 1896).",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Translational slide",
+    "fr": "Glissement translationnel",
+    "d": "Mass movement along a planar rupture surface, often guided by a pre-existing geological discontinuity (bed, fault, lithological contact); contrasts with a rotational slide, whose rupture surface is curved.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Shoaling",
+    "fr": "Effet de shoaling",
+    "d": "Increase in tsunami amplitude on approaching shallow coasts, resulting from its decreasing propagation speed (which depends on water depth) while its energy is broadly conserved.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Newmark method",
+    "fr": "Méthode de Newmark",
+    "d": "Method for analyzing the seismic stability of slopes that integrates the part of the accelerogram exceeding a critical acceleration to estimate the permanent displacement of a potentially unstable mass, used in particular for dams and earthquake-resistant embankments.",
+    "c": "Geological Hazards"
+  },
+  {
+    "t": "Petroleum system",
+    "fr": "Système pétrolier",
+    "d": "Set of elements (mature source rock, reservoir, seal, trap) and processes (generation, migration) needed to form a hydrocarbon accumulation, whose timing determines exploration success (Magoon & Dow, 1994).",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "API gravity (°API)",
+    "fr": "Densité API (°API)",
+    "d": "Relative density scale for crude oil defined by °API = 141.5/ρ − 131.5 (ρ being the specific gravity at 15.6°C); light crude exceeds 30-40°API, while heavy crude is below 20°API.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Thermal cracking",
+    "fr": "Craquage thermique",
+    "d": "Breakdown of the long carbon chains of oil into lighter molecules (gas condensate, then dry gas) at high temperatures (>150-180°C) during deep burial of the source rock or reservoir.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Gas window",
+    "fr": "Fenêtre à gaz",
+    "d": "Thermal maturity range (beyond about 1.3 %Ro, T > 150°C) in which residual kerogen and previously generated oil crack mainly into wet gas and then dry gas, following the oil window.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Gas condensate",
+    "fr": "Gaz condensat",
+    "d": "Mixture of light hydrocarbons that is single-phase under reservoir conditions and separates into gas and a light liquid (condensate, with high °API) as pressure drops during production; it corresponds to a maturity stage between oil and dry gas.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Dry gas",
+    "fr": "Gaz sec",
+    "d": "Natural gas made almost entirely of methane (C₁), generated either by very advanced thermal maturation of the source rock (complete cracking of carbon chains) or by shallow bacterial biogenic processes.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Biogenic gas",
+    "fr": "Gaz biogénique",
+    "d": "Methane produced at low temperature (<75°C) by methanogenic microbes degrading organic matter; recognized by its almost pure C₁ composition and very negative δ¹³C signature (generally <−60‰).",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Thermogenic gas",
+    "fr": "Gaz thermogénique",
+    "d": "Natural gas from the thermal cracking of kerogen or oil during burial, generally containing a significant proportion of C₂+ hydrocarbons and with a less negative δ¹³C (−20 to −50‰) than biogenic gas.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Geological CO₂ storage (CCS)",
+    "fr": "Stockage géologique du CO₂ (CCS)",
+    "d": "Injection and long-term confinement of carbon dioxide in deep geological formations (saline aquifers, depleted hydrocarbon reservoirs) in a supercritical state (P > 7.4 MPa, T > 31°C), under an impermeable caprock that keeps the storage sealed.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Drill bit (PDC vs tricone)",
+    "fr": "Trépan (PDC vs tricône)",
+    "d": "Cutting tool attached to the end of the drill string: the tricone bit uses three toothed cones that crush the rock as they rotate, while the PDC bit (fixed polycrystalline diamond cutters) shears it continuously and drills faster in soft to medium formations.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Annulus",
+    "fr": "Espace annulaire",
+    "d": "Space between the outside of the drill string (or tubing) and the borehole wall or casing, through which cuttings-laden drilling mud returns to the surface; it is also the space sealed by the BOP in the event of a kick.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Well cementing",
+    "fr": "Cimentation (puits)",
+    "d": "Injection of cement into the annulus between a casing and the borehole wall, to fix the casing mechanically and above all to seal the formations crossed from one another, preventing any fluid migration along the well.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Kick",
+    "fr": "Venue (kick)",
+    "d": "Uncontrolled influx of formation fluid (water, oil or gas) into the well, occurring when the hydrostatic pressure of the mud falls below the pressure of the formation being drilled; if not controlled, a kick can turn into a blowout.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Perforating charges",
+    "fr": "Charges perforantes",
+    "d": "Shaped explosive charges lowered into the well to reservoir level and fired to pierce the casing and cement, creating perforation tunnels that connect the reservoir rock directly with the well.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Natural flow",
+    "fr": "Éruption naturelle",
+    "d": "Production mode in which reservoir pressure alone is enough to bring fluids to the surface, without any artificial lift system (pumping, gas lift).",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Gas lift",
+    "fr": "Gas-lift",
+    "d": "Artificial lift technique that injects compressed gas into the tubing at a given depth to lighten the fluid column and reduce the bottomhole pressure needed to maintain or restart production from a well.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "AOF (Absolute Open Flow)",
+    "d": "Maximum theoretical rate a producing well could deliver if bottomhole pressure were zero, corresponding to the point where the IPR curve meets the flow rate axis; used as a reference to compare the productivity of different wells.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "MPD (Managed Pressure Drilling)",
+    "d": "Drilling technique that uses a closed annular system at the surface (choke, manifold) to adjust bottomhole pressure precisely in real time, used when the operating window between pore pressure and fracture pressure is too narrow for conventional drilling.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "1P/2P/3P reserves",
+    "fr": "Réserves 1P/2P/3P",
+    "d": "SPE-PRMS classification of hydrocarbon reserves by confidence level: 1P (proved, P90, conservative estimate), 2P (proved + probable, P50, median value) and 3P (proved + probable + possible, P10, optimistic estimate).",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Multi-well deconvolution",
+    "fr": "Déconvolution multi-puits",
+    "d": "Well test analysis method (von Schroeter, Levitan) that converts variable pressure and rate data, possibly from several wells, into an equivalent impulse response at constant unit rate, from which permeability, skin and radius of investigation can be extracted without the artifacts of classical methods.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Oil-water contact (OWC)",
+    "fr": "Contact huile-eau (OWC)",
+    "d": "Level in a reservoir where water saturation changes from residual water (hydrocarbon zone) to free water (fully water-saturated zone), determined from electrical logs and well tests.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Gas-oil contact (GOC)",
+    "fr": "Contact gaz-huile (GOC)",
+    "d": "Level in a reservoir separating the free gas zone (at the top) from the underlying oil zone, identified in particular from well logs and wireline fluid sampling (MDT).",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Seal capacity",
+    "fr": "Capacité de scellement (seal capacity)",
+    "d": "Maximum capillary pressure difference a cap rock can withstand before hydrocarbons migrate through it; it determines the maximum hydrocarbon column height a trap can hold.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "NFR (Naturally Fractured Reservoir)",
+    "fr": "NFR (réservoir naturellement fracturé)",
+    "d": "Reservoir whose fluid flow is strongly controlled by a network of natural fractures, in addition to or instead of matrix porosity; it is characterized with borehole images, seismic data and interference tests, and modeled with dual-porosity/dual-permeability approaches.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Mobility ratio (M)",
+    "fr": "Rapport de mobilité (M)",
+    "d": "Ratio M = (krw/µw)/(kro/µo) comparing the mobility of injected water with that of the oil it displaces during a sweep; M < 1 favors a stable, piston-like displacement, while M > 1 causes viscous fingering that reduces recovery efficiency.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Water flooding",
+    "fr": "Injection d'eau (water flooding)",
+    "d": "Secondary recovery technique that injects water into the reservoir to maintain pressure and push oil toward the producing wells; its sweep efficiency depends on the water-oil mobility ratio and on reservoir heterogeneity.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Sweep efficiency",
+    "fr": "Efficacité de balayage (sweep efficiency)",
+    "d": "Fraction of the pore volume actually reached by an injected fluid (water, gas, polymer) during secondary or enhanced recovery, split into areal and vertical efficiency (EV = EA × EI); low-permeability zones bypassed by the fluid reduce it.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Reservoir simulator (black-oil vs compositional)",
+    "fr": "Simulateur de réservoir (black-oil vs compositionnel)",
+    "d": "Software that solves mass conservation equations for each fluid phase on a 3D reservoir grid; the black-oil model tracks oil, gas and water as pseudo-components, while the compositional model tracks each chemical component through an equation of state, as required for complex fluids (gas condensate, CO₂ EOR).",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "4D (time-lapse) seismic",
+    "fr": "Sismique 4D (time-lapse)",
+    "d": "Comparison of 3D seismic surveys repeated at different dates in the life of a field, used to image changes in amplitude and impedance caused by changes in fluid saturation and pressure during production.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "SRV (Stimulated Reservoir Volume)",
+    "d": "Volume of reservoir rock actually made permeable by the fracture network created during multistage hydraulic fracturing, mapped in particular by microseismic monitoring; it determines the productivity of an unconventional well.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "MMP (Minimum Miscibility Pressure)",
+    "d": "Minimum pressure above which an injected gas (typically CO₂) becomes miscible with the reservoir oil, eliminating interfacial tension and allowing a miscible displacement that maximizes recovery during CO₂ EOR.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Archie's equation",
+    "fr": "Équation d'Archie",
+    "d": "Fundamental empirical relationship of petrophysics, Sw^n = a×Rw / (φ^m×Rt), linking water saturation (Sw) to formation water resistivity (Rw), porosity (φ) and log-measured resistivity (Rt); it distinguishes hydrocarbon zones from water-bearing zones.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Wettability",
+    "fr": "Mouillabilité (wettability)",
+    "d": "Tendency of a fluid to adhere preferentially to the grain surfaces of a reservoir rock; a water-wet reservoir has a water film on the grains and oil in the pore centers, while an oil-wet reservoir has the reverse, with major consequences for residual saturation and recovery strategies.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "MDT (wireline formation test)",
+    "fr": "MDT (essai de formation au câble)",
+    "d": "Logging tool (Modular Formation Dynamics Tester) that measures formation pressure at several points along the well, takes in situ fluid samples and helps locate fluid contacts (OWC, GOC) from pressure gradients and measured mobility.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "NMR log",
+    "fr": "NMR (log RMN)",
+    "d": "Log measuring the distribution of the spin-spin relaxation time (T2) of the fluids in the rock pores; short times correspond to small pores (clays) and long times to large pores, so porosity and permeability can be estimated independently of mineralogy.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Relative permeability (kr)",
+    "fr": "Perméabilité relative (kr)",
+    "d": "Ratio of the effective permeability of a fluid phase at a given saturation to the absolute permeability of the porous medium; relative permeability curves (krw, kro, krg) govern the simultaneous movement of several fluids and are measured on cores by imbibition or drainage.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "PVT analysis",
+    "fr": "Analyse PVT",
+    "d": "Laboratory study, on a recombined reservoir fluid sample, of phase behavior as a function of pressure and temperature (bubble point, formation volume factor, GOR, viscosity), providing the data needed to design surface facilities and run reservoir simulations.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Gamma-ray log (GR)",
+    "fr": "Diagraphie gamma-ray (GR)",
+    "d": "Log measuring the natural radioactivity of formations (potassium, uranium, thorium), higher in shales than in clean sandstones or carbonates, which helps distinguish reservoir layers from impermeable barriers.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Resistivity log",
+    "fr": "Diagraphie de résistivité",
+    "d": "Log measuring the electrical resistance of the formations crossed; salt water conducts current well while oil and gas are insulators, so that, combined with porosity, water saturation can be calculated with Archie's equation.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Neutron-density log",
+    "fr": "Diagraphie neutron-densité",
+    "d": "Combination of two logs (neutron bombardment and gamma-ray density measurement) used to estimate the total porosity of a formation; their characteristic separation (gas crossover) signals the presence of gas in the reservoir.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "GOR (Gas-Oil Ratio)",
+    "fr": "GOR (Gas Oil Ratio)",
+    "d": "Ratio of the volume of dissolved gas released to the volume of oil produced at the surface (in scf/bbl or m³/m³), which governs fluid behavior during production (bubble point, gas-oil separation) and the economic value of the field.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Seismic reflection",
+    "fr": "Sismique réflexion",
+    "d": "Seismic exploration method that records waves reflected at interfaces between formations of different acoustic impedance, in order to image the geometry of rock layers down to several kilometers.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Seismic refraction",
+    "fr": "Réfraction sismique",
+    "d": "Seismic method using waves refracted at the critical angle along interfaces between media whose velocity increases with depth, used to determine the velocity and depth of near-surface layers.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Acoustic impedance",
+    "fr": "Impédance acoustique",
+    "d": "Product of the density of a rock and the velocity of the seismic waves crossing it (Z = ρ×Vp); the impedance contrast between two layers controls the reflection coefficient at their interface.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Magnetic susceptibility",
+    "fr": "Susceptibilité magnétique",
+    "d": "Physical quantity describing how readily a rock becomes magnetized in an external magnetic field; it depends mainly on its content of ferromagnetic minerals such as magnetite.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Magnetic remanence",
+    "fr": "Rémanence magnétique",
+    "d": "Permanent magnetization kept by a rock after the magnetic field that induced it has disappeared, acquired when the rock formed; it records the orientation of the past geomagnetic field.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Electrical resistivity method",
+    "fr": "Méthode de résistivité électrique",
+    "d": "Geophysical method that injects an electric current into the ground through electrodes and measures the apparent resistivity of the formations crossed, used to map aquifers, clays and mineralized zones.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Electromagnetic sounding (TDEM/FDEM)",
+    "fr": "Sondage électromagnétique (TDEM/FDEM)",
+    "d": "Geophysical method requiring no ground contact that measures variations in electrical conductivity with depth by induction, in the time domain (TDEM) or frequency domain (FDEM).",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Gamma-ray logging",
+    "fr": "Diagraphie gamma-ray",
+    "d": "Continuous recording along a borehole of the natural gamma radiation emitted by the formations crossed; radioactive clays thus stand out from clean sands and carbonates, which are only weakly radioactive.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Magnetotelluric method (MT)",
+    "fr": "Méthode magnétotellurique (MT)",
+    "d": "Passive geophysical method that uses natural variations in the Earth's electromagnetic field to image the resistivity of the crust and upper mantle down to several tens of kilometers.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Induced polarization (IP)",
+    "fr": "Polarisation provoquée (IP)",
+    "d": "Electrical method that measures the chargeability of the ground, i.e. its ability to temporarily store electric charge after the injected current is switched off; particularly sensitive to disseminated sulfides.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Zoeppritz equations",
+    "fr": "Équations de Zoeppritz",
+    "d": "Equations describing the amplitude of seismic waves reflected and transmitted at an interface as a function of the angle of incidence and the elastic properties (Vp, Vs, density) of the two media; theoretical basis of AVO analysis.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Seismic migration",
+    "fr": "Migration sismique",
+    "d": "Processing step that moves seismic events from their apparent position, recorded in time, to their true geometric position at depth, correcting for the effects of dip and velocity.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Geochemical background",
+    "fr": "Bruit de fond géochimique",
+    "d": "Normal concentration of a chemical element in a given region in the absence of mineralization, used as a reference to identify anomalies in geochemical exploration.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Geochemical anomaly",
+    "fr": "Anomalie géochimique",
+    "d": "Concentration of an element significantly above the local geochemical background, indicating a potential source of mineralization to explore.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Harker diagram",
+    "fr": "Diagramme de Harker",
+    "d": "Variation diagram plotting the major oxide contents of a suite of igneous rocks against their SiO₂ content, used to identify fractional crystallization trends.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Piper diagram",
+    "fr": "Diagramme de Piper",
+    "d": "Trilinear diagram representing the major ion composition of a water (Ca²⁺, Mg²⁺, Na⁺, HCO₃⁻, SO₄²⁻, Cl⁻), used to classify its hydrochemical facies and follow its evolution along a flow path.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Silicate weathering thermostat",
+    "fr": "Thermostat d'altération silicatée",
+    "d": "Negative feedback loop in which rising CO₂ and temperature speed up the chemical weathering of silicates, which consumes atmospheric CO₂ and regulates climate over geological timescales.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "CIA (Chemical Index of Alteration)",
+    "fr": "CIA (indice d'altération chimique)",
+    "d": "Index calculated from the Al₂O₃, CaO, Na₂O and K₂O contents of a rock or sediment, quantifying the intensity of chemical weathering it has undergone.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Organic carbon isotope signature (δ13C)",
+    "fr": "Signature isotopique du carbone organique (δ13C)",
+    "d": "¹³C/¹²C isotope ratio of sedimentary organic matter, used in particular to distinguish plants with C3 photosynthesis (δ¹³C ≈ -27‰) from C4 plants (δ¹³C ≈ -13‰).",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Chemical geothermometer",
+    "fr": "Géothermomètre chimique",
+    "d": "Geochemical tool (dissolved silica, Na-K-Ca) that uses the thermodynamic equilibrium between a water and the reservoir minerals to estimate the temperature of a deep geothermal system from a surface analysis.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Eh-pH (Pourbaix) diagram",
+    "fr": "Diagramme Eh-pH (Pourbaix)",
+    "d": "Diagram showing the stability fields of dissolved or mineral chemical species as a function of the redox potential (Eh) and acidity (pH) of the environment.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Enrichment factor (EF)",
+    "fr": "Facteur d'enrichissement (EF)",
+    "d": "Ratio that normalizes the content of a metal in a sample, often to aluminum, against that of the average continental crust, making it possible to distinguish natural levels from an anthropogenic or hydrothermal input.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Re-Os dating",
+    "fr": "Datation Re-Os",
+    "d": "Geochronological method based on the decay of rhenium-187 to osmium-187, particularly suited to the direct dating of metal sulfides and organic-rich rocks.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "PGE (Platinum Group Elements)",
+    "fr": "PGE (éléments du groupe du platine)",
+    "d": "Group of highly siderophile elements (including Os, Ir, Pt, Pd) enriched in layered magmatic intrusions and the Earth's core, mined from reef-type deposits.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "AFC model",
+    "fr": "Modèle AFC",
+    "d": "Assimilation-Fractional Crystallization: model describing the geochemical and isotopic evolution of a magma that partially crystallizes while assimilating crustal host rock at the same time.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Critical zone",
+    "fr": "Zone critique",
+    "d": "Interface spanning unweathered rock, soil, vegetation and the lower atmosphere, where chemical weathering, hydrology and biological processes interact; the conceptual framework of environmental observatories.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Nugget effect",
+    "fr": "Effet de pépite",
+    "d": "Discontinuity at the origin of an experimental variogram, reflecting very small-scale variability or a measurement error not explained by the modeled spatial structure.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Range (variogram)",
+    "fr": "Portée (variogramme)",
+    "d": "Distance beyond which two samples in a variogram are no longer spatially correlated; it defines the useful neighborhood for kriging estimation.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Smoothing effect of kriging",
+    "fr": "Effet de lissage du krigeage",
+    "d": "Tendency of kriging to underestimate the true variability of a property by producing estimates smoother than the actual values, unlike geostatistical simulations, which reproduce this variability.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Cokriging",
+    "fr": "Co-krigeage",
+    "d": "Extension of kriging that estimates a variable from its own samples and from those of a second, correlated variable, such as seismic data, improving the estimate when the second variable is better sampled.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Sequential Gaussian Simulation (SGS)",
+    "fr": "Simulation Gaussienne Séquentielle (SGS)",
+    "d": "Geostatistical algorithm that generates multiple equiprobable realizations of a continuous property while honoring the conditioning data and the variogram, used to quantify spatial uncertainty.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Sequential Indicator Simulation (SIS)",
+    "fr": "Simulation par Indicateurs Séquentielle (SIS)",
+    "d": "Geostatistical simulation method applied to categorical variables such as facies, based on indicator kriging and on a variogram specific to each category.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Object-based modeling",
+    "fr": "Modélisation par objets",
+    "d": "Geostatistical reservoir modeling approach that directly places sedimentary bodies of parameterized geometry, such as channels or lobes, according to distributions calibrated on analogs.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Dykstra-Parsons coefficient",
+    "fr": "Coefficient de Dykstra-Parsons",
+    "d": "Statistical index quantifying the vertical permeability heterogeneity of a layered reservoir from the log-normal distribution of permeability values, from 0 (homogeneous) to 1 (very heterogeneous).",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Grade-tonnage curve",
+    "fr": "Courbe teneur-tonnage",
+    "d": "Curve derived from a block model showing, for each possible cut-off grade, the mineable ore tonnage and the corresponding average grade; a key tool for the economic evaluation of a deposit.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Principal component analysis (PCA)",
+    "fr": "Analyse en composantes principales (ACP)",
+    "d": "Multivariate statistical method that reduces redundancy between correlated variables by projecting them onto new axes of maximum variance, used in exploration geochemistry to group elements that vary together.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Log-normal grade distribution",
+    "fr": "Distribution log-normale des teneurs",
+    "d": "Statistical law generally followed by geochemical and mining grades, whose logarithm is normally distributed; used in particular to define the anomaly threshold (log mean + 2 standard deviations).",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Geostatistical anisotropy",
+    "fr": "Anisotropie géostatistique",
+    "d": "Variation in the range or structure of a variogram with direction, modeled by an ellipse (2D) or an ellipsoid (3D) reflecting the preferred spatial continuity of the deposit.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "IDW (Inverse Distance Weighting)",
+    "fr": "IDW (pondération inverse à la distance)",
+    "d": "Deterministic spatial interpolation method that assigns to an unsampled point a weighted average of neighboring values, with weight decreasing with distance; unlike kriging, it ignores the spatial structure of the variogram.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Mineral prospectivity mapping",
+    "fr": "Cartographie de prospectivité minérale",
+    "d": "Production of mineralization probability maps by statistical integration or machine learning of multi-source geological, geophysical and geochemical layers, to guide exploration targeting.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Random forest",
+    "fr": "Forêt aléatoire (Random Forest)",
+    "d": "Machine learning algorithm that aggregates a large number of decision trees trained on random subsamples of the data, widely used for classification and predictive mapping in the geosciences.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Kriging with external drift (KED)",
+    "fr": "Krigeage avec dérive externe (KED)",
+    "d": "Variant of kriging that uses an exhaustive auxiliary variable, such as a digital terrain model or satellite image, as a local deterministic trend to improve the spatial estimation of a sparsely sampled variable.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Monte Carlo simulation",
+    "fr": "Simulation de Monte-Carlo",
+    "d": "Numerical method that estimates the uncertainty distribution of a result, such as reserves or production, by generating a large number of random draws of the input parameters from their respective probability distributions.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Synthetic aperture radar (SAR)",
+    "fr": "Radar à synthèse d'ouverture (SAR)",
+    "d": "Active microwave sensor that combines successive echoes received along the satellite's path to synthesize a large virtual antenna, achieving high spatial resolution day and night and through clouds.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Radiometric resolution",
+    "fr": "Résolution radiométrique",
+    "d": "Number of intensity levels a sensor can distinguish, for example 256 for 8 bits or 4096 for 12 bits, determining its sensitivity to small variations in reflectance or backscatter.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Sun-synchronous orbit",
+    "fr": "Orbite héliosynchrone",
+    "d": "Polar orbit of an observation satellite designed to pass over each place at the same local solar time, ensuring comparable lighting conditions between successive images.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Georeferencing",
+    "fr": "Géoréférencement",
+    "d": "Linking the pixels of an image or scanned map to a known terrestrial coordinate system, generally using ground control points (GCPs).",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Hyperspectral imaging",
+    "fr": "Imagerie hyperspectrale",
+    "d": "Acquisition of hundreds of narrow, contiguous spectral bands, giving the full reflectance spectrum of each pixel and allowing minerals to be identified by their diagnostic spectral signatures.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "DSM (Digital Surface Model)",
+    "fr": "MNS (Modèle Numérique de Surface)",
+    "d": "Elevation model that includes everything standing above the ground, such as buildings and vegetation, unlike the digital terrain model (DTM), which represents only the bare ground.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Supervised classification",
+    "fr": "Classification supervisée",
+    "d": "Image classification method that requires user-defined training areas representative of each class to calibrate the algorithm before it is applied to the whole image.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "InSAR coherence",
+    "fr": "Cohérence InSAR",
+    "d": "Measure of phase similarity between two successive radar acquisitions, between 0 (decorrelated) and 1 (perfectly coherent); low coherence reveals a surface change between the two dates.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Spectral unmixing",
+    "fr": "Démélange spectral",
+    "d": "Decomposition of the spectrum of a mixed pixel into a combination of pure spectra (endmembers) and their respective area fractions, used in hyperspectral imaging to map materials at sub-pixel proportions.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Atmospheric correction",
+    "fr": "Correction atmosphérique",
+    "d": "Processing that converts the radiance measured by a satellite sensor into surface reflectance by removing the scattering and absorption effects of the atmosphere.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Topographic correction",
+    "fr": "Correction topographique",
+    "d": "Normalization of the apparent reflectance of an image acquired over rugged terrain, to remove variations in solar illumination caused by slope and aspect.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Active sensor / passive sensor",
+    "fr": "Capteur actif / capteur passif",
+    "d": "Fundamental distinction in remote sensing: an active sensor, such as a radar or LiDAR, emits its own signal and measures the return, while a passive sensor, such as an optical camera, measures existing solar or thermal radiation.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Mohs scale",
+    "fr": "Échelle de Mohs",
+    "d": "Relative hardness scale for minerals with 10 reference degrees, from talc (1, the softest) to diamond (10, the hardest); each mineral scratches all those of lower hardness.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Crystal system",
+    "fr": "Système cristallin",
+    "d": "Each of the 7 groups (cubic, tetragonal, orthorhombic, monoclinic, triclinic, hexagonal, trigonal) into which a crystal lattice can be classified, defined by the relationships between its crystallographic axes and angles.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Orthoclase",
+    "fr": "Orthose",
+    "d": "Monoclinic potassium feldspar (KAlSi₃O₈), hardness 6, with perfect cleavage at 90° and often Carlsbad twinning; a major constituent of granites and felsic rocks.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Garnet",
+    "fr": "Grenat",
+    "d": "Group of cubic nesosilicates without cleavage (almandine, pyrope, grossular, andradite, spessartine), used as index minerals and in geothermobarometry; Mg-rich pyrope in particular indicates high pressure.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Porphyritic texture",
+    "fr": "Texture porphyrique",
+    "d": "Texture of an igneous rock with large crystals (phenocrysts) formed slowly at depth, set in a fine-grained groundmass produced by rapid cooling at the end of ascent.",
+    "c": "Petrology"
+  },
+  {
+    "t": "TAS diagram",
+    "fr": "Diagramme TAS",
+    "d": "Classification diagram for volcanic rocks (Le Bas et al. 1986) based on silica (SiO₂) and total alkali (Na₂O+K₂O) content, used to name a rock from its chemical composition alone.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Sandstone",
+    "fr": "Grès",
+    "d": "Detrital sedimentary rock made of sand grains, mainly quartz, bound together by a diagenetic cement (silica, calcite or clay).",
+    "c": "Petrology"
+  },
+  {
+    "t": "Tholeiitic series",
+    "fr": "Série tholéiitique",
+    "d": "Magmatic suite characterized by iron enrichment during differentiation (Fenner trend), typical of mid-ocean ridge basalts and basaltic plateaus.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Calc-alkaline series",
+    "fr": "Série calco-alcaline",
+    "d": "Magmatic suite typical of subduction zones, without marked iron enrichment and generally richer in silica and potassium than the tholeiitic series at the same stage of differentiation.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Ophitic texture",
+    "fr": "Texture ophitique",
+    "d": "Texture of dolerites and gabbros in which pyroxene crystals partly enclose earlier-formed plagioclase laths as they grow.",
+    "c": "Petrology"
+  },
+  {
+    "t": "QAPF diagram",
+    "fr": "Diagramme QAPF",
+    "d": "Classification diagram for plutonic rocks based on the modal proportions of quartz (Q), alkali feldspar (A), plagioclase (P) and feldspathoids (F).",
+    "c": "Petrology"
+  },
+  {
+    "t": "Fractional crystallization",
+    "fr": "Cristallisation fractionnée",
+    "d": "Magmatic differentiation process in which early crystals are removed from the liquid, for example by gravity settling, gradually changing the composition of the residual magma.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Evaporite",
+    "fr": "Évaporite",
+    "d": "Chemical sedimentary rock (gypsum, halite, anhydrite, etc.) formed by precipitation of dissolved salts during intense evaporation of a confined, supersaturated body of water.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Dunham classification",
+    "fr": "Classification de Dunham",
+    "d": "Classification of carbonate rocks (1962) based on depositional texture, from mudstone (mud only) to boundstone (organisms bound in place), through wackestone, packstone and grainstone.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Folk classification",
+    "fr": "Classification de Folk",
+    "d": "Classification of sandstones (1954) using a quartz-feldspar-lithic fragments (Q-F-L) ternary diagram to distinguish arkose, litharenite, graywacke and quartzarenite by composition.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Greenschist facies",
+    "fr": "Faciès schiste vert",
+    "d": "Low- to medium-temperature (about 300-450°C), moderate-pressure metamorphic facies, characterized by the assemblage chlorite + muscovite/phengite + albite + quartz.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Amphibolite facies",
+    "fr": "Faciès amphibolite",
+    "d": "Medium- to high-grade metamorphic facies (about 500-650°C), typical of hornblende-plagioclase rocks, intermediate between the greenschist and granulite facies.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Granulite facies",
+    "fr": "Faciès granulite",
+    "d": "Very high-temperature metamorphic facies (above 700°C), marked by the dehydration of hydrous minerals and the appearance of anhydrous assemblages such as garnet + clinopyroxene + quartz.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Blueschist facies",
+    "fr": "Faciès schiste bleu",
+    "d": "High-pressure, low- to medium-temperature metamorphic facies, indicated by glaucophane (blue amphibole) and characteristic of cold subduction zones.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Barrovian series",
+    "fr": "Série de Barrow",
+    "d": "Succession of metamorphic zones defined by the progressive appearance of index minerals (chlorite, biotite, garnet, staurolite, kyanite, sillimanite) in pelites undergoing regional metamorphism with a moderate P/T gradient.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Contact metamorphism",
+    "fr": "Métamorphisme de contact",
+    "d": "Metamorphism localized in an aureole a few hundred meters to a few kilometers wide around a magmatic intrusion, where temperature can be very high near the contact while pressure remains generally low.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Regional metamorphism",
+    "fr": "Métamorphisme régional",
+    "d": "Metamorphism affecting large volumes of crust under the combined effect of pressure and temperature, generally during crustal thickening associated with an orogeny.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Hornfels",
+    "fr": "Cornéenne",
+    "d": "Fine-grained, hard, massive rock without foliation, resulting from the thermal recrystallization of various rocks in the contact aureole of an intrusion.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Geothermometer",
+    "fr": "Géothermomètre",
+    "d": "Petrological tool based on an exchange reaction between coexisting minerals, such as Fe-Mg exchange between garnet and biotite, mainly sensitive to temperature and used to estimate the thermal conditions of metamorphism.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Geobarometer",
+    "fr": "Géobaromètre",
+    "d": "Petrological tool based on a mineral reaction that is markedly pressure-sensitive, such as the garnet-Al₂SiO₅-quartz-plagioclase (GASP) equilibrium, used to estimate the pressure undergone by a metamorphic rock.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "P-T-t path",
+    "fr": "Chemin P-T-t",
+    "d": "Reconstructed path of the pressure and temperature conditions undergone by a rock through time, from burial to exhumation, tracing its full tectono-metamorphic history.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Near-isothermal decompression",
+    "fr": "Décompression quasi-isotherme",
+    "d": "Stage of a metamorphic path in which pressure drops rapidly during tectonic exhumation while temperature stays almost constant, as the rock rises faster than it can cool by conduction.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Andalusite",
+    "fr": "Andalousite",
+    "d": "Low-pressure polymorph of aluminum silicate (Al₂SiO₅), stable in contact metamorphism; its chiastolite variety shows a black cross formed by carbon inclusions.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Cementation (diagenesis)",
+    "fr": "Cimentation (diagenèse)",
+    "d": "Precipitation of authigenic minerals (silica, calcite, clays) in the pore space of a sediment, reducing its porosity and consolidating it into coherent rock.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Primary porosity",
+    "fr": "Porosité primaire",
+    "d": "Intergranular porosity inherited directly from sediment deposition, before any diagenetic change; it is gradually reduced by compaction and cementation.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Secondary porosity",
+    "fr": "Porosité secondaire",
+    "d": "Porosity created after deposition by diagenetic processes such as dissolution of grains or cement, or by fracturing; it can locally exceed the remaining primary porosity.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Pressure solution",
+    "fr": "Pression-dissolution",
+    "d": "Diagenetic process of chemical dissolution concentrated at grain contacts under high lithostatic stress, producing irregular surfaces such as stylolites.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Eogenesis",
+    "fr": "Éogénèse",
+    "d": "Early stage of diagenesis, operating near the surface (0 to about 2 km) under the influence of meteoric water, marked in particular by the dissolution of aragonite and its reprecipitation as calcite.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Mesogenesis",
+    "fr": "Mésogénèse",
+    "d": "Stage of diagenesis operating at depth (below about 2 km) under the influence of formation waters, with advanced compaction and cementation by silica or carbonates.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Dolomitization",
+    "fr": "Dolomitisation",
+    "d": "Diagenetic replacement of calcite by dolomite, notably through the gravity-driven reflux of dense magnesium-rich brines beneath an evaporitic carbonate platform.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Dolomite problem",
+    "fr": "Problème de la dolomie",
+    "d": "Paradox that dolomite is abundant in ancient carbonate rocks but almost absent from modern marine precipitates, even though seawater is supersaturated; its direct precipitation is kinetically inhibited at ambient temperature.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Illitization",
+    "fr": "Illitisation",
+    "d": "Irreversible diagenetic transformation of smectite into illite above about 70-120°C, consuming potassium, releasing water and silica, and influencing the cementation of adjacent sandstones.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Authigenic carbonates (MDAC)",
+    "fr": "Carbonates authigènes (MDAC)",
+    "d": "Carbonates precipitated in place within sediment during the anaerobic oxidation of methane by microbial communities, indicating methane seeps on continental margins.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Decompaction (sedimentary basin)",
+    "fr": "Décompaction (bassin sédimentaire)",
+    "d": "Backward calculation that recovers the original thickness of a sedimentary unit before compaction from porosity-depth curves, in order to reconstruct the subsidence history of a basin.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Authigenic chlorite coating",
+    "fr": "Revêtement de chlorite authigénique",
+    "d": "Thin, early chlorite coating that develops around the detrital grains of a sandstone, inhibiting later quartz cement growth and sometimes preserving abnormally high porosity at depth.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Authigenic quartz overgrowth",
+    "fr": "Surcroissance de quartz authigène",
+    "d": "Secondary silica crystallizing in optical continuity around detrital quartz grains during diagenesis, one of the main mechanisms of porosity loss in deeply buried sandstones.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Authigenic mineral",
+    "fr": "Minéral authigène",
+    "d": "Mineral formed in place in a sediment or sedimentary rock after deposition, by diagenetic precipitation, as opposed to a detrital mineral inherited from a source rock.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Bedload transport (traction)",
+    "fr": "Charriage",
+    "d": "Mode of detrital transport in which the coarsest grains roll and slide along the bed under a current of water or wind; contrasts with saltation and suspension, which carry finer grains.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Glacial till",
+    "fr": "Till glaciaire",
+    "d": "Unsorted detrital sediment carried and deposited directly by ice without sorting by water, mixing boulders, gravel, sand and clay; distinct from stratified glaciofluvial deposits.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Braided river system",
+    "fr": "Rivière tressée (braided river)",
+    "d": "River system with a steep slope and a heavy load of coarse sediment, characterized by a network of unstable, diverging and converging channels separated by sand or gravel bars, as opposed to a single-channel meandering river.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Walther's law",
+    "fr": "Loi de Walther",
+    "d": "Stratigraphic principle that sedimentary facies stacked vertically in a continuous series correspond to depositional environments that were laterally adjacent at the time of deposition.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Textural maturity",
+    "fr": "Maturité texturale",
+    "d": "Degree of sorting, grain rounding and removal of fine matrix in a detrital sediment, which increases with the duration and intensity of transport and reworking (e.g. beach or eolian dune sandstones, very mature).",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Litharenite",
+    "fr": "Litharénite",
+    "d": "Sandstone rich in rock fragments (lithic grains), classified in Folk's QFL ternary diagram alongside arkose and quartzarenite.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Quartzarenite",
+    "fr": "Quartzarénite",
+    "d": "Sandstone made of more than 95% quartz, resulting from prolonged transport and reworking that remove unstable grains (feldspars, lithic fragments); indicates high textural and mineralogical maturity.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Carbonate ramp",
+    "fr": "Rampe carbonatée",
+    "d": "Carbonate depositional system with a gentle, continuous slope from the inner to the outer domain, without a marked slope break or reef barrier, as opposed to the rimmed carbonate shelf.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Rimmed carbonate shelf",
+    "fr": "Plateforme carbonatée bordée (rimmed shelf)",
+    "d": "Carbonate depositional system with a steep margin (slope) protected by a built barrier (reef, oolitic shoal) that isolates a quiet inner lagoon, as opposed to the carbonate ramp.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Mass Transport Complex (MTC)",
+    "d": "Deposits of massive submarine gravity slides, sometimes reaching several thousand km³, common on passive margins and able to generate tsunamis or damage seabed infrastructure.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Hyperpycnal flow",
+    "fr": "Écoulement hyperpycnal",
+    "d": "Sediment flow triggered when the density of sediment-laden river water exceeds that of the receiving seawater, causing the plume to plunge and flow almost continuously along the bottom, unlike a classic turbidity current.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Hummocky cross-stratification (HCS)",
+    "fr": "Stratification oblique en mamelons (HCS)",
+    "d": "Sedimentary structure of curved domes and hollows resulting from the combination of large storm waves and a unidirectional current, typical of the lower shoreface in shallow marine settings.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Reflux dolomitization",
+    "fr": "Dolomitisation par reflux",
+    "d": "Model of dolomite formation by gravity-driven infiltration of dense Mg²⁺-rich brines from a supersaturated evaporitic lagoon, which replace calcite beneath a carbonate platform.",
+    "c": "Sedimentology"
+  },
+  {
+    "t": "Precambrian",
+    "fr": "Précambrien",
+    "d": "Geological time interval comprising the Hadean, Archean and Proterozoic, from the formation of the Earth (4.56 Ga) to the base of the Cambrian (538.8 Ma); it represents about 88% of Earth's history.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Hadean",
+    "fr": "Hadéen",
+    "d": "First eon of geological time (4.56-4.0 Ga), during which the Earth's primitive crust formed; almost no crustal rock of this age is preserved in place, and most information comes from detrital zircons and meteorites.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Archean",
+    "fr": "Archéen",
+    "d": "Geological eon from 4.0 to 2.5 Ga, marked by the formation of the first stable cratons and the appearance of microbial life (stromatolites).",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Proterozoic",
+    "fr": "Protérozoïque",
+    "d": "Geological eon from 2.5 Ga to 538.8 Ma, including the Great Oxidation, the Snowball Earth glaciations and the appearance of the first eukaryotes and then multicellular organisms.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Phanerozoic",
+    "fr": "Phanérozoïque",
+    "d": "Geological eon covering the last 538.8 million years, from the start of the Cambrian to today, divided into the Paleozoic, Mesozoic and Cenozoic.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Permian-Triassic boundary (PT)",
+    "fr": "Limite Permien-Trias (PT)",
+    "d": "Chronostratigraphic boundary dated at 252 Ma marking the largest mass extinction of the Phanerozoic (about 96% of marine species lost by the highest estimates), linked to the Siberian Traps.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Cretaceous-Paleogene boundary (K-Pg)",
+    "fr": "Limite Crétacé-Paléogène (K-Pg)",
+    "d": "Chronostratigraphic boundary dated at 66 Ma, marked worldwide by an iridium anomaly and the extinction of the non-avian dinosaurs, attributed to the Chicxulub impact.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Iridium anomaly",
+    "fr": "Anomalie en iridium",
+    "d": "Abnormal enrichment in iridium, a siderophile element rare in the Earth's crust but abundant in meteorites, found worldwide in the clay layer of the K-Pg boundary; main evidence for the Chicxulub impact.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Magnetostratigraphy",
+    "fr": "Magnétostratigraphie",
+    "d": "Stratigraphic correlation method based on the record of reversals of the Earth's magnetic field in rocks, compared with the reference GPTS scale.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Astrochronology",
+    "fr": "Astrochronologie",
+    "d": "Method that ties cyclic sedimentary series to calculated astronomical solutions for the Earth's orbital parameters (eccentricity, obliquity, precession), reaching a resolution of thousands to tens of thousands of years over the Cenozoic.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Tephrochronology",
+    "fr": "Téphrochronologie",
+    "d": "Method of stratigraphic dating and correlation based on the geochemical identification (major and trace elements, isotopes) of volcanic ash (tephra) and its attribution to a specific source eruption.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Seismic stratigraphy",
+    "fr": "Stratigraphie sismique",
+    "d": "Discipline (Vail, 1977) that identifies unconformities and reconstructs depositional sequences from seismic reflector terminations (onlap, offlap, erosional truncation).",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Maximum flooding surface (MFS)",
+    "fr": "Surface d'inondation maximale (MFS)",
+    "d": "Stratigraphic surface marking the most landward position of the shoreline, at the end of the transgression; it separates the transgressive systems tract from the highstand systems tract and is often condensed and rich in pelagic fauna.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Sequence boundary",
+    "fr": "Limite de séquence (sequence boundary)",
+    "d": "Stratigraphic surface separating two depositional sequences, marked by an unconformity or its marine equivalent, generally associated with a fall in relative sea level.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Diachronism (biozones)",
+    "fr": "Diachronisme (biozones)",
+    "d": "Property of a biostratigraphic boundary (first or last appearance of a taxon) that is not strictly synchronous worldwide because of migration, preservation effects and sampling bias.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Molecular clock",
+    "fr": "Horloge moléculaire",
+    "d": "Method that estimates divergence ages between lineages from the molecular mutation rate, calibrated with multiple fossil constraints; since this rate is not constant, Bayesian models (relaxed clock) are used to include its uncertainty.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Signor-Lipps effect",
+    "fr": "Effet Signor-Lipps",
+    "d": "Taphonomic bias in which undersampling of the last individuals of a taxon before its extinction makes that extinction look gradual in the fossil record, even when it was actually sudden.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Anthropocene",
+    "fr": "Anthropocène",
+    "d": "Geological epoch proposed to mark the global impact of human activity on recent sedimentary archives (radionuclides, microplastics, fly ash spheres); its formal ratification was rejected by the International Commission on Stratigraphy in 2024.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Ar-Ar dating",
+    "fr": "Datation Ar-Ar",
+    "d": "Geochronological method (⁴⁰Ar/³⁹Ar) calibrated on international standards, used to date precisely the volcanic ash layers interbedded in sedimentary series.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Cambrian explosion",
+    "fr": "Explosion cambrienne",
+    "d": "Rapid appearance, over some millions of years in the early Cambrian (about 538-520 Ma), of most major animal body plans with mineralized skeletons, after several billion years of microbial life.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Shuram excursion",
+    "fr": "Excursion de Shuram",
+    "d": "Most pronounced negative excursion of marine δ¹³C known (about -12‰), recorded in Ediacaran carbonates; its origin (primary signal or diagenetic artifact) is still debated.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Brachiopod",
+    "fr": "Brachiopode",
+    "d": "Benthic marine invertebrate with a two-valved shell, a filter feeder generally attached by a pedicle; abundant in Paleozoic and Mesozoic faunas, it serves as a paleoenvironmental and biostratigraphic indicator.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Conodont",
+    "fr": "Conodonte",
+    "d": "Small phosphatic skeletal element belonging to primitive marine vertebrates; an excellent stratigraphic fossil from the Cambrian to the end of the Triassic, also used as a geothermometer through its color alteration index (CAI).",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Foraminifer",
+    "fr": "Foraminifère",
+    "d": "Single-celled marine protist with a calcareous, agglutinated or organic test, planktonic or benthic; its rapid evolution and abundance make it the main biostratigraphic tool of the marine Mesozoic and Cenozoic.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Calcareous nannofossil",
+    "fr": "Nannofossile calcaire",
+    "d": "Microscopic calcareous plate (2-20 µm), usually a coccolith secreted by single-celled algae, abundant in pelagic sediments from the Jurassic to the present; it provides very high-resolution biostratigraphy.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Permineralization",
+    "fr": "Permingéralisation",
+    "d": "Mode of fossilization in which minerals (silica, calcite, pyrite) gradually fill the pores and cells of an organism without fully dissolving its organic matter, preserving microscopic internal structures.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Cladistics",
+    "fr": "Cladistique",
+    "d": "Phylogenetic classification method (Hennig, 1966) that groups organisms into monophyletic clades defined by shared derived characters (synapomorphies) rather than by overall morphological similarity.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Synapomorphy",
+    "fr": "Synapomorphie",
+    "d": "Derived character shared by at least two taxa and inherited from a common ancestor, used in cladistics to define monophyletic groups (clades).",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Adaptive radiation",
+    "fr": "Radiation adaptative",
+    "d": "Rapid diversification of a group of organisms from a common ancestor into many species occupying varied ecological niches, often triggered by the colonization of a new environment or by niches freed after an extinction.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Punctuated equilibrium",
+    "fr": "Équilibre ponctué",
+    "d": "Model of evolution (Eldredge & Gould, 1972) in which lineages go through long periods of morphological stability (stasis) interrupted by brief episodes of rapid change linked to speciation, in contrast to classic Darwinian gradualism.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Macroevolution",
+    "fr": "Macroévolution",
+    "d": "Large-scale evolutionary patterns over long timescales (appearance and extinction of groups, phylogenetic trends), observed mainly through the fossil record, as opposed to microevolution within living populations.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Paleobiogeography",
+    "fr": "Paléobiogéographie",
+    "d": "Study of the geographic distribution of fossil organisms, used to reconstruct past continental positions, migration routes and ancient biogeographic barriers, as a complement to plate tectonics.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Ancient DNA (aDNA)",
+    "fr": "ADN ancien (aDNA)",
+    "d": "Fragments of fossil DNA extracted from organic remains (bones, teeth) preserved for up to about one million years or slightly more, used to study the genetic diversity and interbreeding of extinct populations, including humans.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Biostratigraphy",
+    "fr": "Biostratigraphie",
+    "d": "Method of dating and correlating sedimentary layers based on the vertical succession of fossil assemblages, in particular the first and last appearances (FAD/LAD) of taxa.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Oceanic trench",
+    "fr": "Fosse océanique",
+    "d": "Long, very deep depression of the seafloor, formed at a subduction zone where an oceanic plate plunges beneath an adjacent plate; the Mariana Trench (~11,000 m) is the deepest example.",
+    "c": "Marine Geology"
+  },
+  {
+    "t": "Black smoker",
+    "fr": "Fumeur noir",
+    "d": "Submarine hydrothermal vent along mid-ocean ridges that emits fluids rich in metals (Fe, Cu, Zn) and sulfur at 350-400°C, which precipitate massive sulfides on contact with cold seawater.",
+    "c": "Marine Geology"
+  },
+  {
+    "t": "Pillow basalt",
+    "fr": "Basalte en coussins",
+    "d": "Basaltic lava forming stacked rounded lobes, characteristic of rapid cooling in contact with water; a typical structure of the ocean floor and of ophiolites.",
+    "c": "Marine Geology"
+  },
+  {
+    "t": "Turbidity current",
+    "fr": "Courant de turbidité",
+    "d": "Dense gravity flow laden with suspended sediment that runs down submarine slopes and canyons and deposits turbidites as it spreads over the basin floor.",
+    "c": "Marine Geology"
+  },
+  {
+    "t": "Pelagic sediment",
+    "fr": "Sédiment pélagique",
+    "d": "Marine deposit formed far from the coast by the slow accumulation of biogenic particles (calcareous or siliceous tests) or fine clays, without direct terrigenous input from the continents.",
+    "c": "Marine Geology"
+  },
+  {
+    "t": "Cobalt-rich crust",
+    "fr": "Encroûtement cobaltifère",
+    "d": "Ferromanganese deposit formed by very slow precipitation (a few millimeters per million years) from seawater on exposed rock on the flanks of submarine volcanoes and guyots, enriched in cobalt and nickel.",
+    "c": "Marine Geology"
+  },
+  {
+    "t": "Polymetallic nodule",
+    "fr": "Nodule polymétallique",
+    "d": "Concretion of manganese, iron, nickel, copper and cobalt that grows very slowly on the sediments of the great abyssal plains, particularly in the Clarion-Clipperton Zone of the Pacific.",
+    "c": "Marine Geology"
+  },
+  {
+    "t": "Biological pump",
+    "fr": "Pompe biologique",
+    "d": "Mechanism that exports organic carbon produced by photosynthesis from the ocean surface to depth through the death and sinking of plankton; less than 1% of primary production finally reaches the bottom.",
+    "c": "Marine Geology"
+  },
+  {
+    "t": "Gas hydrate",
+    "fr": "Hydrate de gaz",
+    "d": "Crystalline compound in which methane molecules are trapped in a lattice of water ice, stable at high pressure and low temperature in deep marine sediments; a potential energy resource and a possible factor in submarine slope instability.",
+    "c": "Marine Geology"
+  },
+  {
+    "t": "Thermohaline circulation",
+    "fr": "Circulation thermohaline",
+    "d": "Global ocean circulation driven by differences in water density (temperature, salinity), fed by the formation of dense deep water in the polar regions (NADW, AABW).",
+    "c": "Marine Geology"
+  },
+  {
+    "t": "Nuée ardente (pyroclastic flow)",
+    "fr": "Nuée ardente",
+    "d": "Avalanche of hot gas, ash and blocks rushing down the flanks of a volcano at very high temperature and speed; the 1902 eruption of Mount Pelée is the deadliest historical example.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Volcanic Explosivity Index (VEI)",
+    "fr": "Indice d'explosivité volcanique (VEI)",
+    "d": "Logarithmic scale (0 to 8) that classifies volcanic eruptions mainly by the volume of ejected material and the height of the eruption column.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Arc volcanism",
+    "fr": "Volcanisme d'arc",
+    "d": "Volcanoes aligned parallel to a subduction trench, fed by partial melting of the mantle wedge hydrated by fluids released from the subducting plate.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Mantle wedge",
+    "fr": "Coin mantellique",
+    "d": "Portion of asthenospheric mantle between the subducting plate and the upper plate in a subduction zone; hydration by dehydration fluids lowers its melting point and generates arc magmas.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Flat-slab subduction",
+    "fr": "Subduction à faible pendage",
+    "d": "Subduction configuration in which the subducting plate advances almost horizontally beneath the upper plate, reducing or removing the mantle wedge and weakening or even shutting down arc volcanism.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Volcano-tectonic swarm",
+    "fr": "Essaim volcano-tectonique",
+    "d": "Closely spaced series of small shallow earthquakes recorded beneath a volcano, generally caused by rock fracturing as magma migrates; a precursor monitored for eruption warnings.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Terrestrial planet",
+    "fr": "Planète tellurique",
+    "d": "Planet with a solid rocky surface and a dense metallic core (Mercury, Venus, Earth, Mars), as opposed to a giant planet dominated by gas and ice envelopes.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Planetary differentiation",
+    "fr": "Différenciation planétaire",
+    "d": "Process by which a partially to fully molten planetary body separates into distinct layers (metallic core, silicate mantle, crust) under gravity, with dense elements migrating toward the center.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Iron meteorite",
+    "fr": "Sidérite (météorite)",
+    "d": "Meteorite made almost entirely of an iron-nickel alloy, generally from the metallic core of a differentiated parent body broken up by impact.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "CAI (refractory inclusion)",
+    "fr": "CAI (inclusion réfractaire)",
+    "d": "Calcium-Aluminum-rich Inclusion: mineral aggregate rich in calcium and aluminum found in carbonaceous chondrites, the oldest known solids of the Solar System (4.567 Ga), used as its chronological time zero.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Frost line",
+    "fr": "Ligne des glaces",
+    "d": "Distance from the Sun in the protoplanetary nebula beyond which water and other volatiles could condense into ice; it helps explain the distribution of dense terrestrial planets (inner region) and giant planets (outer region).",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Complex crater",
+    "fr": "Cratère complexe",
+    "d": "Large-diameter impact crater whose floor rebounds after excavation to form a central peak while its oversteepened walls collapse into terraces, unlike a simple bowl-shaped crater.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Multi-ring impact basin",
+    "fr": "Bassin d'impact multi-annulaire",
+    "d": "Very large impact structure (such as Orientale on the Moon) with several concentric fault rings resulting from the gravitational collapse of a vast transient cavity.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Space weathering (soil maturity)",
+    "fr": "Maturité spatiale",
+    "d": "Gradual alteration of the regolith of an airless body by cumulative exposure to the solar wind and micrometeorites, which melts and vitrifies surface grains (agglutinates, nanophase iron).",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Shield volcano",
+    "fr": "Volcan bouclier",
+    "d": "Large, gently sloping volcanic edifice built by stacked flows of fluid, low-viscosity lava; Olympus Mons on Mars is the largest known example in the Solar System, having stayed fixed above its hotspot in the absence of plate tectonics.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Chaos terrain",
+    "fr": "Terrain chaotique",
+    "d": "Area of icy surface that has been fractured and rearranged into dislocated blocks, observed on Europa and interpreted as the result of convection or partial melting within the ice shell.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Planetary dynamo",
+    "fr": "Dynamo planétaire",
+    "d": "Mechanism that generates a magnetic field through the convective motion of an electrically conducting liquid layer, usually a metallic core; active or extinct depending on the body (Earth, ancient Moon, Ganymede).",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Nice model",
+    "fr": "Modèle de Nice",
+    "d": "Scenario for the evolution of the Solar System proposing a late migration of the giant planets that destabilized small-body reservoirs and may have triggered the Late Heavy Bombardment about 3.9 billion years ago.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Chemosynthesis",
+    "fr": "Chimiosynthèse",
+    "d": "Production of organic matter using reduced chemical compounds (H₂, H₂S) rather than light, allowing ecosystems to live without photosynthesis around hydrothermal vents on Earth and, potentially, in the buried oceans of icy moons.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Roche limit",
+    "fr": "Limite de Roche",
+    "d": "Distance below which the tidal forces exerted by a planet exceed the self-gravity holding a satellite body together, breaking it apart; it helps explain the formation of planetary rings.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Planetary protection",
+    "fr": "Protection planétaire",
+    "d": "Containment and quarantine procedures designed to prevent biological cross-contamination between the Earth and other bodies of the Solar System during exploration or sample-return missions.",
+    "c": "Planetary Geology"
+  },
+  {
+    "t": "Incompatible element",
+    "fr": "Élément incompatible",
+    "d": "Chemical element whose ionic radius or charge fits poorly into the crystal lattices of the minerals that crystallize first from a magma (e.g. K, Rb, light rare earths), and which therefore becomes gradually enriched in the residual liquid.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Chalcophile element",
+    "fr": "Élément chalcophile",
+    "d": "Element with a strong affinity for sulfur that concentrates preferentially in sulfides rather than silicates (e.g. Cu, Zn, Pb, Ag); a category of Goldschmidt's geochemical classification.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Industrial minerals",
+    "fr": "Minéraux industriels",
+    "d": "Minerals or rocks (salt, gypsum, limestone, kaolin, talc, barite, etc.) valued for their own physical and chemical properties rather than for the extraction of a metal.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Native metal",
+    "fr": "Métal natif",
+    "d": "Metal found in nature as a pure element, not chemically combined with others (e.g. native gold, native copper), as opposed to metals combined in oxides, sulfides or silicates.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Metallogenic province",
+    "fr": "Province métallogénique",
+    "d": "Geological region containing several genetically related deposits, linked to the same geodynamic setting and often the same period, such as the Andean porphyry copper belt.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Epithermal deposit",
+    "fr": "Gisement épithermal",
+    "d": "Hydrothermal deposit formed at shallow depth and low temperature (<300°C), often associated with active volcanism; types are low-sulfidation (near-neutral fluids, adularia-sericite) and high-sulfidation (acidic oxidized fluids, alunite-kaolinite).",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Gossan (iron cap)",
+    "fr": "Chapeau de fer (gossan)",
+    "d": "Surface oxidation zone of a sulfide deposit, rich in iron oxides and hydroxides (limonite, goethite) after leaching of the metals; a surface indicator sought in mineral exploration.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Supergene enrichment",
+    "fr": "Enrichissement supergène",
+    "d": "Process in which meteoric water leaches a metal (e.g. copper) from the oxidation zone of a deposit and reprecipitates it deeper as richer minerals (chalcocite, covellite), locally increasing the grade.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Mining dilution",
+    "fr": "Dilution minière",
+    "d": "Unintended mixing of waste rock or low-grade ore into the material extracted during mining, which lowers the average grade actually processed compared with that of the geological model.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Metallogeny",
+    "fr": "Métallogénie",
+    "d": "Discipline studying how mineral deposits form and how they are distributed in space and time in relation to the geodynamic setting.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Sulfur isotopes (δ34S)",
+    "fr": "Isotopes du soufre (δ34S)",
+    "d": "³⁴S/³²S isotope ratio measured in the sulfides of a deposit, expressed as δ³⁴S, used to constrain the origin of the sulfur (magmatic, sedimentary, bacterial) involved in mineralization.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Carlin-type deposit",
+    "fr": "Gisement de type Carlin",
+    "d": "Low-grade disseminated gold deposit hosted in carbonate rocks, in which submicroscopic (\"invisible\") gold is trapped in the crystal lattice or as nanoparticles in arsenian pyrite, making the ore refractory to conventional processing.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Bioleaching",
+    "fr": "Biolixiviation",
+    "d": "Extraction of metals from a refractory sulfide ore using acidophilic bacteria (e.g. Acidithiobacillus ferrooxidans) that catalyze the oxidation of sulfides and release metals in soluble form.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Ion-adsorption clay (REE)",
+    "fr": "Argile ionique (REE)",
+    "d": "Rare earth deposit formed by the lateritic weathering of a granite, in which leached REE are adsorbed as ions on clay minerals (kaolinite) and can be recovered by simple ion exchange.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "IOCG deposit",
+    "fr": "Gisement IOCG",
+    "d": "Iron Oxide Copper Gold: composite deposit type combining massive iron oxides, copper and gold, often linked to alkaline magmatism in an intracontinental setting and to a REE-U geochemical signature (e.g. Olympic Dam).",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Orogenic gold",
+    "fr": "Or orogénique",
+    "d": "Vein-type gold mineralization formed in metamorphic shear zones during orogenies, by precipitation of gold from aqueous-carbonic fluids whose metamorphic or magmatic origin is still debated.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "CRD deposit",
+    "fr": "Gisement CRD",
+    "d": "Carbonate Replacement Deposit: deposit formed by metasomatic replacement of carbonate rocks by sulfides (Pb-Zn-Ag) along magmatic hydrothermal fluid conduits (e.g. Santa Eulalia).",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Magmatic fertility",
+    "fr": "Fertilité magmatique",
+    "d": "Ability of a porphyry magma to generate a copper- and gold-rich deposit, favored by a high oxidation state (high fO₂) that delays early sulfide precipitation and preserves chalcophile metals for exsolution into the fluid phase.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Sequential geostatistical simulation (SGS)",
+    "fr": "Simulation géostatistique séquentielle (SGS)",
+    "d": "Geostatistical method that generates several equiprobable realizations of the 3D grade distribution of a deposit, reproducing true local variability, unlike kriging, which smooths the estimates.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Induced polarization (IP) in exploration",
+    "fr": "Polarisation induite (IP)",
+    "d": "Electrical geophysical method measuring the chargeability of the ground, particularly sensitive to disseminated sulfides even in small amounts; complements electromagnetic methods, which suit conductive massive sulfides.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Airborne electromagnetics (AEM)",
+    "fr": "Électromagnétisme aéroporté (AEM)",
+    "d": "Helicopter- or aircraft-borne geophysical method (VTEM, ZTEM) measuring the electromagnetic response of the ground to detect conductors (sulfides, graphite) and target exploration under cover before drilling.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Mineral criticality",
+    "fr": "Criticité minérale",
+    "d": "Classification of mineral raw materials along two axes: their economic importance and their supply risk (geographic concentration of production, poor substitutability, poor recyclability).",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "By-product metal",
+    "fr": "Métal de sous-produit",
+    "d": "Metal recovered while processing a main ore rather than mined for itself, such as indium and germanium from Zn-Pb deposits, or gallium from bauxite.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Mining ESG",
+    "fr": "ESG minier",
+    "d": "Environmental, Social and Governance criteria that determine whether mining projects can obtain financing, permits and a social license to operate.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Geometallurgy",
+    "fr": "Géométallurgie",
+    "d": "Discipline that integrates geological, mineralogical and metallurgical data into a 3D model of the deposit to predict metallurgical behavior and recovery spatially, rather than using a uniform average recovery.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Extractive metallurgy",
+    "fr": "Métallurgie extractive",
+    "d": "Processes (concentration, pyrometallurgy or hydrometallurgy, refining) used to separate a metal from its ore and bring it to the required commercial purity.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Plate tectonics",
+    "fr": "Tectonique des plaques",
+    "d": "Unifying theory that the lithosphere is divided into rigid plates moving relative to one another above the ductile asthenosphere, by divergence, convergence or lateral sliding, explaining earthquakes, volcanism and mountain building.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Continental drift",
+    "fr": "Dérive des continents",
+    "d": "Theory proposed by Wegener (1912) that today's continents gradually separated from a single supercontinent and moved over time; later supported by paleomagnetism, it paved the way for plate tectonics.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Mantle convection",
+    "fr": "Convection mantellique",
+    "d": "Movement of material within the Earth's mantle, a main driver of plate tectonics, in which hot, less dense material rises while cooled, denser material sinks.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Crystal",
+    "fr": "Cristal",
+    "d": "Solid whose atoms or ions are arranged in a periodic, ordered geometric pattern in three dimensions, which gives rise to flat faces and directional physical properties.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Igneous rock",
+    "fr": "Roche magmatique",
+    "d": "Rock formed by the cooling and crystallization of magma, at depth (plutonic rock, e.g. granite) or at the surface (volcanic rock, e.g. basalt).",
+    "c": "General Geology"
+  },
+  {
+    "t": "Sedimentary rock",
+    "fr": "Roche sédimentaire",
+    "d": "Rock formed at the surface by the accumulation and consolidation (diagenesis) of detrital particles, chemical precipitates or organic remains, generally deposited in layers (strata).",
+    "c": "General Geology"
+  },
+  {
+    "t": "Metamorphic rock",
+    "fr": "Roche métamorphique",
+    "d": "Rock formed by the solid-state transformation of a pre-existing rock (protolith) under increased temperature and/or pressure, without complete melting.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Asthenosphere",
+    "fr": "Asthénosphère",
+    "d": "Ductile layer of the upper mantle beneath the rigid lithosphere, over which the tectonic plates move; its plastic behavior allows isostatic adjustment.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Dip",
+    "fr": "Pendage",
+    "d": "Angle between a geological plane (bed, fault, foliation) and the horizontal, measured perpendicular to its strike; combined with the strike (azimuth of the horizontal line of the plane) and the dip direction, it fully defines the orientation of a structure.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Unconformity",
+    "fr": "Discordance",
+    "d": "Contact surface between two rock units separated by an interruption in sedimentation (erosion or non-deposition), representing a gap in the geological record.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Absolute age",
+    "fr": "Âge absolu",
+    "d": "Age of a rock or geological event expressed in years, generally obtained by radiometric dating methods based on the decay of radioactive isotopes.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Relative age",
+    "fr": "Âge relatif",
+    "d": "Chronological position of a rock or event in relation to others, established without a numerical value using principles such as superposition or cross-cutting relationships.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Geological map",
+    "fr": "Carte géologique",
+    "d": "Map showing the distribution of outcropping or near-surface rock formations, their age and the structures (faults, folds) affecting them, generally with a legend and cross-sections.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Host rock (country rock)",
+    "fr": "Roche encaissante",
+    "d": "Pre-existing rock in which a later geological structure or body (intrusion, vein, mineralization) was emplaced, as opposed to that body itself.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Protolith",
+    "fr": "Protolithe",
+    "d": "Original rock before metamorphic transformation, whose initial chemical composition largely controls the mineralogy of the resulting metamorphic rock.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Wilson cycle",
+    "fr": "Cycle de Wilson",
+    "d": "Model describing the cyclic evolution of an ocean, from the opening of a continental rift to the formation of a ridge, then to closure by subduction and continental collision, over timescales of about 300 to 500 Myr.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Biomarker",
+    "fr": "Biomarqueur",
+    "d": "Fossil organic molecule (hopane, sterane, pristane) preserved in petroleum or sedimentary rocks, used to identify the biological source and depositional conditions.",
+    "c": "Geochemistry"
+  },
+  {
+    "t": "Diamond",
+    "fr": "Diamant",
+    "d": "Polymorph of carbon stable at very high pressure, formed mainly in the lithospheric mantle beneath cratons and brought up by kimberlites.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Corundum",
+    "fr": "Corindon",
+    "d": "Aluminum oxide (Al₂O₃), hardness 9 on the Mohs scale, whose gem varieties are ruby (chromium, red) and sapphire (iron-titanium, blue).",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Spinel",
+    "fr": "Spinelle",
+    "d": "Magnesium aluminum oxide (MgAl₂O₄), a pressure-indicator mineral used to map the transition from spinel peridotite to garnet peridotite.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Gypsum",
+    "fr": "Gypse",
+    "d": "Hydrated calcium sulfate (CaSO₄·2H₂O), an early evaporite that precipitates before halite in a marine evaporation sequence.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Galena",
+    "fr": "Galène",
+    "d": "Lead sulfide (PbS) with a cubic structure and perfect cleavage, the main lead ore, associated with sphalerite in Pb-Zn deposits.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Sphalerite",
+    "fr": "Sphalérite",
+    "d": "Zinc sulfide (ZnS), the main zinc ore, whose iron content controls its color, from honey-yellow to black.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Magnetite",
+    "fr": "Magnétite",
+    "d": "Ferrimagnetic iron oxide Fe₃O₄, a major carrier of the remanent magnetization used in paleomagnetism.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Hematite",
+    "fr": "Hématite",
+    "d": "Iron oxide Fe₂O₃, a major iron ore stable in oxidizing environments and responsible for the red color of many soils and rocks.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Ilmenite",
+    "fr": "Ilménite",
+    "d": "Iron titanium oxide (FeTiO₃), a common accessory mineral in mafic rocks and the main titanium ore.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Beryl",
+    "fr": "Béryl",
+    "d": "Beryllium aluminum cyclosilicate whose gem varieties include emerald (chromium/vanadium) and aquamarine (iron).",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Staurolite",
+    "fr": "Staurotide",
+    "d": "Aluminum iron nesosilicate, an index mineral of medium-grade regional metamorphism, frequently forming cross-shaped twins.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Epidote",
+    "fr": "Épidote",
+    "d": "Calcium aluminum iron sorosilicate, typical of propylitic hydrothermal alteration and low- to medium-grade metamorphism.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Nepheline",
+    "fr": "Néphéline",
+    "d": "Silica-undersaturated tectosilicate found in quartz-free alkaline igneous rocks such as nephelinite.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Sodalite",
+    "d": "Chlorine-rich tectosilicate of the feldspathoid group, typical of silica-undersaturated alkaline igneous rocks.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Spodumene",
+    "fr": "Spodumène",
+    "d": "Lithium-bearing pyroxene (LiAlSi₂O₆), the main lithium ore mineral extracted from granitic pegmatites.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Cordierite",
+    "fr": "Cordiérite",
+    "d": "Magnesium aluminum cyclosilicate, an index mineral of low-pressure contact metamorphism.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Almandine",
+    "fr": "Almandin",
+    "d": "Iron garnet, the most common metamorphic garnet, typical of medium-grade schists and gneisses.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Forsterite",
+    "fr": "Forstérite",
+    "d": "Magnesium end-member of the olivine series, stable to high temperature; olivine rich in forsterite is the dominant constituent of the upper mantle.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Jadeite",
+    "fr": "Jadéite",
+    "d": "High-pressure sodic clinopyroxene, stable under subduction conditions and used as an indicator of HP-LT metamorphism.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Tremolite",
+    "fr": "Trémolite",
+    "d": "Calcic amphibole of the tremolite-actinolite series, typical of metamorphosed dolomitic marbles and of some asbestos deposits.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Brucite",
+    "d": "Magnesium hydroxide Mg(OH)₂, a common product of the hydrothermal alteration of ultramafic rocks.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Cassiterite",
+    "fr": "Cassitérite",
+    "d": "Tin oxide (SnO₂), the main tin ore, mined from alluvial placers and granite-related veins.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Molybdenite",
+    "fr": "Molybdénite",
+    "d": "Molybdenum sulfide (MoS₂) with a layered structure, the main molybdenum ore, typical of porphyry copper deposits.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Cinnabar",
+    "fr": "Cinabre",
+    "d": "Mercury sulfide (HgS), the main mercury ore, precipitating in low-temperature hydrothermal systems.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Arsenopyrite",
+    "fr": "Arsénopyrite",
+    "d": "Iron arsenic sulfide (FeAsS), a common mineral closely associated with gold in many orogenic deposits.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Zeolite",
+    "fr": "Zéolite",
+    "d": "Group of hydrated microporous tectosilicates, formed in particular by low-temperature alteration of volcanic glass and used as molecular sieves.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Unit cell",
+    "fr": "Maille cristalline",
+    "d": "Smallest representative volume of a crystal, whose repetition by translation in the three directions of space generates the crystal lattice.",
+    "c": "Crystallography"
+  },
+  {
+    "t": "Bravais lattice",
+    "fr": "Réseau de Bravais",
+    "d": "One of the fourteen possible geometric arrangements of lattice points in three-dimensional space, the basis for classifying crystal structures.",
+    "c": "Crystallography"
+  },
+  {
+    "t": "Point group",
+    "fr": "Groupe ponctuel de symétrie",
+    "d": "Set of symmetry operations (rotations, reflections, inversion) that leave one point of the crystal unchanged, defining its crystal class.",
+    "c": "Crystallography"
+  },
+  {
+    "t": "Twin (crystal)",
+    "fr": "Macle",
+    "d": "Oriented association of two or more crystals of the same species following a precise symmetry law, visible in hand specimen or thin section.",
+    "c": "Crystallography"
+  },
+  {
+    "t": "Carlsbad twin",
+    "fr": "Macle de Carlsbad",
+    "d": "Characteristic twin of potassium feldspars obtained by a 180° rotation about the c-axis, common in orthoclase.",
+    "c": "Crystallography"
+  },
+  {
+    "t": "Crystal habit",
+    "fr": "Habitus cristallin",
+    "d": "Characteristic external shape of a crystal (prismatic, tabular, acicular, etc.) resulting from its growth conditions.",
+    "c": "Crystallography"
+  },
+  {
+    "t": "Pleochroism",
+    "fr": "Pléochroïsme",
+    "d": "Color variation of an anisotropic mineral with crystallographic orientation, observed in plane-polarized light.",
+    "c": "Crystallography"
+  },
+  {
+    "t": "Undulose extinction",
+    "fr": "Extinction roulante",
+    "d": "Non-uniform extinction of a crystal seen between crossed polarizers, caused by intracrystalline deformation (dislocation sub-boundaries).",
+    "c": "Crystallography"
+  },
+  {
+    "t": "Optic sign",
+    "fr": "Signe optique",
+    "d": "Property distinguishing positive from negative uniaxial minerals, and positive from negative biaxial minerals, according to the relationship between their refractive indices.",
+    "c": "Crystallography"
+  },
+  {
+    "t": "Optic axial angle (2V)",
+    "fr": "Angle des axes optiques (2V)",
+    "d": "Angle between the two optic axes of a biaxial mineral, measured in thin section to refine its identification.",
+    "c": "Crystallography"
+  },
+  {
+    "t": "X-ray diffraction (XRD)",
+    "fr": "Diffraction des rayons X (DRX)",
+    "d": "Method for identifying crystalline phases based on Bragg's law, analyzing the interference of X-rays diffracted by the atomic lattice.",
+    "c": "Crystallography"
+  },
+  {
+    "t": "Electron microprobe (EPMA)",
+    "fr": "Microsonde électronique (EPMA)",
+    "d": "Instrument for quantitative in situ spot chemical analysis based on spectrometry of the X-rays emitted under electron bombardment.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Raman spectroscopy",
+    "fr": "Spectrométrie Raman",
+    "d": "Non-destructive mineral identification method based on the inelastic scattering of light, sensitive to the nature of chemical bonds.",
+    "c": "Mineralogy"
+  },
+  {
+    "t": "Andesite",
+    "fr": "Andésite",
+    "d": "Intermediate volcanic rock typical of subduction zones, the extrusive equivalent of diorite and dominant in volcanic arcs.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Syenite",
+    "fr": "Syénite",
+    "d": "Alkaline plutonic igneous rock dominated by alkali feldspar, poor in quartz and often containing sodic ferromagnesian minerals.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Obsidian",
+    "fr": "Obsidienne",
+    "d": "Natural volcanic glass, generally rhyolitic, formed by cooling too rapid for crystallization.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Pumice",
+    "fr": "Pierre ponce (pumice)",
+    "d": "Extremely vesicular glassy volcanic rock formed by the sudden release of gas during a felsic explosive eruption.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Volcanic scoria",
+    "fr": "Scorie volcanique",
+    "d": "Vesicular fragment of basaltic to andesitic lava ejected during a Strombolian eruption, building scoria cones.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Volcanic tuff",
+    "fr": "Tuf volcanique",
+    "d": "Consolidated pyroclastic rock formed by the accumulation and lithification of volcanic ash.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Pyroclastic breccia",
+    "fr": "Brèche pyroclastique",
+    "d": "Volcanic deposit made of angular, block-sized fragments produced by explosive fragmentation near the vent.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Aa lava",
+    "fr": "Lave aa",
+    "d": "Basaltic lava flow with a rough, irregular, clinkery surface, resulting from greater cooling and higher viscosity than pahoehoe lava.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Pahoehoe lava",
+    "fr": "Lave pahoehoe",
+    "d": "Basaltic lava flow with a smooth, ropy surface, characteristic of fluid, low-viscosity lava that has cooled little.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Lava tube",
+    "fr": "Tunnel de lave",
+    "d": "Underground conduit formed when the surface of a basaltic flow solidifies while lava keeps flowing inside.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Eruption column",
+    "fr": "Colonne éruptive",
+    "d": "Plume of volcanic gas, ash and fragments driven vertically above a vent during an explosive eruption, reaching its greatest heights in Plinian eruptions.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Plinian eruption",
+    "fr": "Éruption plinienne",
+    "d": "Explosive eruption with a high, sustained eruption column, producing pumice and ash fallout over vast areas.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Strombolian eruption",
+    "fr": "Éruption strombolienne",
+    "d": "Moderately explosive eruption with discrete, rhythmic explosions that eject scoria, typical of a degassing basaltic magma.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Vulcanian eruption",
+    "fr": "Éruption vulcanienne",
+    "d": "Short, violent explosive eruption caused by the failure of a plug of viscous lava blocking the volcanic conduit.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Lava dome",
+    "fr": "Dôme de lave",
+    "d": "Accumulation of viscous lava (dacitic to rhyolitic) that is extruded without flowing far from the vent, forming a bulging relief.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Flank collapse",
+    "fr": "Effondrement de flanc",
+    "d": "Catastrophic gravitational failure of a sector of an unstable volcanic edifice, which can generate a debris avalanche.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Volcanic debris avalanche",
+    "fr": "Avalanche de débris volcanique",
+    "d": "Rapid, massive flow of unsorted volcanic material produced by the collapse of a volcano's flank, as at Mount St. Helens in 1980.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Surtseyan volcanism",
+    "fr": "Volcanisme surtseyen",
+    "d": "Explosive eruptive style resulting from the interaction between basaltic magma and shallow water, producing palagonitized ash deposits.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Phreatomagmatic eruption",
+    "fr": "Éruption phréatomagmatique",
+    "d": "Explosive eruption resulting from direct interaction between magma and external water (groundwater, lake, sea), producing very fine fragmentation.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Diatreme",
+    "fr": "Diatrème",
+    "d": "Vertical breccia-filled volcanic conduit formed by violent phreatomagmatic explosions, typical of diamond-bearing kimberlites.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Fumarole",
+    "fr": "Fumerolle",
+    "d": "Vent emitting volcanic gases (H₂O, CO₂, SO₂, H₂S), persisting between eruptive phases or during passive degassing.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Volcano seismic monitoring",
+    "fr": "Surveillance sismique volcanique",
+    "d": "Monitoring of volcano-tectonic seismicity and harmonic tremor to anticipate rising magma or renewed activity.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Volcanic tremor",
+    "fr": "Trémor volcanique",
+    "d": "Continuous, low-amplitude seismic vibration associated with the circulation of magmatic or hydrothermal fluids within a volcanic edifice.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Volcanic ground deformation",
+    "fr": "Déformation de surface volcanique",
+    "d": "Inflation or subsidence of the ground of a volcanic edifice, caused by the pressurization or draining of a magma reservoir and measured by InSAR or GPS.",
+    "c": "Volcanology"
+  },
+  {
+    "t": "Alkali basalt",
+    "fr": "Basalte alcalin",
+    "d": "Silica-undersaturated basalt rich in incompatible elements, typical of intraplate hotspot volcanism.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Tholeiitic basalt",
+    "fr": "Basalte tholéiitique",
+    "d": "Silica-saturated to oversaturated basalt poor in alkalis, typical of mid-ocean ridges and large igneous provinces.",
+    "c": "Petrology"
+  },
+  {
+    "t": "OIB",
+    "d": "Ocean Island Basalt: enriched alkaline to tholeiitic basalt produced by intraplate hotspot volcanism, as in Hawaii.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Greenschist",
+    "fr": "Schiste vert",
+    "d": "Low-grade metamorphic rock rich in chlorite, epidote and actinolite, derived from the metamorphism of mafic rocks.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Marble",
+    "fr": "Marbre",
+    "d": "Carbonate metamorphic rock resulting from the recrystallization of a limestone or dolomite under temperature and pressure.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Slate",
+    "fr": "Ardoise",
+    "d": "Very low-grade metamorphic rock derived from a pelite, with a fine cleavage (slaty cleavage) that allows it to be split into sheets.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Mica schist",
+    "fr": "Micaschiste",
+    "d": "Low- to medium-grade metamorphic rock rich in aligned micas that define a well-marked schistosity, derived from a pelite.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Metamorphic geothermal gradient",
+    "fr": "Gradient géothermique métamorphique",
+    "d": "Rate of temperature increase with depth in an orogenic belt, which characterizes the type of metamorphism (high T/low P, etc.).",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Metamorphic reaction",
+    "fr": "Réaction métamorphique",
+    "d": "Mineral transformation of a rock, often isochemical, in response to a change in pressure, temperature or fluid composition.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Metamorphic zone",
+    "fr": "Zone métamorphique",
+    "d": "Mapped area bounded by isograds and characterized by an index mineral assemblage representing a range of P-T conditions.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Contact aureole",
+    "fr": "Auréole de contact",
+    "d": "Zone of thermal metamorphism developed around a magmatic intrusion, whose width depends on the size and temperature of the pluton.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Retrograde metamorphism",
+    "fr": "Métamorphisme rétrograde",
+    "d": "Mineral re-equilibration of a metamorphic rock as it returns to lower pressure and temperature conditions.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Prograde metamorphism",
+    "fr": "Métamorphisme prograde",
+    "d": "Mineral evolution of a rock toward assemblages stable at increasing pressure and/or temperature.",
+    "c": "Metamorphism"
+  },
+  {
+    "t": "Oxygen fugacity",
+    "fr": "Fugacité d'oxygène",
+    "d": "Measure of the effective activity of oxygen in a magmatic or metamorphic system, controlling the oxidation state of iron-bearing phases.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Cumulate",
+    "fr": "Cumulat",
+    "d": "Igneous rock formed by the accumulation of early crystals, often by gravity at the bottom of a magma chamber, during fractional crystallization.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Primary magma",
+    "fr": "Magma primaire",
+    "d": "Silicate liquid produced directly by partial melting of the mantle or crust, without any later differentiation.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Crustal assimilation",
+    "fr": "Assimilation crustale",
+    "d": "Incorporation of crustal host material into a rising magma, changing its chemical and isotopic composition.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Xenocryst",
+    "fr": "Xénocristal",
+    "d": "Foreign crystal incorporated in a magma, inherited from a host rock or an earlier magma and not in equilibrium with the host liquid.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Phase diagram",
+    "fr": "Diagramme de phases",
+    "d": "Graphical representation of the stability fields of mineral and liquid phases as a function of variables such as pressure, temperature or composition.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Eutectic",
+    "fr": "Eutectique",
+    "d": "Point in a phase diagram where a liquid crystallizes simultaneously into several solid phases at fixed composition and temperature.",
+    "c": "Petrology"
+  },
+  {
+    "t": "Telogenesis",
+    "fr": "Télogénèse",
+    "d": "Late stage of diagenesis in which a buried sedimentary rock is brought back near the surface and exposed to new meteoric fluids.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Sparry cement (sparite)",
+    "fr": "Ciment sparitique",
+    "d": "Diagenetic carbonate cement with coarse, clear crystals, precipitated in the pores of a carbonate rock, as opposed to micrite.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Diagenetic dissolution",
+    "fr": "Dissolution diagénétique",
+    "d": "Partial or total disappearance of a mineral under the action of fluids undersaturated with respect to it, creating secondary porosity.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Syntaxial overgrowth",
+    "fr": "Surcroissance syntaxiale",
+    "d": "Diagenetic growth of a mineral cement in optical and crystallographic continuity with a pre-existing detrital grain.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Neomorphism",
+    "fr": "Néomorphisme",
+    "d": "Diagenetic transformation of a mineral into itself or into a polymorph (such as aragonite to calcite), with a change in crystal texture but not in overall chemical composition.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Pressure solution (pressolution)",
+    "fr": "Pression-solution",
+    "d": "Preferential dissolution of a mineral at grain contacts under stress, with reprecipitation in areas of lower stress.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Mechanical compaction",
+    "fr": "Compaction mécanique",
+    "d": "Porosity loss in a sediment under the weight of the overburden, through grain rearrangement and fracturing, without chemical dissolution.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Diagenetic window",
+    "fr": "Fenêtre diagénétique",
+    "d": "Depth and temperature range within which a given diagenetic transformation (dolomitization, illitization, etc.) is active.",
+    "c": "Diagenesis"
+  },
+  {
+    "t": "Chronostratigraphy",
+    "fr": "Chronostratigraphie",
+    "d": "Branch of stratigraphy that organizes rocks into units corresponding to precise intervals of geological time (stages, series, systems).",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Lithostratigraphy",
+    "fr": "Lithostratigraphie",
+    "d": "Subdivision of rocks into units (formations, members) defined by their observable lithological characteristics, regardless of age.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Depositional sequence",
+    "fr": "Séquence de dépôt",
+    "d": "Genetic stratigraphic unit bounded by unconformities or their correlative conformities, produced by a full cycle of change in accommodation space.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Lowstand systems tract (LST)",
+    "fr": "Cortège de bas niveau marin (LST)",
+    "d": "Sedimentary deposits formed during a fall and then a lowstand of relative sea level, at the base of a sequence.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Transgressive systems tract (TST)",
+    "fr": "Cortège transgressif (TST)",
+    "d": "Sedimentary deposits formed during a rise in relative sea level, between the transgressive surface and the maximum flooding surface.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Highstand systems tract (HST)",
+    "fr": "Cortège de haut niveau marin (HST)",
+    "d": "Sedimentary deposits formed as relative sea-level rise slows and then stabilizes after maximum flooding.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Transgressive ravinement surface",
+    "fr": "Surface de ravinement transgressif",
+    "d": "Erosion surface cut by waves as the shoreline migrates landward during a marine transgression.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Downlap",
+    "d": "Stratal termination of an inclined layer that ends downdip against an underlying horizontal or subhorizontal surface.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Toplap",
+    "d": "Stratal termination of inclined layers against an overlying subhorizontal surface, without significant erosion (non-deposition).",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Erosional truncation",
+    "fr": "Troncature érosive",
+    "d": "Stratal termination of a layer cut by an overlying erosion surface, indicating an episode of erosion after deposition.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Eustasy",
+    "fr": "Eustatisme",
+    "d": "Global, synchronous change in sea level resulting from changes in the volume of ocean water or of the ocean basins.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Stratigraphic correlation",
+    "fr": "Corrélation stratigraphique",
+    "d": "Establishing temporal or lithological equivalence between geographically separate rock units by biostratigraphy, chemostratigraphy or geochronology.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Stratigraphic hiatus",
+    "fr": "Hiatus stratigraphique",
+    "d": "Interval of time not represented by rocks in a succession, corresponding to an episode of non-deposition or erosion.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Disconformity",
+    "fr": "Discordance de ravinement",
+    "d": "Irregular erosion surface separating two sedimentary units, without a notable change in dip between the layers above and below.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Seismic-reflector correlation",
+    "fr": "Échostratigraphie",
+    "d": "Stratigraphic correlation based on the geometry and configuration of the reflectors observed on seismic reflection profiles.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Stratigraphic column",
+    "fr": "Colonne stratigraphique",
+    "d": "Vertical graphic summary of the succession of lithological units in a region, with their thickness and relative age.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Stratigraphic stage",
+    "fr": "Étage stratigraphique",
+    "d": "Fundamental chronostratigraphic unit, a subdivision of a series, defined by a lower boundary fixed at a GSSP.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Assemblage zone (biozone)",
+    "fr": "Zone d'assemblage (biozone)",
+    "d": "Body of rock characterized by a natural association of fossil taxa distinct from adjacent zones, regardless of their individual stratigraphic ranges.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "End-Permian extinction",
+    "fr": "Extinction de la fin du Permien",
+    "d": "Most severe biological crisis of the Phanerozoic (~252 Ma), which wiped out up to about 96% of marine species and is linked to Siberian Traps volcanism.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Ediacaran fauna",
+    "fr": "Faune d'Ediacara",
+    "d": "Assemblage of enigmatic multicellular organisms from the latest Neoproterozoic (about 575-539 Ma), preceding the Cambrian explosion.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Stromatolite",
+    "fr": "Stromatolithe",
+    "d": "Laminated sedimentary structure built by the trapping and precipitation of carbonate by microbial mats, mainly of cyanobacteria.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Trace fossil",
+    "fr": "Trace fossile",
+    "d": "Record of an organism's activity (movement, feeding, burrowing) preserved in sediment and studied by ichnology.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Actuopaleontology",
+    "fr": "Actuopaléontologie",
+    "d": "Study of present-day biological and sedimentary processes in order to better interpret fossil archives and their taphonomy.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Paleoecology",
+    "fr": "Paléoécologie",
+    "d": "Study of the relationships between fossil organisms and their environment, reconstructed from faunal, floral and sedimentary assemblages.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Index species (stratigraphic fossil)",
+    "fr": "Espèce index (fossile stratigraphique)",
+    "d": "Taxon with a wide geographic distribution and short stratigraphic range that is easy to identify, used to date and correlate strata.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Microfossil",
+    "fr": "Microfossile",
+    "d": "Microscopic fossil (foraminifera, ostracods, nannofossils, pollen), studied with specific preparation and observation techniques.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Palynology",
+    "fr": "Palynologie",
+    "d": "Study of organic microfossils (pollen, spores, dinoflagellate cysts), used in biostratigraphy and paleoenvironmental reconstruction.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Ostracod",
+    "fr": "Ostracode",
+    "d": "Small, usually microscopic bivalved crustacean with a calcified carapace, widely used in biostratigraphy and in the paleoecology of aquatic environments.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Radiolarian",
+    "fr": "Radiolaire",
+    "d": "Single-celled marine protist with a siliceous skeleton, used in biostratigraphy and forming radiolarites.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Diatom",
+    "fr": "Diatomée",
+    "d": "Single-celled alga with a siliceous shell (frustule), abundant in marine and lake plankton and forming diatomites.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Coccolithophore",
+    "fr": "Coccolithophoridé",
+    "d": "Single-celled marine alga that produces microscopic calcareous plates (coccoliths), a major constituent of calcareous nannofossils and chalk.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Crinoid",
+    "fr": "Crinoïde",
+    "d": "Echinoderm typically attached to the seabed by a jointed stem, whose scattered ossicles often form crinoidal limestones.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Bryozoan",
+    "fr": "Bryozoaire",
+    "d": "Colonial, mostly marine invertebrate that builds a calcareous or chitinous skeleton and contributes to reef structures.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Rudist",
+    "fr": "Rudiste",
+    "d": "Thick-shelled attached marine bivalve that built reefs in the Cretaceous and disappeared by the Cretaceous-Paleogene extinction.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Nautiloid",
+    "fr": "Nautiloïde",
+    "d": "Cephalopod with a chambered shell, straight or coiled, and simple suture lines; an ancient group of which living nautiluses are the only survivors.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Internal mold (steinkern)",
+    "fr": "Moule interne (steinkern)",
+    "d": "Natural cast of the inner cavity of a shell or test in sediment or mineral, left after the shell itself has dissolved.",
+    "c": "Paleontology"
+  },
+  {
+    "t": "Calcic paleosol (calcrete)",
+    "fr": "Paléosol calcique (calcrète)",
+    "d": "Fossil soil horizon enriched in calcium carbonate by pedogenic precipitation, indicating a seasonally dry climate.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Speleothem",
+    "fr": "Spéléothème",
+    "d": "Mineral formation (stalactite, stalagmite) produced in a cave by carbonate precipitation, whose isotopic composition records past climate variations.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Ice core",
+    "fr": "Carotte de glace",
+    "d": "Cylinder of ice drilled from a polar ice sheet or glacier, archiving past atmospheric composition and temperature.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Milankovitch cycle",
+    "fr": "Cycle de Milankovitch",
+    "d": "Periodic variation in the Earth's orbital parameters (eccentricity, obliquity, precession) that modulates insolation and paces glacial-interglacial cycles.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Orbital eccentricity",
+    "fr": "Excentricité orbitale",
+    "d": "Parameter describing how far the Earth's orbit departs from a perfect circle, varying with periods of about 100,000 and 405,000 years.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Obliquity",
+    "fr": "Obliquité de l'écliptique",
+    "d": "Tilt of the Earth's rotation axis relative to the perpendicular to its orbital plane, varying with a period of about 41,000 years and modulating seasonal contrasts.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Precession of the equinoxes",
+    "fr": "Précession des équinoxes",
+    "d": "Slow rotation of the Earth's axis around a cone, whose climatic effect has a period of about 21,000 years, modulating the seasonal distribution of insolation.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Holocene climatic optimum",
+    "fr": "Optimum climatique de l'Holocène",
+    "d": "Warm period about 9,000 to 5,000 years ago, characterized by temperatures generally above the pre-industrial average, especially at mid- and high northern latitudes.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Little Ice Age",
+    "fr": "Petit Âge Glaciaire",
+    "d": "Period of relative cooling in the Northern Hemisphere between about 1300 and 1850, marked by the advance of Alpine glaciers.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Heinrich event",
+    "fr": "Événement de Heinrich",
+    "d": "Episode of massive iceberg discharge from the Laurentide ice sheet into the North Atlantic during the last glaciation, recorded by layers of ice-rafted debris (IRD).",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Dansgaard-Oeschger oscillation",
+    "fr": "Oscillation de Dansgaard-Oeschger",
+    "d": "Rapid climate cycle of abrupt warming followed by gradual cooling, identified in Greenland ice cores from the last glaciation.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Paleocene-Eocene Thermal Maximum (PETM)",
+    "fr": "Maximum thermique Paléocène-Éocène (PETM)",
+    "d": "Episode of abrupt global warming (~56 Ma) associated with a massive release of isotopically light carbon into the atmosphere and ocean.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Eocene climatic optimum",
+    "fr": "Optimum climatique de l'Éocène",
+    "d": "Interval of very warm global climate (early to middle Eocene) marked by the absence of permanent polar ice sheets.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Eocene-Oligocene transition",
+    "fr": "Transition Éocène-Oligocène",
+    "d": "Major global cooling (~34 Ma) marked by the first permanent ice sheet on Antarctica.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Last Glacial Maximum (LGM)",
+    "fr": "Dernier Maximum Glaciaire (LGM)",
+    "d": "Period of maximum extent of continental ice sheets during the last glaciation, about 21,000 years ago.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Ice-rafted debris index (IRD)",
+    "fr": "Indice de débris ice-rafted (IRD)",
+    "d": "Concentration of coarse detrital material carried by icebergs and deposited in marine sediments, used as a proxy for iceberg discharge events.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Dendroclimatology",
+    "fr": "Dendroclimatologie",
+    "d": "Method for reconstructing past climate variations from the width and density of annual tree growth rings.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "CO₂ greenhouse effect in paleoclimate",
+    "fr": "Effet de serre paléoclimatique du CO₂",
+    "d": "Role of atmospheric carbon dioxide as the main long-term radiative forcing in climate reconstructions of geological time.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Benthic isotope stack",
+    "fr": "Courbe isotopique benthique composite",
+    "d": "Compilation of benthic foraminifera δ18O data from many ocean drill sites, a global reference for Cenozoic climate cycles.",
+    "c": "Paleoclimatology"
+  },
+  {
+    "t": "Cap rock (seal)",
+    "fr": "Roche couverture (cap rock)",
+    "d": "Impermeable rock overlying a reservoir that prevents hydrocarbons from migrating upward and allows them to accumulate.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Active petroleum system",
+    "fr": "Système pétrolier actif",
+    "d": "Petroleum system in which all the elements (source rock, reservoir, seal, trap) and processes (generation, migration, accumulation) operate in step.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Condensate window",
+    "fr": "Fenêtre à condensat",
+    "d": "Thermal maturity range of a source rock producing a mixture of gas and light liquids (condensates), between the oil window and the dry gas window.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Vitrinite reflectance (Ro)",
+    "fr": "Réflectance de la vitrinite (Ro)",
+    "d": "Optical measurement of the reflectivity of vitrinite, used as a standard indicator of the thermal maturity of a source rock.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Hydrogen index (HI)",
+    "fr": "Indice d'hydrogène (IH)",
+    "d": "Rock-Eval pyrolysis parameter expressing the amount of hydrocarbons that can be generated relative to total organic carbon, an indicator of kerogen type.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Type I kerogen",
+    "fr": "Kérogène de type I",
+    "d": "Kerogen of lacustrine algal origin, rich in hydrogen, with high oil generation potential.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Type II kerogen",
+    "fr": "Kérogène de type II",
+    "d": "Kerogen of marine origin, mixed algal and bacterial, generating mainly oil and then gas as maturity increases.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Type III kerogen",
+    "fr": "Kérogène de type III",
+    "d": "Kerogen of terrestrial origin (woody plant debris), poor in hydrogen, generating mainly gas.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Secondary cracking",
+    "fr": "Craquage secondaire",
+    "d": "Thermal breakdown of already generated oil into lighter hydrocarbons and gas at high thermal maturity.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Hydrocarbon biodegradation",
+    "fr": "Biodégradation des hydrocarbures",
+    "d": "Alteration of reservoir oil by aerobic or anaerobic bacteria, increasing its density and viscosity (heavy oil).",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Combination trap",
+    "fr": "Piège combiné",
+    "d": "Petroleum trap resulting from a combination of structural (fault, fold) and stratigraphic (pinch-out, facies change) elements.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Gas-oil-water three-phase zone",
+    "fr": "Point triple gaz-huile-eau",
+    "d": "Zone of a reservoir where the three fluid phases coexist, between the gas-oil contact and the oil-water contact.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Gas cap",
+    "fr": "Chapeau de gaz (gas cap)",
+    "d": "Volume of free gas accumulated at the top of an oil reservoir when the pressure is below the bubble point.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Petroliferous sedimentary basin",
+    "fr": "Bassin sédimentaire pétroligène",
+    "d": "Sedimentary basin that has developed the geological conditions needed to generate, migrate and trap hydrocarbons.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Oil-source rock correlation",
+    "fr": "Corrélation géochimique huile-roche mère",
+    "d": "Comparison of the molecular and isotopic signatures of an oil and a candidate source rock to establish their genetic relationship.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Petroleum biomarker",
+    "fr": "Biomarqueur pétrolier",
+    "d": "Fossil organic molecule inherited from a biological precursor that preserves information on the depositional environment and maturity of the source rock.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Pristane/phytane (Pr/Ph ratio)",
+    "fr": "Pristane/phytane (rapport Pr/Ph)",
+    "d": "Ratio of isoprenoid biomarkers used to characterize the redox conditions of the source rock's depositional environment.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Sonic log",
+    "fr": "Diagraphie sonique",
+    "d": "Measurement of the transit time of an acoustic wave in the formation, used to estimate porosity and compaction and to calibrate seismic data.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Density log",
+    "fr": "Diagraphie de densité",
+    "d": "Measurement of the electron density of the formation by gamma-ray scattering, used to estimate porosity and lithology.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Deep vs shallow resistivity log",
+    "fr": "Log de résistivité profonde vs peu profonde",
+    "d": "Comparison of resistivity measurements at different depths of investigation to identify the zone invaded by mud filtrate.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Invaded zone",
+    "fr": "Zone envahie (invaded zone)",
+    "d": "Part of the formation next to the well where drilling mud filtrate has partly replaced the original fluids.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Mudcake",
+    "fr": "Cake de boue (mudcake)",
+    "d": "Deposit of solid particles from the drilling mud formed on the borehole wall opposite permeable formations, limiting filtration.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Equivalent circulating density (ECD)",
+    "fr": "Densité équivalente de circulation (ECD)",
+    "d": "Pressure exerted on the formation by the circulating mud column, including friction losses, expressed as an equivalent density.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Drilling operating window",
+    "fr": "Fenêtre opérationnelle de forage",
+    "d": "Range of mud density between the pore pressure gradient and the fracture gradient within which drilling can be carried out safely.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Primary cementing (well)",
+    "fr": "Cimentation primaire (puits)",
+    "d": "Placement of cement slurry in the annulus of a well just after a casing is run, providing zonal isolation.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Wellhead",
+    "fr": "Tête de puits (wellhead)",
+    "d": "Equipment installed at the surface at the top of a well, supporting the casings and allowing pressure control.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Christmas tree",
+    "fr": "Arbre de Noël (Christmas tree)",
+    "d": "Assembly of valves installed on the wellhead to control and regulate hydrocarbon production.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Directional drilling",
+    "fr": "Forage directionnel",
+    "d": "Drilling technique that deliberately deviates the path of a well from the vertical to reach a distant target.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Horizontal drilling",
+    "fr": "Forage horizontal",
+    "d": "Directional drilling technique that brings the well path to an inclination close to 90°, maximizing contact with a thin reservoir.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Multilateral well",
+    "fr": "Puits multilatéral",
+    "d": "Well with several horizontal or deviated branches drilled from a main bore to maximize reservoir drainage.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Matrix stimulation (acidizing)",
+    "fr": "Stimulation matricielle (acidification)",
+    "d": "Well treatment that injects acid below fracture pressure to dissolve blockages and restore permeability.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Open-hole completion",
+    "fr": "Complétion à trous ouverts (open hole)",
+    "d": "Well completion in which the reservoir section is neither cased nor cemented, leaving the rock in direct contact with the well.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Selective (multi-zone) completion",
+    "fr": "Complétion sélective (multi-zones)",
+    "d": "Completion that allows separate production from, or injection into, several intervals of the same well using isolation packers.",
+    "c": "Petroleum Engineering"
+  },
+  {
+    "t": "Primary recovery",
+    "fr": "Récupération primaire",
+    "d": "Production phase of a hydrocarbon field that relies on the natural energy of the reservoir, without injecting external energy.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Secondary recovery",
+    "fr": "Récupération secondaire",
+    "d": "Production phase that uses water or gas injection to maintain reservoir pressure and increase the recovery factor.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Tertiary recovery (EOR)",
+    "fr": "Récupération tertiaire (EOR)",
+    "d": "Advanced techniques (CO₂, polymer or steam injection) used to extract residual oil not mobilized by primary and secondary recovery.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Injection well",
+    "fr": "Puits d'injection",
+    "d": "Well used to inject water, gas or another fluid into a reservoir to maintain pressure or push hydrocarbons toward the producing wells.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Well spacing",
+    "fr": "Espacement des puits (well spacing)",
+    "d": "Horizontal distance between producing wells in the same field, optimized to maximize recovery without excessive drainage interference.",
+    "c": "Petroleum Geology"
+  },
+  {
+    "t": "Depletion (reservoir)",
+    "fr": "Déplétion (réservoir)",
+    "d": "Gradual decrease in reservoir pressure as the fluids it contains are extracted.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Associated aquifer (reservoir)",
+    "fr": "Aquifère associé (réservoir)",
+    "d": "Water-bearing zone in hydraulic continuity with a hydrocarbon reservoir, whose expansion helps maintain pressure during production.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Reservoir continuity",
+    "fr": "Continuité de réservoir",
+    "d": "Degree of geometric and hydraulic connection between the porous, permeable rock bodies of a reservoir, controlling drainage efficiency.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Reservoir heterogeneity",
+    "fr": "Hétérogénéité de réservoir",
+    "d": "Spatial variation in petrophysical properties (porosity, permeability, saturation) within a reservoir, influencing sweep and recovery.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Permeability baffle",
+    "fr": "Baffle de perméabilité",
+    "d": "Low-permeability zone within a reservoir that locally slows or diverts fluid flow without stopping it completely.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Permeability barrier",
+    "fr": "Barrière de perméabilité",
+    "d": "Impermeable zone within a reservoir that completely prevents fluid communication between two compartments.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Reservoir compartmentalization",
+    "fr": "Compartimentage de réservoir",
+    "d": "Division of a reservoir into several units hydraulically isolated by sealing faults or stratigraphic barriers.",
+    "c": "Reservoirs"
+  },
+  {
+    "t": "Capillary pressure",
+    "fr": "Pression capillaire",
+    "d": "Pressure difference between two immiscible fluids across a curved interface in a porous medium, controlling fluid distribution.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Irreducible water saturation (Swi)",
+    "fr": "Saturation en eau irréductible (Swi)",
+    "d": "Fraction of the pore volume occupied by water that stays immobile even under a high pressure gradient, held by capillary forces.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Formation resistivity factor (F)",
+    "fr": "Facteur de résistivité de formation (F)",
+    "d": "Ratio of the resistivity of a water-saturated rock to the resistivity of the water it contains, related to porosity by Archie's law.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Cementation exponent (m)",
+    "fr": "Facteur de cimentation (m)",
+    "d": "Exponent in Archie's law relating porosity to the formation factor, dependent on the tortuosity of the pore network.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Tortuosity (porous medium)",
+    "fr": "Tortuosité (milieu poreux)",
+    "d": "Measure of how winding the flow paths in a porous medium are compared with a straight line, influencing effective permeability.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Equivalent pore radius",
+    "fr": "Rayon de pore équivalent",
+    "d": "Characteristic radius derived from the pore size distribution of a rock, often estimated by mercury injection (MICP).",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Mixed wettability",
+    "fr": "Mouillabilité mixte",
+    "d": "State of a reservoir in which some pore surfaces are water-wet and others oil-wet, strongly influencing recovery.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Relative permeability curve",
+    "fr": "Courbe de perméabilité relative",
+    "d": "Function describing how the effective permeability to each fluid phase varies with saturation, essential to reservoir simulation.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Routine core analysis (RCAL)",
+    "fr": "Analyse de carotte conventionnelle (RCAL)",
+    "d": "Set of basic petrophysical measurements (porosity, permeability, saturation) carried out routinely on core samples.",
+    "c": "Petrophysics"
+  },
+  {
+    "t": "Epigenetic deposit",
+    "fr": "Gisement épigénétique",
+    "d": "Mineral deposit formed after its host rock, by circulation of mineralizing fluids through pre-existing structures.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Syngenetic deposit",
+    "fr": "Gisement syngénétique",
+    "d": "Mineral deposit formed at the same time as its host rock, for example by chemical precipitation during sedimentation.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Mineral zoning (deposit)",
+    "fr": "Zonalité minéralogique (gisement)",
+    "d": "Ordered distribution of mineral species around a mineralizing center, reflecting the gradient in fluid temperature and composition.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Hydrothermal alteration halo",
+    "fr": "Halo d'altération hydrothermale",
+    "d": "Aureole of alteration minerals developed around a mineralized body, used as an exploration guide to target mineralization.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Soil geochemical anomaly",
+    "fr": "Anomalie géochimique en sol",
+    "d": "Concentration of elements of interest in soils above the regional background, used to target underlying mineralization.",
+    "c": "Mineral Resources"
+  },
+  {
+    "t": "Infill drilling",
+    "fr": "Forage de définition (infill drilling)",
+    "d": "Closely spaced drilling carried out to tighten the exploration or production grid and refine the resource estimate of a deposit.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Strip ratio (open pit)",
+    "fr": "Ratio de découverture (stripping ratio)",
+    "d": "Ratio of the volume of waste to be removed to the volume of ore recovered in an open-pit mine.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Block caving method",
+    "fr": "Foudroyage par blocs (block caving)",
+    "d": "Underground gravity mining method in which the ore gradually collapses under its own weight after its base has been undercut.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Powder factor (explosives)",
+    "fr": "Facteur de charge (explosifs)",
+    "d": "Amount of explosive used per unit volume or mass of rock to be blasted, a key parameter in mine blast design.",
+    "c": "Mining Engineering"
+  },
+  {
+    "t": "Slug test",
+    "d": "Localized hydraulic test that causes an instantaneous change in water level in a piezometer and then tracks its return to equilibrium, to estimate hydraulic conductivity locally.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Depth to water table",
+    "fr": "Franc-bord (aquifère)",
+    "d": "Thickness of the unsaturated zone separating the ground surface from the water table of an unconfined aquifer.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Specific capacity (well)",
+    "fr": "Débit spécifique de puits",
+    "d": "Ratio of the rate pumped from a well to the resulting drawdown, an indicator of the productivity of the well and the aquifer.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Radius of influence (pumping)",
+    "fr": "Rayon d'action d'un pompage",
+    "d": "Distance at which the drawdown caused by pumping becomes negligible, dependent on transmissivity, storage and pumping time.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Cone of depression",
+    "fr": "Cône de rabattement",
+    "d": "Lowering of the piezometric surface around a pumping well, approximately conical in shape.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Pumping test",
+    "fr": "Essai de puits (pumping test)",
+    "d": "Field experiment in which a well is pumped at a controlled rate while drawdown is measured, to determine the hydraulic parameters of the aquifer.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Recovery test",
+    "fr": "Essai de remontée (recovery test)",
+    "d": "Measurement of the rise in water level after pumping stops, used to check the transmissivity estimated by the pumping test.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Groundwater tracing",
+    "fr": "Traçage hydrogéologique",
+    "d": "Injection of a tracer (dye, salt, isotope) into an aquifer system to determine travel times and hydraulic connections.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Residence time (groundwater)",
+    "fr": "Temps de résidence (eau souterraine)",
+    "d": "Average time a water molecule spends in an aquifer system between infiltration and its outlet.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Water table fluctuation zone",
+    "fr": "Zone de battement de nappe",
+    "d": "Interval of seasonal or multi-year fluctuation in the water table of an unconfined aquifer.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Hydrogeochemical facies",
+    "fr": "Faciès hydrogéochimique",
+    "d": "Group of groundwaters sharing a similar dominant ion composition, conventionally shown on a Piper diagram.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Mineral saturation index (water)",
+    "fr": "Indice de saturation minéralogique (eau)",
+    "d": "Thermodynamic quantity indicating whether a water is undersaturated, at equilibrium or supersaturated with respect to a given mineral phase.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Base exchange (hydrogeochemistry)",
+    "fr": "Échange de base (hydrogéochimie)",
+    "d": "Ion exchange reaction between groundwater and clay surfaces that changes the chemical facies of the water, for example during saltwater intrusion.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Intrinsic aquifer vulnerability",
+    "fr": "Vulnérabilité intrinsèque d'un aquifère",
+    "d": "Natural sensitivity of an aquifer to contamination, determined by its geological and hydrogeological characteristics regardless of the pollution source.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Contaminant plume",
+    "fr": "Panache de contamination",
+    "d": "Volume of soil or groundwater affected by the migration of a pollutant from its source, whose shape depends on flow and dispersion.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Natural attenuation (pollution)",
+    "fr": "Atténuation naturelle (pollution)",
+    "d": "Physical, chemical and biological processes that naturally reduce the concentration, toxicity or mobility of a pollutant without active intervention.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Bioremediation",
+    "fr": "Bio-remédiation",
+    "d": "Cleanup technique that uses the activity of microorganisms to degrade or transform contaminants in soils or groundwater.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Pump-and-treat",
+    "fr": "Pompage et traitement (pump-and-treat)",
+    "d": "Cleanup technique that extracts contaminated groundwater by pumping and treats it at the surface before reinjection or discharge.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Drinking water protection zone",
+    "fr": "Périmètre de protection de captage",
+    "d": "Area delimited around a drinking water abstraction point, with restrictions on use proportional to the contamination risk.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Karstification",
+    "d": "Chemical dissolution of a carbonate or evaporite rock by groundwater, creating a network of cavities and conduits.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Flow in fractured media",
+    "fr": "Écoulement en milieu fracturé",
+    "d": "Groundwater circulation controlled mainly by a network of fractures and discontinuities rather than by the porosity of the rock matrix.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Multilayer aquifer",
+    "fr": "Aquifère multicouche",
+    "d": "Aquifer system made up of several stacked permeable units separated by semi-permeable or impermeable layers.",
+    "c": "Hydrogeology"
+  },
+  {
+    "t": "Wide-angle seismic reflection",
+    "fr": "Réflexion sismique grand angle",
+    "d": "Seismic acquisition technique using large source-receiver offsets to image deep interfaces in the crust and mantle.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "3D seismic",
+    "fr": "Sismique 3D",
+    "d": "Seismic acquisition technique producing a data volume that allows three-dimensional imaging of the ground at depth.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Pre-stack depth migration (PSDM)",
+    "fr": "Migration en profondeur avant sommation (PSDM)",
+    "d": "Advanced seismic processing technique that repositions reflectors in depth, suited to complex geological structures.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Interval velocity (seismic)",
+    "fr": "Vitesse d'intervalle (sismique)",
+    "d": "Average propagation velocity of seismic waves between two reflectors, calculated from NMO velocities with the Dix formula.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Common midpoint (CMP)",
+    "fr": "Point miroir commun (CMP)",
+    "d": "Surface point midway between the source and receiver of many seismic paths; for flat layers these share the same reflection point at depth, and their traces are stacked to improve the signal-to-noise ratio.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Seismic deconvolution",
+    "fr": "Déconvolution sismique",
+    "d": "Seismic signal processing that compresses the source wavelet to improve the vertical resolution of reflectors.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Seismic attribute",
+    "fr": "Attribut sismique",
+    "d": "Quantity mathematically derived from seismic data (amplitude, frequency, phase) and used to characterize reservoir lithology or fluids.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Seismic inversion",
+    "fr": "Inversion sismique",
+    "d": "Transformation of seismic amplitudes into physical rock properties (acoustic impedance) by a mathematical inverse process.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Residual gravity anomaly",
+    "fr": "Anomalie de gravité résiduelle",
+    "d": "Component of the gravity anomaly isolated after removing the regional trend, highlighting local structures.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Free-air correction",
+    "fr": "Correction à l'air libre",
+    "d": "Gravity correction compensating for the decrease in gravity with altitude, without accounting for the mass of rock in between.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Gravimeter",
+    "fr": "Gravimètre",
+    "d": "Very high-precision instrument measuring variations in the Earth's gravity field, used in gravity surveys.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Magnetic anomaly",
+    "fr": "Anomalie magnétique",
+    "d": "Difference between the locally measured magnetic field and the reference Earth field, revealing contrasts in the magnetic susceptibility of rocks at depth.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Reduction to the pole (magnetics)",
+    "fr": "Réduction au pôle (magnétisme)",
+    "d": "Mathematical transformation of magnetic data that recenters anomalies directly above their source, as if they had been measured at the magnetic pole.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Proton magnetometer",
+    "fr": "Magnétomètre à protons",
+    "d": "Instrument measuring the total intensity of the Earth's magnetic field, based on the precession of proton spins in a fluid.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Electrical resistivity profile",
+    "fr": "Panneau électrique (résistivité)",
+    "d": "Multi-electrode array used to acquire resistivity measurements both laterally and with depth to build an electrical tomography image.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Vertical electrical sounding (VES)",
+    "fr": "Sondage électrique vertical (SEV)",
+    "d": "Electrical survey method that varies electrode spacing around a fixed point to probe resistivity with depth.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Seismoelectric method",
+    "fr": "Méthode sismoélectrique",
+    "d": "Geophysical method using the coupling between seismic waves and the electric fields they induce in a saturated porous medium.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Ground-penetrating radar (GPR)",
+    "fr": "Géoradar (GPR)",
+    "d": "Geophysical method using the reflection of high-frequency electromagnetic waves to image the shallow ground at high resolution.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Rayleigh wave",
+    "fr": "Onde de Rayleigh",
+    "d": "Seismic surface wave with retrograde elliptical motion, whose propagation velocity depends on the shallow shear-wave velocity structure.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Love wave",
+    "fr": "Onde de Love",
+    "d": "Seismic surface wave with horizontal transverse motion, generally traveling faster than Rayleigh waves in a layered medium.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Seismic moment tensor",
+    "fr": "Tenseur des moments sismiques",
+    "d": "Generalized mathematical representation of an earthquake source, describing the type of rupture beyond the simple double-couple model.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Moment magnitude (Mw)",
+    "fr": "Magnitude de moment (Mw)",
+    "d": "Earthquake magnitude scale based on the scalar seismic moment, more robust than local scales for very large earthquakes.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Gutenberg-Richter law",
+    "fr": "Loi de Gutenberg-Richter",
+    "d": "Log-linear statistical relationship between the magnitude of earthquakes and how often they occur in a given region.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Seismological network",
+    "fr": "Réseau sismologique",
+    "d": "Geographically distributed set of seismometer stations whose combined records are used to locate and characterize earthquakes.",
+    "c": "Geophysics"
+  },
+  {
+    "t": "Experimental variogram",
+    "fr": "Variogramme expérimental",
+    "d": "Graph of the semivariance of a regionalized variable as a function of distance, the basis of geostatistical analysis.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Spherical variogram model",
+    "fr": "Modèle de variogramme sphérique",
+    "d": "Mathematical variogram function that reaches a sill at a finite distance (the range), commonly fitted to geological data.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Geometric anisotropy (variogram)",
+    "fr": "Anisotropie géométrique (variogramme)",
+    "d": "Variation of the variogram range with direction, reflecting different spatial continuity along different axes.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Cross-validation (geostatistics)",
+    "fr": "Validation croisée (géostatistique)",
+    "d": "Statistical technique that temporarily removes data points to test the predictive ability of an estimation model.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Ordinary kriging",
+    "fr": "Krigeage ordinaire",
+    "d": "Optimal geostatistical interpolation method that assumes an unknown but locally constant mean and minimizes estimation variance.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Simple kriging",
+    "fr": "Krigeage simple",
+    "d": "Geostatistical interpolation method that assumes a known, constant mean over the whole study area.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Stochastic reservoir simulation",
+    "fr": "Simulation stochastique de réservoir",
+    "d": "Generation of multiple equiprobable realizations of a geological model that honor the data and their spatial variability, to quantify uncertainty.",
+    "c": "Geostatistics"
+  },
+  {
+    "t": "Geological compass",
+    "fr": "Boussole de géologue",
+    "d": "Field instrument combining a compass and a clinometer, used to measure the strike and dip of geological structures.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Geological field notebook",
+    "fr": "Carnet de terrain géologique",
+    "d": "Notebook in which the geologist records observations, structural measurements, sketches and lithological descriptions during fieldwork.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Geological field mapping",
+    "fr": "Levé géologique de terrain",
+    "d": "All the observations, measurements and sampling carried out in the field in order to produce a geological map.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Differential GPS (DGPS)",
+    "fr": "GPS différentiel (DGPS)",
+    "d": "Satellite positioning technique corrected in real time or in post-processing to improve accuracy, down to decimeters or centimeters with the most precise variants.",
+    "c": "Remote Sensing"
+  },
+  {
+    "t": "Geological hammer",
+    "fr": "Marteau de géologue",
+    "d": "Field tool with a flat or pointed head used to break, clear and sample rocks at outcrop.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Hand lens",
+    "fr": "Loupe de terrain",
+    "d": "Optical instrument magnifying 10x to 20x, used in the field to observe the texture and minerals of a rock.",
+    "c": "General Geology"
+  },
+  {
+    "t": "Chemostratigraphy (chemical stratigraphy)",
+    "fr": "Chimiostratigraphie",
+    "d": "Correlation of sedimentary sequences using isotopic (δ¹³C, δ¹⁸O, ⁸⁷Sr/⁸⁶Sr) or geochemical variations; complements biostratigraphy and magnetostratigraphy.",
+    "c": "Stratigraphy"
+  },
+  {
+    "t": "Isotope fractionation",
+    "fr": "Fractionnement isotopique",
+    "d": "Separation of the stable isotopes of an element during a physical or chemical process because of their mass differences. Basis of all isotopic paleothermometry systems.",
+    "c": "Geochemistry"
   }
 ];

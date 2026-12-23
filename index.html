@@ -156,10 +156,10 @@
       <h1 class="hero-title">Révis<em>Terre</em></h1>
       <p class="hero-sub">L'outil de révision complet pour les géosciences, à UniLaSalle Beauvais.<br>Quiz, fiches de cours, stratigraphie, métiers et plus.</p>
       <div class="hero-stats-row">
-        <div class="hero-stat"><span class="hero-stat-n" id="hero-n-q">—</span><span class="hero-stat-l">Questions</span></div>
+        <div class="hero-stat"><span class="hero-stat-n" id="hero-n-q">–</span><span class="hero-stat-l">Questions</span></div>
         <div class="hero-stat"><span class="hero-stat-n">22</span><span class="hero-stat-l">Thèmes</span></div>
         <div class="hero-stat"><span class="hero-stat-n">5</span><span class="hero-stat-l">Niveaux</span></div>
-        <div class="hero-stat"><span class="hero-stat-n" id="hero-n-m">—</span><span class="hero-stat-l">Métiers</span></div>
+        <div class="hero-stat"><span class="hero-stat-n" id="hero-n-m">–</span><span class="hero-stat-l">Métiers</span></div>
       </div>
       <button class="hero-cta-micro" onclick="startMicroQuiz()" title="3 questions piochées au hasard dans tous les thèmes"><svg class="ico" aria-hidden="true"><use href="#i-express"/></svg> 3 questions, 30 secondes</button>
     </div>
@@ -190,6 +190,18 @@
       <span>Afficher ma progression</span>
     </label>
   </div>
+</div>
+
+<!-- ── REPRENDRE ── -->
+<div class="home-resume">
+  <button class="resume-card" id="session-btn" onclick="startSession()">
+    <span class="intent-icon"><svg class="ico" aria-hidden="true"><use href="#i-daily"/></svg></span>
+    <span><b id="session-name"></b><small id="session-desc"></small></span>
+  </button>
+  <button class="resume-card" id="resume-btn" onclick="resumeLast()" hidden>
+    <span class="intent-icon"><svg class="ico" aria-hidden="true"><use href="#i-pencil"/></svg></span>
+    <span><b id="resume-name"></b><small id="resume-desc"></small></span>
+  </button>
 </div>
 
 <!-- ── QUESTION CENTRALE ── -->
@@ -523,7 +535,7 @@
 <div id="s-geomap" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
   <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-map"/></svg> Carte mondiale des ressources géologiques</h2>
-  <p class="sec-sub">Gisements énergétiques, miniers et minéraux — cliquer sur un marqueur pour les détails</p>
+  <p class="sec-sub">Gisements énergétiques, miniers et minéraux. Clique sur un marqueur pour les détails</p>
   <p class="sec-sub" style="font-size:.8rem;opacity:.75">Sources : USGS (United States Geological Survey), données minières et pétrolières publiques, rapports d'opérateurs publics. Données à visée pédagogique, non contractuelles.</p>
   <div id="geomap-content"></div>
 </div>
@@ -538,8 +550,8 @@
   <div id="s-career-quiz" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg> Quiz d'orientation</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:12px"><span id="orientation-count">28</span> <span>questions, puis six métiers à explorer et la raison de chaque proposition.</span></p><div style="background:var(--cream);border-radius:10px;padding:12px 16px;font-size:.8rem;color:var(--muted);margin-bottom:16px;line-height:1.6"><strong style="color:var(--ink)">À savoir</strong> <span>Ce quiz aide à réfléchir, ce n'est pas un test psychométrique validé. Les profils des métiers sont des estimations. Pour décider, parles-en à un conseiller ou à l'équipe pédagogique d'UniLaSalle.</span></div><div id="career-quiz-area"></div></div>
   <div id="s-games" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-game"/></svg> Jeux de géosciences</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:16px">Trois jeux gratuits pour décider comme un géologue : explorer, reconnaître un site, ouvrir une mine.</p><div id="games-content"></div></div>
   <div id="s-economy" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-economy"/></svg> Économie</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:16px">Comment chaque filière gagne sa vie, avec des chiffres sourcés et trois simulateurs de décision.</p><div id="economy-content"></div></div>
-  <div id="s-map" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">🗺</div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Carte des gisements</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement, à valider avec l'équipe pédagogique d'UniLaSalle Beauvais.</p></div></div>
-  <div id="s-schemas" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">📐</div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Schémas de cours</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement — les schémas de cours seront ajoutés après validation par les enseignants de géosciences d'UniLaSalle Beauvais.</p></div></div>
+  <div id="s-map" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px"><svg class="ico" aria-hidden="true"><use href="#i-map"/></svg></div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Carte des gisements</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement, à valider avec l'équipe pédagogique d'UniLaSalle Beauvais.</p></div></div>
+  <div id="s-schemas" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px"><svg class="ico" aria-hidden="true"><use href="#i-theodolite"/></svg></div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Schémas de cours</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement : les schémas de cours seront ajoutés après validation par les enseignants de géosciences d'UniLaSalle Beauvais.</p></div></div>
   <div id="s-about" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg> <span>À propos</span></h2>
 
@@ -699,6 +711,7 @@
 <script src="js/examen.js"></script>
 <script src="js/clavier.js"></script>
 <script src="js/defi.js"></script>
+<script src="js/reprise.js"></script>
 <script src="js/revision.js"></script>
 <script src="data/pratique.js"></script>
 <script src="js/schemas.js"></script>

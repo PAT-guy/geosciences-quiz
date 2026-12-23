@@ -3,11 +3,11 @@ var TERRAIN = [
     "titre": "Équipement de base",
     "icon": "backpack",
     "items": [
-      "Carnet de terrain étanche + crayon HB (jamais stylo — s'efface sous la pluie)",
+      "Carnet de terrain étanche + crayon HB (jamais stylo, s'efface sous la pluie)",
       "Boussole-clinomètre (Brunton ou Freiberger) : direction + pendage des couches",
       "Marteau géologique : panne plate (sédimentaire) ou panne pointue (roche dure)",
       "Loupe ×10 (loupe de naturaliste) : identification minérale sur le terrain",
-      "Acide chlorhydrique dilué (HCl 10%) : test effervescence calcaire — GANTS obligatoires",
+      "Acide chlorhydrique dilué (HCl 10%) : test effervescence calcaire, GANTS obligatoires",
       "Aimant : détection de la magnétite et des sulfures magnétiques",
       "GPS + batterie externe + téléphone avec carte IGN offline",
       "Sacs échantillons étiquetés + marqueur permanent + couteau suisse",
@@ -18,7 +18,7 @@ var TERRAIN = [
     "titre": "Mesure de pendage et direction (strike & dip)",
     "icon": "compass",
     "items": [
-      "Poser la boussole à plat sur la surface — bulles de niveau centrées",
+      "Poser la boussole à plat sur la surface, bulles de niveau centrées",
       "Lire l'azimut de la direction : N000-360° (parallèle à la ligne horizontale du plan)",
       "Incliner la boussole pour mesurer le pendage avec le clinomètre (0-90°)",
       "Noter la direction de pendage (vers quel point cardinal la couche plonge)",
@@ -47,14 +47,14 @@ var TERRAIN = [
     "titre": "Prélèvement d'échantillons",
     "icon": "hammer",
     "items": [
-      "Toujours prélever sur la roche fraîche — exclure la surface altérée et les lichens",
+      "Toujours prélever sur la roche fraîche, exclure la surface altérée et les lichens",
       "Taille minimale pour lame mince : 10×10×5 cm",
       "Taille minimale pour datation U-Pb (extraction zircons) : 1 à 2 kg",
       "Étiqueter IMMÉDIATEMENT : numéro, localisation GPS, orientation si nécessaire",
       "Pour un échantillon orienté : marquer le Nord magnétique et le sens du pendage",
       "Interdiction de prélèvement dans les Réserves Naturelles Nationales sans dérogation préfectorale",
       "Demander autorisation au propriétaire du terrain et/ou à la mairie",
-      "Emballer dans papier journal ou mousse — éviter les sacs plastique étanches (condensation)"
+      "Emballer dans papier journal ou mousse, éviter les sacs plastique étanches (condensation)"
     ]
   },
   {
@@ -93,7 +93,7 @@ var TERRAIN = [
       "FieldMove (Petex) : saisie structurale numérique, photos géoréférencées, export SIG",
       "Mergin Maps + QGIS : formulaires personnalisables, synchronisation bureau en temps réel",
       "Définir le CRS (RGF93/Lambert-93 en France) AVANT toute collecte de données",
-      "Toujours garder un carnet papier de secours — batterie, choc, pluie font tomber les appareils en panne",
+      "Toujours garder un carnet papier de secours : batterie, choc, pluie font tomber les appareils en panne",
       "Applications utiles : Rockd (géologie mondiale), PeakFinder (relief), SteadyGPS (précision)",
       "Drone (UAV) : recouvrement ≥80%, GCPs RTK (<5 cm), vol <40 m AGL pour résolution <2 cm/pixel",
       "Photogrammétrie SfM (Agisoft Metashape, OpenDroneMap) : modèle 3D d'affleurement"
@@ -104,10 +104,10 @@ var TERRAIN = [
     "icon": "rock",
     "items": [
       "Couleur : utiliser la charte Munsell sec et mouillé",
-      "Texture : grenue (cristaux visibles) / microgrenue / vitreuse / clastique — noter la taille des éléments",
-      "Minéraux principaux : quartz, feldspaths, micas, ferromagnésiens — éclat, clivage, couleur",
-      "Structure : massive / litée / foliée / schistosée / bréchique — noter orientation et espacement",
-      "Altération : degré 0 (frais) à 5 (totalement altéré) — noter couleur des surfaces altérées",
+      "Texture : grenue (cristaux visibles) / microgrenue / vitreuse / clastique, noter la taille des éléments",
+      "Minéraux principaux : quartz, feldspaths, micas, ferromagnésiens ; éclat, clivage, couleur",
+      "Structure : massive / litée / foliée / schistosée / bréchique, noter orientation et espacement",
+      "Altération : degré 0 (frais) à 5 (totalement altéré), noter couleur des surfaces altérées",
       "Réaction à HCl dilué : effervescence = carbonate, pas de réaction = silice ou argile"
     ]
   },
@@ -115,7 +115,7 @@ var TERRAIN = [
     "titre": "Levé de coupe stratigraphique",
     "icon": "scroll",
     "items": [
-      "Choisir un affleurement continu et représentatif — noter les coordonnées GPS début et fin",
+      "Choisir un affleurement continu et représentatif, noter les coordonnées GPS début et fin",
       "Mesurer les épaisseurs cumulées couche par couche au ruban métrique ou jalon gradué",
       "Pour chaque unité : lithologie, couleur, texture, contenu fossile, limite inférieure (franche / graduelle / érosive)",
       "Représenter à l'échelle sur le carnet (1 cm = 1 m) avec la colonne lithologique standardisée",
@@ -140,11 +140,11 @@ var TERRAIN = [
     "icon": "helmet",
     "items": [
       "Casque obligatoire sous toute falaise ou front de taille actif",
-      "Ne jamais travailler seul sous une surplombe — toujours avertir quelqu'un",
+      "Ne jamais travailler seul sous une surplombe, toujours avertir quelqu'un",
       "En carrière : autorisation écrite du responsable et respect des consignes HSE",
       "Lunettes de protection pour le martelage des échantillons",
       "Pas de prélèvement abusif sur sites classés (APPB, Réserve naturelle, Géotope)",
-      "En bord de mer : vérifier les marées — ne jamais rester dans une crique qui se ferme"
+      "En bord de mer : vérifier les marées, ne jamais rester dans une crique qui se ferme"
     ]
   }
 ];

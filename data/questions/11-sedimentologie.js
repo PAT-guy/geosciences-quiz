@@ -22,7 +22,7 @@ QDB[11] = {
         "La salinité précise de l'eau dans laquelle le sédiment s'est déposé"
       ],
       "c": 2,
-      "e": "La face amont est douce, la face aval raide — elles indiquent le sens d'écoulement du courant."
+      "e": "La face amont est douce, la face aval raide : elles indiquent le sens d'écoulement du courant."
     },
     {
       "uid": "fr-11-004",
@@ -566,7 +566,7 @@ QDB[11] = {
         "Une diagenèse à très haute température (>200°C), typique de l'enfouissement profond en bassin"
       ],
       "c": 0,
-      "e": "Le reflux de saumures (Mg/Ca élevé) depuis des lagons évaporitiques remplace la calcite par la dolomite — modèle classique des dolomies massives (Adams & Rhodes 1960)."
+      "e": "Le reflux de saumures (Mg/Ca élevé) depuis des lagons évaporitiques remplace la calcite par la dolomite, modèle classique des dolomies massives (Adams & Rhodes 1960)."
     },
     {
       "uid": "fr-11-048",
@@ -578,7 +578,7 @@ QDB[11] = {
         "La dolomite n'existe pas dans les roches métamorphiques, contrairement à la calcite recristallisée"
       ],
       "c": 2,
-      "e": "La précipitation directe de dolomite est cinétiquement inhibée à T ambiante (poison SO₄²⁻, barrière d'hydratation Mg) — des bactéries sulfato-réductrices peuvent lever cette inhibition."
+      "e": "La précipitation directe de dolomite est cinétiquement inhibée à T ambiante (poison SO₄²⁻, barrière d'hydratation Mg) ; des bactéries sulfato-réductrices peuvent lever cette inhibition."
     }
   ],
   "3": [
@@ -822,7 +822,7 @@ QDB[11] = {
         "D'une simple erreur analytique systématique affectant tous les spectromètres de masse utilisés"
       ],
       "c": 0,
-      "e": "Le carbone organique (méthane, matière organique) est appauvri en ¹³C ; son relargage massif dans l'océan-atmosphère abaisse rapidement le δ¹³C des carbonates marins contemporains — signature classique des événements hyperthermiques (ex. PETM). Les OAE se signalent surtout par une excursion positive du δ¹³C liée à l'enfouissement accru de carbone organique, une brève excursion négative pouvant néanmoins marquer leur déclenchement. Précision : D'un relargage massif de carbone isotopiquement léger (méthane ou CO₂) dans le système océan-atmosphère."
+      "e": "Le carbone organique (méthane, matière organique) est appauvri en ¹³C ; son relargage massif dans l'océan-atmosphère abaisse rapidement le δ¹³C des carbonates marins contemporains, signature classique des événements hyperthermiques (ex. PETM). Les OAE se signalent surtout par une excursion positive du δ¹³C liée à l'enfouissement accru de carbone organique, une brève excursion négative pouvant néanmoins marquer leur déclenchement. Précision : D'un relargage massif de carbone isotopiquement léger (méthane ou CO₂) dans le système océan-atmosphère."
     },
     {
       "uid": "fr-11-069",
@@ -882,7 +882,7 @@ QDB[11] = {
         "Une inversion du sens d’écoulement et un dépôt concentré près des sources"
       ],
       "c": 1,
-      "e": "Le stockage et le déstockage temporaires de sédiments dans le système de transfert (plaine alluviale, piémont) amortissent et retardent les signaux — un phénomène de buffering qui complique la lecture directe des forçages climatiques ou tectoniques externes dans les séries stratigraphiques."
+      "e": "Le stockage et le déstockage temporaires de sédiments dans le système de transfert (plaine alluviale, piémont) amortissent et retardent les signaux : un phénomène de buffering qui complique la lecture directe des forçages climatiques ou tectoniques externes dans les séries stratigraphiques."
     },
     {
       "uid": "fr-11-074",
@@ -894,7 +894,7 @@ QDB[11] = {
         "Un artefact purement analytique lié à la résolution insuffisante des données de sous-sol"
       ],
       "c": 1,
-      "e": "Contrairement aux contrôles allogéniques (externes : eustatisme, climat, tectonique), les processus autogéniques résultent de la dynamique propre du système sédimentaire (ex. avulsion de chenaux deltaïques, compensation de lobes), pouvant générer une cyclicité sans changement de forçage externe — un enjeu majeur d'interprétation en stratigraphie séquentielle haute résolution. Précision : La dynamique interne du système de dépôt (avulsion de chenal, migration de lobe), sans forçage externe."
+      "e": "Contrairement aux contrôles allogéniques (externes : eustatisme, climat, tectonique), les processus autogéniques résultent de la dynamique propre du système sédimentaire (ex. avulsion de chenaux deltaïques, compensation de lobes), pouvant générer une cyclicité sans changement de forçage externe : un enjeu majeur d'interprétation en stratigraphie séquentielle haute résolution. Précision : La dynamique interne du système de dépôt (avulsion de chenal, migration de lobe), sans forçage externe."
     },
     {
       "uid": "fr-11-075",
@@ -966,7 +966,7 @@ QDB[11] = {
         "Calculer la porosité primaire du grès à partir de la taille moyenne des zircons détritiques"
       ],
       "c": 0,
-      "e": "Les zircons conservent les âges U-Pb des roches sources — leur spectre identifie les bassins versants et les paléodrainages."
+      "e": "Les zircons conservent les âges U-Pb des roches sources : leur spectre identifie les bassins versants et les paléodrainages."
     }
   ]
 };

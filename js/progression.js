@@ -58,7 +58,7 @@ function renderSkills() {
     bars.innerHTML = groups.map((g,i) => `<button type="button" aria-pressed="false">
       <b>${i+1}</b><span>${g.cat} <small>${g.count}/${g.size}</small>
       <span class="skills-track"><span style="width:${g.pct ?? 0}%"></span></span></span>
-      <strong>${g.pct === null ? "—" : g.pct+"%"}</strong></button>`).join("");
+      <strong>${g.pct === null ? "–" : g.pct+"%"}</strong></button>`).join("");
     const buttons = [...bars.children];
     function recommend(index) {
       buttons.forEach((b,i) => b.setAttribute("aria-pressed",String(index===i)));
@@ -259,6 +259,8 @@ function exportData() {
     sm2: state.sm2,
     daily: state.daily,
     goal: state.goal,
+    last: state.last,
+    session: state.session,
   };
   const d = new Date();
   const stamp =
@@ -288,7 +290,7 @@ function importData(file) {
     try {
       data = JSON.parse(e.target.result);
     } catch (err) {
-      alert("❌ Fichier invalide : ce n'est pas un JSON valide.");
+      alert("Fichier invalide : ce n'est pas un JSON valide.");
       return;
     }
     if (
@@ -297,7 +299,7 @@ function importData(file) {
       (data.app && data.app !== "geosciences_quiz")
     ) {
       alert(
-        "❌ Ce fichier ne semble pas être une sauvegarde de RévisTerre.",
+        "Ce fichier ne semble pas être une sauvegarde de RévisTerre.",
       );
       return;
     }
@@ -309,7 +311,7 @@ function importData(file) {
       data.daily ||
       data.goal;
     if (!hasAny) {
-      alert("❌ Ce fichier ne contient aucune donnée de progression reconnue.");
+      alert("Ce fichier ne contient aucune donnée de progression reconnue.");
       return;
     }
     if (
@@ -321,7 +323,7 @@ function importData(file) {
     try {
       applySavedData(data);
     } catch (err) {
-      alert("❌ Ce fichier est abîmé : l'import n'est pas complet.");
+      alert("Ce fichier est abîmé : l'import n'est pas complet.");
       return;
     }
     const saved = save();
@@ -329,27 +331,27 @@ function importData(file) {
     buildDashboard();
     if (!saved) {
       alert(
-        "⚠️ Sauvegarde lue, mais le navigateur refuse de l'enregistrer. Elle sera perdue à la fermeture de la page.",
+        "Sauvegarde lue, mais le navigateur refuse de l'enregistrer. Elle sera perdue à la fermeture de la page.",
       );
       return;
     }
     const en = state.lang === "en";
     const date = data.exportDate && new Date(data.exportDate).toLocaleDateString(en ? "en-GB" : "fr-FR");
     alert(
-      (en ? "✅ Backup imported" : "✅ Sauvegarde importée avec succès") +
+      (en ? "Backup imported" : "Sauvegarde importée avec succès") +
         (date ? (en ? ` (exported on ${date})` : ` (exportée le ${date})`) : "") +
         ".",
     );
   };
   reader.onerror = function () {
-    alert("❌ Impossible de lire le fichier.");
+    alert("Impossible de lire le fichier.");
   };
   reader.readAsText(file);
 }
 function resetAll() {
   if (
     confirm(
-      "⚠️ Réinitialiser TOUTE la mémoire de cette page (progression, langue, thème, préférences) ? Cette action est irréversible et la page va recharger.",
+      "Réinitialiser TOUTE la mémoire de cette page (progression, langue, thème, préférences) ? Cette action est irréversible et la page va recharger.",
     )
   ) {
     try {

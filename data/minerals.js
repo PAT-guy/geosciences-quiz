@@ -7,7 +7,7 @@ var MINERALS = [
     "col": "Incolore à blanc/gris/rose",
     "sys": "Trigonal",
     "g": "Tectosilicate",
-    "m": "Dureté 7 — le plus abondant en croûte. Extinction ondulante en LPA.",
+    "m": "Dureté 7, le plus abondant en croûte. Extinction ondulante en LPA.",
     "use": "Réservoir, verre, céramique"
   },
   {
@@ -139,7 +139,7 @@ var MINERALS = [
     "col": "Blanc/vert pâle",
     "sys": "Monoclinique",
     "g": "Phyllosilicate",
-    "m": "Dureté 1 — le plus tendre. Onctueux. Serpentinisation et métamorphisme BT.",
+    "m": "Dureté 1, le plus tendre. Onctueux. Serpentinisation et métamorphisme BT.",
     "use": "Cosmétique, céramique, peinture"
   },
   {
@@ -623,7 +623,7 @@ var MINERALS = [
     "col": "Blanc/incolore",
     "sys": "Monoclinique",
     "g": "Sulfate",
-    "m": "Dureté 2 — ongle le raye. Évaporite commune. Sélénite (grands cristaux).",
+    "m": "Dureté 2, l'ongle le raye. Évaporite commune. Sélénite (grands cristaux).",
     "use": "Plâtre, ciment, agriculture"
   },
   {

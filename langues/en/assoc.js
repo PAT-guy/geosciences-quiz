@@ -4,24 +4,24 @@ window.ASSOC_EN = [
     "icon": "course",
     "items": [
       {
-        "n": "Géode — UniLaSalle Geosciences Student Association",
+        "n": "Géode: UniLaSalle Geosciences Student Association",
         "u": "https://geode99.wixsite.com/geodeasso",
-        "d": "Geoscience student association at UniLaSalle Beauvais — field trips, events, networking"
+        "d": "Geoscience student association at UniLaSalle Beauvais: field trips, events, networking"
       },
       {
-        "n": "AGES — ENS Geosciences Association",
+        "n": "AGES: ENS Geosciences Association",
         "u": "https://www.ens.fr",
-        "d": "ENS geosciences student association — conferences, field trips, publications"
+        "d": "ENS geosciences student association: conferences, field trips, publications"
       },
       {
         "n": "SEG Student Chapters",
         "u": "https://seg.org/students",
-        "d": "SEG student chapters at universities worldwide — international student network in geophysics"
+        "d": "SEG student chapters at universities worldwide, international student network in geophysics"
       },
       {
         "n": "AAPG Student Chapters",
         "u": "https://www.aapg.org/students",
-        "d": "AAPG student chapters — petroleum geology, events, competitions"
+        "d": "AAPG student chapters: petroleum geology, events, competitions"
       },
       {
         "n": "Géologues en Herbe",
@@ -29,9 +29,9 @@ window.ASSOC_EN = [
         "d": "Resources and network for geology students and young geologists"
       },
       {
-        "n": "Association Opale — Mineral & Fossil Fair, Beauvais",
+        "n": "Association Opale: Mineral & Fossil Fair, Beauvais",
         "u": "https://associationopale.wixsite.com/bourse-aux-mineraux",
-        "d": "Mineral and fossil fair in Beauvais — collecting, trading, mineralogical discovery"
+        "d": "Mineral and fossil fair in Beauvais: collecting, trading, mineralogical discovery"
       }
     ]
   },
@@ -42,7 +42,7 @@ window.ASSOC_EN = [
       {
         "n": "Société Géologique de France (SGF)",
         "u": "https://www.geosoc.fr",
-        "d": "French learned society of geology, founded in 1830 — conferences, publications, student prizes"
+        "d": "French learned society of geology, founded in 1830: conferences, publications, student prizes"
       },
       {
         "n": "Association des Géologues du Bassin de Paris (AGBP)",
@@ -57,7 +57,7 @@ window.ASSOC_EN = [
       {
         "n": "Fédération Française de Minéralogie et de Paléontologie (FFMP)",
         "u": "https://www.ffmp.fr",
-        "d": "French Federation of Mineralogy and Paleontology — network of regional clubs"
+        "d": "French Federation of Mineralogy and Paleontology, network of regional clubs"
       },
       {
         "n": "Société des Sciences Naturelles (SSN)",
@@ -73,17 +73,17 @@ window.ASSOC_EN = [
       {
         "n": "European Geosciences Union (EGU)",
         "u": "https://www.egu.eu",
-        "d": "Europe's leading geosciences conference (Vienna, every April) — thematic divisions"
+        "d": "Europe's leading geosciences conference (Vienna, every April), thematic divisions"
       },
       {
         "n": "Geological Society of London",
         "u": "https://www.geolsoc.org.uk",
-        "d": "British learned society founded in 1807 — reference publications (Journal, Special Publications)"
+        "d": "British learned society founded in 1807: reference publications (Journal, Special Publications)"
       },
       {
         "n": "Deutsche Geologische Gesellschaft – Geologische Vereinigung (DGGV)",
         "u": "https://www.dggv.de",
-        "d": "German geological society (merger of DGG and Geologische Vereinigung in 2003) — natural partner for French-speaking geologists"
+        "d": "German geological society (merger of DGG and Geologische Vereinigung in 2003), natural partner for French-speaking geologists"
       }
     ]
   },
@@ -94,22 +94,22 @@ window.ASSOC_EN = [
       {
         "n": "American Association of Petroleum Geologists (AAPG)",
         "u": "https://www.aapg.org",
-        "d": "The world's leading petroleum geology association — publications, conferences, jobs"
+        "d": "The world's leading petroleum geology association: publications, conferences, jobs"
       },
       {
         "n": "Society of Economic Geologists (SEG)",
         "u": "https://www.segweb.org",
-        "d": "Economic geology and mineral resources — the world reference in mining geology"
+        "d": "Economic geology and mineral resources, the world reference in mining geology"
       },
       {
         "n": "International Association of Hydrogeologists (IAH)",
         "u": "https://iah.org",
-        "d": "World association of hydrogeologists — congresses, publications, thematic groups"
+        "d": "World association of hydrogeologists: congresses, publications, thematic groups"
       },
       {
         "n": "Society of Exploration Geophysicists (SEG)",
         "u": "https://seg.org",
-        "d": "Exploration geophysics — Leading Edge, Geophysics, tools and resources"
+        "d": "Exploration geophysics: Leading Edge, Geophysics, tools and resources"
       }
     ]
   },
@@ -120,17 +120,17 @@ window.ASSOC_EN = [
       {
         "n": "International Association of Hydrogeologists (IAH)",
         "u": "https://iah.org",
-        "d": "World network of hydrogeologists — conferences, thematic groups, publications"
+        "d": "World network of hydrogeologists: conferences, thematic groups, publications"
       },
       {
-        "n": "ASTEE — Water and Environment",
+        "n": "ASTEE: Water and Environment",
         "u": "https://www.astee.org",
         "d": "French Scientific and Technical Association for Water and the Environment"
       },
       {
-        "n": "SHF — Société Hydrotechnique",
+        "n": "SHF: Société Hydrotechnique",
         "u": "https://www.shf-hydro.org",
-        "d": "French Hydrotechnical Society — hydraulics, hydrology, oceanography"
+        "d": "French Hydrotechnical Society: hydraulics, hydrology, oceanography"
       },
       {
         "n": "Partenariat Français pour l'Eau",
@@ -144,22 +144,22 @@ window.ASSOC_EN = [
     "icon": "cart",
     "items": [
       {
-        "n": "IOM3 — Institute of Materials, Minerals and Mining",
+        "n": "IOM3: Institute of Materials, Minerals and Mining",
         "u": "https://www.iom3.org",
-        "d": "Institute of Materials, Minerals and Mining (UK) — economic geology, mining, metallurgy"
+        "d": "Institute of Materials, Minerals and Mining (UK): economic geology, mining, metallurgy"
       },
       {
-        "n": "SEG — Society of Economic Geologists",
+        "n": "SEG: Society of Economic Geologists",
         "u": "https://www.segweb.org",
-        "d": "International society of economic geology — ore deposits, mineralization, exploration"
+        "d": "International society of economic geology: ore deposits, mineralization, exploration"
       },
       {
-        "n": "PDAC — Prospectors & Developers",
+        "n": "PDAC: Prospectors & Developers",
         "u": "https://www.pdac.ca",
-        "d": "Canadian association of prospectors and developers — a must for mineral exploration"
+        "d": "Canadian association of prospectors and developers: a must for mineral exploration"
       },
       {
-        "n": "APEMI — Mining and Industry",
+        "n": "APEMI: Mining and Industry",
         "u": "https://www.apemi.fr",
         "d": "Association of mining and industrial extraction professionals in France"
       }
@@ -170,29 +170,29 @@ window.ASSOC_EN = [
     "icon": "crane",
     "items": [
       {
-        "n": "ISSMGE — Geotechnics",
+        "n": "ISSMGE: Geotechnics",
         "u": "https://www.issmge.org",
-        "d": "International Society for Soil Mechanics and Geotechnical Engineering — congresses, publications"
+        "d": "International Society for Soil Mechanics and Geotechnical Engineering: congresses, publications"
       },
       {
-        "n": "CFMS — Geotechnics France",
+        "n": "CFMS: Geotechnics France",
         "u": "https://www.cfms-sols.org",
-        "d": "French Committee for Soil Mechanics and Geotechnics — standards, technical meetings"
+        "d": "French Committee for Soil Mechanics and Geotechnics: standards, technical meetings"
       },
       {
-        "n": "AFGC — Civil Engineering",
+        "n": "AFGC: Civil Engineering",
         "u": "https://www.afgc.asso.fr",
-        "d": "French Association of Civil Engineering — underground structures, foundations, materials"
+        "d": "French Association of Civil Engineering: underground structures, foundations, materials"
       },
       {
-        "n": "ITA-AITES — Tunnels",
+        "n": "ITA-AITES: Tunnels",
         "u": "https://www.ita-aites.org",
-        "d": "International Tunnelling and Underground Space Association — projects, techniques, safety"
+        "d": "International Tunnelling and Underground Space Association: projects, techniques, safety"
       },
       {
-        "n": "CFMR — Rock Mechanics",
+        "n": "CFMR: Rock Mechanics",
         "u": "https://cfmr.fr",
-        "d": "French Committee for Rock Mechanics — classification, support systems, mining geotechnics"
+        "d": "French Committee for Rock Mechanics: classification, support systems, mining geotechnics"
       }
     ]
   },
@@ -201,24 +201,24 @@ window.ASSOC_EN = [
     "icon": "seismic",
     "items": [
       {
-        "n": "AGU — American Geophysical Union",
+        "n": "AGU: American Geophysical Union",
         "u": "https://www.agu.org",
-        "d": "American geophysics union — journals, AGU Fall Meeting conferences (50,000 attendees)"
+        "d": "American geophysics union: journals, AGU Fall Meeting conferences (50,000 attendees)"
       },
       {
-        "n": "EGU — European Geosciences Union",
+        "n": "EGU: European Geosciences Union",
         "u": "https://www.egu.eu",
-        "d": "European Geosciences Union — annual Vienna congress, open-access journals (EGU Open)"
+        "d": "European Geosciences Union: annual Vienna congress, open-access journals (EGU Open)"
       },
       {
-        "n": "IASPEI — Seismology",
+        "n": "IASPEI: Seismology",
         "u": "https://www.iaspei.org",
         "d": "International Association of Seismology and Physics of the Earth's Interior"
       },
       {
         "n": "Réseau National de Surveillance Sismique",
         "u": "https://renass.unistra.fr",
-        "d": "RéNaSS — seismic monitoring of French territory with real-time data"
+        "d": "RéNaSS: seismic monitoring of French territory with real-time data"
       }
     ]
   },
@@ -227,24 +227,24 @@ window.ASSOC_EN = [
     "icon": "ammonite",
     "items": [
       {
-        "n": "SVP — Society of Vertebrate Paleontology",
+        "n": "SVP: Society of Vertebrate Paleontology",
         "u": "https://vertpaleo.org",
-        "d": "Society of Vertebrate Paleontology — research, fossil conservation, ethics"
+        "d": "Society of Vertebrate Paleontology: research, fossil conservation, ethics"
       },
       {
         "n": "Société de Paléontologie Française (SNP)",
         "u": "https://www.paleontofrancaise.fr",
-        "d": "French Society of Paleontology — thematic meetings, journal, outreach"
+        "d": "French Society of Paleontology: thematic meetings, journal, outreach"
       },
       {
-        "n": "TMS — The Micropalaeontological Society",
+        "n": "TMS: The Micropalaeontological Society",
         "u": "https://www.tmsoc.org",
-        "d": "International society of micropaleontology — foraminifera, ostracods, nannofossils"
+        "d": "International society of micropaleontology: foraminifera, ostracods, nannofossils"
       },
       {
-        "n": "PalSIRP — Italy",
+        "n": "PalSIRP: Italy",
         "u": "https://www.palsirp.it",
-        "d": "Italian Society of Paleontology and Stratigraphy — useful for the Mediterranean and Tethys"
+        "d": "Italian Society of Paleontology and Stratigraphy, useful for the Mediterranean and Tethys"
       }
     ]
   },
@@ -253,24 +253,24 @@ window.ASSOC_EN = [
     "icon": "planet",
     "items": [
       {
-        "n": "SFPT — Planetary Science",
+        "n": "SFPT: Planetary Science",
         "u": "https://www.sfpt.fr",
-        "d": "French Society of Planetology — Mars, Moon, comparative planetary geology"
+        "d": "French Society of Planetology: Mars, Moon, comparative planetary geology"
       },
       {
         "n": "Lunar and Planetary Institute",
         "u": "https://www.lpi.usra.edu",
-        "d": "LPI (USA) — educational resources on planetary science and the geology of celestial bodies"
+        "d": "LPI (USA): educational resources on planetary science and the geology of celestial bodies"
       },
       {
         "n": "ESA Planetary Science",
         "u": "https://sci.esa.int/web/planetary-science",
-        "d": "ESA planetary science — ExoMars, JUICE, BepiColombo missions — data and publications"
+        "d": "ESA planetary science (ExoMars, JUICE, BepiColombo missions), data and publications"
       },
       {
         "n": "IAU Commission on Planetary",
         "u": "https://www.iau.org",
-        "d": "International Astronomical Union — nomenclature of planetary bodies, official data"
+        "d": "International Astronomical Union: nomenclature of planetary bodies, official data"
       }
     ]
   }

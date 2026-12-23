@@ -190,7 +190,7 @@ QDB_EN[9] = {
         "The discovery of at least three neighboring deposits of the same type in the region"
       ],
       "c": 2,
-      "e": "The resource/reserve distinction is fundamental — Proven (measured) and Probable (indicated) reserves require a complete pre-feasibility or feasibility study."
+      "e": "The resource/reserve distinction is fundamental: Proven (measured) and Probable (indicated) reserves require a complete pre-feasibility or feasibility study."
     },
     {
       "tid": 9,
@@ -205,7 +205,7 @@ QDB_EN[9] = {
         "The balance between resisting and driving forces, including the effect of water"
       ],
       "c": 3,
-      "e": "Slope stability analyses (Bishop, Morgenstern-Price, FEM) are a regulatory requirement — an FS below 1.2 under saturated conditions is dangerous."
+      "e": "Slope stability analyses (Bishop, Morgenstern-Price, FEM) are a regulatory requirement: an FS below 1.2 under saturated conditions is dangerous."
     },
     {
       "tid": 9,
@@ -277,7 +277,7 @@ QDB_EN[9] = {
         "Induced seismic vibrations, comparable to those from open-pit mine blasting"
       ],
       "c": 2,
-      "e": "Tailings dam failures (Brumadinho, Brazil, 2019: 270 deaths; Samarco, 2015) have caused major environmental disasters — dam stability regulations are becoming increasingly strict."
+      "e": "Tailings dam failures (Brumadinho, Brazil, 2019: 270 deaths; Samarco, 2015) have caused major environmental disasters: dam stability regulations are becoming increasingly strict."
     },
     {
       "tid": 9,
@@ -309,7 +309,7 @@ QDB_EN[9] = {
         "Mining narrow, steeply dipping veins that are backfilled as mining advances"
       ],
       "c": 1,
-      "e": "The room and pillar method leaves 30–50% of the ore in pillars — recovery is improved by pillar recovery (progressive retreat pillar extraction) but at the risk of subsidence."
+      "e": "The room and pillar method leaves 30–50% of the ore in pillars: recovery is improved by pillar recovery (progressive retreat pillar extraction) but at the risk of subsidence."
     },
     {
       "tid": 9,
@@ -324,7 +324,7 @@ QDB_EN[9] = {
         "Pit slope angle, bench width, ramp gradient, road surface and haul-truck size"
       ],
       "c": 1,
-      "e": "Shaft sinking is the most costly and risky operation of an underground mining project — it governs the entire life of the mine (throughput, ventilation, access)."
+      "e": "Shaft sinking is the most costly and risky operation of an underground mining project; it governs the entire life of the mine (throughput, ventilation, access)."
     },
     {
       "tid": 9,
@@ -354,7 +354,7 @@ QDB_EN[9] = {
         "Simulate mine water flow in underground drifts and stopes"
       ],
       "c": 2,
-      "e": "The block model (Vulcan, Surpac, Leapfrog) is the reference model in mining — each block has a grade estimated by kriging and a classification (resource/waste) according to the cut-off grade."
+      "e": "The block model (Vulcan, Surpac, Leapfrog) is the reference model in mining: each block has a grade estimated by kriging and a classification (resource/waste) according to the cut-off grade."
     },
     {
       "tid": 9,
@@ -369,7 +369,7 @@ QDB_EN[9] = {
         "The optimal location of access ramps"
       ],
       "c": 1,
-      "e": "LG (and its modern implementations: Whittle, Datamine) finds the 3D container of maximum value subject to slope-angle constraints — the foundation of every open-pit mining project."
+      "e": "LG (and its modern implementations: Whittle, Datamine) finds the 3D container of maximum value subject to slope-angle constraints, the foundation of every open-pit mining project."
     },
     {
       "tid": 9,
@@ -384,7 +384,7 @@ QDB_EN[9] = {
         "Controlled gravity-driven collapse of ore toward drawpoints"
       ],
       "c": 3,
-      "e": "Block caving (e.g., Chuquicamata underground, El Teniente) exploits natural fracturing — fragmentation depends on the caveability index (MRMR, RMR)."
+      "e": "Block caving (e.g., Chuquicamata underground, El Teniente) exploits natural fracturing: fragmentation depends on the caveability index (MRMR, RMR)."
     },
     {
       "tid": 9,
@@ -399,7 +399,7 @@ QDB_EN[9] = {
         "Weighbridges, fuel gauges, tire sensors and GPS (FMS) to follow fleet productivity"
       ],
       "c": 2,
-      "e": "Slope Stability Radar (SSR) detects displacements of 0.1 mm on slopes 1 km away — it has enabled evacuation of pits before major failures (e.g., Escondida 2007)."
+      "e": "Slope Stability Radar (SSR) detects displacements of 0.1 mm on slopes 1 km away; it has enabled evacuation of pits before major failures (e.g., Escondida 2007)."
     },
     {
       "tid": 9,
@@ -414,7 +414,7 @@ QDB_EN[9] = {
         "Impact management, monitoring, closure planning and financial assurance"
       ],
       "c": 3,
-      "e": "Financial assurance for rehabilitation is mandatory in France (mining code) and in most countries — it covers post-closure remediation and rehabilitation costs."
+      "e": "Financial assurance for rehabilitation is mandatory in France (mining code) and in most countries; it covers post-closure remediation and rehabilitation costs."
     },
     {
       "tid": 9,
@@ -444,7 +444,7 @@ QDB_EN[9] = {
         "Dilution, river discharge, and settling, under sand management rules"
       ],
       "c": 2,
-      "e": "Cyanide (LD50 = 1 mg/kg in humans) requires total containment — the ICMC certifies mines that follow best management practices, reducing the risk of accidental spills."
+      "e": "Cyanide (LD50 = 1 mg/kg in humans) requires total containment: the ICMC certifies mines that follow best management practices, reducing the risk of accidental spills."
     }
   ],
   "2": [
@@ -536,7 +536,7 @@ QDB_EN[9] = {
         "The Los Angeles test, which evaluates the abrasion resistance of aggregates"
       ],
       "c": 2,
-      "e": "UCS (MPa) is the reference strength of rocks — from soft limestone (10 MPa) to quartzite (300 MPa). It calibrates the RMR and Q classification systems."
+      "e": "UCS (MPa) is the reference strength of rocks, from soft limestone (10 MPa) to quartzite (300 MPa). It calibrates the RMR and Q classification systems."
     },
     {
       "tid": 9,
@@ -551,7 +551,7 @@ QDB_EN[9] = {
         "w, LL, PL, PI, D50: 5 parameters describing the plasticity of the ground"
       ],
       "c": 2,
-      "e": "Barton's Q (1974) spans 6 orders of magnitude (0.001–1000) — it is used directly to design support for tunnels and underground caverns."
+      "e": "Barton's Q (1974) spans 6 orders of magnitude (0.001–1000); it is used directly to design support for tunnels and underground caverns."
     },
     {
       "tid": 9,
@@ -566,7 +566,7 @@ QDB_EN[9] = {
         "The pore fluid pressure in the pores of host rocks"
       ],
       "c": 2,
-      "e": "Mine seismology monitors microseismic events induced by mining — rock burst (violent ejection of rock) is the main hazard in deep mines."
+      "e": "Mine seismology monitors microseismic events induced by mining: rock burst (violent ejection of rock) is the main hazard in deep mines."
     },
     {
       "tid": 9,
@@ -581,7 +581,7 @@ QDB_EN[9] = {
         "Mining of alluvial placers, by dredging or gravimetric washing of sediments"
       ],
       "c": 1,
-      "e": "Sublevel stoping (longhole stoping, VCR) is economical for high-grade deposits with good rock strength — recovery is 80–95% with dilution of 10–20%."
+      "e": "Sublevel stoping (longhole stoping, VCR) is economical for high-grade deposits with good rock strength: recovery is 80–95% with dilution of 10–20%."
     },
     {
       "tid": 9,
@@ -596,7 +596,7 @@ QDB_EN[9] = {
         "Simple physical fencing of the mine perimeter, without treatment of contaminated soils"
       ],
       "c": 0,
-      "e": "Mine closure is regulated in most jurisdictions — the financial assurance (bond) must cover the full cost of rehabilitation even if the operator goes bankrupt."
+      "e": "Mine closure is regulated in most jurisdictions: the financial assurance (bond) must cover the full cost of rehabilitation even if the operator goes bankrupt."
     }
   ],
   "3": [
@@ -688,7 +688,7 @@ QDB_EN[9] = {
         "The absence of wall support, favoring controlled collapse of the wall rock"
       ],
       "c": 0,
-      "e": "Dilution (incoming waste) reduces the mill head grade and thus recovery — in high-grade gold deposits (>10 g/t Au), even 5% dilution can significantly reduce profitability."
+      "e": "Dilution (incoming waste) reduces the mill head grade and thus recovery; in high-grade gold deposits (>10 g/t Au), even 5% dilution can significantly reduce profitability."
     },
     {
       "tid": 9,
@@ -703,7 +703,7 @@ QDB_EN[9] = {
         "Support mined-out voids, facilitate pillar recovery and limit subsidence"
       ],
       "c": 3,
-      "e": "Paste fill (cemented paste backfill, 3–7% cement) is the standard technique in modern underground mines — it enables recovery of 90–95% of the ore, including pillars."
+      "e": "Paste fill (cemented paste backfill, 3–7% cement) is the standard technique in modern underground mines; it enables recovery of 90–95% of the ore, including pillars."
     },
     {
       "tid": 9,
@@ -718,7 +718,7 @@ QDB_EN[9] = {
         "Metal prices and discount rates to set the speed of the mills"
       ],
       "c": 0,
-      "e": "Grinding accounts for 30–50% of a mine's total energy consumption — circuit optimization (SAG+ball mill, HPGR) can reduce specific energy by 20–30%."
+      "e": "Grinding accounts for 30–50% of a mine's total energy consumption: circuit optimization (SAG+ball mill, HPGR) can reduce specific energy by 20–30%."
     },
     {
       "tid": 9,
@@ -733,7 +733,7 @@ QDB_EN[9] = {
         "Spacing based on spatial variability and the required confidence of estimation"
       ],
       "c": 3,
-      "e": "The optimal drill grid (kriging efficiency) depends on the spatial structure of the deposit — too wide → high uncertainty, too tight → excessive exploration cost with no gain in information."
+      "e": "The optimal drill grid (kriging efficiency) depends on the spatial structure of the deposit: too wide → high uncertainty, too tight → excessive exploration cost with no gain in information."
     },
     {
       "tid": 9,
@@ -748,7 +748,7 @@ QDB_EN[9] = {
         "Whether additional information can improve the decision enough to justify its cost"
       ],
       "c": 3,
-      "e": "VOI (Value of Information) is a decision-support tool based on Bayesian theory — it compares the marginal cost of information to the reduction in uncertainty about project value."
+      "e": "VOI (Value of Information) is a decision-support tool based on Bayesian theory; it compares the marginal cost of information to the reduction in uncertainty about project value."
     }
   ],
   "4": [
@@ -840,7 +840,7 @@ QDB_EN[9] = {
         "Steep deposits in strong rock, with broken ore temporarily supporting operations"
       ],
       "c": 3,
-      "e": "Shrinkage stoping has the drawback of tying up the ore for the entire mining duration of the stope — it has been replaced by retreating longitudinal methods in most modern mines."
+      "e": "Shrinkage stoping has the drawback of tying up the ore for the entire mining duration of the stope; it has been replaced by retreating longitudinal methods in most modern mines."
     },
     {
       "tid": 9,
@@ -855,7 +855,7 @@ QDB_EN[9] = {
         "Changes in deposit name, discovery date, language and time zone"
       ],
       "c": 2,
-      "e": "The tornado chart visualizes the relative sensitivity of NPV to different parameters — metal price and operating costs generally dominate (>50% of the variance)."
+      "e": "The tornado chart visualizes the relative sensitivity of NPV to different parameters; metal price and operating costs generally dominate (>50% of the variance)."
     },
     {
       "tid": 9,
@@ -870,7 +870,7 @@ QDB_EN[9] = {
         "Stockpiles built before market studies"
       ],
       "c": 0,
-      "e": "Smart mines (Oyu Tolgoi, Boliden Aitik) combine autonomous fleets, real-time value chain optimization and predictive maintenance — cost reductions of 15–25% and improved safety."
+      "e": "Smart mines (Oyu Tolgoi, Boliden Aitik) combine autonomous fleets, real-time value chain optimization and predictive maintenance, cost reductions of 15–25% and improved safety."
     },
     {
       "tid": 9,
@@ -885,7 +885,7 @@ QDB_EN[9] = {
         "Water demand in a dry region creates competition among mining, communities and ecosystems"
       ],
       "c": 3,
-      "e": "Desalination (Antofagasta Minerals) and process water recycling are now mandatory in new mines in arid zones — water is often more precious than energy for these projects."
+      "e": "Desalination (Antofagasta Minerals) and process water recycling are now mandatory in new mines in arid zones: water is often more precious than energy for these projects."
     },
     {
       "tid": 9,

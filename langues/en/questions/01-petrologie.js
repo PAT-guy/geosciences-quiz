@@ -178,7 +178,7 @@ QDB_EN[1] = {
         "The mean grain size of the quartz crystals"
       ],
       "c": 2,
-      "e": "The granite/granodiorite boundary is set at 65% plagioclase within total feldspar, i.e., A/(A+P)=0.35 (QAPF) — it is plagioclase, not alkali feldspar, that defines this threshold."
+      "e": "The granite/granodiorite boundary is set at 65% plagioclase within total feldspar, i.e., A/(A+P)=0.35 (QAPF); it is plagioclase, not alkali feldspar, that defines this threshold."
     },
     {
       "tid": 1,
@@ -268,7 +268,7 @@ QDB_EN[1] = {
         "Mid-ocean ridge zones with high heat flow"
       ],
       "c": 0,
-      "e": "Glaucophane (a sodic blue amphibole) forms at P > 0.7 GPa and T < 400°C — a marker of the cold geothermal gradients of subduction."
+      "e": "Glaucophane (a sodic blue amphibole) forms at P > 0.7 GPa and T < 400°C: a marker of the cold geothermal gradients of subduction."
     },
     {
       "tid": 1,
@@ -298,7 +298,7 @@ QDB_EN[1] = {
         "T 400–500°C and P 1.5–2.5 GPa, cold subduction gradient"
       ],
       "c": 0,
-      "e": "The amphibolite facies is the most common in orogenic belts — it corresponds to Barrow's hornblende, staurolite, and kyanite zone."
+      "e": "The amphibolite facies is the most common in orogenic belts; it corresponds to Barrow's hornblende, staurolite, and kyanite zone."
     }
   ],
   "1": [
@@ -462,7 +462,7 @@ QDB_EN[1] = {
         "Obsidian is a metamorphic rock, rhyolite is volcanic"
       ],
       "c": 2,
-      "e": "Rhyolite and obsidian have the same felsic composition (SiO₂ > 70%) — only the texture differs, depending on cooling rate."
+      "e": "Rhyolite and obsidian have the same felsic composition (SiO₂ > 70%): only the texture differs, depending on cooling rate."
     },
     {
       "tid": 1,
@@ -522,7 +522,7 @@ QDB_EN[1] = {
         "A magnesium-rich basaltic liquid"
       ],
       "c": 0,
-      "e": "S-type granites (Chappell & White) are peraluminous (normative corundum) — derived from the melting of metamorphosed sediments in a collision zone."
+      "e": "S-type granites (Chappell & White) are peraluminous (normative corundum), derived from the melting of metamorphosed sediments in a collision zone."
     },
     {
       "tid": 1,
@@ -537,7 +537,7 @@ QDB_EN[1] = {
         "A sedimentary, then metamorphic origin"
       ],
       "c": 0,
-      "e": "Gabbro and basalt have the same (mafic) composition; only crystal size differs — slow cooling at depth versus rapid cooling at the surface."
+      "e": "Gabbro and basalt have the same (mafic) composition; only crystal size differs: slow cooling at depth versus rapid cooling at the surface."
     },
     {
       "tid": 1,
@@ -764,7 +764,7 @@ QDB_EN[1] = {
         "Zircon growth in its geological context"
       ],
       "c": 3,
-      "e": "Zircon (ZrSiO₄) incorporates U and excludes Pb at crystallization — its high Tc preserves the U-Pb system even through granulite-facies metamorphism."
+      "e": "Zircon (ZrSiO₄) incorporates U and excludes Pb at crystallization; its high Tc preserves the U-Pb system even through granulite-facies metamorphism."
     },
     {
       "tid": 1,
@@ -809,7 +809,7 @@ QDB_EN[1] = {
         "Geochemical shifts toward the assimilated crustal composition"
       ],
       "c": 3,
-      "e": "Crustal contamination (AFC, DePaolo 1981) modifies Sr-Nd-Pb isotopes and the Nb/La, Th/Nb, Ce/Pb ratios — a signature identifiable in intracontinental basalts."
+      "e": "Crustal contamination (AFC, DePaolo 1981) modifies Sr-Nd-Pb isotopes and the Nb/La, Th/Nb, Ce/Pb ratios: a signature identifiable in intracontinental basalts."
     },
     {
       "tid": 1,
@@ -916,7 +916,7 @@ QDB_EN[1] = {
         "It infers temperature from mineral color under the microscope"
       ],
       "c": 2,
-      "e": "Pseudosections (in the NCKFMASHTi or MnNCKFMASH system) define the P-T stability fields of the observed assemblage — the central tool of modern metamorphic petrology."
+      "e": "Pseudosections (in the NCKFMASHTi or MnNCKFMASH system) define the P-T stability fields of the observed assemblage, the central tool of modern metamorphic petrology."
     },
     {
       "tid": 1,
@@ -961,7 +961,7 @@ QDB_EN[1] = {
         "Metamorphic minerals, a foliation, and sedimentary isotopes"
       ],
       "c": 1,
-      "e": "Magma mixing is common in stratovolcano chambers — it can trigger eruptions through thermal and chemical destabilization of the resident magma."
+      "e": "Magma mixing is common in stratovolcano chambers; it can trigger eruptions through thermal and chemical destabilization of the resident magma."
     },
     {
       "tid": 1,
@@ -1006,7 +1006,7 @@ QDB_EN[1] = {
         "Ash < 2 mm, lapilli 2–64 mm, blocks and bombs > 64 mm"
       ],
       "c": 3,
-      "e": "This grain-size classification of tephra (Walker 1973) is universal in volcanology — fine ash (<63 µm) can travel several times around the Earth."
+      "e": "This grain-size classification of tephra (Walker 1973) is universal in volcanology: fine ash (<63 µm) can travel several times around the Earth."
     },
     {
       "tid": 1,
@@ -1051,7 +1051,7 @@ QDB_EN[1] = {
         "Electrical resistivity profiles and the silica content of gneisses"
       ],
       "c": 0,
-      "e": "The P-T-t (pressure-temperature-time) path reconstructs the complete burial and exhumation history — a central tool of collisional orogen tectonics."
+      "e": "The P-T-t (pressure-temperature-time) path reconstructs the complete burial and exhumation history: a central tool of collisional orogen tectonics."
     }
   ],
   "4": [
@@ -1158,7 +1158,7 @@ QDB_EN[1] = {
         "Stable at every P, with a constant chromium content"
       ],
       "c": 1,
-      "e": "Spinel peridotite (< 80 km) vs garnet peridotite (> 80 km) — alkali basalts (deep melting, low F) sample the garnet-bearing source."
+      "e": "Spinel peridotite (< 80 km) vs garnet peridotite (> 80 km): alkali basalts (deep melting, low F) sample the garnet-bearing source."
     },
     {
       "tid": 1,
@@ -1233,7 +1233,7 @@ QDB_EN[1] = {
         "Obduction of oceanic lithosphere formed above a subduction zone"
       ],
       "c": 3,
-      "e": "The Oman ophiolite (Semail) represents 15,000 km² of obducted oceanic lithosphere — its boninitic composition and SSZ signatures indicate formation in a forearc setting."
+      "e": "The Oman ophiolite (Semail) represents 15,000 km² of obducted oceanic lithosphere; its boninitic composition and SSZ signatures indicate formation in a forearc setting."
     },
     {
       "tid": 1,
@@ -1248,7 +1248,7 @@ QDB_EN[1] = {
         "The indirect reconstruction of past pressures experienced"
       ],
       "c": 1,
-      "e": "Titanomagnetite (Ti-magnetite) in basalts records the magnetic field during cooling — the foundation of magnetostratigraphy and seafloor spreading dating."
+      "e": "Titanomagnetite (Ti-magnetite) in basalts records the magnetic field during cooling, the foundation of magnetostratigraphy and seafloor spreading dating."
     },
     {
       "tid": 1,
@@ -1263,7 +1263,7 @@ QDB_EN[1] = {
         "Late-stage minerals associated with a granitic pegmatite"
       ],
       "c": 0,
-      "e": "The restite-versus-contamination controversy (White & Chappell) concerns the origin of enclaves in S-type granites — restite (unmelted minerals) or assimilated crustal contamination."
+      "e": "The restite-versus-contamination controversy (White & Chappell) concerns the origin of enclaves in S-type granites: restite (unmelted minerals) or assimilated crustal contamination."
     }
   ]
 };

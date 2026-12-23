@@ -6,17 +6,17 @@ var LINKS = [
       {
         "n": "Modélisation 3D",
         "u": "https://pat-guy.github.io/modeling/",
-        "d": "Outil de modélisation 3D — Outil personnel"
+        "d": "Outil de modélisation 3D. Outil personnel"
       },
       {
         "n": "OIL_n_CO",
         "u": "https://pat-guy.github.io/OIL_n_CO/",
-        "d": "Jeu d'exploration pétrolière — Outil personnel"
+        "d": "Jeu d'exploration pétrolière. Outil personnel"
       },
       {
-        "n": "Rock'N'Walk — App terrain géologie",
+        "n": "Rock'N'Walk : App terrain géologie",
         "u": "https://play.google.com/store/apps/details?id=fr.unilasalle.rocknwalk&hl=fr&pli=1",
-        "d": "Application mobile de géologie de terrain développée par UniLaSalle Beauvais — Google Play"
+        "d": "Application mobile de géologie de terrain développée par UniLaSalle Beauvais, Google Play"
       }
     ]
   },
@@ -25,19 +25,19 @@ var LINKS = [
     "icon": "history",
     "items": [
       {
-        "n": "Musée virtuel UniLaSalle — Musée de l'Apparent",
+        "n": "Musée virtuel UniLaSalle : Musée de l'Apparent",
         "u": "https://www.musee-delapparent.com/fr",
-        "d": "Musée de géologie d'UniLaSalle Beauvais — collections minéralogiques, pétrographiques et paléontologiques"
+        "d": "Musée de géologie d'UniLaSalle Beauvais : collections minéralogiques, pétrographiques et paléontologiques"
       },
       {
         "n": "Muséum National d'Histoire Naturelle (MNHN)",
         "u": "https://www.mnhn.fr/fr",
-        "d": "Galerie de géologie et de minéralogie, galerie de paléontologie — Paris"
+        "d": "Galerie de géologie et de minéralogie, galerie de paléontologie, Paris"
       },
       {
         "n": "Virtual Microscope (Open University)",
         "u": "https://www.virtualmicroscope.org",
-        "d": "Lames minces et roches en microscopie virtuelle — libre accès, pétrographie"
+        "d": "Lames minces et roches en microscopie virtuelle : libre accès, pétrographie"
       }
     ]
   },
@@ -77,7 +77,7 @@ var LINKS = [
     "icon": "hourglass",
     "items": [
       {
-        "n": "ICS — Charte stratigraphique internationale",
+        "n": "ICS : Charte stratigraphique internationale",
         "u": "https://stratigraphy.org/chart",
         "d": "Charte officielle des temps géologiques mise à jour annuellement par la Commission Internationale de Stratigraphie"
       },
@@ -124,12 +124,12 @@ var LINKS = [
         "d": "Sismicité mondiale en temps réel, données sismologiques archivées"
       },
       {
-        "n": "IPGP — Observatoires volcaniques",
+        "n": "IPGP : Observatoires volcaniques",
         "u": "https://www.ipgp.fr/fr/observation-et-recherche",
         "d": "Réseaux de surveillance volcanique et sismique des Antilles, La Réunion, Mayotte"
       },
       {
-        "n": "EMSC — Sismicité Europe",
+        "n": "EMSC : Sismicité Europe",
         "u": "https://www.emsc-csem.org",
         "d": "Centre sismologique européen : alertes, archives, rapports macrosismiques"
       }
@@ -150,7 +150,7 @@ var LINKS = [
         "d": "Ressources pédagogiques géosciences pour l'enseignement secondaire et supérieur (en anglais)"
       },
       {
-        "n": "ENSG — Ressources",
+        "n": "ENSG : Ressources",
         "u": "https://www.ensg.eu",
         "d": "École Nationale des Sciences Géographiques : supports de cours et ressources géosciences"
       }
@@ -208,24 +208,24 @@ var LINKS = [
         "d": "Portail de données du sous-sol français : forages, aquifères, géologie"
       },
       {
-        "n": "ADES — Eaux souterraines",
+        "n": "ADES : Eaux souterraines",
         "u": "https://ades.eaufrance.fr",
         "d": "Données piézométrie et qualité des eaux souterraines en France"
       },
       {
-        "n": "Hub'eau — API eau France",
+        "n": "Hub'eau : API eau France",
         "u": "https://hubeau.eaufrance.fr",
         "d": "API open data sur l'eau en France : stations, mesures, qualité"
       },
       {
         "n": "USGS Water Data",
         "u": "https://waterdata.usgs.gov",
-        "d": "Données hydrologiques américaines en temps réel — niveaux et débits"
+        "d": "Données hydrologiques américaines en temps réel : niveaux et débits"
       },
       {
         "n": "Agences de l'eau",
         "u": "https://www.lesagencesdeleau.fr",
-        "d": "Les 6 agences de l'eau françaises — données sur la qualité et la quantité"
+        "d": "Les 6 agences de l'eau françaises, données sur la qualité et la quantité"
       },
       {
         "n": "FAO AQUASTAT",
@@ -241,7 +241,7 @@ var LINKS = [
       {
         "n": "Mineralinfo",
         "u": "https://www.mineralinfo.fr",
-        "d": "Portail français sur les matières premières minérales — données, veille, atlas"
+        "d": "Portail français sur les matières premières minérales : données, veille, atlas"
       },
       {
         "n": "USGS Minerals Information",
@@ -249,7 +249,7 @@ var LINKS = [
         "d": "Statistiques mondiales sur la production et les réserves de minerais (Mineral Commodity Summaries)"
       },
       {
-        "n": "AIE — Minerais critiques",
+        "n": "AIE : Minerais critiques",
         "u": "https://www.iea.org/topics/critical-minerals",
         "d": "Données et rapports IEA sur les minerais critiques pour la transition énergétique"
       },
@@ -282,12 +282,12 @@ var LINKS = [
       {
         "n": "PetroWiki SPE",
         "u": "https://petrowiki.spe.org",
-        "d": "Wiki technique de la Society of Petroleum Engineers — réservoirs, forage, production"
+        "d": "Wiki technique de la Society of Petroleum Engineers : réservoirs, forage, production"
       },
       {
         "n": "AAPG Datapages",
         "u": "https://archives.datapages.com",
-        "d": "Archives de l'AAPG — articles et bulletins de géologie pétrolière"
+        "d": "Archives de l'AAPG, articles et bulletins de géologie pétrolière"
       },
       {
         "n": "Our World in Data Energie",
@@ -300,9 +300,9 @@ var LINKS = [
         "d": "Données énergétiques mondiales de l'Agence Internationale de l'Energie"
       },
       {
-        "n": "EIA — Energy Information",
+        "n": "EIA : Energy Information",
         "u": "https://www.eia.gov",
-        "d": "US Energy Information Administration — données pétrole, gaz, charbon, renouvelables"
+        "d": "US Energy Information Administration : données pétrole, gaz, charbon, renouvelables"
       }
     ]
   },
@@ -313,12 +313,12 @@ var LINKS = [
       {
         "n": "Géorisques",
         "u": "https://www.georisques.gouv.fr",
-        "d": "Portail national des risques naturels en France — PPR, aléas, mouvements de terrain"
+        "d": "Portail national des risques naturels en France : PPR, aléas, mouvements de terrain"
       },
       {
-        "n": "Cerema — Risques naturels",
+        "n": "Cerema : Risques naturels",
         "u": "https://www.cerema.fr/fr/nos-activites/risques",
-        "d": "Centre d'études sur les risques — données, méthodes, guides techniques"
+        "d": "Centre d'études sur les risques : données, méthodes, guides techniques"
       },
       {
         "n": "EMSC Sismicité temps réel",
@@ -328,17 +328,17 @@ var LINKS = [
       {
         "n": "IRIS Earthquake Browser",
         "u": "https://ds.iris.edu/ieb",
-        "d": "Visualisation interactive de la sismicité mondiale — données IRIS"
+        "d": "Visualisation interactive de la sismicité mondiale, données IRIS"
       },
       {
         "n": "GFZ Potsdam",
         "u": "https://www.gfz-potsdam.de",
-        "d": "German Research Centre for Geosciences — données sismiques, géomagnétiques, GPS"
+        "d": "German Research Centre for Geosciences : données sismiques, géomagnétiques, GPS"
       },
       {
         "n": "DesInventar Catastrophes",
         "u": "https://www.desinventar.net",
-        "d": "Base de données historique des catastrophes naturelles — pays par pays"
+        "d": "Base de données historique des catastrophes naturelles, pays par pays"
       }
     ]
   },
@@ -349,32 +349,32 @@ var LINKS = [
       {
         "n": "Paleobiology Database",
         "u": "https://paleobiodb.org",
-        "d": "Base de données mondiale des occurrences fossiles — librement accessible"
+        "d": "Base de données mondiale des occurrences fossiles, librement accessible"
       },
       {
-        "n": "ICS — Charte stratigraphique",
+        "n": "ICS : Charte stratigraphique",
         "u": "https://stratigraphy.org/chart",
         "d": "Charte officielle des temps géologiques mise à jour annuellement"
       },
       {
         "n": "DinoData",
         "u": "https://www.dinodata.org",
-        "d": "Base de données des dinosaures — taxonomie, localités, publications"
+        "d": "Base de données des dinosaures : taxonomie, localités, publications"
       },
       {
         "n": "Fossilworks",
         "u": "https://fossilworks.org",
-        "d": "Interface publique de la Paleobiology Database — recherche de taxons fossiles"
+        "d": "Interface publique de la Paleobiology Database, recherche de taxons fossiles"
       },
       {
         "n": "MicroPaleontology Press",
         "u": "https://www.micropress.org",
-        "d": "Ressources sur les microfossiles — foraminifères, ostracodes, nannofossiles"
+        "d": "Ressources sur les microfossiles : foraminifères, ostracodes, nannofossiles"
       },
       {
-        "n": "GBIF — Biodiversité mondiale",
+        "n": "GBIF : Biodiversité mondiale",
         "u": "https://www.gbif.org",
-        "d": "Global Biodiversity Information Facility — données de biodiversité actuelles et fossiles"
+        "d": "Global Biodiversity Information Facility : données de biodiversité actuelles et fossiles"
       }
     ]
   },
@@ -385,7 +385,7 @@ var LINKS = [
       {
         "n": "QGIS",
         "u": "https://qgis.org",
-        "d": "SIG open source de référence — cartographie, analyse spatiale, plugins géologiques"
+        "d": "SIG open source de référence : cartographie, analyse spatiale, plugins géologiques"
       },
       {
         "n": "USGS Earth Explorer",
@@ -410,7 +410,7 @@ var LINKS = [
       {
         "n": "Macrostrat",
         "u": "https://macrostrat.org",
-        "d": "Base de données stratigraphiques mondiales — outil de visualisation des séquences"
+        "d": "Base de données stratigraphiques mondiales, outil de visualisation des séquences"
       }
     ]
   },
@@ -421,30 +421,30 @@ var LINKS = [
       {
         "n": "Paleobiology Database",
         "u": "https://paleobiodb.org",
-        "d": "Base de données mondiale des occurrences fossiles du Phanérozoïque — librement accessible"
+        "d": "Base de données mondiale des occurrences fossiles du Phanérozoïque, librement accessible"
       },
       {
         "n": "Fossilworks",
         "u": "https://fossilworks.org",
-        "d": "Interface publique de la Paleobiology Database — recherche de taxons fossiles par période et localité"
+        "d": "Interface publique de la Paleobiology Database, recherche de taxons fossiles par période et localité"
       },
       {
-        "n": "Fossil Record — NHM",
+        "n": "Fossil Record : NHM",
         "u": "https://www.nhm.ac.uk/our-science/data/fossil-record",
-        "d": "Données fossiles du Natural History Museum de Londres — collections en ligne"
+        "d": "Données fossiles du Natural History Museum de Londres, collections en ligne"
       },
       {
         "n": "DinoData",
         "u": "https://www.dinodata.org",
-        "d": "Base de données sur les dinosaures — taxonomie, localités de découverte, publications associées"
+        "d": "Base de données sur les dinosaures : taxonomie, localités de découverte, publications associées"
       },
       {
         "n": "Palaeos.com",
         "u": "https://palaeos.com",
-        "d": "Encyclopédie en ligne de la vie sur Terre — paléontologie, évolution, paléoécologie"
+        "d": "Encyclopédie en ligne de la vie sur Terre : paléontologie, évolution, paléoécologie"
       },
       {
-        "n": "MNHN — Collections fossiles",
+        "n": "MNHN : Collections fossiles",
         "u": "https://www.mnhn.fr/fr/decouvrez/collections/collections-geologiques-paleontologiques",
         "d": "Collections paléontologiques du Muséum National d'Histoire Naturelle de Paris"
       }
@@ -457,22 +457,22 @@ var LINKS = [
       {
         "n": "Géoportail IGN",
         "u": "https://www.geoportail.gouv.fr",
-        "d": "Portail cartographique officiel de la France — cartes topo, photos aériennes, données thématiques"
+        "d": "Portail cartographique officiel de la France : cartes topo, photos aériennes, données thématiques"
       },
       {
         "n": "OpenStreetMap",
         "u": "https://www.openstreetmap.org",
-        "d": "Carte collaborative mondiale librement réutilisable — fond de carte pour les SIG géologiques"
+        "d": "Carte collaborative mondiale librement réutilisable, fond de carte pour les SIG géologiques"
       },
       {
         "n": "BRGM Carte géologique",
         "u": "https://infoterre.brgm.fr/viewer/",
-        "d": "Visualiseur de la carte géologique de France 1/50 000 — données BRGM en ligne"
+        "d": "Visualiseur de la carte géologique de France 1/50 000, données BRGM en ligne"
       },
       {
         "n": "OneGeology",
         "u": "https://www.onegeology.org",
-        "d": "Portail mondial de la carte géologique — harmonisation des données nationales à 1/1 000 000"
+        "d": "Portail mondial de la carte géologique, harmonisation des données nationales à 1/1 000 000"
       },
       {
         "n": "FieldMove (Petex)",
@@ -482,7 +482,7 @@ var LINKS = [
       {
         "n": "StraboSpot",
         "u": "https://strabospot.org",
-        "d": "Application de cartographie géologique structurale sur iOS/Android — projet ICDP/NSF"
+        "d": "Application de cartographie géologique structurale sur iOS/Android, projet ICDP/NSF"
       }
     ]
   },
@@ -493,12 +493,12 @@ var LINKS = [
       {
         "n": "GEOROC Database",
         "u": "https://georoc.eu",
-        "d": "Base de données géochimiques mondiale des roches volcaniques — plus de 600 000 analyses"
+        "d": "Base de données géochimiques mondiale des roches volcaniques, plus de 600 000 analyses"
       },
       {
-        "n": "PetDB — Geochemistry",
+        "n": "PetDB : Geochemistry",
         "u": "https://www.earthchem.org/petdb",
-        "d": "Base de données géochimiques pour les roches ignées et métamorphiques — EarthChem"
+        "d": "Base de données géochimiques pour les roches ignées et métamorphiques, EarthChem"
       },
       {
         "n": "EarthChem Portal",
@@ -508,17 +508,17 @@ var LINKS = [
       {
         "n": "Geochemical Earth Reference Model",
         "u": "https://earthref.org/GERM",
-        "d": "GERM : réservoirs géochimiques de la Terre — compositions de référence du manteau et de la croûte"
+        "d": "GERM : réservoirs géochimiques de la Terre, compositions de référence du manteau et de la croûte"
       },
       {
-        "n": "IsoplotR — Géochronologie",
+        "n": "IsoplotR : Géochronologie",
         "u": "https://www.ucl.ac.uk/~ucfbpve/isoplotr",
-        "d": "Application R pour la géochronologie isotopique (U-Pb, Rb-Sr, Lu-Hf, Sm-Nd) — accès web"
+        "d": "Application R pour la géochronologie isotopique (U-Pb, Rb-Sr, Lu-Hf, Sm-Nd), accès web"
       },
       {
-        "n": "RRUFF Project — Spectroscopie",
+        "n": "RRUFF Project : Spectroscopie",
         "u": "https://rruff.info",
-        "d": "Base de données de spectres Raman et infrarouge des minéraux — identification minéralogique"
+        "d": "Base de données de spectres Raman et infrarouge des minéraux, identification minéralogique"
       }
     ]
   },
@@ -527,34 +527,34 @@ var LINKS = [
     "icon": "volcano",
     "items": [
       {
-        "n": "Smithsonian — Global Volcanism",
+        "n": "Smithsonian : Global Volcanism",
         "u": "https://volcano.si.edu",
-        "d": "Programme mondial sur le volcanisme — base de données de tous les volcans actifs et leur histoire éruptive"
+        "d": "Programme mondial sur le volcanisme, base de données de tous les volcans actifs et leur histoire éruptive"
       },
       {
-        "n": "OVPF — Piton de la Fournaise",
+        "n": "OVPF : Piton de la Fournaise",
         "u": "https://www.ipgp.fr/fr/ovpf/observatoire-volcanologique-du-piton-de-la-fournaise",
-        "d": "Observatoire volcanologique du Piton de la Fournaise — surveillance en temps réel"
+        "d": "Observatoire volcanologique du Piton de la Fournaise, surveillance en temps réel"
       },
       {
-        "n": "IPGP — Paris",
+        "n": "IPGP : Paris",
         "u": "https://www.ipgp.fr",
-        "d": "Institut de Physique du Globe de Paris — sismologie, volcanisme, géomagnétisme, données"
+        "d": "Institut de Physique du Globe de Paris : sismologie, volcanisme, géomagnétisme, données"
       },
       {
         "n": "NOAA Plate Tectonics",
         "u": "https://www.ngdc.noaa.gov/mgg/geology",
-        "d": "Données marines NOAA — âges des fonds océaniques, anomalies magnétiques, bathymétrie"
+        "d": "Données marines NOAA : âges des fonds océaniques, anomalies magnétiques, bathymétrie"
       },
       {
         "n": "GPlates Web Service",
         "u": "https://gws.gplates.org",
-        "d": "Service web de reconstruction paléogéographique des plaques tectoniques — API en ligne"
+        "d": "Service web de reconstruction paléogéographique des plaques tectoniques, API en ligne"
       },
       {
         "n": "Earth Observatory NASA",
         "u": "https://earthobservatory.nasa.gov",
-        "d": "Images et données d'observation de la Terre (NASA) — volcanisme, séismes, glaciers, végétation"
+        "d": "Images et données d'observation de la Terre (NASA) : volcanisme, séismes, glaciers, végétation"
       }
     ]
   },
@@ -563,34 +563,34 @@ var LINKS = [
     "icon": "glacier",
     "items": [
       {
-        "n": "NSIDC — Cryosphère",
+        "n": "NSIDC : Cryosphère",
         "u": "https://nsidc.org",
-        "d": "National Snow and Ice Data Center — données sur la glace de mer, glaciers, permafrost"
+        "d": "National Snow and Ice Data Center : données sur la glace de mer, glaciers, permafrost"
       },
       {
-        "n": "WGMS — Glaciers mondiaux",
+        "n": "WGMS : Glaciers mondiaux",
         "u": "https://wgms.ch",
-        "d": "World Glacier Monitoring Service — suivi et base de données des glaciers mondiaux depuis 1894"
+        "d": "World Glacier Monitoring Service : suivi et base de données des glaciers mondiaux depuis 1894"
       },
       {
-        "n": "IPCC — Rapports GIEC",
+        "n": "IPCC : Rapports GIEC",
         "u": "https://www.ipcc.ch/reports",
-        "d": "Rapports d'évaluation du GIEC — données paléoclimatiques, projections, impacts"
+        "d": "Rapports d'évaluation du GIEC : données paléoclimatiques, projections, impacts"
       },
       {
         "n": "Polartrec",
         "u": "https://www.polartrec.com",
-        "d": "Ressources pédagogiques sur les régions polaires — expéditions scientifiques et données"
+        "d": "Ressources pédagogiques sur les régions polaires, expéditions scientifiques et données"
       },
       {
         "n": "Copernicus Arctic",
         "u": "https://climate.copernicus.eu/arctic",
-        "d": "Suivi de la cryosphère arctique par Copernicus — étendue de glace, anomalies de température"
+        "d": "Suivi de la cryosphère arctique par Copernicus : étendue de glace, anomalies de température"
       },
       {
         "n": "PANGAEA Ice Cores",
         "u": "https://www.pangaea.de",
-        "d": "Archives de données de carottes de glace — températures passées, CO₂, poussières"
+        "d": "Archives de données de carottes de glace : températures passées, CO₂, poussières"
       }
     ]
   }

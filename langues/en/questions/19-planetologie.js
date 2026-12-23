@@ -28,7 +28,7 @@ QDB_EN[19] = {
         "Dark carbonaceous dust from the gradual sublimation of Saturn's inner moons over time"
       ],
       "c": 0,
-      "e": "Saturn's rings are composed of about 93 to 99% water ice — the Voyager and Cassini missions confirmed this dominant composition by spectroscopy."
+      "e": "Saturn's rings are composed of about 93 to 99% water ice; the Voyager and Cassini missions confirmed this dominant composition by spectroscopy."
     },
     {
       "uid": "en-19-041",
@@ -141,7 +141,7 @@ QDB_EN[19] = {
         "Basaltic, with iron-oxide-rich dust deposits"
       ],
       "c": 3,
-      "e": "Mars's red color comes from iron oxides (Fe₂O₃ — hematite) in the surface dust. Basalts make up the bulk of the Martian crust. Detail: Basaltic (mafic igneous rocks), with iron-oxide-rich dust deposits."
+      "e": "Mars's red color comes from iron oxides (Fe₂O₃, hematite) in the surface dust. Basalts make up the bulk of the Martian crust. Detail: Basaltic (mafic igneous rocks), with iron-oxide-rich dust deposits."
     },
     {
       "tid": 19,
@@ -171,7 +171,7 @@ QDB_EN[19] = {
         "CO₂ and H₂O in roughly equal proportions, with a greenhouse effect sustained by water vapor"
       ],
       "c": 1,
-      "e": "Venus's greenhouse effect is the most extreme known — surface pressure is 90 bar and its temperature exceeds that of Mercury. Detail: CO₂ (~96%) and N₂ (~3.5%) with sulfuric acid clouds, creating an extreme greenhouse effect (surface T ~465°C)."
+      "e": "Venus's greenhouse effect is the most extreme known: surface pressure is 90 bar and its temperature exceeds that of Mercury. Detail: CO₂ (~96%) and N₂ (~3.5%) with sulfuric acid clouds, creating an extreme greenhouse effect (surface T ~465°C)."
     },
     {
       "tid": 19,
@@ -201,7 +201,7 @@ QDB_EN[19] = {
         "Its reddish ice crust carries organic deposits visible from Earth"
       ],
       "c": 0,
-      "e": "The plumes of Enceladus (detected by Cassini) contain H₂, CO₂, N₂, CH₄, and organic molecules — the subglacial ocean is potentially habitable."
+      "e": "The plumes of Enceladus (detected by Cassini) contain H₂, CO₂, N₂, CH₄, and organic molecules: the subglacial ocean is potentially habitable."
     },
     {
       "tid": 19,
@@ -246,7 +246,7 @@ QDB_EN[19] = {
         "Install seismic stations for on-site measurements"
       ],
       "c": 0,
-      "e": "Ryugu (Hayabusa2) and Bennu (OSIRIS-REx) are primitive C-type asteroids — their samples allow study of material unmodified since 4.56 Ga."
+      "e": "Ryugu (Hayabusa2) and Bennu (OSIRIS-REx) are primitive C-type asteroids; their samples allow study of material unmodified since 4.56 Ga."
     },
     {
       "tid": 19,
@@ -261,7 +261,7 @@ QDB_EN[19] = {
         "Vast surface oceans of liquid water, sustained by a powerful atmospheric greenhouse effect"
       ],
       "c": 2,
-      "e": "Pluto's geological activity (N₂ glaciers, convection within the ice) remains poorly understood — the energy source (radioactivity plus thermal contraction) is debated. Detail: Active nitrogen-ice plains (Tombaugh Regio), water-ice mountains, and evidence of recent geological activity."
+      "e": "Pluto's geological activity (N₂ glaciers, convection within the ice) remains poorly understood: the energy source (radioactivity plus thermal contraction) is debated. Detail: Active nitrogen-ice plains (Tombaugh Regio), water-ice mountains, and evidence of recent geological activity."
     },
     {
       "uid": "en-19-047",
@@ -317,7 +317,7 @@ QDB_EN[19] = {
         "An icy near side and a rocky far side"
       ],
       "c": 0,
-      "e": "Lunar asymmetry is explained by orbital tilt or an asymmetric forming impact — the crust is ~70 km thick on the far side versus ~40 km on the near side."
+      "e": "Lunar asymmetry is explained by orbital tilt or an asymmetric forming impact: the crust is ~70 km thick on the far side versus ~40 km on the near side."
     },
     {
       "tid": 19,
@@ -332,7 +332,7 @@ QDB_EN[19] = {
         "Their presumed origin, with C types being former captured comets and S types being recent planetary debris"
       ],
       "c": 0,
-      "e": "Asteroid composition reflects their formation location within the solar nebula — C types dominate the outer belt, S types the inner belt."
+      "e": "Asteroid composition reflects their formation location within the solar nebula: C types dominate the outer belt, S types the inner belt."
     },
     {
       "tid": 19,
@@ -347,7 +347,7 @@ QDB_EN[19] = {
         "Trapped gases with signatures matching the Martian atmosphere"
       ],
       "c": 3,
-      "e": "Martian meteorites have crystallization ages of 0.15 to 1.3 Ga (young, recent volcanic origin) and trapped gases identical to the Martian atmosphere — direct proof of their origin."
+      "e": "Martian meteorites have crystallization ages of 0.15 to 1.3 Ga (young, recent volcanic origin) and trapped gases identical to the Martian atmosphere, direct proof of their origin."
     },
     {
       "tid": 19,
@@ -362,7 +362,7 @@ QDB_EN[19] = {
         "A liquid methane ocean beneath a basalt crust, kept warm by solar radiation"
       ],
       "c": 0,
-      "e": "Europa's ocean is heated by Jupiter's tides — Europa Clipper (NASA, 2024) will explore its potential habitability."
+      "e": "Europa's ocean is heated by Jupiter's tides: Europa Clipper (NASA, 2024) will explore its potential habitability."
     },
     {
       "tid": 19,
@@ -377,7 +377,7 @@ QDB_EN[19] = {
         "Ancient glacial melting, which created an ocean and sculpted the northern relief seen today"
       ],
       "c": 0,
-      "e": "The giant-impact hypothesis (Marinova et al. 2008) has geomorphological support but remains controversial — the asymmetry in crustal thickness is the main feature to explain."
+      "e": "The giant-impact hypothesis (Marinova et al. 2008) has geomorphological support but remains controversial: the asymmetry in crustal thickness is the main feature to explain."
     },
     {
       "tid": 19,
@@ -392,7 +392,7 @@ QDB_EN[19] = {
         "It captures the magnetic field of Saturn"
       ],
       "c": 1,
-      "e": "Ganymede's dynamo magnetism, detected by Galileo in 1996, implies a partially liquid iron core — surprising for a body of this size. The JUICE mission (en route, arriving at Jupiter in 2031) will study it further."
+      "e": "Ganymede's dynamo magnetism, detected by Galileo in 1996, implies a partially liquid iron core, surprising for a body of this size. The JUICE mission (en route, arriving at Jupiter in 2031) will study it further."
     },
     {
       "tid": 19,
@@ -407,7 +407,7 @@ QDB_EN[19] = {
         "Martian edifices aligned along subduction zones"
       ],
       "c": 0,
-      "e": "On Earth, plate movement over hot spots produces island chains (Hawaii) — on Mars, the same hot spot fed Olympus Mons for billions of years."
+      "e": "On Earth, plate movement over hot spots produces island chains (Hawaii); on Mars, the same hot spot fed Olympus Mons for billions of years."
     },
     {
       "tid": 19,
@@ -437,7 +437,7 @@ QDB_EN[19] = {
         "The theoretical boundary in the solar nebula separating rocky planets from gas planets that formed later"
       ],
       "c": 0,
-      "e": "d_Roche = 2.44 × R_p × (ρ_p/ρ_s)^(1/3). Saturn's rings lie inside the Roche limit — no significant satellite can form or survive there."
+      "e": "d_Roche = 2.44 × R_p × (ρ_p/ρ_s)^(1/3). Saturn's rings lie inside the Roche limit: no significant satellite can form or survive there."
     },
     {
       "tid": 19,
@@ -467,7 +467,7 @@ QDB_EN[19] = {
         "A process of carbon-dioxide ice sublimation that concentrated iron oxides at the surface"
       ],
       "c": 1,
-      "e": "The hematite concretions (Opportunity's 'blueberries') formed in underground acidic sulfate-water aquifers — geochemical evidence of a potentially habitable paleo-environment."
+      "e": "The hematite concretions (Opportunity's 'blueberries') formed in underground acidic sulfate-water aquifers: geochemical evidence of a potentially habitable paleo-environment."
     },
     {
       "tid": 19,
@@ -482,7 +482,7 @@ QDB_EN[19] = {
         "Its distance from the Sun, judged comparable to that of the habitable zones of red dwarf stars near Jupiter"
       ],
       "c": 0,
-      "e": "Europa Clipper (NASA, launched 2024) will assess ocean depth, plume composition, and the nature of redox chemistry at the water-rock interface — conditions necessary (but not sufficient) for life."
+      "e": "Europa Clipper (NASA, launched 2024) will assess ocean depth, plume composition, and the nature of redox chemistry at the water-rock interface, conditions necessary (but not sufficient) for life."
     },
     {
       "uid": "en-19-051",
@@ -649,7 +649,7 @@ QDB_EN[19] = {
         "Lunar basalts reproduce solar abundances of many volatile elements"
       ],
       "c": 2,
-      "e": "CI chondrites (the most primitive) have a composition identical to the solar photosphere for all non-volatile elements — the cosmochemical reference standard (Anders & Grevesse 1989)."
+      "e": "CI chondrites (the most primitive) have a composition identical to the solar photosphere for all non-volatile elements, the cosmochemical reference standard (Anders & Grevesse 1989)."
     },
     {
       "tid": 19,
@@ -679,7 +679,7 @@ QDB_EN[19] = {
         "Salts indicate brine activity and geologically recent processes"
       ],
       "c": 3,
-      "e": "Occator crater's bright spots show sodium/ammonium salts deposited recently (<2 Ma) by brines — Ceres has been geologically active much more recently than expected."
+      "e": "Occator crater's bright spots show sodium/ammonium salts deposited recently (<2 Ma) by brines: Ceres has been geologically active much more recently than expected."
     },
     {
       "tid": 19,
@@ -694,7 +694,7 @@ QDB_EN[19] = {
         "Actively subducting plates explain the youth of its surface"
       ],
       "c": 0,
-      "e": "The catastrophic-resurfacing hypothesis (~500 Ma) proposes that the lithosphere overturned globally, erasing older surfaces — not disproven but difficult to confirm."
+      "e": "The catastrophic-resurfacing hypothesis (~500 Ma) proposes that the lithosphere overturned globally, erasing older surfaces, not disproven but difficult to confirm."
     },
     {
       "tid": 19,
@@ -709,7 +709,7 @@ QDB_EN[19] = {
         "D/H varies among comets, and some asteroid material has a ratio close to that of Earth’s oceans"
       ],
       "c": 3,
-      "e": "Hayabusa2 (Ryugu) measured a D/H similar to Earth's water — suggesting carbonaceous asteroids delivered a significant fraction of Earth's water through late accretion."
+      "e": "Hayabusa2 (Ryugu) measured a D/H similar to Earth's water, suggesting carbonaceous asteroids delivered a significant fraction of Earth's water through late accretion."
     },
     {
       "tid": 19,
@@ -724,7 +724,7 @@ QDB_EN[19] = {
         "Measurements and proposed sources and sinks remain inconsistent"
       ],
       "c": 3,
-      "e": "Webster et al. (2018) reported 0.7 ppb of CH₄ with seasonal variation — Korablev et al. (2019) detected nothing with TGO/ACS. The debate remains open."
+      "e": "Webster et al. (2018) reported 0.7 ppb of CH₄ with seasonal variation; Korablev et al. (2019) detected nothing with TGO/ACS. The debate remains open."
     },
     {
       "tid": 19,
@@ -739,7 +739,7 @@ QDB_EN[19] = {
         "The presence of water molecules in planetary atmospheres"
       ],
       "c": 1,
-      "e": "EXPOSE experiments (ISS) show that some organisms survive years in space — but a Mars-to-Earth transfer would require ~10⁶ years of travel under extreme conditions not yet fully tested."
+      "e": "EXPOSE experiments (ISS) show that some organisms survive years in space, but a Mars-to-Earth transfer would require ~10⁶ years of travel under extreme conditions not yet fully tested."
     },
     {
       "tid": 19,
@@ -754,7 +754,7 @@ QDB_EN[19] = {
         "The very large size of the lunar metallic core, greater than impact simulations predict"
       ],
       "c": 0,
-      "e": "If the Moon derived mainly from Theia (90% in simulations), its isotopes should differ from Earth's — their identity suggests either an identical Theia or complete mixing during the impact. Detail: The near-perfect isotopic identity (O, Ti, Si, W) between Earth and the Moon, hard to explain if the Theia impactor had a different initial composition, as simulations predict."
+      "e": "If the Moon derived mainly from Theia (90% in simulations), its isotopes should differ from Earth's; their identity suggests either an identical Theia or complete mixing during the impact. Detail: The near-perfect isotopic identity (O, Ti, Si, W) between Earth and the Moon, hard to explain if the Theia impactor had a different initial composition, as simulations predict."
     },
     {
       "tid": 19,
@@ -769,7 +769,7 @@ QDB_EN[19] = {
         "Temperatures above 200 °C throughout the reaction medium"
       ],
       "c": 0,
-      "e": "Alkaline hydrothermal vents (Lost City, ~45–90°C) provide a natural proton gradient analogous to the earliest syntheses of biological molecules — supported by the Russell & Martin hypothesis."
+      "e": "Alkaline hydrothermal vents (Lost City, ~45–90°C) provide a natural proton gradient analogous to the earliest syntheses of biological molecules, supported by the Russell & Martin hypothesis."
     },
     {
       "tid": 19,
@@ -784,7 +784,7 @@ QDB_EN[19] = {
         "A surface mineralogy identical to that of the Moon, with the same mare basalts"
       ],
       "c": 1,
-      "e": "MESSENGER (2008–2015) revealed S, Na, and K abundances exceeding predictions — suggesting Mercury formed, or migrated, from a more distant position, or that the LHB delivered volatile material."
+      "e": "MESSENGER (2008–2015) revealed S, Na, and K abundances exceeding predictions, suggesting Mercury formed, or migrated, from a more distant position, or that the LHB delivered volatile material."
     },
     {
       "uid": "en-19-061",
@@ -808,7 +808,7 @@ QDB_EN[19] = {
         "A still-active volcano allowing direct study of ongoing contemporary Martian volcanism"
       ],
       "c": 2,
-      "e": "Jezero hosts a well-preserved fluvio-lacustrine delta, formed by a river flowing into an ancient lake — an ideal sedimentary setting for searching for and preserving possible biosignatures, and for building a sample cache."
+      "e": "Jezero hosts a well-preserved fluvio-lacustrine delta, formed by a river flowing into an ancient lake: an ideal sedimentary setting for searching for and preserving possible biosignatures, and for building a sample cache."
     },
     {
       "uid": "en-19-063",
@@ -936,7 +936,7 @@ QDB_EN[19] = {
         "Fragments of Vesta's metallic core, exposed by a catastrophic impact documented by the Dawn probe"
       ],
       "c": 2,
-      "e": "Enstatites and aubrites have an isotopic composition close to Earth's — suggesting Earth accreted mainly from enstatite-type material."
+      "e": "Enstatites and aubrites have an isotopic composition close to Earth's, suggesting Earth accreted mainly from enstatite-type material."
     },
     {
       "tid": 19,
@@ -978,7 +978,7 @@ QDB_EN[19] = {
         "Planetary protection and contamination control"
       ],
       "c": 3,
-      "e": "Returning Martian samples raises a major planetary protection issue (containment, quarantine procedures) to avoid biological cross-contamination between Mars and Earth — a central scientific and regulatory challenge of the program."
+      "e": "Returning Martian samples raises a major planetary protection issue (containment, quarantine procedures) to avoid biological cross-contamination between Mars and Earth: a central scientific and regulatory challenge of the program."
     },
     {
       "uid": "en-19-072",
@@ -1026,7 +1026,7 @@ QDB_EN[19] = {
         "Complex organic molecules, alongside simple compounds like H₂, CO₂, CH₄, and salts"
       ],
       "c": 3,
-      "e": "Cassini's instruments detected, in addition to simple compounds, complex organic macromolecules in the ice grains of Enceladus's plume — an additional clue, though not proof, of prebiotic chemistry in the subsurface ocean."
+      "e": "Cassini's instruments detected, in addition to simple compounds, complex organic macromolecules in the ice grains of Enceladus's plume: an additional clue, though not proof, of prebiotic chemistry in the subsurface ocean."
     },
     {
       "uid": "en-19-076",
@@ -1050,7 +1050,7 @@ QDB_EN[19] = {
         "Formation by a single giant impact, like the one proposed for the Moon"
       ],
       "c": 0,
-      "e": "The two main hypotheses for Phobos and Deimos remain in competition: capture of nearby (C-type) asteroids by Mars, or accretion from a debris disk generated by a giant impact on Mars — their low density and composition fuel this unresolved debate."
+      "e": "The two main hypotheses for Phobos and Deimos remain in competition: capture of nearby (C-type) asteroids by Mars, or accretion from a debris disk generated by a giant impact on Mars; their low density and composition fuel this unresolved debate."
     },
     {
       "uid": "en-19-078",

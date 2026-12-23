@@ -187,7 +187,7 @@ QDB_EN[10] = {
         "The original orientation of sedimentary beds, preserved despite metamorphism"
       ],
       "c": 1,
-      "e": "Metamorphic foliation (schistosity S1, S2...) forms perpendicular to the principal compressive stress — it allows the stress field during metamorphism to be reconstructed. Detail: The preferred orientation of minerals (micas, amphiboles), perpendicular to the principal stress σ1."
+      "e": "Metamorphic foliation (schistosity S1, S2...) forms perpendicular to the principal compressive stress; it allows the stress field during metamorphism to be reconstructed. Detail: The preferred orientation of minerals (micas, amphiboles), perpendicular to the principal stress σ1."
     },
     {
       "tid": 10,
@@ -202,7 +202,7 @@ QDB_EN[10] = {
         "Represent the stratigraphic succession along a geological cross-section"
       ],
       "c": 1,
-      "e": "The stereonet (lower hemisphere, Schmidt equal-area projection) represents planes as great circles and lines as points — a fundamental tool of structural analysis."
+      "e": "The stereonet (lower hemisphere, Schmidt equal-area projection) represents planes as great circles and lines as points: a fundamental tool of structural analysis."
     },
     {
       "tid": 10,
@@ -217,7 +217,7 @@ QDB_EN[10] = {
         "Pressure exceeds 2 GPa"
       ],
       "c": 1,
-      "e": "The brittle-ductile transition (seismogenic zone) corresponds to ~300-350°C for granitic rocks — above this, deformation is accommodated by plastic flow."
+      "e": "The brittle-ductile transition (seismogenic zone) corresponds to ~300-350°C for granitic rocks: above this, deformation is accommodated by plastic flow."
     },
     {
       "tid": 10,
@@ -232,7 +232,7 @@ QDB_EN[10] = {
         "Oblique movement with a dominant vertical component, combining normal faulting and strike-slip"
       ],
       "c": 1,
-      "e": "Strike-slip faults accommodate horizontal displacements — sinistral (e.g., Levant fault) or dextral (e.g., San Andreas fault) depending on the apparent sense of displacement."
+      "e": "Strike-slip faults accommodate horizontal displacements: sinistral (e.g., Levant fault) or dextral (e.g., San Andreas fault) depending on the apparent sense of displacement."
     },
     {
       "tid": 10,
@@ -277,7 +277,7 @@ QDB_EN[10] = {
         "The depth of formation of the mylonite, deduced from mineralogical geobarometry"
       ],
       "c": 2,
-      "e": "δ and σ structures around porphyroclasts are reliable kinematic criteria — S-C foliation (C planes = shear, S planes = schistosity) indicates the sense of transport."
+      "e": "δ and σ structures around porphyroclasts are reliable kinematic criteria: S-C foliation (C planes = shear, S planes = schistosity) indicates the sense of transport."
     },
     {
       "tid": 10,
@@ -292,7 +292,7 @@ QDB_EN[10] = {
         "A profile of P- and S-wave velocity as a function of depth"
       ],
       "c": 0,
-      "e": "The focal mechanism (focal solution) determines the type of fault (normal, reverse, strike-slip) and its orientation — fundamental for seismotectonics and seismic hazard assessment."
+      "e": "The focal mechanism (focal solution) determines the type of fault (normal, reverse, strike-slip) and its orientation, fundamental for seismotectonics and seismic hazard assessment."
     }
   ],
   "1": [
@@ -324,7 +324,7 @@ QDB_EN[10] = {
         "Layer thickness and dip remain identical before and after deformation"
       ],
       "c": 0,
-      "e": "Balanced cross sections (Dahlstrom 1969, Suppe 1983) are the standard tool for structural analysis of fold-and-thrust belts — they constrain shortening and kinematic history."
+      "e": "Balanced cross sections (Dahlstrom 1969, Suppe 1983) are the standard tool for structural analysis of fold-and-thrust belts; they constrain shortening and kinematic history."
     },
     {
       "tid": 10,
@@ -339,7 +339,7 @@ QDB_EN[10] = {
         "The deposition of continental sediments in an intracontinental rift setting"
       ],
       "c": 2,
-      "e": "Accretionary prisms (e.g., Barbados, Nankai) are major tectonic archives — their analysis by seismic imaging and drilling (IODP) reveals the mechanisms of seismic coupling at subduction zones."
+      "e": "Accretionary prisms (e.g., Barbados, Nankai) are major tectonic archives; their analysis by seismic imaging and drilling (IODP) reveals the mechanisms of seismic coupling at subduction zones."
     },
     {
       "tid": 10,
@@ -354,7 +354,7 @@ QDB_EN[10] = {
         "The local temperature exceeds the melting point of salt, causing it to liquefy"
       ],
       "c": 1,
-      "e": "Salt diapirs create petroleum traps (diapir flanks), control basin subsidence, and form effective seals — fundamental in the basins of West Africa and the Gulf of Mexico."
+      "e": "Salt diapirs create petroleum traps (diapir flanks), control basin subsidence, and form effective seals, fundamental in the basins of West Africa and the Gulf of Mexico."
     },
     {
       "tid": 10,
@@ -369,7 +369,7 @@ QDB_EN[10] = {
         "The hinge, the limbs, the fold axis, the axial plane, and the plunge of the axis"
       ],
       "c": 3,
-      "e": "Fold geometry is described by its shape (cylindrical, conical), style (similar, parallel, chevron), amplitude, and wavelength — parameters measured in the field and on seismic sections. Detail: The hinge (maximum curvature), the limbs, the fold axis, the axial plane, and the plunge of the axis."
+      "e": "Fold geometry is described by its shape (cylindrical, conical), style (similar, parallel, chevron), amplitude, and wavelength, parameters measured in the field and on seismic sections. Detail: The hinge (maximum curvature), the limbs, the fold axis, the axial plane, and the plunge of the axis."
     },
     {
       "tid": 10,
@@ -399,7 +399,7 @@ QDB_EN[10] = {
         "Compressional reactivation of older extensional structures"
       ],
       "c": 3,
-      "e": "Tectonic inversion (e.g., Paris Basin, Pyrenees, North Sea under compression) reactivates normal faults as reverse faults — inversion anticline axes host numerous petroleum traps."
+      "e": "Tectonic inversion (e.g., Paris Basin, Pyrenees, North Sea under compression) reactivates normal faults as reverse faults; inversion anticline axes host numerous petroleum traps."
     },
     {
       "uid": "en-10-061",
@@ -426,7 +426,7 @@ QDB_EN[10] = {
         "Dynamic recrystallization of quartz under stress, without melting of the rock"
       ],
       "c": 2,
-      "e": "Pseudotachylytes (Sibson 1975) are the only direct evidence of ancient earthquakes in the geological record — their thickness and texture reveal the conditions of seismic rupture."
+      "e": "Pseudotachylytes (Sibson 1975) are the only direct evidence of ancient earthquakes in the geological record; their thickness and texture reveal the conditions of seismic rupture."
     },
     {
       "tid": 10,
@@ -441,7 +441,7 @@ QDB_EN[10] = {
         "It predicts neither brittle nor ductile deformation of the host rocks"
       ],
       "c": 2,
-      "e": "Plate tectonics integrates seismology, paleomagnetism, structural geology, and geodesy — it has remained the organizing paradigm of the geosciences since 1968."
+      "e": "Plate tectonics integrates seismology, paleomagnetism, structural geology, and geodesy; it has remained the organizing paradigm of the geosciences since 1968."
     }
   ],
   "2": [
@@ -530,7 +530,7 @@ QDB_EN[10] = {
         "Identifying the nature of the fill minerals present in each fracture"
       ],
       "c": 0,
-      "e": "Pole contouring (Kamb's method) reveals fracture sets — essential for geomechanical modeling and rock mass stability analysis."
+      "e": "Pole contouring (Kamb's method) reveals fracture sets, essential for geomechanical modeling and rock mass stability analysis."
     },
     {
       "tid": 10,
@@ -545,7 +545,7 @@ QDB_EN[10] = {
         "The relative ages of fracture sets from their cross-cutting relationships"
       ],
       "c": 0,
-      "e": "Kinematic analysis (Markland test, Goodman & Shi) determines whether the geometry of fracture planes is compatible with sliding or toppling under gravity — a preliminary step before FS analysis."
+      "e": "Kinematic analysis (Markland test, Goodman & Shi) determines whether the geometry of fracture planes is compatible with sliding or toppling under gravity: a preliminary step before FS analysis."
     },
     {
       "tid": 10,
@@ -560,7 +560,7 @@ QDB_EN[10] = {
         "Inversions of seismological data and direct in situ stress measurements"
       ],
       "c": 3,
-      "e": "Focal mechanism (stress tensor) inversion reconciles the direction and type of regional stresses with the nodal planes of multiple earthquakes — a standard method in seismotectonics."
+      "e": "Focal mechanism (stress tensor) inversion reconciles the direction and type of regional stresses with the nodal planes of multiple earthquakes: a standard method in seismotectonics."
     },
     {
       "tid": 10,
@@ -590,7 +590,7 @@ QDB_EN[10] = {
         "The magnetization of the host rocks and the basin's latitude"
       ],
       "c": 1,
-      "e": "The Anderson-Byerlee criterion predicts reactivation if the fault lies within the favorably oriented angle range — well-oriented normal faults can reactivate as thrusts during inversion (e.g., Paris Basin, North Sea)."
+      "e": "The Anderson-Byerlee criterion predicts reactivation if the fault lies within the favorably oriented angle range: well-oriented normal faults can reactivate as thrusts during inversion (e.g., Paris Basin, North Sea)."
     }
   ],
   "3": [
@@ -697,7 +697,7 @@ QDB_EN[10] = {
         "Thermal subsidence is combined with mantle cooling"
       ],
       "c": 1,
-      "e": "Positive flower structures (transpression, e.g., Palmyra fault) reveal a reverse component; negative flower structures (transtension) show a normal component — visible in seismic reflection data."
+      "e": "Positive flower structures (transpression, e.g., Palmyra fault) reveal a reverse component; negative flower structures (transtension) show a normal component, visible in seismic reflection data."
     },
     {
       "tid": 10,
@@ -712,7 +712,7 @@ QDB_EN[10] = {
         "The wedge taper tends toward a critical value set by its strength and basal friction"
       ],
       "c": 3,
-      "e": "The Davis-Dahlen-Suppe model (1983) predicts the geometry and behavior of wedges — it explains structural variations between belts with a weak clay decollement (low slope) and a strong rock decollement (high slope)."
+      "e": "The Davis-Dahlen-Suppe model (1983) predicts the geometry and behavior of wedges; it explains structural variations between belts with a weak clay decollement (low slope) and a strong rock decollement (high slope)."
     },
     {
       "tid": 10,
@@ -727,7 +727,7 @@ QDB_EN[10] = {
         "Repeated seismic shots resolving wave velocity in the crust"
       ],
       "c": 2,
-      "e": "Permanent GPS networks (IGS, national GPS-GNSS) measure the tectonic velocity field — the decoupling between GPS and seismology reveals aseismic deformation and locked zones."
+      "e": "Permanent GPS networks (IGS, national GPS-GNSS) measure the tectonic velocity field; the decoupling between GPS and seismology reveals aseismic deformation and locked zones."
     },
     {
       "tid": 10,
@@ -742,7 +742,7 @@ QDB_EN[10] = {
         "Fluid pressure remains below hydrostatic pressure, closing the veins parallel to σ₁"
       ],
       "c": 2,
-      "e": "Hydraulic extension veins (Mode I) are perpendicular to σ3 — their orientation gives the paleo-σ1 and their spacing reflects rock toughness and the fluid pressure gradient."
+      "e": "Hydraulic extension veins (Mode I) are perpendicular to σ3; their orientation gives the paleo-σ1 and their spacing reflects rock toughness and the fluid pressure gradient."
     }
   ],
   "4": [
@@ -879,7 +879,7 @@ QDB_EN[10] = {
         "Rupture size depends on which segments break together"
       ],
       "c": 3,
-      "e": "Multi-segment rupture (e.g., Turkey 2023, Karamanlı sequence, M7.8+7.5) is one of the most difficult phenomena to anticipate in seismology — it can exceed the reference magnitudes of hazard studies."
+      "e": "Multi-segment rupture (e.g., Turkey 2023, Karamanlı sequence, M7.8+7.5) is one of the most difficult phenomena to anticipate in seismology; it can exceed the reference magnitudes of hazard studies."
     },
     {
       "tid": 10,

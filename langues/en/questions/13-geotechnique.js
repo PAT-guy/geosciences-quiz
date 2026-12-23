@@ -76,7 +76,7 @@ QDB_EN[13] = {
         "The size of its grains, from the finest to the coarsest"
       ],
       "c": 3,
-      "e": "Particle size analysis (sieving, sedimentation/hydrometer testing) classifies particles by increasing size: clay, silt, sand, gravel — the basis of any soil classification."
+      "e": "Particle size analysis (sieving, sedimentation/hydrometer testing) classifies particles by increasing size: clay, silt, sand, gravel, the basis of any soil classification."
     },
     {
       "uid": "en-13-045",
@@ -231,7 +231,7 @@ QDB_EN[13] = {
         "The water table rises to fully saturate the shallow sand layer"
       ],
       "c": 1,
-      "e": "Liquefaction destroys shear strength — catastrophic for foundations and embankments (e.g., Niigata 1964, Christchurch 2011)."
+      "e": "Liquefaction destroys shear strength, catastrophic for foundations and embankments (e.g., Niigata 1964, Christchurch 2011)."
     },
     {
       "uid": "en-13-047",
@@ -243,7 +243,7 @@ QDB_EN[13] = {
         "The tensile failure stress on a split disc"
       ],
       "c": 2,
-      "e": "Rc, expressed in MPa, is the failure stress of a rock specimen subjected to simple axial compression, without lateral confinement — a basic parameter in rock mechanics."
+      "e": "Rc, expressed in MPa, is the failure stress of a rock specimen subjected to simple axial compression, without lateral confinement: a basic parameter in rock mechanics."
     },
     {
       "uid": "en-13-049",
@@ -302,7 +302,7 @@ QDB_EN[13] = {
         "10 to 20 GPa"
       ],
       "c": 1,
-      "e": "E of soils ranges from ~1 MPa (soft clay) to ~80 MPa (dense sand), versus ~200 GPa for steel — crucial for elastic settlement calculations."
+      "e": "E of soils ranges from ~1 MPa (soft clay) to ~80 MPa (dense sand), versus ~200 GPa for steel, crucial for elastic settlement calculations."
     },
     {
       "tid": 13,
@@ -332,7 +332,7 @@ QDB_EN[13] = {
         "The product of pile weight (γ × volume) and concrete modulus (E), divided by pile length (L)"
       ],
       "c": 1,
-      "e": "Pile bearing capacity (NF P 94-262, the French application standard of Eurocode 7, which replaced Fascicule 62) combines skin friction and end-bearing resistance — it depends on soil type and drilling method. Source: https://www.techniques-ingenieur.fr/en/resources/article/ti541/geotechnical-design-according-to-eurocode-7-and-its-application-standards-c240/v2/dimensioning-deep-foundations-norme-nf-p-94-262-3"
+      "e": "Pile bearing capacity (NF P 94-262, the French application standard of Eurocode 7, which replaced Fascicule 62) combines skin friction and end-bearing resistance; it depends on soil type and drilling method. Source: https://www.techniques-ingenieur.fr/en/resources/article/ti541/geotechnical-design-according-to-eurocode-7-and-its-application-standards-c240/v2/dimensioning-deep-foundations-norme-nf-p-94-262-3"
     },
     {
       "tid": 13,
@@ -347,7 +347,7 @@ QDB_EN[13] = {
         "Magnetic field, radioactivity and air humidity"
       ],
       "c": 2,
-      "e": "Eurocode 7 requires verification at both ULS (stability) and SLS (deformations) — deformation control is often the governing criterion in constrained urban settings."
+      "e": "Eurocode 7 requires verification at both ULS (stability) and SLS (deformations): deformation control is often the governing criterion in constrained urban settings."
     },
     {
       "tid": 13,
@@ -362,7 +362,7 @@ QDB_EN[13] = {
         "τ = E × γ, where E is Young's modulus and γ the angular strain of the soil"
       ],
       "c": 1,
-      "e": "Mohr-Coulomb is the reference criterion in geotechnics — it relates shear strength (τ) to effective stress (σ'n) via c' and φ'."
+      "e": "Mohr-Coulomb is the reference criterion in geotechnics; it relates shear strength (τ) to effective stress (σ'n) via c' and φ'."
     },
     {
       "tid": 13,
@@ -377,7 +377,7 @@ QDB_EN[13] = {
         "Accelerated carbonation of concrete by deep penetration of atmospheric CO₂ into the cement matrix"
       ],
       "c": 0,
-      "e": "AAR (e.g., opal, certain cherts) produces a siliceous gel that swells in the presence of moisture, cracking the concrete from within — a crucial diagnostic issue for civil structures."
+      "e": "AAR (e.g., opal, certain cherts) produces a siliceous gel that swells in the presence of moisture, cracking the concrete from within: a crucial diagnostic issue for civil structures."
     },
     {
       "tid": 13,
@@ -422,7 +422,7 @@ QDB_EN[13] = {
         "Temporary structures removed before settlement occurs"
       ],
       "c": 1,
-      "e": "SSI shows that the rigid structure and the deformable soil interact — foundations on soft clay can redistribute loads in ways not predicted by an uncoupled analysis."
+      "e": "SSI shows that the rigid structure and the deformable soil interact: foundations on soft clay can redistribute loads in ways not predicted by an uncoupled analysis."
     },
     {
       "tid": 13,
@@ -509,7 +509,7 @@ QDB_EN[13] = {
         "The contributions of water content (w), liquid limit (LL) and plastic limit (PL)"
       ],
       "c": 2,
-      "e": "Terzaghi's formula (1943) sums three terms — cohesion, lateral surcharge and soil weight beneath the foundation — weighted by the bearing capacity factors Nc, Nq and Nγ."
+      "e": "Terzaghi's formula (1943) sums three terms (cohesion, lateral surcharge and soil weight beneath the foundation) weighted by the bearing capacity factors Nc, Nq and Nγ."
     },
     {
       "uid": "en-13-057",
@@ -589,7 +589,7 @@ QDB_EN[13] = {
         "K₀ = Cu / σ'v, the ratio of undrained cohesion to effective vertical stress"
       ],
       "c": 0,
-      "e": "Jaky's formula (1944) estimates K₀ ≈ 1 − sin(φ') for NC soils — fundamental for calculating earth pressure on retaining walls."
+      "e": "Jaky's formula (1944) estimates K₀ ≈ 1 − sin(φ') for NC soils, fundamental for calculating earth pressure on retaining walls."
     },
     {
       "tid": 13,
@@ -634,7 +634,7 @@ QDB_EN[13] = {
         "The density of the surface layer, whatever the nature of the underlying bedrock"
       ],
       "c": 1,
-      "e": "Maximum seismic amplification occurs at the fundamental frequency f₀ = Vs/4H — catastrophic when f₀ coincides with the natural frequency of structures."
+      "e": "Maximum seismic amplification occurs at the fundamental frequency f₀ = Vs/4H, catastrophic when f₀ coincides with the natural frequency of structures."
     },
     {
       "tid": 13,
@@ -664,7 +664,7 @@ QDB_EN[13] = {
         "Rapid swelling as pore pressure rises, described by the coefficient Cv"
       ],
       "c": 2,
-      "e": "Cα = Δe / Δlog(t) — for peats and organic clays, secondary consolidation can exceed primary consolidation and continue for decades."
+      "e": "Cα = Δe / Δlog(t); for peats and organic clays, secondary consolidation can exceed primary consolidation and continue for decades."
     },
     {
       "tid": 13,
@@ -679,7 +679,7 @@ QDB_EN[13] = {
         "Observing without modifying the project, even if measurements reveal unfavorable behavior"
       ],
       "c": 2,
-      "e": "The observational method (EC7) is suited to situations of high geological uncertainty — it requires predefined contingency plans for each unfavorable scenario."
+      "e": "The observational method (EC7) is suited to situations of high geological uncertainty; it requires predefined contingency plans for each unfavorable scenario."
     },
     {
       "tid": 13,
@@ -709,7 +709,7 @@ QDB_EN[13] = {
         "A distinctive laminated structure inherited from the original glacio-lacustrine deposition"
       ],
       "c": 2,
-      "e": "Quick clays (e.g., Rissa 1978) have a sensitivity St > 30 — when lightly disturbed, they liquefy spontaneously (strength: 50 kPa → <1 kPa)."
+      "e": "Quick clays (e.g., Rissa 1978) have a sensitivity St > 30; when lightly disturbed, they liquefy spontaneously (strength: 50 kPa → <1 kPa)."
     },
     {
       "tid": 13,
@@ -766,7 +766,7 @@ QDB_EN[13] = {
         "Tunnel depth, alignment, cross-section/length, and construction time"
       ],
       "c": 2,
-      "e": "The RMR (Bieniawski, 1989) combines several parameters — rock strength, RQD, spacing and condition of discontinuities, groundwater conditions, followed by an orientation-related correction — to rate the overall quality of the rock mass."
+      "e": "The RMR (Bieniawski, 1989) combines several parameters: rock strength, RQD, spacing and condition of discontinuities, groundwater conditions, followed by an orientation-related correction, to rate the overall quality of the rock mass."
     },
     {
       "uid": "en-13-062",
@@ -826,7 +826,7 @@ QDB_EN[13] = {
         "The undrained shear strength measured at the end of the test"
       ],
       "c": 1,
-      "e": "The swelling pressure is the vertical stress that must be applied to a specimen held at constant volume to counteract the expansion caused by rewetting — a key parameter for designing foundations on swelling clays."
+      "e": "The swelling pressure is the vertical stress that must be applied to a specimen held at constant volume to counteract the expansion caused by rewetting: a key parameter for designing foundations on swelling clays."
     },
     {
       "uid": "en-13-067",
@@ -850,7 +850,7 @@ QDB_EN[13] = {
         "The stage at which partial factors apply to actions and resistances"
       ],
       "c": 3,
-      "e": "EC7's Design Approaches DA1, DA2 and DA3 differ in how the partial factors are applied — to the actions, to the material properties or to the resistances — and at which stage of the calculation. The second generation replaces them with verification cases VC1 to VC4. Source: https://www.issmge.org/uploads/publications/51/127/ARCSMGE2024-269.pdf"
+      "e": "EC7's Design Approaches DA1, DA2 and DA3 differ in how the partial factors are applied (to the actions, to the material properties or to the resistances) and at which stage of the calculation. The second generation replaces them with verification cases VC1 to VC4. Source: https://www.issmge.org/uploads/publications/51/127/ARCSMGE2024-269.pdf"
     },
     {
       "uid": "en-13-069",
@@ -874,7 +874,7 @@ QDB_EN[13] = {
         "The temperature of the rock mass penetrated by the borehole"
       ],
       "c": 2,
-      "e": "The inclinometer measures the horizontal displacement profile along a vertical casing; a break in slope in this profile locates the active slip surface — a key tool for monitoring ground movements."
+      "e": "The inclinometer measures the horizontal displacement profile along a vertical casing; a break in slope in this profile locates the active slip surface: a key tool for monitoring ground movements."
     }
   ],
   "4": [
@@ -906,7 +906,7 @@ QDB_EN[13] = {
         "Foundations on sound granite under permanent load"
       ],
       "c": 1,
-      "e": "Offshore wind turbines apply ~10⁷–10⁸ load cycles — cyclic fatigue of clays can reduce strength and cause non-classical cumulative settlement."
+      "e": "Offshore wind turbines apply ~10⁷–10⁸ load cycles: cyclic fatigue of clays can reduce strength and cause non-classical cumulative settlement."
     },
     {
       "tid": 13,
@@ -921,7 +921,7 @@ QDB_EN[13] = {
         "Modeling the permeability of fractured rocks from their fracture network"
       ],
       "c": 0,
-      "e": "MPM combines the advantages of Lagrangian methods (particle tracking) and Eulerian methods (fixed mesh) — ideal for large-deformation problems."
+      "e": "MPM combines the advantages of Lagrangian methods (particle tracking) and Eulerian methods (fixed mesh), ideal for large-deformation problems."
     },
     {
       "tid": 13,
@@ -936,7 +936,7 @@ QDB_EN[13] = {
         "A linear function of confining pressure, as in the Mohr-Coulomb criterion"
       ],
       "c": 1,
-      "e": "Hoek-Brown is nonlinear and suited to fractured rock masses — it is converted into equivalent Mohr-Coulomb parameters (c', φ') for practical calculations."
+      "e": "Hoek-Brown is nonlinear and suited to fractured rock masses; it is converted into equivalent Mohr-Coulomb parameters (c', φ') for practical calculations."
     },
     {
       "tid": 13,
@@ -951,7 +951,7 @@ QDB_EN[13] = {
         "Determine clay mineralogy in contact with the fiber"
       ],
       "c": 1,
-      "e": "BOTDR metrology gives deformation profiles every 0.5–1 m over distances of 1–50 km — revolutionary for large linear structures."
+      "e": "BOTDR metrology gives deformation profiles every 0.5–1 m over distances of 1–50 km, revolutionary for large linear structures."
     },
     {
       "tid": 13,
@@ -1014,7 +1014,7 @@ QDB_EN[13] = {
         "The shear strength to the applied confining pressure"
       ],
       "c": 2,
-      "e": "The soil-water retention curve (SWRC), modeled by Van Genuchten (1980), describes the relationship between water content (or degree of saturation) and matric suction — an essential input for modeling unsaturated flow and slope stability. Detail: The water content (or saturation) to the matric suction of the soil."
+      "e": "The soil-water retention curve (SWRC), modeled by Van Genuchten (1980), describes the relationship between water content (or degree of saturation) and matric suction, an essential input for modeling unsaturated flow and slope stability. Detail: The water content (or saturation) to the matric suction of the soil."
     },
     {
       "uid": "en-13-075",
@@ -1062,7 +1062,7 @@ QDB_EN[13] = {
         "Forecast construction costs from published material prices"
       ],
       "c": 1,
-      "e": "Machine learning methods (kriging, random forests, Gaussian processes) are used in research to interpolate and predict the spatial variability of geotechnical parameters from sparse data, in support of — not as a replacement for — in situ and laboratory testing."
+      "e": "Machine learning methods (kriging, random forests, Gaussian processes) are used in research to interpolate and predict the spatial variability of geotechnical parameters from sparse data, in support of (not as a replacement for) in situ and laboratory testing."
     },
     {
       "uid": "en-13-079",
@@ -1074,7 +1074,7 @@ QDB_EN[13] = {
         "Temporarily freeze the soil at depth to stabilize a temporary excavation"
       ],
       "c": 2,
-      "e": "MICP (Microbially Induced Calcite Precipitation) exploits the activity of ureolytic bacteria (e.g., Sporosarcina pasteurii) to precipitate calcite between grains, cementing the soil in a more environmentally friendly way — a soil-improvement technique undergoing rapid growth in research."
+      "e": "MICP (Microbially Induced Calcite Precipitation) exploits the activity of ureolytic bacteria (e.g., Sporosarcina pasteurii) to precipitate calcite between grains, cementing the soil in a more environmentally friendly way: a soil-improvement technique undergoing rapid growth in research."
     },
     {
       "uid": "en-13-080",

@@ -130,7 +130,7 @@ QDB[10] = {
         "En collision continentale, où les blocs se raccourcissent et s'épaississent"
       ],
       "c": 1,
-      "e": "En régime extensif (rift, dorsale), σ₁ est verticale (poids des roches) et σ₃ est horizontale — les failles normales plongent à 60° et accommodent l'amincissement de la lithosphère. Précision : En extension, où le bloc supérieur (toit) descend par rapport au mur, avec σ₁ verticale."
+      "e": "En régime extensif (rift, dorsale), σ₁ est verticale (poids des roches) et σ₃ est horizontale : les failles normales plongent à 60° et accommodent l'amincissement de la lithosphère. Précision : En extension, où le bloc supérieur (toit) descend par rapport au mur, avec σ₁ verticale."
     },
     {
       "uid": "fr-10-012",
@@ -142,7 +142,7 @@ QDB[10] = {
         "Une courbure convexe vers le haut des couches, les plus anciennes se trouvant au cœur"
       ],
       "c": 3,
-      "e": "L'anticlinal a son cœur (charnière) bombé vers le haut — les couches les plus anciennes sont au centre (axe d'anticlinal = cœur des strates les plus vieilles)."
+      "e": "L'anticlinal a son cœur (charnière) bombé vers le haut : les couches les plus anciennes sont au centre (axe d'anticlinal = cœur des strates les plus vieilles)."
     },
     {
       "uid": "fr-10-013",
@@ -154,7 +154,7 @@ QDB[10] = {
         "L'orientation initiale des couches sédimentaires, préservée malgré le métamorphisme"
       ],
       "c": 1,
-      "e": "La foliation métamorphique (schistosité S₁, S₂...) se forme perpendiculairement à la contrainte principale de compression — elle permet de reconstituer le champ de contraintes lors du métamorphisme."
+      "e": "La foliation métamorphique (schistosité S₁, S₂...) se forme perpendiculairement à la contrainte principale de compression ; elle permet de reconstituer le champ de contraintes lors du métamorphisme."
     },
     {
       "uid": "fr-10-014",
@@ -166,7 +166,7 @@ QDB[10] = {
         "Représenter la succession stratigraphique le long d'une coupe géologique"
       ],
       "c": 1,
-      "e": "Le stéréogramme (hémisphère inférieur, projection équiaire de Schmidt) représente des plans comme des grands cercles et des lignes comme des points — outil fondamental de l'analyse structurale."
+      "e": "Le stéréogramme (hémisphère inférieur, projection équiaire de Schmidt) représente des plans comme des grands cercles et des lignes comme des points, outil fondamental de l'analyse structurale."
     },
     {
       "uid": "fr-10-015",
@@ -178,7 +178,7 @@ QDB[10] = {
         "La pression dépasse 2 GPa"
       ],
       "c": 1,
-      "e": "La frontière fragile-ductile (zone de transition sismogène) correspond à ~300–350°C pour les roches granitiques — au-dessus, la déformation est accommodée par fluage plastique."
+      "e": "La frontière fragile-ductile (zone de transition sismogène) correspond à ~300–350°C pour les roches granitiques ; au-dessus, la déformation est accommodée par fluage plastique."
     },
     {
       "uid": "fr-10-016",
@@ -190,7 +190,7 @@ QDB[10] = {
         "Un mouvement oblique à dominante verticale, combinant faille normale et décrochement"
       ],
       "c": 1,
-      "e": "Les failles décrochantes (strike-slip) accommodent des déplacements horizontaux — sénestres (ex. faille du Levant) ou dextres (ex. faille de San Andreas) selon le sens apparent de déplacement."
+      "e": "Les failles décrochantes (strike-slip) accommodent des déplacements horizontaux, sénestres (ex. faille du Levant) ou dextres (ex. faille de San Andreas) selon le sens apparent de déplacement."
     },
     {
       "uid": "fr-10-017",
@@ -226,7 +226,7 @@ QDB[10] = {
         "La profondeur de formation de la mylonite, déduite du géobaromètre minéralogique"
       ],
       "c": 2,
-      "e": "Les structures en δ (delta) et σ (sigma) autour des porphyroclastes sont des critères cinématiques fiables — la SC-foliation (plans C = cisaillement, plans S = schistosité) indique le sens de transport."
+      "e": "Les structures en δ (delta) et σ (sigma) autour des porphyroclastes sont des critères cinématiques fiables : la SC-foliation (plans C = cisaillement, plans S = schistosité) indique le sens de transport."
     },
     {
       "uid": "fr-10-020",
@@ -238,7 +238,7 @@ QDB[10] = {
         "Un profil de vitesse des ondes sismiques P et S en fonction de la profondeur"
       ],
       "c": 0,
-      "e": "Le mécanisme au foyer (solution focale) détermine le type de faille (normale, inverse, décrochante) et son orientation — fondamental pour la sismotectonique et l'évaluation du risque sismique."
+      "e": "Le mécanisme au foyer (solution focale) détermine le type de faille (normale, inverse, décrochante) et son orientation, fondamental pour la sismotectonique et l'évaluation du risque sismique."
     }
   ],
   "1": [
@@ -264,7 +264,7 @@ QDB[10] = {
         "L’épaisseur des couches et leur pendage restent identiques avant et après déformation"
       ],
       "c": 0,
-      "e": "Les coupes équilibrées (Dahlstrom 1969, Suppe 1983) sont l'outil standard de l'analyse structurale des chaînes plissées-chevauchées — elles contraignent le raccourcissement et l'histoire cinématique."
+      "e": "Les coupes équilibrées (Dahlstrom 1969, Suppe 1983) sont l'outil standard de l'analyse structurale des chaînes plissées-chevauchées : elles contraignent le raccourcissement et l'histoire cinématique."
     },
     {
       "uid": "fr-10-023",
@@ -276,7 +276,7 @@ QDB[10] = {
         "La déposition de sédiments continentaux en contexte de rift intracontinental"
       ],
       "c": 2,
-      "e": "Les prismes d'accrétion (ex. prisme de Barbade, de Nankai) sont des archives tectoniques majeurs — leur analyse en sismique et par forage (IODP) révèle les mécanismes de couplage sismique aux zones de subduction."
+      "e": "Les prismes d'accrétion (ex. prisme de Barbade, de Nankai) sont des archives tectoniques majeurs : leur analyse en sismique et par forage (IODP) révèle les mécanismes de couplage sismique aux zones de subduction."
     },
     {
       "uid": "fr-10-024",
@@ -288,7 +288,7 @@ QDB[10] = {
         "La température locale dépasse le point de fusion du sel, provoquant sa liquéfaction"
       ],
       "c": 1,
-      "e": "Les diapirs de sel créent des pièges pétroliers (flancs de diapirs), contrôlent la subsidence des bassins et constituent des couvertures efficaces — fondamentaux dans les bassins d'Afrique de l'Ouest et du Golfe du Mexique."
+      "e": "Les diapirs de sel créent des pièges pétroliers (flancs de diapirs), contrôlent la subsidence des bassins et constituent des couvertures efficaces, fondamentaux dans les bassins d'Afrique de l'Ouest et du Golfe du Mexique."
     },
     {
       "uid": "fr-10-025",
@@ -300,7 +300,7 @@ QDB[10] = {
         "La charnière, les flancs, l'axe du pli, le plan axial et le plongement de l'axe"
       ],
       "c": 3,
-      "e": "La géométrie d'un pli est décrite par sa forme (cylindrique, conique), son style (similaire, parallèle, en chevron), son amplitude et sa longueur d'onde — paramètres mesurés sur le terrain et en sismique. Précision : La charnière (courbure maximale), les flancs, l'axe du pli, le plan axial et le plongement de l'axe."
+      "e": "La géométrie d'un pli est décrite par sa forme (cylindrique, conique), son style (similaire, parallèle, en chevron), son amplitude et sa longueur d'onde, paramètres mesurés sur le terrain et en sismique. Précision : La charnière (courbure maximale), les flancs, l'axe du pli, le plan axial et le plongement de l'axe."
     },
     {
       "uid": "fr-10-026",
@@ -324,7 +324,7 @@ QDB[10] = {
         "La réactivation en compression d’anciennes structures extensives"
       ],
       "c": 3,
-      "e": "L'inversion tectonique (ex. Bassin de Paris aux Pyrénées, mer du Nord en compression) réactive les failles normales en failles inverses — les axes d'anticlinal d'inversion contiennent de nombreux pièges pétroliers."
+      "e": "L'inversion tectonique (ex. Bassin de Paris aux Pyrénées, mer du Nord en compression) réactive les failles normales en failles inverses : les axes d'anticlinal d'inversion contiennent de nombreux pièges pétroliers."
     },
     {
       "uid": "fr-10-061",
@@ -348,7 +348,7 @@ QDB[10] = {
         "La recristallisation dynamique du quartz sous contrainte, sans fusion de la roche"
       ],
       "c": 2,
-      "e": "Les pseudotachylites (Sibson 1975) sont les seules preuves directes de tremblements de terre anciens dans le registre géologique — leur épaisseur et texture révèlent les conditions de la rupture sismique."
+      "e": "Les pseudotachylites (Sibson 1975) sont les seules preuves directes de tremblements de terre anciens dans le registre géologique : leur épaisseur et texture révèlent les conditions de la rupture sismique."
     },
     {
       "uid": "fr-10-030",
@@ -360,7 +360,7 @@ QDB[10] = {
         "Elle ne prédit ni la déformation fragile ni la déformation ductile des roches encaissantes"
       ],
       "c": 2,
-      "e": "La tectonique des plaques intègre la sismologie, le paléomagnétisme, la géologie structurale et la géodésie — elle reste le paradigme organisateur de toutes les géosciences depuis 1968."
+      "e": "La tectonique des plaques intègre la sismologie, le paléomagnétisme, la géologie structurale et la géodésie ; elle reste le paradigme organisateur de toutes les géosciences depuis 1968."
     }
   ],
   "2": [
@@ -434,7 +434,7 @@ QDB[10] = {
         "Identifier la nature des minéraux de remplissage présents dans chaque fracture"
       ],
       "c": 0,
-      "e": "Le contourage de pôles (méthode de Kamb) révèle les familles de fractures — indispensable pour la modélisation géomécanique et l'analyse de stabilité des massifs rocheux."
+      "e": "Le contourage de pôles (méthode de Kamb) révèle les familles de fractures, indispensable pour la modélisation géomécanique et l'analyse de stabilité des massifs rocheux."
     },
     {
       "uid": "fr-10-037",
@@ -446,7 +446,7 @@ QDB[10] = {
         "Les âges relatifs des familles de fractures d’après leurs recoupements"
       ],
       "c": 0,
-      "e": "L'analyse cinématique (Markland test, Goodman & Shi) détermine si la géométrie des plans de fracture est compatible avec un glissement ou un basculement sous gravité — étape préalable à l'analyse FS."
+      "e": "L'analyse cinématique (Markland test, Goodman & Shi) détermine si la géométrie des plans de fracture est compatible avec un glissement ou un basculement sous gravité, étape préalable à l'analyse FS."
     },
     {
       "uid": "fr-10-038",
@@ -458,7 +458,7 @@ QDB[10] = {
         "Des inversions de données sismologiques et des mesures de contrainte in situ"
       ],
       "c": 3,
-      "e": "L'inversion des mécanismes au foyer (stress tensor inversion) réconcilie la direction et le type de contraintes régionales avec les plans nodaux de plusieurs séismes — méthode standard en sismotectonique."
+      "e": "L'inversion des mécanismes au foyer (stress tensor inversion) réconcilie la direction et le type de contraintes régionales avec les plans nodaux de plusieurs séismes, méthode standard en sismotectonique."
     },
     {
       "uid": "fr-10-039",
@@ -482,7 +482,7 @@ QDB[10] = {
         "L’aimantation des roches encaissantes et la latitude du bassin"
       ],
       "c": 1,
-      "e": "Le critère de Anderson-Byerlee prédit la réactivation si la faille est dans le couloir des angles propices — les failles normales bien orientées peuvent se réactiver en chevauchements lors d'une inversion (ex. Bassin de Paris, Mer du Nord)."
+      "e": "Le critère de Anderson-Byerlee prédit la réactivation si la faille est dans le couloir des angles propices : les failles normales bien orientées peuvent se réactiver en chevauchements lors d'une inversion (ex. Bassin de Paris, Mer du Nord)."
     }
   ],
   "3": [
@@ -568,7 +568,7 @@ QDB[10] = {
         "Une subsidence thermique est associée à un refroidissement du manteau"
       ],
       "c": 1,
-      "e": "Les structures en fleur positive (transpression, ex. faille de Palmyre) révèlent une composante inverse ; les fleurs négatives (transtension) montrent une composante normale — visibles en sismique réflexion."
+      "e": "Les structures en fleur positive (transpression, ex. faille de Palmyre) révèlent une composante inverse ; les fleurs négatives (transtension) montrent une composante normale, visibles en sismique réflexion."
     },
     {
       "uid": "fr-10-048",
@@ -580,7 +580,7 @@ QDB[10] = {
         "La pente du prisme tend vers une valeur critique fixée par sa résistance et le frottement basal"
       ],
       "c": 3,
-      "e": "Le modèle de Davis-Dahlen-Suppe (1983) prédit géométrie et comportement des prismes — il explique les variations de structure entre chaînes à décollement argileux (pente faible) et à décollement rocheux (pente forte)."
+      "e": "Le modèle de Davis-Dahlen-Suppe (1983) prédit géométrie et comportement des prismes : il explique les variations de structure entre chaînes à décollement argileux (pente faible) et à décollement rocheux (pente forte)."
     },
     {
       "uid": "fr-10-049",
@@ -592,7 +592,7 @@ QDB[10] = {
         "Des tirs sismiques répétés permettant de mesurer la vitesse des ondes dans la croûte"
       ],
       "c": 2,
-      "e": "Les réseaux GPS permanents (IGS, GPS-GNSS nationaux) mesurent le champ de vitesse tectonique — le découplage entre GPS et sismologie révèle la déformation asismique et les zones bloquées."
+      "e": "Les réseaux GPS permanents (IGS, GPS-GNSS nationaux) mesurent le champ de vitesse tectonique : le découplage entre GPS et sismologie révèle la déformation asismique et les zones bloquées."
     },
     {
       "uid": "fr-10-050",
@@ -604,7 +604,7 @@ QDB[10] = {
         "La pression de fluide reste inférieure à la pression hydrostatique, fermant les veines parallèles à σ₁"
       ],
       "c": 2,
-      "e": "Les veines d'extension hydraulique (Mode I) sont perpendiculaires à σ₃ — leur orientation donne le paléo-σ₁ et leur espacement reflète la ténacité de la roche et le gradient de pression de fluide."
+      "e": "Les veines d'extension hydraulique (Mode I) sont perpendiculaires à σ₃ ; leur orientation donne le paléo-σ₁ et leur espacement reflète la ténacité de la roche et le gradient de pression de fluide."
     }
   ],
   "4": [
@@ -714,7 +714,7 @@ QDB[10] = {
         "La longueur de rupture dépend des segments mobilisés, qui peuvent rompre ensemble lors d’un séisme"
       ],
       "c": 3,
-      "e": "La rupture multi-segment (ex. Turquie 2023, séquence de Karamanlı, M7.8+7.5) est l'un des phénomènes les plus difficiles à anticiper en sismologie — elle peut dépasser les magnitudes de référence des études d'aléa."
+      "e": "La rupture multi-segment (ex. Turquie 2023, séquence de Karamanlı, M7.8+7.5) est l'un des phénomènes les plus difficiles à anticiper en sismologie ; elle peut dépasser les magnitudes de référence des études d'aléa."
     },
     {
       "uid": "fr-10-060",

@@ -130,7 +130,7 @@ QDB[20] = {
         "Les séismes enregistrés, leur date, leur magnitude et leur profondeur"
       ],
       "c": 1,
-      "e": "La carte géologique 1/50 000 (série France entière) est l'outil de référence du géologue de terrain — chaque couleur correspond à une formation lithostratigraphique, avec figurés structuraux (pendages, failles)."
+      "e": "La carte géologique 1/50 000 (série France entière) est l'outil de référence du géologue de terrain : chaque couleur correspond à une formation lithostratigraphique, avec figurés structuraux (pendages, failles)."
     },
     {
       "uid": "fr-20-012",
@@ -142,7 +142,7 @@ QDB[20] = {
         "L'altitude du point d'observation et la pression atmosphérique, lues sur le cadran altimétrique intégré à certains modèles"
       ],
       "c": 0,
-      "e": "La mesure d'un plan en géologie donne : direction (azimut de la ligne de plus grande pente), pendage (angle avec l'horizontale) et sens de pendage — notation N045/30E ou 045/30. Précision : La direction et le pendage des structures planaires (couches, failles, filons) et l'orientation des structures linéaires (axe de pli, linéation)."
+      "e": "La mesure d'un plan en géologie donne : direction (azimut de la ligne de plus grande pente), pendage (angle avec l'horizontale) et sens de pendage, notation N045/30E ou 045/30. Précision : La direction et le pendage des structures planaires (couches, failles, filons) et l'orientation des structures linéaires (axe de pli, linéation)."
     },
     {
       "uid": "fr-20-013",
@@ -154,7 +154,7 @@ QDB[20] = {
         "Un protocole assurant la représentativité, la localisation et la traçabilité"
       ],
       "c": 3,
-      "e": "La qualité d'un échantillon dépend autant de son contexte géologique que de sa représentativité — une mauvaise localisation ou description invalide les analyses de laboratoire les plus précises."
+      "e": "La qualité d'un échantillon dépend autant de son contexte géologique que de sa représentativité : une mauvaise localisation ou description invalide les analyses de laboratoire les plus précises."
     },
     {
       "uid": "fr-20-014",
@@ -166,7 +166,7 @@ QDB[20] = {
         "Purger les blocs au marteau, travailler en binôme superposé et rester sous les surplombs"
       ],
       "c": 0,
-      "e": "Les accidents en géologie de terrain surviennent le plus souvent lors d'approches de falaises, de traversées de ruisseaux en crue ou d'expositions à la chaleur — la formation aux premiers secours est recommandée."
+      "e": "Les accidents en géologie de terrain surviennent le plus souvent lors d'approches de falaises, de traversées de ruisseaux en crue ou d'expositions à la chaleur : la formation aux premiers secours est recommandée."
     },
     {
       "uid": "fr-20-015",
@@ -178,7 +178,7 @@ QDB[20] = {
         "Un simple récit narratif du déroulement de la journée, sans mesures ni localisation précise des observations"
       ],
       "c": 0,
-      "e": "Le carnet de terrain est le document primaire irremplaçable — sa rigueur conditionne la qualité de la carte et des interprétations ultérieures. Il doit être compréhensible par un tiers."
+      "e": "Le carnet de terrain est le document primaire irremplaçable : sa rigueur conditionne la qualité de la carte et des interprétations ultérieures. Il doit être compréhensible par un tiers."
     },
     {
       "uid": "fr-20-016",
@@ -190,7 +190,7 @@ QDB[20] = {
         "Granulométrie, tri, grains, ciment et structures"
       ],
       "c": 3,
-      "e": "La description systématique permet la classification (grès arkosique, conglomérat, wacke) et l'interprétation de l'environnement de dépôt — elle suit un protocole standardisé (Folk, 1954 pour les grès)."
+      "e": "La description systématique permet la classification (grès arkosique, conglomérat, wacke) et l'interprétation de l'environnement de dépôt ; elle suit un protocole standardisé (Folk, 1954 pour les grès)."
     },
     {
       "uid": "fr-20-017",
@@ -202,7 +202,7 @@ QDB[20] = {
         "~10 m horizontalement, comme un récepteur grand public"
       ],
       "c": 1,
-      "e": "Le DGPS (corrections SBAS ou RTK) atteint 1–3 cm en RTK — utilisé dans les relevés miniers et géotechniques précis. Le GPS L1 standard donne 3–10 m de précision horizontale. Précision : < 1 m horizontalement (vs 5–10 m pour un GPS standard) — indispensable pour les levés à grande échelle (1/5 000 ou plus précis)."
+      "e": "Le DGPS (corrections SBAS ou RTK) atteint 1–3 cm en RTK, utilisé dans les relevés miniers et géotechniques précis. Le GPS L1 standard donne 3–10 m de précision horizontale. Précision : < 1 m horizontalement (vs 5–10 m pour un GPS standard), indispensable pour les levés à grande échelle (1/5 000 ou plus précis)."
     },
     {
       "uid": "fr-20-018",
@@ -214,7 +214,7 @@ QDB[20] = {
         "Localiser les réservoirs profonds et estimer la nature des fluides qu’ils contiennent"
       ],
       "c": 1,
-      "e": "La photogéologie (aérienne ou satellitaire, visible et infrarouge) est la première étape de tout levé géologique — les linéaments identifiés en image sont ensuite vérifiés et caractérisés sur le terrain."
+      "e": "La photogéologie (aérienne ou satellitaire, visible et infrarouge) est la première étape de tout levé géologique : les linéaments identifiés en image sont ensuite vérifiés et caractérisés sur le terrain."
     },
     {
       "uid": "fr-20-019",
@@ -226,7 +226,7 @@ QDB[20] = {
         "Des blancs, des matériaux de référence certifiés et des duplicatas"
       ],
       "c": 3,
-      "e": "Le QAQC est obligatoire pour tout rapport conforme aux codes JORC/NI43-101/PERC — sans lui, les résultats analytiques ne peuvent pas être utilisés pour une estimation de ressources."
+      "e": "Le QAQC est obligatoire pour tout rapport conforme aux codes JORC/NI43-101/PERC ; sans lui, les résultats analytiques ne peuvent pas être utilisés pour une estimation de ressources."
     },
     {
       "uid": "fr-20-020",
@@ -238,7 +238,7 @@ QDB[20] = {
         "Porter un masque à poussière et entrer rapidement en laissant ses compagnons à l’extérieur"
       ],
       "c": 2,
-      "e": "Les accidents en espace confiné (asphyxie, explosion) sont souvent mortels — la réglementation française (Code du travail) impose une procédure formelle de consignation et d'autorisation avant toute entrée."
+      "e": "Les accidents en espace confiné (asphyxie, explosion) sont souvent mortels : la réglementation française (Code du travail) impose une procédure formelle de consignation et d'autorisation avant toute entrée."
     }
   ],
   "1": [
@@ -300,7 +300,7 @@ QDB[20] = {
         "Pour mesurer a posteriori l'orientation exacte de l'échantillon en laboratoire"
       ],
       "c": 1,
-      "e": "Une fois extrait, on perd le contexte structural et les relations avec les couches voisines — informations irremplaçables."
+      "e": "Une fois extrait, on perd le contexte structural et les relations avec les couches voisines, informations irremplaçables."
     },
     {
       "uid": "fr-20-026",
@@ -348,7 +348,7 @@ QDB[20] = {
         "Les batteries se déchargent, les appareils tombent en panne"
       ],
       "c": 3,
-      "e": "Règle d'or : toujours un double papier. Batterie déchargée, choc, pluie — le carnet ne tombe jamais en panne."
+      "e": "Règle d'or : toujours un double papier. Batterie déchargée, choc, pluie : le carnet ne tombe jamais en panne."
     },
     {
       "uid": "fr-20-030",
@@ -372,7 +372,7 @@ QDB[20] = {
         "Mesurer les couches et reporter les contacts à l’échelle en tenant compte du pendage et du relief"
       ],
       "c": 3,
-      "e": "L'épaisseur vraie e = épaisseur apparente × sin(pendage − angle de pente) pour une coupe perpendiculaire aux couches — la correction topographique est indispensable pour les coupes en terrain accidenté."
+      "e": "L'épaisseur vraie e = épaisseur apparente × sin(pendage − angle de pente) pour une coupe perpendiculaire aux couches : la correction topographique est indispensable pour les coupes en terrain accidenté."
     },
     {
       "uid": "fr-20-032",
@@ -384,7 +384,7 @@ QDB[20] = {
         "Mesurer la résistance mécanique des roches à partir des fonds topographiques"
       ],
       "c": 0,
-      "e": "Le SIG géologique intègre les vecteurs (contacts, failles, points de mesure), les rasters (MNT, images satellites) et les bases de données de descriptions — il est devenu l'outil standard de cartographie géologique."
+      "e": "Le SIG géologique intègre les vecteurs (contacts, failles, points de mesure), les rasters (MNT, images satellites) et les bases de données de descriptions ; il est devenu l'outil standard de cartographie géologique."
     },
     {
       "uid": "fr-20-033",
@@ -396,7 +396,7 @@ QDB[20] = {
         "Le pendage apparent dépend de l’âge des couches et devient nul dans les terrains anciens"
       ],
       "c": 0,
-      "e": "La correction du pendage apparent (Busk, 1929 ; Ragan, 2009) est fondamentale pour les coupes équilibrées et les interprétations structurales — une erreur de 20° sur le pendage peut changer radicalement l'interprétation."
+      "e": "La correction du pendage apparent (Busk, 1929 ; Ragan, 2009) est fondamentale pour les coupes équilibrées et les interprétations structurales : une erreur de 20° sur le pendage peut changer radicalement l'interprétation."
     },
     {
       "uid": "fr-20-034",
@@ -432,7 +432,7 @@ QDB[20] = {
         "Les faciès et leurs caractéristiques sur une colonne verticale à l’échelle"
       ],
       "c": 3,
-      "e": "Le log sédimentaire (Graphic Log) est l'outil standard de la sédimentologie de terrain — sa codification (BRGM, Selley) permet la comparaison entre affleurements et la corrélation entre coupes."
+      "e": "Le log sédimentaire (Graphic Log) est l'outil standard de la sédimentologie de terrain ; sa codification (BRGM, Selley) permet la comparaison entre affleurements et la corrélation entre coupes."
     },
     {
       "uid": "fr-20-037",
@@ -444,7 +444,7 @@ QDB[20] = {
         "Des datations des formations survolées, y compris celles recouvertes par des sols"
       ],
       "c": 2,
-      "e": "La photogrammétrie drone (Agisoft, Pix4D) produit des modèles 3D d'affleurements où les pendages sont mesurables numériquement (CloudCompare, Move) — révolution pour la cartographie des falaises inaccessibles."
+      "e": "La photogrammétrie drone (Agisoft, Pix4D) produit des modèles 3D d'affleurements où les pendages sont mesurables numériquement (CloudCompare, Move), révolution pour la cartographie des falaises inaccessibles."
     },
     {
       "uid": "fr-20-038",
@@ -468,7 +468,7 @@ QDB[20] = {
         "Extrapoler la géologie d’une région désertique voisine sans contrôle au sol"
       ],
       "c": 1,
-      "e": "En terrain couvert, le LiDAR aéroporté révèle la topographie sous le couvert végétal (ex. découverte de Maya au Guatemala) — il est devenu indispensable pour la cartographie régionale en zones tropicales."
+      "e": "En terrain couvert, le LiDAR aéroporté révèle la topographie sous le couvert végétal (ex. découverte de Maya au Guatemala) ; il est devenu indispensable pour la cartographie régionale en zones tropicales."
     },
     {
       "uid": "fr-20-040",
@@ -480,7 +480,7 @@ QDB[20] = {
         "Dater les surfaces de l’affleurement réel à partir de leur couleur filmée"
       ],
       "c": 2,
-      "e": "Des applications comme StraboSpot (ICDP), FieldMove (Petex) et des lunettes Hololens permettent d'annoter les observations directement sur l'affleurement numérique — révolution pédagogique et professionnelle."
+      "e": "Des applications comme StraboSpot (ICDP), FieldMove (Petex) et des lunettes Hololens permettent d'annoter les observations directement sur l'affleurement numérique, révolution pédagogique et professionnelle."
     }
   ],
   "2": [
@@ -614,7 +614,7 @@ QDB[20] = {
         "L’herbier, la collection de fossiles, le catalogue de musée et la bibliographie"
       ],
       "c": 1,
-      "e": "La cohérence multi-échelle est le critère de qualité d'une interprétation structurale — les structures d'affleurement doivent être compatibles avec la géométrie cartographique et la cinématique régionale."
+      "e": "La cohérence multi-échelle est le critère de qualité d'une interprétation structurale : les structures d'affleurement doivent être compatibles avec la géométrie cartographique et la cinématique régionale."
     },
     {
       "uid": "fr-20-052",
@@ -638,7 +638,7 @@ QDB[20] = {
         "Des directions de fracture, des formes de blocs et des densités de roche comparables"
       ],
       "c": 1,
-      "e": "La corrélation à distance (inter-bassin) nécessite plusieurs critères indépendants — un seul marqueur peut être diachrone ou local, tandis que plusieurs critères concordants donnent une corrélation robuste."
+      "e": "La corrélation à distance (inter-bassin) nécessite plusieurs critères indépendants : un seul marqueur peut être diachrone ou local, tandis que plusieurs critères concordants donnent une corrélation robuste."
     },
     {
       "uid": "fr-20-054",
@@ -650,7 +650,7 @@ QDB[20] = {
         "Un simple accord verbal donné par le responsable de laboratoire, sans document écrit ni équipement de communication de secours"
       ],
       "c": 1,
-      "e": "Les expéditions géologiques en zones isolées (Arctique, déserts, forêts tropicales) nécessitent un plan de sécurité validé par l'institution — la règle du STOP (Stop, Think, Observe, Plan) s'applique à tout incident."
+      "e": "Les expéditions géologiques en zones isolées (Arctique, déserts, forêts tropicales) nécessitent un plan de sécurité validé par l'institution : la règle du STOP (Stop, Think, Observe, Plan) s'applique à tout incident."
     },
     {
       "uid": "fr-20-055",
@@ -662,7 +662,7 @@ QDB[20] = {
         "Les minéraux, leurs relations texturales et les indices de déformation à petite échelle"
       ],
       "c": 3,
-      "e": "La pétrographie en lame mince (microscope à lumière polarisée transmise) est l'outil fondamental de la pétrologie — elle révèle les paragenèses, les textures de déformation et les altérations impossibles à voir à l'œil nu."
+      "e": "La pétrographie en lame mince (microscope à lumière polarisée transmise) est l'outil fondamental de la pétrologie ; elle révèle les paragenèses, les textures de déformation et les altérations impossibles à voir à l'œil nu."
     },
     {
       "uid": "fr-20-056",
@@ -674,7 +674,7 @@ QDB[20] = {
         "Enregistrer des observations géoréférencées, des images et des mesures d’orientation"
       ],
       "c": 3,
-      "e": "Les applications géologiques mobiles (FieldMove Clino, Stereonet Mobile, StraboSpot) intègrent mesures structurales, base de données terrain et synchronisation cloud — elles réduisent les erreurs de retranscription et accélèrent le levé."
+      "e": "Les applications géologiques mobiles (FieldMove Clino, Stereonet Mobile, StraboSpot) intègrent mesures structurales, base de données terrain et synchronisation cloud : elles réduisent les erreurs de retranscription et accélèrent le levé."
     },
     {
       "uid": "fr-20-057",
@@ -686,7 +686,7 @@ QDB[20] = {
         "Des marégraphes, bouées météo, anémomètres et filets à plancton"
       ],
       "c": 1,
-      "e": "La cartographie géologique marine (IFREMER, GEOMAR, USGS) combine bathymétrie MBES, imagerie sidescan, carottage et ROV pour caractériser la géologie du plancher océanique — domaine en pleine expansion avec les intérêts pour les ressources minérales sous-marines."
+      "e": "La cartographie géologique marine (IFREMER, GEOMAR, USGS) combine bathymétrie MBES, imagerie sidescan, carottage et ROV pour caractériser la géologie du plancher océanique, domaine en pleine expansion avec les intérêts pour les ressources minérales sous-marines."
     },
     {
       "uid": "fr-20-058",
@@ -698,7 +698,7 @@ QDB[20] = {
         "Des données trouvables, accessibles et réutilisables"
       ],
       "c": 3,
-      "e": "Les portails de données géoscientifiques (Pangaea, SESAR, GeoNetwork) respectent les standards FAIR — la science ouverte impose de plus en plus le partage des données primaires de terrain."
+      "e": "Les portails de données géoscientifiques (Pangaea, SESAR, GeoNetwork) respectent les standards FAIR : la science ouverte impose de plus en plus le partage des données primaires de terrain."
     },
     {
       "uid": "fr-20-059",
@@ -820,7 +820,7 @@ QDB[20] = {
         "Excel avec des macros personnalisées pour générer les colonnes lithologiques"
       ],
       "c": 2,
-      "e": "Strater et LogPlot génèrent des logs aux formats professionnels (LAS, DLIS) compatibles avec les logiciels de puits. Précision : Strater (Golden Software) ou LogPlot (RockWare) — formats LAS standards."
+      "e": "Strater et LogPlot génèrent des logs aux formats professionnels (LAS, DLIS) compatibles avec les logiciels de puits. Précision : Strater (Golden Software) ou LogPlot (RockWare), formats LAS standards."
     },
     {
       "uid": "fr-20-069",
@@ -844,7 +844,7 @@ QDB[20] = {
         "La détection directe des aquifères situés sous les affleurements scannés, sans recours à la géophysique électrique classique ni sondage"
       ],
       "c": 2,
-      "e": "Le TLS (Riegl, Faro, Leica) produit des nuages de points denses (>100 points/cm²) sur lesquels des algorithmes automatiques extraient les familles de fractures (FACETS, ScanLine) — révolution pour la géologie structurale de terrain."
+      "e": "Le TLS (Riegl, Faro, Leica) produit des nuages de points denses (>100 points/cm²) sur lesquels des algorithmes automatiques extraient les familles de fractures (FACETS, ScanLine), révolution pour la géologie structurale de terrain."
     },
     {
       "uid": "fr-20-071",
@@ -856,7 +856,7 @@ QDB[20] = {
         "Une vérification de la météo au départ, un véhicule rapide et un appareil photo"
       ],
       "c": 2,
-      "e": "Les levés sur volcans actifs (OVPF, OVSG) et en zones post-sismiques nécessitent une coordination avec les services de surveillance — la règle de base est : ne jamais s'engager si les conditions sont incertaines."
+      "e": "Les levés sur volcans actifs (OVPF, OVSG) et en zones post-sismiques nécessitent une coordination avec les services de surveillance ; la règle de base est : ne jamais s'engager si les conditions sont incertaines."
     },
     {
       "uid": "fr-20-072",
@@ -868,7 +868,7 @@ QDB[20] = {
         "La simple numérisation des carnets de terrain papier, sans amélioration méthodologique ni intégration en temps réel"
       ],
       "c": 2,
-      "e": "Le concept de Model-Driven Exploration (MDE) utilise les données terrain pour mettre à jour en continu le modèle géologique 3D, qui en retour optimise les localisations d'observation suivantes — convergence vers un modèle cohérent plus rapidement."
+      "e": "Le concept de Model-Driven Exploration (MDE) utilise les données terrain pour mettre à jour en continu le modèle géologique 3D, qui en retour optimise les localisations d'observation suivantes, convergence vers un modèle cohérent plus rapidement."
     },
     {
       "uid": "fr-20-073",
@@ -880,7 +880,7 @@ QDB[20] = {
         "Des photographies aériennes et des marégraphes adaptés au milieu côtier"
       ],
       "c": 2,
-      "e": "La géolocalisation souterraine est un enjeu de sécurité et de productivité majeur — les systèmes UWB (Zebra, Quuppa) atteignent 30 cm de précision et permettent le tracking temps réel des personnes et engins."
+      "e": "La géolocalisation souterraine est un enjeu de sécurité et de productivité majeur : les systèmes UWB (Zebra, Quuppa) atteignent 30 cm de précision et permettent le tracking temps réel des personnes et engins."
     },
     {
       "uid": "fr-20-074",
@@ -892,7 +892,7 @@ QDB[20] = {
         "La destruction systématique des carottes une fois les analyses de laboratoire terminées, sans embargo ni conservation en dépôt scientifique"
       ],
       "c": 1,
-      "e": "Les core repositories (ICDP Cologne, IODP Bremen, BGS Keyworth) conservent des millions de mètres de carottes accessibles aux scientifiques — les standards de description suivent les codes IODP ou Geological Society."
+      "e": "Les core repositories (ICDP Cologne, IODP Bremen, BGS Keyworth) conservent des millions de mètres de carottes accessibles aux scientifiques : les standards de description suivent les codes IODP ou Geological Society."
     },
     {
       "uid": "fr-20-075",
@@ -904,7 +904,7 @@ QDB[20] = {
         "Relier les structures au relief et choisir un itinéraire"
       ],
       "c": 3,
-      "e": "La carte topographique IGN 1/25 000 est l'outil de navigation standard du géologue de terrain français — la lecture des courbes de niveau permet d'anticiper la géologie (règle V des rivières, relief en cuesta)."
+      "e": "La carte topographique IGN 1/25 000 est l'outil de navigation standard du géologue de terrain français : la lecture des courbes de niveau permet d'anticiper la géologie (règle V des rivières, relief en cuesta)."
     },
     {
       "uid": "fr-20-076",
@@ -928,7 +928,7 @@ QDB[20] = {
         "L'évitement systématique de toute boisson d'origine locale pendant la mission, sans autre précaution sanitaire particulière"
       ],
       "c": 2,
-      "e": "Les maladies tropicales (paludisme, dengue, schistosomiase) représentent le premier risque sanitaire pour les géologues travaillant en Afrique subsaharienne, en Asie du Sud-Est et en Amazonie — la préparation médicale pré-mission est indispensable."
+      "e": "Les maladies tropicales (paludisme, dengue, schistosomiase) représentent le premier risque sanitaire pour les géologues travaillant en Afrique subsaharienne, en Asie du Sud-Est et en Amazonie : la préparation médicale pré-mission est indispensable."
     },
     {
       "uid": "fr-20-078",
@@ -940,7 +940,7 @@ QDB[20] = {
         "Estimer les vitesses des ondes de cisaillement en profondeur à partir du bruit ambiant"
       ],
       "c": 3,
-      "e": "L'analyse du bruit sismique ambiant en réseau (SPAC, array microtremor, ou H/V en station isolée) est adoptée pour la micro-zonation sismique à l'échelle des villes — elle produit des cartes de Vs30 (paramètre EC8) en quelques jours pour des surfaces de plusieurs km²."
+      "e": "L'analyse du bruit sismique ambiant en réseau (SPAC, array microtremor, ou H/V en station isolée) est adoptée pour la micro-zonation sismique à l'échelle des villes ; elle produit des cartes de Vs30 (paramètre EC8) en quelques jours pour des surfaces de plusieurs km²."
     },
     {
       "uid": "fr-20-079",
@@ -952,7 +952,7 @@ QDB[20] = {
         "Des prélèvements représentatifs et préservés de la contamination selon les paramètres analysés"
       ],
       "c": 3,
-      "e": "Le guide AFNOR NF X31-615 et les protocoles EPA US définissent les conditions de prélèvement pour garantir la représentativité des échantillons d'eau de nappe — critiques pour les investigations SSP (Sites et Sols Pollués)."
+      "e": "Le guide AFNOR NF X31-615 et les protocoles EPA US définissent les conditions de prélèvement pour garantir la représentativité des échantillons d'eau de nappe, critiques pour les investigations SSP (Sites et Sols Pollués)."
     }
   ],
   "4": [
@@ -1074,7 +1074,7 @@ QDB[20] = {
         "La classification des roches et des minéraux, la nomenclature des étages et le code des couleurs"
       ],
       "c": 2,
-      "e": "La Geoethics (Cape Town Statement 2016, IAPG) élargit la déontologie géologique à la dimension sociale et environnementale — en particulier pour les projets d'exploration dans des zones habitées par des communautés vulnérables."
+      "e": "La Geoethics (Cape Town Statement 2016, IAPG) élargit la déontologie géologique à la dimension sociale et environnementale, en particulier pour les projets d'exploration dans des zones habitées par des communautés vulnérables."
     },
     {
       "uid": "fr-20-090",
@@ -1086,7 +1086,7 @@ QDB[20] = {
         "La datation des lithologies, des fractures et de leur remplissage sur les images de carottes"
       ],
       "c": 0,
-      "e": "Les systèmes d'IA (Corescan HCI, Terracore) analysent des milliers de mètres de carottes en quelques heures avec une cohérence > 95% pour la lithologie — ils sont déployés dans les grandes mines australiennes et canadiennes."
+      "e": "Les systèmes d'IA (Corescan HCI, Terracore) analysent des milliers de mètres de carottes en quelques heures avec une cohérence > 95% pour la lithologie ; ils sont déployés dans les grandes mines australiennes et canadiennes."
     },
     {
       "uid": "fr-20-091",
@@ -1098,7 +1098,7 @@ QDB[20] = {
         "La collecte et le partage d’observations géologiques par le public"
       ],
       "c": 3,
-      "e": "Des milliers d'observations citoyennes ont contribué à la cartographie des dépôts de glissements de terrain, des minéraux exposés et des tremblements de terre ressentis — leur intégration critique dans les bases de données professionnelles est un défi méthodologique actif."
+      "e": "Des milliers d'observations citoyennes ont contribué à la cartographie des dépôts de glissements de terrain, des minéraux exposés et des tremblements de terre ressentis ; leur intégration critique dans les bases de données professionnelles est un défi méthodologique actif."
     },
     {
       "uid": "fr-20-092",
@@ -1110,7 +1110,7 @@ QDB[20] = {
         "Mesurer la résistance de la roche à partir de la rugosité de sa surface"
       ],
       "c": 2,
-      "e": "Le SfM (Agisoft Metashape, RealityCapture) produit des nuages de points comparables au LiDAR terrestre depuis des photos ordinaires — la révolution démocratise la géologie structurale 3D, rendant les modèles d'affleurement accessibles à tous les géologues."
+      "e": "Le SfM (Agisoft Metashape, RealityCapture) produit des nuages de points comparables au LiDAR terrestre depuis des photos ordinaires : la révolution démocratise la géologie structurale 3D, rendant les modèles d'affleurement accessibles à tous les géologues."
     },
     {
       "uid": "fr-20-093",
@@ -1122,7 +1122,7 @@ QDB[20] = {
         "Des relevés sismiques lourds, en pratique impossibles à déployer aussi rapidement que des mesures visuelles simples sur le terrain"
       ],
       "c": 2,
-      "e": "Après un événement, les premières 24–72h nécessitent une évaluation géotechnique rapide (REA) pour prioriser les zones à évacuer — le marteau de Schmidt et les classifications visuelles sont les seuls outils praticables en conditions d'urgence."
+      "e": "Après un événement, les premières 24–72h nécessitent une évaluation géotechnique rapide (REA) pour prioriser les zones à évacuer : le marteau de Schmidt et les classifications visuelles sont les seuls outils praticables en conditions d'urgence."
     },
     {
       "uid": "fr-20-094",
@@ -1134,7 +1134,7 @@ QDB[20] = {
         "Un enregistrement photographique de l'échantillon prélevé, sans numérotation unique ni chaîne de transport clairement documentée"
       ],
       "c": 2,
-      "e": "La chaîne de custody est le document légal démontrant l'intégrité des échantillons — sa rupture invalide les résultats pour toute utilisation dans un rapport de ressources/réserves certifié."
+      "e": "La chaîne de custody est le document légal démontrant l'intégrité des échantillons : sa rupture invalide les résultats pour toute utilisation dans un rapport de ressources/réserves certifié."
     },
     {
       "uid": "fr-20-095",
@@ -1146,7 +1146,7 @@ QDB[20] = {
         "La disparition progressive de certaines formations géologiques présentant un intérêt scientifique, sans impact sur les protocoles de sécurité de terrain établis"
       ],
       "c": 2,
-      "e": "Le dégel du pergélisol (Sibérie, Alaska, Canada) déstabilise les bases de terrain arctiques et créé de nouveaux exposés de glace de sol — la cartographie périglaciaire doit être mise à jour en quasi temps réel dans certaines régions."
+      "e": "Le dégel du pergélisol (Sibérie, Alaska, Canada) déstabilise les bases de terrain arctiques et créé de nouveaux exposés de glace de sol : la cartographie périglaciaire doit être mise à jour en quasi temps réel dans certaines régions."
     },
     {
       "uid": "fr-20-096",
@@ -1158,7 +1158,7 @@ QDB[20] = {
         "L’analyse de sols, de sédiments et de poussières minérales dans un contexte judiciaire"
       ],
       "c": 3,
-      "e": "La géologie forensique (Kenneth Pye, John Hunter) identifie la provenance de sédiments, de minéraux ou de pollens sur des suspects ou des véhicules — elle a contribué à résoudre des affaires criminelles majeures au Royaume-Uni et aux États-Unis."
+      "e": "La géologie forensique (Kenneth Pye, John Hunter) identifie la provenance de sédiments, de minéraux ou de pollens sur des suspects ou des véhicules ; elle a contribué à résoudre des affaires criminelles majeures au Royaume-Uni et aux États-Unis."
     },
     {
       "uid": "fr-20-097",
@@ -1170,7 +1170,7 @@ QDB[20] = {
         "Les données sur le béton et les coûts de chantier remplacent l’étude des terrains"
       ],
       "c": 1,
-      "e": "La géologie de l'environnement (Urban Geology) est reconnue comme discipline à part entière — les Plan de Prévention des Risques, les études d'impact et les plans locaux d'urbanisme doivent intégrer les données géologiques selon la réglementation française."
+      "e": "La géologie de l'environnement (Urban Geology) est reconnue comme discipline à part entière : les Plan de Prévention des Risques, les études d'impact et les plans locaux d'urbanisme doivent intégrer les données géologiques selon la réglementation française."
     }
   ]
 };

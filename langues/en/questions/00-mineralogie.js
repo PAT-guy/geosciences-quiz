@@ -28,7 +28,7 @@ QDB_EN[0] = {
         "Fluorite"
       ],
       "c": 1,
-      "e": "Talc has a hardness of 1 — scratchable with a fingernail. The softest known mineral."
+      "e": "Talc has a hardness of 1, scratchable with a fingernail. The softest known mineral."
     },
     {
       "tid": 0,

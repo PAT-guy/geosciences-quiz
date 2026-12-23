@@ -163,7 +163,7 @@ QDB_EN[5] = {
         "The unconfined aquifer holds recent fresh water and the confined aquifer ancient salt water trapped during sediment deposition"
       ],
       "c": 2,
-      "e": "In a confined aquifer, the piezometric level rises above the top of the aquifer — an artesian borehole flows spontaneously if this level exceeds the surface."
+      "e": "In a confined aquifer, the piezometric level rises above the top of the aquifer; an artesian borehole flows spontaneously if this level exceeds the surface."
     },
     {
       "tid": 5,
@@ -178,7 +178,7 @@ QDB_EN[5] = {
         "Q = K × i × A, where K is the hydraulic conductivity, i the hydraulic gradient, and A the cross-sectional area of flow"
       ],
       "c": 3,
-      "e": "Darcy's law is the foundation of quantitative hydrogeology — K (m/s) ranges from 10⁻¹² (clay) to 10⁻¹ m/s (gravel)."
+      "e": "Darcy's law is the foundation of quantitative hydrogeology; K (m/s) ranges from 10⁻¹² (clay) to 10⁻¹ m/s (gravel)."
     },
     {
       "tid": 5,
@@ -208,7 +208,7 @@ QDB_EN[5] = {
         "The age of the water and the recharge temperature of the aquifer, from drawdown"
       ],
       "c": 2,
-      "e": "Interpretation by the Theis or Cooper-Jacob method gives T (m²/s) and S (dimensionless) — fundamental parameters for calculating drawdowns and capture zones."
+      "e": "Interpretation by the Theis or Cooper-Jacob method gives T (m²/s) and S (dimensionless), fundamental parameters for calculating drawdowns and capture zones."
     },
     {
       "tid": 5,
@@ -250,7 +250,7 @@ QDB_EN[5] = {
         "A map of the chemical quality of the water, established from physicochemical analyses"
       ],
       "c": 1,
-      "e": "Contours of equal head (equipotential lines) are perpendicular to flow lines if the aquifer is isotropic — the hydraulic gradient i = ΔH/ΔL indicates the slope of the water table."
+      "e": "Contours of equal head (equipotential lines) are perpendicular to flow lines if the aquifer is isotropic: the hydraulic gradient i = ΔH/ΔL indicates the slope of the water table."
     },
     {
       "tid": 5,
@@ -265,7 +265,7 @@ QDB_EN[5] = {
         "It holds Cretaceous fossil water, protected from nitrates and managed as a national emergency reserve"
       ],
       "c": 0,
-      "e": "Chalk (Late Cretaceous) is a major aquifer of the Paris Basin — its fracture permeability makes it productive but vulnerable to agricultural nitrates and pesticides."
+      "e": "Chalk (Late Cretaceous) is a major aquifer of the Paris Basin; its fracture permeability makes it productive but vulnerable to agricultural nitrates and pesticides."
     },
     {
       "tid": 5,
@@ -534,7 +534,7 @@ QDB_EN[5] = {
         "The solute-transport equation of the vadose zone by an analytical solution"
       ],
       "c": 0,
-      "e": "MODFLOW (1984, regularly updated) is the most widely used groundwater flow simulation code worldwide — it can be coupled with MT3D for solute transport."
+      "e": "MODFLOW (1984, regularly updated) is the most widely used groundwater flow simulation code worldwide; it can be coupled with MT3D for solute transport."
     },
     {
       "tid": 5,
@@ -549,7 +549,7 @@ QDB_EN[5] = {
         "Deliberately reduce the transmissivity of aquifers to limit withdrawals"
       ],
       "c": 1,
-      "e": "MAR (Managed Aquifer Recharge) techniques include infiltration basins, well injection, and permeable pavements — used in India, Spain, the USA, and Israel."
+      "e": "MAR (Managed Aquifer Recharge) techniques include infiltration basins, well injection, and permeable pavements, used in India, Spain, the USA, and Israel."
     },
     {
       "tid": 5,
@@ -818,7 +818,7 @@ QDB_EN[5] = {
         "Precisely identify the dissolved organic contaminants in the sampled waters"
       ],
       "c": 2,
-      "e": "Meteoric waters align along Craig's GMWL (1961). Evaporated waters deviate toward higher δ¹⁸O values — a fundamental tool for tracing water mixing and identifying sources."
+      "e": "Meteoric waters align along Craig's GMWL (1961). Evaporated waters deviate toward higher δ¹⁸O values: a fundamental tool for tracing water mixing and identifying sources."
     },
     {
       "tid": 5,
@@ -848,7 +848,7 @@ QDB_EN[5] = {
         "The capillarity of water in rigid cylindrical tubes of uniform radius"
       ],
       "c": 0,
-      "e": "The Richards equation is strongly non-linear — its numerical solution (HYDRUS, Feflow) is computationally costly. Simplified conceptual models (GR, reservoir models) are preferred at the catchment scale."
+      "e": "The Richards equation is strongly non-linear; its numerical solution (HYDRUS, Feflow) is computationally costly. Simplified conceptual models (GR, reservoir models) are preferred at the catchment scale."
     },
     {
       "tid": 5,
@@ -878,7 +878,7 @@ QDB_EN[5] = {
         "Dense liquids penetrate to depth and act as persistent contamination sources"
       ],
       "c": 3,
-      "e": "DNAPLs form residual reservoirs in low-permeability zones — their slow dissolution feeds the aquifer for decades. Remediation techniques (ISCO, biostimulation) have limited effectiveness."
+      "e": "DNAPLs form residual reservoirs in low-permeability zones; their slow dissolution feeds the aquifer for decades. Remediation techniques (ISCO, biostimulation) have limited effectiveness."
     },
     {
       "uid": "en-05-084",

@@ -274,7 +274,7 @@ QDB_EN[4] = {
         "Ancient processes followed physical laws different from those of today"
       ],
       "c": 0,
-      "e": "Uniformitarianism stands in opposition to Cuvier's catastrophism — it made it possible to conceive of the depth of geologic time and to interpret rocks by analogy with present-day processes."
+      "e": "Uniformitarianism stands in opposition to Cuvier's catastrophism; it made it possible to conceive of the depth of geologic time and to interpret rocks by analogy with present-day processes."
     },
     {
       "tid": 4,
@@ -411,7 +411,7 @@ QDB_EN[4] = {
         "Lithification of the sediment is abnormally rapid after deposition"
       ],
       "c": 1,
-      "e": "Condensation occurs on surfaces with a very low sedimentation rate, where several biozones are stacked within a thin interval — sometimes several million years' worth of biozones within a few centimeters."
+      "e": "Condensation occurs on surfaces with a very low sedimentation rate, where several biozones are stacked within a thin interval: sometimes several million years' worth of biozones within a few centimeters."
     },
     {
       "tid": 4,
@@ -486,7 +486,7 @@ QDB_EN[4] = {
         "A widespread glaciation affecting all high latitudes"
       ],
       "c": 1,
-      "e": "The T-OAE (~183 Ma) is one of the best-documented oceanic anoxic events — it is used as a paleo-analog for understanding present-day marine hypoxia crises."
+      "e": "The T-OAE (~183 Ma) is one of the best-documented oceanic anoxic events; it is used as a paleo-analog for understanding present-day marine hypoxia crises."
     },
     {
       "uid": "en-04-097",
@@ -740,7 +740,7 @@ QDB_EN[4] = {
         "The transition from Ediacaran assemblages to diversification of skeleton-bearing animals"
       ],
       "c": 3,
-      "e": "SSFs (Small Shelly Fossils) precede the Cambrian explosion by a few million years — the transition is gradual, not abrupt, despite appearances in condensed sections."
+      "e": "SSFs (Small Shelly Fossils) precede the Cambrian explosion by a few million years: the transition is gradual, not abrupt, despite appearances in condensed sections."
     },
     {
       "tid": 4,
@@ -755,7 +755,7 @@ QDB_EN[4] = {
         "Maximum transgression at the transition between transgressive and highstand systems tracts"
       ],
       "c": 3,
-      "e": "The MFS is often condensed (an organic-rich black shale) because clastic input is at a minimum — it is an excellent stratigraphic marker that can be correlated at the basin scale."
+      "e": "The MFS is often condensed (an organic-rich black shale) because clastic input is at a minimum; it is an excellent stratigraphic marker that can be correlated at the basin scale."
     },
     {
       "tid": 4,
@@ -785,7 +785,7 @@ QDB_EN[4] = {
         "Compare carbonate isotope ratios with a reference curve for seawater"
       ],
       "c": 3,
-      "e": "The marine ⁸⁷Sr/⁸⁶Sr curve varies monotonically over certain periods — a carbonate sample yields its age by projection onto this curve (McArthur database, 2020)."
+      "e": "The marine ⁸⁷Sr/⁸⁶Sr curve varies monotonically over certain periods: a carbonate sample yields its age by projection onto this curve (McArthur database, 2020)."
     },
     {
       "tid": 4,
@@ -807,7 +807,7 @@ QDB_EN[4] = {
       "lvl": 2,
       "idx": 15,
       "uid": "en-04-055",
-      "q": "The Neoproterozoic is subdivided into the Tonian, Cryogenian, and Ediacaran — the Cryogenian is important because:",
+      "q": "The Neoproterozoic is subdivided into the Tonian, Cryogenian, and Ediacaran: the Cryogenian is important because:",
       "opts": [
         "The appearance of flowering plants and the first placental mammals",
         "The exceptionally extensive Sturtian and Marinoan glaciations",
@@ -815,7 +815,7 @@ QDB_EN[4] = {
         "It is contemporaneous with the formation of the very first Archean continental cratons"
       ],
       "c": 1,
-      "e": "The Sturtian (~717 Ma) and Marinoan (~635 Ma) glaciations of the Cryogenian are the most intense in Earth's history — the explosive deglaciation that followed (volcanic CO₂ greenhouse effect) remains debated."
+      "e": "The Sturtian (~717 Ma) and Marinoan (~635 Ma) glaciations of the Cryogenian are the most intense in Earth's history: the explosive deglaciation that followed (volcanic CO₂ greenhouse effect) remains debated."
     },
     {
       "tid": 4,
@@ -830,7 +830,7 @@ QDB_EN[4] = {
         "Sedimentary layers are continuous across the entire surface of the globe"
       ],
       "c": 1,
-      "e": "This principle allows the correlation over distance of layers recognized in separate outcrops — the foundation of geologic mapping and stratigraphic correlation."
+      "e": "This principle allows the correlation over distance of layers recognized in separate outcrops, the foundation of geologic mapping and stratigraphic correlation."
     },
     {
       "tid": 4,
@@ -875,7 +875,7 @@ QDB_EN[4] = {
         "Sedimentary deposits of this age are exceptionally rare in outcrop"
       ],
       "c": 1,
-      "e": "The Jurassic-Cretaceous boundary (base of the Berriasian) remains one of the last Phanerozoic stage boundaries without a formally ratified ICS GSSP — correlations rely on ammonite and calpionellid biostratigraphy, which is subject to regional diachronism."
+      "e": "The Jurassic-Cretaceous boundary (base of the Berriasian) remains one of the last Phanerozoic stage boundaries without a formally ratified ICS GSSP: correlations rely on ammonite and calpionellid biostratigraphy, which is subject to regional diachronism."
     }
   ],
   "3": [
@@ -1072,7 +1072,7 @@ QDB_EN[4] = {
         "The very validity of eustasy as the driver of sedimentary sequences"
       ],
       "c": 1,
-      "e": "The three schools of sequence stratigraphy (Exxon/Vail, Galloway, Embry) define sequence boundaries differently — each is valid in certain contexts."
+      "e": "The three schools of sequence stratigraphy (Exxon/Vail, Galloway, Embry) define sequence boundaries differently: each is valid in certain contexts."
     },
     {
       "tid": 4,
@@ -1117,7 +1117,7 @@ QDB_EN[4] = {
         "Determine the composition of fluids trapped in the basin's reservoirs"
       ],
       "c": 1,
-      "e": "Forward models (DIONISOS, Sedsim) calibrate transport/deposition parameters against observed sequences — they predict the distribution of unexplored sand bodies."
+      "e": "Forward models (DIONISOS, Sedsim) calibrate transport/deposition parameters against observed sequences; they predict the distribution of unexplored sand bodies."
     },
     {
       "tid": 4,
@@ -1132,7 +1132,7 @@ QDB_EN[4] = {
         "Taxa disappear first at the equator and then at the poles, in a fixed order"
       ],
       "c": 1,
-      "e": "Diachronism is a major problem in biostratigraphy — robust correlations always require cross-checking several fossil groups and independent methods."
+      "e": "Diachronism is a major problem in biostratigraphy: robust correlations always require cross-checking several fossil groups and independent methods."
     },
     {
       "tid": 4,
@@ -1147,7 +1147,7 @@ QDB_EN[4] = {
         "K-Ar dating of glauconite sampled in the boundary limestones"
       ],
       "c": 0,
-      "e": "A precision of 30,000 years on an event 252 Myr old represents a remarkable achievement — it makes it possible to constrain the pace of the extinction and its link to the Siberian Traps."
+      "e": "A precision of 30,000 years on an event 252 Myr old represents a remarkable achievement; it makes it possible to constrain the pace of the extinction and its link to the Siberian Traps."
     },
     {
       "tid": 4,
@@ -1177,7 +1177,7 @@ QDB_EN[4] = {
         "The full cycle of ocean opening and closure"
       ],
       "c": 0,
-      "e": "The eustasy-versus-tectonics debate for third-order sequences remains unresolved — a quantitative analysis of the subsidence-to-eustasy ratio is required on a case-by-case basis."
+      "e": "The eustasy-versus-tectonics debate for third-order sequences remains unresolved: a quantitative analysis of the subsidence-to-eustasy ratio is required on a case-by-case basis."
     }
   ],
   "4": [
@@ -1296,7 +1296,7 @@ QDB_EN[4] = {
         "Variable evolutionary rates requiring independent calibrations"
       ],
       "c": 3,
-      "e": "The relaxed molecular clock (Drummond, Rambaut, 2006, BEAST) integrates multiple fossil calibrations and models the variation in mutation rate — it often places divergences earlier than the fossil record."
+      "e": "The relaxed molecular clock (Drummond, Rambaut, 2006, BEAST) integrates multiple fossil calibrations and models the variation in mutation rate; it often places divergences earlier than the fossil record."
     },
     {
       "tid": 4,
@@ -1311,7 +1311,7 @@ QDB_EN[4] = {
         "Some non-avian dinosaurs survived ten million years after the K-Pg boundary"
       ],
       "c": 1,
-      "e": "The Signor-Lipps effect (undersampling of a taxon's last individuals before extinction) makes an extinction appear gradual even when it is synchronous — a fundamental taphonomic problem."
+      "e": "The Signor-Lipps effect (undersampling of a taxon's last individuals before extinction) makes an extinction appear gradual even when it is synchronous: a fundamental taphonomic problem."
     },
     {
       "tid": 4,
@@ -1326,7 +1326,7 @@ QDB_EN[4] = {
         "Correlation of evaporite thicknesses between basins"
       ],
       "c": 0,
-      "e": "The Shuram excursion (the most negative known marine δ¹³C excursion) precedes the Cambrian explosion — its origin (oxidation of dissolved organic matter, diagenesis) is hotly debated."
+      "e": "The Shuram excursion (the most negative known marine δ¹³C excursion) precedes the Cambrian explosion; its origin (oxidation of dissolved organic matter, diagenesis) is hotly debated."
     },
     {
       "tid": 4,
@@ -1341,7 +1341,7 @@ QDB_EN[4] = {
         "A meteorite impact that removed competing organisms"
       ],
       "c": 1,
-      "e": "The Cambrian explosion remains one of the great questions of evolutionary biology — the debate between environmental factors (O₂, ocean chemistry) and evolutionary factors (predation, Hox gene regulation) is ongoing."
+      "e": "The Cambrian explosion remains one of the great questions of evolutionary biology: the debate between environmental factors (O₂, ocean chemistry) and evolutionary factors (predation, Hox gene regulation) is ongoing."
     },
     {
       "tid": 4,
@@ -1356,7 +1356,7 @@ QDB_EN[4] = {
         "Relative precision of a few hundredths of a percent under favorable conditions"
       ],
       "c": 3,
-      "e": "ID-TIMS (Isotope Dilution Thermal Ionization Mass Spectrometry) on zircon is the gold standard of geochronology — it has revolutionized the calibration of the geologic time scale since the 2000s."
+      "e": "ID-TIMS (Isotope Dilution Thermal Ionization Mass Spectrometry) on zircon is the gold standard of geochronology; it has revolutionized the calibration of the geologic time scale since the 2000s."
     },
     {
       "tid": 4,
@@ -1416,7 +1416,7 @@ QDB_EN[4] = {
         "The identified eruptions occurred tens of millions of years after the crises"
       ],
       "c": 1,
-      "e": "The Ontong Java LIP (the largest, ~125 Ma) is not associated with a major extinction — underscoring that the geography of gas emissions, paleocirculation, and the initial state of ecosystems are determining factors."
+      "e": "The Ontong Java LIP (the largest, ~125 Ma) is not associated with a major extinction, underscoring that the geography of gas emissions, paleocirculation, and the initial state of ecosystems are determining factors."
     },
     {
       "tid": 4,

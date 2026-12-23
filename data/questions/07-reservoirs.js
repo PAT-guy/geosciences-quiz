@@ -154,7 +154,7 @@ QDB[7] = {
         "La dissolution des grains carbonatés et la fracturation lors du soulèvement"
       ],
       "c": 0,
-      "e": "La porosité initiale d'un sable (~40%) peut être réduite à < 5% par la cimentation diagénétique profonde — la fenêtre de qualité réservoir se situe généralement entre 1 et 4 km d'enfouissement. Précision : La compaction mécanique des grains lors de l'enfouissement et la cimentation chimique (silice, calcite)."
+      "e": "La porosité initiale d'un sable (~40%) peut être réduite à < 5% par la cimentation diagénétique profonde : la fenêtre de qualité réservoir se situe généralement entre 1 et 4 km d'enfouissement. Précision : La compaction mécanique des grains lors de l'enfouissement et la cimentation chimique (silice, calcite)."
     },
     {
       "uid": "fr-07-014",
@@ -178,7 +178,7 @@ QDB[7] = {
         "Sa perméabilité dépend de la teneur en quartz détritique"
       ],
       "c": 2,
-      "e": "Les réservoirs carbonatés (calcaires, dolomies) représentent ~60% des réserves mondiales d'HC — leur hétérogénéité nécessite une modélisation double-porosité/double-perméabilité. Précision : Sa porosité est souvent secondaire (vugues, fractures) et très hétérogène spatialement."
+      "e": "Les réservoirs carbonatés (calcaires, dolomies) représentent ~60% des réserves mondiales d'HC : leur hétérogénéité nécessite une modélisation double-porosité/double-perméabilité. Précision : Sa porosité est souvent secondaire (vugues, fractures) et très hétérogène spatialement."
     },
     {
       "uid": "fr-07-016",
@@ -190,7 +190,7 @@ QDB[7] = {
         "La distribution des fluides dans les pores, selon la taille des pores-gorges"
       ],
       "c": 3,
-      "e": "Pc = 2γ cos θ / r (Young-Laplace). La pression capillaire s'oppose à la flottabilité — elle limite la hauteur de la colonne d'HC dans les micropores."
+      "e": "Pc = 2γ cos θ / r (Young-Laplace). La pression capillaire s'oppose à la flottabilité : elle limite la hauteur de la colonne d'HC dans les micropores."
     },
     {
       "uid": "fr-07-017",
@@ -214,7 +214,7 @@ QDB[7] = {
         "Les fractures cimentées peuvent stocker beaucoup de fluide dans un grand volume poreux"
       ],
       "c": 0,
-      "e": "La perméabilité de fracture peut être 100–10 000 fois supérieure à la perméabilité matricielle — les réservoirs naturellement fracturés sont exploités partout au Moyen-Orient, en Iran et en Amérique latine."
+      "e": "La perméabilité de fracture peut être 100–10 000 fois supérieure à la perméabilité matricielle : les réservoirs naturellement fracturés sont exploités partout au Moyen-Orient, en Iran et en Amérique latine."
     },
     {
       "uid": "fr-07-019",
@@ -226,7 +226,7 @@ QDB[7] = {
         "La salinité de l’eau de formation, au-delà de laquelle le sel précipite"
       ],
       "c": 1,
-      "e": "La capacité de scellement (seal capacity) est la différence de pression capillaire maximale que peut supporter la couverture — elle détermine la hauteur de colonne exploitable."
+      "e": "La capacité de scellement (seal capacity) est la différence de pression capillaire maximale que peut supporter la couverture : elle détermine la hauteur de colonne exploitable."
     },
     {
       "uid": "fr-07-020",
@@ -238,7 +238,7 @@ QDB[7] = {
         "La profondeur du réservoir, les couches hétérogènes subissant davantage de subsidence"
       ],
       "c": 2,
-      "e": "L'hétérogénéité à l'échelle laminaire (varves, lamines tidales), à l'échelle des faciès et à l'échelle du champ contrôle différemment la récupération — un réservoir hétérogène a un sweep efficiency réduit."
+      "e": "L'hétérogénéité à l'échelle laminaire (varves, lamines tidales), à l'échelle des faciès et à l'échelle du champ contrôle différemment la récupération : un réservoir hétérogène a un sweep efficiency réduit."
     }
   ],
   "1": [
@@ -336,7 +336,7 @@ QDB[7] = {
         "Elles augmentent la saturation en eau"
       ],
       "c": 1,
-      "e": "La kaolinite bouche les pores et l'illite (fibreuse) tapisse les pores en réduisant leur rayon effectif — l'illite peut réduire la perméabilité de 10 à 100×. La chlorite en revêtement est parfois préservatrice de la porosité."
+      "e": "La kaolinite bouche les pores et l'illite (fibreuse) tapisse les pores en réduisant leur rayon effectif : l'illite peut réduire la perméabilité de 10 à 100×. La chlorite en revêtement est parfois préservatrice de la porosité."
     },
     {
       "uid": "fr-07-029",
@@ -372,7 +372,7 @@ QDB[7] = {
         "La texture, le tri et les transformations diagénétiques"
       ],
       "c": 3,
-      "e": "La relation k-φ de Kozeny-Carman (k ∝ φ³/(1-φ)²/S²) dépend de la surface spécifique S — les argiles augmentent S et réduisent k dramatiquement même à forte porosité."
+      "e": "La relation k-φ de Kozeny-Carman (k ∝ φ³/(1-φ)²/S²) dépend de la surface spécifique S : les argiles augmentent S et réduisent k dramatiquement même à forte porosité."
     },
     {
       "uid": "fr-07-032",
@@ -384,7 +384,7 @@ QDB[7] = {
         "Les équations d’équilibre des contraintes autour du trépan dans un maillage radial"
       ],
       "c": 1,
-      "e": "Les simulateurs de réservoir (compositionnels ou black-oil) prédisent la production future sous différents scénarios — ils sont calés (history matching) sur les données de production historiques."
+      "e": "Les simulateurs de réservoir (compositionnels ou black-oil) prédisent la production future sous différents scénarios ; ils sont calés (history matching) sur les données de production historiques."
     },
     {
       "uid": "fr-07-033",
@@ -396,7 +396,7 @@ QDB[7] = {
         "Mesurer la pression et prélever les fluides"
       ],
       "c": 3,
-      "e": "Le Modular Formation Dynamics Tester (MDT Schlumberger) mesure la pression en multiple points, détermine la mobilité (k/µ) et échantillonne les fluides — outil fondamental de la caractérisation de réservoir."
+      "e": "Le Modular Formation Dynamics Tester (MDT Schlumberger) mesure la pression en multiple points, détermine la mobilité (k/µ) et échantillonne les fluides, outil fondamental de la caractérisation de réservoir."
     },
     {
       "uid": "fr-07-034",
@@ -420,7 +420,7 @@ QDB[7] = {
         "La résolution verticale limitée, trop grossière pour les corps fins"
       ],
       "c": 3,
-      "e": "La résolution verticale de la sismique 3D est ~10–15 m pour des réservoirs à 2–3 km — les corps réservoirs d'épaisseur inférieure sont en dessous du seuil de résolution et doivent être prédits géostatistiquement. Précision : La résolution verticale limitée (λ/4, environ 5-15 m), trop grossière pour les corps fins."
+      "e": "La résolution verticale de la sismique 3D est ~10–15 m pour des réservoirs à 2–3 km : les corps réservoirs d'épaisseur inférieure sont en dessous du seuil de résolution et doivent être prédits géostatistiquement. Précision : La résolution verticale limitée (λ/4, environ 5-15 m), trop grossière pour les corps fins."
     },
     {
       "uid": "fr-07-036",
@@ -432,7 +432,7 @@ QDB[7] = {
         "Maintenir la pression du réservoir et déplacer l'huile vers les puits producteurs"
       ],
       "c": 3,
-      "e": "Le water flooding est la technique de récupération secondaire la plus utilisée — le rapport de mobilité M = (kw/µw)/(ko/µo) contrôle l'efficacité du déplacement (M < 1 = favorable)."
+      "e": "Le water flooding est la technique de récupération secondaire la plus utilisée : le rapport de mobilité M = (kw/µw)/(ko/µo) contrôle l'efficacité du déplacement (M < 1 = favorable)."
     },
     {
       "uid": "fr-07-037",
@@ -480,7 +480,7 @@ QDB[7] = {
         "Le refroidissement rapide de la boue au contact de la roche peut souder la garniture au tubage"
       ],
       "c": 0,
-      "e": "Le contrôle de la pression de pore (Ppore) est fondamental dans la conception des boues de forage (densité boue × g × profondeur > Ppore) — la fenêtre entre pression de pore et pression de fracturation peut être très étroite en HPHT."
+      "e": "Le contrôle de la pression de pore (Ppore) est fondamental dans la conception des boues de forage (densité boue × g × profondeur > Ppore) : la fenêtre entre pression de pore et pression de fracturation peut être très étroite en HPHT."
     }
   ],
   "2": [
@@ -614,7 +614,7 @@ QDB[7] = {
         "La perméabilité absolue de la roche divisée par la viscosité de la phase"
       ],
       "c": 0,
-      "e": "Les courbes de perméabilité relative (krw, kro, krg vs saturation) contrôlent le déplacement des fluides en réservoir — elles sont mesurées sur carottes par imbibition ou drainage forcé."
+      "e": "Les courbes de perméabilité relative (krw, kro, krg vs saturation) contrôlent le déplacement des fluides en réservoir ; elles sont mesurées sur carottes par imbibition ou drainage forcé."
     },
     {
       "uid": "fr-07-052",
@@ -626,7 +626,7 @@ QDB[7] = {
         "L'âge de la diagenèse du réservoir, estimé par datation radiométrique des ciments authigènes"
       ],
       "c": 2,
-      "e": "SCAL complète le routine core analysis (porosité, k, Sw) par les propriétés dynamiques — données d'entrée critiques pour la simulation de réservoir et les études d'EOR."
+      "e": "SCAL complète le routine core analysis (porosité, k, Sw) par les propriétés dynamiques, données d'entrée critiques pour la simulation de réservoir et les études d'EOR."
     },
     {
       "uid": "fr-07-053",
@@ -650,7 +650,7 @@ QDB[7] = {
         "L'hétérogénéité de la perméabilité verticale : Vdp = (k50−k84)/k50, de 0 (homogène) à 1 (très hétérogène)"
       ],
       "c": 3,
-      "e": "Vdp quantifie la variation de perméabilité d'un réservoir stratifié — un Vdp > 0,7 indique une forte hétérogénéité nécessitant une stratégie de production adaptée (WAG, polymer flooding)."
+      "e": "Vdp quantifie la variation de perméabilité d'un réservoir stratifié : un Vdp > 0,7 indique une forte hétérogénéité nécessitant une stratégie de production adaptée (WAG, polymer flooding)."
     },
     {
       "uid": "fr-07-055",
@@ -662,7 +662,7 @@ QDB[7] = {
         "La dissolution des paraffines et asphaltènes par un solvant injecté avec l'eau de récupération"
       ],
       "c": 2,
-      "e": "Le polymer flooding (HPAM, xanthane) est économiquement viable pour les réservoirs hétérogènes à huile visqueuse > 5 cP — il améliore la récupération de 5–15% de l'OOIP en moyenne."
+      "e": "Le polymer flooding (HPAM, xanthane) est économiquement viable pour les réservoirs hétérogènes à huile visqueuse > 5 cP : il améliore la récupération de 5–15% de l'OOIP en moyenne."
     },
     {
       "uid": "fr-07-056",
@@ -674,7 +674,7 @@ QDB[7] = {
         "Elle exige une mesure de porosité sur carotte à chaque pas de temps du calcul"
       ],
       "c": 0,
-      "e": "Pour les puits de tight oil/shale, la DCA standard d'Arps (b=1 à 2 transitoire puis b→0) ne converge pas — des modèles adaptés (SEPD, Duong) ou des simulations numériques sont nécessaires."
+      "e": "Pour les puits de tight oil/shale, la DCA standard d'Arps (b=1 à 2 transitoire puis b→0) ne converge pas ; des modèles adaptés (SEPD, Duong) ou des simulations numériques sont nécessaires."
     },
     {
       "uid": "fr-07-057",
@@ -686,7 +686,7 @@ QDB[7] = {
         "La sismique 2D basse résolution, incapable de résoudre les fractures individuelles à l'échelle du réservoir"
       ],
       "c": 1,
-      "e": "Les réservoirs naturellement fracturés (NFR) du Moyen-Orient et d'Asie contiennent > 40% des réserves mondiales — leur caractérisation et modélisation (dual media) est un défi technique majeur."
+      "e": "Les réservoirs naturellement fracturés (NFR) du Moyen-Orient et d'Asie contiennent > 40% des réserves mondiales ; leur caractérisation et modélisation (dual media) est un défi technique majeur."
     },
     {
       "uid": "fr-07-058",
@@ -698,7 +698,7 @@ QDB[7] = {
         "Calculer la composition chimique du gaz du réservoir par chromatographie en surface"
       ],
       "c": 2,
-      "e": "Le test d'interférence est la seule méthode pour mesurer directement la connectivité inter-puits à l'échelle du champ — il révèle les barrières de perméabilité non identifiées par les logs individuels."
+      "e": "Le test d'interférence est la seule méthode pour mesurer directement la connectivité inter-puits à l'échelle du champ : il révèle les barrières de perméabilité non identifiées par les logs individuels."
     },
     {
       "uid": "fr-07-059",
@@ -710,7 +710,7 @@ QDB[7] = {
         "Les fractures se propagent selon les plans de stratification sédimentaire"
       ],
       "c": 1,
-      "e": "L'orientation des fractures hydrauliques est contrôlée par le régime de contraintes in situ — dans les bassins sédimentaires à régime normal, les fractures verticales se propagent selon SHmax, orientant la complétion des puits horizontaux."
+      "e": "L'orientation des fractures hydrauliques est contrôlée par le régime de contraintes in situ ; dans les bassins sédimentaires à régime normal, les fractures verticales se propagent selon SHmax, orientant la complétion des puits horizontaux."
     },
     {
       "uid": "fr-07-060",
@@ -722,7 +722,7 @@ QDB[7] = {
         "Des analyses chimiques de carottes pour déterminer l’âge de la cimentation"
       ],
       "c": 2,
-      "e": "La DRP (micro-CT + lattice-Boltzmann ou FVM) produit des propriétés pétrophysiques sur des volumes de quelques mm³ — elle est particulièrement utile pour les shales dont les propriétés sont difficiles à mesurer physiquement."
+      "e": "La DRP (micro-CT + lattice-Boltzmann ou FVM) produit des propriétés pétrophysiques sur des volumes de quelques mm³ ; elle est particulièrement utile pour les shales dont les propriétés sont difficiles à mesurer physiquement."
     }
   ],
   "3": [
@@ -844,7 +844,7 @@ QDB[7] = {
         "Récupérer l'huile résiduelle dans les réservoirs conventionnels déplétés par injection de polymères"
       ],
       "c": 1,
-      "e": "Le SAGD (Butler 1994) injecte de la vapeur dans un puits horizontal supérieur — la chaleur réduit la viscosité de l'huile lourde (<1°API) qui s'écoule par gravité vers un puits producteur inférieur."
+      "e": "Le SAGD (Butler 1994) injecte de la vapeur dans un puits horizontal supérieur : la chaleur réduit la viscosité de l'huile lourde (<1°API) qui s'écoule par gravité vers un puits producteur inférieur."
     },
     {
       "uid": "fr-07-071",
@@ -856,7 +856,7 @@ QDB[7] = {
         "Le rapport entre le débit initial de production et le débit moyen sur la vie du champ"
       ],
       "c": 2,
-      "e": "Le RF dépend du type de drive, de la viscosité des fluides, de la qualité du réservoir et des techniques de récupération — l'EOR vise à augmenter le RF au-delà de la récupération primaire et secondaire."
+      "e": "Le RF dépend du type de drive, de la viscosité des fluides, de la qualité du réservoir et des techniques de récupération : l'EOR vise à augmenter le RF au-delà de la récupération primaire et secondaire."
     },
     {
       "uid": "fr-07-072",
@@ -868,7 +868,7 @@ QDB[7] = {
         "Suivant les déformations de la surface par des images radar satellitaires"
       ],
       "c": 1,
-      "e": "La sismique 4D a révolutionné la gestion des réservoirs en mer du Nord (Ekofisk, Sleipner, Schiehallion) — elle permet d'imager les fronts de déplacement d'eau et d'identifier les zones non drainées."
+      "e": "La sismique 4D a révolutionné la gestion des réservoirs en mer du Nord (Ekofisk, Sleipner, Schiehallion) ; elle permet d'imager les fronts de déplacement d'eau et d'identifier les zones non drainées."
     }
   ],
   "4": [

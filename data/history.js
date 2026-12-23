@@ -14,13 +14,13 @@ var HISTORY = [
   {
     "y": "1669",
     "e": "Sténon énonce le principe de superposition",
-    "d": "Nicolas Sténon formule les principes de superposition, horizontalité originelle et continuité latérale — fondation de la stratigraphie.",
+    "d": "Nicolas Sténon formule les principes de superposition, horizontalité originelle et continuité latérale, fondation de la stratigraphie.",
     "cat": "Stratigraphie"
   },
   {
     "y": "1760",
     "e": "Arduino propose la première classification stratigraphique",
-    "d": "Giovanni Arduino classe les terrains italiens en Primitifs, Secondaires, Tertiaires et Volcaniques — à l'origine de nos ères géologiques.",
+    "d": "Giovanni Arduino classe les terrains italiens en Primitifs, Secondaires, Tertiaires et Volcaniques, à l'origine de nos ères géologiques.",
     "cat": "Stratigraphie"
   },
   {
@@ -38,7 +38,7 @@ var HISTORY = [
   {
     "y": "1799",
     "e": "William Smith produit la première carte géologique",
-    "d": "Carte géologique de l'Angleterre et du Pays de Galles. Smith découvre que chaque couche contient des fossiles caractéristiques — naissance de la biostratigraphie.",
+    "d": "Carte géologique de l'Angleterre et du Pays de Galles. Smith découvre que chaque couche contient des fossiles caractéristiques, naissance de la biostratigraphie.",
     "cat": "Cartographie"
   },
   {
@@ -56,7 +56,7 @@ var HISTORY = [
   {
     "y": "1835",
     "e": "Sedgwick & Murchison définissent Cambrien et Silurien",
-    "d": "Adam Sedgwick et Roderick Murchison publient conjointement la définition des systèmes Cambrien et Silurien à partir des faunes fossiles du Pays de Galles — fondation de la stratigraphie paléozoïque.",
+    "d": "Adam Sedgwick et Roderick Murchison publient conjointement la définition des systèmes Cambrien et Silurien à partir des faunes fossiles du Pays de Galles, fondation de la stratigraphie paléozoïque.",
     "cat": "Stratigraphie"
   },
   {
@@ -68,7 +68,7 @@ var HISTORY = [
   {
     "y": "1840",
     "e": "Agassiz démontre l'existence des âges glaciaires",
-    "d": "Louis Agassiz prouve que de grands glaciers ont recouvert l'Europe — fondation de la glaciologie et de la géologie quaternaire.",
+    "d": "Louis Agassiz prouve que de grands glaciers ont recouvert l'Europe, fondation de la glaciologie et de la géologie quaternaire.",
     "cat": "Glaciologie"
   },
   {
@@ -86,13 +86,13 @@ var HISTORY = [
   {
     "y": "1885",
     "e": "Eduard Suess reconstruit la Téthys et le Gondwana",
-    "d": "Dans <em>Das Antlitz der Erde</em> (à partir de 1885), Suess reconstitue les paléogéographies (dont le concept de « Gondwana-Land ») sans connaître la tectonique des plaques — précurseur remarquable de Wegener. Il proposera le terme « Téthys » en 1893.",
+    "d": "Dans <em>Das Antlitz der Erde</em> (à partir de 1885), Suess reconstitue les paléogéographies (dont le concept de « Gondwana-Land ») sans connaître la tectonique des plaques, précurseur remarquable de Wegener. Il proposera le terme « Téthys » en 1893.",
     "cat": "Paléontologie"
   },
   {
     "y": "1896",
     "e": "Becquerel découvre la radioactivité",
-    "d": "Henri Becquerel découvre la radioactivité naturelle — ouvre la voie à la géochronologie radiométrique et explique la chaleur interne de la Terre.",
+    "d": "Henri Becquerel découvre la radioactivité naturelle, ce qui ouvre la voie à la géochronologie radiométrique et explique la chaleur interne de la Terre.",
     "cat": "Chronologie"
   },
   {
@@ -110,7 +110,7 @@ var HISTORY = [
   {
     "y": "1912",
     "e": "Wegener propose la dérive des continents",
-    "d": "Alfred Wegener formule l'hypothèse de la dérive des continents à partir de la correspondance des côtes, des fossiles et des faunes — rejeté par l'absence de mécanisme.",
+    "d": "Alfred Wegener formule l'hypothèse de la dérive des continents à partir de la correspondance des côtes, des fossiles et des faunes, rejeté par l'absence de mécanisme.",
     "cat": "Tectonique"
   },
   {
@@ -122,7 +122,7 @@ var HISTORY = [
   {
     "y": "1928",
     "e": "Holmes propose la convection mantellique",
-    "d": "Arthur Holmes propose les cellules de convection du manteau comme moteur de la dérive des continents — anticipant la tectonique des plaques de 35 ans.",
+    "d": "Arthur Holmes propose les cellules de convection du manteau comme moteur de la dérive des continents, anticipant la tectonique des plaques de 35 ans.",
     "cat": "Tectonique"
   },
   {
@@ -134,19 +134,19 @@ var HISTORY = [
   {
     "y": "1956",
     "e": "Patterson date la Terre à 4,55 Ga",
-    "d": "Clair Patterson utilise la méthode Pb-Pb sur des météorites chondritiques pour obtenir l'âge de 4,55 ± 0,07 Ga — valeur encore en usage.",
+    "d": "Clair Patterson utilise la méthode Pb-Pb sur des météorites chondritiques pour obtenir l'âge de 4,55 ± 0,07 Ga, valeur encore en usage.",
     "cat": "Chronologie"
   },
   {
     "y": "1960",
     "e": "Hess propose l'expansion des fonds océaniques",
-    "d": "Harry Hess suggère que les dorsales sont des zones d'accrétion où remonte du manteau, repoussant les plaques — confirmé en 1963.",
+    "d": "Harry Hess suggère que les dorsales sont des zones d'accrétion où remonte du manteau, repoussant les plaques, confirmé en 1963.",
     "cat": "Tectonique"
   },
   {
     "y": "1963",
     "e": "Vine, Matthews & Morley : anomalies magnétiques",
-    "d": "Les anomalies magnétiques symétriques de part et d'autre des dorsales prouvent l'expansion des fonds océaniques — preuve décisive de la tectonique des plaques.",
+    "d": "Les anomalies magnétiques symétriques de part et d'autre des dorsales prouvent l'expansion des fonds océaniques, preuve décisive de la tectonique des plaques.",
     "cat": "Tectonique"
   },
   {
@@ -170,7 +170,7 @@ var HISTORY = [
   {
     "y": "1991",
     "e": "Confirmation du cratère de Chicxulub",
-    "d": "Forages offshore confirment l'existence d'un cratère de 180 km au Yucatan (Mexique), âgé de 66 Ma — source de l'impact K-Pg.",
+    "d": "Forages offshore confirment l'existence d'un cratère de 180 km au Yucatan (Mexique), âgé de 66 Ma, source de l'impact K-Pg.",
     "cat": "Paléontologie"
   },
   {
@@ -194,7 +194,7 @@ var HISTORY = [
   {
     "y": "2017",
     "e": "Fossiles à 3,77 Ga (Nuvvuagittuq)",
-    "d": "Possibles traces de vie dans des roches hydrothermales du Québec datées à 3,77-4,28 Ga — parmi les plus anciens biosignatures connus, débattus.",
+    "d": "Possibles traces de vie dans des roches hydrothermales du Québec datées à 3,77-4,28 Ga : parmi les plus anciens biosignatures connus, débattus.",
     "cat": "Paléontologie"
   },
   {

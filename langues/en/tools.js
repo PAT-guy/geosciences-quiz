@@ -5,7 +5,7 @@ window.TOOLS_EN = [
     "tools": [
       {
         "n": "QGIS",
-        "desc": "Leading open source GIS — mapping, spatial analysis, geological plugins",
+        "desc": "Leading open source GIS: mapping, spatial analysis, geological plugins",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Beginner",
@@ -13,7 +13,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "SAGA GIS",
-        "desc": "Advanced spatial analysis and DEM processing — ideal for geomorphology",
+        "desc": "Advanced spatial analysis and DEM processing, ideal for geomorphology",
         "free": true,
         "os": "Win/Linux",
         "level": "Intermediate",
@@ -37,7 +37,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "OpenLayers / Leaflet",
-        "desc": "Interactive web mapping — for embedding geological maps online",
+        "desc": "Interactive web mapping, for embedding geological maps online",
         "free": true,
         "os": "Web",
         "level": "Advanced",
@@ -59,7 +59,7 @@ window.TOOLS_EN = [
     "tools": [
       {
         "n": "Leapfrog Geo (viewer)",
-        "desc": "3D viewer for Leapfrog geological models — free viewer, paid editing",
+        "desc": "3D viewer for Leapfrog geological models, free viewer, paid editing",
         "free": true,
         "os": "Win/Mac",
         "level": "Intermediate",
@@ -67,7 +67,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "GeoModeller (demo)",
-        "desc": "3D potential-field geological modeling — BRGM demo version available",
+        "desc": "3D potential-field geological modeling, BRGM demo version available",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Advanced",
@@ -75,7 +75,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "ParaView",
-        "desc": "Open source 3D scientific visualization — numerical models, FEM meshes",
+        "desc": "Open source 3D scientific visualization: numerical models, FEM meshes",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Advanced",
@@ -83,7 +83,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "Move (Petex)",
-        "desc": "Structural modeling and cross-section balancing — free for academic use",
+        "desc": "Structural modeling and cross-section balancing, free for academic use",
         "free": true,
         "os": "Win",
         "level": "Advanced",
@@ -91,7 +91,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "OpenDTect",
-        "desc": "Open source 3D seismic interpretation — powerful community version",
+        "desc": "Open source 3D seismic interpretation, powerful community version",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Advanced",
@@ -105,7 +105,7 @@ window.TOOLS_EN = [
     "tools": [
       {
         "n": "MODFLOW / MODFLOW 6",
-        "desc": "Groundwater flow modeling — USGS reference standard, open source",
+        "desc": "Groundwater flow modeling: USGS reference standard, open source",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Advanced",
@@ -113,7 +113,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "PHREEQC",
-        "desc": "Aqueous speciation and geochemical reactions — hydrochemistry modeling",
+        "desc": "Aqueous speciation and geochemical reactions, hydrochemistry modeling",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Advanced",
@@ -151,7 +151,7 @@ window.TOOLS_EN = [
     "tools": [
       {
         "n": "SeisWare",
-        "desc": "Petroleum seismic interpretation — paid software, discounted academic version available",
+        "desc": "Petroleum seismic interpretation: paid software, discounted academic version available",
         "free": false,
         "os": "Win",
         "level": "Advanced",
@@ -167,7 +167,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "ObsPy",
-        "desc": "Python library for seismological data processing — reference toolkit",
+        "desc": "Python library for seismological data processing, reference toolkit",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Advanced",
@@ -175,7 +175,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "OpenQuake Engine",
-        "desc": "Probabilistic seismic hazard and risk assessment (PSHA) — GEM Foundation",
+        "desc": "Probabilistic seismic hazard and risk assessment (PSHA), GEM Foundation",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Advanced",
@@ -205,7 +205,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "GCDkit",
-        "desc": "Geochemical data processing and visualization in R — academic reference",
+        "desc": "Geochemical data processing and visualization in R, academic reference",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Advanced",
@@ -229,7 +229,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "IsoplotR",
-        "desc": "Isotopic geochronology in R — U-Pb, Rb-Sr, Lu-Hf, Sm-Nd",
+        "desc": "Isotopic geochronology in R: U-Pb, Rb-Sr, Lu-Hf, Sm-Nd",
         "free": true,
         "os": "Win/Mac/Linux/Web",
         "level": "Advanced",
@@ -243,7 +243,7 @@ window.TOOLS_EN = [
     "tools": [
       {
         "n": "Google Earth Engine",
-        "desc": "Large-scale cloud processing of satellite data — free for academic use",
+        "desc": "Large-scale cloud processing of satellite data, free for academic use",
         "free": true,
         "os": "Web",
         "level": "Intermediate",
@@ -259,7 +259,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "ENVI (Harris)",
-        "desc": "Reference software for hyperspectral remote sensing — academic version",
+        "desc": "Reference software for hyperspectral remote sensing, academic version",
         "free": false,
         "os": "Win/Mac/Linux",
         "level": "Advanced",
@@ -267,7 +267,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "Agisoft Metashape",
-        "desc": "SfM photogrammetry for DEM and orthophoto generation — industry standard",
+        "desc": "SfM photogrammetry for DEM and orthophoto generation, industry standard",
         "free": false,
         "os": "Win/Mac/Linux",
         "level": "Intermediate",
@@ -275,7 +275,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "CloudCompare",
-        "desc": "Processing of LiDAR and photogrammetric point clouds — open source",
+        "desc": "Processing of LiDAR and photogrammetric point clouds, open source",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Intermediate",
@@ -289,7 +289,7 @@ window.TOOLS_EN = [
     "tools": [
       {
         "n": "Python + GeoPandas",
-        "desc": "Vector geospatial data analysis in Python — professional standard",
+        "desc": "Vector geospatial data analysis in Python, professional standard",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Intermediate",
@@ -297,7 +297,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "Jupyter Notebooks",
-        "desc": "Interactive Python/R environment for geoscience analysis — essential",
+        "desc": "Interactive Python/R environment for geoscience analysis, essential",
         "free": true,
         "os": "Win/Mac/Linux/Web",
         "level": "Intermediate",
@@ -305,7 +305,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "R + ggplot2",
-        "desc": "Statistics and visualization for geology — powerful alternative to Python",
+        "desc": "Statistics and visualization for geology, powerful alternative to Python",
         "free": true,
         "os": "Win/Mac/Linux",
         "level": "Intermediate",
@@ -313,7 +313,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "Stereonet (Allmendinger)",
-        "desc": "Stereographic projection of structural data — world reference",
+        "desc": "Stereographic projection of structural data, world reference",
         "free": true,
         "os": "Win/Mac",
         "level": "Beginner",
@@ -321,7 +321,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "Leapfrog Works / Edge",
-        "desc": "3D geotechnical and environmental modeling — market leader",
+        "desc": "3D geotechnical and environmental modeling, market leader",
         "free": false,
         "os": "Win/Mac",
         "level": "Advanced",
@@ -335,7 +335,7 @@ window.TOOLS_EN = [
     "tools": [
       {
         "n": "FieldMove Clino (Petex)",
-        "desc": "Structural measurements, logs and field observations on iOS/Android — industry standard",
+        "desc": "Structural measurements, logs and field observations on iOS/Android, industry standard",
         "free": false,
         "os": "iOS/Android",
         "level": "Beginner",
@@ -351,7 +351,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "StraboSpot",
-        "desc": "Structural geological mapping on iOS/Android — ICDP/NSF project",
+        "desc": "Structural geological mapping on iOS/Android, ICDP/NSF project",
         "free": true,
         "os": "iOS/Android",
         "level": "Intermediate",
@@ -367,7 +367,7 @@ window.TOOLS_EN = [
       },
       {
         "n": "Géoportail (IGN)",
-        "desc": "Topographic and geological maps of France — official IGN app",
+        "desc": "Topographic and geological maps of France, official IGN app",
         "free": true,
         "os": "iOS/Android/Web",
         "level": "Beginner",

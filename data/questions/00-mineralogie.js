@@ -22,7 +22,7 @@ QDB[0] = {
         "La fluorite"
       ],
       "c": 1,
-      "e": "Le talc a une dureté de 1 — rayable par l'ongle. Le plus tendre connu."
+      "e": "Le talc a une dureté de 1, rayable par l'ongle. Le plus tendre connu."
     },
     {
       "uid": "fr-00-003",

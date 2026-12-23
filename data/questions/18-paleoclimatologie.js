@@ -482,7 +482,7 @@ QDB[18] = {
         "L’insolation hivernale à l’équateur, contrôlée par l’excentricité de l’orbite"
       ],
       "c": 1,
-      "e": "Des étés froids à 65°N ne font pas fondre la neige hivernale, permettant l'accumulation de glace — théorie d'Adhémar/Milankovitch."
+      "e": "Des étés froids à 65°N ne font pas fondre la neige hivernale, permettant l'accumulation de glace, théorie d'Adhémar/Milankovitch."
     },
     {
       "uid": "fr-18-041",
@@ -774,7 +774,7 @@ QDB[18] = {
         "Le cycle glaciaire de ~100 ka est plus long que l’archive des carottes de glace antarctiques"
       ],
       "c": 0,
-      "e": "L'excentricité module très peu l'insolation reçue par la Terre comparée à l'obliquité ou la précession, ce qui rend disproportionnée la réponse climatique dominante à 100 ka observée depuis la transition Mid-Pléistocène — un problème encore débattu."
+      "e": "L'excentricité module très peu l'insolation reçue par la Terre comparée à l'obliquité ou la précession, ce qui rend disproportionnée la réponse climatique dominante à 100 ka observée depuis la transition Mid-Pléistocène : un problème encore débattu."
     },
     {
       "uid": "fr-18-065",
@@ -798,7 +798,7 @@ QDB[18] = {
         "L'âge absolu du sédiment analysé, déterminé radiométriquement"
       ],
       "c": 0,
-      "e": "Le δD des cires foliaires reflète, avec un décalage biosynthétique connu, celui de l'eau utilisée par la plante, elle-même liée à la source et à l'intensité des précipitations — un proxy précieux d'hydroclimat passé."
+      "e": "Le δD des cires foliaires reflète, avec un décalage biosynthétique connu, celui de l'eau utilisée par la plante, elle-même liée à la source et à l'intensité des précipitations : un proxy précieux d'hydroclimat passé."
     },
     {
       "uid": "fr-18-067",
@@ -966,7 +966,7 @@ QDB[18] = {
         "Une modification mesurable et durable de l'axe de rotation propre de la Terre"
       ],
       "c": 1,
-      "e": "Svensmark (1997) propose que les GCR ionisent l'atmosphère, favorisant la nucléation des aérosols et l'augmentation de la couverture nuageuse — corrélation observée mais mécanisme débattu."
+      "e": "Svensmark (1997) propose que les GCR ionisent l'atmosphère, favorisant la nucléation des aérosols et l'augmentation de la couverture nuageuse, corrélation observée mais mécanisme débattu."
     }
   ]
 };

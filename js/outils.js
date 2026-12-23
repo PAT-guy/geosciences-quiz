@@ -17,7 +17,7 @@ function renderTools() {
       tools: [
         {
           n: "QGIS",
-          desc: "SIG open source de référence — cartographie, analyse spatiale, plugins géologiques",
+          desc: "SIG open source de référence : cartographie, analyse spatiale, plugins géologiques",
           free: true,
           os: "Win/Mac/Linux",
           level: "Débutant",
@@ -25,7 +25,7 @@ function renderTools() {
         },
         {
           n: "SAGA GIS",
-          desc: "Analyse spatiale avancée et traitement de MNT — idéal pour la géomorphologie",
+          desc: "Analyse spatiale avancée et traitement de MNT, idéal pour la géomorphologie",
           free: true,
           os: "Win/Linux",
           level: "Intermédiaire",
@@ -49,7 +49,7 @@ function renderTools() {
         },
         {
           n: "OpenLayers / Leaflet",
-          desc: "Cartographie web interactive — pour intégrer des cartes géologiques en ligne",
+          desc: "Cartographie web interactive, pour intégrer des cartes géologiques en ligne",
           free: true,
           os: "Web",
           level: "Avancé",
@@ -71,7 +71,7 @@ function renderTools() {
       tools: [
         {
           n: "Leapfrog Geo (viewer)",
-          desc: "Visionneuse 3D des modèles géologiques Leapfrog — viewer gratuit, édition payante",
+          desc: "Visionneuse 3D des modèles géologiques Leapfrog : viewer gratuit, édition payante",
           free: true,
           os: "Win/Mac",
           level: "Intermédiaire",
@@ -79,7 +79,7 @@ function renderTools() {
         },
         {
           n: "GeoModeller (demo)",
-          desc: "Modélisation géologique 3D par potentiel — version démo BRGM disponible",
+          desc: "Modélisation géologique 3D par potentiel, version démo BRGM disponible",
           free: true,
           os: "Win/Mac/Linux",
           level: "Avancé",
@@ -87,7 +87,7 @@ function renderTools() {
         },
         {
           n: "ParaView",
-          desc: "Visualisation scientifique 3D open source — modèles numériques, maillages FEM",
+          desc: "Visualisation scientifique 3D open source : modèles numériques, maillages FEM",
           free: true,
           os: "Win/Mac/Linux",
           level: "Avancé",
@@ -95,7 +95,7 @@ function renderTools() {
         },
         {
           n: "Move (Petex)",
-          desc: "Modélisation structurale et équilibrage de coupes — gratuit pour l'académique",
+          desc: "Modélisation structurale et équilibrage de coupes, gratuit pour l'académique",
           free: true,
           os: "Win",
           level: "Avancé",
@@ -103,7 +103,7 @@ function renderTools() {
         },
         {
           n: "OpenDTect",
-          desc: "Interprétation sismique 3D open source — version communautaire puissante",
+          desc: "Interprétation sismique 3D open source, version communautaire puissante",
           free: true,
           os: "Win/Mac/Linux",
           level: "Avancé",
@@ -117,7 +117,7 @@ function renderTools() {
       tools: [
         {
           n: "MODFLOW / MODFLOW 6",
-          desc: "Modélisation des écoulements souterrains — référence USGS, open source",
+          desc: "Modélisation des écoulements souterrains : référence USGS, open source",
           free: true,
           os: "Win/Mac/Linux",
           level: "Avancé",
@@ -125,7 +125,7 @@ function renderTools() {
         },
         {
           n: "PHREEQC",
-          desc: "Spéciation et réactions géochimiques en solution — modélisation hydrochimique",
+          desc: "Spéciation et réactions géochimiques en solution, modélisation hydrochimique",
           free: true,
           os: "Win/Mac/Linux",
           level: "Avancé",
@@ -163,7 +163,7 @@ function renderTools() {
       tools: [
         {
           n: "SeisWare",
-          desc: "Interprétation sismique pétrolière — logiciel payant, version académique à tarif réduit disponible",
+          desc: "Interprétation sismique pétrolière : logiciel payant, version académique à tarif réduit disponible",
           free: false,
           os: "Win",
           level: "Avancé",
@@ -179,7 +179,7 @@ function renderTools() {
         },
         {
           n: "ObsPy",
-          desc: "Python pour le traitement des données sismologiques — bibliothèque de référence",
+          desc: "Python pour le traitement des données sismologiques, bibliothèque de référence",
           free: true,
           os: "Win/Mac/Linux",
           level: "Avancé",
@@ -187,7 +187,7 @@ function renderTools() {
         },
         {
           n: "OpenQuake Engine",
-          desc: "Calcul d'aléa et risque sismique probabiliste (PSHA) — GEM Foundation",
+          desc: "Calcul d'aléa et risque sismique probabiliste (PSHA), GEM Foundation",
           free: true,
           os: "Win/Mac/Linux",
           level: "Avancé",
@@ -217,7 +217,7 @@ function renderTools() {
         },
         {
           n: "GCDkit",
-          desc: "Traitement et visualisation de données géochimiques en R — référence académique",
+          desc: "Traitement et visualisation de données géochimiques en R, référence académique",
           free: true,
           os: "Win/Mac/Linux",
           level: "Avancé",
@@ -241,7 +241,7 @@ function renderTools() {
         },
         {
           n: "IsoplotR",
-          desc: "Géochronologie isotopique en R — U-Pb, Rb-Sr, Lu-Hf, Sm-Nd",
+          desc: "Géochronologie isotopique en R : U-Pb, Rb-Sr, Lu-Hf, Sm-Nd",
           free: true,
           os: "Win/Mac/Linux/Web",
           level: "Avancé",
@@ -255,7 +255,7 @@ function renderTools() {
       tools: [
         {
           n: "Google Earth Engine",
-          desc: "Traitement de données satellites à grande échelle dans le cloud — gratuit académique",
+          desc: "Traitement de données satellites à grande échelle dans le cloud, gratuit académique",
           free: true,
           os: "Web",
           level: "Intermédiaire",
@@ -271,7 +271,7 @@ function renderTools() {
         },
         {
           n: "ENVI (Harris)",
-          desc: "Logiciel de référence en télédétection hyperspectrale — version académique",
+          desc: "Logiciel de référence en télédétection hyperspectrale, version académique",
           free: false,
           os: "Win/Mac/Linux",
           level: "Avancé",
@@ -279,7 +279,7 @@ function renderTools() {
         },
         {
           n: "Agisoft Metashape",
-          desc: "Photogrammétrie SfM pour la création de MNT et orthophotos — standard industrie",
+          desc: "Photogrammétrie SfM pour la création de MNT et orthophotos, standard industrie",
           free: false,
           os: "Win/Mac/Linux",
           level: "Intermédiaire",
@@ -287,7 +287,7 @@ function renderTools() {
         },
         {
           n: "CloudCompare",
-          desc: "Traitement de nuages de points LiDAR et photogrammétriques — open source",
+          desc: "Traitement de nuages de points LiDAR et photogrammétriques, open source",
           free: true,
           os: "Win/Mac/Linux",
           level: "Intermédiaire",
@@ -301,7 +301,7 @@ function renderTools() {
       tools: [
         {
           n: "Python + GeoPandas",
-          desc: "Analyse de données géospatiales vectorielles en Python — standard professionnel",
+          desc: "Analyse de données géospatiales vectorielles en Python, standard professionnel",
           free: true,
           os: "Win/Mac/Linux",
           level: "Intermédiaire",
@@ -309,7 +309,7 @@ function renderTools() {
         },
         {
           n: "Jupyter Notebooks",
-          desc: "Environnement interactif Python/R pour l'analyse géoscientifique — indispensable",
+          desc: "Environnement interactif Python/R pour l'analyse géoscientifique, indispensable",
           free: true,
           os: "Win/Mac/Linux/Web",
           level: "Intermédiaire",
@@ -317,7 +317,7 @@ function renderTools() {
         },
         {
           n: "R + ggplot2",
-          desc: "Statistiques et visualisation pour la géologie — alternative puissante à Python",
+          desc: "Statistiques et visualisation pour la géologie, alternative puissante à Python",
           free: true,
           os: "Win/Mac/Linux",
           level: "Intermédiaire",
@@ -325,7 +325,7 @@ function renderTools() {
         },
         {
           n: "Stereonet (Allmendinger)",
-          desc: "Projection stéréographique des données structurales — référence mondiale",
+          desc: "Projection stéréographique des données structurales, référence mondiale",
           free: true,
           os: "Win/Mac",
           level: "Débutant",
@@ -333,7 +333,7 @@ function renderTools() {
         },
         {
           n: "Leapfrog Works / Edge",
-          desc: "Modélisation géotechnique et environnementale 3D — leader du marché",
+          desc: "Modélisation géotechnique et environnementale 3D, leader du marché",
           free: false,
           os: "Win/Mac",
           level: "Avancé",
@@ -347,7 +347,7 @@ function renderTools() {
       tools: [
         {
           n: "FieldMove Clino (Petex)",
-          desc: "Mesures structurales, logs et observations sur iOS/Android — standard industrie",
+          desc: "Mesures structurales, logs et observations sur iOS/Android, standard industrie",
           free: false,
           os: "iOS/Android",
           level: "Débutant",
@@ -363,7 +363,7 @@ function renderTools() {
         },
         {
           n: "StraboSpot",
-          desc: "Cartographie géologique structurale sur iOS/Android — projet ICDP/NSF",
+          desc: "Cartographie géologique structurale sur iOS/Android, projet ICDP/NSF",
           free: true,
           os: "iOS/Android",
           level: "Intermédiaire",
@@ -379,7 +379,7 @@ function renderTools() {
         },
         {
           n: "Géoportail (IGN)",
-          desc: "Cartes topographiques et géologiques France — application officielle IGN",
+          desc: "Cartes topographiques et géologiques France, application officielle IGN",
           free: true,
           os: "iOS/Android/Web",
           level: "Débutant",

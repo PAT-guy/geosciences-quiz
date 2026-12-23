@@ -22,7 +22,7 @@ QDB[15] = {
         "Un séisme d'origine volcanique déclenché par la remontée soudaine du magma dans le conduit éruptif"
       ],
       "c": 1,
-      "e": "Les lahars (ex. Nevado del Ruiz 1985 : environ 23 000 morts) suivent les vallées fluviales sur plusieurs dizaines de kilomètres — déclenchés par la fonte de neige lors d'une éruption ou par des pluies torrentielles sur les cendres."
+      "e": "Les lahars (ex. Nevado del Ruiz 1985 : environ 23 000 morts) suivent les vallées fluviales sur plusieurs dizaines de kilomètres, déclenchés par la fonte de neige lors d'une éruption ou par des pluies torrentielles sur les cendres."
     },
     {
       "uid": "fr-15-007",
@@ -34,7 +34,7 @@ QDB[15] = {
         "Des lahars importants, déclenchés par la fonte rapide de la neige sommitale"
       ],
       "c": 0,
-      "e": "Les volcans boucliers hawaiiens (point chaud) émettent des basaltes à faible viscosité — la lave coule lentement, représentant un risque principalement pour les biens. Précision : Des laves basaltiques très fluides (coulées), avec peu d'explosivité et des émissions de SO₂."
+      "e": "Les volcans boucliers hawaiiens (point chaud) émettent des basaltes à faible viscosité : la lave coule lentement, représentant un risque principalement pour les biens. Précision : Des laves basaltiques très fluides (coulées), avec peu d'explosivité et des émissions de SO₂."
     },
     {
       "uid": "fr-15-012",
@@ -82,7 +82,7 @@ QDB[15] = {
         "Des coulées de lave fluides et très étendues"
       ],
       "c": 1,
-      "e": "Le 8 mai 1902, une nuée ardente a détruit Saint-Pierre en quelques minutes, faisant environ 28 000 à 30 000 morts — événement fondateur de la volcanologie moderne."
+      "e": "Le 8 mai 1902, une nuée ardente a détruit Saint-Pierre en quelques minutes, faisant environ 28 000 à 30 000 morts, événement fondateur de la volcanologie moderne."
     },
     {
       "uid": "fr-15-019",
@@ -94,7 +94,7 @@ QDB[15] = {
         "Les marées océaniques, dont l’attraction affecte les pentes continentales"
       ],
       "c": 0,
-      "e": "L'infiltration d'eau de pluie augmente la pression interstitielle et réduit la résistance au cisaillement du sol — c'est, avec les séismes, le principal déclencheur des glissements."
+      "e": "L'infiltration d'eau de pluie augmente la pression interstitielle et réduit la résistance au cisaillement du sol : c'est, avec les séismes, le principal déclencheur des glissements."
     },
     {
       "uid": "fr-15-020",
@@ -156,7 +156,7 @@ QDB[15] = {
         "Des plans réglementant l’aménagement en fonction des risques"
       ],
       "c": 3,
-      "e": "Les PPRN ont force de servitude d'utilité publique — ils s'imposent aux PLU et peuvent interdire toute construction en zone rouge ou imposer des prescriptions en zone bleue."
+      "e": "Les PPRN ont force de servitude d'utilité publique ; ils s'imposent aux PLU et peuvent interdire toute construction en zone rouge ou imposer des prescriptions en zone bleue."
     },
     {
       "uid": "fr-15-006",
@@ -252,7 +252,7 @@ QDB[15] = {
         "Le retrait de fluides du sous-sol, entraînant une compaction et une subsidence de la roche réservoir"
       ],
       "c": 1,
-      "e": "Les séismes induits (M < 3 typiquement, parfois M > 4) résultent de la réactivation de failles par modification des pressions effectives — réglementation croissante."
+      "e": "Les séismes induits (M < 3 typiquement, parfois M > 4) résultent de la réactivation de failles par modification des pressions effectives, réglementation croissante."
     },
     {
       "uid": "fr-15-024",
@@ -264,7 +264,7 @@ QDB[15] = {
         "Environ 50 km"
       ],
       "c": 2,
-      "e": "La zone de Benioff s'étend jusqu'à ~700 km — les séismes profonds (> 300 km) sont rares mais importants pour cartographier la géométrie des plaques subductées."
+      "e": "La zone de Benioff s'étend jusqu'à ~700 km : les séismes profonds (> 300 km) sont rares mais importants pour cartographier la géométrie des plaques subductées."
     },
     {
       "uid": "fr-15-025",
@@ -276,7 +276,7 @@ QDB[15] = {
         "La probabilité d'occurrence d'un aléa naturel sur un territoire et une durée donnés"
       ],
       "c": 2,
-      "e": "La résilience (Holling 1973) va au-delà de la résistance — elle inclut l'absorption, l'adaptation et la transformation du système post-catastrophe (Sendai Framework)."
+      "e": "La résilience (Holling 1973) va au-delà de la résistance ; elle inclut l'absorption, l'adaptation et la transformation du système post-catastrophe (Sendai Framework)."
     },
     {
       "uid": "fr-15-026",
@@ -312,7 +312,7 @@ QDB[15] = {
         "Attribuer les causes et adapter réglementation et estimation de l’aléa"
       ],
       "c": 3,
-      "e": "Les tribunaux reconnaissent de plus en plus la responsabilité des opérateurs pour la sismicité induite — les systèmes de feux de signalisation sismique (traffic light protocol) tentent de limiter les magnitudes maximales."
+      "e": "Les tribunaux reconnaissent de plus en plus la responsabilité des opérateurs pour la sismicité induite : les systèmes de feux de signalisation sismique (traffic light protocol) tentent de limiter les magnitudes maximales."
     }
   ],
   "2": [
@@ -326,7 +326,7 @@ QDB[15] = {
         "Le volume, la vitesse et le mode de déplacement"
       ],
       "c": 3,
-      "e": "Ces mouvements gravitaires ont des caractéristiques cinématiques et des zones d'impact différentes — distincts pour la cartographie d'aléa et le dimensionnement des protections."
+      "e": "Ces mouvements gravitaires ont des caractéristiques cinématiques et des zones d'impact différentes ; ils sont distincts pour la cartographie d'aléa et le dimensionnement des protections."
     },
     {
       "uid": "fr-15-009",
@@ -350,7 +350,7 @@ QDB[15] = {
         "Une sensibilité exclusive aux ondes de surface, ignorant les ondes de volume P et S"
       ],
       "c": 1,
-      "e": "ML sature pour les grands séismes car elle repose sur l'amplitude maximale d'un sismogramme, qui cesse de croître proportionnellement à l'énergie réelle au-delà d'une certaine taille de rupture — d'où le recours à Mw."
+      "e": "ML sature pour les grands séismes car elle repose sur l'amplitude maximale d'un sismogramme, qui cesse de croître proportionnellement à l'énergie réelle au-delà d'une certaine taille de rupture, d'où le recours à Mw."
     },
     {
       "uid": "fr-15-030",
@@ -386,7 +386,7 @@ QDB[15] = {
         "L'érosion mécanique directe des particules fines par l'écoulement de l'eau pompée"
       ],
       "c": 1,
-      "e": "Selon le principe de contrainte effective de Terzaghi, la baisse de pression interstitielle transfère une charge accrue au squelette solide, qui se compacte — cas documentés à Mexico ou Venise."
+      "e": "Selon le principe de contrainte effective de Terzaghi, la baisse de pression interstitielle transfère une charge accrue au squelette solide, qui se compacte, cas documentés à Mexico ou Venise."
     },
     {
       "uid": "fr-15-033",
@@ -482,7 +482,7 @@ QDB[15] = {
         "La sensibilité des argiles aux variations de teneur en eau"
       ],
       "c": 3,
-      "e": "LL, LP et IP (indice de plasticité) caractérisent le comportement des sols fins — un IP élevé indique un sol très plastique et potentiellement instable lors de la saturation."
+      "e": "LL, LP et IP (indice de plasticité) caractérisent le comportement des sols fins : un IP élevé indique un sol très plastique et potentiellement instable lors de la saturation."
     },
     {
       "uid": "fr-15-041",
@@ -494,7 +494,7 @@ QDB[15] = {
         "Les données météorologiques principalement, notamment la pression atmosphérique et la direction du vent local"
       ],
       "c": 2,
-      "e": "Les précurseurs éruptifs combinent tremors harmoniques, déflation/inflation (GPS), flux de SO₂ et variations géochimiques — leur intégration permet des alertes précoces."
+      "e": "Les précurseurs éruptifs combinent tremors harmoniques, déflation/inflation (GPS), flux de SO₂ et variations géochimiques ; leur intégration permet des alertes précoces."
     },
     {
       "uid": "fr-15-042",
@@ -592,7 +592,7 @@ QDB[15] = {
         "Le coût de reconstruction d'un bâtiment après séisme, en pourcentage de sa valeur initiale"
       ],
       "c": 0,
-      "e": "Les courbes de fragilité relient statistiquement l'intensité du mouvement sismique (PGA, spectre) à la probabilité de dépassement de différents états de dommage — outil central des méthodes HAZUS et des études de vulnérabilité."
+      "e": "Les courbes de fragilité relient statistiquement l'intensité du mouvement sismique (PGA, spectre) à la probabilité de dépassement de différents états de dommage, outil central des méthodes HAZUS et des études de vulnérabilité."
     },
     {
       "uid": "fr-15-050",
@@ -616,7 +616,7 @@ QDB[15] = {
         "La prime annuelle versée par l’assuré en zone exposée"
       ],
       "c": 1,
-      "e": "La PML sert de référence pour le dimensionnement des ouvrages critiques et la tarification en réassurance — elle correspond à un scénario de sollicitation extrême associé à une période de retour donnée, non à une moyenne."
+      "e": "La PML sert de référence pour le dimensionnement des ouvrages critiques et la tarification en réassurance ; elle correspond à un scénario de sollicitation extrême associé à une période de retour donnée, non à une moyenne."
     },
     {
       "uid": "fr-15-052",
@@ -664,7 +664,7 @@ QDB[15] = {
         "Une contamination due à une éruption voisine"
       ],
       "c": 1,
-      "e": "Le séisme de Tohoku (2011) a généré un tsunami dépassant la hauteur de protection prévue pour le site, noyant les générateurs de secours et provoquant la perte du refroidissement — cas d'école de sous-estimation de l'aléa de dimensionnement."
+      "e": "Le séisme de Tohoku (2011) a généré un tsunami dépassant la hauteur de protection prévue pour le site, noyant les générateurs de secours et provoquant la perte du refroidissement, cas d'école de sous-estimation de l'aléa de dimensionnement."
     },
     {
       "uid": "fr-15-056",
@@ -760,7 +760,7 @@ QDB[15] = {
         "Les probabilités conditionnelles des scénarios et de leurs conséquences"
       ],
       "c": 3,
-      "e": "L'event tree (Sparks et al.) décompose l'incertitude sur le comportement éruptif en branches probabilistes — utilisé à Vésuve, Etna, Merapi pour la planification d'urgence."
+      "e": "L'event tree (Sparks et al.) décompose l'incertitude sur le comportement éruptif en branches probabilistes : utilisé à Vésuve, Etna, Merapi pour la planification d'urgence."
     }
   ],
   "4": [
@@ -798,7 +798,7 @@ QDB[15] = {
         "Un séisme continental suivi d’une crue de rivière"
       ],
       "c": 1,
-      "e": "Le séisme de Sanriku (1896), souvent cité comme exemple, a généré un tsunami meurtrier disproportionné par rapport à des secousses relativement modérées, en raison d'une rupture lente près de la fosse — concept formalisé par Kanamori (1972)."
+      "e": "Le séisme de Sanriku (1896), souvent cité comme exemple, a généré un tsunami meurtrier disproportionné par rapport à des secousses relativement modérées, en raison d'une rupture lente près de la fosse, concept formalisé par Kanamori (1972)."
     },
     {
       "uid": "fr-15-067",
@@ -846,7 +846,7 @@ QDB[15] = {
         "Un accident technologique dû à une erreur de conception"
       ],
       "c": 1,
-      "e": "Les événements NaTech combinent un aléa naturel initial (séisme, tsunami, inondation) et une défaillance technologique en cascade — Fukushima (2011) en est le cas le plus étudié dans la littérature scientifique récente."
+      "e": "Les événements NaTech combinent un aléa naturel initial (séisme, tsunami, inondation) et une défaillance technologique en cascade : Fukushima (2011) en est le cas le plus étudié dans la littérature scientifique récente."
     },
     {
       "uid": "fr-15-071",
@@ -882,7 +882,7 @@ QDB[15] = {
         "Supprimer l’incertitude des modèles d’aléa"
       ],
       "c": 1,
-      "e": "Des réseaux de neurones entraînés au pointé de phases (ex. PhaseNet) ont considérablement augmenté la complétude des catalogues sismiques en détectant des micro-séismes indétectables par les méthodes classiques — les données brutes des réseaux restent indispensables."
+      "e": "Des réseaux de neurones entraînés au pointé de phases (ex. PhaseNet) ont considérablement augmenté la complétude des catalogues sismiques en détectant des micro-séismes indétectables par les méthodes classiques : les données brutes des réseaux restent indispensables."
     },
     {
       "uid": "fr-15-074",
@@ -930,7 +930,7 @@ QDB[15] = {
         "Les événements extrêmes suivent une loi normale, centrée sur la moyenne des observations"
       ],
       "c": 1,
-      "e": "Les distributions de Pareto (loi de puissance) des catastrophes naturelles impliquent que les événements rares dominent les dommages totaux — le modèle standard sous-estime le risque."
+      "e": "Les distributions de Pareto (loi de puissance) des catastrophes naturelles impliquent que les événements rares dominent les dommages totaux : le modèle standard sous-estime le risque."
     },
     {
       "uid": "fr-15-078",

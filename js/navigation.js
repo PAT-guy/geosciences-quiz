@@ -11,6 +11,10 @@ let state = {
   stats: { total: 0, correct: 0, streak: 0, bestStreak: 0 },
   daily: { date: "", tid: 0, done: false, streak: 0 },
   goal: "",
+  // Dernier niveau ({tid, lvl}) ou dernière étape de cours ({course, module, section}).
+  last: null,
+  // Jour de la dernière séance terminée.
+  session: "",
 };
 // Renvoie false quand le navigateur refuse l'enregistrement (stockage bloqué ou
 // plein) : l'utilisateur est alors prévenu et peut exporter sa progression.
@@ -25,6 +29,8 @@ function save() {
         stats: state.stats,
         daily: state.daily,
         goal: state.goal,
+        last: state.last,
+        session: state.session,
       }),
     );
   } catch (e) {
@@ -68,6 +74,8 @@ function applySavedData(data) {
     state.waitingErrors = [];
   }
   if (typeof data.goal === "string") state.goal = data.goal;
+  if (typeof data.session === "string") state.session = data.session;
+  if (isRecord(data.last)) state.last = data.last;
   restoreQuestionHistory();
 }
 // Un autre onglet a enregistré : reprendre ses données, sinon le prochain
@@ -273,6 +281,7 @@ function buildHome() {
   buildThemeGrid("themes-grid");
   renderStreakRiskBanner();
   renderGoalWidget();
+  renderResume();
 }
 // Titre d'identité selon le nombre de niveaux validés sur un thème (effet
 // d'identité : "je SUIS Confirmé en X" motive plus qu'un pourcentage brut).

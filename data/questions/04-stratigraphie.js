@@ -226,7 +226,7 @@ QDB[4] = {
         "Les processus anciens obéissaient à des lois physiques différentes des nôtres"
       ],
       "c": 0,
-      "e": "L'actualisme (uniformitarisme) s'oppose au catastrophisme de Cuvier — il a permis de concevoir la profondeur du temps géologique et d'interpréter les roches par analogie avec les processus actuels."
+      "e": "L'actualisme (uniformitarisme) s'oppose au catastrophisme de Cuvier ; il a permis de concevoir la profondeur du temps géologique et d'interpréter les roches par analogie avec les processus actuels."
     },
     {
       "uid": "fr-04-020",
@@ -336,7 +336,7 @@ QDB[4] = {
         "La lithification du sédiment est anormalement rapide après le dépôt"
       ],
       "c": 1,
-      "e": "La condensation se produit sur des surfaces à très faible taux de sédimentation, où plusieurs biozones se superposent en peu d'épaisseur — parfois plusieurs millions d'années de biozones en quelques centimètres."
+      "e": "La condensation se produit sur des surfaces à très faible taux de sédimentation, où plusieurs biozones se superposent en peu d'épaisseur, parfois plusieurs millions d'années de biozones en quelques centimètres."
     },
     {
       "uid": "fr-04-029",
@@ -396,7 +396,7 @@ QDB[4] = {
         "Une glaciation généralisée affectant l'ensemble des hautes latitudes"
       ],
       "c": 1,
-      "e": "Le T-OAE (~183 Ma) est l'un des mieux documentés des événements anoxiques océaniques — il est utilisé comme analogue paléo pour comprendre les crises actuelles d'hypoxie marine."
+      "e": "Le T-OAE (~183 Ma) est l'un des mieux documentés des événements anoxiques océaniques ; il est utilisé comme analogue paléo pour comprendre les crises actuelles d'hypoxie marine."
     },
     {
       "uid": "fr-04-097",
@@ -602,7 +602,7 @@ QDB[4] = {
         "La transition des assemblages édiacariens vers la diversification des animaux à squelette"
       ],
       "c": 3,
-      "e": "Les SSF (Small Shelly Fossils) précèdent de quelques millions d'années l'explosion du Cambrien — la transition est progressive, pas abrupte malgré l'apparence dans les sections condensées."
+      "e": "Les SSF (Small Shelly Fossils) précèdent de quelques millions d'années l'explosion du Cambrien : la transition est progressive, pas abrupte malgré l'apparence dans les sections condensées."
     },
     {
       "uid": "fr-04-051",
@@ -614,7 +614,7 @@ QDB[4] = {
         "Le maximum de transgression, à la transition entre cortèges transgressif et de haut niveau"
       ],
       "c": 3,
-      "e": "La MFS est souvent condensée (black shale riche en matière organique) car l'apport clastique est minimum — c'est un excellent repère stratigraphique corrélable à l'échelle du bassin."
+      "e": "La MFS est souvent condensée (black shale riche en matière organique) car l'apport clastique est minimum : c'est un excellent repère stratigraphique corrélable à l'échelle du bassin."
     },
     {
       "uid": "fr-04-052",
@@ -638,7 +638,7 @@ QDB[4] = {
         "Comparer le rapport isotopique des carbonates à la courbe de référence de l’eau de mer"
       ],
       "c": 3,
-      "e": "La courbe ⁸⁷Sr/⁸⁶Sr marin varie de façon monotone sur certaines périodes — un échantillon de carbonate donne son âge par projection sur cette courbe (base McArthur, 2020)."
+      "e": "La courbe ⁸⁷Sr/⁸⁶Sr marin varie de façon monotone sur certaines périodes : un échantillon de carbonate donne son âge par projection sur cette courbe (base McArthur, 2020)."
     },
     {
       "uid": "fr-04-054",
@@ -654,7 +654,7 @@ QDB[4] = {
     },
     {
       "uid": "fr-04-055",
-      "q": "Le Néoprotérozoïque est subdivisé en Tonien, Cryogénien et Édiacarien — le Cryogénien est important car :",
+      "q": "Le Néoprotérozoïque est subdivisé en Tonien, Cryogénien et Édiacarien : le Cryogénien est important car :",
       "opts": [
         "L’apparition des plantes à fleurs et des premiers mammifères placentaires",
         "Les glaciations sturtienne et marinoenne, d’une extension exceptionnellement vaste",
@@ -662,7 +662,7 @@ QDB[4] = {
         "Il est contemporain de la formation des tout premiers cratons continentaux archéens"
       ],
       "c": 1,
-      "e": "Les glaciations Sturtienne (~717 Ma) et Marinoïenne (~635 Ma) du Cryogénien sont les plus intenses de l'histoire terrestre — leur sortie explosive (effet de serre CO₂ volcanique) est débattue."
+      "e": "Les glaciations Sturtienne (~717 Ma) et Marinoïenne (~635 Ma) du Cryogénien sont les plus intenses de l'histoire terrestre ; leur sortie explosive (effet de serre CO₂ volcanique) est débattue."
     },
     {
       "uid": "fr-04-056",
@@ -674,7 +674,7 @@ QDB[4] = {
         "Les couches sédimentaires sont continues sur l'ensemble de la surface du globe terrestre"
       ],
       "c": 1,
-      "e": "Ce principe permet la corrélation à distance de couches reconnues dans des affleurements séparés — fondement de la cartographie géologique et des corrélations stratigraphiques."
+      "e": "Ce principe permet la corrélation à distance de couches reconnues dans des affleurements séparés, fondement de la cartographie géologique et des corrélations stratigraphiques."
     },
     {
       "uid": "fr-04-057",
@@ -710,7 +710,7 @@ QDB[4] = {
         "Les dépôts sédimentaires de cet âge sont exceptionnellement rares à l'affleurement"
       ],
       "c": 1,
-      "e": "La limite Jurassique-Crétacé (base du Berriasien) reste l'une des dernières limites de stade du Phanérozoïque sans GSSP formellement ratifié par l'ICS — les corrélations s'appuient sur la biostratigraphie des ammonites et des calpionelles, sujette au diachronisme régional."
+      "e": "La limite Jurassique-Crétacé (base du Berriasien) reste l'une des dernières limites de stade du Phanérozoïque sans GSSP formellement ratifié par l'ICS : les corrélations s'appuient sur la biostratigraphie des ammonites et des calpionelles, sujette au diachronisme régional."
     }
   ],
   "3": [
@@ -868,7 +868,7 @@ QDB[4] = {
         "La validité même du concept d'eustatisme comme moteur des séquences sédimentaires"
       ],
       "c": 1,
-      "e": "Les trois écoles de stratigraphie séquentielle (Exxon/Vail, Galloway, Embry) définissent les limites de séquences différemment — chacune est valide dans certains contextes."
+      "e": "Les trois écoles de stratigraphie séquentielle (Exxon/Vail, Galloway, Embry) définissent les limites de séquences différemment : chacune est valide dans certains contextes."
     },
     {
       "uid": "fr-04-073",
@@ -904,7 +904,7 @@ QDB[4] = {
         "Déterminer la composition des fluides piégés dans les réservoirs du bassin"
       ],
       "c": 1,
-      "e": "Les modèles forward (DIONISOS, Sedsim) calibrent les paramètres de transport/dépôt sur les séquences observées — ils prédisent la distribution des corps sableux non forés."
+      "e": "Les modèles forward (DIONISOS, Sedsim) calibrent les paramètres de transport/dépôt sur les séquences observées : ils prédisent la distribution des corps sableux non forés."
     },
     {
       "uid": "fr-04-076",
@@ -916,7 +916,7 @@ QDB[4] = {
         "Les taxons disparaissent d’abord à l’équateur, puis aux pôles, selon un ordre fixe"
       ],
       "c": 1,
-      "e": "Le diachronisme est un problème majeur en biostratigraphie — il faut toujours recouper plusieurs groupes fossiles et méthodes indépendantes pour des corrélations robustes."
+      "e": "Le diachronisme est un problème majeur en biostratigraphie ; il faut toujours recouper plusieurs groupes fossiles et méthodes indépendantes pour des corrélations robustes."
     },
     {
       "uid": "fr-04-077",
@@ -928,7 +928,7 @@ QDB[4] = {
         "La datation K-Ar de glauconies prélevées dans les calcaires de la limite"
       ],
       "c": 0,
-      "e": "La précision de 30 000 ans sur un événement vieux de 252 Ma représente une performance remarquable — elle permet de contraindre la vitesse de l'extinction et son lien avec les trapps de Sibérie."
+      "e": "La précision de 30 000 ans sur un événement vieux de 252 Ma représente une performance remarquable ; elle permet de contraindre la vitesse de l'extinction et son lien avec les trapps de Sibérie."
     },
     {
       "uid": "fr-04-078",
@@ -952,7 +952,7 @@ QDB[4] = {
         "Le cycle complet d’ouverture et de fermeture des océans"
       ],
       "c": 0,
-      "e": "Le débat eustatisme vs tectonique pour les séquences de 3ème ordre est non résolu — l'analyse quantitative du rapport subsidence/eustatisme est nécessaire cas par cas."
+      "e": "Le débat eustatisme vs tectonique pour les séquences de 3ème ordre est non résolu : l'analyse quantitative du rapport subsidence/eustatisme est nécessaire cas par cas."
     }
   ],
   "4": [
@@ -1050,7 +1050,7 @@ QDB[4] = {
         "Des vitesses d’évolution variables exigeant des calibrations indépendantes"
       ],
       "c": 3,
-      "e": "L'horloge moléculaire relaxée (Drummond, Rambaut, 2006, BEAST) intègre des calibrations fossiles multiples et modélise la variation du taux de mutation — elle place souvent les divergences plus tôt que le registre fossile."
+      "e": "L'horloge moléculaire relaxée (Drummond, Rambaut, 2006, BEAST) intègre des calibrations fossiles multiples et modélise la variation du taux de mutation : elle place souvent les divergences plus tôt que le registre fossile."
     },
     {
       "uid": "fr-04-088",
@@ -1062,7 +1062,7 @@ QDB[4] = {
         "Certains dinosaures non aviens ont survécu dix millions d’années après la limite K-Pg"
       ],
       "c": 1,
-      "e": "L'effet Signor-Lipps (sous-échantillonnage des derniers individus d'un taxon avant l'extinction) rend l'extinction apparemment graduelle même si elle est synchrone — problème taphonomique fondamental."
+      "e": "L'effet Signor-Lipps (sous-échantillonnage des derniers individus d'un taxon avant l'extinction) rend l'extinction apparemment graduelle même si elle est synchrone, problème taphonomique fondamental."
     },
     {
       "uid": "fr-04-089",
@@ -1074,7 +1074,7 @@ QDB[4] = {
         "Des téphras volcaniques préservés"
       ],
       "c": 0,
-      "e": "L'excursion de Shuram (la plus négative du δ¹³C marin connu) précède l'explosion du Cambrien — son origine (oxydation de la matière organique dissoute, diagenèse) est vivement débattue."
+      "e": "L'excursion de Shuram (la plus négative du δ¹³C marin connu) précède l'explosion du Cambrien ; son origine (oxydation de la matière organique dissoute, diagenèse) est vivement débattue."
     },
     {
       "uid": "fr-04-090",
@@ -1086,7 +1086,7 @@ QDB[4] = {
         "L’impact météoritique qui aurait éliminé les organismes concurrents"
       ],
       "c": 1,
-      "e": "L'explosion du Cambrien reste l'une des grandes questions de la biologie évolutive — le débat entre facteurs environnementaux (O₂, chimie des océans) et évolutifs (prédation, régulation génétique HOX) est actif."
+      "e": "L'explosion du Cambrien reste l'une des grandes questions de la biologie évolutive : le débat entre facteurs environnementaux (O₂, chimie des océans) et évolutifs (prédation, régulation génétique HOX) est actif."
     },
     {
       "uid": "fr-04-091",
@@ -1098,7 +1098,7 @@ QDB[4] = {
         "Une précision relative de l’ordre de quelques centièmes de pour cent dans les cas favorables"
       ],
       "c": 3,
-      "e": "L'ID-TIMS (Isotope Dilution Thermal Ionization Mass Spectrometry) sur zircon est l'étalon-or de la géochronologie — il a révolutionné la calibration de l'échelle des temps géologiques depuis les années 2000."
+      "e": "L'ID-TIMS (Isotope Dilution Thermal Ionization Mass Spectrometry) sur zircon est l'étalon-or de la géochronologie ; il a révolutionné la calibration de l'échelle des temps géologiques depuis les années 2000."
     },
     {
       "uid": "fr-04-092",
@@ -1146,7 +1146,7 @@ QDB[4] = {
         "Les éruptions identifiées sont postérieures de plusieurs dizaines de millions d’années aux crises"
       ],
       "c": 1,
-      "e": "La LIP d'Ontong Java (la plus grande, ~125 Ma) n'est pas associée à une extinction majeure — soulignant que la géographie des émissions de gaz, la paléocirculation et l'état initial des écosystèmes sont des facteurs déterminants."
+      "e": "La LIP d'Ontong Java (la plus grande, ~125 Ma) n'est pas associée à une extinction majeure, soulignant que la géographie des émissions de gaz, la paléocirculation et l'état initial des écosystèmes sont des facteurs déterminants."
     },
     {
       "uid": "fr-04-096",

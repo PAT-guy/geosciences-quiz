@@ -497,7 +497,7 @@ QDB_EN[17] = {
         "The systematic presence of floating aquatic vegetation detected at the surface"
       ],
       "c": 2,
-      "e": "Smooth water shows near-zero SAR backscatter (specular reflection) — ideal for mapping floods under cloud cover (Sentinel-1, C-band)."
+      "e": "Smooth water shows near-zero SAR backscatter (specular reflection), ideal for mapping floods under cloud cover (Sentinel-1, C-band)."
     },
     {
       "uid": "en-17-051",

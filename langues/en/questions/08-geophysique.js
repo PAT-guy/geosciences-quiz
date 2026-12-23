@@ -88,7 +88,7 @@ QDB_EN[8] = {
         "Calculate the spreading rate of ridges from the symmetric anomaly stripes"
       ],
       "c": 3,
-      "e": "Basalts lock in the orientation of the Earth's magnetic field as they cool at the ridge, recording successive reversals as symmetric stripes of normal/reversed polarity — their width, combined with the reversal timescale, gives the spreading rate."
+      "e": "Basalts lock in the orientation of the Earth's magnetic field as they cool at the ridge, recording successive reversals as symmetric stripes of normal/reversed polarity; their width, combined with the reversal timescale, gives the spreading rate."
     },
     {
       "tid": 8,
@@ -118,7 +118,7 @@ QDB_EN[8] = {
         "They cannot be measured by modern seismometers because their amplitude is too low"
       ],
       "c": 1,
-      "e": "Surface waves: Rayleigh (elliptical motion) and Love (horizontal transverse motion). Slower than body waves but of large amplitude — destructive."
+      "e": "Surface waves: Rayleigh (elliptical motion) and Love (horizontal transverse motion). Slower than body waves but of large amplitude, destructive."
     },
     {
       "tid": 8,
@@ -163,7 +163,7 @@ QDB_EN[8] = {
         "Acoustic waves reflect at interfaces between formations of different acoustic impedance (Z=ρ×Vp)"
       ],
       "c": 3,
-      "e": "The reflection coefficient R = (Z2-Z1)/(Z2+Z1) applies at each interface — it is positive if Z2 > Z1 (no phase shift) and negative otherwise."
+      "e": "The reflection coefficient R = (Z2-Z1)/(Z2+Z1) applies at each interface; it is positive if Z2 > Z1 (no phase shift) and negative otherwise."
     },
     {
       "uid": "en-08-074",
@@ -190,7 +190,7 @@ QDB_EN[8] = {
         "The density of the geological formations, revealed by variations in gravitational acceleration"
       ],
       "c": 2,
-      "e": "Magnetic anomalies reveal the distribution of ferromagnetic minerals (magnetite, pyrrhotite) — useful for mapping basement rocks, dykes, and massive sulfide bodies."
+      "e": "Magnetic anomalies reveal the distribution of ferromagnetic minerals (magnetite, pyrrhotite), useful for mapping basement rocks, dykes, and massive sulfide bodies."
     },
     {
       "tid": 8,
@@ -220,7 +220,7 @@ QDB_EN[8] = {
         "Measure the velocity of S-waves transmitted from a surface seismic source"
       ],
       "c": 2,
-      "e": "EM methods (time-domain or frequency-domain) induce currents in the conductive subsurface — they can penetrate several hundred meters and are unaffected by vegetation cover."
+      "e": "EM methods (time-domain or frequency-domain) induce currents in the conductive subsurface; they can penetrate several hundred meters and are unaffected by vegetation cover."
     },
     {
       "tid": 8,
@@ -235,7 +235,7 @@ QDB_EN[8] = {
         "The density of the rock, measured by backscatter of an emitted gamma radiation"
       ],
       "c": 2,
-      "e": "The gamma-ray log (API units) is the most widely used lithology log — it distinguishes shaly intervals from clean intervals (sandstones, limestones) and identifies uranium-bearing minerals."
+      "e": "The gamma-ray log (API units) is the most widely used lithology log; it distinguishes shaly intervals from clean intervals (sandstones, limestones) and identifies uranium-bearing minerals."
     },
     {
       "tid": 8,
@@ -250,7 +250,7 @@ QDB_EN[8] = {
         "The exact geometry of faults, mapped through direct structural interpretation"
       ],
       "c": 1,
-      "e": "Seismic tomography (at the crustal or oil-field scale) is analogous to a medical CT scan — the Vp/Vs velocities reveal lithology, saturation, and temperature."
+      "e": "Seismic tomography (at the crustal or oil-field scale) is analogous to a medical CT scan: the Vp/Vs velocities reveal lithology, saturation, and temperature."
     },
     {
       "tid": 8,
@@ -295,7 +295,7 @@ QDB_EN[8] = {
         "Density variations within the formations, revealed by detailed gravimetric surveys"
       ],
       "c": 1,
-      "e": "IP measures chargeability (mV/V or ms) — disseminated sulfides (pyrite, chalcopyrite, galena) produce a pronounced IP effect used in base-metal exploration."
+      "e": "IP measures chargeability (mV/V or ms); disseminated sulfides (pyrite, chalcopyrite, galena) produce a pronounced IP effect used in base-metal exploration."
     }
   ],
   "1": [
@@ -342,7 +342,7 @@ QDB_EN[8] = {
         "The seismic survey must remain low-cost, without advanced depth processing"
       ],
       "c": 2,
-      "e": "PSDM: necessary in complex structures (salt dome flanks, thrust zones) where strong lateral velocity variations distort the time image — only depth migration correctly restores the geometry."
+      "e": "PSDM: necessary in complex structures (salt dome flanks, thrust zones) where strong lateral velocity variations distort the time image; only depth migration correctly restores the geometry."
     },
     {
       "tid": 8,
@@ -534,7 +534,7 @@ QDB_EN[8] = {
         "Changes in reflection amplitude with angle, sensitive to rock and fluid properties"
       ],
       "c": 3,
-      "e": "The AVO classes (I to IV) characterize sand/shale behavior — a class III anomaly (bright spot increasing with offset) is typical of unconsolidated gas sands."
+      "e": "The AVO classes (I to IV) characterize sand/shale behavior: a class III anomaly (bright spot increasing with offset) is typical of unconsolidated gas sands."
     },
     {
       "tid": 8,
@@ -549,7 +549,7 @@ QDB_EN[8] = {
         "Map surface magnetic anomalies related to deep intrusive bodies"
       ],
       "c": 1,
-      "e": "The GPTS (Gradstein et al.) records normal (N) and reversed (R) chrons back to 160 Ma — calibrated against radiometric dating of ridge magnetic anomalies."
+      "e": "The GPTS (Gradstein et al.) records normal (N) and reversed (R) chrons back to 160 Ma, calibrated against radiometric dating of ridge magnetic anomalies."
     },
     {
       "tid": 8,
@@ -564,7 +564,7 @@ QDB_EN[8] = {
         "The attenuation of P-waves with distance, related to the quality factor Q of the medium"
       ],
       "c": 1,
-      "e": "MASW extracts the Rayleigh wave dispersion curve (phase velocity vs. frequency) and inverts it to obtain Vs(z) — the standard for Eurocode 8 site classification (Vs,30)."
+      "e": "MASW extracts the Rayleigh wave dispersion curve (phase velocity vs. frequency) and inverts it to obtain Vs(z): the standard for Eurocode 8 site classification (Vs,30)."
     },
     {
       "tid": 8,

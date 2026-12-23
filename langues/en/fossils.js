@@ -5,8 +5,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Cambrian–Permian (538–252 Ma)",
     "zone": "Global Paleozoic",
-    "desc": "Marine arthropod with a calcified exoskeleton, three longitudinal lobes. Major index fossil of the Paleozoic due to its diversity and abundance.",
-    "img": "🦞"
+    "desc": "Marine arthropod with a calcified exoskeleton, three longitudinal lobes. Major index fossil of the Paleozoic due to its diversity and abundance."
   },
   {
     "n": "Ammonite",
@@ -14,8 +13,7 @@ window.FOSSILS_EN = [
     "cat": "cephalopods",
     "peri": "Devonian–Cretaceous (419–66 Ma)",
     "zone": "Global Mesozoic",
-    "desc": "Cephalopod with a coiled, chambered shell. Very rapid evolution → excellent index fossil of the Mesozoic. Disappeared during the K-Pg extinction.",
-    "img": "🐚"
+    "desc": "Cephalopod with a coiled, chambered shell. Very rapid evolution → excellent index fossil of the Mesozoic. Disappeared during the K-Pg extinction."
   },
   {
     "n": "Belemnite",
@@ -23,8 +21,7 @@ window.FOSSILS_EN = [
     "cat": "cephalopods",
     "peri": "Triassic–Cretaceous (252–66 Ma)",
     "zone": "Marine Mesozoic",
-    "desc": "Cephalopod related to octopuses, leaving only the fossilized rostrum (calcareous guard). Abundant in the Jurassic and Cretaceous.",
-    "img": "🦑"
+    "desc": "Cephalopod related to octopuses, leaving only the fossilized rostrum (calcareous guard). Abundant in the Jurassic and Cretaceous."
   },
   {
     "n": "Nautilus",
@@ -32,8 +29,7 @@ window.FOSSILS_EN = [
     "cat": "cephalopods",
     "peri": "Triassic–present (~240 Ma–today)",
     "zone": "Worldwide",
-    "desc": "Only living cephalopod with an external shell. The order Nautilida (to which Nautilus belongs) appears in the Triassic (~240 Ma) after the Permian-Triassic extinction; nautiloids in the broad sense (other orders, e.g. Orthocerida) have existed since the Cambrian-Ordovician. Morphology has changed little since the Triassic — often cited as a counterexample to the Red Queen model.",
-    "img": "🐚"
+    "desc": "Only living cephalopod with an external shell. The order Nautilida (to which Nautilus belongs) appears in the Triassic (~240 Ma) after the Permian-Triassic extinction; nautiloids in the broad sense (other orders, e.g. Orthocerida) have existed since the Cambrian-Ordovician. Morphology has changed little since the Triassic, often cited as a counterexample to the Red Queen model."
   },
   {
     "n": "Graptolite",
@@ -41,8 +37,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Ordovician–Carboniferous (485–323 Ma)",
     "zone": "Pelagic Paleozoic",
-    "desc": "Colony of floating or attached pterobranchs. Very rapid evolution → prime index fossil for the Ordovician and Silurian.",
-    "img": "🪸"
+    "desc": "Colony of floating or attached pterobranchs. Very rapid evolution → prime index fossil for the Ordovician and Silurian."
   },
   {
     "n": "Crinoid",
@@ -50,8 +45,7 @@ window.FOSSILS_EN = [
     "cat": "echinoderms",
     "peri": "Ordovician–present (485 Ma–today)",
     "zone": "Worldwide marine",
-    "desc": "Attached echinoderm (sea lily). Articulated stems abundant in Jurassic limestones. Stem ossicles = very common fossils.",
-    "img": "⭐"
+    "desc": "Attached echinoderm (sea lily). Articulated stems abundant in Jurassic limestones. Stem ossicles = very common fossils."
   },
   {
     "n": "Brachiopod",
@@ -59,8 +53,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Cambrian–present (538 Ma–today)",
     "zone": "Worldwide",
-    "desc": "Organism with two unequal valves (≠ bivalve). Dominated Paleozoic seafloors. Decimated by the Permian extinction (-96%).",
-    "img": "🐚"
+    "desc": "Organism with two unequal valves (≠ bivalve). Dominated Paleozoic seafloors. Decimated by the Permian extinction (-96%)."
   },
   {
     "n": "Bivalve",
@@ -68,8 +61,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Cambrian–present (538 Ma–today)",
     "zone": "Worldwide marine/lacustrine",
-    "desc": "Mollusk with two symmetrical valves. Rudists = giant reef-building bivalves of the Cretaceous, excellent index fossils for that period.",
-    "img": "🦪"
+    "desc": "Mollusk with two symmetrical valves. Rudists = giant reef-building bivalves of the Cretaceous, excellent index fossils for that period."
   },
   {
     "n": "Gastropod",
@@ -77,8 +69,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Cambrian–present (538 Ma–today)",
     "zone": "Worldwide",
-    "desc": "Mollusk with a spirally coiled shell. Extreme diversity; rarely used as an index fossil but useful for paleoecology.",
-    "img": "🐌"
+    "desc": "Mollusk with a spirally coiled shell. Extreme diversity; rarely used as an index fossil but useful for paleoecology."
   },
   {
     "n": "Irregular echinoid",
@@ -86,8 +77,7 @@ window.FOSSILS_EN = [
     "cat": "echinoderms",
     "peri": "Jurassic–present (175 Ma–today)",
     "zone": "Worldwide marine",
-    "desc": "Flattened sea urchin (spatangoid, micraster) with secondary bilateral symmetry. Index fossil of the Upper Cretaceous (Micraster in chalk).",
-    "img": "⭐"
+    "desc": "Flattened sea urchin (spatangoid, micraster) with secondary bilateral symmetry. Index fossil of the Upper Cretaceous (Micraster in chalk)."
   },
   {
     "n": "Rugose coral",
@@ -95,8 +85,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Ordovician–Permian (485–252 Ma)",
     "zone": "Marine Paleozoic",
-    "desc": "Solitary or colonial coral with radiating septa and tetrameral symmetry. Characteristic of the Paleozoic, disappeared during the Permian extinction.",
-    "img": "🪸"
+    "desc": "Solitary or colonial coral with radiating septa and tetrameral symmetry. Characteristic of the Paleozoic, disappeared during the Permian extinction."
   },
   {
     "n": "Scleractinian coral",
@@ -104,8 +93,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Middle Triassic–present (~240 Ma–today)",
     "zone": "Worldwide",
-    "desc": "Modern corals with hexameral symmetry, appeared in the Middle Triassic (~240 Ma, e.g. Anisian) after the Permian-Triassic extinction. Progressively replaced the extinct rugose and tabulate corals. Build present-day reefs.",
-    "img": "🪸"
+    "desc": "Modern corals with hexameral symmetry, appeared in the Middle Triassic (~240 Ma, e.g. Anisian) after the Permian-Triassic extinction. Progressively replaced the extinct rugose and tabulate corals. Build present-day reefs."
   },
   {
     "n": "Fusulinid",
@@ -113,8 +101,7 @@ window.FOSSILS_EN = [
     "cat": "foraminifera",
     "peri": "Carboniferous–Permian (323–252 Ma)",
     "zone": "Warm Paleozoic seas",
-    "desc": "Large foraminifer with a fusiform calcareous shell. Precision index fossil for the Upper Carboniferous and Permian. Disappeared during the Permian extinction.",
-    "img": "🔬"
+    "desc": "Large foraminifer with a fusiform calcareous shell. Precision index fossil for the Upper Carboniferous and Permian. Disappeared during the Permian extinction."
   },
   {
     "n": "Nummulite",
@@ -122,8 +109,7 @@ window.FOSSILS_EN = [
     "cat": "foraminifera",
     "peri": "Paleocene–Oligocene (65–28 Ma)",
     "zone": "Tethys, warm waters",
-    "desc": "Large lenticular foraminifer (up to 15 cm). Builder of nummulitic limestones (Egyptian pyramids). Index fossil of the Eocene.",
-    "img": "🔬"
+    "desc": "Large lenticular foraminifer (up to 15 cm). Builder of nummulitic limestones (Egyptian pyramids). Index fossil of the Eocene."
   },
   {
     "n": "Planktonic foraminifer",
@@ -131,8 +117,7 @@ window.FOSSILS_EN = [
     "cat": "foraminifera",
     "peri": "Jurassic–present",
     "zone": "Worldwide pelagic",
-    "desc": "Unicellular organism with a calcareous shell. Used in biostratigraphy and paleoclimatology (δ¹⁸O, Mg/Ca). Essential to petroleum exploration.",
-    "img": "🔬"
+    "desc": "Unicellular organism with a calcareous shell. Used in biostratigraphy and paleoclimatology (δ¹⁸O, Mg/Ca). Essential to petroleum exploration."
   },
   {
     "n": "Ichthyosaur",
@@ -140,8 +125,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Triassic–Cretaceous (252–90 Ma)",
     "zone": "Mesozoic seas",
-    "desc": "Marine reptile convergent with modern dolphins (secondary adaptation). Directly viviparous, fossils of females with embryos known.",
-    "img": "🦎"
+    "desc": "Marine reptile convergent with modern dolphins (secondary adaptation). Directly viviparous, fossils of females with embryos known."
   },
   {
     "n": "Plesiosaur",
@@ -149,8 +133,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Triassic–Cretaceous (252–66 Ma)",
     "zone": "Mesozoic seas",
-    "desc": "Long-necked marine reptile (Plesiosauria) or large-headed form (Pliosauridae). Disappeared during the K-Pg extinction. Not the Loch Ness Monster.",
-    "img": "🦎"
+    "desc": "Long-necked marine reptile (Plesiosauria) or large-headed form (Pliosauridae). Disappeared during the K-Pg extinction. Not the Loch Ness Monster."
   },
   {
     "n": "Mosasaur",
@@ -158,8 +141,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Late Cretaceous (~98–66 Ma)",
     "zone": "Worldwide Cretaceous seas",
-    "desc": "Squamate marine reptile (not a dinosaur), appeared in the Cenomanian-Turonian (~98 Ma) and apex predator of the latest Cretaceous seas. Closely related to modern monitor lizards and snakes. The Maastricht fossils (1770) contributed to establishing the concept of extinction. Disappeared during the K-Pg event.",
-    "img": "🦎"
+    "desc": "Squamate marine reptile (not a dinosaur), appeared in the Cenomanian-Turonian (~98 Ma) and apex predator of the latest Cretaceous seas. Closely related to modern monitor lizards and snakes. The Maastricht fossils (1770) contributed to establishing the concept of extinction. Disappeared during the K-Pg event."
   },
   {
     "n": "Dinosaur (Iguanodon)",
@@ -167,8 +149,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Early Cretaceous (140–100 Ma)",
     "zone": "Europe, North America",
-    "desc": "Bipedal herbivorous ornithopod. Second dinosaur scientifically described: teeth discovered by Gideon Mantell in 1822, formal description and name published in 1825 (after Megalosaurus, described by Buckland in 1824). Famous Bernissart (Belgium) deposits.",
-    "img": "🦕"
+    "desc": "Bipedal herbivorous ornithopod. Second dinosaur scientifically described: teeth discovered by Gideon Mantell in 1822, formal description and name published in 1825 (after Megalosaurus, described by Buckland in 1824). Famous Bernissart (Belgium) deposits."
   },
   {
     "n": "Armored fish (Devonian)",
@@ -176,8 +157,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Devonian (419–359 Ma)",
     "zone": "Worldwide",
-    "desc": "Jawed fish with bony armor (placoderms). Dunkleosteus (6 m, Frasnian ~382–372 Ma) = apex predator of Devonian seas. The group went entirely extinct at the end of the Devonian (359 Ma, Hangenberg crisis).",
-    "img": "🐟"
+    "desc": "Jawed fish with bony armor (placoderms). Dunkleosteus (6 m, Frasnian ~382–372 Ma) = apex predator of Devonian seas. The group went entirely extinct at the end of the Devonian (359 Ma, Hangenberg crisis)."
   },
   {
     "n": "Coelacanth",
@@ -185,8 +165,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Devonian–present (400 Ma–today)",
     "zone": "Worldwide",
-    "desc": "Lobe-finned fish (Sarcopterygii). Thought extinct since 65 Ma until a living species was discovered in 1938 (the quintessential Lazarus taxon).",
-    "img": "🐟"
+    "desc": "Lobe-finned fish (Sarcopterygii). Thought extinct since 65 Ma until a living species was discovered in 1938 (the quintessential Lazarus taxon)."
   },
   {
     "n": "Lepidodendron",
@@ -194,8 +173,7 @@ window.FOSSILS_EN = [
     "cat": "plants",
     "peri": "Carboniferous (350–300 Ma)",
     "zone": "Worldwide coal forests",
-    "desc": "Giant club-moss tree (up to 30 m) forming the basis of Carboniferous coal forests. Recognizable by its scale-like leaf scars.",
-    "img": "🌿"
+    "desc": "Giant club-moss tree (up to 30 m) forming the basis of Carboniferous coal forests. Recognizable by its scale-like leaf scars."
   },
   {
     "n": "Glossopteris",
@@ -203,8 +181,7 @@ window.FOSSILS_EN = [
     "cat": "plants",
     "peri": "Permian (298–252 Ma)",
     "zone": "Gondwana",
-    "desc": "Seed fern (pteridosperm) characteristic of Gondwana (Africa, India, Australia, Antarctica). Key evidence for continental drift used by Wegener.",
-    "img": "🌿"
+    "desc": "Seed fern (pteridosperm) characteristic of Gondwana (Africa, India, Australia, Antarctica). Key evidence for continental drift used by Wegener."
   },
   {
     "n": "Sigillaria",
@@ -212,8 +189,7 @@ window.FOSSILS_EN = [
     "cat": "plants",
     "peri": "Carboniferous (350–299 Ma)",
     "zone": "Coal forests",
-    "desc": "Plant with a vertical trunk bearing regular hexagonal leaf scars (like a seal). Co-dominated the Carboniferous forests along with Lepidodendron.",
-    "img": "🌿"
+    "desc": "Plant with a vertical trunk bearing regular hexagonal leaf scars (like a seal). Co-dominated the Carboniferous forests along with Lepidodendron."
   },
   {
     "n": "Skolithos",
@@ -221,8 +197,7 @@ window.FOSSILS_EN = [
     "cat": "trace fossils",
     "peri": "Cambrian–present",
     "zone": "Littoral environments",
-    "desc": "Simple vertical burrow in sandy sediments. Indicator of a high-energy littoral environment (intertidal zone). Skolithos ichnofacies.",
-    "img": "🐛"
+    "desc": "Simple vertical burrow in sandy sediments. Indicator of a high-energy littoral environment (intertidal zone). Skolithos ichnofacies."
   },
   {
     "n": "Zoophycos",
@@ -230,8 +205,7 @@ window.FOSSILS_EN = [
     "cat": "trace fossils",
     "peri": "Ordovician–present",
     "zone": "Continental shelves",
-    "desc": "Complex spiral trace in fine sediments. Indicator of a moderate-energy shelf environment. Zoophycos ichnofacies.",
-    "img": "🐛"
+    "desc": "Complex spiral trace in fine sediments. Indicator of a moderate-energy shelf environment. Zoophycos ichnofacies."
   },
   {
     "n": "Nereites",
@@ -239,8 +213,7 @@ window.FOSSILS_EN = [
     "cat": "trace fossils",
     "peri": "Cambrian–present",
     "zone": "Abyssal floors",
-    "desc": "Complex meandering trace in distal turbidites. Indicator of deep, cold waters (abyssal). Nereites ichnofacies.",
-    "img": "🐛"
+    "desc": "Complex meandering trace in distal turbidites. Indicator of deep, cold waters (abyssal). Nereites ichnofacies."
   },
   {
     "n": "Stromatolite",
@@ -248,8 +221,7 @@ window.FOSSILS_EN = [
     "cat": "precambrian",
     "peri": "Archean–present (3.7 Ga–today)",
     "zone": "Worldwide",
-    "desc": "Laminated structure formed by microbial mats (cyanobacteria). Responsible for the oxygenation of the atmosphere. Still living today at Shark Bay (Australia).",
-    "img": "🪨"
+    "desc": "Laminated structure formed by microbial mats (cyanobacteria). Responsible for the oxygenation of the atmosphere. Still living today at Shark Bay (Australia)."
   },
   {
     "n": "Dickinsonia",
@@ -257,8 +229,7 @@ window.FOSSILS_EN = [
     "cat": "precambrian",
     "peri": "Ediacaran (571–541 Ma)",
     "zone": "Ediacara fauna",
-    "desc": "One of the first complex multicellular organisms. Flattened, bilaterally segmented body with no living analogues. Preserved organic matter analyzed in 2018 (sterols).",
-    "img": "🐛"
+    "desc": "One of the first complex multicellular organisms. Flattened, bilaterally segmented body with no living analogues. Preserved organic matter analyzed in 2018 (sterols)."
   },
   {
     "n": "Charnia",
@@ -266,8 +237,7 @@ window.FOSSILS_EN = [
     "cat": "precambrian",
     "peri": "Ediacaran (571–541 Ma)",
     "zone": "Ediacara fauna",
-    "desc": "Frond-shaped organism attached to the seafloor, with no recognizable organs or mouth. One of the first undisputed Precambrian fossils; imprint discovered in 1957 by Roger Mason (Charnwood Forest, Leicestershire) and scientifically described by Trevor Ford in 1958.",
-    "img": "🌿"
+    "desc": "Frond-shaped organism attached to the seafloor, with no recognizable organs or mouth. One of the first undisputed Precambrian fossils; imprint discovered in 1957 by Roger Mason (Charnwood Forest, Leicestershire) and scientifically described by Trevor Ford in 1958."
   },
   {
     "n": "Chitinozoan",
@@ -275,8 +245,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Ordovician–Devonian (485–359 Ma)",
     "zone": "Marine Paleozoic",
-    "desc": "Organic-walled, flask-shaped microfossil with a chitinous wall. Precision index fossil for the Ordovician-Silurian, particularly useful in petroleum subsurface studies.",
-    "img": "🔬"
+    "desc": "Organic-walled, flask-shaped microfossil with a chitinous wall. Precision index fossil for the Ordovician-Silurian, particularly useful in petroleum subsurface studies."
   },
   {
     "n": "Acritarch",
@@ -284,8 +253,7 @@ window.FOSSILS_EN = [
     "cat": "algae",
     "peri": "Precambrian–present (1.8 Ga–today)",
     "zone": "Worldwide",
-    "desc": "Organic-walled microfossil with a resistant wall, probably algal cysts. The oldest known eukaryotic fossils (~1.8 Ga). Used in Paleozoic biostratigraphy.",
-    "img": "🔬"
+    "desc": "Organic-walled microfossil with a resistant wall, probably algal cysts. The oldest known eukaryotic fossils (~1.8 Ga). Used in Paleozoic biostratigraphy."
   },
   {
     "n": "Coccolith",
@@ -293,8 +261,7 @@ window.FOSSILS_EN = [
     "cat": "algae",
     "peri": "Jurassic–present (~200 Ma–today)",
     "zone": "World oceans",
-    "desc": "Microscopic calcareous plate of a coccolithophore (golden algae). Main constituent of Cretaceous chalk. Used in biostratigraphy and paleoceanography.",
-    "img": "🔬"
+    "desc": "Microscopic calcareous plate of a coccolithophore (golden algae). Main constituent of Cretaceous chalk. Used in biostratigraphy and paleoceanography."
   },
   {
     "n": "Pollen / Spore",
@@ -302,8 +269,7 @@ window.FOSSILS_EN = [
     "cat": "plants",
     "peri": "Devonian–present",
     "zone": "Continental and marine",
-    "desc": "Plant microfossil resistant thanks to sporopollenin. Palynology = continental biostratigraphy, reconstruction of past vegetation and paleoclimate.",
-    "img": "🌿"
+    "desc": "Plant microfossil resistant thanks to sporopollenin. Palynology = continental biostratigraphy, reconstruction of past vegetation and paleoclimate."
   },
   {
     "n": "Ostracods",
@@ -311,8 +277,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Cambrian–present (538 Ma–today)",
     "zone": "Marine and continental",
-    "desc": "Microscopic crustacean with two calcareous valves. Useful in Paleozoic biostratigraphy, paleoecology (freshwater or marine), and paleoclimatology.",
-    "img": "🔬"
+    "desc": "Microscopic crustacean with two calcareous valves. Useful in Paleozoic biostratigraphy, paleoecology (freshwater or marine), and paleoclimatology."
   },
   {
     "n": "Conodont",
@@ -320,8 +285,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Cambrian–Triassic (538–201 Ma)",
     "zone": "Worldwide marine",
-    "desc": "Phosphatic tooth of a worm-like animal with no other known remains. Exceptional precision index fossil for the Paleozoic. Thermal maturity measurable by color (Conodont Alteration Index).",
-    "img": "🔬"
+    "desc": "Phosphatic tooth of a worm-like animal with no other known remains. Exceptional precision index fossil for the Paleozoic. Thermal maturity measurable by color (Conodont Alteration Index)."
   },
   {
     "n": "Radiolarian",
@@ -329,8 +293,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Cambrian–present (538 Ma–today)",
     "zone": "Open ocean",
-    "desc": "Protist with an elaborate siliceous skeleton. Forms cherts and radiolarites in oceanic sequences. Settles below the CCD (where carbonate dissolves).",
-    "img": "🔬"
+    "desc": "Protist with an elaborate siliceous skeleton. Forms cherts and radiolarites in oceanic sequences. Settles below the CCD (where carbonate dissolves)."
   },
   {
     "n": "Diatom",
@@ -338,8 +301,7 @@ window.FOSSILS_EN = [
     "cat": "algae",
     "peri": "Jurassic–present (200 Ma–today)",
     "zone": "Oceans and lakes",
-    "desc": "Microscopic alga with a siliceous skeleton (frustule). Forms diatomite. First-rate paleoclimatic and paleoenvironmental indicator.",
-    "img": "🔬"
+    "desc": "Microscopic alga with a siliceous skeleton (frustule). Forms diatomite. First-rate paleoclimatic and paleoenvironmental indicator."
   },
   {
     "n": "Tetrapods (footprints)",
@@ -347,8 +309,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Middle Devonian–present (395 Ma–today)",
     "zone": "Continental",
-    "desc": "First traces of vertebrates emerging from water. The Zachełmie footprints (Poland, ~395 Ma, Eifelian) push back the water-to-land transition by 18 Ma before Tiktaalik.",
-    "img": "🦎"
+    "desc": "First traces of vertebrates emerging from water. The Zachełmie footprints (Poland, ~395 Ma, Eifelian) push back the water-to-land transition by 18 Ma before Tiktaalik."
   },
   {
     "n": "Mammal (tooth)",
@@ -356,8 +317,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Late Triassic–present (225 Ma–today)",
     "zone": "Worldwide continental",
-    "desc": "The first tricuspid mammal teeth are the fossils of this lineage in the Triassic. Dental morphology = major taxonomic tool in mammal paleontology.",
-    "img": "🦷"
+    "desc": "The first tricuspid mammal teeth are the fossils of this lineage in the Triassic. Dental morphology = major taxonomic tool in mammal paleontology."
   },
   {
     "n": "Pterosaur",
@@ -365,8 +325,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Triassic–Cretaceous (228–66 Ma)",
     "zone": "Continental/coastal",
-    "desc": "First flying vertebrate (winged reptile, not a dinosaur). Wingspan from 25 cm (Nemicolopterus) to 10 m (Quetzalcoatlus). Disappeared during the K-Pg extinction.",
-    "img": "🦅"
+    "desc": "First flying vertebrate (winged reptile, not a dinosaur). Wingspan from 25 cm (Nemicolopterus) to 10 m (Quetzalcoatlus). Disappeared during the K-Pg extinction."
   },
   {
     "n": "Tabulate coral",
@@ -374,8 +333,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Ordovician–Permian (485–252 Ma)",
     "zone": "Marine Paleozoic, shallow reefs",
-    "desc": "Colonial coral with adjoining polygonal corallites; radial septa reduced or absent. Major builder of Silurian-Devonian reefs alongside stromatoporoids. Died out in the Permian-Triassic extinction.",
-    "img": "🪸"
+    "desc": "Colonial coral with adjoining polygonal corallites; radial septa reduced or absent. Major builder of Silurian-Devonian reefs alongside stromatoporoids. Died out in the Permian-Triassic extinction."
   },
   {
     "n": "Archaeocyathid",
@@ -383,8 +341,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Cambrian 538-508 Ma",
     "zone": "Tethys Gondwana",
-    "desc": "Conical calcified sponge, the first reef-building organism. Index fossil of the Lower Cambrian.",
-    "img": "🫙"
+    "desc": "Conical calcified sponge, the first reef-building organism. Index fossil of the Lower Cambrian."
   },
   {
     "n": "Bryozoan",
@@ -392,8 +349,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Ordovician-Present",
     "zone": "World seas",
-    "desc": "Colonial filter-feeding invertebrates forming branching networks. Index fossil of the Carboniferous.",
-    "img": "🪸"
+    "desc": "Colonial filter-feeding invertebrates forming branching networks. Index fossil of the Carboniferous."
   },
   {
     "n": "Regular sea urchin",
@@ -401,8 +357,7 @@ window.FOSSILS_EN = [
     "cat": "echinoderms",
     "peri": "Ordovician-Present",
     "zone": "Tropical seas",
-    "desc": "Echinoderm with pentaradiate symmetry, calcareous test with regular ambulacra.",
-    "img": "🦔"
+    "desc": "Echinoderm with pentaradiate symmetry, calcareous test with regular ambulacra."
   },
   {
     "n": "Goniatite",
@@ -410,8 +365,7 @@ window.FOSSILS_EN = [
     "cat": "cephalopods",
     "peri": "Devonian-Permian 419-252 Ma",
     "zone": "Worldwide Paleozoic",
-    "desc": "Primitive ammonoid with simple sawtooth sutures. Index fossil of the Carboniferous.",
-    "img": "🐚"
+    "desc": "Primitive ammonoid with simple sawtooth sutures. Index fossil of the Carboniferous."
   },
   {
     "n": "Ceratite",
@@ -419,8 +373,7 @@ window.FOSSILS_EN = [
     "cat": "cephalopods",
     "peri": "Triassic 252-201 Ma",
     "zone": "Tethys Panthalassa",
-    "desc": "Ammonoid with intermediate ceratitic sutures. Characteristic of the Triassic.",
-    "img": "🐚"
+    "desc": "Ammonoid with intermediate ceratitic sutures. Characteristic of the Triassic."
   },
   {
     "n": "Orthoceratite",
@@ -428,8 +381,7 @@ window.FOSSILS_EN = [
     "cat": "cephalopods",
     "peri": "Ordovician-Triassic 485-252 Ma",
     "zone": "Paleozoic seas",
-    "desc": "Nautiloid with a straight shell, reaching 3 m. Dominant Ordovician predator.",
-    "img": "📏"
+    "desc": "Nautiloid with a straight shell, reaching 3 m. Dominant Ordovician predator."
   },
   {
     "n": "Rudist",
@@ -437,8 +389,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Jurassic-Cretaceous 165-66 Ma",
     "zone": "Mesozoic Tethys",
-    "desc": "Reef-building Cretaceous bivalve with a highly asymmetrical shell.",
-    "img": "🐚"
+    "desc": "Reef-building Cretaceous bivalve with a highly asymmetrical shell."
   },
   {
     "n": "Stromatoporoid",
@@ -446,8 +397,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Ordovician-Devonian",
     "zone": "Epicontinental seas",
-    "desc": "Calcareous sponge dominant in Silurian-Devonian reefs.",
-    "img": "🪨"
+    "desc": "Calcareous sponge dominant in Silurian-Devonian reefs."
   },
   {
     "n": "Rhynchonellid",
@@ -455,8 +405,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Ordovician-Present",
     "zone": "World seas",
-    "desc": "Articulate brachiopod with radiating ribs. Mesozoic index fossil.",
-    "img": "🪨"
+    "desc": "Articulate brachiopod with radiating ribs. Mesozoic index fossil."
   },
   {
     "n": "Terebratulid",
@@ -464,8 +413,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Triassic-Present",
     "zone": "World seas",
-    "desc": "Articulate brachiopod with a smooth shell, abundant in Jurassic limestones.",
-    "img": "🪨"
+    "desc": "Articulate brachiopod with a smooth shell, abundant in Jurassic limestones."
   },
   {
     "n": "Fossil cetacean",
@@ -473,8 +421,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Eocene-Present 55 Ma",
     "zone": "World seas",
-    "desc": "Evolution from terrestrial mammals: Pakicetus, Ambulocetus, Rodhocetus.",
-    "img": "🐋"
+    "desc": "Evolution from terrestrial mammals: Pakicetus, Ambulocetus, Rodhocetus."
   },
   {
     "n": "Fossil hominid",
@@ -482,8 +429,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Late Miocene–Pleistocene (7–0.01 Ma)",
     "zone": "Africa Eurasia",
-    "desc": "Sahelanthropus (~7 Ma, Late Miocene), Australopithecus and genus Homo: evolution documented by bones and stone tools.",
-    "img": "💀"
+    "desc": "Sahelanthropus (~7 Ma, Late Miocene), Australopithecus and genus Homo: evolution documented by bones and stone tools."
   },
   {
     "n": "Fossil proboscidean",
@@ -491,8 +437,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Eocene–Present (55–0 Ma)",
     "zone": "Americas Eurasia Africa",
-    "desc": "Woolly mammoth, Mastodon, Deinotherium: radiation and Quaternary extinction; the lineage survives today with living elephants (Loxodonta, Elephas).",
-    "img": "🦣"
+    "desc": "Woolly mammoth, Mastodon, Deinotherium: radiation and Quaternary extinction; the lineage survives today with living elephants (Loxodonta, Elephas)."
   },
   {
     "n": "Thalassinoides",
@@ -500,8 +445,7 @@ window.FOSSILS_EN = [
     "cat": "trace fossils",
     "peri": "Triassic–Present",
     "zone": "World seas",
-    "desc": "Burrow network of digging crustaceans (e.g. thalassinids). Known since the Triassic, very common from the Jurassic to the present. Trace fossil characteristic of the Glossifungites facies.",
-    "img": "🪱"
+    "desc": "Burrow network of digging crustaceans (e.g. thalassinids). Known since the Triassic, very common from the Jurassic to the present. Trace fossil characteristic of the Glossifungites facies."
   },
   {
     "n": "Fossil ginkgo",
@@ -509,8 +453,7 @@ window.FOSSILS_EN = [
     "cat": "plants",
     "peri": "Permian-Present 290 Ma",
     "zone": "Temperate zones",
-    "desc": "Living fossil whose bilobed leaves have been recognized since the Permian.",
-    "img": "🍃"
+    "desc": "Living fossil whose bilobed leaves have been recognized since the Permian."
   },
   {
     "n": "Calcareous nannofossil",
@@ -518,8 +461,7 @@ window.FOSSILS_EN = [
     "cat": "algae",
     "peri": "Late Triassic-Present 220 Ma",
     "zone": "Pelagic oceans",
-    "desc": "Microscopic coccoliths that make up chalk. Fine-scale Mesozoic biostratigraphy.",
-    "img": "🔬"
+    "desc": "Microscopic coccoliths that make up chalk. Fine-scale Mesozoic biostratigraphy."
   },
   {
     "n": "Ediacaran fauna (Spriggina)",
@@ -527,8 +469,7 @@ window.FOSSILS_EN = [
     "cat": "precambrian",
     "peri": "Ediacaran 635-538 Ma",
     "zone": "Australia Russia Namibia",
-    "desc": "Multicellular Ediacaran organism with bilateral morphology. Among the first complex animals. Neither shell nor mineralized skeleton.",
-    "img": "🌊"
+    "desc": "Multicellular Ediacaran organism with bilateral morphology. Among the first complex animals. Neither shell nor mineralized skeleton."
   },
   {
     "n": "Vendobionts",
@@ -536,8 +477,7 @@ window.FOSSILS_EN = [
     "cat": "precambrian",
     "peri": "Ediacaran 580-538 Ma",
     "zone": "Worldwide",
-    "desc": "Multicellular organisms with frond-like or disc-like forms, lacking clear bilateral symmetry. Affinities debated: possibly an extinct group with no descendants.",
-    "img": "🌿"
+    "desc": "Multicellular organisms with frond-like or disc-like forms, lacking clear bilateral symmetry. Affinities debated: possibly an extinct group with no descendants."
   },
   {
     "n": "Precambrian microfossil",
@@ -545,8 +485,7 @@ window.FOSSILS_EN = [
     "cat": "precambrian",
     "peri": "Archean-Proterozoic 3500-538 Ma",
     "zone": "Worldwide",
-    "desc": "Putative structures interpreted as fossilized bacteria (Apex chert, Pilbara, Australia, ~3.46 Ga) — biological interpretation now disputed (possible abiotic origin, Brasier et al. 2002; Raman/FIB re-examinations 2015-2018). Stromatolites from the Dresser Formation (Pilbara, ~3.48 Ga) constitute evidence of early life more widely accepted by the community.",
-    "img": "🔬"
+    "desc": "Putative structures interpreted as fossilized bacteria (Apex chert, Pilbara, Australia, ~3.46 Ga): biological interpretation now disputed (possible abiotic origin, Brasier et al. 2002; Raman/FIB re-examinations 2015-2018). Stromatolites from the Dresser Formation (Pilbara, ~3.48 Ga) constitute evidence of early life more widely accepted by the community."
   },
   {
     "n": "Globotruncana",
@@ -554,8 +493,7 @@ window.FOSSILS_EN = [
     "cat": "foraminifera",
     "peri": "Late Cretaceous 90-66 Ma",
     "zone": "Tropical Tethyan oceans",
-    "desc": "Planktonic foraminifer with a bikeeled shell. Index fossil of the Upper Cretaceous in Tethyan series.",
-    "img": "🔬"
+    "desc": "Planktonic foraminifer with a bikeeled shell. Index fossil of the Upper Cretaceous in Tethyan series."
   },
   {
     "n": "Elphidium",
@@ -563,8 +501,7 @@ window.FOSSILS_EN = [
     "cat": "foraminifera",
     "peri": "Oligocene-Present",
     "zone": "Continental shelves epipelagic seas",
-    "desc": "Coiled marine benthic foraminifer. Indicator of shallow depth (0-200 m). Abundant in present-day coastal muds.",
-    "img": "🔬"
+    "desc": "Coiled marine benthic foraminifer. Indicator of shallow depth (0-200 m). Abundant in present-day coastal muds."
   },
   {
     "n": "Spiroplectammina",
@@ -572,8 +509,7 @@ window.FOSSILS_EN = [
     "cat": "foraminifera",
     "peri": "Jurassic-Present",
     "zone": "Bathyal environments",
-    "desc": "Agglutinated biserial benthic foraminifer. Indicator of deep anoxic settings. Very useful in Jurassic stratigraphy.",
-    "img": "🔬"
+    "desc": "Agglutinated biserial benthic foraminifer. Indicator of deep anoxic settings. Very useful in Jurassic stratigraphy."
   },
   {
     "n": "Fossil shark (tooth)",
@@ -581,8 +517,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Devonian-Present 400 Ma",
     "zone": "World seas",
-    "desc": "Fossil shark teeth (Carcharodon, Otodus): the most common fossils of Mesozoic and Cenozoic seas. Teeth are shed and are highly resistant.",
-    "img": "🦷"
+    "desc": "Fossil shark teeth (Carcharodon, Otodus): the most common fossils of Mesozoic and Cenozoic seas. Teeth are shed and are highly resistant."
   },
   {
     "n": "Fossil crocodilian",
@@ -590,8 +525,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Triassic-Present 230 Ma",
     "zone": "World seas and continents",
-    "desc": "Aquatic archosaurs present since the Triassic. Marine teleosaurids of the Jurassic, Sarcosuchus of the Cretaceous (10 m). Living fossil lineage preserved for 80 Ma.",
-    "img": "🐊"
+    "desc": "Aquatic archosaurs present since the Triassic. Marine teleosaurids of the Jurassic, Sarcosuchus of the Cretaceous (10 m). Living fossil lineage preserved for 80 Ma."
   },
   {
     "n": "Fossil sirenian",
@@ -599,8 +533,7 @@ window.FOSSILS_EN = [
     "cat": "vertebrates",
     "peri": "Eocene-Present 50 Ma",
     "zone": "Tropical seas",
-    "desc": "Fossil dugongs and manatees (Prorastomus, Halitherium). Herbivorous marine mammals. Ongoing extinction — Steller's sea cow disappeared in 1768.",
-    "img": "🦭"
+    "desc": "Fossil dugongs and manatees (Prorastomus, Halitherium). Herbivorous marine mammals. Ongoing extinction: Steller's sea cow disappeared in 1768."
   },
   {
     "n": "Tentaculitid",
@@ -608,8 +541,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Silurian–Devonian (443–359 Ma)",
     "zone": "Epicontinental seas",
-    "desc": "Small marine invertebrate with a ringed conical shell, uncertain systematic affinities. Index fossil of the Silurian and Devonian.",
-    "img": "🪱"
+    "desc": "Small marine invertebrate with a ringed conical shell, uncertain systematic affinities. Index fossil of the Silurian and Devonian."
   },
   {
     "n": "Hexactinellid sponge",
@@ -617,8 +549,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Cambrian-Present",
     "zone": "Cold deep seas",
-    "desc": "Siliceous sponge with hexactinal spicules (6 directions). Abundant in Cretaceous chalks and siliceous limestones. Sponge bioherms.",
-    "img": "🧽"
+    "desc": "Siliceous sponge with hexactinal spicules (6 directions). Abundant in Cretaceous chalks and siliceous limestones. Sponge bioherms."
   },
   {
     "n": "Hyolith",
@@ -626,8 +557,7 @@ window.FOSSILS_EN = [
     "cat": "invertebrates",
     "peri": "Cambrian-Permian 538-252 Ma",
     "zone": "Worldwide Paleozoic seas",
-    "desc": "Marine organism with an operculate conical shell, lophotrochozoan affinities. Very abundant in the Lower Cambrian. Extinct at the Permian crisis.",
-    "img": "🐚"
+    "desc": "Marine organism with an operculate conical shell, lophotrochozoan affinities. Very abundant in the Lower Cambrian. Extinct at the Permian crisis."
   },
   {
     "n": "Fossil dinoflagellate",
@@ -635,7 +565,6 @@ window.FOSSILS_EN = [
     "cat": "algae",
     "peri": "Triassic-Present 230 Ma",
     "zone": "Open and closed oceans",
-    "desc": "Organic cyst of dinoflagellates (dinocyst). Biostratigraphic tool for the Mesozoic-Cenozoic. Indicator of oceanic conditions (salinity, temperature).",
-    "img": "🔬"
+    "desc": "Organic cyst of dinoflagellates (dinocyst). Biostratigraphic tool for the Mesozoic-Cenozoic. Indicator of oceanic conditions (salinity, temperature)."
   }
 ];

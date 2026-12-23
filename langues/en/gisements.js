@@ -6,7 +6,7 @@ window.GISEMENTS_EN = [
     "pays": "Saudi Arabia",
     "lat": 24.5,
     "lon": 49,
-    "prod": "3.8 Mb/d — largest oil field in the world",
+    "prod": "3.8 Mb/d, largest oil field in the world",
     "desc": "Supergiant oil field in Jurassic carbonates. Discovered in 1948, it accounts for ~8% of world production."
   },
   {
@@ -117,7 +117,7 @@ window.GISEMENTS_EN = [
     "lat": 54,
     "lon": 87,
     "prod": "250 Mt/yr (Kuzbass basin)",
-    "desc": "Kuzbass Basin — Russia's leading coal basin. Carboniferous to Permian coal, cokable."
+    "desc": "Kuzbass Basin, Russia's leading coal basin. Carboniferous to Permian coal, cokable."
   },
   {
     "id": "g13",
@@ -137,7 +137,7 @@ window.GISEMENTS_EN = [
     "lat": 37.5,
     "lon": 112,
     "prod": "1 Gt/yr",
-    "desc": "China's coal province — about 30% of national production. Carboniferous-Permian coal."
+    "desc": "China's coal province, about 30% of national production. Carboniferous-Permian coal."
   },
   {
     "id": "g15",
@@ -146,7 +146,7 @@ window.GISEMENTS_EN = [
     "pays": "Chile",
     "lat": -24.3,
     "lon": -69,
-    "prod": "1.2 Mt Cu/yr — world's largest mine",
+    "prod": "1.2 Mt Cu/yr, world's largest mine",
     "desc": "Giant Andean porphyry copper deposit. Hypogene and supergene copper in a late Eocene to Oligocene porphyry complex."
   },
   {
@@ -197,7 +197,7 @@ window.GISEMENTS_EN = [
     "lat": 40.5,
     "lon": -112.1,
     "prod": "0.22 Mt Cu/yr",
-    "desc": "Utah porphyry copper deposit. One of the oldest open-pit mines in the world — crater visible from space."
+    "desc": "Utah porphyry copper deposit. One of the oldest open-pit mines in the world, crater visible from space."
   },
   {
     "id": "g21",
@@ -227,7 +227,7 @@ window.GISEMENTS_EN = [
     "lat": 51.7,
     "lon": 36.2,
     "prod": "100 Mt/yr",
-    "desc": "Kursk Magnetic Anomaly — Europe's largest iron reserve. Precambrian BIF beneath sedimentary cover."
+    "desc": "Kursk Magnetic Anomaly, Europe's largest iron reserve. Precambrian BIF beneath sedimentary cover."
   },
   {
     "id": "g24",
@@ -257,7 +257,7 @@ window.GISEMENTS_EN = [
     "lat": -23,
     "lon": -66.5,
     "prod": "60 kt Li/yr",
-    "desc": "Argentine Andean salars — third-largest producer in the world. The Lithium Triangle (Chile, Bolivia, Argentina) holds 60% of world reserves."
+    "desc": "Argentine Andean salars, third-largest producer in the world. The Lithium Triangle (Chile, Bolivia, Argentina) holds 60% of world reserves."
   },
   {
     "id": "g27",
@@ -266,7 +266,7 @@ window.GISEMENTS_EN = [
     "pays": "Australia",
     "lat": -33.9,
     "lon": 116.1,
-    "prod": "Spodumene — world's #1 producer",
+    "prod": "Spodumene, world's #1 producer",
     "desc": "Giant lithium pegmatite in Western Australia. Hard-rock ore (spodumene) at 2.5% Li₂O, shipped to China for refining."
   },
   {
@@ -287,7 +287,7 @@ window.GISEMENTS_EN = [
     "lat": 41.8,
     "lon": 110,
     "prod": "60% of world production",
-    "desc": "Giant carbonatite — the largest rare-earth deposit in the world. Bastnäsite and monazite in dolomitic rocks linked to Mesoproterozoic carbonatites."
+    "desc": "Giant carbonatite, the largest rare-earth deposit in the world. Bastnäsite and monazite in dolomitic rocks linked to Mesoproterozoic carbonatites."
   },
   {
     "id": "g30",
@@ -316,7 +316,7 @@ window.GISEMENTS_EN = [
     "pays": "Greenland",
     "lat": 61.5,
     "lon": -45.5,
-    "prod": "Project — 2nd-largest reserve outside China",
+    "prod": "Project, 2nd-largest reserve outside China",
     "desc": "Alkaline igneous complex with rare earths + uranium. Major geopolitical potential for Europe."
   },
   {
@@ -327,7 +327,7 @@ window.GISEMENTS_EN = [
     "lat": 58.5,
     "lon": -107,
     "prod": "22% of world production",
-    "desc": "Unconformity-related deposits with very high grade (>20% U₃O₈). McArthur River — the richest mine in the world."
+    "desc": "Unconformity-related deposits with very high grade (>20% U₃O₈). McArthur River, the richest mine in the world."
   },
   {
     "id": "g34",
@@ -357,7 +357,7 @@ window.GISEMENTS_EN = [
     "lat": -30.5,
     "lon": 136.9,
     "prod": "Reserves: world's #1",
-    "desc": "Olympic Dam — polymetallic IOCG deposit: U, Cu, Au, Ag. Underground mining in hematite-altered granite."
+    "desc": "Olympic Dam, polymetallic IOCG deposit: U, Cu, Au, Ag. Underground mining in hematite-altered granite."
   },
   {
     "id": "g37",
@@ -377,7 +377,7 @@ window.GISEMENTS_EN = [
     "lat": 46.5,
     "lon": -81,
     "prod": "60 kt Ni/yr",
-    "desc": "Giant meteorite impact 1.85 Ga ago — emplaced magmatic Ni-Cu-PGM deposits in the impact breccia."
+    "desc": "Giant meteorite impact 1.85 Ga ago, which emplaced magmatic Ni-Cu-PGM deposits in the impact breccia."
   },
   {
     "id": "g39",
@@ -407,7 +407,7 @@ window.GISEMENTS_EN = [
     "lat": -26.2,
     "lon": 27.5,
     "prod": "100 t Au/yr",
-    "desc": "Archean paleoplacers — have supplied ~50% of all gold ever mined in human history. Mines down to 4 km depth."
+    "desc": "Archean paleoplacers, which have supplied ~50% of all gold ever mined in human history. Mines down to 4 km depth."
   },
   {
     "id": "g42",
@@ -416,7 +416,7 @@ window.GISEMENTS_EN = [
     "pays": "Uzbekistan",
     "lat": 41.5,
     "lon": 63.8,
-    "prod": "60 t Au/yr — world's #2 mine",
+    "prod": "60 t Au/yr, world's #2 mine",
     "desc": "Orogenic deposit in Paleozoic terranes. Giant open-pit mine in the Kyzylkum Desert."
   },
   {
@@ -446,7 +446,7 @@ window.GISEMENTS_EN = [
     "pays": "USA",
     "lat": 38.8,
     "lon": -122.8,
-    "prod": "725 MWe — largest geothermal complex",
+    "prod": "725 MWe, largest geothermal complex",
     "desc": "Dry steam in a granitic pluton. World's leading geothermal electricity producer."
   },
   {
@@ -487,7 +487,7 @@ window.GISEMENTS_EN = [
     "lat": 54.6,
     "lon": -0.8,
     "prod": "1.5 Mt KCl/yr (UK)",
-    "desc": "Permian (Zechstein) evaporites. Potash is the main source of potassium in fertilizers — a strategic agricultural resource."
+    "desc": "Permian (Zechstein) evaporites. Potash is the main source of potassium in fertilizers: a strategic agricultural resource."
   },
   {
     "id": "g50",
@@ -496,8 +496,8 @@ window.GISEMENTS_EN = [
     "pays": "Morocco",
     "lat": 32.9,
     "lon": -6.9,
-    "prod": "18 Mt phosphates/yr — world's #1",
-    "desc": "OCP Morocco — 75% of world phosphate reserves. Cretaceous and Eocene phosphorites. Strategic resource for world agriculture."
+    "prod": "18 Mt phosphates/yr, world's #1",
+    "desc": "OCP Morocco, 75% of world phosphate reserves. Cretaceous and Eocene phosphorites. Strategic resource for world agriculture."
   },
   {
     "id": "g51",
@@ -547,7 +547,7 @@ window.GISEMENTS_EN = [
     "lat": -10.7,
     "lon": 25.5,
     "prod": "~70% of world cobalt production",
-    "desc": "Sedimentary copper-cobalt deposits of the Katangan Copperbelt. The DRC dominates the global cobalt supply, a critical mineral for lithium-ion batteries — with major traceability and artisanal-mining labour concerns."
+    "desc": "Sedimentary copper-cobalt deposits of the Katangan Copperbelt. The DRC dominates the global cobalt supply, a critical mineral for lithium-ion batteries, with major traceability and artisanal-mining labour concerns."
   },
   {
     "id": "g56",
@@ -577,7 +577,7 @@ window.GISEMENTS_EN = [
     "lat": 62.5,
     "lon": 114,
     "prod": "Historic major kimberlite pipe",
-    "desc": "Kimberlite pipe of the Siberian craton, mined since 1957 (the \"Mir\"). An emblem of kimberlite-pipe diamond exploration — deep volcanic structures that bring up diamonds formed over 150 km deep in the mantle."
+    "desc": "Kimberlite pipe of the Siberian craton, mined since 1957 (the \"Mir\"). An emblem of kimberlite-pipe diamond exploration, deep volcanic structures that bring up diamonds formed over 150 km deep in the mantle."
   },
   {
     "id": "g59",
@@ -687,7 +687,7 @@ window.GISEMENTS_EN = [
     "lat": 43,
     "lon": 106.9,
     "prod": "One of the largest copper-gold deposits under development",
-    "desc": "Copper-gold-molybdenum porphyry deposit in the Gobi Desert, under underground development — set to become one of the deepest mines in the world."
+    "desc": "Copper-gold-molybdenum porphyry deposit in the Gobi Desert, under underground development: set to become one of the deepest mines in the world."
   },
   {
     "id": "g70",
@@ -807,7 +807,7 @@ window.GISEMENTS_EN = [
     "lat": 19.4,
     "lon": -92.3,
     "prod": "Once one of the world's largest offshore fields",
-    "desc": "Oil field in the Bay of Campeche linked to the Chicxulub impact (impact breccia forms the reservoir). Nitrogen injection drove a peak of 2.1 Mbbl/day in 2004, followed by a dramatic decline — a textbook case in reservoir management."
+    "desc": "Oil field in the Bay of Campeche linked to the Chicxulub impact (impact breccia forms the reservoir). Nitrogen injection drove a peak of 2.1 Mbbl/day in 2004, followed by a dramatic decline: a textbook case in reservoir management."
   },
   {
     "id": "g82",
@@ -847,7 +847,7 @@ window.GISEMENTS_EN = [
     "lat": 53.2,
     "lon": 6.8,
     "prod": "One of the largest gas fields ever discovered",
-    "desc": "Discovered in 1959, this supergiant field shaped the European gas market for decades. Production was halted in 2023 due to induced seismicity (earthquakes linked to reservoir compaction) — a landmark case of human-caused geological hazard."
+    "desc": "Discovered in 1959, this supergiant field shaped the European gas market for decades. Production was halted in 2023 due to induced seismicity (earthquakes linked to reservoir compaction): a landmark case of human-caused geological hazard."
   },
   {
     "id": "g86",
@@ -917,7 +917,7 @@ window.GISEMENTS_EN = [
     "lat": -38.6,
     "lon": 176.1,
     "prod": "One of the world's first major geothermal power plants",
-    "desc": "Geothermal field in the Taupo Volcanic Zone, in operation since 1958 — one of the very first major geothermal projects worldwide, pioneering technologies still used today."
+    "desc": "Geothermal field in the Taupo Volcanic Zone, in operation since 1958: one of the very first major geothermal projects worldwide, pioneering technologies still used today."
   },
   {
     "id": "g93",
@@ -946,7 +946,7 @@ window.GISEMENTS_EN = [
     "pays": "Kuwait",
     "lat": 29,
     "lon": 47.95,
-    "prod": "~1.7 Mb/d — one of the largest oil fields in the world",
+    "prod": "~1.7 Mb/d, one of the largest oil fields in the world",
     "desc": "Supergiant field discovered in 1938 in the Cretaceous Wara Group sandstones. Second-largest conventional oil field in the world after Ghawar, and the backbone of Kuwait's economy."
   },
   {
@@ -992,7 +992,7 @@ window.GISEMENTS_EN = [
   {
     "id": "g100",
     "type": "oil",
-    "nom": "Zelten — Sirte Basin (Libya)",
+    "nom": "Zelten: Sirte Basin (Libya)",
     "pays": "Libya",
     "lat": 28.9,
     "lon": 19.3,
@@ -1002,7 +1002,7 @@ window.GISEMENTS_EN = [
   {
     "id": "g101",
     "type": "oil",
-    "nom": "Lago Agrio — Oriente Basin (Ecuador)",
+    "nom": "Lago Agrio: Oriente Basin (Ecuador)",
     "pays": "Ecuador",
     "lat": 0.1,
     "lon": -76.9,
@@ -1042,7 +1042,7 @@ window.GISEMENTS_EN = [
   {
     "id": "g105",
     "type": "gas",
-    "nom": "San Alberto / San Antonio — Tarija Basin (Bolivia)",
+    "nom": "San Alberto / San Antonio: Tarija Basin (Bolivia)",
     "pays": "Bolivia",
     "lat": -21.9,
     "lon": -63.7,
@@ -1082,7 +1082,7 @@ window.GISEMENTS_EN = [
   {
     "id": "g109",
     "type": "gas",
-    "nom": "Hides — PNG LNG (Papua New Guinea)",
+    "nom": "Hides: PNG LNG (Papua New Guinea)",
     "pays": "Papua New Guinea",
     "lat": -5.85,
     "lon": 142.95,
@@ -1466,7 +1466,7 @@ window.GISEMENTS_EN = [
     "pays": "Canada",
     "lat": 64.1,
     "lon": -139.4,
-    "prod": "1896-1899 gold rush — ~12.5 Moz Au recovered",
+    "prod": "1896-1899 gold rush, ~12.5 Moz Au recovered",
     "desc": "Alluvial placers in the Yukon, in gravels of Klondike River tributaries (Bonanza Creek, Eldorado Creek). A global symbol of gold rushes, it drew over 100,000 prospectors within a few years."
   },
   {
@@ -1476,7 +1476,7 @@ window.GISEMENTS_EN = [
     "pays": "Russia",
     "lat": 57.9,
     "lon": 111,
-    "prod": "Reserves: >1,300 t Au — one of the largest undeveloped deposits in the world",
+    "prod": "Reserves: >1,300 t Au, one of the largest undeveloped deposits in the world",
     "desc": "Orogenic gold disseminated in Proterozoic metasediments of eastern Siberia. Discovered in the 1960s, it remains largely undeveloped despite colossal reserves, owing to its remoteness and relatively low grade."
   },
   {
@@ -1486,7 +1486,7 @@ window.GISEMENTS_EN = [
     "pays": "DR Congo",
     "lat": 3.2,
     "lon": 29.6,
-    "prod": "~800,000 oz Au/year — largest gold mine in Central Africa",
+    "prod": "~800,000 oz Au/year, largest gold mine in Central Africa",
     "desc": "Orogenic gold hosted in the Paleoproterozoic Kibalian greenstone belt of northeastern DRC. Jointly operated by Barrick and AngloGold Ashanti, with a dedicated hydroelectric plant in a remote area."
   },
   {
@@ -1497,7 +1497,7 @@ window.GISEMENTS_EN = [
     "lat": 18.9,
     "lon": -70.2,
     "prod": "~800,000 oz Au/year",
-    "desc": "High-sulfidation epithermal deposit in Cretaceous volcanic rocks. Refractory sulfide-rich ore processed by pressure oxidation — one of the largest gold mines in the Americas."
+    "desc": "High-sulfidation epithermal deposit in Cretaceous volcanic rocks. Refractory sulfide-rich ore processed by pressure oxidation, one of the largest gold mines in the Americas."
   },
   {
     "id": "g151",
@@ -1616,7 +1616,7 @@ window.GISEMENTS_EN = [
     "pays": "Angola",
     "lat": -9.3,
     "lon": 20.6,
-    "prod": "~6-7 Mct/year — world's 4th-largest kimberlite pipe",
+    "prod": "~6-7 Mct/year, world's 4th-largest kimberlite pipe",
     "desc": "An 800 m-diameter Cretaceous kimberlite pipe in Lunda Sul, one of the largest by surface area in the world. A pillar of Angola's diamond industry since 1994."
   },
   {
@@ -1647,7 +1647,7 @@ window.GISEMENTS_EN = [
     "lat": 30.5,
     "lon": 35.8,
     "prod": "Jordan: ~8-9 Mt phosphate/year, world's 5th-largest exporter",
-    "desc": "Cretaceous-Paleogene phosphorites in southern Jordan (Eshidiya/Al-Abiad basin), mined by open pit — the country's largest mining site. Jordan ranks among the world's top phosphate exporters, a key resource for its economy."
+    "desc": "Cretaceous-Paleogene phosphorites in southern Jordan (Eshidiya/Al-Abiad basin), mined by open pit, the country's largest mining site. Jordan ranks among the world's top phosphate exporters, a key resource for its economy."
   },
   {
     "id": "g166",
@@ -1676,7 +1676,7 @@ window.GISEMENTS_EN = [
     "pays": "China",
     "lat": 37,
     "lon": 94.9,
-    "prod": "Qaidam Basin — heart of China's potash production (~6 Mt KCl/year)",
+    "prod": "Qaidam Basin, heart of China's potash production (~6 Mt KCl/year)",
     "desc": "A Quaternary salt lake in the Qaidam Basin, on the Qinghai Plateau. Potassium-rich evaporites mined to offset China's limited natural potash endowment, of which it remains a major importer."
   },
   {

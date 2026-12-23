@@ -166,7 +166,7 @@ var GLOSSARY = [
   },
   {
     "t": "Inclusion fluide",
-    "d": "Micro-volume de fluide piégé dans un minéral lors de sa croissance — archive des conditions P-T passées.",
+    "d": "Micro-volume de fluide piégé dans un minéral lors de sa croissance, archive des conditions P-T passées.",
     "c": "Minéralogie"
   },
   {
@@ -321,7 +321,7 @@ var GLOSSARY = [
   },
   {
     "t": "Ondes S",
-    "d": "Ondes sismiques de cisaillement (secondaires), se propageant perpendiculairement à leur direction. NE traversent PAS les liquides — prouvent que le noyau externe est liquide.",
+    "d": "Ondes sismiques de cisaillement (secondaires), se propageant perpendiculairement à leur direction. NE traversent PAS les liquides, et prouvent que le noyau externe est liquide.",
     "c": "Géophysique"
   },
   {
@@ -811,7 +811,7 @@ var GLOSSARY = [
   },
   {
     "t": "Norme NF P 94-500",
-    "d": "Norme française structurant les missions géotechniques obligatoires d'un projet de construction en phases G1 (études préliminaires) à G4 (diagnostic), afin de réduire les sinistres liés à une mauvaise reconnaissance des sols.",
+    "d": "Norme française structurant les missions géotechniques obligatoires d'un projet de construction en phases G1 (études préliminaires) à G4 (supervision d'exécution), complétées par G5 (diagnostic), afin de réduire les sinistres liés à une mauvaise reconnaissance des sols.",
     "c": "Géotechnique"
   },
   {
@@ -1041,7 +1041,7 @@ var GLOSSARY = [
   },
   {
     "t": "Règle des V",
-    "d": "Méthode de lecture cartographique selon laquelle le tracé en V formé par une couche traversant une vallée renseigne sur le sens et l'intensité de son pendage : V ouvert vers l'aval si le pendage est dans le même sens que la pente, ouvert vers l'amont si le pendage est plus fort que la pente.",
+    "d": "Méthode de lecture cartographique selon laquelle le tracé en V formé par une couche traversant une vallée renseigne sur le sens et l'intensité de son pendage : la pointe du V est vers l'aval si la couche plonge vers l'aval plus fortement que le fond de la vallée, et vers l'amont si elle plonge vers l'amont, ou vers l'aval plus faiblement que le fond de la vallée.",
     "c": "Géologie structurale"
   },
   {
@@ -2271,7 +2271,7 @@ var GLOSSARY = [
   },
   {
     "t": "Illitisation",
-    "d": "Transformation diagénétique irréversible de la smectite en illite au-delà d'environ 70-120°C, libérant de l'eau, du potassium et de la silice, et contrôlant la compaction des grès encaissants.",
+    "d": "Transformation diagénétique irréversible de la smectite en illite au-delà d'environ 70-120°C, qui consomme du potassium, libère de l'eau et de la silice, et influence la cimentation des grès voisins.",
     "c": "Diagenèse"
   },
   {
@@ -2406,7 +2406,7 @@ var GLOSSARY = [
   },
   {
     "t": "Précambrien",
-    "d": "Intervalle de temps géologique regroupant l'Hadéen, l'Archéen et le Protérozoïque, de la formation de la Terre (4,56 Ga) à la base du Cambrien (541 Ma) ; il représente environ 88% de l'histoire terrestre.",
+    "d": "Intervalle de temps géologique regroupant l'Hadéen, l'Archéen et le Protérozoïque, de la formation de la Terre (4,56 Ga) à la base du Cambrien (538,8 Ma) ; il représente environ 88% de l'histoire terrestre.",
     "c": "Stratigraphie"
   },
   {
@@ -2421,12 +2421,12 @@ var GLOSSARY = [
   },
   {
     "t": "Protérozoïque",
-    "d": "Éon géologique s'étendant de 2,5 Ga à 541 Ma, incluant la Grande Oxydation, les glaciations Snowball Earth et l'apparition des premiers organismes eucaryotes puis pluricellulaires.",
+    "d": "Éon géologique s'étendant de 2,5 Ga à 538,8 Ma, incluant la Grande Oxydation, les glaciations Snowball Earth et l'apparition des premiers organismes eucaryotes puis pluricellulaires.",
     "c": "Stratigraphie"
   },
   {
     "t": "Phanérozoïque",
-    "d": "Éon géologique couvrant les 541 derniers millions d'années, depuis l'explosion cambrienne jusqu'à aujourd'hui, subdivisé en Paléozoïque, Mésozoïque et Cénozoïque.",
+    "d": "Éon géologique couvrant les 538,8 derniers millions d'années, depuis l'explosion cambrienne jusqu'à aujourd'hui, subdivisé en Paléozoïque, Mésozoïque et Cénozoïque.",
     "c": "Stratigraphie"
   },
   {
@@ -2471,7 +2471,7 @@ var GLOSSARY = [
   },
   {
     "t": "Surface d'inondation maximale (MFS)",
-    "d": "Surface stratigraphique correspondant au moment où le taux de remontée du niveau marin dépasse le taux de sédimentation ; elle sépare le cortège transgressif du cortège de haut niveau marin et est souvent condensée et riche en faune pélagique.",
+    "d": "Surface stratigraphique marquant la position la plus continentale du rivage, à la fin de la transgression ; elle sépare le cortège transgressif du cortège de haut niveau marin et est souvent condensée et riche en faune pélagique.",
     "c": "Stratigraphie"
   },
   {
@@ -3211,7 +3211,7 @@ var GLOSSARY = [
   },
   {
     "t": "MASW",
-    "d": "Multi-Channel Analysis of Surface Waves : inversion de la courbe de dispersion des ondes de Rayleigh pour obtenir le profil de vitesse Vs en fonction de la profondeur — standard en géotechnique.",
+    "d": "Multi-Channel Analysis of Surface Waves : inversion de la courbe de dispersion des ondes de Rayleigh pour obtenir le profil de vitesse Vs en fonction de la profondeur, standard en géotechnique.",
     "c": "Géophysique"
   },
   {
@@ -4341,7 +4341,7 @@ var GLOSSARY = [
   },
   {
     "t": "Faune d'Ediacara",
-    "d": "Assemblage d'organismes pluricellulaires énigmatiques du Néoprotérozoïque terminal (~635-541 Ma), précédant l'explosion cambrienne.",
+    "d": "Assemblage d'organismes pluricellulaires énigmatiques du Néoprotérozoïque terminal (~575-539 Ma), précédant l'explosion cambrienne.",
     "c": "Paléontologie"
   },
   {

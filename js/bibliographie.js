@@ -6,7 +6,7 @@ const BIBLIO_FR = [
       {
         type: "themes",
         auteurs: "Allègre C.",
-        titre: "Introduction à une histoire naturelle — La Terre à nu",
+        titre: "Introduction à une histoire naturelle : La Terre à nu",
         ed: "Fayard, 2006",
         note: "Vulgarisation magistrale de la géologie terrestre par un géochimiste de référence.",
         lien: "",
@@ -16,7 +16,7 @@ const BIBLIO_FR = [
         auteurs: "Press F., Siever R., Grotzinger J., Jordan T.",
         titre: "Understanding Earth",
         ed: "W.H. Freeman, 7e éd. 2014",
-        note: "Le manuel de référence mondial en géologie générale — clair, illustré, rigoureux.",
+        note: "Le manuel de référence mondial en géologie générale : clair, illustré, rigoureux.",
         lien: "",
       },
       {
@@ -54,7 +54,7 @@ const BIBLIO_FR = [
         auteurs: "Deer W.A., Howie R.A., Zussman J.",
         titre: "An Introduction to the Rock-Forming Minerals",
         ed: "Longman, 3e éd. 2013",
-        note: "La bible de la minéralogie des roches — Deer, Howie & Zussman (DHZ).",
+        note: "La bible de la minéralogie des roches : Deer, Howie & Zussman (DHZ).",
         lien: "",
       },
       {
@@ -70,7 +70,7 @@ const BIBLIO_FR = [
         auteurs: "Le Maître R.W. (éd.)",
         titre: "Igneous Rocks: A Classification and Glossary of Terms (IUGS)",
         ed: "Cambridge UP, 2e éd. 2002",
-        note: "Classification officielle IUGS des roches ignées — QAPF et TAS.",
+        note: "Classification officielle IUGS des roches ignées, QAPF et TAS.",
         lien: "",
       },
       {
@@ -86,7 +86,7 @@ const BIBLIO_FR = [
         auteurs: "Mindat.org",
         titre: "Mineralogy Database",
         ed: "en ligne",
-        note: "Base de données mondiale des minéraux — propriétés, photos, localités.",
+        note: "Base de données mondiale des minéraux : propriétés, photos, localités.",
         lien: "https://www.mindat.org",
       },
       {
@@ -108,7 +108,7 @@ const BIBLIO_FR = [
         auteurs: "Faure G., Mensing T.M.",
         titre: "Isotopes: Principles and Applications",
         ed: "Wiley, 3e éd. 2005",
-        note: "Référence de géochimie isotopique — datation, traceurs, cosmochimie.",
+        note: "Référence de géochimie isotopique : datation, traceurs, cosmochimie.",
         lien: "",
       },
       {
@@ -155,7 +155,7 @@ const BIBLIO_FR = [
         auteurs: "Gradstein F.M., Ogg J.G., Schmitz M., Ogg G. (éds)",
         titre: "The Geologic Time Scale 2020",
         ed: "Elsevier, 2020",
-        note: "La référence absolue de l'échelle des temps géologiques — GTS2020.",
+        note: "La référence absolue de l'échelle des temps géologiques, GTS2020.",
         lien: "",
       },
       {
@@ -176,7 +176,7 @@ const BIBLIO_FR = [
       },
       {
         type: "web",
-        auteurs: "ICS — International Commission on Stratigraphy",
+        auteurs: "ICS : International Commission on Stratigraphy",
         titre: "Chart stratigraphique internationale",
         ed: "en ligne",
         note: "La charte officielle et à jour de l'échelle des temps géologiques.",
@@ -185,7 +185,7 @@ const BIBLIO_FR = [
       {
         type: "web",
         auteurs: "Paleobiology Database",
-        titre: "PBDB — Fossil Occurrences",
+        titre: "PBDB : Fossil Occurrences",
         ed: "en ligne",
         note: "Base de données mondiale des occurrences fossiles, librement accessible.",
         lien: "https://paleobiodb.org",
@@ -210,7 +210,7 @@ const BIBLIO_FR = [
         auteurs: "Twiss R.J., Moores E.M.",
         titre: "Structural Geology",
         ed: "W.H. Freeman, 2e éd. 2007",
-        note: "Le manuel de référence en géologie structurale — de la faille au prisme d'accrétion.",
+        note: "Le manuel de référence en géologie structurale, de la faille au prisme d'accrétion.",
         lien: "",
       },
       {
@@ -226,7 +226,7 @@ const BIBLIO_FR = [
         auteurs: "Kearey P., Klepeis K., Vine F.",
         titre: "Global Tectonics",
         ed: "Wiley-Blackwell, 3e éd. 2009",
-        note: "Tectonique des plaques à l'échelle mondiale — dorsales, subductions, collisions.",
+        note: "Tectonique des plaques à l'échelle mondiale : dorsales, subductions, collisions.",
         lien: "",
       },
       {
@@ -242,7 +242,7 @@ const BIBLIO_FR = [
         auteurs: "Vine F.J., Matthews D.H.",
         titre: "Magnetic anomalies over oceanic ridges",
         ed: "Nature 199, 1963",
-        note: "La preuve magnétique de l'expansion océanique — révolution de la tectonique.",
+        note: "La preuve magnétique de l'expansion océanique, révolution de la tectonique.",
         lien: "",
       },
     ],
@@ -264,7 +264,7 @@ const BIBLIO_FR = [
         auteurs: "Marsily G. de",
         titre: "Hydrogéologie quantitative",
         ed: "Masson, 1981",
-        note: "La référence française classique — encore très utilisée pour sa rigueur mathématique.",
+        note: "La référence française classique, encore très utilisée pour sa rigueur mathématique.",
         lien: "",
       },
       {
@@ -278,7 +278,7 @@ const BIBLIO_FR = [
       {
         type: "web",
         auteurs: "BRGM",
-        titre: "Infoterre — portail de données hydrogéologiques",
+        titre: "Infoterre : portail de données hydrogéologiques",
         ed: "en ligne",
         note: "Accès aux données du sous-sol français : forages, aquifères, qualité des eaux.",
         lien: "https://infoterre.brgm.fr",
@@ -297,7 +297,7 @@ const BIBLIO_FR = [
         titre:
           "The relation between the lowering of the piezometric surface and the rate and duration of discharge of a well",
         ed: "Trans. AGU 16, 1935",
-        note: "L'article fondateur de l'hydrogéologie quantitative — méthode de Theis.",
+        note: "L'article fondateur de l'hydrogéologie quantitative, méthode de Theis.",
         lien: "",
       },
     ],
@@ -311,7 +311,7 @@ const BIBLIO_FR = [
         auteurs: "Selley R.C.",
         titre: "Elements of Petroleum Geology",
         ed: "Elsevier, 3e éd. 2014",
-        note: "Introduction complète à la géologie pétrolière — systèmes, réservoirs, pièges.",
+        note: "Introduction complète à la géologie pétrolière : systèmes, réservoirs, pièges.",
         lien: "",
       },
       {
@@ -341,7 +341,7 @@ const BIBLIO_FR = [
       {
         type: "article",
         auteurs: "Magoon L.B., Dow W.G.",
-        titre: "The petroleum system — from source to trap",
+        titre: "The petroleum system : from source to trap",
         ed: "AAPG Memoir 60, 1994",
         note: "Définition formelle du concept de système pétrolier.",
         lien: "",
@@ -365,7 +365,7 @@ const BIBLIO_FR = [
         auteurs: "Pirajno F.",
         titre: "Hydrothermal Mineral Deposits",
         ed: "Springer, 2009",
-        note: "Référence complète sur les minéralisations hydrothermales — VMS, porphyres, épithermaux.",
+        note: "Référence complète sur les minéralisations hydrothermales : VMS, porphyres, épithermaux.",
         lien: "",
       },
       {
@@ -373,7 +373,7 @@ const BIBLIO_FR = [
         auteurs: "Sinclair A.J., Blackwell G.H.",
         titre: "Applied Mineral Inventory Estimation",
         ed: "Cambridge UP, 2002",
-        note: "Méthodes d'estimation des ressources minières — géostatistique appliquée.",
+        note: "Méthodes d'estimation des ressources minières, géostatistique appliquée.",
         lien: "",
       },
       {
@@ -389,12 +389,12 @@ const BIBLIO_FR = [
         auteurs: "Kesler S.E., Simon A.C.",
         titre: "Mineral Resources, Economics and the Environment",
         ed: "Cambridge UP, 2e éd. 2015",
-        note: "Géologie économique et enjeux environnementaux — incluant les minerais critiques.",
+        note: "Géologie économique et enjeux environnementaux, incluant les minerais critiques.",
         lien: "",
       },
       {
         type: "web",
-        auteurs: "AIE — Agence Internationale de l'Énergie",
+        auteurs: "AIE : Agence Internationale de l'Énergie",
         titre: "Critical Minerals Report 2023",
         ed: "IEA, en ligne",
         note: "Rapport annuel sur les minerais critiques pour la transition énergétique.",
@@ -419,7 +419,7 @@ const BIBLIO_FR = [
         auteurs: "Das B.M.",
         titre: "Principles of Geotechnical Engineering",
         ed: "Cengage, 9e éd. 2018",
-        note: "Introduction complète à la géotechnique — essais, fondations, tassements.",
+        note: "Introduction complète à la géotechnique : essais, fondations, tassements.",
         lien: "",
       },
       {
@@ -432,10 +432,10 @@ const BIBLIO_FR = [
       },
       {
         type: "web",
-        auteurs: "BRGM — Géorisques",
+        auteurs: "BRGM : Géorisques",
         titre: "Portail national des risques naturels",
         ed: "en ligne",
-        note: "Cartographie des risques naturels en France — PPR, aléas, événements historiques.",
+        note: "Cartographie des risques naturels en France : PPR, aléas, événements historiques.",
         lien: "https://www.georisques.gouv.fr",
       },
       {
@@ -443,7 +443,7 @@ const BIBLIO_FR = [
         auteurs: "Bieniawski Z.T.",
         titre: "Engineering Rock Mass Classifications",
         ed: "Wiley, 1989",
-        note: "Système RMR de classification des massifs rocheux — référence mondiale.",
+        note: "Système RMR de classification des massifs rocheux, référence mondiale.",
         lien: "",
       },
       {
@@ -452,7 +452,7 @@ const BIBLIO_FR = [
         titre:
           "Engineering classification of rock masses for the design of tunnel support",
         ed: "Rock Mechanics 6(4), 1974",
-        note: "Système Q de Barton — classification des massifs pour les tunnels.",
+        note: "Système Q de Barton, classification des massifs pour les tunnels.",
         lien: "",
       },
     ],
@@ -466,7 +466,7 @@ const BIBLIO_FR = [
         auteurs: "Sheriff R.E., Geldart L.P.",
         titre: "Exploration Seismology",
         ed: "Cambridge UP, 2e éd. 1995",
-        note: "La référence de la sismique d'exploration — théorie et applications pétrolières.",
+        note: "La référence de la sismique d'exploration, théorie et applications pétrolières.",
         lien: "",
       },
       {
@@ -474,7 +474,7 @@ const BIBLIO_FR = [
         auteurs: "Telford W.M., Geldart L.P., Sheriff R.E.",
         titre: "Applied Geophysics",
         ed: "Cambridge UP, 2e éd. 1990",
-        note: "Traité complet de géophysique appliquée — gravimétrie, magnétique, électrique, sismique.",
+        note: "Traité complet de géophysique appliquée : gravimétrie, magnétique, électrique, sismique.",
         lien: "",
       },
       {
@@ -488,7 +488,7 @@ const BIBLIO_FR = [
       {
         type: "web",
         auteurs: "ESA Copernicus",
-        titre: "Open Access Hub — Données Sentinel",
+        titre: "Open Access Hub : Données Sentinel",
         ed: "en ligne",
         note: "Portail d'accès libre aux images Sentinel-1, 2, 3, 5P.",
         lien: "https://scihub.copernicus.eu",
@@ -537,7 +537,7 @@ const BIBLIO_FR = [
         titre:
           "A Pliocene-Pleistocene stack of 57 globally distributed benthic δ18O records",
         ed: "Paleoceanography 20, 2005",
-        note: "La courbe LR04 — référence mondiale des cycles glaciaires du Pléistocène.",
+        note: "La courbe LR04, référence mondiale des cycles glaciaires du Pléistocène.",
         lien: "",
       },
       {
@@ -551,7 +551,7 @@ const BIBLIO_FR = [
     ],
   },
   {
-    cat: "Manuels en français — Prépa & L1",
+    cat: "Manuels en français : Prépa & L1",
     icon: "library",
     refs: [
       {
@@ -567,15 +567,15 @@ const BIBLIO_FR = [
         auteurs: "Renard M., Lagabrielle Y., Martin E.",
         titre: "Éléments de Géologie",
         ed: "Dunod, 16e éd. 2018",
-        note: "Le manuel universitaire français le plus complet — de la minéralogie à la géodynamique.",
+        note: "Le manuel universitaire français le plus complet, de la minéralogie à la géodynamique.",
         lien: "",
       },
       {
         type: "themes",
         auteurs: "Cuvelier G. et al.",
-        titre: "Géologie — Classes préparatoires BCPST",
+        titre: "Géologie : Classes préparatoires BCPST",
         ed: "Belin, 2e éd. 2017",
-        note: "Référence pour les prépa BCPST — programme complet avec rigueur.",
+        note: "Référence pour les prépa BCPST, programme complet avec rigueur.",
         lien: "",
       },
       {
@@ -591,7 +591,7 @@ const BIBLIO_FR = [
         auteurs: "Boulvain F., Coen-Aubert M.",
         titre: "Géologie sédimentaire",
         ed: "Presses Univ. Liège, 2013",
-        note: "Manuel complet en français sur la sédimentologie — en libre accès.",
+        note: "Manuel complet en français sur la sédimentologie : en libre accès.",
         lien: "https://orbi.uliege.be/handle/2268/158589",
       },
       {
@@ -611,9 +611,9 @@ const BIBLIO_FR = [
       {
         type: "article",
         auteurs: "Société Géologique de France",
-        titre: "BSGF — Bulletin de la Société Géologique de France",
+        titre: "BSGF : Bulletin de la Société Géologique de France",
         ed: "EDP Sciences",
-        note: "Principale revue de géologie en français — accès ouvert pour les articles anciens.",
+        note: "Principale revue de géologie en français, accès ouvert pour les articles anciens.",
         lien: "https://www.bsgf.fr",
       },
       {
@@ -629,7 +629,7 @@ const BIBLIO_FR = [
         auteurs: "Mineralogical Society of America",
         titre: "Elements",
         ed: "MSA, bimestriel",
-        note: "Revue de synthèse thématique en géosciences — articles accessibles et de grande qualité.",
+        note: "Revue de synthèse thématique en géosciences, articles accessibles et de grande qualité.",
         lien: "https://elementsmagazine.org",
       },
       {
@@ -637,7 +637,7 @@ const BIBLIO_FR = [
         auteurs: "Geological Society of America",
         titre: "Geology",
         ed: "GSA, mensuel",
-        note: "Lettres géologiques courtes et percutantes — idéal pour suivre l'actualité scientifique.",
+        note: "Lettres géologiques courtes et percutantes, idéal pour suivre l'actualité scientifique.",
         lien: "https://pubs.geoscienceworld.org/gsa/geology",
       },
       {
@@ -645,7 +645,7 @@ const BIBLIO_FR = [
         auteurs: "European Geosciences Union",
         titre: "Solid Earth / HESS",
         ed: "EGU, open access",
-        note: "Revues EGU entièrement en accès ouvert — géologie et hydrologie de référence.",
+        note: "Revues EGU entièrement en accès ouvert, géologie et hydrologie de référence.",
         lien: "https://www.solid-earth.net",
       },
       {
@@ -673,7 +673,7 @@ const BIBLIO_FR = [
       {
         type: "web",
         auteurs: "BRGM",
-        titre: "Dessous des terres — Podcast BRGM",
+        titre: "Dessous des terres : Podcast BRGM",
         ed: "Spotify / Deezer",
         note: "Le BRGM explore les ressources, risques et enjeux du sous-sol français.",
         lien: "https://www.brgm.fr/fr/publications-ouvrages/podcast",
@@ -697,7 +697,7 @@ const BIBLIO_FR = [
     ],
   },
   {
-    cat: "Ressources en ligne — Formation & outils",
+    cat: "Ressources en ligne : Formation & outils",
     icon: "web",
     refs: [
       {
@@ -710,7 +710,7 @@ const BIBLIO_FR = [
       },
       {
         type: "web",
-        auteurs: "GeoLearning — MIT OpenCourseWare",
+        auteurs: "GeoLearning : MIT OpenCourseWare",
         titre: "Earth, Atmospheric and Planetary Sciences",
         ed: "MIT, en ligne",
         note: "Cours universitaires MIT en géosciences librement accessibles.",
@@ -726,7 +726,7 @@ const BIBLIO_FR = [
       },
       {
         type: "web",
-        auteurs: "IRIS — Incorporated Research Institutions for Seismology",
+        auteurs: "IRIS : Incorporated Research Institutions for Seismology",
         titre: "Earthquake Browser & Seismic Monitor",
         ed: "en ligne",
         note: "Sismicité mondiale et pédagogie sur les ondes sismiques.",
@@ -753,7 +753,7 @@ const BIBLIO_FR = [
         auteurs: "PANGAEA",
         titre: "Publisher for Earth & Environmental Science",
         ed: "en ligne",
-        note: "Référentiel de données géoscientifiques ouvertes — carottes, géochimie, sédiments.",
+        note: "Référentiel de données géoscientifiques ouvertes : carottes, géochimie, sédiments.",
         lien: "https://www.pangaea.de",
       },
       {
@@ -761,13 +761,13 @@ const BIBLIO_FR = [
         auteurs: "UniLaSalle Beauvais",
         titre: "Ressources pédagogiques géosciences",
         ed: "en ligne",
-        note: "Portail de ressources internes UniLaSalle — à consulter sur l'ENT.",
+        note: "Portail de ressources internes UniLaSalle, à consulter sur l'ENT.",
         lien: "https://www.unilasalle.fr",
       },
     ],
   },
   {
-    cat: "Manuels français — Prépa & L1/L2",
+    cat: "Manuels français : Prépa & L1/L2",
     icon: "library",
     refs: [
       {
@@ -775,15 +775,15 @@ const BIBLIO_FR = [
         auteurs: "Foucault A., Raoult J.-F.",
         titre: "Dictionnaire de géologie",
         ed: "Dunod, 8e éd. 2014",
-        note: "Le dictionnaire de référence en français — définitions rigoureuses, schémas clairs. Indispensable.",
+        note: "Le dictionnaire de référence en français : définitions rigoureuses, schémas clairs. Indispensable.",
         lien: "",
       },
       {
         type: "themes",
         auteurs: "Cuvelier G.",
-        titre: "Géologie — cours et exercices résolus (BCPST)",
+        titre: "Géologie : cours et exercices résolus (BCPST)",
         ed: "Dunod, 2018",
-        note: "Prépa BCPST — couvre stratigraphie, tectonique, pétrologie et géodynamique avec exercices.",
+        note: "Prépa BCPST : couvre stratigraphie, tectonique, pétrologie et géodynamique avec exercices.",
         lien: "",
       },
       {
@@ -791,7 +791,7 @@ const BIBLIO_FR = [
         auteurs: "Renard M., Lagabrielle Y., Martin E., de Rafélis M.",
         titre: "Éléments de géologie",
         ed: "Dunod, 16e éd. 2018",
-        note: "Le manuel universitaire français de référence — L1 à L3, complet et très bien illustré.",
+        note: "Le manuel universitaire français de référence : L1 à L3, complet et très bien illustré.",
         lien: "",
       },
       {
@@ -805,7 +805,7 @@ const BIBLIO_FR = [
       {
         type: "themes",
         auteurs: "Dercourt J., Paquet J.",
-        titre: "Géologie — objets, méthodes et modèles",
+        titre: "Géologie : objets, méthodes et modèles",
         ed: "Dunod, 12e éd. 2007",
         note: "Manuel classique des classes préparatoires aux grandes écoles françaises.",
         lien: "",
@@ -815,7 +815,7 @@ const BIBLIO_FR = [
         auteurs: "Pellerin J., Helluin M.",
         titre: "Les roches et leur observation",
         ed: "Belin, 2009",
-        note: "Identification des roches sur le terrain et en lame mince — idéal pour les débutants.",
+        note: "Identification des roches sur le terrain et en lame mince, idéal pour les débutants.",
         lien: "",
       },
     ],
@@ -827,7 +827,7 @@ const BIBLIO_FR = [
       {
         type: "web",
         auteurs: "Société Géologique de France",
-        titre: "Géosciences en baladodiffusion — SGF Podcast",
+        titre: "Géosciences en baladodiffusion : SGF Podcast",
         ed: "SGF, en ligne",
         note: "Entretiens avec des géoscientifiques français sur leurs recherches et leurs métiers.",
         lien: "https://www.sgfpodcast.fr",
@@ -835,23 +835,23 @@ const BIBLIO_FR = [
       {
         type: "web",
         auteurs: "BRGM",
-        titre: "BRGM Podcast — Les géosciences pour la société",
+        titre: "BRGM Podcast : Les géosciences pour la société",
         ed: "BRGM, en ligne",
         note: "Décryptage des grands enjeux géologiques (eau, risques, énergie) par les experts du BRGM.",
         lien: "https://podcast.ausha.co/brgm",
       },
       {
         type: "web",
-        auteurs: "AGU — American Geophysical Union",
+        auteurs: "AGU : American Geophysical Union",
         titre: "Third Pod from the Sun",
         ed: "AGU, en ligne",
-        note: "Podcast des géosciences en anglais — histoires de découvertes et de chercheurs, accessible.",
+        note: "Podcast des géosciences en anglais : histoires de découvertes et de chercheurs, accessible.",
         lien: "https://thirdpodfromthesun.com",
       },
       {
         type: "web",
         auteurs: "CNRS",
-        titre: "Cambrousse — le podcast terrain du CNRS",
+        titre: "Cambrousse : le podcast terrain du CNRS",
         ed: "CNRS, en ligne",
         note: "Récits de terrain de chercheurs CNRS en géosciences, biologie et environnement.",
         lien: "https://www.cnrs.fr/fr/podcast/cambrousse",
@@ -861,7 +861,7 @@ const BIBLIO_FR = [
         auteurs: "Météo-France / ONERC",
         titre: "Le Podcast Climat",
         ed: "en ligne",
-        note: "Décryptage scientifique des enjeux climatiques — complémentaire aux géosciences.",
+        note: "Décryptage scientifique des enjeux climatiques, complémentaire aux géosciences.",
         lien: "https://meteofrance.com/actualites-et-dossiers/comprendre-le-climat/podcast-climat",
       },
     ],
@@ -875,7 +875,7 @@ const BIBLIO_FR = [
         auteurs: "Benton M.J.",
         titre: "Vertebrate Palaeontology",
         ed: "Wiley-Blackwell, 4e éd. 2014",
-        note: "Manuel de référence en paléontologie des vertébrés — des poissons aux mammifères, avec phylogénèse et contexte stratigraphique.",
+        note: "Manuel de référence en paléontologie des vertébrés, des poissons aux mammifères, avec phylogénèse et contexte stratigraphique.",
         lien: "",
       },
       {
@@ -883,7 +883,7 @@ const BIBLIO_FR = [
         auteurs: "Prothero D.R.",
         titre: "Bringing Fossils to Life",
         ed: "Columbia UP, 3e éd. 2013",
-        note: "Introduction complète à la paléontologie des invertébrés et vertébrés — taphonomie, systématique, phylogénie.",
+        note: "Introduction complète à la paléontologie des invertébrés et vertébrés : taphonomie, systématique, phylogénie.",
         lien: "",
       },
       {
@@ -891,7 +891,7 @@ const BIBLIO_FR = [
         auteurs: "Clarkson E.N.K.",
         titre: "Invertebrate Palaeontology and Evolution",
         ed: "Blackwell, 4e éd. 1998",
-        note: "Manuel classique sur la paléontologie des invertébrés marins — trilobites, brachiopodes, céphalopodes.",
+        note: "Manuel classique sur la paléontologie des invertébrés marins : trilobites, brachiopodes, céphalopodes.",
         lien: "",
       },
       {
@@ -908,15 +908,15 @@ const BIBLIO_FR = [
         titre:
           "Extraterrestrial cause for the Cretaceous-Tertiary extinction",
         ed: "Science 208, 1980",
-        note: "L'article proposant l'impact météoritique comme cause de l'extinction K-Pg — révolution en paléontologie.",
+        note: "L'article proposant l'impact météoritique comme cause de l'extinction K-Pg, révolution en paléontologie.",
         lien: "",
       },
       {
         type: "web",
         auteurs: "Paleobiology Database",
-        titre: "PBDB — Fossil Occurrences",
+        titre: "PBDB : Fossil Occurrences",
         ed: "en ligne",
-        note: "Base de données mondiale des occurrences fossiles du Phanérozoïque — librement accessible.",
+        note: "Base de données mondiale des occurrences fossiles du Phanérozoïque, librement accessible.",
         lien: "https://paleobiodb.org",
       },
       {
@@ -924,7 +924,7 @@ const BIBLIO_FR = [
         auteurs: "Fossilworks",
         titre: "Interface Paleobiology Database",
         ed: "en ligne",
-        note: "Interface publique de la PBDB — recherche par taxon, période, localité.",
+        note: "Interface publique de la PBDB : recherche par taxon, période, localité.",
         lien: "https://fossilworks.org",
       },
     ],
@@ -936,7 +936,7 @@ const BIBLIO_FR = [
       {
         type: "themes",
         auteurs: "Cas R.A.F., Wright J.V.",
-        titre: "Volcanic Successions — Modern and Ancient",
+        titre: "Volcanic Successions : Modern and Ancient",
         ed: "Chapman & Hall, 1987",
         note: "Référence complète sur la volcanologie : types d'éruptions, dépôts pyroclastiques, environnements.",
         lien: "",
@@ -946,7 +946,7 @@ const BIBLIO_FR = [
         auteurs: "Schmincke H.-U.",
         titre: "Volcanism",
         ed: "Springer, 2004",
-        note: "Synthèse moderne de la volcanologie physique et chimique — du magma aux risques.",
+        note: "Synthèse moderne de la volcanologie physique et chimique, du magma aux risques.",
         lien: "",
       },
       {
@@ -954,7 +954,7 @@ const BIBLIO_FR = [
         auteurs: "Turcotte D.L., Schubert G.",
         titre: "Geodynamics",
         ed: "Cambridge UP, 3e éd. 2014",
-        note: "Manuel de référence en géodynamique quantitative — tectonique, chaleur, gravité, isostasie.",
+        note: "Manuel de référence en géodynamique quantitative : tectonique, chaleur, gravité, isostasie.",
         lien: "",
       },
       {
@@ -962,7 +962,7 @@ const BIBLIO_FR = [
         auteurs: "Morgan W.J.",
         titre: "Rises, trenches, great faults and crustal blocks",
         ed: "J. Geophys. Res. 73, 1968",
-        note: "L'article fondateur des points chauds et des plaques rigides — avec Hess et McKenzie, pilier de la tectonique des plaques.",
+        note: "L'article fondateur des points chauds et des plaques rigides, avec Hess et McKenzie, pilier de la tectonique des plaques.",
         lien: "",
       },
       {
@@ -970,7 +970,7 @@ const BIBLIO_FR = [
         auteurs: "Smithsonian Institution",
         titre: "Global Volcanism Program",
         ed: "en ligne",
-        note: "Base de données de tous les volcans actifs et leur histoire éruptive — suivi en temps réel.",
+        note: "Base de données de tous les volcans actifs et leur histoire éruptive, suivi en temps réel.",
         lien: "https://volcano.si.edu",
       },
       {
@@ -978,7 +978,7 @@ const BIBLIO_FR = [
         auteurs: "IPGP",
         titre: "Observatoires volcanologiques français",
         ed: "en ligne",
-        note: "OVPF (Réunion), OVSG (Guadeloupe), OVSM (Martinique) — surveillance et bulletins.",
+        note: "OVPF (Réunion), OVSG (Guadeloupe), OVSM (Martinique), surveillance et bulletins.",
         lien: "https://www.ipgp.fr",
       },
     ],
@@ -992,7 +992,7 @@ const BIBLIO_FR = [
         auteurs: "Bradley R.S.",
         titre: "Paleoclimatology: Reconstructing Climates of the Quaternary",
         ed: "Elsevier, 3e éd. 2015",
-        note: "Référence complète sur les méthodes et archives paléoclimatiques — carottes, pollens, coraux, spéléothèmes.",
+        note: "Référence complète sur les méthodes et archives paléoclimatiques : carottes, pollens, coraux, spéléothèmes.",
         lien: "",
       },
       {
@@ -1000,7 +1000,7 @@ const BIBLIO_FR = [
         auteurs: "Lowe J.J., Walker M.J.C.",
         titre: "Reconstructing Quaternary Environments",
         ed: "Routledge, 3e éd. 2014",
-        note: "Méthodes de reconstitution des environnements quaternaires — glaciations, interglaciaires, datation.",
+        note: "Méthodes de reconstitution des environnements quaternaires : glaciations, interglaciaires, datation.",
         lien: "",
       },
       {
@@ -1008,7 +1008,7 @@ const BIBLIO_FR = [
         auteurs: "Lisiecki L.E., Raymo M.E.",
         titre: "A Plio-Pleistocene stack of 57 benthic δ18O records",
         ed: "Paleoceanography 20, 2005",
-        note: "La courbe LR04 — référence mondiale des cycles glaciaires du Pléistocène par les foraminifères benthiques.",
+        note: "La courbe LR04, référence mondiale des cycles glaciaires du Pléistocène par les foraminifères benthiques.",
         lien: "",
       },
       {
@@ -1016,7 +1016,7 @@ const BIBLIO_FR = [
         auteurs: "EPICA Community Members",
         titre: "Eight glacial cycles from an Antarctic ice core",
         ed: "Nature 429, 2004",
-        note: "800 000 ans de CO₂ et température enregistrés dans la glace d'EPICA Dome C — preuve des cycles de Milankovitch.",
+        note: "800 000 ans de CO₂ et température enregistrés dans la glace d'EPICA Dome C, preuve des cycles de Milankovitch.",
         lien: "",
       },
       {
@@ -1024,7 +1024,7 @@ const BIBLIO_FR = [
         auteurs: "WGMS",
         titre: "World Glacier Monitoring Service",
         ed: "en ligne",
-        note: "Suivi et base de données des glaciers mondiaux depuis 1894 — accès libre aux données de variation de volume.",
+        note: "Suivi et base de données des glaciers mondiaux depuis 1894, accès libre aux données de variation de volume.",
         lien: "https://wgms.ch",
       },
       {
@@ -1032,7 +1032,7 @@ const BIBLIO_FR = [
         auteurs: "NOAA Paleoclimatology",
         titre: "World Data Service for Paleoclimatology",
         ed: "en ligne",
-        note: "Archives mondiales de données paléoclimatiques — carottes de glace, spéléothèmes, coraux, pollens.",
+        note: "Archives mondiales de données paléoclimatiques : carottes de glace, spéléothèmes, coraux, pollens.",
         lien: "https://www.ncdc.noaa.gov/data-access/paleoclimatology-data",
       },
     ],
@@ -1046,7 +1046,7 @@ const BIBLIO_FR = [
         auteurs: "Deer W.A., Howie R.A., Zussman J.",
         titre: "An Introduction to the Rock-Forming Minerals",
         ed: "Longman, 3e éd. 2013",
-        note: "La bible de la minéralogie des roches — DHZ : référence exhaustive sur les minéraux silicatés.",
+        note: "La bible de la minéralogie des roches, DHZ : référence exhaustive sur les minéraux silicatés.",
         lien: "",
       },
       {
@@ -1054,7 +1054,7 @@ const BIBLIO_FR = [
         auteurs: "Klein C., Dutrow B.",
         titre: "Manual of Mineral Science",
         ed: "Wiley, 23e éd. 2007",
-        note: "Manuel de minéralogie de référence mondiale, successeur du Dana — cristallographie, propriétés physiques.",
+        note: "Manuel de minéralogie de référence mondiale, successeur du Dana : cristallographie, propriétés physiques.",
         lien: "",
       },
       {
@@ -1063,7 +1063,7 @@ const BIBLIO_FR = [
         titre:
           "Using Geochemical Data: Evaluation, Presentation, Interpretation",
         ed: "Longman, 1993",
-        note: "Guide pratique de l'interprétation des données géochimiques — diagrammes, normalisation, discrimination.",
+        note: "Guide pratique de l'interprétation des données géochimiques : diagrammes, normalisation, discrimination.",
         lien: "",
       },
       {
@@ -1079,7 +1079,7 @@ const BIBLIO_FR = [
         auteurs: "RRUFF Project",
         titre: "Raman & IR Spectra Database",
         ed: "en ligne",
-        note: "Spectres Raman et infrarouge de référence pour l'identification des minéraux — Université d'Arizona.",
+        note: "Spectres Raman et infrarouge de référence pour l'identification des minéraux, Université d'Arizona.",
         lien: "https://rruff.info",
       },
       {
@@ -1087,7 +1087,7 @@ const BIBLIO_FR = [
         auteurs: "Webmineral.com",
         titre: "Crystallographic Mineral Data",
         ed: "en ligne",
-        note: "Données cristallographiques et propriétés physiques des minéraux — utile pour l'identification.",
+        note: "Données cristallographiques et propriétés physiques des minéraux, utile pour l'identification.",
         lien: "https://www.webmineral.com",
       },
     ],
@@ -1101,7 +1101,7 @@ const BIBLIO_FR = [
         auteurs: "Sigurdsson H. et al.",
         titre: "Encyclopedia of Volcanoes",
         ed: "Academic Press, 2e éd. 2015",
-        note: "Référence encyclopédique mondiale sur le volcanisme — processus, types, risques.",
+        note: "Référence encyclopédique mondiale sur le volcanisme : processus, types, risques.",
         lien: "",
       },
       {
@@ -1109,13 +1109,13 @@ const BIBLIO_FR = [
         auteurs: "Francis P., Oppenheimer C.",
         titre: "Volcanoes",
         ed: "Oxford UP, 2e éd. 2004",
-        note: "Manuel accessible et complet sur la volcanologie — phénomènes, risques, surveillance.",
+        note: "Manuel accessible et complet sur la volcanologie : phénomènes, risques, surveillance.",
         lien: "",
       },
       {
         type: "web",
         auteurs: "Global Volcanism Program",
-        titre: "Smithsonian Institution — Volcanoes of the World",
+        titre: "Smithsonian Institution : Volcanoes of the World",
         ed: "Smithsonian, en ligne",
         note: "Base de données mondiale des volcans actifs, en éruption et holocene.",
         lien: "https://volcano.si.edu",
@@ -1125,7 +1125,7 @@ const BIBLIO_FR = [
         auteurs: "OVSG-IPGP",
         titre: "Observatoire Volcanologique de Guadeloupe",
         ed: "IPGP, en ligne",
-        note: "Surveillance en temps réel de la Soufrière de Guadeloupe — données et bulletins.",
+        note: "Surveillance en temps réel de la Soufrière de Guadeloupe, données et bulletins.",
         lien: "https://www.ipgp.fr/fr/ovsg",
       },
       {
@@ -1134,7 +1134,7 @@ const BIBLIO_FR = [
         titre:
           "A chemical classification of volcanic rocks based on the total alkali-silica content",
         ed: "J. Petrol. 27(3), 1986",
-        note: "Diagramme TAS de classification des roches volcaniques — référence internationale IUGS.",
+        note: "Diagramme TAS de classification des roches volcaniques, référence internationale IUGS.",
         lien: "",
       },
     ],
@@ -1148,7 +1148,7 @@ const BIBLIO_FR = [
         auteurs: "Hoek E., Bray J.W.",
         titre: "Rock Slope Engineering",
         ed: "Institution of Mining and Metallurgy, 4e éd. 2005",
-        note: "Référence mondiale pour la stabilité des talus rocheux — méthodes de calcul et cas pratiques.",
+        note: "Référence mondiale pour la stabilité des talus rocheux, méthodes de calcul et cas pratiques.",
         lien: "",
       },
       {
@@ -1156,7 +1156,7 @@ const BIBLIO_FR = [
         auteurs: "Terzaghi K., Peck R.B., Mesri G.",
         titre: "Soil Mechanics in Engineering Practice",
         ed: "Wiley, 3e éd. 1996",
-        note: "Le classique de la mécanique des sols par Terzaghi — consolidation, capacité portante, tassement.",
+        note: "Le classique de la mécanique des sols par Terzaghi : consolidation, capacité portante, tassement.",
         lien: "",
       },
       {
@@ -1170,7 +1170,7 @@ const BIBLIO_FR = [
       {
         type: "web",
         auteurs: "Rocscience",
-        titre: "RS2, Slide, Unwedge — logiciels géotechnique",
+        titre: "RS2, Slide, Unwedge : logiciels géotechnique",
         ed: "Rocscience, en ligne",
         note: "Suite logicielle professionnelle de référence pour la géotechnique (versions étudiant disponibles).",
         lien: "https://www.rocscience.com",
@@ -1180,7 +1180,7 @@ const BIBLIO_FR = [
         auteurs: "Hoek E., Brown E.T.",
         titre: "Empirical strength criterion for rock masses",
         ed: "J. Geotech. Eng. ASCE 106, 1980",
-        note: "Critère de rupture de Hoek-Brown — référence mondiale pour la résistance des massifs rocheux.",
+        note: "Critère de rupture de Hoek-Brown, référence mondiale pour la résistance des massifs rocheux.",
         lien: "",
       },
     ],
@@ -1237,7 +1237,7 @@ ${refs
 <span title="${TYPE_ICONS[r.type] || ""}" style="font-size:1rem;flex-shrink:0">${svgIcon(r.type)}</span>
 <div style="flex:1">
 <div style="font-family:var(--serif);font-size:.88rem;font-weight:700;color:var(--ink)">${r.titre}</div>
-<div style="font-size:.8rem;color:var(--muted);margin-top:2px">${r.auteurs} — <em>${r.ed}</em></div>
+<div style="font-size:.8rem;color:var(--muted);margin-top:2px">${r.auteurs} · <em>${r.ed}</em></div>
 </div>
 ${r.lien ? `<a href="${r.lien}" target="_blank" rel="noopener" style="flex-shrink:0;font-size:.75rem;color:var(--rust);text-decoration:none;white-space:nowrap">${svgIcon("out")} ${_EN ? "Access" : "Accès"}</a>` : ""}
 </div>

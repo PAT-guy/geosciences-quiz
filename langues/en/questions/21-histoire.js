@@ -13,7 +13,7 @@ QDB_EN[21] = {
         "William Smith"
       ],
       "c": 1,
-      "e": "Nicolas Sténon (1669) established the principles of superposition, original horizontality and lateral continuity — the foundation of stratigraphy."
+      "e": "Nicolas Sténon (1669) established the principles of superposition, original horizontality and lateral continuity, the foundation of stratigraphy."
     },
     {
       "tid": 21,
@@ -58,7 +58,7 @@ QDB_EN[21] = {
         "Arthur Holmes, by proposing mantle convection as the driver of crustal movements"
       ],
       "c": 0,
-      "e": "Alfred Wegener (1912) proposed continental drift based on matching coastlines and fossils — rejected at the time, confirmed 50 years later."
+      "e": "Alfred Wegener (1912) proposed continental drift based on matching coastlines and fossils, rejected at the time, confirmed 50 years later."
     },
     {
       "tid": 21,
@@ -103,7 +103,7 @@ QDB_EN[21] = {
         "The exact iron-nickel composition of the Earth's core"
       ],
       "c": 1,
-      "e": "GPS and VLBI directly measure plate motions — confirming the predictions of plate tectonic theory. Detail: The velocities of tectonic plate motion (1–10 cm/yr)."
+      "e": "GPS and VLBI directly measure plate motions, confirming the predictions of plate tectonic theory. Detail: The velocities of tectonic plate motion (1–10 cm/yr)."
     },
     {
       "tid": 21,
@@ -118,7 +118,7 @@ QDB_EN[21] = {
         "That vast glaciers once covered Europe"
       ],
       "c": 3,
-      "e": "Agassiz demonstrated that immense glaciers once covered Europe — founding glaciology and Quaternary geology. Detail: That vast glaciers once covered Europe (the ice ages)."
+      "e": "Agassiz demonstrated that immense glaciers once covered Europe, founding glaciology and Quaternary geology. Detail: That vast glaciers once covered Europe (the ice ages)."
     },
     {
       "tid": 21,
@@ -163,7 +163,7 @@ QDB_EN[21] = {
         "The discovery of the natural radioactivity of rocks and its use in dating, formalized two centuries later"
       ],
       "c": 2,
-      "e": "Nicolas Sténon (Niels Stensen) laid the foundations of stratigraphy two centuries before Hutton and Lyell — his three principles are still taught today."
+      "e": "Nicolas Sténon (Niels Stensen) laid the foundations of stratigraphy two centuries before Hutton and Lyell; his three principles are still taught today."
     },
     {
       "tid": 21,
@@ -178,7 +178,7 @@ QDB_EN[21] = {
         "The invention of the geologist's compass for measuring dips in the field"
       ],
       "c": 2,
-      "e": "Hutton founded uniformitarianism in geology — his vision of near-infinite geological time challenged the dominant catastrophism and allowed Darwin to conceive of biological evolution through small incremental steps. Detail: Plutonism and the idea of deep geological time ('no vestige of a beginning, no prospect of an end'), illustrated by the Siccar Point unconformity (1788)."
+      "e": "Hutton founded uniformitarianism in geology; his vision of near-infinite geological time challenged the dominant catastrophism and allowed Darwin to conceive of biological evolution through small incremental steps. Detail: Plutonism and the idea of deep geological time ('no vestige of a beginning, no prospect of an end'), illustrated by the Siccar Point unconformity (1788)."
     },
     {
       "tid": 21,
@@ -193,7 +193,7 @@ QDB_EN[21] = {
         "Uniformitarianism, promoted through his Principles of Geology"
       ],
       "c": 3,
-      "e": "Lyell argued that present-day geological processes (erosion, sedimentation, volcanism) are sufficient to explain the whole of Earth's history — rejecting catastrophes as the main explanation."
+      "e": "Lyell argued that present-day geological processes (erosion, sedimentation, volcanism) are sufficient to explain the whole of Earth's history, rejecting catastrophes as the main explanation."
     },
     {
       "tid": 21,
@@ -208,7 +208,7 @@ QDB_EN[21] = {
         "The discovery of oceanic crust through systematic acoustic sounding of the seafloor during hydrographic surveys"
       ],
       "c": 0,
-      "e": "Wegener had no plausible mechanism (plate tectonics would come 40 years later) — his theory was confirmed in the 1960s by paleomagnetic data and evidence of seafloor spreading."
+      "e": "Wegener had no plausible mechanism (plate tectonics would come 40 years later); his theory was confirmed in the 1960s by paleomagnetic data and evidence of seafloor spreading."
     },
     {
       "tid": 21,
@@ -223,7 +223,7 @@ QDB_EN[21] = {
         "She classified minerals by their crystallographic structure, extending Haüy's work"
       ],
       "c": 1,
-      "e": "As early as 1905, Ernest Rutherford proposed using radioactive decay to date rocks — Arthur Holmes carried out the first Pb datings in 1911, putting the age of the Earth at about 4 Ga."
+      "e": "As early as 1905, Ernest Rutherford proposed using radioactive decay to date rocks: Arthur Holmes carried out the first Pb datings in 1911, putting the age of the Earth at about 4 Ga."
     },
     {
       "tid": 21,
@@ -253,7 +253,7 @@ QDB_EN[21] = {
         "He proposed the first systematic classification of igneous rocks by composition, later adopted in petrology"
       ],
       "c": 2,
-      "e": "William Smith's geological map (1815) is considered one of the most important maps ever produced — he established that fossils could be used to correlate layers across the whole of England."
+      "e": "William Smith's geological map (1815) is considered one of the most important maps ever produced; he established that fossils could be used to correlate layers across the whole of England."
     },
     {
       "tid": 21,
@@ -268,7 +268,7 @@ QDB_EN[21] = {
         "The diversity of seafloor relief and the occurrence of manganese nodules"
       ],
       "c": 3,
-      "e": "The Challenger expedition (Murray, Wyville Thomson) founded modern oceanography — its 50 volumes of results described, for the first time, the geology of the deep sea and the distribution of abyssal fauna."
+      "e": "The Challenger expedition (Murray, Wyville Thomson) founded modern oceanography; its 50 volumes of results described, for the first time, the geology of the deep sea and the distribution of abyssal fauna."
     },
     {
       "tid": 21,
@@ -283,7 +283,7 @@ QDB_EN[21] = {
         "The development of radiometric dating and the mantle-convection hypothesis"
       ],
       "c": 3,
-      "e": "In 1944, Holmes published in Principles of Physical Geology a mantle convection model that foreshadowed plate tectonics — he was one of the few geologists to defend Wegener in the 1930s."
+      "e": "In 1944, Holmes published in Principles of Physical Geology a mantle convection model that foreshadowed plate tectonics; he was one of the few geologists to defend Wegener in the 1930s."
     },
     {
       "tid": 21,
@@ -298,7 +298,7 @@ QDB_EN[21] = {
         "Their results were kept confidential for the program's first twenty years, before being released academically"
       ],
       "c": 1,
-      "e": "The DSDP (1968) provided direct proof of ocean-floor spreading through the dating of seafloor basalts — ODP and IODP (through 2024) revolutionized paleoclimatology, tectonics and the geobiology of the seafloor."
+      "e": "The DSDP (1968) provided direct proof of ocean-floor spreading through the dating of seafloor basalts: ODP and IODP (through 2024) revolutionized paleoclimatology, tectonics and the geobiology of the seafloor."
     }
   ],
   "1": [
@@ -345,7 +345,7 @@ QDB_EN[21] = {
         "Continental drift, based on the matching Italian coastlines"
       ],
       "c": 1,
-      "e": "Arduino created the first stratigraphic classification of Italian terrains — the origin of our geological eras (Primary, Secondary, Tertiary)."
+      "e": "Arduino created the first stratigraphic classification of Italian terrains: the origin of our geological eras (Primary, Secondary, Tertiary)."
     },
     {
       "tid": 21,
@@ -402,7 +402,7 @@ QDB_EN[21] = {
         "The detailed mapping of the thermohaline circulation of the world's oceans"
       ],
       "c": 2,
-      "e": "Hess proposed that mid-ocean ridges are accretion zones where mantle material rises and pushes the plates apart — confirmed by Vine-Matthews-Morley (1963)."
+      "e": "Hess proposed that mid-ocean ridges are accretion zones where mantle material rises and pushes the plates apart, confirmed by Vine-Matthews-Morley (1963)."
     },
     {
       "tid": 21,
@@ -462,7 +462,7 @@ QDB_EN[21] = {
         "The theory of Quaternary glaciations, published before Agassiz"
       ],
       "c": 1,
-      "e": "Cuvier established the comparative anatomy of fossil vertebrates and proved that species can go extinct — but his catastrophist explanation was later superseded by Darwinism and uniformitarianism."
+      "e": "Cuvier established the comparative anatomy of fossil vertebrates and proved that species can go extinct, but his catastrophist explanation was later superseded by Darwinism and uniformitarianism."
     },
     {
       "tid": 21,
@@ -477,7 +477,7 @@ QDB_EN[21] = {
         "Werner, who proposed an oceanic origin for rocks, and Hutton, who emphasized internal heat"
       ],
       "c": 3,
-      "e": "The Neptunism/Plutonism controversy shaped late-18th-century geology — Hutton proved the igneous origin of granites (through their contact with limestones at Salisbury Crags) and established a theory of the Earth based on the rock cycle."
+      "e": "The Neptunism/Plutonism controversy shaped late-18th-century geology: Hutton proved the igneous origin of granites (through their contact with limestones at Salisbury Crags) and established a theory of the Earth based on the rock cycle."
     },
     {
       "tid": 21,
@@ -492,7 +492,7 @@ QDB_EN[21] = {
         "The invention of the dip compass, later used by other researchers to measure the paleomagnetism of rocks"
       ],
       "c": 1,
-      "e": "Agassiz presented his glacial theory in 1837 to the Swiss Society of Natural Sciences — initially ridiculed, it was accepted in the 1840s in the face of mounting evidence from glacial deposits and landforms."
+      "e": "Agassiz presented his glacial theory in 1837 to the Swiss Society of Natural Sciences: initially ridiculed, it was accepted in the 1840s in the face of mounting evidence from glacial deposits and landforms."
     },
     {
       "tid": 21,
@@ -507,7 +507,7 @@ QDB_EN[21] = {
         "By geothermal heat-flow measurements at various points around the globe, compiled over several decades"
       ],
       "c": 1,
-      "e": "Inge Lehmann discovered the solid inner core in 1936 by analyzing PKiKP waves — a discovery made purely through seismogram analysis, with no direct access to that depth of 5,100 km."
+      "e": "Inge Lehmann discovered the solid inner core in 1936 by analyzing PKiKP waves: a discovery made purely through seismogram analysis, with no direct access to that depth of 5,100 km."
     },
     {
       "uid": "en-21-096",
@@ -534,7 +534,7 @@ QDB_EN[21] = {
         "Harold Jeffreys, a physicist who firmly opposed continental drift until the very end of his scientific career"
       ],
       "c": 1,
-      "e": "Blackett and Runcorn measured apparent polar wander paths from Europe and North America — divergent if the continents were assumed fixed, they converged when the continents were reunited as in Wegener's Pangaea."
+      "e": "Blackett and Runcorn measured apparent polar wander paths from Europe and North America: divergent if the continents were assumed fixed, they converged when the continents were reunited as in Wegener's Pangaea."
     },
     {
       "tid": 21,
@@ -549,7 +549,7 @@ QDB_EN[21] = {
         "The isotope research of Urey, Emiliani and Epstein"
       ],
       "c": 3,
-      "e": "Urey's isotope laboratory at Chicago (in the postwar years) trained an entire generation of isotope geochemists — Emiliani revolutionized marine paleoclimatology, and Epstein developed carbonate isotopic thermometry."
+      "e": "Urey's isotope laboratory at Chicago (in the postwar years) trained an entire generation of isotope geochemists: Emiliani revolutionized marine paleoclimatology, and Epstein developed carbonate isotopic thermometry."
     },
     {
       "tid": 21,
@@ -564,7 +564,7 @@ QDB_EN[21] = {
         "The introduction of the first computers into geology laboratories, making field data processing easier"
       ],
       "c": 1,
-      "e": "After decades of rejection, plate tectonics established itself in under 10 years (1963–1972) across every geoscience sub-discipline — a scientific revolution in the Kuhnian sense, sometimes called the 'Plate Tectonics Revolution'."
+      "e": "After decades of rejection, plate tectonics established itself in under 10 years (1963–1972) across every geoscience sub-discipline: a scientific revolution in the Kuhnian sense, sometimes called the 'Plate Tectonics Revolution'."
     },
     {
       "tid": 21,
@@ -579,7 +579,7 @@ QDB_EN[21] = {
         "The existence of the inner core, inferred from seismic-wave paths in 1936"
       ],
       "c": 3,
-      "e": "Lehmann inferred the existence of a solid inner core surrounded by a liquid outer core by comparing PKP wave arrival times — a remarkable discovery made with slide rules and logarithm tables."
+      "e": "Lehmann inferred the existence of a solid inner core surrounded by a liquid outer core by comparing PKP wave arrival times: a remarkable discovery made with slide rules and logarithm tables."
     },
     {
       "tid": 21,
@@ -618,7 +618,7 @@ QDB_EN[21] = {
       "lvl": 2,
       "idx": 1,
       "uid": "en-21-042",
-      "q": "In his major work Das Antlitz der Erde (1883-1909), Eduard Suess anticipates two major concepts — which ones?",
+      "q": "In his major work Das Antlitz der Erde (1883-1909), Eduard Suess anticipates two major concepts, which ones?",
       "opts": [
         "Continental drift and convection currents as the associated driving mechanism",
         "Sequence stratigraphy and eustatic sea-level cycles",
@@ -626,7 +626,7 @@ QDB_EN[21] = {
         "Radiometric geochronology and magnetic anomalies of mid-ocean ridges"
       ],
       "c": 2,
-      "e": "Suess reconstructs paleogeographies without knowing the mechanism of plate tectonics — a remarkable precursor to Wegener. The names Tethys and Gondwana-Land appear in this major multi-volume work published between 1883 and 1909. Detail: The existence of Tethys (a vanished ancient ocean) and Gondwana (a southern supercontinent)."
+      "e": "Suess reconstructs paleogeographies without knowing the mechanism of plate tectonics: a remarkable precursor to Wegener. The names Tethys and Gondwana-Land appear in this major multi-volume work published between 1883 and 1909. Detail: The existence of Tethys (a vanished ancient ocean) and Gondwana (a southern supercontinent)."
     },
     {
       "tid": 21,
@@ -641,7 +641,7 @@ QDB_EN[21] = {
         "It proves the existence of a solid inner core at Earth's center, otherwise confirmed by Lehmann"
       ],
       "c": 1,
-      "e": "Symmetric magnetic stripes on either side of ridges record magnetic field reversals as the ocean floor is created — irrefutable physical proof."
+      "e": "Symmetric magnetic stripes on either side of ridges record magnetic field reversals as the ocean floor is created, irrefutable physical proof."
     },
     {
       "tid": 21,
@@ -686,7 +686,7 @@ QDB_EN[21] = {
         "The color of successive layers makes it possible to recognize species"
       ],
       "c": 0,
-      "e": "Their geological description of the Paris region shows that fossil faunas are stratigraphically distinctive — the direct foundation of biostratigraphy."
+      "e": "Their geological description of the Paris region shows that fossil faunas are stratigraphically distinctive, the direct foundation of biostratigraphy."
     },
     {
       "tid": 21,
@@ -716,7 +716,7 @@ QDB_EN[21] = {
         "He discovers the main index fossils characteristic of the Cambrian"
       ],
       "c": 0,
-      "e": "Lyell formalizes uniformitarianism and creates a Tertiary stratigraphic nomenclature based on the percentage of mollusk species still living — a direct influence on Darwin."
+      "e": "Lyell formalizes uniformitarianism and creates a Tertiary stratigraphic nomenclature based on the percentage of mollusk species still living: a direct influence on Darwin."
     },
     {
       "tid": 21,
@@ -731,14 +731,14 @@ QDB_EN[21] = {
         "~2900 km, based on diffracted P waves"
       ],
       "c": 3,
-      "e": "The Core-Mantle Boundary (CMB) at ~2900 km is identified by Gutenberg from the deflection of P waves — one of the major boundaries of Earth's internal structure."
+      "e": "The Core-Mantle Boundary (CMB) at ~2900 km is identified by Gutenberg from the deflection of P waves, one of the major boundaries of Earth's internal structure."
     },
     {
       "tid": 21,
       "lvl": 2,
       "idx": 9,
       "uid": "en-21-050",
-      "q": "John Phillips (1841) proposes the three major eras — which ones and on what basis?",
+      "q": "John Phillips (1841) proposes the three major eras, which ones and on what basis?",
       "opts": [
         "Primary, Secondary, and Tertiary, distinguished by lithology",
         "Precambrian, Phanerozoic, and Quaternary, distinguished by radiometric age",
@@ -746,7 +746,7 @@ QDB_EN[21] = {
         "Paleozoic, Mesozoic and Cenozoic, distinguished by their fossil faunas"
       ],
       "c": 3,
-      "e": "Phillips bases the division into eras on the major faunal breaks (mass extinctions) — a biostratigraphic approach that still structures our geological time scale today."
+      "e": "Phillips bases the division into eras on the major faunal breaks (mass extinctions): a biostratigraphic approach that still structures our geological time scale today."
     },
     {
       "tid": 21,
@@ -761,7 +761,7 @@ QDB_EN[21] = {
         "Ancient DNA and preserved proteins provide evidence of relationships among extinct species"
       ],
       "c": 3,
-      "e": "The 2022 Nobel Prize in Medicine (Svante Pääbo) crowned decades of aDNA development — revealing Neanderthal/Denisovan/Homo sapiens hybridization and transforming our understanding of human evolution."
+      "e": "The 2022 Nobel Prize in Medicine (Svante Pääbo) crowned decades of aDNA development, revealing Neanderthal/Denisovan/Homo sapiens hybridization and transforming our understanding of human evolution."
     },
     {
       "tid": 21,
@@ -776,7 +776,7 @@ QDB_EN[21] = {
         "It refuted the giant impact theory of the Moon's formation by showing chemical composition incompatibilities"
       ],
       "c": 2,
-      "e": "The lunar crater calibration curve (based on Apollo ages) is the reference for dating planetary surfaces throughout the solar system — Apollo remains the most scientifically productive mission in history."
+      "e": "The lunar crater calibration curve (based on Apollo ages) is the reference for dating planetary surfaces throughout the solar system: Apollo remains the most scientifically productive mission in history."
     },
     {
       "tid": 21,
@@ -791,7 +791,7 @@ QDB_EN[21] = {
         "The prediction of earthquake dates and their display on world maps"
       ],
       "c": 1,
-      "e": "OneGeology (2007+) aggregates national geological maps from 120 countries — GeoMapApp (LDEO) integrates bathymetry, geophysics, and geochemistry into a single freely accessible portal."
+      "e": "OneGeology (2007+) aggregates national geological maps from 120 countries: GeoMapApp (LDEO) integrates bathymetry, geophysics, and geochemistry into a single freely accessible portal."
     },
     {
       "tid": 21,
@@ -806,7 +806,7 @@ QDB_EN[21] = {
         "The near-total absence of scientific debate around this question, with the community remaining indifferent to the discovery"
       ],
       "c": 0,
-      "e": "The Alvarez hypothesis was published in Science in 1980 and was immediately controversial — the discovery of the Chicxulub crater (1991) and worldwide evidence (shocked quartz, spherules) led to its acceptance around 1993-1995."
+      "e": "The Alvarez hypothesis was published in Science in 1980 and was immediately controversial: the discovery of the Chicxulub crater (1991) and worldwide evidence (shocked quartz, spherules) led to its acceptance around 1993-1995."
     },
     {
       "tid": 21,
@@ -821,7 +821,7 @@ QDB_EN[21] = {
         "The study of landforms has incorporated the measurement and modeling of erosion"
       ],
       "c": 3,
-      "e": "Modern quantitative geomorphology (Dietrich, Kirby, Whipple) extracts erosion and tectonic uplift rates from river profiles and topography — transferable to Mars, Titan, and Venus."
+      "e": "Modern quantitative geomorphology (Dietrich, Kirby, Whipple) extracts erosion and tectonic uplift rates from river profiles and topography, transferable to Mars, Titan, and Venus."
     },
     {
       "tid": 21,
@@ -851,14 +851,14 @@ QDB_EN[21] = {
         "Deflections of the vertical near the Himalayas suggest that mountain relief is compensated at depth"
       ],
       "c": 3,
-      "e": "Pratt and Airy proposed two different models (variable density vs. variable crustal thickness) to explain the same observation — both mechanisms operate simultaneously depending on the geological context."
+      "e": "Pratt and Airy proposed two different models (variable density vs. variable crustal thickness) to explain the same observation; both mechanisms operate simultaneously depending on the geological context."
     },
     {
       "tid": 21,
       "lvl": 2,
       "idx": 17,
       "uid": "en-21-058",
-      "q": "The role of women in the history of geology has long been underestimated — among the pioneers:",
+      "q": "The role of women in the history of geology has long been underestimated, among the pioneers:",
       "opts": [
         "Inge Lehmann (plate tectonics), Marie Tharp (inner core), Tilly Edinger (seismology) and Florence Bascom (paleobotany)",
         "Inge Lehmann (inner core), Marie Tharp (seafloor maps), Tilly Edinger (paleoneurology) and Florence Bascom (petrography)",
@@ -866,7 +866,7 @@ QDB_EN[21] = {
         "Mary Anning (continental drift), Marie Tharp (paleoneurology), Inge Lehmann (petrography) and Florence Bascom (seafloor maps)"
       ],
       "c": 1,
-      "e": "Marie Tharp, working with Bruce Heezen at the Lamont Observatory, drew the first physiographic map of the ocean floor (1957), revealing the Great Mid-Atlantic Rift — a crucial piece of evidence for plate tectonics."
+      "e": "Marie Tharp, working with Bruce Heezen at the Lamont Observatory, drew the first physiographic map of the ocean floor (1957), revealing the Great Mid-Atlantic Rift: a crucial piece of evidence for plate tectonics."
     },
     {
       "tid": 21,
@@ -896,7 +896,7 @@ QDB_EN[21] = {
         "An approach that dates fossils by their color"
       ],
       "c": 2,
-      "e": "Total Evidence Dating, paleoproteomics, and fossil calibrations of molecular clocks illustrate the convergence of the two approaches — integrative paleobiology is now the norm in leading evolution journals."
+      "e": "Total Evidence Dating, paleoproteomics, and fossil calibrations of molecular clocks illustrate the convergence of the two approaches: integrative paleobiology is now the norm in leading evolution journals."
     }
   ],
   "3": [
@@ -928,7 +928,7 @@ QDB_EN[21] = {
         "Meteorites contain zircons younger than terrestrial granites"
       ],
       "c": 0,
-      "e": "Earth-mantle-crust differentiation altered the U/Pb ratios — but the ²⁰⁷Pb/²⁰⁶Pb ratio of a meteoritic isochron captures the age of the Solar System without this bias."
+      "e": "Earth-mantle-crust differentiation altered the U/Pb ratios, but the ²⁰⁷Pb/²⁰⁶Pb ratio of a meteoritic isochron captures the age of the Solar System without this bias."
     },
     {
       "tid": 21,
@@ -943,7 +943,7 @@ QDB_EN[21] = {
         "It maps mantle partial melting zones through a dedicated seismic reflection method"
       ],
       "c": 1,
-      "e": "P- and S-wave velocity anomalies (±2-3% relative to PREM) reveal structures consistent with expected dynamics — cold slabs sinking downward, hot plumes rising upward."
+      "e": "P- and S-wave velocity anomalies (±2-3% relative to PREM) reveal structures consistent with expected dynamics: cold slabs sinking downward, hot plumes rising upward."
     },
     {
       "tid": 21,
@@ -958,7 +958,7 @@ QDB_EN[21] = {
         "A gradual extinction spread over several million years"
       ],
       "c": 0,
-      "e": "The normal cosmic iridium flux is ~0.1 ng/cm²/yr. The observed layer implies a concentration 30-100× higher — only a massive impact can explain this near-instantaneous deposit."
+      "e": "The normal cosmic iridium flux is ~0.1 ng/cm²/yr. The observed layer implies a concentration 30-100× higher: only a massive impact can explain this near-instantaneous deposit."
     },
     {
       "tid": 21,
@@ -988,7 +988,7 @@ QDB_EN[21] = {
         "A dense crust without fractures and few ancient impacts"
       ],
       "c": 2,
-      "e": "GRAIL's fine gravitational mapping reveals that the lunar crust is an extremely fractured, porous medium — a legacy of the intense late heavy bombardment (~3.9 Ga). Detail: A highly porous crust (~12% porosity) and a history of intense impacts — a direct constraint on lunar formation models."
+      "e": "GRAIL's fine gravitational mapping reveals that the lunar crust is an extremely fractured, porous medium: a legacy of the intense late heavy bombardment (~3.9 Ga). Detail: A highly porous crust (~12% porosity) and a history of intense impacts; a direct constraint on lunar formation models."
     },
     {
       "tid": 21,
@@ -1003,7 +1003,7 @@ QDB_EN[21] = {
         "He was the first to propose the modern concept of an active subduction zone, thirty years before its confirmation"
       ],
       "c": 2,
-      "e": "Holmes fills the gap in Wegener's mechanism by proposing mantle convection cells as the driving force — anticipating modern geodynamic models."
+      "e": "Holmes fills the gap in Wegener's mechanism by proposing mantle convection cells as the driving force, anticipating modern geodynamic models."
     },
     {
       "tid": 21,
@@ -1018,7 +1018,7 @@ QDB_EN[21] = {
         "They define the Cambrian and Silurian from Welsh fossil faunas"
       ],
       "c": 3,
-      "e": "Their work in Wales shows that lithologically different rocks containing the same faunas are contemporaneous — the foundation of biostratigraphy at an international scale."
+      "e": "Their work in Wales shows that lithologically different rocks containing the same faunas are contemporaneous, the foundation of biostratigraphy at an international scale."
     },
     {
       "tid": 21,
@@ -1033,7 +1033,7 @@ QDB_EN[21] = {
         "Plate tectonics illustrates a paradigm shift"
       ],
       "c": 3,
-      "e": "Plate tectonics illustrates the structure of scientific revolutions — fixism was the dominant paradigm, anomalies accumulated (paleomagnetism, fossils, oceanic ages), and the shift was rapid (1963-1970)."
+      "e": "Plate tectonics illustrates the structure of scientific revolutions: fixism was the dominant paradigm, anomalies accumulated (paleomagnetism, fossils, oceanic ages), and the shift was rapid (1963-1970)."
     },
     {
       "tid": 21,
@@ -1048,7 +1048,7 @@ QDB_EN[21] = {
         "Lord Kelvin, who estimated Earth’s age from its rate of cooling"
       ],
       "c": 3,
-      "e": "Kelvin published his calculation in 1862 — Darwin and geologists knew that his 20-40 Ma was incompatible with their observations but could not refute it. The discovery of radioactivity (1896) invalidated his basic assumption."
+      "e": "Kelvin published his calculation in 1862: Darwin and geologists knew that his 20-40 Ma was incompatible with their observations but could not refute it. The discovery of radioactivity (1896) invalidated his basic assumption."
     },
     {
       "tid": 21,
@@ -1063,7 +1063,7 @@ QDB_EN[21] = {
         "The systematic radiometric dating of seafloor basalts, carried out mainly in later drilling programs"
       ],
       "c": 0,
-      "e": "Wilson (a Canadian) was one of the architects of plate tectonics — his transform faults explained why ridges appear offset and confirmed that plates are rigid."
+      "e": "Wilson (a Canadian) was one of the architects of plate tectonics; his transform faults explained why ridges appear offset and confirmed that plates are rigid."
     },
     {
       "tid": 21,
@@ -1093,7 +1093,7 @@ QDB_EN[21] = {
         "Boreholes and chemical analyses showed a sterile crust below 100 m"
       ],
       "c": 0,
-      "e": "Thomas Gold proposed the deep biosphere in 1992 — considered speculative, it was confirmed by IODP cores showing living microorganisms several km beneath the seafloor, with measurable active metabolisms."
+      "e": "Thomas Gold proposed the deep biosphere in 1992; considered speculative, it was confirmed by IODP cores showing living microorganisms several km beneath the seafloor, with measurable active metabolisms."
     },
     {
       "tid": 21,
@@ -1108,7 +1108,7 @@ QDB_EN[21] = {
         "Remote observation of deep caves, oil reservoirs, and metal veins"
       ],
       "c": 2,
-      "e": "GPS (mm precision) directly measures plate motion (consistent with plate tectonics predictions) — InSAR detects co-seismic and volcanic deformation on a global scale. Detail: The direct measurement of present-day tectonic deformation (mm/yr), plate motion, sea-level variations, and water storage changes — in near real time and at a global scale."
+      "e": "GPS (mm precision) directly measures plate motion (consistent with plate tectonics predictions): InSAR detects co-seismic and volcanic deformation on a global scale. Detail: The direct measurement of present-day tectonic deformation (mm/yr), plate motion, sea-level variations, and water storage changes, in near real time and at a global scale."
     },
     {
       "tid": 21,
@@ -1123,7 +1123,7 @@ QDB_EN[21] = {
         "That life in hot springs depends on light, atmospheric oxygen, and plant matter"
       ],
       "c": 1,
-      "e": "Carl Woese (1977) discovered Archaea as a third domain of life — their abundance in hydrothermal systems and the deep subsurface has transformed our understanding of the limits of habitability and the origin of life."
+      "e": "Carl Woese (1977) discovered Archaea as a third domain of life; their abundance in hydrothermal systems and the deep subsurface has transformed our understanding of the limits of habitability and the origin of life."
     },
     {
       "tid": 21,
@@ -1138,7 +1138,7 @@ QDB_EN[21] = {
         "Eminent geologists rejected drift while evidence was accumulating"
       ],
       "c": 3,
-      "e": "Haug and Termier built a geology of mountain ranges (geosynclinal theory) that perfectly explained the Alps without continental drift — plate tectonics had to demonstrate that it explained the same facts better. Detail: Eminent geoscientists rejected continental drift on theoretical grounds (resistance of the oceans) even as evidence accumulated — illustrating how the dominant paradigm slows new ideas."
+      "e": "Haug and Termier built a geology of mountain ranges (geosynclinal theory) that perfectly explained the Alps without continental drift; plate tectonics had to demonstrate that it explained the same facts better. Detail: Eminent geoscientists rejected continental drift on theoretical grounds (resistance of the oceans) even as evidence accumulated, illustrating how the dominant paradigm slows new ideas."
     },
     {
       "tid": 21,
@@ -1153,7 +1153,7 @@ QDB_EN[21] = {
         "Processes known on Earth can operate on other worlds under different physical conditions"
       ],
       "c": 3,
-      "e": "Comparative planetary geology (Shoemaker, Hartmann, Carr) showed that the fundamental principles of geology apply universally — Mars, Venus, the Moon, and the moons of the giant planets are now geological laboratories."
+      "e": "Comparative planetary geology (Shoemaker, Hartmann, Carr) showed that the fundamental principles of geology apply universally: Mars, Venus, the Moon, and the moons of the giant planets are now geological laboratories."
     },
     {
       "tid": 21,
@@ -1168,7 +1168,7 @@ QDB_EN[21] = {
         "The small number of specialized journals and slow publication times"
       ],
       "c": 0,
-      "e": "Indigenous and Local Knowledge documents geological changes over millennia (volcanoes, earthquakes, floods) — its integration into modern geosciences is now recognized as a valuable resource."
+      "e": "Indigenous and Local Knowledge documents geological changes over millennia (volcanoes, earthquakes, floods); its integration into modern geosciences is now recognized as a valuable resource."
     }
   ],
   "4": [
@@ -1215,7 +1215,7 @@ QDB_EN[21] = {
         "Yes: it suggests liquid iron trapped in pockets parallel to the equator"
       ],
       "c": 2,
-      "e": "The ~3% P-wave velocity anisotropy between N-S and E-W in the inner core is consistent with preferentially textured ε-iron (hcp) crystals. The alignment mechanism (directional solidification, convection) remains debated. Detail: Yes — it suggests a preferred crystal texture of iron (hexagonal close-packed) aligned along the rotation axis, probably linked to solidification or convection of the inner core."
+      "e": "The ~3% P-wave velocity anisotropy between N-S and E-W in the inner core is consistent with preferentially textured ε-iron (hcp) crystals. The alignment mechanism (directional solidification, convection) remains debated. Detail: Yes, it suggests a preferred crystal texture of iron (hexagonal close-packed) aligned along the rotation axis, probably linked to solidification or convection of the inner core."
     },
     {
       "tid": 21,
@@ -1245,7 +1245,7 @@ QDB_EN[21] = {
         "Complete thermodynamic modeling of mineral assemblages stable at high pressure and high temperature"
       ],
       "c": 2,
-      "e": "Applying ML (CNNs, random forests) to XRF/XRD spectra allows processing of millions of analyses — revolutionizing mineral exploration, planetology (Mars rover data), and the discovery of new mineral species."
+      "e": "Applying ML (CNNs, random forests) to XRF/XRD spectra allows processing of millions of analyses, revolutionizing mineral exploration, planetology (Mars rover data), and the discovery of new mineral species."
     },
     {
       "tid": 21,
@@ -1260,7 +1260,7 @@ QDB_EN[21] = {
         "It identifies the volcanic source of the iridium and rules out an impact"
       ],
       "c": 0,
-      "e": "The Yucatan impact structure (breccia rings, shocked quartz, coesite) confirms both the location and the size of the impactor (~10 km) — closing the debate on the nature of the K-Pg agent."
+      "e": "The Yucatan impact structure (breccia rings, shocked quartz, coesite) confirms both the location and the size of the impactor (~10 km), closing the debate on the nature of the K-Pg agent."
     },
     {
       "tid": 21,
@@ -1275,7 +1275,7 @@ QDB_EN[21] = {
         "Mantle upwelling and spreading, followed by downwelling, anticipated divergence and convergence"
       ],
       "c": 3,
-      "e": "Holmes describes convection cells where the rising current separates the continents and the descending current drags them along — a correct vision of the driving mechanism, even without knowing the seismic and oceanic details revealed 30 years later."
+      "e": "Holmes describes convection cells where the rising current separates the continents and the descending current drags them along: a correct vision of the driving mechanism, even without knowing the seismic and oceanic details revealed 30 years later."
     },
     {
       "tid": 21,
@@ -1305,7 +1305,7 @@ QDB_EN[21] = {
         "Mapping served extractive interests while also training local geologists"
       ],
       "c": 3,
-      "e": "The history of the GSI (Geological Survey of India, 1851), BRGM Africa, or the Colonial Geological Survey illustrates how geology served resource extraction — and how it was later reappropriated by independent states."
+      "e": "The history of the GSI (Geological Survey of India, 1851), BRGM Africa, or the Colonial Geological Survey illustrates how geology served resource extraction, and how it was later reappropriated by independent states."
     },
     {
       "tid": 21,
@@ -1320,7 +1320,7 @@ QDB_EN[21] = {
         "Geological resources lose their strategic value with the energy transition"
       ],
       "c": 2,
-      "e": "The Lithium Triangle (South America), Chinese rare earths, Saharan water resources, and Middle Eastern oil fields show that geology is at the heart of 21st-century geopolitical issues. Detail: Geological resources (oil, critical metals, groundwater) shape geopolitical relations, conflicts, and energy transitions — making the geologist a key player in strategic decisions."
+      "e": "The Lithium Triangle (South America), Chinese rare earths, Saharan water resources, and Middle Eastern oil fields show that geology is at the heart of 21st-century geopolitical issues. Detail: Geological resources (oil, critical metals, groundwater) shape geopolitical relations, conflicts, and energy transitions, making the geologist a key player in strategic decisions."
     },
     {
       "tid": 21,
@@ -1335,7 +1335,7 @@ QDB_EN[21] = {
         "The use of marine fossils to forecast weather and the date of upcoming glaciations"
       ],
       "c": 0,
-      "e": "The IPCC relies heavily on geoscience data to calibrate climate models and constrain future scenarios — paleoclimatologists have become central actors in the global climate debate."
+      "e": "The IPCC relies heavily on geoscience data to calibrate climate models and constrain future scenarios: paleoclimatologists have become central actors in the global climate debate."
     },
     {
       "tid": 21,
@@ -1350,7 +1350,7 @@ QDB_EN[21] = {
         "The role of sampling when AI makes rock descriptions unnecessary"
       ],
       "c": 1,
-      "e": "AI excels at detecting patterns in large volumes of data (satellite imagery, well logs, geochemistry) but cannot (yet) replace geological judgment that integrates context, uncertainty, and field knowledge — the geologist of the future will be a hybrid human-AI expert."
+      "e": "AI excels at detecting patterns in large volumes of data (satellite imagery, well logs, geochemistry) but cannot (yet) replace geological judgment that integrates context, uncertainty, and field knowledge: the geologist of the future will be a hybrid human-AI expert."
     },
     {
       "tid": 21,
@@ -1365,7 +1365,7 @@ QDB_EN[21] = {
         "The definition of a geological epoch requires a duration of at least ten million years"
       ],
       "c": 1,
-      "e": "The ICS's rejection of the Anthropocene in March 2024 reflects both scientific debates over stratigraphic criteria and tensions over the place of science in the political climate debate — a textbook case in the sociology of science."
+      "e": "The ICS's rejection of the Anthropocene in March 2024 reflects both scientific debates over stratigraphic criteria and tensions over the place of science in the political climate debate: a textbook case in the sociology of science."
     },
     {
       "tid": 21,
@@ -1380,7 +1380,7 @@ QDB_EN[21] = {
         "The systematic and supposedly indisputable superiority of industrial data over data produced in an open, collaborative academic setting"
       ],
       "c": 0,
-      "e": "National mapping agencies (BRGM, BGS, USGS) make their data freely accessible — but the majority of high-resolution subsurface data remains proprietary, held in oil and mining company databases."
+      "e": "National mapping agencies (BRGM, BGS, USGS) make their data freely accessible, but the majority of high-resolution subsurface data remains proprietary, held in oil and mining company databases."
     },
     {
       "tid": 21,
@@ -1395,7 +1395,7 @@ QDB_EN[21] = {
         "Adapt expertise to resources and storage needed for the energy transition"
       ],
       "c": 3,
-      "e": "The IEA estimates that the need for specialized geologists (geothermal, CCS, critical minerals) will double or triple by 2040 — but the profession must actively reposition itself in the narrative of the energy transition."
+      "e": "The IEA estimates that the need for specialized geologists (geothermal, CCS, critical minerals) will double or triple by 2040, but the profession must actively reposition itself in the narrative of the energy transition."
     },
     {
       "tid": 21,
@@ -1410,7 +1410,7 @@ QDB_EN[21] = {
         "Researchers who connect evidence from several disciplines"
       ],
       "c": 3,
-      "e": "Most geoscience revolutions have come from people trained at the boundary between disciplines — plate tectonics was built by geophysicists, geologists, paleomagnetists, and oceanographers working together."
+      "e": "Most geoscience revolutions have come from people trained at the boundary between disciplines: plate tectonics was built by geophysicists, geologists, paleomagnetists, and oceanographers working together."
     },
     {
       "tid": 21,
@@ -1425,7 +1425,7 @@ QDB_EN[21] = {
         "Leaving the communication of results to politicians and lawyers"
       ],
       "c": 2,
-      "e": "Geoethics (IAPG, Cape Town Statement 2016) codifies the geologist's responsibility to honestly communicate uncertainties — a quality that is particularly critical when geological expertise feeds into high-stakes social decisions."
+      "e": "Geoethics (IAPG, Cape Town Statement 2016) codifies the geologist's responsibility to honestly communicate uncertainties: a quality that is particularly critical when geological expertise feeds into high-stakes social decisions."
     }
   ]
 };

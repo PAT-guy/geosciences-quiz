@@ -22,7 +22,7 @@ QDB[14] = {
         "Une profondeur < 200 m, une largeur variable et une pente < 0,5°"
       ],
       "c": 3,
-      "e": "Le shelf est le prolongement sous-marin du continent — riche en ressources (pétrole, gaz, minéraux, pêche), il couvre ~8% de la surface océanique. Précision : Une profondeur < 200 m, une largeur variable (1–1000 km) et une pente < 0,5°."
+      "e": "Le shelf est le prolongement sous-marin du continent : riche en ressources (pétrole, gaz, minéraux, pêche), il couvre ~8% de la surface océanique. Précision : Une profondeur < 200 m, une largeur variable (1–1000 km) et une pente < 0,5°."
     },
     {
       "uid": "fr-14-003",
@@ -46,7 +46,7 @@ QDB[14] = {
         "Environ 3,5 g/kg, comme une eau douce légèrement minéralisée"
       ],
       "c": 1,
-      "e": "La salinité océanique est quasi-constante à 35 g/kg (variations 33–37 PSU selon les régions) — un équilibre entre apports fluviaux, précipitations et évaporation. Précision : Environ 35 g/kg (35 PSU), la valeur moyenne océanique mondiale."
+      "e": "La salinité océanique est quasi-constante à 35 g/kg (variations 33–37 PSU selon les régions) : un équilibre entre apports fluviaux, précipitations et évaporation. Précision : Environ 35 g/kg (35 PSU), la valeur moyenne océanique mondiale."
     },
     {
       "uid": "fr-14-011",
@@ -132,7 +132,7 @@ QDB[14] = {
         "Il est le plus superficiel, limité aux premiers mètres de la colonne d'eau"
       ],
       "c": 0,
-      "e": "L'ACC (140 Sv = 140 × 10⁶ m³/s) est 100 fois plus important que tous les fleuves terrestres réunis — il redistribue la chaleur entre les océans."
+      "e": "L'ACC (140 Sv = 140 × 10⁶ m³/s) est 100 fois plus important que tous les fleuves terrestres réunis : il redistribue la chaleur entre les océans."
     },
     {
       "uid": "fr-14-006",
@@ -144,7 +144,7 @@ QDB[14] = {
         "Des graviers fluviatiles roulés et des tills"
       ],
       "c": 2,
-      "e": "La CCD (~4,5 km) dissout les carbonates — en dessous, seule la silice des radiolaires persiste. Les argiles rouges s'accumulent dans les zones les plus profondes."
+      "e": "La CCD (~4,5 km) dissout les carbonates : en dessous, seule la silice des radiolaires persiste. Les argiles rouges s'accumulent dans les zones les plus profondes."
     },
     {
       "uid": "fr-14-007",
@@ -168,7 +168,7 @@ QDB[14] = {
         "Les mers épicontinentales, trop peu profondes pour leur formation"
       ],
       "c": 1,
-      "e": "La zone de Clarion-Clipperton (Pacifique) concentre les plus grandes ressources de nodules — leur exploitation soulève des enjeux environnementaux majeurs."
+      "e": "La zone de Clarion-Clipperton (Pacifique) concentre les plus grandes ressources de nodules : leur exploitation soulève des enjeux environnementaux majeurs."
     },
     {
       "uid": "fr-14-009",
@@ -180,7 +180,7 @@ QDB[14] = {
         "De la remontée hivernale des eaux profondes"
       ],
       "c": 2,
-      "e": "La thermocline permanente (~200–1000 m) sépare les eaux chaudes de surface des eaux froides profondes — la saisonnière se développe et disparaît chaque année."
+      "e": "La thermocline permanente (~200–1000 m) sépare les eaux chaudes de surface des eaux froides profondes : la saisonnière se développe et disparaît chaque année."
     },
     {
       "uid": "fr-14-010",
@@ -192,7 +192,7 @@ QDB[14] = {
         "La rotation de la Terre et la forme des côtes"
       ],
       "c": 2,
-      "e": "La NADW et l'AABW plongent et alimentent la circulation abyssale globale — perturbée par le réchauffement climatique, elle menace le transport de chaleur vers l'Europe du Nord."
+      "e": "La NADW et l'AABW plongent et alimentent la circulation abyssale globale ; perturbée par le réchauffement climatique, elle menace le transport de chaleur vers l'Europe du Nord."
     },
     {
       "uid": "fr-14-012",
@@ -204,7 +204,7 @@ QDB[14] = {
         "Les courants de fond remontent spontanément, sans intervention du régime des vents"
       ],
       "c": 1,
-      "e": "Les zones d'upwelling (Pérou, Namibie, Californie, Maroc) sont les plus productives — elles abritent >25% des captures mondiales de poissons malgré <1% de la surface océanique."
+      "e": "Les zones d'upwelling (Pérou, Namibie, Californie, Maroc) sont les plus productives : elles abritent >25% des captures mondiales de poissons malgré <1% de la surface océanique."
     },
     {
       "uid": "fr-14-019",
@@ -312,7 +312,7 @@ QDB[14] = {
         "La vitesse des courants de surface par rapport à ceux du fond"
       ],
       "c": 0,
-      "e": "Le niveau relatif peut monter même si le niveau eustasique global baisse (si la subsidence locale est forte) — crucial pour la gestion du risque côtier."
+      "e": "Le niveau relatif peut monter même si le niveau eustasique global baisse (si la subsidence locale est forte), ce qui est crucial pour la gestion du risque côtier."
     },
     {
       "uid": "fr-14-029",
@@ -338,7 +338,7 @@ QDB[14] = {
         "Les variations de salinité, qui modifient la densité et la trajectoire des courants"
       ],
       "c": 2,
-      "e": "Les canyons sous-marins (ex. Congo, La Jolla) canalisent les sédiments du plateau aux bassins profonds — ce sont les principales voies de transfert sédimentaire marge-bassin."
+      "e": "Les canyons sous-marins (ex. Congo, La Jolla) canalisent les sédiments du plateau aux bassins profonds : ce sont les principales voies de transfert sédimentaire marge-bassin."
     },
     {
       "uid": "fr-14-014",
@@ -350,7 +350,7 @@ QDB[14] = {
         "De quelques centimètres à plus de dix centimètres par an"
       ],
       "c": 3,
-      "e": "Les dorsales lentes ont une vallée axiale profonde (rift) ; les dorsales rapides ont un axe bombé sans rift — contrôle fondamental sur la morphologie et l'hydrothermalisme."
+      "e": "Les dorsales lentes ont une vallée axiale profonde (rift) ; les dorsales rapides ont un axe bombé sans rift : contrôle fondamental sur la morphologie et l'hydrothermalisme."
     },
     {
       "uid": "fr-14-030",
@@ -470,7 +470,7 @@ QDB[14] = {
         "Ces deux éléments résultent du coulissage horizontal de deux plaques le long d’une faille transformante"
       ],
       "c": 0,
-      "e": "Une marge active associe typiquement fosse, prisme d'accrétion et arc volcanique, tous générés par la subduction d'une plaque océanique — contrairement aux marges passives, non sismiques et sans volcanisme actif."
+      "e": "Une marge active associe typiquement fosse, prisme d'accrétion et arc volcanique, tous générés par la subduction d'une plaque océanique, contrairement aux marges passives, non sismiques et sans volcanisme actif."
     },
     {
       "uid": "fr-14-040",
@@ -518,7 +518,7 @@ QDB[14] = {
         "La réponse à l’allègement de la charge glaciaire"
       ],
       "c": 3,
-      "e": "La fonte des inlandsis (~10 km d'épaisseur) soulage le manteau asthénosphérique qui remonte lentement — la Scandinavie monte encore 8 mm/an."
+      "e": "La fonte des inlandsis (~10 km d'épaisseur) soulage le manteau asthénosphérique qui remonte lentement : la Scandinavie monte encore 8 mm/an."
     },
     {
       "uid": "fr-14-044",
@@ -530,7 +530,7 @@ QDB[14] = {
         "Une remontée du Moho, liée à un amincissement crustal généralisé sur l'ensemble de la marge"
       ],
       "c": 0,
-      "e": "Les bassins pull-apart (ex. Mer Morte, Golf de Corinthe) se développent aux relais extensifs des failles décrochantes — avec des vitesses de subsidence > 1 mm/an."
+      "e": "Les bassins pull-apart (ex. Mer Morte, Golf de Corinthe) se développent aux relais extensifs des failles décrochantes, avec des vitesses de subsidence > 1 mm/an."
     },
     {
       "uid": "fr-14-045",
@@ -542,7 +542,7 @@ QDB[14] = {
         "La lumière y permet la photosynthèse profonde"
       ],
       "c": 1,
-      "e": "La SWI est le siège des gradients chimiques les plus intenses de l'océan — les flux de NO₃⁻, PO₄³⁻, NH₄⁺, H₂S et CH₄ à travers cette interface régulent la productivité océanique."
+      "e": "La SWI est le siège des gradients chimiques les plus intenses de l'océan : les flux de NO₃⁻, PO₄³⁻, NH₄⁺, H₂S et CH₄ à travers cette interface régulent la productivité océanique."
     },
     {
       "uid": "fr-14-046",
@@ -724,7 +724,7 @@ QDB[14] = {
         "La pression hydrostatique, sans lien avec la topographie ni la densité de l'eau"
       ],
       "c": 2,
-      "e": "L'anomalie de Bouger marine révèle les contrastes de densité de la croûte — bassins sédimentaires (anomalie négative), croûte mafique ou ophiolites (anomalie positive)."
+      "e": "L'anomalie de Bouger marine révèle les contrastes de densité de la croûte : bassins sédimentaires (anomalie négative), croûte mafique ou ophiolites (anomalie positive)."
     },
     {
       "uid": "fr-14-061",
@@ -772,7 +772,7 @@ QDB[14] = {
         "La taille des cristaux dans la roche, révélatrice de la vitesse de refroidissement du magma associé"
       ],
       "c": 1,
-      "e": "Les OIB (ex. Hawaï, Réunion, Islande) ont des signatures isotopiques et géochimiques distinctes des MORB — ils échantillonnent un manteau enrichi plus profond (plume), non appauvri par l'extraction de la croûte océanique."
+      "e": "Les OIB (ex. Hawaï, Réunion, Islande) ont des signatures isotopiques et géochimiques distinctes des MORB ; ils échantillonnent un manteau enrichi plus profond (plume), non appauvri par l'extraction de la croûte océanique."
     }
   ],
   "4": [
@@ -906,7 +906,7 @@ QDB[14] = {
         "Le volume des bassins sédimentaires, sans effet sur la position des dorsales"
       ],
       "c": 2,
-      "e": "La topographie dynamique (soulèvement mantellique) peut varier de ±1 km — elle biaise les reconstructions du niveau marin et la géomorphologie des marges."
+      "e": "La topographie dynamique (soulèvement mantellique) peut varier de ±1 km : elle biaise les reconstructions du niveau marin et la géomorphologie des marges."
     },
     {
       "uid": "fr-14-076",
@@ -918,7 +918,7 @@ QDB[14] = {
         "Que les MORB et les OIB proviennent d’une même source, avec un taux de fusion identique d’un site à l’autre"
       ],
       "c": 1,
-      "e": "L'hétérogénéité du manteau (réservoirs HIMU, EM1, EM2, DMM, FOZO) est cartographiée via les isotopes Sr-Nd-Pb-Hf des basaltes — mémoire du recyclage de la croûte sur des milliards d'années."
+      "e": "L'hétérogénéité du manteau (réservoirs HIMU, EM1, EM2, DMM, FOZO) est cartographiée via les isotopes Sr-Nd-Pb-Hf des basaltes, mémoire du recyclage de la croûte sur des milliards d'années."
     },
     {
       "uid": "fr-14-077",
@@ -930,7 +930,7 @@ QDB[14] = {
         "L'absence de circulation thermohaline à fine échelle, un phénomène limité aux plus grands bassins océaniques"
       ],
       "c": 0,
-      "e": "Les tourbillons méso-échelle jouent un rôle majeur dans le transport de chaleur méridional (une part substantielle selon les régions, en particulier dans l'océan Austral) — leur résolution numérique a transformé la compréhension du mélange et du transport dans l'océan. Précision : Un rôle majeur des tourbillons méso-échelle (10–300 km) dans le transport de chaleur et de matière organique."
+      "e": "Les tourbillons méso-échelle jouent un rôle majeur dans le transport de chaleur méridional (une part substantielle selon les régions, en particulier dans l'océan Austral) ; leur résolution numérique a transformé la compréhension du mélange et du transport dans l'océan. Précision : Un rôle majeur des tourbillons méso-échelle (10–300 km) dans le transport de chaleur et de matière organique."
     },
     {
       "uid": "fr-14-078",
@@ -966,7 +966,7 @@ QDB[14] = {
         "Accroître la salinité des océans, avec la formation de dépôts de sel au large"
       ],
       "c": 0,
-      "e": "Le débat entre libération catastrophique (clathrate gun hypothesis) et libération graduelle reste ouvert — les flux actuels mesurés sont faibles mais pourraient s'accélérer non-linéairement."
+      "e": "Le débat entre libération catastrophique (clathrate gun hypothesis) et libération graduelle reste ouvert : les flux actuels mesurés sont faibles mais pourraient s'accélérer non-linéairement."
     }
   ]
 };

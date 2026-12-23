@@ -2691,3 +2691,23 @@ symbol .f, symbol .q { stroke: none; }
 .eco-out b{display:block;color:var(--ink);font-size:1rem}
 .eco-notions{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:10px}
 .eco-notions p{margin-top:5px;color:var(--muted)}
+
+/* Accueil : séance du jour et reprise */
+.home-resume { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 10px; margin-top: 18px; }
+.resume-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border: 1px solid var(--lt-border);
+  border-radius: 12px;
+  background: var(--card-bg);
+  color: var(--ink);
+  font: .9rem/1.4 var(--sans);
+  text-align: left;
+  cursor: pointer;
+}
+.resume-card[hidden] { display: none; }
+.resume-card:hover { border-color: var(--gold); }
+.resume-card b { display: block; font: 700 1.07rem/1.3 var(--serif); }
+.resume-card small { display: block; font-size: .8rem; color: var(--muted); }

@@ -14,13 +14,13 @@ window.HISTORY_EN = [
   {
     "y": "1669",
     "e": "Steno states the principle of superposition",
-    "d": "Nicolas Steno formulates the principles of superposition, original horizontality, and lateral continuity — the foundation of stratigraphy.",
+    "d": "Nicolas Steno formulates the principles of superposition, original horizontality, and lateral continuity, the foundation of stratigraphy.",
     "cat": "Stratigraphy"
   },
   {
     "y": "1760",
     "e": "Arduino proposes the first stratigraphic classification",
-    "d": "Giovanni Arduino classifies Italian terrains into Primary, Secondary, Tertiary, and Volcanic — the origin of our modern geological eras.",
+    "d": "Giovanni Arduino classifies Italian terrains into Primary, Secondary, Tertiary, and Volcanic, the origin of our modern geological eras.",
     "cat": "Stratigraphy"
   },
   {
@@ -38,7 +38,7 @@ window.HISTORY_EN = [
   {
     "y": "1799",
     "e": "William Smith produces the first geological map",
-    "d": "A geological map of England and Wales. Smith discovers that each stratum contains characteristic fossils — the birth of biostratigraphy.",
+    "d": "A geological map of England and Wales. Smith discovers that each stratum contains characteristic fossils, the birth of biostratigraphy.",
     "cat": "Cartography"
   },
   {
@@ -56,7 +56,7 @@ window.HISTORY_EN = [
   {
     "y": "1835",
     "e": "Sedgwick & Murchison define the Cambrian and Silurian",
-    "d": "Adam Sedgwick and Roderick Murchison jointly publish the definitions of the Cambrian and Silurian systems based on fossil faunas from Wales — the foundation of Paleozoic stratigraphy.",
+    "d": "Adam Sedgwick and Roderick Murchison jointly publish the definitions of the Cambrian and Silurian systems based on fossil faunas from Wales, the foundation of Paleozoic stratigraphy.",
     "cat": "Stratigraphy"
   },
   {
@@ -68,7 +68,7 @@ window.HISTORY_EN = [
   {
     "y": "1840",
     "e": "Agassiz demonstrates the existence of ice ages",
-    "d": "Louis Agassiz proves that vast glaciers once covered Europe — founding glaciology and Quaternary geology.",
+    "d": "Louis Agassiz proves that vast glaciers once covered Europe, founding glaciology and Quaternary geology.",
     "cat": "Glaciology"
   },
   {
@@ -86,13 +86,13 @@ window.HISTORY_EN = [
   {
     "y": "1885",
     "e": "Eduard Suess reconstructs the Tethys and Gondwana",
-    "d": "In <em>Das Antlitz der Erde</em> (from 1885 onward), Suess reconstructs past paleogeographies (including the concept of \"Gondwana-Land\") without any knowledge of plate tectonics — a remarkable forerunner of Wegener. He would propose the term \"Tethys\" in 1893.",
+    "d": "In <em>Das Antlitz der Erde</em> (from 1885 onward), Suess reconstructs past paleogeographies (including the concept of \"Gondwana-Land\") without any knowledge of plate tectonics, a remarkable forerunner of Wegener. He would propose the term \"Tethys\" in 1893.",
     "cat": "Paleontology"
   },
   {
     "y": "1896",
     "e": "Becquerel discovers radioactivity",
-    "d": "Henri Becquerel discovers natural radioactivity — opening the way for radiometric geochronology and explaining the Earth's internal heat.",
+    "d": "Henri Becquerel discovers natural radioactivity, opening the way for radiometric geochronology and explaining the Earth's internal heat.",
     "cat": "Chronology"
   },
   {
@@ -110,7 +110,7 @@ window.HISTORY_EN = [
   {
     "y": "1912",
     "e": "Wegener proposes continental drift",
-    "d": "Alfred Wegener formulates the hypothesis of continental drift based on the matching of coastlines, fossils, and faunas — rejected for lack of a mechanism.",
+    "d": "Alfred Wegener formulates the hypothesis of continental drift based on the matching of coastlines, fossils, and faunas, rejected for lack of a mechanism.",
     "cat": "Tectonics"
   },
   {
@@ -122,7 +122,7 @@ window.HISTORY_EN = [
   {
     "y": "1928",
     "e": "Holmes proposes mantle convection",
-    "d": "Arthur Holmes proposes mantle convection cells as the driving force behind continental drift — anticipating plate tectonics by 35 years.",
+    "d": "Arthur Holmes proposes mantle convection cells as the driving force behind continental drift, anticipating plate tectonics by 35 years.",
     "cat": "Tectonics"
   },
   {
@@ -134,19 +134,19 @@ window.HISTORY_EN = [
   {
     "y": "1956",
     "e": "Patterson dates the Earth at 4.55 Ga",
-    "d": "Clair Patterson uses the Pb-Pb method on chondritic meteorites to obtain an age of 4.55 ± 0.07 Ga — a value still in use today.",
+    "d": "Clair Patterson uses the Pb-Pb method on chondritic meteorites to obtain an age of 4.55 ± 0.07 Ga: a value still in use today.",
     "cat": "Chronology"
   },
   {
     "y": "1960",
     "e": "Hess proposes seafloor spreading",
-    "d": "Harry Hess suggests that mid-ocean ridges are accretion zones where mantle material rises and pushes the plates apart — confirmed in 1963.",
+    "d": "Harry Hess suggests that mid-ocean ridges are accretion zones where mantle material rises and pushes the plates apart, confirmed in 1963.",
     "cat": "Tectonics"
   },
   {
     "y": "1963",
     "e": "Vine, Matthews & Morley: magnetic anomalies",
-    "d": "Symmetric magnetic anomalies on either side of mid-ocean ridges prove seafloor spreading — decisive evidence for plate tectonics.",
+    "d": "Symmetric magnetic anomalies on either side of mid-ocean ridges prove seafloor spreading, decisive evidence for plate tectonics.",
     "cat": "Tectonics"
   },
   {
@@ -170,7 +170,7 @@ window.HISTORY_EN = [
   {
     "y": "1991",
     "e": "Confirmation of the Chicxulub crater",
-    "d": "Offshore drilling confirms the existence of a 180 km crater in the Yucatan (Mexico), dated at 66 Ma — the source of the K-Pg impact.",
+    "d": "Offshore drilling confirms the existence of a 180 km crater in the Yucatan (Mexico), dated at 66 Ma, the source of the K-Pg impact.",
     "cat": "Paleontology"
   },
   {
@@ -194,7 +194,7 @@ window.HISTORY_EN = [
   {
     "y": "2017",
     "e": "Fossils dated at 3.77 Ga (Nuvvuagittuq)",
-    "d": "Possible traces of life in hydrothermal rocks from Quebec dated at 3.77-4.28 Ga — among the oldest known biosignatures, still debated.",
+    "d": "Possible traces of life in hydrothermal rocks from Quebec dated at 3.77-4.28 Ga: among the oldest known biosignatures, still debated.",
     "cat": "Paleontology"
   },
   {
