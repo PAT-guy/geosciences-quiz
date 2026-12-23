@@ -177,6 +177,7 @@ function go(sec) {
   if (sec === "links") renderLinks();
   if (sec === "assoc") renderAssoc();
   if (sec === "terrain") renderTerrain();
+  if (sec === "seismic") SEISMIC.render();
   if (sec === "careers") renderCareers();
   if (sec === "career-quiz") {
     var _qa = document.getElementById("career-quiz-area");

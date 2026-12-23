@@ -26,6 +26,7 @@ window.UI_DICT = {
   "Fossiles": "Fossils",
   "Chronologie": "Timeline",
   "Méthodes terrain": "Field methods",
+  "Analyse sismique": "Seismic interpretation",
   "Quiz orientation": "Career-orientation quiz",
   "Fiches métiers": "Career profiles",
   "Économie": "Economy",

@@ -667,3 +667,34 @@ test('les schémas des cours et du terrain sont complets et lisibles', async (t)
     assert.deepEqual(problems, [], lang);
   }
 });
+
+test('analyse sismique : chaque section se résout au toucher et au clavier', async (t) => {
+  for (const [lang, right, wrong] of [['fr', /^Exact/, /pas ça/], ['en', /^Correct/, /Not there/]]) {
+    const { page } = await open(t, { lang });
+    await page.waitForFunction((en) => (state.lang === 'en') === en, lang === 'en');
+    await page.evaluate(() => go('seismic'));
+    const canvas = page.locator('#sis-canvas');
+    const touch = async (x, time) => {
+      await canvas.scrollIntoViewIfNeeded();
+      const box = await canvas.boundingBox();
+      await canvas.click({ position: { x: 40 + x * (box.width - 48), y: 26 + (time / 2) * (box.height - 34) } });
+    };
+    const points = [[0.5, 0.37], [0.58, 1], [0.52, 0.88], [0.5, 1.3], [0.2, 0.89], [0.5, 0.98], [0.85, 0.92]];
+    assert.equal(points.length, await page.evaluate(() => SEISMIC.cases.length));
+    for (const [i, [x, time]] of points.entries()) {
+      await touch(0.05, 1.9);
+      assert.match(await page.locator('#sis-msg').textContent(), wrong, `${lang} ${i}`);
+      await touch(x, time);
+      assert.match(await page.locator('#sis-msg').textContent(), right, `${lang} ${i}`);
+      await page.evaluate(() => SEISMIC.next());
+    }
+    assert.match(await page.locator('#sis-count').textContent(), /^7 \/ 7/);
+    // Au clavier : du point de départ au fond marin, puis Entrée.
+    await canvas.focus();
+    for (let i = 0; i < 12; i++) await page.keyboard.press('ArrowDown');
+    await page.keyboard.press('Enter');
+    assert.match(await page.locator('#sis-msg').textContent(), right);
+    await page.evaluate(() => SEISMIC.course());
+    assert.equal(await page.locator('#courses-module h2, #courses-module .back-btn').first().isVisible(), true);
+  }
+});

@@ -2539,3 +2539,17 @@ select, input:not([type="checkbox"], [type="radio"], [type="range"]), .gloss-sea
 .practice-art .gls-link { color: inherit; border-color: currentColor; }
 .course-fig { max-width: 620px; margin: 16px auto; border-radius: 12px; overflow: hidden; background: #12363c; }
 .course-fig svg { display: block; width: 100%; height: auto; }
+
+#sis-canvas { display: block; width: 100%; border-radius: 10px; cursor: crosshair; touch-action: manipulation; }
+#sis-canvas:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.sis-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.sis-ask { margin: 0 0 10px; font-weight: 600; color: var(--ink); }
+.sis-small { margin: 8px 0; font-size: .82rem; color: var(--muted); line-height: 1.5; }
+.sis-controls { margin-top: 12px; }
+.sis-controls label { display: grid; grid-template-columns: 170px 1fr; gap: 12px; align-items: center; min-height: 40px; font-size: .87rem; }
+.sis-h { margin: 24px 0 10px; font-family: var(--serif); color: var(--ink); }
+.sis-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: sis; }
+.sis-steps li { counter-increment: sis; }
+.sis-steps b { display: block; margin-bottom: 6px; }
+.sis-steps b::before { content: counter(sis) ". "; }
+.sis-steps span { font-size: .87rem; color: var(--muted); line-height: 1.55; }
