@@ -150,8 +150,7 @@ ${selects
             return `<div class="card career-card">
 <button type="button" class="career-open" onclick="showCareer('${c.id}')" aria-label="${T.view}${c.title}">
 <span class="career-head"><span class="orient-icon">${c.icon}</span><span><strong>${c.title}</strong><small>${c.domain}</small></span></span>
-<span>💰 ${c.salary}</span>
-<span>📍 ${c.location.split(",").slice(0, 3).join(", ")}</span>
+${careerPayLine(c)}<span>📍 ${c.location.split(",").slice(0, 3).join(", ")}</span>
 <span class="career-tags">${careerTags(c)}</span>
 </button>
 ${near.length ? `<div class="career-near">${T.near} ${near.map((o) => `<button type="button" class="career-link" onclick="showCareer('${o.id}')">${o.title}</button>`).join("")}</div>` : ""}
@@ -196,6 +195,30 @@ ${careerNeighbours(c)
   .map((o) => `<button type="button" class="chip" onclick="showCareer('${o.id}')">${o.title}</button>`)
   .join("")}</div></div>`;
 }
+// Repères de salaire sourcés (data/salaires.js) : premier montant sur la carte, tous dans la fiche.
+function careerPay(c) {
+  const l = state.lang === "en" ? 1 : 0;
+  return (CAREER_PAY.jobs[c.id] || []).map((key) => {
+    const [org, sheet, amount, note, url] = CAREER_PAY.refs[key];
+    return { org, sheet: sheet[l], amount: amount[l], note: note[l], url };
+  });
+}
+function careerPayLine(c) {
+  const [first] = careerPay(c);
+  return first ? `<span>💰 ${state.lang === "en" ? "Entry level: " : "Débutant : "}${first.amount} (${first.org})</span>\n` : "";
+}
+function careerPayHTML(c) {
+  const en = state.lang === "en";
+  const rows = careerPay(c);
+  if (!rows.length)
+    return `<div class="career-pay">${en ? "No verified public figure for this career." : "Pas de chiffre public vérifié pour ce métier."}</div>`;
+  return rows
+    .map(
+      (r) =>
+        `<div class="career-pay"><strong>${r.amount}</strong>, ${r.note}<br><a href="${r.url}" target="_blank" rel="noopener noreferrer">${en ? `${r.org}, “${r.sheet}” sheet` : `${r.org}, fiche « ${r.sheet} »`}</a></div>`,
+    )
+    .join("");
+}
 function showCareer(id) {
   const c = CAREERS.find((x) => x.id === id);
   if (!c) return;
@@ -205,8 +228,8 @@ function showCareer(id) {
   const col = careerColor(c);
   const T =
     state.lang === "en"
-      ? { close: "Close career sheet", salary: "Salary (rough, unsourced)", place: "Location", study: "Education", role: "Role & tasks", limits: "Constraints & realities of the job", skills: "Key skills", who: "Typical employers" }
-      : { close: "Fermer la fiche métier", salary: "Salaire (ordre de grandeur, non sourcé)", place: "Localisation", study: "Formation", role: "Rôle & missions", limits: "Contraintes & réalités du métier", skills: "Compétences clés", who: "Employeurs types" };
+      ? { close: "Close career sheet", salary: "Salary in France", place: "Location", study: "Education", role: "Role & tasks", limits: "Constraints & realities of the job", skills: "Key skills", who: "Typical employers" }
+      : { close: "Fermer la fiche métier", salary: "Salaire en France", place: "Localisation", study: "Formation", role: "Rôle & missions", limits: "Contraintes & réalités du métier", skills: "Compétences clés", who: "Employeurs types" };
   box.innerHTML = `
 <div style="">
 <div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:16px">
@@ -221,7 +244,7 @@ style="background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--m
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px">
 <div style="border-radius:10px;background:var(--cream);padding:10px 12px;grid-column:1/-1">
 <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">💰 ${T.salary}</div>
-<div style="font-size:.85rem;font-weight:600;color:var(--ink)">${c.salary}</div>
+${careerPayHTML(c)}
 </div>
 <div style="border-radius:10px;background:var(--cream);padding:10px 12px">
 <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">📍 ${T.place}</div>

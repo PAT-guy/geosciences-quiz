@@ -744,7 +744,7 @@ test('métiers : fiches uniques, complètes et identiques dans les deux langues'
   const { page } = await open(t, { lang: 'en' });
   await page.waitForFunction(() => state.lang === 'en');
   const found = await page.evaluate(() => {
-    const words = ['title', 'domain', 'salary', 'location', 'formation', 'role', 'contraintes', 'entreprises', 'competences'];
+    const words = ['title', 'domain', 'location', 'formation', 'role', 'contraintes', 'entreprises', 'competences'];
     const problems = [];
     for (const [lang, list] of [['fr', CAREERS_FR], ['en', CAREERS_EN]]) {
       if (new Set(list.map((c) => c.id)).size !== list.length) problems.push(`${lang} : identifiant en double`);

@@ -1656,11 +1656,6 @@ main {
   letter-spacing: 0.05em;
   margin-top: 2px;
 }
-.career-salary {
-  font-size: .8rem;
-  color: var(--muted);
-  margin-bottom: 3px;
-}
 .career-location {
   font-size: .8rem;
   color: var(--muted);
@@ -2596,6 +2591,9 @@ symbol .f, symbol .q { stroke: none; }
 .lvl-dot { display: inline-block; width: .7em; height: .7em; border-radius: 50%; }
 /* Métiers et quiz d'orientation */
 .career-note{background:var(--cream);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 14px;margin:0 0 16px;font-size:.8rem;line-height:1.6;color:var(--muted)}
+.career-pay{font-size:.85rem;line-height:1.55;color:var(--ink)}
+.career-pay+.career-pay{margin-top:6px}
+.career-pay a{color:var(--rust);text-decoration:underline}
 .career-note a{color:var(--rust);text-decoration:underline}
 .orient-profile{background:var(--surface-dark);color:var(--text-on-dark);padding:20px 22px;margin-bottom:20px;border-radius:12px}
 .orient-title{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
