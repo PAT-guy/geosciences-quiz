@@ -3,154 +3,154 @@ var QDB_EN = {};
 var THEMES = [
   {
     "id": 0,
-    "icon": "💎",
+    "icon": "mineral",
     "name": "Minéraux & Cristallographie",
     "desc": "Identification, propriétés, systèmes cristallins, symétrie",
     "cat": "Fondamentaux"
   },
   {
     "id": 1,
-    "icon": "🪨",
+    "icon": "rock",
     "name": "Pétrologie des Roches",
     "desc": "Ignées, métamorphiques, sédimentaires, classifications",
     "cat": "Fondamentaux"
   },
   {
     "id": 2,
-    "icon": "🛢",
+    "icon": "petroleum",
     "name": "Géologie Pétrolière",
     "desc": "Genèse HC, pièges, systèmes pétroliers, exploration",
     "cat": "Ressources"
   },
   {
     "id": 3,
-    "icon": "⚙️",
+    "icon": "derrick",
     "name": "Ingénierie Pétrolière",
     "desc": "Tubages, forage, BHA, diagraphies, complétion, législation",
     "cat": "Ressources"
   },
   {
     "id": 4,
-    "icon": "🦕",
+    "icon": "hourglass",
     "name": "Stratigraphie & Temps Géologique",
     "desc": "Chronostratigraphie, biostratigraphie, GSSP, GTS",
     "cat": "Fondamentaux"
   },
   {
     "id": 5,
-    "icon": "💧",
+    "icon": "water",
     "name": "Hydrogéologie",
     "desc": "Aquifères, hydrogéochimie, écoulement souterrain",
     "cat": "Environnement"
   },
   {
     "id": 6,
-    "icon": "🐚",
+    "icon": "shell",
     "name": "Paléontologie",
     "desc": "Fossiles, paléoécologie, extinctions, taphonomie",
     "cat": "Fondamentaux"
   },
   {
     "id": 7,
-    "icon": "🏞",
+    "icon": "reservoir",
     "name": "Réservoirs Géologiques",
     "desc": "Porosité, perméabilité, diagénèse, modélisation",
     "cat": "Ressources"
   },
   {
     "id": 8,
-    "icon": "📡",
+    "icon": "waves",
     "name": "Géophysique",
     "desc": "Sismique, gravimétrie, magnétisme, méthodes électriques",
     "cat": "Méthodes"
   },
   {
     "id": 9,
-    "icon": "⛏",
+    "icon": "cart",
     "name": "Ingénierie Minière",
     "desc": "Gisements, exploitation, géomécanique, traitement",
     "cat": "Ressources"
   },
   {
     "id": 10,
-    "icon": "🏔",
+    "icon": "fold",
     "name": "Géologie Structurale",
     "desc": "Failles, plis, tectonique cassante/ductile, cinématique",
     "cat": "Fondamentaux"
   },
   {
     "id": 11,
-    "icon": "🌊",
+    "icon": "layers",
     "name": "Sédimentologie",
     "desc": "Faciès, environnements de dépôt, processus, diagenèse",
     "cat": "Fondamentaux"
   },
   {
     "id": 12,
-    "icon": "💍",
+    "icon": "gem",
     "name": "Ressources Minérales",
     "desc": "Gisements métallifères, minéralisation, exploration",
     "cat": "Ressources"
   },
   {
     "id": 13,
-    "icon": "🏗",
+    "icon": "crane",
     "name": "Géotechnique",
     "desc": "Mécanique roches/sols, fondations, tunnels, géotechnique",
     "cat": "Méthodes"
   },
   {
     "id": 14,
-    "icon": "🌍",
+    "icon": "sea",
     "name": "Géologie Marine",
     "desc": "Dorsales, fosses, sédiments marins, marges continentales",
     "cat": "Environnement"
   },
   {
     "id": 15,
-    "icon": "⚡",
+    "icon": "warning",
     "name": "Risques Géologiques",
     "desc": "Séismes, glissements, subsidences, tsunamis",
     "cat": "Environnement"
   },
   {
     "id": 16,
-    "icon": "🧪",
+    "icon": "flask",
     "name": "Géochimie Appliquée",
     "desc": "Cycles biogéochimiques, isotopes, altération, eaux",
     "cat": "Méthodes"
   },
   {
     "id": 17,
-    "icon": "🛰",
+    "icon": "satellite",
     "name": "Télédétection & SIG",
     "desc": "Images satellites, cartographie géologique, DEM, LiDAR",
     "cat": "Méthodes"
   },
   {
     "id": 18,
-    "icon": "🌡",
+    "icon": "thermo",
     "name": "Paléoclimatologie",
     "desc": "Proxies climatiques, cycles glaciaires, changements passés",
     "cat": "Environnement"
   },
   {
     "id": 19,
-    "icon": "🪐",
+    "icon": "planet",
     "name": "Géologie Planétaire",
     "desc": "Mars, Lune, météorites, processus géologiques planétaires",
     "cat": "Fondamentaux"
   },
   {
     "id": 20,
-    "icon": "🧭",
+    "icon": "compass",
     "name": "Méthodes Terrain & Sécurité",
     "desc": "Protocoles, sécurité, outils numériques terrain",
     "cat": "Pratique"
   },
   {
     "id": 21,
-    "icon": "📜",
+    "icon": "scroll",
     "name": "Histoire de la Géologie",
     "desc": "Grandes découvertes et personnages clés",
     "cat": "Culture"

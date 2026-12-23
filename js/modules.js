@@ -12,6 +12,18 @@ const COURSE_THEME_MAP = {
   geophysique: 8,
   "teledetection-sig": 17,
 };
+// Couleur de chaque niveau de cours, repérée par la pastille des données.
+const LEVEL_COLORS = {
+  "🟢": "#4f9a5f",
+  "🔵": "#3f7fb5",
+  "🟡": "#d9a93a",
+  "🟠": "#d07a35",
+  "🔴": "#b8483c",
+  "🟣": "#8a62a8",
+};
+function levelDot(mark) {
+  return `<span class="lvl-dot" style="background:${LEVEL_COLORS[mark]}"></span>`;
+}
 let _activeCourse = null;
 let _activeLevel = 0;
 let _activeSection = 0;
@@ -35,7 +47,7 @@ function renderCourses() {
     const _EN = state.lang === "en";
     const COURSE_GROUPS = [
       {
-        icon: "🧭",
+        icon: "compass",
         label: "Fondamentaux",
         labelEN: "Fundamentals",
         sub: "Commencez ici — le socle commun avant toute spécialisation",
@@ -43,7 +55,7 @@ function renderCourses() {
         ids: ["terre-couches", "roches-mineraux", "temps-geologique"],
       },
       {
-        icon: "🔬",
+        icon: "microscope",
         label: "Fondamentaux avancés",
         labelEN: "Advanced fundamentals",
         sub: "Pour prolonger le socle une fois les bases acquises",
@@ -51,7 +63,7 @@ function renderCourses() {
         ids: ["sedimentologie", "geologie-structurale"],
       },
       {
-        icon: "⚖️",
+        icon: "scales",
         label: "Ressources & Risques",
         labelEN: "Resources & Hazards",
         sub: "Gisements, matières premières et risques naturels",
@@ -59,7 +71,7 @@ function renderCourses() {
         ids: ["ressources-terre", "risques-amenagement"],
       },
       {
-        icon: "🛢️",
+        icon: "petroleum",
         label: "Spécialisation Pétrole & Gaz",
         labelEN: "Oil & Gas specialization",
         sub: "De la roche mère au puits producteur",
@@ -67,7 +79,7 @@ function renderCourses() {
         ids: ["petrole-gisements", "ingenierie-forage"],
       },
       {
-        icon: "🏗️",
+        icon: "crane",
         label: "Spécialisation Ingénierie & Génie civil",
         labelEN: "Engineering & Civil engineering specialization",
         sub: "Géotechnique et ingénierie minière",
@@ -75,7 +87,7 @@ function renderCourses() {
         ids: ["geologie-ingenieur", "ingenierie-miniere"],
       },
       {
-        icon: "🧰",
+        icon: "tools",
         label: "Méthodes & Outils",
         labelEN: "Methods & Tools",
         sub: "Les techniques transversales à toutes les spécialités",
@@ -85,12 +97,12 @@ function renderCourses() {
     ];
     const renderCard = (c) => `
 <div class="card" onclick="openCourse('${c.id}')" role="button" tabindex="0" aria-label="Ouvrir le cours ${c.title}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCourse('${c.id}')}">
-${c.id === "terre-couches" ? `<div class="tag" style="float:right">🟢 ${_EN ? "Start here" : "Commencez ici"}</div>` : ""}
-<div style="font-size:2rem;margin-bottom:8px">${c.icon}</div>
+${c.id === "terre-couches" ? `<div class="tag" style="float:right">${levelDot("🟢")} ${_EN ? "Start here" : "Commencez ici"}</div>` : ""}
+<div style="font-size:2rem;margin-bottom:8px">${svgIcon(c.icon)}</div>
 <div style="font-family:var(--serif);font-weight:700;font-size:1rem;color:var(--ink);margin-bottom:6px">${c.title}</div>
 <div style="font-size:.8rem;color:var(--muted);line-height:1.5">${c.desc}</div>
 <div style="display:flex;gap:6px;margin-top:12px;flex-wrap:wrap">
-${c.modules.map((m) => `<span class="tag">${m.icon} ${m.level}</span>`).join("")}
+${c.modules.map((m) => `<span class="tag">${levelDot(m.icon)} ${m.level}</span>`).join("")}
 </div>
 </div>`;
     home.innerHTML = COURSE_GROUPS.map((g, gi) => {
@@ -100,7 +112,7 @@ ${c.modules.map((m) => `<span class="tag">${m.icon} ${m.level}</span>`).join("")
       if (!courses.length) return "";
       return `
 <div style="font-family:var(--serif);font-weight:700;font-size:1.15rem;color:var(--ink);margin:${gi === 0 ? "0" : "26px"} 0 3px;display:flex;align-items:center;gap:9px">
-<span>${g.icon} ${_EN ? g.labelEN : g.label}</span>
+<span>${svgIcon(g.icon)} ${_EN ? g.labelEN : g.label}</span>
 </div>
 <div style="font-size:.8rem;color:var(--muted);margin-bottom:10px">${_EN ? g.subEN : g.sub}</div>
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px">
@@ -132,18 +144,18 @@ ${c.modules
   .map(
     (m, i) => `
 <button class="chip${i === _activeLevel ? " on" : ""}" onclick="_activeLevel=${i};_activeSection=0;_quizState={answers:[],done:false};renderCourseModule()">
-${m.icon} ${m.level}
+${levelDot(m.icon)} ${m.level}
 </button>`,
   )
   .join("")}
 </div>
 <div class="card" style="margin-bottom:14px">
-<div style="font-family:var(--serif);font-size:1.05rem;color:var(--ink);margin-bottom:12px;font-weight:700">${c.icon} ${sec.title}</div>
+<div style="font-family:var(--serif);font-size:1.05rem;color:var(--ink);margin-bottom:12px;font-weight:700">${svgIcon(c.icon)} ${sec.title}</div>
 <div style="font-size:.87rem;color:var(--ink);line-height:1.75">${sec.content}</div>
 ${COURSE_DRAWINGS.course(`${c.id} ${_activeLevel}.${_activeSection}`, sec.title)}
 </div>
 <div style="border-radius:10px;background:var(--cream);padding:16px;margin-bottom:12px">
-<div style="font-family:var(--serif);font-size:.95rem;color:var(--ink);margin-bottom:12px;font-weight:700">📝 Vérification des acquis</div>
+<div style="font-family:var(--serif);font-size:.95rem;color:var(--ink);margin-bottom:12px;font-weight:700">${svgIcon("pencil")} Vérification des acquis</div>
 ${renderSectionQuiz(sec.quiz, c.color)}
 </div>
 ${
@@ -160,7 +172,7 @@ ${
     ? `
 <div style="margin-top:16px;padding:12px 16px;background:var(--cream);border:1px solid var(--border);border-left:3px solid ${c.color};display:flex;align-items:center;gap:12px;flex-wrap:wrap">
 <div style="flex:1;font-size:.87rem;color:var(--ink)">Module terminé — teste tes connaissances dans le quiz complet.</div>
-<button class="btn-p" onclick="startTheme(COURSE_THEME_MAP['${c.id}']||0)">🎯 Lancer le quiz →</button>
+<button class="btn-p" onclick="startTheme(COURSE_THEME_MAP['${c.id}']||0)">${svgIcon("target")} Lancer le quiz →</button>
 </div>`
     : ""
 }

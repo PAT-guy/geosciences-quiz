@@ -75,7 +75,7 @@ function courseButton(question) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "btn-s course-btn";
-  button.textContent = state.lang === "en" ? "📖 Review the course" : "📖 Revoir le cours";
+  setLabel(button, "themes", state.lang === "en" ? "Review the course" : "Revoir le cours");
   button.onclick = () => openCourseDialog(q);
   return button;
 }
@@ -88,14 +88,14 @@ function openCourseDialog(q) {
   const more = document.getElementById("course-more");
   const close = document.getElementById("course-close");
   const show = (lvl, html, whole) => {
-    heading.textContent = `${THEMES[q.tid].icon} ${THEMES[q.tid].name} · ${LEVELS[lvl].name}`;
+    setLabel(heading, THEMES[q.tid].icon, `${THEMES[q.tid].name} · ${LEVELS[lvl].name}`);
     body.innerHTML = html;
     body.scrollTop = 0;
     more.hidden = whole;
   };
   more.textContent = en ? "Show the full sheet" : "Voir toute la fiche";
   close.textContent = en ? "Close" : "Fermer";
-  heading.textContent = `${THEMES[q.tid].icon} ${THEMES[q.tid].name}`;
+  setLabel(heading, THEMES[q.tid].icon, THEMES[q.tid].name);
   more.hidden = true;
   close.onclick = () => dialog.close();
   dialog.showModal();

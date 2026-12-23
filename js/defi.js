@@ -6,13 +6,17 @@ function buildDaily() {
     "fr-FR",
     { weekday: "long", day: "numeric", month: "long" },
   );
-  document.getElementById("d-title").textContent =
-    THEMES[tidToday].icon + " " + THEMES[tidToday].name;
+  setLabel(
+    document.getElementById("d-title"),
+    THEMES[tidToday].icon,
+    THEMES[tidToday].name,
+  );
   document.getElementById("d-sub").textContent =
     "10 questions sur ce thème · Bonne chance !";
   const streak = state.daily.streak || 0;
   document.getElementById("d-streak").innerHTML =
-    "🔥 Série : " +
+    svgIcon("flame") +
+    " Série : " +
     streak +
     " jour" +
     (streak > 1 ? "s" : "") +
@@ -41,8 +45,7 @@ function buildDaily() {
       cdEl.textContent = "";
     } else {
       const tick = () => {
-        cdEl.textContent =
-          "⏳ Expire dans " + formatCountdown(msUntilMidnight());
+        setLabel(cdEl, "hourglass", "Expire dans " + formatCountdown(msUntilMidnight()));
       };
       tick();
       dailyCountdownInterval = setInterval(tick, 30000);
@@ -77,7 +80,7 @@ function startDaily(tid, date) {
   state.daily.lastDate = today;
   save();
   const qs2 = qs.map((q) => ({ ...q, tid: t, lvl: 0 }));
-  startQuizWith(qs2, "daily", THEMES[t].icon + " Défi du jour", "Défi du jour");
+  startQuizWith(qs2, "daily", svgIcon(THEMES[t].icon) + " Défi du jour", "Défi du jour");
   const origShow = showResults;
   window._origShowResults = origShow;
   window.showResults = function () {
@@ -139,8 +142,7 @@ function renderStreakRiskBanner() {
   const tick = () => {
     const el = document.getElementById("srb-countdown");
     if (el)
-      el.textContent =
-        "⏳ " + formatCountdown(msUntilMidnight()) + " avant minuit";
+      setLabel(el, "hourglass", formatCountdown(msUntilMidnight()) + " avant minuit");
   };
   tick();
   streakRiskInterval = setInterval(tick, 30000);

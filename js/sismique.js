@@ -313,7 +313,7 @@ const SEISMIC = (() => {
     const root = document.getElementById("s-seismic");
     root.innerHTML = `
 <button class="back-btn" onclick="go('home')">← ${tr("Accueil", "Home")}</button>
-<h2 class="sec-hdr">〰️ ${tr("Analyse sismique", "Seismic interpretation")}</h2>
+<h2 class="sec-hdr">${svgIcon("seismic")} ${tr("Analyse sismique", "Seismic interpretation")}</h2>
 <p class="sec-sub">${tr("Sept sections à interpréter, puis la méthode pas à pas. Les données sont synthétiques : calculées pour l'exercice, elles ne représentent aucun site réel.", "Seven sections to interpret, then the method step by step. The data are synthetic: computed for practice, they represent no real site.")}</p>
 <div class="sis-row" id="sis-cases"></div>
 <div class="card">

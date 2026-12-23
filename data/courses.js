@@ -1,7 +1,7 @@
 var COURSES = [
   {
     "id": "terre-couches",
-    "icon": "🌍",
+    "icon": "globe",
     "color": "#2c6e8a",
     "title": "La Terre en couches",
     "desc": "Structure interne, tectonique des plaques, séismes et volcanisme",
@@ -379,7 +379,7 @@ var COURSES = [
   },
   {
     "id": "roches-mineraux",
-    "icon": "🪨",
+    "icon": "rock",
     "color": "#5c3d1e",
     "title": "Les roches et minéraux",
     "desc": "Cycle des roches, identification, classification QAPF et Dunham",
@@ -796,7 +796,7 @@ var COURSES = [
   },
   {
     "id": "temps-geologique",
-    "icon": "⏳",
+    "icon": "hourglass",
     "color": "#7a5c9e",
     "title": "Le temps géologique",
     "desc": "Échelle des temps, fossiles, datation relative et absolue, stratigraphie",
@@ -1135,7 +1135,7 @@ var COURSES = [
   },
   {
     "id": "ressources-terre",
-    "icon": "💎",
+    "icon": "gem",
     "color": "#4a7c59",
     "title": "La Terre et ses ressources",
     "desc": "Eau souterraine, hydrocarbures, minerais, SSP, carrières, géothermie, énergies",
@@ -1396,7 +1396,7 @@ var COURSES = [
   },
   {
     "id": "risques-amenagement",
-    "icon": "⚠️",
+    "icon": "warning",
     "color": "#c0392b",
     "title": "Risques et aménagement du territoire",
     "desc": "Aléas naturels, géotechnique, topographie, cartographie des risques, PPR",
@@ -1735,7 +1735,7 @@ var COURSES = [
   },
   {
     "id": "petrole-gisements",
-    "icon": "🛢️",
+    "icon": "petroleum",
     "color": "#b8860b",
     "title": "Géologie Pétrolière et Gisements",
     "desc": "Roche mère, migration, pièges et réservoirs : comprendre la formation des gisements d'hydrocarbures",
@@ -2080,7 +2080,7 @@ var COURSES = [
   },
   {
     "id": "ingenierie-forage",
-    "icon": "🏗️",
+    "icon": "derrick",
     "color": "#37474f",
     "title": "Ingénierie Pétrolière",
     "desc": "Forage, tubage, BOP, diagraphies et complétion : comprendre comment on construit, sécurise et met en production un puits pétrolier",
@@ -2425,7 +2425,7 @@ var COURSES = [
   },
   {
     "id": "geologie-ingenieur",
-    "icon": "🧱",
+    "icon": "crane",
     "color": "#823560",
     "title": "Géotechnique",
     "desc": "Fondations, stabilité des pentes, essais géotechniques et soutènement : appliquer la géologie à la construction et aux ouvrages souterrains",
@@ -2770,7 +2770,7 @@ var COURSES = [
   },
   {
     "id": "ingenierie-miniere",
-    "icon": "⛏️",
+    "icon": "cart",
     "color": "#e65100",
     "title": "Ingénierie Minière",
     "desc": "De la fosse à ciel ouvert au remblai en pâte : exploiter un gisement de façon sûre et rentable",
@@ -3154,7 +3154,7 @@ var COURSES = [
   },
   {
     "id": "hydrogeologie",
-    "icon": "💧",
+    "icon": "water",
     "color": "#1565c0",
     "title": "Hydrogéologie",
     "desc": "Écoulements souterrains, loi de Darcy, essais de pompage et protection des captages : comprendre et gérer la ressource en eau souterraine",
@@ -3499,7 +3499,7 @@ var COURSES = [
   },
   {
     "id": "geophysique",
-    "icon": "📡",
+    "icon": "waves",
     "color": "#00838f",
     "title": "Géophysique",
     "desc": "Mesurer depuis la surface pour imager, sans creuser, la structure et les propriétés physiques du sous-sol",
@@ -3844,7 +3844,7 @@ var COURSES = [
   },
   {
     "id": "teledetection-sig",
-    "icon": "🛰️",
+    "icon": "satellite",
     "color": "#303f9f",
     "title": "Télédétection & SIG",
     "desc": "Observer, mesurer et cartographier la surface terrestre depuis l'espace : capteurs optiques et radar, indices spectraux et systèmes d'information géographique au service de la géologie",
@@ -4189,7 +4189,7 @@ var COURSES = [
   },
   {
     "id": "sedimentologie",
-    "icon": "📚",
+    "icon": "layers",
     "color": "#a9762d",
     "title": "Sédimentologie",
     "desc": "Formation, transport et dépôt des sédiments : lire l'histoire d'un paysage dans la roche",
@@ -4450,7 +4450,7 @@ var COURSES = [
   },
   {
     "id": "geologie-structurale",
-    "icon": "📐",
+    "icon": "fold",
     "color": "#33691e",
     "title": "Géologie Structurale",
     "desc": "Plis, failles et déformation des roches : lire les forces qui ont façonné la croûte",

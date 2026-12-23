@@ -284,11 +284,11 @@ function buildThemeGrid(id) {
     const doneCount = dones.filter(Boolean).length;
     const title = themeTitleFor(doneCount);
     return `<div class="tc" onclick="startTheme(${t.id})" role="button" tabindex="0" aria-label="Quiz du thème ${t.name}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startTheme(${t.id})}">
-<div class="tc-top"><span class="tc-icon">${t.icon}</span><span class="tc-cat">${t.cat}</span></div>
+<div class="tc-top"><span class="tc-icon">${svgIcon(t.icon)}</span><span class="tc-cat">${t.cat}</span></div>
 ${title ? `<div class="theme-title-badge">${title} en ${t.name}</div>` : ""}
 <div class="tc-name">${t.name}</div>
 <div class="tc-desc">${t.desc}</div>
-${hasCourse ? `<div class="tc-course">📖 ${state.lang === "en" ? "Course available" : "Cours disponible"}</div>` : ""}
+${hasCourse ? `<div class="tc-course">${svgIcon("themes")} ${state.lang === "en" ? "Course available" : "Cours disponible"}</div>` : ""}
 <div class="tc-dots">${dones.map((d, l) => `<div class="dot${d ? " done" : inProgress[l] ? " inprogress" : l === 0 || dones.slice(0, l).every(Boolean) ? " avail" : ""}" title="${d ? "Validé" : inProgress[l] ? "À reprendre" : ""}"></div>`).join("")}
 <span class="dot-pts">${pts} pts</span></div>
 </div>`;
@@ -305,8 +305,11 @@ function startTheme(tid, level = 0) {
     done: false,
   };
   go("quiz");
-  document.getElementById("q-title").textContent =
-    THEMES[tid].icon + " " + THEMES[tid].name;
+  setLabel(
+    document.getElementById("q-title"),
+    THEMES[tid].icon,
+    THEMES[tid].name,
+  );
   document.getElementById("qlvl-area").style.display = "";
   document.getElementById("exam-top").style.display = "none";
   document.getElementById("qmode-badge").innerHTML =

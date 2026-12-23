@@ -35,7 +35,7 @@ function startExam() {
     done: false,
   };
   go("quiz");
-  document.getElementById("q-title").textContent = "📋 Examen Blanc";
+  setLabel(document.getElementById("q-title"), "exam", "Examen Blanc");
   document.getElementById("qlvl-area").style.display = "none";
   document.getElementById("qmode-badge").innerHTML =
     '<div class="mode-badge">Examen blanc</div>';

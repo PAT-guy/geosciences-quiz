@@ -3,7 +3,7 @@ function buildStratChart() {
   if (!el) return;
   el.innerHTML = `
 <button class="back-btn" onclick="go('home')">← Accueil</button>
-<h2 class="sec-hdr">⏳ Échelle Stratigraphique Internationale</h2>
+<h2 class="sec-hdr">${svgIcon("hourglass")} Échelle Stratigraphique Internationale</h2>
 <p class="sec-sub">Commission Internationale de Stratigraphie (ICS) 2024 · 168 unités · Récent en haut · Cliquez pour les détails</p>
 <div style="display:flex;gap:9px;margin-bottom:12px;flex-wrap:wrap;align-items:flex-end">
 <div><label>Affichage</label>
@@ -21,7 +21,7 @@ function buildStratChart() {
 </select>
 </div>
 <div style="font-size:.8rem;color:var(--muted);padding-bottom:12px">
-🖱 Cliquez sur une unité pour les détails
+Cliquez sur une unité pour les détails
 </div>
 </div>
 <div style="display:flex;gap:12px">
@@ -206,17 +206,17 @@ function stratClick(idx) {
 </div>
 <div style="font-size:.79rem;color:var(--muted);line-height:1.7;border-top:1px solid var(--lt-border);padding-top:10px">${d.ev}</div>
 ${[
-  ["🌡", state.lang === "en" ? "Climate" : "Climat", d.climat],
-  ["🦴", state.lang === "en" ? "Fossils" : "Fossiles", d.fossil],
-  ["⛰", state.lang === "en" ? "Orogeny" : "Orogenèse", d.orogen],
-  ["🏞", state.lang === "en" ? "Geomorphology" : "Géomorphologie", d.geomorph],
+  ["thermo", state.lang === "en" ? "Climate" : "Climat", d.climat],
+  ["ammonite", state.lang === "en" ? "Fossils" : "Fossiles", d.fossil],
+  ["fold", state.lang === "en" ? "Orogeny" : "Orogenèse", d.orogen],
+  ["mountain", state.lang === "en" ? "Geomorphology" : "Géomorphologie", d.geomorph],
 ]
   .filter(function (x) {
     return x[2];
   })
   .map(function (x) {
     return `<div style="font-size:.76rem;color:var(--muted);line-height:1.6;border-top:1px solid var(--lt-border);padding-top:8px;margin-top:8px">
-<div style="color:var(--ink);font-weight:600;margin-bottom:2px">${x[0]} ${x[1]}</div>${x[2]}</div>`;
+<div style="color:var(--ink);font-weight:600;margin-bottom:2px">${svgIcon(x[0])} ${x[1]}</div>${x[2]}</div>`;
   })
   .join("")}
 <button class="btn-s" style="margin-top:10px;font-size:.7rem;width:100%" onclick="document.getElementById('strat-panel').style.display='none'">✕ Fermer</button>`;

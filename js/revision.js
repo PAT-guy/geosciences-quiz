@@ -67,7 +67,7 @@ function buildErrors(limit = ERRORS_PAGE) {
       (e) => `
 <div class="err-item">
 <div class="ei-q">
-<strong>${THEMES[e.tid]?.icon || ""} ${THEMES[e.tid]?.name || (en ? "Topic " : "Thème ") + e.tid}</strong><br>
+<strong>${THEMES[e.tid] ? svgIcon(THEMES[e.tid].icon) : ""} ${THEMES[e.tid]?.name || (en ? "Topic " : "Thème ") + e.tid}</strong><br>
 ${questionHTML(e)}<br>
 <span style="color:var(--wrong);font-size:.8rem">✗ ${en ? "Your answer: " : "Votre réponse : "}${escapeText(e.wrongText || e.opts?.[e.wrong] || "?")}</span><br>
 <span style="color:var(--correct);font-size:.8rem">✓ ${en ? "Correct answer: " : "Bonne réponse : "}${correctText(e)}</span>
@@ -95,7 +95,7 @@ function startErrorQuiz() {
   const qs = shuf(state.errors)
     .slice(0, 15)
     .map(({ wrong, wrongText, ts, n, ...q }) => q);
-  startQuizWith(qs, "errors", "📜 Révision des erreurs", "Révision erreurs");
+  startQuizWith(qs, "errors", svgIcon("errors") + " Révision des erreurs", "Révision erreurs");
 }
 function clearErrors() {
   if (confirm("Effacer tout l'historique des erreurs ?")) {
@@ -304,5 +304,5 @@ function buildSM2() {
 function startSM2Quiz() {
   const qs = dueQuestions().slice(0, 15);
   if (!qs.length) return buildSM2();
-  startQuizWith(qs, "sm2", "🔄 Répétition Espacée", "SM-2");
+  startQuizWith(qs, "sm2", svgIcon("repeat") + " Répétition Espacée", "SM-2");
 }
