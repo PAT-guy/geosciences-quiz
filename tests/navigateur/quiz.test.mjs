@@ -634,11 +634,12 @@ test('les schémas des cours et du terrain sont complets et lisibles', async (t)
     const problems = await page.evaluate(() => {
       const found = [];
       const sections = courseList().flatMap((c) => c.modules.flatMap((m, i) => m.sections.map((s, j) => `${c.id} ${i}.${j}`)));
+      const keys = [...COURSE_DRAWINGS.keys, ...(state.lang === 'en' ? COURSE_DRAWINGS.english : [])];
       const drawings = [
-        ...COURSE_DRAWINGS.keys.map((key) => [key, COURSE_DRAWINGS.course(key, key)]),
+        ...keys.map((key) => [key, COURSE_DRAWINGS.course(key, key)]),
         ...TERRAIN.map((x, i) => [`terrain ${i}`, COURSE_DRAWINGS.field(i, x.titre) || 'absent']),
       ];
-      for (const key of COURSE_DRAWINGS.keys) if (!sections.includes(key)) found.push(`${key}: section absente`);
+      for (const key of keys) if (!sections.includes(key)) found.push(`${key}: section absente`);
       const box = document.createElement('div');
       box.style.cssText = 'position:fixed;top:0;left:0;width:800px';
       document.body.append(box);
