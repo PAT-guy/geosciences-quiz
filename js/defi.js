@@ -1,9 +1,18 @@
+// Jour du calendrier de l'utilisateur : toISOString donnerait la date UTC, en
+// retard d'une à deux heures sur minuit en France.
+function dayKey(offset = 0) {
+  const d = new Date();
+  d.setDate(d.getDate() + offset);
+  const two = (n) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`;
+}
 function buildDaily() {
-  const today = new Date().toISOString().slice(0, 10);
+  const en = state.lang === "en";
+  const today = dayKey();
   const tidToday =
     Math.floor(new Date(today).getTime() / 86400000) % THEMES.length;
   document.getElementById("d-date").textContent = new Date().toLocaleDateString(
-    "fr-FR",
+    en ? "en-GB" : "fr-FR",
     { weekday: "long", day: "numeric", month: "long" },
   );
   setLabel(
@@ -12,14 +21,14 @@ function buildDaily() {
     THEMES[tidToday].name,
   );
   document.getElementById("d-sub").textContent =
-    "10 questions sur ce thème · Bonne chance !";
+    en ? "10 questions on this theme · Good luck!" : "10 questions sur ce thème · Bonne chance !";
   const streak = state.daily.streak || 0;
   document.getElementById("d-streak").innerHTML =
     svgIcon("flame") +
-    " Série : " +
+    (en ? " Streak: " : " Série : ") +
     streak +
-    " jour" +
-    (streak > 1 ? "s" : "") +
+    (en ? " day" : " jour") +
+    (streak > 1 || (en && streak === 0) ? "s" : "") +
     " &nbsp;" +
     Array.from(
       { length: Math.min(streak, 7) },
@@ -45,7 +54,7 @@ function buildDaily() {
       cdEl.textContent = "";
     } else {
       const tick = () => {
-        setLabel(cdEl, "hourglass", "Expire dans " + formatCountdown(msUntilMidnight()));
+        setLabel(cdEl, "hourglass", (en ? "Expires in " : "Expire dans ") + formatCountdown(msUntilMidnight()));
       };
       tick();
       dailyCountdownInterval = setInterval(tick, 30000);
@@ -54,7 +63,7 @@ function buildDaily() {
 }
 let dailyCountdownInterval = null;
 function startDaily(tid, date) {
-  const today = date || new Date().toISOString().slice(0, 10);
+  const today = date || dayKey();
   const t =
     tid !== undefined
       ? tid
@@ -73,7 +82,7 @@ function startDaily(tid, date) {
   state.daily.date = today;
   state.daily.done = false;
   const prevDate = state.daily.lastDate || "";
-  const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+  const yesterday = dayKey(-1);
   if (prevDate === yesterday || prevDate === "")
     state.daily.streak = (state.daily.streak || 0) + 1;
   else if (prevDate !== today) state.daily.streak = 1;
@@ -93,8 +102,8 @@ function startDaily(tid, date) {
 // Calcule si la série du Défi du jour est "en jeu" : encore intacte mais pas
 // encore rejouée aujourd'hui (donc perdue si on ne joue pas avant minuit).
 function getDailyStreakStatus() {
-  const today = new Date().toISOString().slice(0, 10);
-  const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+  const today = dayKey();
+  const yesterday = dayKey(-1);
   const streak = state.daily.streak || 0;
   const lastDate = state.daily.lastDate || "";
   const playedToday = lastDate === today;
@@ -138,11 +147,13 @@ function renderStreakRiskBanner() {
   }
   banner.style.display = "flex";
   document.getElementById("srb-text").textContent =
-    `Ta série de ${streak} jour${streak > 1 ? "s" : ""} est en jeu — joue le défi du jour avant minuit pour la garder !`;
+    state.lang === "en"
+      ? `Your ${streak}-day streak is at stake: play the daily challenge before midnight to keep it!`
+      : `Ta série de ${streak} jour${streak > 1 ? "s" : ""} est en jeu : joue le défi du jour avant minuit pour la garder !`;
   const tick = () => {
     const el = document.getElementById("srb-countdown");
     if (el)
-      setLabel(el, "hourglass", formatCountdown(msUntilMidnight()) + " avant minuit");
+      setLabel(el, "hourglass", formatCountdown(msUntilMidnight()) + (state.lang === "en" ? " until midnight" : " avant minuit"));
   };
   tick();
   streakRiskInterval = setInterval(tick, 30000);

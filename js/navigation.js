@@ -196,8 +196,7 @@ function go(sec) {
   if (sec === "dashboard") buildDashboard();
   if (sec === "daily") buildDaily();
   if (sec === "strat") buildStratChart();
-  if (sec === "about") {
-  }
+  if (sec === "about") renderAbout();
   if (sec === "geomap")
     withPack("carte", document.getElementById("geomap-content"), () => renderGeoMap());
   if (window._origShowResults) {
@@ -222,6 +221,28 @@ function updateHdrStats() {
     state.progress,
   ).filter((k) => state.progress[k].done).length;
   document.getElementById("gs-streak").textContent = state.stats.streak || 0;
+}
+// Les nombres de la page À propos sont comptés dans les données affichées.
+function renderAbout() {
+  const en = state.lang === "en";
+  const sum = (list) => list.reduce((n, x) => n + x.length, 0);
+  const biblio = (en && window.BIBLIO_STRUCT_EN) || BIBLIO_FR;
+  const counts = {
+    themes: THEMES.length,
+    questions: sum(Object.values(QDB).flatMap(Object.values)),
+    levels: LEVELS.length,
+    // En anglais, GLOSSARY ajoute les fiches françaises non traduites : des notions y sont deux fois.
+    glossary: (window.GLOSSARY_FR || GLOSSARY).length,
+    minerals: MINERALS.length,
+    rocks: ROCKS.length,
+    fossils: FOSSILS.length,
+    careers: CAREERS.length,
+    periods: STRAT.filter((x) => x.rank === "period").length,
+    refs: sum(biblio.map((c) => c.refs)),
+  };
+  for (const el of document.querySelectorAll("#s-about [data-count]"))
+    el.textContent = counts[el.dataset.count].toLocaleString(en ? "en-US" : "fr-FR");
+  document.getElementById("about-themes").textContent = THEMES.map((t) => t.name).join(" · ");
 }
 function buildHome() {
   // Mise à jour compteurs hero

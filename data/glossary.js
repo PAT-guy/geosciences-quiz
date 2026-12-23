@@ -5051,7 +5051,7 @@ var GLOSSARY = [
   },
   {
     "t": "Géoradar (GPR)",
-    "d": "Méthode géophysique utilisant la réflexion d'ondes électromagnétiques haute fréquence pour imager la subsurface peu profonde à haute résolution.",
+    "d": "Méthode géophysique utilisant la réflexion d'ondes électromagnétiques haute fréquence pour imager le sous-sol peu profond à haute résolution.",
     "c": "Géophysique"
   },
   {

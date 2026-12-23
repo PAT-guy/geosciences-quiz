@@ -1110,7 +1110,7 @@ QDB[21] = {
         "La supériorité systématique et prétendument incontestée des données industrielles sur celles produites en contexte académique ouvert et collaboratif"
       ],
       "c": 0,
-      "e": "Les cartographies nationales (BRGM, BGS, USGS) rendent leurs données librement accessibles — mais la majorité des données de subsurface haute résolution restent propriétaires dans les bases des compagnies pétrolières et minières."
+      "e": "Les cartographies nationales (BRGM, BGS, USGS) rendent leurs données librement accessibles — mais la majorité des données de sous-sol à haute résolution restent propriétaires dans les bases des compagnies pétrolières et minières."
     },
     {
       "uid": "fr-21-093",
