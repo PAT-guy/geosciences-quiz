@@ -5,7 +5,7 @@ function buildFlashSelects() {
       sel.innerHTML =
         '<option value="">-- Choisir --</option>' +
         THEMES.map(
-          (t) => `<option value="${t.id}">${t.icon} ${t.name}</option>`,
+          (t) => `<option value="${t.id}">${t.name}</option>`,
         ).join("");
   });
 }
@@ -53,7 +53,7 @@ function renderFC() {
 </div>
 </div>
 <div style="display:flex;gap:8px;justify-content:center;margin-top:10px">
-<button class="btn-s" onclick="fcShuffle()">🔀 Mélanger</button>
+<button class="btn-s" onclick="fcShuffle()">${svgIcon("surprise")} Mélanger</button>
 <button class="btn-s" onclick="fcReset()">↩ Recommencer</button>
 </div>`;
   linkifyGlossary(document.getElementById("fc-area"));

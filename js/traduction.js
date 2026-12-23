@@ -8,6 +8,15 @@
     Object.keys(UI_DICT).forEach(function (fr) {
       if (UI_DICT_REV[UI_DICT[fr]] === undefined) UI_DICT_REV[UI_DICT[fr]] = fr;
     });
+    // Les libellés dont l'émoji est devenu une icône : même texte, sans l'émoji.
+    var mark = /^\p{Extended_Pictographic}\uFE0F?\s*/u;
+    Object.keys(UI_DICT).forEach(function (fr) {
+      var text = fr.replace(mark, "");
+      if (text === fr) return;
+      var en = UI_DICT[fr].replace(mark, "");
+      if (UI_DICT[text] === undefined) UI_DICT[text] = en;
+      if (UI_DICT_REV[en] === undefined) UI_DICT_REV[en] = text;
+    });
   }
   function _translateText(trimmed) {
     if (!trimmed) return null;

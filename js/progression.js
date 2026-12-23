@@ -75,7 +75,7 @@ function renderSkills() {
         chosen.map(({t,i,record}) => {
           const action = !record ? tr("Découvrir","Explore") : record.done ? tr("Consolider","Practise") : tr("Renforcer","Review");
           return `<button type="button" onclick="startTheme(${t.id},${i})">
-            <span>${t.icon} ${t.name}<small>${LEVELS[i].name}${record ? " · "+record.score+"/"+(record.total || 10) : ""}</small></span>
+            <span>${svgIcon(t.icon)} ${t.name}<small>${LEVELS[i].name}${record ? " · "+record.score+"/"+(record.total || 10) : ""}</small></span>
             <strong>${action} →</strong></button>`;
         }).join("");
     }
@@ -103,7 +103,7 @@ function buildDashboard() {
     const pct = max > 0 ? Math.round((tot / max) * 100) : null;
     return {
       tid: t.id,
-      name: t.icon + " " + t.name,
+      name: svgIcon(t.icon) + " " + t.name,
       done,
       pct,
       never: keys.length === 0,
@@ -194,7 +194,7 @@ function buildDashboard() {
         ')}" class="card" style="cursor:pointer">';
       gridHtml +=
         '<div style="display:flex;align-items:center;gap:7px;margin-bottom:6px">';
-      gridHtml += '<span style="font-size:1.05rem">' + t.icon + "</span>";
+      gridHtml += '<span style="font-size:1.05rem">' + svgIcon(t.icon) + "</span>";
       gridHtml +=
         '<b style="font-size:.87rem;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' +
         t.name +
@@ -244,7 +244,7 @@ function startWeakQuiz() {
   startQuizWith(
     shuf(qs).slice(0, 15),
     "weak",
-    "🎯 Quiz points faibles",
+    svgIcon("target") + " Quiz points faibles",
     "Points faibles",
   );
 }

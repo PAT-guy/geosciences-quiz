@@ -214,10 +214,10 @@ function markFormat(q, r) {
 }
 
 const EXERCISE_KINDS = [
-  ["image", "🖼️", "Lecture de figures", "Reading figures", "Coupes, lames minces, diagraphies et cartes schématiques", "Schematic sections, thin sections, well logs and maps"],
-  ["num", "🧮", "Calculs", "Calculations", "Darcy, porosité, teneur, datation. Les valeurs changent à chaque fois", "Darcy, porosity, grade, dating. Values change every time"],
-  ["ordre", "🔢", "Remise en ordre", "Put in order", "Périodes, séquences, étapes d’une histoire géologique", "Periods, sequences, steps in a geological history"],
-  ["assoc", "🔗", "Associations", "Matching", "Relier minerais, méthodes, fossiles et propriétés", "Match ores, methods, fossils and properties"],
+  ["image", "layers", "Lecture de figures", "Reading figures", "Coupes, lames minces, diagraphies et cartes schématiques", "Schematic sections, thin sections, well logs and maps"],
+  ["num", "calculator", "Calculs", "Calculations", "Darcy, porosité, teneur, datation. Les valeurs changent à chaque fois", "Darcy, porosity, grade, dating. Values change every time"],
+  ["ordre", "hourglass", "Remise en ordre", "Put in order", "Périodes, séquences, étapes d’une histoire géologique", "Periods, sequences, steps in a geological history"],
+  ["assoc", "link", "Associations", "Matching", "Relier minerais, méthodes, fossiles et propriétés", "Match ores, methods, fossils and properties"],
 ];
 function exercisePool(kind) {
   return questionList(QDB).filter((q) => (kind ? exerciseKind(q) === kind : exerciseKind(q) !== "qcm"));
@@ -226,16 +226,16 @@ function buildExercises() {
   const en = state.lang === "en";
   const list = document.getElementById("exercise-kinds");
   list.replaceChildren(
-    ...[...EXERCISE_KINDS, ["", "🎲", "Tout mélanger", "Mix everything", "Dix exercices de formats différents", "Ten exercises in different formats"]].map(([kind, icon, fr, english, dfr, den]) => {
+    ...[...EXERCISE_KINDS, ["", "surprise", "Tout mélanger", "Mix everything", "Dix exercices de formats différents", "Ten exercises in different formats"]].map(([kind, icon, fr, english, dfr, den]) => {
       const button = document.createElement("button");
       button.className = "ia-btn exercise-kind";
       button.dataset.kind = kind || "tout";
       const title = document.createElement("strong");
-      title.textContent = `${icon} ${en ? english : fr} (${exercisePool(kind).length})`;
+      setLabel(title, icon, `${en ? english : fr} (${exercisePool(kind).length})`);
       const text = document.createElement("span");
       text.textContent = en ? den : dfr;
       button.append(title, text);
-      button.onclick = () => startExercises(kind, `${icon} ${en ? english : fr}`);
+      button.onclick = () => startExercises(kind, `${svgIcon(icon)} ${en ? english : fr}`);
       return button;
     }),
   );

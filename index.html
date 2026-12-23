@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GéoSciences Quiz — Édition Complète Hors Ligne</title>
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#1e1a14">
-<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzFlMWExNCIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjUyIiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iLjg1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSI2NCIgcj0iMzMiIHN0cm9rZT0iI2I4OTMzYSIgc3Ryb2tlLXdpZHRoPSIzLjUiIGZpbGw9Im5vbmUiIG9wYWNpdHk9Ii42NSIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjE2IiBzdHJva2U9IiNiODkzM2EiIHN0cm9rZS13aWR0aD0iMy41IiBmaWxsPSJub25lIiBvcGFjaXR5PSIuNTUiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI2IiBmaWxsPSIjYjg5MzNhIi8+PC9zdmc+">
+<meta name="theme-color" content="#112f36">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIyIiBmaWxsPSIjMTEyZjM2Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAgNTApIHNjYWxlKDAuOTIpIHRyYW5zbGF0ZSgtNTAgLTQ4LjcpIj48Y2xpcFBhdGggaWQ9ImxvZ28tY291cGUiPjxwYXRoIGQ9Ik0xOS4yNSAzMkEzMC43NSAzMC43NSAwIDEgMSA3MS4zNiA1NC4xMkM2NC41MyA2MC43MiA1OS4yNSA2Mi41IDU5LjI1IDcxSDQwLjc1QzQwLjc1IDU5IDQ0LjUgNTMuNiA1OC41MSA0MC44MUExMi4yNSAxMi4yNSAwIDEgMCAzNy43NSAzMloiLz48L2NsaXBQYXRoPjxnIGNsaXAtcGF0aD0idXJsKCNsb2dvLWNvdXBlKSI+PHBhdGggZD0iTTAgLTQ3LjlMMTAwIC02Ny45TDEwMCAyMS40TDAgNDEuNFoiIGZpbGw9IiNmNmVhZDAiLz48cGF0aCBkPSJNMCA0NS42TDEwMCAyNS42TDEwMCAzOC45TDAgNTguOVoiIGZpbGw9IiNlMmFkNGYiLz48cGF0aCBkPSJNMCA2My4xTDEwMCA0My4xTDEwMCAxNDcuOUwwIDE2Ny45WiIgZmlsbD0iI2Y2ZWFkMCIvPjwvZz48cGF0aCBkPSJNMzkuNSA4Ni41YTEwLjUgMTAuNSAwIDEgMCAyMSAwYTEwLjUgMTAuNSAwIDEgMCAtMjEgMFoiIGZpbGw9IiNlMmFkNGYiLz48L2c+PC9zdmc+">
 <link rel="apple-touch-icon" href="icones/iphone-180.png">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -16,12 +16,7 @@
   <nav aria-label="Navigation principale" style="display:contents">
   <button class="burger-btn" id="burger-btn" onclick="toggleSidebar()" aria-label="Ouvrir/fermer le menu" aria-expanded="false" aria-controls="sidebar">&#9776;</button>
   <button class="brand" onclick="go('home')" title="Accueil" aria-label="Retour à l'accueil — GéoSciences Quiz">
-    <svg width="30" height="30" viewBox="0 0 34 34" fill="none" aria-hidden="true">
-      <circle cx="17" cy="17" r="15" stroke="#b8933a" stroke-width="1.2" opacity=".8"/>
-      <circle cx="17" cy="17" r="9.5" stroke="#b8933a" stroke-width="1" opacity=".6"/>
-      <circle cx="17" cy="17" r="4.5" stroke="#b8933a" stroke-width="1" opacity=".5"/>
-      <circle cx="17" cy="17" r="1.8" fill="#b8933a" opacity=".9"/>
-    </svg>
+    <svg class="brand-logo" viewBox="17 -1 66 99" aria-hidden="true"><clipPath id="logo-coupe"><path d="M19.25 32A30.75 30.75 0 1 1 71.36 54.12C64.53 60.72 59.25 62.5 59.25 71H40.75C40.75 59 44.5 53.6 58.51 40.81A12.25 12.25 0 1 0 37.75 32Z"/></clipPath><g clip-path="url(#logo-coupe)"><path d="M0 -48.7L100 -68.7L100 20.9L0 40.9Z" fill="#f6ead0"/><path d="M0 43.5L100 23.5L100 32.3L0 52.3Z" fill="#e2ad4f"/><path d="M0 54.9L100 34.9L100 43.7L0 63.7Z" fill="#6fa8a3"/><path d="M0 66.3L100 46.3L100 148.7L0 168.7Z" fill="#f6ead0"/></g><path d="M40.4 86.5a9.6 9.6 0 1 0 19.2 0a9.6 9.6 0 1 0 -19.2 0Z" fill="#e2ad4f"/></svg>
     <div>
       <div class="brand-name">GéoSciences Quiz</div>
       <div class="brand-sub">UniLaSalle Beauvais · v3.3</div>
@@ -33,7 +28,7 @@
     <div class="hdr-stat"><span class="sv" id="gs-levels">0</span><span class="sl">Niveaux</span></div>
     <div class="hdr-stat"><span class="sv" id="gs-streak">0</span><span class="sl">Streak</span></div>
   </div>
-  <button class="theme-toggle-btn" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Basculer le mode sombre" title="Mode sombre / clair">🌙</button>
+  <button class="theme-toggle-btn" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Basculer le mode sombre" title="Mode sombre / clair"><svg class="ico" aria-hidden="true"><use href="#i-moon"/></svg></button>
   <button class="theme-toggle-btn" id="lang-toggle-btn" onclick="toggleLanguage()" aria-label="Switch to English" title="Français / English" style="font-size:.75rem;font-family:var(--sans);font-weight:700;min-width:50px">EN</button>
 </header>
 <div class="app-shell">
@@ -41,53 +36,53 @@
   <div class="sb-inner">
     <div class="sb-group">
       <div class="sb-label">Réviser</div>
-      <button class="nb" id="nb-themes"    onclick="go('themes');closeSB()"><span>📚</span><span class="nb-lbl">Quiz par thème</span></button>
-      <button class="nb" id="nb-express"   onclick="go('express');closeSB()"><span>⚡</span><span class="nb-lbl">Express</span></button>
-      <button class="nb" id="nb-daily"     onclick="go('daily');closeSB()"><span>🗓</span><span class="nb-lbl">Défi du jour</span></button>
-      <button class="nb" id="nb-surprise"  onclick="startSurprise();closeSB()"><span>🎲</span><span class="nb-lbl">Thème surprise</span></button>
-      <button class="nb" id="nb-sm2"       onclick="go('sm2');closeSB()"><span>🔄</span><span class="nb-lbl">Répétition espacée</span></button>
+      <button class="nb" id="nb-themes"    onclick="go('themes');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-themes"/></svg><span class="nb-lbl">Quiz par thème</span></button>
+      <button class="nb" id="nb-express"   onclick="go('express');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-express"/></svg><span class="nb-lbl">Express</span></button>
+      <button class="nb" id="nb-daily"     onclick="go('daily');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-daily"/></svg><span class="nb-lbl">Défi du jour</span></button>
+      <button class="nb" id="nb-surprise"  onclick="startSurprise();closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-surprise"/></svg><span class="nb-lbl">Thème surprise</span></button>
+      <button class="nb" id="nb-sm2"       onclick="go('sm2');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-repeat"/></svg><span class="nb-lbl">Répétition espacée</span></button>
     </div>
     <div class="sb-sep"></div>
     <div class="sb-group">
       <div class="sb-label">S'exercer</div>
-      <button class="nb" id="nb-exercices" onclick="go('exercices');closeSB()"><span>🧪</span><span class="nb-lbl">Exercices</span></button>
-      <button class="nb" id="nb-seismic"   onclick="go('seismic');closeSB()"><span>〰️</span><span class="nb-lbl">Analyse sismique</span></button>
-      <button class="nb" id="nb-exam"      onclick="go('exam');closeSB()"><span>📋</span><span class="nb-lbl">Mode examen</span></button>
-      <button class="nb" id="nb-flash"     onclick="go('flash');closeSB()"><span>🃏</span><span class="nb-lbl">Flashcards</span></button>
-      <button class="nb" id="nb-errors"    onclick="go('errors');closeSB()"><span>❌</span><span class="nb-lbl">Mes erreurs</span></button>
-      <button class="nb" id="nb-dashboard" onclick="go('dashboard');closeSB()"><span>📈</span><span class="nb-lbl">Progression</span></button>
+      <button class="nb" id="nb-exercices" onclick="go('exercices');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg><span class="nb-lbl">Exercices</span></button>
+      <button class="nb" id="nb-seismic"   onclick="go('seismic');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-seismic"/></svg><span class="nb-lbl">Analyse sismique</span></button>
+      <button class="nb" id="nb-exam"      onclick="go('exam');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-exam"/></svg><span class="nb-lbl">Mode examen</span></button>
+      <button class="nb" id="nb-flash"     onclick="go('flash');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-cards"/></svg><span class="nb-lbl">Flashcards</span></button>
+      <button class="nb" id="nb-errors"    onclick="go('errors');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-errors"/></svg><span class="nb-lbl">Mes erreurs</span></button>
+      <button class="nb" id="nb-dashboard" onclick="go('dashboard');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-progress"/></svg><span class="nb-lbl">Progression</span></button>
     </div>
     <div class="sb-sep"></div>
     <div class="sb-group">
       <div class="sb-label">Apprendre</div>
-      <button class="nb" id="nb-courses"   onclick="go('courses');closeSB()"><span>🎓</span><span class="nb-lbl">Cours pas à pas</span></button>
-      <button class="nb" id="nb-fiches"    onclick="go('fiches');closeSB()"><span>📄</span><span class="nb-lbl">Fiches de cours</span></button>
+      <button class="nb" id="nb-courses"   onclick="go('courses');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-course"/></svg><span class="nb-lbl">Cours pas à pas</span></button>
+      <button class="nb" id="nb-fiches"    onclick="go('fiches');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg><span class="nb-lbl">Fiches de cours</span></button>
       <div class="sb-sep"></div>
       <div class="sb-label">Ressources</div>
-      <button class="nb" id="nb-glossary"  onclick="go('glossary');closeSB()"><span>📘</span><span class="nb-lbl">Glossaire</span></button>
-      <button class="nb" id="nb-strat"     onclick="go('strat');closeSB()"><span>⏳</span><span class="nb-lbl">Stratigraphie</span></button>
-      <button class="nb" id="nb-minerals"  onclick="go('minerals');closeSB()"><span>💎</span><span class="nb-lbl">Minéraux</span></button>
-      <button class="nb" id="nb-rocks"     onclick="go('rocks');closeSB()"><span>🪨</span><span class="nb-lbl">Roches</span></button>
-      <button class="nb" id="nb-fossils"   onclick="go('fossils');closeSB()"><span>🦕</span><span class="nb-lbl">Fossiles</span></button>
-      <button class="nb" id="nb-geomap"    onclick="go('geomap');closeSB()"><span>🗺️</span><span class="nb-lbl">Carte mondiale</span></button>
-      <button class="nb" id="nb-terrain"   onclick="go('terrain');closeSB()"><span>⛏</span><span class="nb-lbl">Méthodes terrain</span></button>
+      <button class="nb" id="nb-glossary"  onclick="go('glossary');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-glossary"/></svg><span class="nb-lbl">Glossaire</span></button>
+      <button class="nb" id="nb-strat"     onclick="go('strat');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-hourglass"/></svg><span class="nb-lbl">Stratigraphie</span></button>
+      <button class="nb" id="nb-minerals"  onclick="go('minerals');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-mineral-s"/></svg><span class="nb-lbl">Minéraux</span></button>
+      <button class="nb" id="nb-rocks"     onclick="go('rocks');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-rock"/></svg><span class="nb-lbl">Roches</span></button>
+      <button class="nb" id="nb-fossils"   onclick="go('fossils');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-ammonite-s"/></svg><span class="nb-lbl">Fossiles</span></button>
+      <button class="nb" id="nb-geomap"    onclick="go('geomap');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-map"/></svg><span class="nb-lbl">Carte mondiale</span></button>
+      <button class="nb" id="nb-terrain"   onclick="go('terrain');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-hammer"/></svg><span class="nb-lbl">Méthodes terrain</span></button>
     </div>
     <div class="sb-sep"></div>
     <div class="sb-group">
       <div class="sb-label">Métiers</div>
-      <button class="nb" id="nb-career-quiz" onclick="go('career-quiz');closeSB()"><span>🧭</span><span class="nb-lbl">Quiz orientation</span></button>
-      <button class="nb" id="nb-careers"   onclick="go('careers');closeSB()"><span>💼</span><span class="nb-lbl">Fiches métiers</span></button>
-      <button class="nb" id="nb-economy"   onclick="go('economy');closeSB()"><span>📊</span><span class="nb-lbl">Économie</span></button>
+      <button class="nb" id="nb-career-quiz" onclick="go('career-quiz');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg><span class="nb-lbl">Quiz orientation</span></button>
+      <button class="nb" id="nb-careers"   onclick="go('careers');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-career"/></svg><span class="nb-lbl">Fiches métiers</span></button>
+      <button class="nb" id="nb-economy"   onclick="go('economy');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-economy"/></svg><span class="nb-lbl">Économie</span></button>
     </div>
     <div class="sb-sep"></div>
     <div class="sb-group">
       <div class="sb-label">Explorer</div>
-      <button class="nb" id="nb-history"   onclick="go('history');closeSB()"><span>🏛</span><span class="nb-lbl">Histoire</span></button>
-      <button class="nb" id="nb-biblio"    onclick="go('biblio');closeSB()"><span>📚</span><span class="nb-lbl">Bibliographie</span></button>
-      <button class="nb" id="nb-tools"     onclick="go('tools');closeSB()"><span>🛠</span><span class="nb-lbl">Outils & Logiciels</span></button>
-      <button class="nb" id="nb-links"     onclick="go('links');closeSB()"><span>🔗</span><span class="nb-lbl">Liens</span></button>
-      <button class="nb" id="nb-assoc"     onclick="go('assoc');closeSB()"><span>🤝</span><span class="nb-lbl">Associations</span></button>
-      <button class="nb" id="nb-about"     onclick="go('about');closeSB()"><span>ℹ️</span><span class="nb-lbl">À propos</span></button>
+      <button class="nb" id="nb-history"   onclick="go('history');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-history"/></svg><span class="nb-lbl">Histoire</span></button>
+      <button class="nb" id="nb-biblio"    onclick="go('biblio');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-library"/></svg><span class="nb-lbl">Bibliographie</span></button>
+      <button class="nb" id="nb-tools"     onclick="go('tools');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-tools"/></svg><span class="nb-lbl">Outils & Logiciels</span></button>
+      <button class="nb" id="nb-links"     onclick="go('links');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg><span class="nb-lbl">Liens</span></button>
+      <button class="nb" id="nb-assoc"     onclick="go('assoc');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-people"/></svg><span class="nb-lbl">Associations</span></button>
+      <button class="nb" id="nb-about"     onclick="go('about');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg><span class="nb-lbl">À propos</span></button>
     </div>
   </div>
 </aside>
@@ -165,7 +160,7 @@
         <div class="hero-stat"><span class="hero-stat-n">5</span><span class="hero-stat-l">Niveaux</span></div>
         <div class="hero-stat"><span class="hero-stat-n" id="hero-n-m">—</span><span class="hero-stat-l">Métiers</span></div>
       </div>
-      <button class="hero-cta-micro" onclick="startMicroQuiz()" title="3 questions piochées au hasard dans tous les thèmes">⚡ 3 questions, 30 secondes</button>
+      <button class="hero-cta-micro" onclick="startMicroQuiz()" title="3 questions piochées au hasard dans tous les thèmes"><svg class="ico" aria-hidden="true"><use href="#i-express"/></svg> 3 questions, 30 secondes</button>
     </div>
     <div class="hero-prog-wrap" id="hero-prog-wrap" style="display:none">
       <div class="hero-prog-title">Ma progression</div>
@@ -177,13 +172,13 @@
     </div>
   </div>
   <div id="streak-risk-banner" class="streak-risk-banner" style="display:none">
-    <span class="srb-icon">🔥</span>
+    <span class="srb-icon"><svg class="ico" aria-hidden="true"><use href="#i-flame"/></svg></span>
     <span class="srb-text" id="srb-text"></span>
     <span class="srb-countdown" id="srb-countdown"></span>
     <button class="srb-btn" onclick="go('daily')">Jouer maintenant</button>
   </div>
   <div class="goal-widget" id="goal-widget">
-    <span class="gw-icon">🎯</span>
+    <span class="gw-icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span>
     <span class="gw-label">Mon objectif&nbsp;:</span>
     <span class="gw-text" id="gw-text" tabindex="0" role="button" aria-label="Modifier mon objectif" onclick="editGoal()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();editGoal()}" title="Cliquer pour modifier"></span>
     <input type="text" id="gw-input" class="gw-input" style="display:none" placeholder="ex. Réussir le concours en juin" maxlength="80" onblur="saveGoalInput()" onkeydown="if(event.key==='Enter')this.blur()">
@@ -203,80 +198,80 @@
 
     <div class="intent-card" id="ic-revisions" onclick="toggleIntent('revisions')" role="button" tabindex="0" aria-expanded="false" aria-controls="ia-revisions" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleIntent('revisions')}">
       <div class="intent-card-hdr">
-        <span class="intent-icon"><span aria-hidden="true">📝</span></span>
+        <span class="intent-icon"><svg class="ico" aria-hidden="true"><use href="#i-pencil"/></svg></span>
         <div><div class="intent-name">Réviser</div><div class="intent-desc">Quiz par thème et niveau</div></div>
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-revisions">
-        <button class="ia-btn" onclick="go('themes');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🎯</span><span>Quiz par thème</span></button>
-        <button class="ia-btn" onclick="startSurprise();if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🎲</span><span>Thème surprise</span></button>
-        <button class="ia-btn" onclick="go('express');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">⚡</span><span>Express</span><small>10</small></button>
-        <button class="ia-btn" onclick="go('daily');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📅</span><span>Question du jour</span></button>
-        <button class="ia-btn" onclick="go('sm2');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🧠</span><span>Répétition espacée</span></button>
+        <button class="ia-btn" onclick="go('themes');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-themes"/></svg></span><span>Quiz par thème</span></button>
+        <button class="ia-btn" onclick="startSurprise();if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-surprise"/></svg></span><span>Thème surprise</span></button>
+        <button class="ia-btn" onclick="go('express');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-express"/></svg></span><span>Express</span><small>10</small></button>
+        <button class="ia-btn" onclick="go('daily');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-daily"/></svg></span><span>Question du jour</span></button>
+        <button class="ia-btn" onclick="go('sm2');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-repeat"/></svg></span><span>Répétition espacée</span></button>
       </div>
     </div>
 
     <div class="intent-card" id="ic-exercer" onclick="toggleIntent('exercer')" role="button" tabindex="0" aria-expanded="false" aria-controls="ia-exercer" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleIntent('exercer')}">
       <div class="intent-card-hdr">
-        <span class="intent-icon"><span aria-hidden="true">🔁</span></span>
+        <span class="intent-icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span>
         <div><div class="intent-name">S'exercer et se tester</div><div class="intent-desc">Exercices, flashcards, erreurs, examen</div></div>
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-exercer">
-        <button class="ia-btn" onclick="go('exercices');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🧪</span><span>Exercices</span></button>
-        <button class="ia-btn" onclick="go('seismic');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">〰️</span><span>Analyse sismique</span></button>
-        <button class="ia-btn" onclick="go('flash');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🃏</span><span>Flashcards</span></button>
-        <button class="ia-btn" onclick="go('errors');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">❌</span><span>Mes erreurs</span></button>
-        <button class="ia-btn" onclick="go('exam');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🎓</span><span>Mode examen</span></button>
-        <button class="ia-btn" onclick="go('dashboard');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📊</span><span>Mon tableau de bord</span></button>
+        <button class="ia-btn" onclick="go('exercices');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></span><span>Exercices</span></button>
+        <button class="ia-btn" onclick="go('seismic');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-seismic"/></svg></span><span>Analyse sismique</span></button>
+        <button class="ia-btn" onclick="go('flash');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-cards"/></svg></span><span>Flashcards</span></button>
+        <button class="ia-btn" onclick="go('errors');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-errors"/></svg></span><span>Mes erreurs</span></button>
+        <button class="ia-btn" onclick="go('exam');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-exam"/></svg></span><span>Mode examen</span></button>
+        <button class="ia-btn" onclick="go('dashboard');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-progress"/></svg></span><span>Mon tableau de bord</span></button>
       </div>
     </div>
 
     <div class="intent-card" id="ic-fiches" onclick="toggleIntent('fiches')" role="button" tabindex="0" aria-expanded="false" aria-controls="ia-fiches" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleIntent('fiches')}">
       <div class="intent-card-hdr">
-        <span class="intent-icon"><span aria-hidden="true">📚</span></span>
+        <span class="intent-icon"><svg class="ico" aria-hidden="true"><use href="#i-course"/></svg></span>
         <div><div class="intent-name">Fiches et Ressources</div><div class="intent-desc">Cours, glossaire, minéraux, strati</div></div>
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-fiches">
-        <button class="ia-btn" onclick="go('courses');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🎓</span><span>Cours pas à pas</span></button>
-        <button class="ia-btn" onclick="go('fiches');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📄</span><span>Fiches de cours</span></button>
-        <button class="ia-btn" onclick="go('glossary');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📖</span><span>Glossaire</span><small><span id="glossary-count-home">…</span></small></button>
-        <button class="ia-btn" onclick="go('strat');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">⏳</span><span>Charte stratigraphique</span></button>
-        <button class="ia-btn" onclick="go('minerals');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">💎</span><span>Minéraux</span><small>102</small></button>
-        <button class="ia-btn" onclick="go('rocks');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🪨</span><span>Roches</span><small>44</small></button>
-        <button class="ia-btn" onclick="go('fossils');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🦕</span><span>Fossiles guides</span></button>
-        <button class="ia-btn" onclick="go('geomap');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🗺️</span><span>Carte mondiale</span><small><span id="geomap-count-home">200</span></small></button>
-        <button class="ia-btn" onclick="go('terrain');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">⛏</span><span>Méthodes terrain</span></button>
+        <button class="ia-btn" onclick="go('courses');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-course"/></svg></span><span>Cours pas à pas</span></button>
+        <button class="ia-btn" onclick="go('fiches');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg></span><span>Fiches de cours</span></button>
+        <button class="ia-btn" onclick="go('glossary');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-glossary"/></svg></span><span>Glossaire</span><small><span id="glossary-count-home">…</span></small></button>
+        <button class="ia-btn" onclick="go('strat');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-hourglass"/></svg></span><span>Charte stratigraphique</span></button>
+        <button class="ia-btn" onclick="go('minerals');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-mineral-s"/></svg></span><span>Minéraux</span><small>102</small></button>
+        <button class="ia-btn" onclick="go('rocks');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-rock"/></svg></span><span>Roches</span><small>44</small></button>
+        <button class="ia-btn" onclick="go('fossils');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-ammonite-s"/></svg></span><span>Fossiles guides</span></button>
+        <button class="ia-btn" onclick="go('geomap');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-map"/></svg></span><span>Carte mondiale</span><small><span id="geomap-count-home">200</span></small></button>
+        <button class="ia-btn" onclick="go('terrain');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-hammer"/></svg></span><span>Méthodes terrain</span></button>
       </div>
     </div>
 
     <div class="intent-card" id="ic-metiers" onclick="toggleIntent('metiers')" role="button" tabindex="0" aria-expanded="false" aria-controls="ia-metiers" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleIntent('metiers')}">
       <div class="intent-card-hdr">
-        <span class="intent-icon"><span aria-hidden="true">💼</span></span>
+        <span class="intent-icon"><svg class="ico" aria-hidden="true"><use href="#i-career"/></svg></span>
         <div><div class="intent-name">Métiers et Orientation</div><div class="intent-desc"><span id="home-careers-count">108</span> métiers, quiz de personnalité, économie</div></div>
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-metiers">
-        <button class="ia-btn" onclick="go('career-quiz');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🧭</span><span>Quiz d'orientation</span><small>28</small></button>
-        <button class="ia-btn" onclick="go('careers');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">💼</span><span>Fiches métiers</span><small><span id="ia-metiers-count">108</span></small></button>
-        <button class="ia-btn" onclick="go('economy');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📊</span><span>Économie des géosciences</span></button>
+        <button class="ia-btn" onclick="go('career-quiz');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg></span><span>Quiz d'orientation</span><small>28</small></button>
+        <button class="ia-btn" onclick="go('careers');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-career"/></svg></span><span>Fiches métiers</span><small><span id="ia-metiers-count">108</span></small></button>
+        <button class="ia-btn" onclick="go('economy');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-economy"/></svg></span><span>Économie des géosciences</span></button>
       </div>
     </div>
 
     <div class="intent-card" id="ic-autres" onclick="toggleIntent('autres')" role="button" tabindex="0" aria-expanded="false" aria-controls="ia-autres" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleIntent('autres')}">
       <div class="intent-card-hdr">
-        <span class="intent-icon"><span aria-hidden="true">🔍</span></span>
+        <span class="intent-icon"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></span>
         <div><div class="intent-name">Explorer et aller plus loin</div><div class="intent-desc">Histoire, biblio, liens, associations</div></div>
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-autres">
-        <button class="ia-btn" onclick="go('history');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🏛</span><span>Histoire de la géologie</span></button>
-        <button class="ia-btn" onclick="go('biblio');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">📚</span><span>Bibliographie</span></button>
-        <button class="ia-btn" onclick="go('tools');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🛠</span><span>Outils & Logiciels</span></button>
-        <button class="ia-btn" onclick="go('links');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🔗</span><span>Liens utiles</span></button>
-        <button class="ia-btn" onclick="go('assoc');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">🤝</span><span>Associations</span></button>
-        <button class="ia-btn" onclick="go('about');if(event)event.stopPropagation()"><span class="ia-icon" aria-hidden="true">ℹ️</span><span>À propos</span></button>
+        <button class="ia-btn" onclick="go('history');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-history"/></svg></span><span>Histoire de la géologie</span></button>
+        <button class="ia-btn" onclick="go('biblio');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-library"/></svg></span><span>Bibliographie</span></button>
+        <button class="ia-btn" onclick="go('tools');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-tools"/></svg></span><span>Outils & Logiciels</span></button>
+        <button class="ia-btn" onclick="go('links');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg></span><span>Liens utiles</span></button>
+        <button class="ia-btn" onclick="go('assoc');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-people"/></svg></span><span>Associations</span></button>
+        <button class="ia-btn" onclick="go('about');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg></span><span>À propos</span></button>
       </div>
     </div>
 
@@ -346,7 +341,7 @@
 <!-- EXPRESS -->
 <div id="s-express" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">⚡ Révision Express</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-express"/></svg> Révision Express</h2>
   <p class="sec-sub">Questions piochées aléatoirement dans toute la base de données</p>
   <div class="card" style="margin-bottom:14px">
     <div style="margin-bottom:11px"><label>Thèmes inclus</label>
@@ -356,14 +351,14 @@
       <div><label>Niveau</label><select id="exp-lvl"><option value="-1">Aléatoire</option><option value="0">Initié</option><option value="1">Apprenti</option><option value="2">Confirmé</option><option value="3">Expert</option><option value="4">Maître</option></select></div>
       <div><label>Nb de questions</label><select id="exp-count"><option value="5">5</option><option value="10" selected>10</option><option value="15">15</option></select></div>
     </div>
-    <button class="btn-p" onclick="startExpress()">⚡ Lancer</button>
+    <button class="btn-p" onclick="startExpress()"><svg class="ico" aria-hidden="true"><use href="#i-express"/></svg> Lancer</button>
   </div>
 </div>
 
 <!-- EXERCICES -->
 <div id="s-exercices" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">🧪 Exercices</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg> Exercices</h2>
   <p class="sec-sub">Figures, calculs, remises en ordre et associations. Ces exercices apparaissent aussi dans les quiz par thème et à l'examen.</p>
   <div id="exercise-kinds"></div>
 </div>
@@ -371,7 +366,7 @@
 <!-- EXAM -->
 <div id="s-exam" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">📋 Examen Blanc</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-exam"/></svg> Examen Blanc</h2>
   <p class="sec-sub">Questions chronométrées · Bilan détaillé à la fin</p>
   <div class="card">
     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:11px;margin-bottom:14px">
@@ -379,7 +374,7 @@
       <div><label>Durée</label><select id="exam-t"><option value="0">Sans limite</option><option value="20">20 min</option><option value="30">30 min</option><option value="45" selected>45 min</option><option value="60">60 min</option></select></div>
       <div><label>Niveau</label><select id="exam-l"><option value="-1">Mixte</option><option value="0">Initié</option><option value="1">Apprenti</option><option value="2">Confirmé</option><option value="3">Expert</option><option value="4">Maître</option></select></div>
     </div>
-    <button class="btn-p" onclick="startExam()">📋 Commencer</button>
+    <button class="btn-p" onclick="startExam()"><svg class="ico" aria-hidden="true"><use href="#i-exam"/></svg> Commencer</button>
   </div>
 </div>
 
@@ -400,7 +395,7 @@
 <!-- ERRORS -->
 <div id="s-errors" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">📜 Historique des erreurs</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-errors"/></svg> Historique des erreurs</h2>
   <p class="sec-sub">Vos questions ratées, avec la bonne réponse. Une question quitte la liste quand vous y répondez juste dans « Réviser mes erreurs ».</p>
   <div id="err-list"></div>
   <div id="err-empty" style="display:none;text-align:center;padding:32px;color:var(--muted);font-style:italic">Aucune erreur enregistrée. Continuez à pratiquer !</div>
@@ -413,22 +408,22 @@
 <!-- SM2 -->
 <div id="s-sm2" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">🔄 Répétition Espacée (SM-2)</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-repeat"/></svg> Répétition Espacée (SM-2)</h2>
   <p class="sec-sub">Questions dues aujourd'hui selon l'algorithme d'Ebbinghaus</p>
   <div id="sm2-list" style="margin-bottom:14px"></div>
   <div id="sm2-empty" style="display:none;text-align:center;padding:30px;color:var(--muted);font-style:italic">🎉 Rien à réviser aujourd'hui !</div>
-  <button class="btn-p" id="sm2-btn" style="display:none" onclick="startSM2Quiz()">🔄 Réviser maintenant</button>
+  <button class="btn-p" id="sm2-btn" style="display:none" onclick="startSM2Quiz()"><svg class="ico" aria-hidden="true"><use href="#i-repeat"/></svg> Réviser maintenant</button>
 </div>
 
 <!-- FICHES -->
 <div id="s-fiches" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">📖 Fiches de Cours</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg> Fiches de Cours</h2>
   <p class="sec-sub">Résumés structurés · Sauvegardés automatiquement</p>
   <div style="display:flex;gap:9px;margin-bottom:14px;flex-wrap:wrap;align-items:flex-end">
     <div><label for="fiche-tid">Thème</label><select id="fiche-tid"><option value="">-- Choisir --</option></select></div>
     <div><label for="fiche-lvl">Niveau</label><select id="fiche-lvl"><option value="0">Initié</option><option value="1">Apprenti</option><option value="2" selected>Confirmé</option><option value="3">Expert</option><option value="4">Maître</option></select></div>
-    <button class="btn-p" onclick="showFiche()">📖 Ouvrir la fiche</button>
+    <button class="btn-p" onclick="showFiche()"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg> Ouvrir la fiche</button>
   </div>
   <div id="fiches-list"></div>
 </div>
@@ -437,7 +432,7 @@
 <!-- COURS PAS À PAS -->
 <div id="s-courses" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">🎓 Cours pas à pas</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-course"/></svg> Cours pas à pas</h2>
   <p class="sec-sub">14 modules · Débutant à Avancé · Interactif</p>
   <div id="courses-home" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:8px"></div>
   <div id="courses-module" style="display:none"></div>
@@ -446,13 +441,13 @@
 <!-- FLASHCARDS -->
 <div id="s-flash" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">🃏 Flashcards</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-cards"/></svg> Flashcards</h2>
   <p class="sec-sub">Cliquez sur la carte pour révéler · Basées sur les questions de quiz</p>
   <div style="display:flex;gap:9px;align-items:flex-end;margin-bottom:14px;flex-wrap:wrap">
     <div><label>Thème</label><select id="fc-tid"><option value="">-- Choisir --</option></select></div>
     <div><label>Niveau</label><select id="fc-lvl"><option value="0">Initié</option><option value="1">Apprenti</option><option value="2" selected>Confirmé</option><option value="3">Expert</option><option value="4">Maître</option></select></div>
-    <button class="btn-p" onclick="generateFlash()">🃏 Générer</button>
-    <button class="btn-s" onclick="generateFlashErrors()">📜 Depuis mes erreurs</button>
+    <button class="btn-p" onclick="generateFlash()"><svg class="ico" aria-hidden="true"><use href="#i-cards"/></svg> Générer</button>
+    <button class="btn-s" onclick="generateFlashErrors()"><svg class="ico" aria-hidden="true"><use href="#i-errors"/></svg> Depuis mes erreurs</button>
   </div>
   <div id="fc-area"></div>
 </div>
@@ -460,7 +455,7 @@
 <!-- GLOSSAIRE -->
 <div id="s-glossary" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">📘 Glossaire Géologique</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-glossary"/></svg> Glossaire Géologique</h2>
   <p class="sec-sub"><span id="glossary-count-page">…</span> termes fondamentaux · Recherche instantanée</p>
   <input type="text" class="gloss-search" id="gloss-q" placeholder="Rechercher un terme…" oninput="filterGloss()">
   <div id="gloss-az" style="display:flex;flex-wrap:wrap;gap:4px;margin:10px 0 14px"></div>
@@ -480,22 +475,22 @@
 
 <div id="s-dashboard" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">📈 Mon tableau de bord</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-progress"/></svg> Mon tableau de bord</h2>
   <div class="res-grid" id="dash-stats"></div>
   <div class="dash-card" id="dash-priorite"></div>
   <div class="dash-card" style="margin-bottom:12px"><h3>Progression par thème</h3><div id="dash-themes-grid"></div></div>
   <div class="skills-grid">
-    <div class="dash-card"><h3>🏆 Points forts</h3><div id="dash-strong"></div></div>
-    <div class="dash-card"><h3>⚠️ Points faibles</h3><div id="dash-weak"></div></div>
+    <div class="dash-card"><h3><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg> Points forts</h3><div id="dash-strong"></div></div>
+    <div class="dash-card"><h3><svg class="ico" aria-hidden="true"><use href="#i-warning"/></svg> Points faibles</h3><div id="dash-weak"></div></div>
   </div>
   <div style="display:flex;gap:9px;flex-wrap:wrap">
-    <button class="btn-p" onclick="startWeakQuiz()">🎯 Quiz points faibles</button>
-    <button class="btn-s" onclick="exportData()">💾 Exporter mes données</button>
-    <button class="btn-s" onclick="document.getElementById('import-file-input').click()">📂 Importer mes données</button>
+    <button class="btn-p" onclick="startWeakQuiz()"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg> Quiz points faibles</button>
+    <button class="btn-s" onclick="exportData()"><svg class="ico" aria-hidden="true"><use href="#i-save"/></svg> Exporter mes données</button>
+    <button class="btn-s" onclick="document.getElementById('import-file-input').click()"><svg class="ico" aria-hidden="true"><use href="#i-open"/></svg> Importer mes données</button>
     <input type="file" id="import-file-input" accept="application/json" style="display:none" onchange="importData(this.files[0]);this.value=''">
-    <button class="btn-s" style="color:var(--wrong);border-color:var(--wrong)" onclick="resetAll()">🗑 Réinitialiser</button>
+    <button class="btn-s" style="color:var(--wrong);border-color:var(--wrong)" onclick="resetAll()"><svg class="ico" aria-hidden="true"><use href="#i-trash"/></svg> Réinitialiser</button>
   </div>
-  <p style="font-size:.8rem;color:var(--muted);margin-top:8px">💾 Exporte un fichier de sauvegarde (progression, séries, révisions espacées, objectif) que tu peux réimporter sur un autre appareil ou après avoir vidé le cache du navigateur.</p>
+  <p style="font-size:.8rem;color:var(--muted);margin-top:8px"><svg class="ico" aria-hidden="true"><use href="#i-save"/></svg> Exporte un fichier de sauvegarde (progression, séries, révisions espacées, objectif) que tu peux réimporter sur un autre appareil ou après avoir vidé le cache du navigateur.</p>
 </div>
 
 
@@ -507,10 +502,10 @@
 
   <div id="s-fossils" style="display:none" class="atlas"></div>
 
-  <div id="s-history" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">🏛 Histoire de la Géologie</h2><div id="history-items"></div></div>
+  <div id="s-history" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-history"/></svg> Histoire de la Géologie</h2><div id="history-items"></div></div>
   <div id="s-tools" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">🛠 Outils & Logiciels</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-tools"/></svg> Outils & Logiciels</h2>
   <div id="practical-tools"></div>
   <div id="tools-content"></div>
 </div>
@@ -518,28 +513,28 @@
 
   <div id="s-biblio" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">📚 Bibliographie</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-library"/></svg> Bibliographie</h2>
   <p class="sec-sub">Manuels, articles de référence et ressources en ligne par domaine</p>
   <div id="biblio-content"></div>
 </div>
 
 <div id="s-geomap" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
-  <h2 class="sec-hdr">🗺️ Carte mondiale des ressources géologiques</h2>
+  <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-map"/></svg> Carte mondiale des ressources géologiques</h2>
   <p class="sec-sub">Gisements énergétiques, miniers et minéraux — cliquer sur un marqueur pour les détails</p>
   <p class="sec-sub" style="font-size:.8rem;opacity:.75">Sources : USGS (United States Geological Survey), données minières et pétrolières publiques, rapports d'opérateurs publics — données à visée pédagogique, non contractuelles.</p>
   <div id="geomap-content"></div>
 </div>
 
-<div id="s-links" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">🔗 Liens utiles</h2><div id="links-content"></div></div>
-  <div id="s-assoc" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">🤝 Associations</h2><div id="assoc-content"></div></div>
-  <div id="s-terrain" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">⛏ Méthodes terrain</h2><div id="terrain-content"></div></div>
-  <div id="s-careers" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">💼 Métiers</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:14px"><span id="careers-count">108</span> métiers — filtrables et recherchables.</p><div style="margin-bottom:14px"><button class="btn-p" onclick="go('career-quiz')">🧭 Quiz d'orientation</button></div><div id="careers-content" data-domain="all"></div></div>
+<div id="s-links" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg> Liens utiles</h2><div id="links-content"></div></div>
+  <div id="s-assoc" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-people"/></svg> Associations</h2><div id="assoc-content"></div></div>
+  <div id="s-terrain" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-hammer"/></svg> Méthodes terrain</h2><div id="terrain-content"></div></div>
+  <div id="s-careers" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-career"/></svg> Métiers</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:14px"><span id="careers-count">108</span> métiers — filtrables et recherchables.</p><div style="margin-bottom:14px"><button class="btn-p" onclick="go('career-quiz')"><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg> Quiz d'orientation</button></div><div id="careers-content" data-domain="all"></div></div>
 <!-- Modale métier globale -->
 <div id="career-modal" role="dialog" aria-modal="true" aria-label="Détails du métier" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9999;align-items:center;justify-content:center;padding:20px" onclick="if(event.target===this)closeCareerModal()"><div id="career-modal-box" style="background:var(--paper);max-width:540px;width:100%;max-height:85vh;overflow-y:auto;padding:20px;border-radius:14px"></div></div>
 
-  <div id="s-career-quiz" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">🧭 Quiz d'orientation</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:12px">24 questions · 8 dimensions · Top 5 métiers personnalisé.</p><div style="background:var(--cream);border-radius:10px;padding:12px 16px;font-size:.8rem;color:var(--muted);margin-bottom:16px;line-height:1.6"><strong style="color:var(--ink)">ℹ️ Note</strong> — Outil d'aide à la réflexion, pas un test psychométrique validé. Les profils sont indicatifs. Pour une orientation approfondie, consulte un conseiller ou les équipes pédagogiques d'UniLaSalle.</div><div id="career-quiz-area"></div></div>
-  <div id="s-economy" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr">📊 Économie</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:16px">Chiffres clés des 7 filières géoscientifiques.</p><div id="economy-content"></div></div>
+  <div id="s-career-quiz" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg> Quiz d'orientation</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:12px">24 questions · 8 dimensions · Top 5 métiers personnalisé.</p><div style="background:var(--cream);border-radius:10px;padding:12px 16px;font-size:.8rem;color:var(--muted);margin-bottom:16px;line-height:1.6"><strong style="color:var(--ink)">ℹ️ Note</strong> — Outil d'aide à la réflexion, pas un test psychométrique validé. Les profils sont indicatifs. Pour une orientation approfondie, consulte un conseiller ou les équipes pédagogiques d'UniLaSalle.</div><div id="career-quiz-area"></div></div>
+  <div id="s-economy" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-economy"/></svg> Économie</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:16px">Chiffres clés des 7 filières géoscientifiques.</p><div id="economy-content"></div></div>
   <div id="s-map" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">🗺</div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Carte des gisements</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement, à valider avec l'équipe pédagogique d'UniLaSalle Beauvais.</p></div></div>
   <div id="s-schemas" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">📐</div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Schémas de cours</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement — les schémas de cours seront ajoutés après validation par les enseignants de géosciences d'UniLaSalle Beauvais.</p></div></div>
   <div id="s-about" style="display:none">
@@ -553,7 +548,7 @@
 
   <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-bottom:16px">
     <div class="card">
-      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">📊 Contenu</div>
+      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600"><svg class="ico" aria-hidden="true"><use href="#i-economy"/></svg> Contenu</div>
       <div style="display:flex;flex-direction:column;gap:5px;font-size:.87rem;color:var(--muted)">
         <div style="display:flex;justify-content:space-between"><span>Thèmes de quiz</span><strong style="color:var(--ink);font-family:var(--sans)">22</strong></div>
         <div style="display:flex;justify-content:space-between"><span>Questions</span><strong style="color:var(--ink);font-family:var(--sans)">1 715</strong></div>
@@ -568,13 +563,13 @@
       </div>
     </div>
     <div class="card">
-      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">🎓 Thèmes couverts</div>
+      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600"><svg class="ico" aria-hidden="true"><use href="#i-course"/></svg> Thèmes couverts</div>
       <div style="font-size:.87rem;color:var(--muted);line-height:1.8">
         Géologie générale · Pétrologie · Stratigraphie · Tectonique · Géomorphologie · Hydrogéologie · Géotechnique · Géochimie · Minéralogie · Paléontologie · Géophysique · Sédimentologie · Géologie structurale · Volcanologie · Géologie pétrolière · Hydrogéologie appliquée · Risques naturels · Cartographie &amp; SIG · Géologie planétaire · Méthodes terrain &amp; sécurité · Histoire de la géologie
       </div>
     </div>
     <div class="card">
-      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">⚖️ Licence &amp; utilisation</div>
+      <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600"><svg class="ico" aria-hidden="true"><use href="#i-scales"/></svg> Licence &amp; utilisation</div>
       <div style="font-size:.87rem;color:var(--muted);line-height:1.7;margin-bottom:10px">
         <strong style="color:var(--ink)">Creative Commons BY-NC 4.0</strong><br>
         Utilisation libre pour l’enseignement non commercial. Partage autorisé avec attribution.
@@ -587,7 +582,7 @@
   </div>
 
   <div style="background:var(--cream);border-radius:12px;padding:16px 20px;margin-bottom:16px">
-    <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">⚠️ Limites et avertissements</div>
+    <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600"><svg class="ico" aria-hidden="true"><use href="#i-warning"/></svg> Limites et avertissements</div>
     <div style="font-size:.87rem;color:var(--muted);line-height:1.7;display:flex;flex-direction:column;gap:6px">
       <div><strong style="color:var(--ink)">Contenu :</strong> Les questions, fiches et définitions ont été rédigés de manière collaborative. Malgré le soin apporté, des erreurs ou approximations peuvent subsister. En cas de doute, se référer aux manuels de référence listés en bibliographie.</div>
       <div><strong style="color:var(--ink)">Quiz orientation :</strong> Le quiz d’orientation métiers est un outil d’exploration indicatif, pas un test psychométrique validé. Les profils de compatibilité sont basés sur des correspondances subjectives entre préférences déclarées et caractéristiques des métiers.</div>
@@ -596,7 +591,7 @@
   </div>
 
   <div class="card">
-    <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600">📧 Signaler une erreur ou proposer une amélioration</div>
+    <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--rust);margin-bottom:10px;font-weight:600"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg> Signaler une erreur ou proposer une amélioration</div>
     <div style="font-size:.87rem;color:var(--muted);line-height:1.7">
       Tu as trouvé une erreur factuelle, une question mal formulée, ou tu veux proposer du contenu supplémentaire ?<br>
       Contacte l’équipe via les enseignants de géosciences d’UniLaSalle Beauvais, ou via cette adresse mail : <a href="mailto:guylain.patry@etu.unilasalle.fr" style="color:var(--rust);font-weight:600">guylain.patry@etu.unilasalle.fr</a>
@@ -604,6 +599,7 @@
   </div>
 </main>
 </div></div><!-- /.app-shell -->
+<script src="js/icones.js"></script>
 <script src="data/themes.js"></script>
 <script src="data/questions/00-mineralogie.js"></script>
 <script src="data/questions/01-petrologie.js"></script>

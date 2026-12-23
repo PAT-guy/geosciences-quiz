@@ -2,7 +2,7 @@ function applyTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
   var btn = document.getElementById("theme-toggle-btn");
   if (btn) {
-    btn.textContent = theme === "dark" ? "☀️" : "🌙";
+    btn.innerHTML = svgIcon(theme === "dark" ? "sun" : "moon");
     btn.setAttribute(
       "aria-label",
       theme === "dark" ? "Passer en mode clair" : "Passer en mode sombre",

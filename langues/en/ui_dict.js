@@ -80,7 +80,7 @@ window.UI_DICT = {
   "🎯 Quiz points faibles": "🎯 Weak-points quiz",
   "💾 Exporter mes données": "💾 Export my data",
   "📂 Importer mes données": "📂 Import my data",
-  "📋 Commencer": "📋 Start",
+  "📋 Commencer": "📋 Begin",
   "📖 Cours roches": "📖 Rocks course",
   "📖 Ouvrir la fiche": "📖 Open sheet",
   "📜 Depuis mes erreurs": "📜 From my mistakes",

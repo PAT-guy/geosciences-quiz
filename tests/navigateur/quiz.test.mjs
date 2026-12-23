@@ -223,7 +223,7 @@ describe('exercices', { concurrency: 4 }, () => {
     const { page } = await open(t);
     await page.evaluate(() => startQuizWith([{ ...questionList(QDB).find((q) => q.uid === 'fr-05-801') }], 'express', 'Test'));
     await reply(page, false);
-    await page.getByRole('button', { name: '📖 Revoir le cours' }).click();
+    await page.getByRole('button', { name: 'Revoir le cours' }).click();
     await page.locator('#course-body', { hasText: 'Darcy' }).waitFor();
     await page.getByRole('button', { name: 'Voir toute la fiche' }).click();
     assert.ok(await page.locator('#course-body h4').count() > 1);
@@ -425,6 +425,25 @@ test('chaque page garde les marges communes et un titre', async (t) => {
   assert.equal(await page.locator('#s-glossary h2').isVisible(), true);
 });
 
+test('chaque icône existe et le menu change de langue sans la perdre', async (t) => {
+  const { page } = await open(t);
+  const missing = () => page.evaluate(() => [...document.querySelectorAll('use')].map((u) => u.getAttribute('href')).filter((id) => !document.querySelector(id)));
+  const known = await page.evaluate(() => [...THEMES, ...EXERCISE_KINDS.map((k) => ({ icon: k[1] }))].filter((x) => !ICONS[x.icon]));
+  assert.deepEqual(known, []);
+  for (const lang of ['fr', 'en', 'fr']) {
+    await page.evaluate((l) => setLanguage(l), lang);
+    await page.waitForFunction((l) => state.lang === l, lang);
+    for (const section of ['home', 'themes', 'courses', 'exercices', 'dashboard', 'strat', 'exam']) {
+      await page.evaluate((s) => go(s), section);
+      if (section === 'courses') await page.locator('#courses-home [role=button]').first().waitFor();
+      assert.deepEqual(await missing(), [], `${lang} ${section}`);
+    }
+    assert.match(await page.locator('#s-exam h2').textContent(), lang === 'en' ? /Mock Exam/ : /Examen Blanc/);
+    assert.match(await page.locator('#s-exam .btn-p').first().textContent(), lang === 'en' ? /Begin/ : /Commencer/);
+    assert.equal(await page.locator('.nb .ico').count(), 29);
+  }
+});
+
 describe('bilan de fin de quiz', { concurrency: 4 }, () => {
   test('un niveau validé ajoute sa couche et propose la suite', async (t) => {
     for (const [lang, next, text] of [['fr', '→ Niveau suivant', /1 niveau validé sur 5/], ['en', '→ Next level', /1 of 5 levels passed/]]) {
@@ -471,7 +490,7 @@ describe('examen', { concurrency: 4 }, () => {
     const { page, dialogs } = await open(t);
     await page.evaluate(() => go('exam'));
     await page.selectOption('#exam-n', '10');
-    await page.getByRole('button', { name: '📋 Commencer' }).click();
+    await page.getByRole('button', { name: 'Commencer' }).click();
     for (let i = 0; i < 6; i++) {
       await reply(page, i < 4);
       assert.equal(await page.locator('.obt.correct').count(), 0, 'corrigé visible pendant l’examen');
@@ -493,7 +512,7 @@ describe('examen', { concurrency: 4 }, () => {
     const { page } = await open(t, { clock: true });
     await page.evaluate(() => go('exam'));
     await page.selectOption('#exam-t', '20');
-    await page.getByRole('button', { name: '📋 Commencer' }).click();
+    await page.getByRole('button', { name: 'Commencer' }).click();
     assert.equal(await page.locator('#exam-timer').textContent(), '20:00');
     await reply(page);
     await page.clock.fastForward('19:00');

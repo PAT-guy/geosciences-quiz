@@ -1,7 +1,7 @@
 window.COURSES_EN = [
   {
     "id": "terre-couches",
-    "icon": "🌍",
+    "icon": "globe",
     "color": "#2c6e8a",
     "title": "Earth in Layers",
     "desc": "Internal structure, plate tectonics, earthquakes and volcanism",
@@ -457,7 +457,7 @@ window.COURSES_EN = [
   },
   {
     "id": "roches-mineraux",
-    "icon": "🪨",
+    "icon": "rock",
     "color": "#5c3d1e",
     "title": "Rocks and Minerals",
     "desc": "Rock cycle, identification, QAPF and Dunham classification",
@@ -952,7 +952,7 @@ window.COURSES_EN = [
   },
   {
     "id": "temps-geologique",
-    "icon": "⏳",
+    "icon": "hourglass",
     "color": "#7a5c9e",
     "title": "Geological Time",
     "desc": "Time scale, fossils, relative and absolute dating, stratigraphy",
@@ -1369,7 +1369,7 @@ window.COURSES_EN = [
   },
   {
     "id": "ressources-terre",
-    "icon": "💎",
+    "icon": "gem",
     "color": "#4a7c59",
     "title": "Earth and Its Resources",
     "desc": "Groundwater, hydrocarbons, ores, contaminated sites, quarries, geothermal energy, energy resources",
@@ -1630,7 +1630,7 @@ window.COURSES_EN = [
   },
   {
     "id": "risques-amenagement",
-    "icon": "⚠️",
+    "icon": "warning",
     "color": "#c0392b",
     "title": "Hazards and Land-Use Planning",
     "desc": "Natural hazards, geotechnics, topography, hazard mapping, risk prevention plans",
@@ -2047,7 +2047,7 @@ window.COURSES_EN = [
   },
   {
     "id": "petrole-gisements",
-    "icon": "🛢️",
+    "icon": "petroleum",
     "color": "#b8860b",
     "title": "Petroleum Geology and Deposits",
     "desc": "Source rock, migration, traps and reservoirs: understanding how hydrocarbon deposits form",
@@ -2392,7 +2392,7 @@ window.COURSES_EN = [
   },
   {
     "id": "ingenierie-forage",
-    "icon": "🏗️",
+    "icon": "derrick",
     "color": "#37474f",
     "title": "Petroleum Engineering",
     "desc": "Drilling, casing, BOP, well logs and completion: understanding how a petroleum well is built, secured and brought into production",
@@ -2737,7 +2737,7 @@ window.COURSES_EN = [
   },
   {
     "id": "geologie-ingenieur",
-    "icon": "🧱",
+    "icon": "crane",
     "color": "#823560",
     "title": "Geotechnical Engineering",
     "desc": "Foundations, slope stability, geotechnical tests and ground support: applying geology to construction and underground structures",
@@ -3082,7 +3082,7 @@ window.COURSES_EN = [
   },
   {
     "id": "ingenierie-miniere",
-    "icon": "⛏️",
+    "icon": "cart",
     "color": "#e65100",
     "title": "Mining Engineering",
     "desc": "From the open pit to the paste backfill: mining a deposit safely and profitably",
@@ -3466,7 +3466,7 @@ window.COURSES_EN = [
   },
   {
     "id": "sedimentologie",
-    "icon": "📚",
+    "icon": "layers",
     "color": "#a9762d",
     "title": "Sedimentology",
     "desc": "Sediment formation, transport and deposition: reading a landscape's history in the rock",
@@ -3727,7 +3727,7 @@ window.COURSES_EN = [
   },
   {
     "id": "geologie-structurale",
-    "icon": "📐",
+    "icon": "fold",
     "color": "#33691e",
     "title": "Structural Geology",
     "desc": "Folds, faults and rock deformation: reading the forces that shaped the crust",
@@ -3988,7 +3988,7 @@ window.COURSES_EN = [
   },
   {
     "id": "hydrogeologie",
-    "icon": "💧",
+    "icon": "water",
     "color": "#1565c0",
     "title": "Hydrogeology",
     "desc": "Groundwater flow, Darcy's law, pumping tests and wellhead protection: understanding and managing groundwater resources",
@@ -4333,7 +4333,7 @@ window.COURSES_EN = [
   },
   {
     "id": "geophysique",
-    "icon": "📡",
+    "icon": "waves",
     "color": "#00838f",
     "title": "Geophysics",
     "desc": "Measuring from the surface to image, without digging, the structure and physical properties of what lies underground",
@@ -4678,7 +4678,7 @@ window.COURSES_EN = [
   },
   {
     "id": "teledetection-sig",
-    "icon": "🛰️",
+    "icon": "satellite",
     "color": "#303f9f",
     "title": "Remote Sensing & GIS",
     "desc": "Observing, measuring and mapping Earth's surface from space: optical and radar sensors, spectral indices and geographic information systems for geology",

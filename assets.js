@@ -1,4 +1,4 @@
-const version = "fdd85630fa3e4871";
+const version = "68a6fda10d93a80f";
 const assets = [
   "index.html",
   "manifest.json",
@@ -7,6 +7,7 @@ const assets = [
   "icones/icone-512.png",
   "icones/iphone-180.png",
   "icones/masque-512.png",
+  "js/icones.js",
   "data/themes.js",
   "data/questions/00-mineralogie.js",
   "data/questions/01-petrologie.js",

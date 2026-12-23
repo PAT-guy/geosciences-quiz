@@ -25,7 +25,7 @@ function startLevel(tid, lvl) {
 function startQuizWith(qs, mode, title, badge) {
   state.cur = { tid: -1, lvl: -1, idx: 0, qs: qs.map(shuffleOptions), score: 0, mode, done: false };
   go("quiz");
-  document.getElementById("q-title").textContent = title || "Quiz";
+  document.getElementById("q-title").innerHTML = title || "Quiz";
   document.getElementById("q-badge").textContent = "";
   document.getElementById("qlvl-area").style.display = "none";
   document.getElementById("exam-top").style.display = "none";
@@ -59,10 +59,10 @@ function renderQ() {
     var _lN = LEVELS.map(level => level.name);
     var _th =
       _tid >= 0 && THEMES[_tid]
-        ? THEMES[_tid].icon + " " + THEMES[_tid].name
+        ? svgIcon(THEMES[_tid].icon) + " " + THEMES[_tid].name
         : "";
     var _lv = _lvl >= 0 ? " · " + (_lN[_lvl] || "N" + _lvl) : "";
-    _tb.textContent = _th + _lv;
+    _tb.innerHTML = _th + _lv;
     _tb.style.display = _th && state.cur.tid !== _tid ? "inline-block" : "none";
   }
   document.getElementById("live-sc").textContent = score;
@@ -275,7 +275,7 @@ function showResults() {
   document.getElementById("r-ring").style.setProperty("--pct", pct);
   const recordEl = document.getElementById("r-record");
   if (isNewRecord)
-    recordEl.innerHTML = `<span class="record-badge">🏆 ${en ? `New best! (previous: ${prevBest}/${total})` : `Nouveau record ! (précédent : ${prevBest}/${total})`}</span>`;
+    recordEl.innerHTML = `<span class="record-badge">${svgIcon("trophy")} ${en ? `New best! (previous: ${prevBest}/${total})` : `Nouveau record ! (précédent : ${prevBest}/${total})`}</span>`;
   else if (prevBest)
     recordEl.innerHTML = `<span class="record-badge tied">${en ? "Your best at this level: " : "Ton record sur ce niveau : "}${prevBest}/${total}</span>`;
   else recordEl.innerHTML = "";
@@ -287,7 +287,7 @@ function showResults() {
       ? `<div class="goal-gap-text">${en ? `${needed} more correct answer${plural} needed to pass this level (70% required).` : `Il te manque ${needed} bonne${plural} réponse${plural} pour valider ce niveau (70 % requis).`}</div>`
       : "";
   document.getElementById("r-unlock").innerHTML = newTitleUnlocked
-    ? `<div class="surprise-reward">🎖 <b>${en ? `Title unlocked: ${{ Apprenti: "Apprentice", Confirmé: "Advanced", Maître: "Master" }[newTitleUnlocked.title]} in` : `Titre débloqué : ${newTitleUnlocked.title} en`} ${newTitleUnlocked.theme}</b></div>`
+    ? `<div class="surprise-reward">${svgIcon("trophy")} <b>${en ? `Title unlocked: ${{ Apprenti: "Apprentice", Confirmé: "Advanced", Maître: "Master" }[newTitleUnlocked.title]} in` : `Titre débloqué : ${newTitleUnlocked.title} en`} ${newTitleUnlocked.theme}</b></div>`
     : "";
   renderThemeStrata(tid, newLevel ? lvl : -1);
   renderMissed();
@@ -348,7 +348,7 @@ function startMissedQuiz() {
   const { missed, tid, lvl } = state.cur;
   const qs = missed.map((q) => ({ ...q, tid: q.tid ?? tid, lvl: q.lvl ?? lvl }));
   const en = state.lang === "en";
-  startQuizWith(qs, "errors", en ? "📜 My mistakes" : "📜 Mes erreurs", en ? "Review" : "Révision");
+  startQuizWith(qs, "errors", svgIcon("errors") + (en ? " My mistakes" : " Mes erreurs"), en ? "Review" : "Révision");
 }
 // Le premier bouton est l'étape conseillée.
 function renderResultButtons(pct) {
@@ -358,25 +358,27 @@ function renderResultButtons(pct) {
   if (missed.length)
     steps.push([
       en
-        ? `📜 Retry my ${missed.length > 1 ? missed.length + " mistakes" : "mistake"}`
-        : `📜 Reprendre ${missed.length > 1 ? `mes ${missed.length} erreurs` : "mon erreur"}`,
+        ? `Retry my ${missed.length > 1 ? missed.length + " mistakes" : "mistake"}`
+        : `Reprendre ${missed.length > 1 ? `mes ${missed.length} erreurs` : "mon erreur"}`,
       startMissedQuiz,
+      "errors",
     ]);
   if (tid >= 0) {
     const next = [en ? "→ Next level" : "→ Niveau suivant", () => startLevel(tid, lvl + 1)];
-    const again = [en ? "🔁 Retry the level" : "🔁 Refaire le niveau", () => startLevel(tid, lvl)];
+    const again = [en ? "Retry the level" : "Refaire le niveau", () => startLevel(tid, lvl), "repeat"];
     if (lvl < 4 && pct >= 70) steps.push(next);
     steps.push(again);
     if (lvl < 4 && pct < 70) steps.push(next);
   }
-  if (tid < 0 && mode === "micro") steps.push([en ? "⚡ 3 more questions" : "⚡ 3 autres questions", startMicroQuiz]);
-  if (tid < 0 && mode === "express") steps.push([en ? "⚡ Another round" : "⚡ Une autre série", startExpress]);
-  steps.push([en ? "🏠 Home" : "🏠 Accueil", () => go("home")]);
+  if (tid < 0 && mode === "micro") steps.push([en ? "3 more questions" : "3 autres questions", startMicroQuiz, "express"]);
+  if (tid < 0 && mode === "express") steps.push([en ? "Another round" : "Une autre série", startExpress, "express"]);
+  steps.push([en ? "Home" : "Accueil", () => go("home"), "home"]);
   document.getElementById("r-btns").replaceChildren(
-    ...steps.map(([label, action], i) => {
+    ...steps.map(([label, action, icon], i) => {
       const button = document.createElement("button");
       button.className = i ? "btn-s" : "btn-p";
-      button.textContent = label;
+      if (icon) setLabel(button, icon, label);
+      else button.textContent = label;
       button.onclick = action;
       return button;
     }),
@@ -388,7 +390,7 @@ function buildExpressSelects() {
   el.innerHTML = THEMES.map(
     (t) => `
 <label style="display:flex;align-items:center;gap:5px;font-size:.8rem;cursor:pointer;text-transform:none;letter-spacing:0">
-<input type="checkbox" class="exp-cb" value="${t.id}" checked> ${t.icon} ${t.name}
+<input type="checkbox" class="exp-cb" value="${t.id}" checked> ${svgIcon(t.icon)} ${t.name}
 </label>`,
   ).join("");
 }
@@ -421,7 +423,7 @@ function startExpress() {
   const qs = shuf(pool)
     .slice(0, n)
     .map((q) => ({ ...q, tid: q._tid, lvl: q._lvl }));
-  startQuizWith(qs, "express", "⚡ Révision Express", "Express");
+  startQuizWith(qs, "express", svgIcon("express") + " Révision Express", "Express");
 }
 // Pied dans la porte (foot-in-the-door) : un engagement volontairement minuscule
 // (3 questions, tous thèmes/niveaux confondus) pour faire démarrer sans réfléchir —
@@ -438,5 +440,5 @@ function startMicroQuiz() {
   const qs = shuf(pool)
     .slice(0, 3)
     .map((q) => ({ ...q, tid: q._tid, lvl: q._lvl }));
-  startQuizWith(qs, "micro", "⚡ 3 questions éclair", "Micro-quiz");
+  startQuizWith(qs, "micro", svgIcon("express") + " 3 questions éclair", "Micro-quiz");
 }

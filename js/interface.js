@@ -374,12 +374,13 @@ function startSurprise() {
   var toast = document.createElement("div");
   toast.style.cssText =
     "position:fixed;top:70px;left:50%;transform:translateX(-50%);background:var(--surface-dark);color:var(--gold);font-family:var(--serif);font-size:.95rem;padding:12px 22px;border:2px solid var(--gold);z-index:9999;border-radius:3px;box-shadow:0 4px 16px rgba(0,0,0,.3);text-align:center;pointer-events:none";
-  toast.textContent =
-    t.icon +
-    " " +
+  setLabel(
+    toast,
+    t.icon,
     t.name +
-    " — Niveau " +
-    ["Initié", "Apprenti", "Confirmé", "Expert", "Maître"][lvl];
+      " — Niveau " +
+      ["Initié", "Apprenti", "Confirmé", "Expert", "Maître"][lvl],
+  );
   document.body.appendChild(toast);
   setTimeout(function () {
     toast.style.opacity = "0";
