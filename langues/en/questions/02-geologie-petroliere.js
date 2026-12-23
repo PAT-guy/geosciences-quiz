@@ -292,7 +292,7 @@ QDB_EN[2] = {
         "High-porosity sandstones, offering high permeability"
       ],
       "c": 2,
-      "e": "Evaporites (halite, anhydrite) are the best seals — near-zero permeability and very high capillary entry pressure. Shales are also used."
+      "e": "Evaporites (halite, anhydrite) are the best seals: near-zero permeability and very high capillary entry pressure. Shales are also used."
     }
   ],
   "1": [
@@ -504,7 +504,7 @@ QDB_EN[2] = {
         "The base of the hydrate stability zone, with free gas below"
       ],
       "c": 3,
-      "e": "The BSR is subparallel to the seafloor (it follows the ~20°C isotherm) and cuts across sedimentary reflectors — an indirect sign of methane hydrate presence."
+      "e": "The BSR is subparallel to the seafloor (it follows the ~20°C isotherm) and cuts across sedimentary reflectors, an indirect sign of methane hydrate presence."
     },
     {
       "tid": 2,
@@ -519,7 +519,7 @@ QDB_EN[2] = {
         "Detect fluids from amplitude variation with angle"
       ],
       "c": 3,
-      "e": "AVO exploits the angular dependence of reflection coefficients (Zoeppritz) — a class III AVO anomaly (amplitude increasing with offset) is typical of gas sands."
+      "e": "AVO exploits the angular dependence of reflection coefficients (Zoeppritz): a class III AVO anomaly (amplitude increasing with offset) is typical of gas sands."
     },
     {
       "tid": 2,
@@ -594,7 +594,7 @@ QDB_EN[2] = {
         "Oil into smaller hydrocarbon molecules"
       ],
       "c": 3,
-      "e": "Beyond the oil window (>1.3 %Ro, T > 150°C), long carbon chains fragment thermally into lighter molecules — wet gas/condensate, then dry gas."
+      "e": "Beyond the oil window (>1.3 %Ro, T > 150°C), long carbon chains fragment thermally into lighter molecules: wet gas/condensate, then dry gas."
     }
   ],
   "2": [
@@ -716,7 +716,7 @@ QDB_EN[2] = {
         "Reflector terminations"
       ],
       "c": 3,
-      "e": "Reflector terminations (onlap, offlap, truncation) define sequences and identify unconformities — an onlap, for example, marks a transgression."
+      "e": "Reflector terminations (onlap, offlap, truncation) define sequences and identify unconformities: an onlap, for example, marks a transgression."
     },
     {
       "tid": 2,
@@ -773,7 +773,7 @@ QDB_EN[2] = {
         "The isotopic composition of the produced natural gas"
       ],
       "c": 1,
-      "e": "EASY%Ro integrates the T-t history through 20 calibrated parallel reactions — it supersedes simpler models (Waples' TTI) and is implemented in every basin-modeling software package. Detail: Vitrinite reflectance based on the T-t history (parallel-reaction kinetics)."
+      "e": "EASY%Ro integrates the T-t history through 20 calibrated parallel reactions; it supersedes simpler models (Waples' TTI) and is implemented in every basin-modeling software package. Detail: Vitrinite reflectance based on the T-t history (parallel-reaction kinetics)."
     },
     {
       "tid": 2,
@@ -833,7 +833,7 @@ QDB_EN[2] = {
         "Permeability k, via gamma ray and temperature logs"
       ],
       "c": 1,
-      "e": "Archie's equation is fundamental to petrophysics — Rw is the resistivity of formation water, m the cementation exponent, n the saturation exponent."
+      "e": "Archie's equation is fundamental to petrophysics: Rw is the resistivity of formation water, m the cementation exponent, n the saturation exponent."
     },
     {
       "tid": 2,
@@ -893,7 +893,7 @@ QDB_EN[2] = {
         "It replaces active sources with microseismic noise"
       ],
       "c": 1,
-      "e": "FWI (gradient algorithm, SEISCOPE code) produces velocity models at decameter resolution — a breakthrough for sub-salt imaging and fractured reservoirs."
+      "e": "FWI (gradient algorithm, SEISCOPE code) produces velocity models at decameter resolution: a breakthrough for sub-salt imaging and fractured reservoirs."
     },
     {
       "tid": 2,
@@ -1045,7 +1045,7 @@ QDB_EN[2] = {
         "The clay content of the reservoir"
       ],
       "c": 1,
-      "e": "AVAZ detects aligned sub-vertical fractures, which create HTI anisotropy reflected as an azimuthal variation in amplitude — useful for mapping fracture orientation."
+      "e": "AVAZ detects aligned sub-vertical fractures, which create HTI anisotropy reflected as an azimuthal variation in amplitude, useful for mapping fracture orientation."
     },
     {
       "tid": 2,
@@ -1120,7 +1120,7 @@ QDB_EN[2] = {
         "Locate active faults cutting the reservoir"
       ],
       "c": 0,
-      "e": "Biomarkers (terpanes, steranes, porphyrins) are molecular markers of biological heritage — their stereochemistry evolves with thermal maturity."
+      "e": "Biomarkers (terpanes, steranes, porphyrins) are molecular markers of biological heritage; their stereochemistry evolves with thermal maturity."
     },
     {
       "tid": 2,
@@ -1150,7 +1150,7 @@ QDB_EN[2] = {
         "Shallow heavy-oil reservoirs requiring steam injection"
       ],
       "c": 0,
-      "e": "HPHT challenges (e.g., Elgin-Franklin, North Sea) include supercritical effluents, accelerated corrosion, and well-control difficulties — technology still under development."
+      "e": "HPHT challenges (e.g., Elgin-Franklin, North Sea) include supercritical effluents, accelerated corrosion, and well-control difficulties, technology still under development."
     },
     {
       "tid": 2,
@@ -1165,7 +1165,7 @@ QDB_EN[2] = {
         "Reserves change ownership if production slows down"
       ],
       "c": 2,
-      "e": "The Carbon Tracker Initiative estimates that 60-80% of proven fossil reserves must stay in the ground to limit warming to 1.5°C — a major financial issue for the industry."
+      "e": "The Carbon Tracker Initiative estimates that 60-80% of proven fossil reserves must stay in the ground to limit warming to 1.5°C: a major financial issue for the industry."
     },
     {
       "tid": 2,
@@ -1287,7 +1287,7 @@ QDB_EN[2] = {
         "Pore-pressure measurements, interpolated between well tests"
       ],
       "c": 0,
-      "e": "Seismic inversion (Roger Connolly, 1999) converts reflectivities into absolute impedances — correlated with logs to predict porosity and lithology between wells."
+      "e": "Seismic inversion (Roger Connolly, 1999) converts reflectivities into absolute impedances, correlated with logs to predict porosity and lithology between wells."
     },
     {
       "tid": 2,
@@ -1302,7 +1302,7 @@ QDB_EN[2] = {
         "A flat oil-water contact within a closed anticline"
       ],
       "c": 1,
-      "e": "In shales, the source rock is also the reservoir — the hydrocarbons have not migrated into a conventional trap. Production depends entirely on stimulation (fracking)."
+      "e": "In shales, the source rock is also the reservoir: the hydrocarbons have not migrated into a conventional trap. Production depends entirely on stimulation (fracking)."
     },
     {
       "tid": 2,
@@ -1332,7 +1332,7 @@ QDB_EN[2] = {
         "Pressure generation faster than drainage"
       ],
       "c": 3,
-      "e": "Deltaic basins with rapid sedimentation (Niger, Mississippi, Australian NW Shelf) are particularly prone to overpressure — mapped via seismics and the D-exponent."
+      "e": "Deltaic basins with rapid sedimentation (Niger, Mississippi, Australian NW Shelf) are particularly prone to overpressure, mapped via seismics and the D-exponent."
     },
     {
       "tid": 2,
@@ -1362,7 +1362,7 @@ QDB_EN[2] = {
         "Discarding well data as useless for storage or heat"
       ],
       "c": 0,
-      "e": "Subsurface skills (drilling, seismics, reservoir modeling) are directly transferable to CCS, EGS geothermal energy, and H₂ storage — fast-growing sectors."
+      "e": "Subsurface skills (drilling, seismics, reservoir modeling) are directly transferable to CCS, EGS geothermal energy, and H₂ storage, fast-growing sectors."
     },
     {
       "tid": 2,
@@ -1377,7 +1377,7 @@ QDB_EN[2] = {
         "The phase behavior for simulation"
       ],
       "c": 3,
-      "e": "The equation of state (Peng-Robinson, SRK), calibrated against laboratory PVT data, is the engine of reservoir simulation — essential for predicting production behavior. Detail: The phase behavior (bubble point, dew point) for simulation."
+      "e": "The equation of state (Peng-Robinson, SRK), calibrated against laboratory PVT data, is the engine of reservoir simulation, essential for predicting production behavior. Detail: The phase behavior (bubble point, dew point) for simulation."
     },
     {
       "tid": 2,
@@ -1392,7 +1392,7 @@ QDB_EN[2] = {
         "The age of the caprock and its correlation with neighboring series"
       ],
       "c": 0,
-      "e": "Caprock integrity is the primary safety criterion for CCS — failure criteria (Mohr-Coulomb for faults, tensile strength for fracture opening) must be respected."
+      "e": "Caprock integrity is the primary safety criterion for CCS: failure criteria (Mohr-Coulomb for faults, tensile strength for fracture opening) must be respected."
     },
     {
       "tid": 2,

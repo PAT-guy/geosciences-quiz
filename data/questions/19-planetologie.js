@@ -22,7 +22,7 @@ QDB[19] = {
         "De poussière carbonée sombre issue de la sublimation progressive des satellites internes de Saturne au fil du temps"
       ],
       "c": 0,
-      "e": "Les anneaux de Saturne sont composés d'environ 93 à 99% de glace d'eau — les Voyager et Cassini ont confirmé cette composition dominante par spectroscopie."
+      "e": "Les anneaux de Saturne sont composés d'environ 93 à 99% de glace d'eau : les Voyager et Cassini ont confirmé cette composition dominante par spectroscopie."
     },
     {
       "uid": "fr-19-011",
@@ -132,7 +132,7 @@ QDB[19] = {
         "Basaltique, avec des dépôts de poussière riche en oxydes de fer"
       ],
       "c": 3,
-      "e": "La couleur rouge de Mars est due aux oxydes de fer (Fe₂O₃ — hématite) dans les poussières de surface. Les basaltes constituent la majeure partie de la croûte martienne. Précision : Basaltique (roches ignées mafiques), avec des dépôts de poussière riche en oxydes de fer."
+      "e": "La couleur rouge de Mars est due aux oxydes de fer (Fe₂O₃, hématite) dans les poussières de surface. Les basaltes constituent la majeure partie de la croûte martienne. Précision : Basaltique (roches ignées mafiques), avec des dépôts de poussière riche en oxydes de fer."
     },
     {
       "uid": "fr-19-003",
@@ -144,7 +144,7 @@ QDB[19] = {
         "CO₂ et H₂O en proportions à peu près égales, avec un effet de serre entretenu par la vapeur d'eau"
       ],
       "c": 1,
-      "e": "L'effet de serre de Vénus est le plus extrême connu — la pression de surface est 90 bars et la température est supérieure à celle de Mercure. Précision : CO₂ (~96%) et N₂ (~3,5%) avec des nuages d'acide sulfurique, créant un effet de serre extrême (T surface ~465°C)."
+      "e": "L'effet de serre de Vénus est le plus extrême connu : la pression de surface est 90 bars et la température est supérieure à celle de Mercure. Précision : CO₂ (~96%) et N₂ (~3,5%) avec des nuages d'acide sulfurique, créant un effet de serre extrême (T surface ~465°C)."
     },
     {
       "uid": "fr-19-004",
@@ -168,7 +168,7 @@ QDB[19] = {
         "Sa croûte de glace rougeâtre porte des dépôts organiques visibles depuis la Terre"
       ],
       "c": 0,
-      "e": "Les panaches d'Encelade (détectés par Cassini) contiennent H₂, CO₂, N₂, CH₄ et molécules organiques — l'océan sous-glaciaire est potentiellement habitable."
+      "e": "Les panaches d'Encelade (détectés par Cassini) contiennent H₂, CO₂, N₂, CH₄ et molécules organiques : l'océan sous-glaciaire est potentiellement habitable."
     },
     {
       "uid": "fr-19-008",
@@ -192,7 +192,7 @@ QDB[19] = {
         "De vastes océans d'eau liquide en surface, maintenus par un puissant effet de serre atmosphérique"
       ],
       "c": 2,
-      "e": "L'activité géologique de Pluton (glaciers de N₂, convection dans la glace) reste mal comprise — la source d'énergie (radioactivité + contraction thermique) est débattue. Précision : Des plaines de glace d'azote actives (Tombaugh Regio), des montagnes de glace d'eau, et des preuves d'activité géologique récente."
+      "e": "L'activité géologique de Pluton (glaciers de N₂, convection dans la glace) reste mal comprise : la source d'énergie (radioactivité + contraction thermique) est débattue. Précision : Des plaines de glace d'azote actives (Tombaugh Regio), des montagnes de glace d'eau, et des preuves d'activité géologique récente."
     },
     {
       "uid": "fr-19-017",
@@ -240,7 +240,7 @@ QDB[19] = {
         "Installer des stations sismiques pour des mesures sur place"
       ],
       "c": 0,
-      "e": "Ryugu (Hayabusa 2) et Bennu (OSIRIS-REx) sont des astéroïdes de type C primitifs — leurs échantillons permettent d'étudier les matériaux non modifiés depuis 4,56 Ga."
+      "e": "Ryugu (Hayabusa 2) et Bennu (OSIRIS-REx) sont des astéroïdes de type C primitifs ; leurs échantillons permettent d'étudier les matériaux non modifiés depuis 4,56 Ga."
     },
     {
       "uid": "fr-19-023",
@@ -278,7 +278,7 @@ QDB[19] = {
         "Des édifices martiens alignés le long de zones de subduction"
       ],
       "c": 0,
-      "e": "Sur Terre, le déplacement des plaques sur les points chauds produit des chaînes d'îles (Hawaï) — sur Mars, le même point chaud a alimenté Olympus Mons pendant des milliards d'années."
+      "e": "Sur Terre, le déplacement des plaques sur les points chauds produit des chaînes d'îles (Hawaï) : sur Mars, le même point chaud a alimenté Olympus Mons pendant des milliards d'années."
     },
     {
       "uid": "fr-19-024",
@@ -422,7 +422,7 @@ QDB[19] = {
         "Une croûte glacée visible et une croûte rocheuse cachée"
       ],
       "c": 0,
-      "e": "L'asymétrie lunaire est expliquée par une inclinaison de l'orbite ou un impact formateur asymétrique — la croûte est ~70 km côté face cachée vs ~40 km côté visible."
+      "e": "L'asymétrie lunaire est expliquée par une inclinaison de l'orbite ou un impact formateur asymétrique : la croûte est ~70 km côté face cachée vs ~40 km côté visible."
     },
     {
       "uid": "fr-19-036",
@@ -434,7 +434,7 @@ QDB[19] = {
         "Leur origine présumée, les types C étant d'anciennes comètes capturées et les types S des débris planétaires récents"
       ],
       "c": 0,
-      "e": "La composition des astéroïdes reflète leur position de formation dans la nébuleuse solaire — les types C dominent la ceinture externe, les types S la ceinture interne."
+      "e": "La composition des astéroïdes reflète leur position de formation dans la nébuleuse solaire : les types C dominent la ceinture externe, les types S la ceinture interne."
     },
     {
       "uid": "fr-19-037",
@@ -446,7 +446,7 @@ QDB[19] = {
         "Un océan de méthane liquide sous une croûte de basalte, maintenu chaud par le rayonnement solaire"
       ],
       "c": 0,
-      "e": "L'océan d'Europe est chauffé par les marées de Jupiter — Europa Clipper (NASA, 2024) explorera son habitabilité potentielle."
+      "e": "L'océan d'Europe est chauffé par les marées de Jupiter : Europa Clipper (NASA, 2024) explorera son habitabilité potentielle."
     },
     {
       "uid": "fr-19-038",
@@ -458,7 +458,7 @@ QDB[19] = {
         "Des sels de surface témoignent de la circulation de saumures et d’une activité géologique récente"
       ],
       "c": 3,
-      "e": "Occator crater (bright spots) montre des sels de sodium/ammonium déposés récemment (<2 Ma) par des fluides brins — Cérès a été géologiquement actif beaucoup plus récemment que prévu."
+      "e": "Occator crater (bright spots) montre des sels de sodium/ammonium déposés récemment (<2 Ma) par des fluides brins : Cérès a été géologiquement actif beaucoup plus récemment que prévu."
     },
     {
       "uid": "fr-19-039",
@@ -470,7 +470,7 @@ QDB[19] = {
         "Elle capte le champ magnétique de Saturne"
       ],
       "c": 1,
-      "e": "Le dynamomagnétisme de Ganymède, détecté par Galileo dès 1996, implique un noyau de fer partiellement liquide — étonnant pour un corps de cette taille. La mission JUICE (en route, arrivée à Jupiter prévue en 2031) l'étudiera plus en détail."
+      "e": "Le dynamomagnétisme de Ganymède, détecté par Galileo dès 1996, implique un noyau de fer partiellement liquide, étonnant pour un corps de cette taille. La mission JUICE (en route, arrivée à Jupiter prévue en 2031) l'étudiera plus en détail."
     },
     {
       "uid": "fr-19-040",
@@ -494,7 +494,7 @@ QDB[19] = {
         "Un processus de sublimation de glace carbonique ayant concentré les oxydes de fer en surface"
       ],
       "c": 1,
-      "e": "Les concrétions d'hématite (« blueberries » d'Opportunity) se sont formées dans des aquifères souterrains d'eau acide sulfatée — preuve géochimique d'un paléo-environnement potentiellement habitable."
+      "e": "Les concrétions d'hématite (« blueberries » d'Opportunity) se sont formées dans des aquifères souterrains d'eau acide sulfatée, preuve géochimique d'un paléo-environnement potentiellement habitable."
     },
     {
       "uid": "fr-19-042",
@@ -506,7 +506,7 @@ QDB[19] = {
         "Une minéralogie de surface identique à celle de la Lune, avec les mêmes basaltes de mers"
       ],
       "c": 1,
-      "e": "MESSENGER (2008–2015) a révélé des abondances en S, Na, K dépassant les prédictions — suggérant que Mercure s'est formé ou a migré depuis une position plus distante, ou que le LHB a apporté des matériaux volatils."
+      "e": "MESSENGER (2008–2015) a révélé des abondances en S, Na, K dépassant les prédictions, suggérant que Mercure s'est formé ou a migré depuis une position plus distante, ou que le LHB a apporté des matériaux volatils."
     },
     {
       "uid": "fr-19-043",
@@ -518,7 +518,7 @@ QDB[19] = {
         "Sa distance au Soleil, jugée comparable à celle des zones habitables des étoiles naines rouges proches de Jupiter"
       ],
       "c": 0,
-      "e": "Europa Clipper (NASA, lancé 2024) évaluera la profondeur de l'océan, la composition des panaches et la nature de la chimie redox à l'interface eau-roche — conditions nécessaires (mais non suffisantes) à la vie."
+      "e": "Europa Clipper (NASA, lancé 2024) évaluera la profondeur de l'océan, la composition des panaches et la nature de la chimie redox à l'interface eau-roche, conditions nécessaires (mais non suffisantes) à la vie."
     }
   ],
   "3": [
@@ -544,7 +544,7 @@ QDB[19] = {
         "D'un volcan encore actif permettant d'étudier le volcanisme martien contemporain"
       ],
       "c": 2,
-      "e": "Jezero abrite un delta fluvio-lacustre bien préservé, formé par une rivière se jetant dans un lac ancien — un contexte sédimentaire idéal pour rechercher et conserver d'éventuelles biosignatures, et pour la constitution d'un cache d'échantillons."
+      "e": "Jezero abrite un delta fluvio-lacustre bien préservé, formé par une rivière se jetant dans un lac ancien : un contexte sédimentaire idéal pour rechercher et conserver d'éventuelles biosignatures, et pour la constitution d'un cache d'échantillons."
     },
     {
       "uid": "fr-19-046",
@@ -664,7 +664,7 @@ QDB[19] = {
         "Des gaz piégés dont les signatures correspondent à l’atmosphère martienne"
       ],
       "c": 3,
-      "e": "Les météorites martiennes ont des âges de 0,15 à 1,3 Ga (jeunes, origine volcanique récente) et des gaz piégés identiques à l'atmosphère martienne — preuve directe de leur origine."
+      "e": "Les météorites martiennes ont des âges de 0,15 à 1,3 Ga (jeunes, origine volcanique récente) et des gaz piégés identiques à l'atmosphère martienne, preuve directe de leur origine."
     },
     {
       "uid": "fr-19-056",
@@ -676,7 +676,7 @@ QDB[19] = {
         "Les basaltes lunaires reproduisent les abondances solaires de nombreux éléments volatils"
       ],
       "c": 2,
-      "e": "Les chondrites CI (les plus primitives) ont une composition identique à la photosphère solaire pour tous les éléments non volatils — référence cosmochimique (Anders & Grevesse 1989)."
+      "e": "Les chondrites CI (les plus primitives) ont une composition identique à la photosphère solaire pour tous les éléments non volatils, référence cosmochimique (Anders & Grevesse 1989)."
     },
     {
       "uid": "fr-19-057",
@@ -712,7 +712,7 @@ QDB[19] = {
         "Une fonte glaciaire ancienne, qui a créé un océan et sculpté le relief nord observé aujourd’hui"
       ],
       "c": 0,
-      "e": "L'hypothèse d'impact géant (Marinova et al. 2008) a un support géomorphologique mais reste controversée — l'asymétrie de l'épaisseur crustale est la donnée principale à expliquer."
+      "e": "L'hypothèse d'impact géant (Marinova et al. 2008) a un support géomorphologique mais reste controversée : l'asymétrie de l'épaisseur crustale est la donnée principale à expliquer."
     },
     {
       "uid": "fr-19-060",
@@ -724,7 +724,7 @@ QDB[19] = {
         "Des plaques en subduction active expliquent la jeunesse de sa surface"
       ],
       "c": 0,
-      "e": "L'hypothèse du resurfaçage catastrophique (~500 Ma) propose que la lithosphère s'est retournée globalement, effaçant les surfaces anciennes — non réfutée mais difficile à prouver."
+      "e": "L'hypothèse du resurfaçage catastrophique (~500 Ma) propose que la lithosphère s'est retournée globalement, effaçant les surfaces anciennes, non réfutée mais difficile à prouver."
     },
     {
       "uid": "fr-19-061",
@@ -736,7 +736,7 @@ QDB[19] = {
         "La présence de molécules d’eau dans l’atmosphère des planètes"
       ],
       "c": 1,
-      "e": "Les expériences EXPOSE (ISS) montrent que certains organismes survivent des années dans l'espace — mais le transfert Mars → Terre nécessite ~10⁶ ans de voyage dans des conditions extrêmes non encore entièrement testées."
+      "e": "Les expériences EXPOSE (ISS) montrent que certains organismes survivent des années dans l'espace, mais le transfert Mars → Terre nécessite ~10⁶ ans de voyage dans des conditions extrêmes non encore entièrement testées."
     },
     {
       "uid": "fr-19-062",
@@ -748,7 +748,7 @@ QDB[19] = {
         "La très grande taille du noyau métallique lunaire, supérieure à celle que prévoient les simulations d’impact"
       ],
       "c": 0,
-      "e": "Si la Lune provenait principalement de Theia (90% dans les simulations), ses isotopes devraient différer de la Terre — leur identité suggère soit une Theia identique, soit un mélange complet par impact. Précision : L'identité isotopique quasi parfaite (O, Ti, Si, W) entre la Terre et la Lune, difficile à expliquer si l'impacteur Theia avait une composition initiale différente comme le prédisent les simulations."
+      "e": "Si la Lune provenait principalement de Theia (90% dans les simulations), ses isotopes devraient différer de la Terre ; leur identité suggère soit une Theia identique, soit un mélange complet par impact. Précision : L'identité isotopique quasi parfaite (O, Ti, Si, W) entre la Terre et la Lune, difficile à expliquer si l'impacteur Theia avait une composition initiale différente comme le prédisent les simulations."
     },
     {
       "uid": "fr-19-063",
@@ -760,7 +760,7 @@ QDB[19] = {
         "Des températures supérieures à 200 °C dans tout le milieu réactionnel"
       ],
       "c": 0,
-      "e": "Les cheminées hydrothermales alcalines (Lost City, ~45–90°C) fournissent un gradient proton naturel analogue aux premières synthèses de molécules biologiques — soutenu par l'hypothèse de Russell & Martin. Précision : Des gradients chimiques (H₂ vs CO₂), de température et de pH favorables à la chimiosynthèse sans lumière — soutenus par les cheminées de type Lost City et la serpentinisation alcaline."
+      "e": "Les cheminées hydrothermales alcalines (Lost City, ~45–90°C) fournissent un gradient proton naturel analogue aux premières synthèses de molécules biologiques, soutenu par l'hypothèse de Russell & Martin. Précision : Des gradients chimiques (H₂ vs CO₂), de température et de pH favorables à la chimiosynthèse sans lumière, soutenus par les cheminées de type Lost City et la serpentinisation alcaline."
     }
   ],
   "4": [
@@ -774,7 +774,7 @@ QDB[19] = {
         "La protection planétaire et la maîtrise des contaminations"
       ],
       "c": 3,
-      "e": "Le retour d'échantillons martiens pose un enjeu de protection planétaire majeur (confinement, procédures de quarantaine) afin d'éviter une contamination biologique croisée entre Mars et la Terre — un défi scientifique et réglementaire central du programme."
+      "e": "Le retour d'échantillons martiens pose un enjeu de protection planétaire majeur (confinement, procédures de quarantaine) afin d'éviter une contamination biologique croisée entre Mars et la Terre : un défi scientifique et réglementaire central du programme."
     },
     {
       "uid": "fr-19-065",
@@ -822,7 +822,7 @@ QDB[19] = {
         "Des sels et des composés organiques dans les matériaux du panache"
       ],
       "c": 3,
-      "e": "Les instruments de Cassini ont détecté, en plus de composés simples, des macromolécules organiques complexes dans les grains de glace du panache d'Encelade — un indice supplémentaire, mais non une preuve, de chimie prébiotique dans l'océan sous-glaciaire."
+      "e": "Les instruments de Cassini ont détecté, en plus de composés simples, des macromolécules organiques complexes dans les grains de glace du panache d'Encelade : un indice supplémentaire, mais non une preuve, de chimie prébiotique dans l'océan sous-glaciaire."
     },
     {
       "uid": "fr-19-069",
@@ -846,7 +846,7 @@ QDB[19] = {
         "Une formation par un impact géant, comme celle proposée pour la Lune"
       ],
       "c": 0,
-      "e": "Les deux hypothèses principales pour Phobos et Deimos restent en compétition : capture d'astéroïdes proches (type C) par Mars, ou accrétion à partir d'un disque de débris généré par un impact géant sur Mars — leur faible densité et leur composition alimentent ce débat non tranché."
+      "e": "Les deux hypothèses principales pour Phobos et Deimos restent en compétition : capture d'astéroïdes proches (type C) par Mars, ou accrétion à partir d'un disque de débris généré par un impact géant sur Mars, leur faible densité et leur composition alimentent ce débat non tranché."
     },
     {
       "uid": "fr-19-071",
@@ -894,7 +894,7 @@ QDB[19] = {
         "Les sondes en orbite ont photographié des colonies microbiennes dans les nuages"
       ],
       "c": 0,
-      "e": "L'annonce (Greaves et al. 2020) a déclenché un débat intense — les données ALMA ont été révisées à la baisse et la chimie abiotique à haute altitude est maintenant la principale hypothèse."
+      "e": "L'annonce (Greaves et al. 2020) a déclenché un débat intense : les données ALMA ont été révisées à la baisse et la chimie abiotique à haute altitude est maintenant la principale hypothèse."
     },
     {
       "uid": "fr-19-075",
@@ -906,7 +906,7 @@ QDB[19] = {
         "Le D/H varie entre comètes et certains matériaux astéroïdaux ont un D/H proche de celui des océans"
       ],
       "c": 3,
-      "e": "Hayabusa 2 (Ryugu) a mesuré D/H similaire à l'eau terrestre — suggère que les astéroïdes carbonés ont apporté une fraction significative de l'eau terrestre par accrétion tardive."
+      "e": "Hayabusa 2 (Ryugu) a mesuré D/H similaire à l'eau terrestre, ce qui suggère que les astéroïdes carbonés ont apporté une fraction significative de l'eau terrestre par accrétion tardive."
     },
     {
       "uid": "fr-19-076",
@@ -918,7 +918,7 @@ QDB[19] = {
         "Des morceaux du noyau métallique de Vesta, mis à nu par un impact catastrophique documenté par la sonde Dawn"
       ],
       "c": 2,
-      "e": "Les enstatites et les aubrites ont une composition isotopique proche de la Terre — suggérant que la Terre a accrété principalement des matériaux de type enstatitique."
+      "e": "Les enstatites et les aubrites ont une composition isotopique proche de la Terre, suggérant que la Terre a accrété principalement des matériaux de type enstatitique."
     },
     {
       "uid": "fr-19-077",
@@ -930,7 +930,7 @@ QDB[19] = {
         "La cohérence entre mesures et entre processus de production et de destruction reste incertaine"
       ],
       "c": 3,
-      "e": "Webster et al. (2018) rapportent 0,7 ppb de CH₄ avec variation saisonnière — Korablev et al. (2019) ne détectent rien avec TGO/ACS. Le débat reste ouvert."
+      "e": "Webster et al. (2018) rapportent 0,7 ppb de CH₄ avec variation saisonnière ; Korablev et al. (2019) ne détectent rien avec TGO/ACS. Le débat reste ouvert."
     },
     {
       "uid": "fr-19-078",
@@ -954,7 +954,7 @@ QDB[19] = {
         "La frontière théorique séparant, dans la nébuleuse solaire, les planètes rocheuses des planètes gazeuses formées ultérieurement"
       ],
       "c": 0,
-      "e": "d_Roche = 2,44 × R_p × (ρ_p/ρ_s)^(1/3). Les anneaux de Saturne se situent à l'intérieur de la limite de Roche — aucun satellite significatif ne peut s'y former ou y survivre."
+      "e": "d_Roche = 2,44 × R_p × (ρ_p/ρ_s)^(1/3). Les anneaux de Saturne se situent à l'intérieur de la limite de Roche : aucun satellite significatif ne peut s'y former ou y survivre."
     },
     {
       "uid": "fr-19-080",

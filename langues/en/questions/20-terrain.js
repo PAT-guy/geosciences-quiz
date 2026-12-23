@@ -163,7 +163,7 @@ QDB_EN[20] = {
         "Recorded earthquakes, their date, magnitude, and depth"
       ],
       "c": 1,
-      "e": "The 1:50,000 geological map (nationwide French series) is the field geologist's reference tool — each color corresponds to a lithostratigraphic formation, with structural symbols (dips, faults)."
+      "e": "The 1:50,000 geological map (nationwide French series) is the field geologist's reference tool: each color corresponds to a lithostratigraphic formation, with structural symbols (dips, faults)."
     },
     {
       "tid": 20,
@@ -178,7 +178,7 @@ QDB_EN[20] = {
         "The elevation of the observation point and atmospheric pressure, read from the altimeter dial built into some models"
       ],
       "c": 0,
-      "e": "Measuring a plane in geology gives: strike (azimuth of the line of steepest descent), dip (angle from horizontal) and dip direction — notation N045/30E or 045/30. Detail: The strike and dip of planar structures (beds, faults, veins) and the orientation of linear structures (fold axis, lineation)."
+      "e": "Measuring a plane in geology gives: strike (azimuth of the line of steepest descent), dip (angle from horizontal) and dip direction, notation N045/30E or 045/30. Detail: The strike and dip of planar structures (beds, faults, veins) and the orientation of linear structures (fold axis, lineation)."
     },
     {
       "tid": 20,
@@ -193,7 +193,7 @@ QDB_EN[20] = {
         "A protocol ensuring representative sampling, location records and traceability"
       ],
       "c": 3,
-      "e": "The quality of a sample depends as much on its geological context as on its representativeness — poor location data or description invalidates even the most precise laboratory analyses."
+      "e": "The quality of a sample depends as much on its geological context as on its representativeness; poor location data or description invalidates even the most precise laboratory analyses."
     },
     {
       "tid": 20,
@@ -208,7 +208,7 @@ QDB_EN[20] = {
         "Clear blocks with a hammer, work in pairs one above the other, and stay under overhangs"
       ],
       "c": 0,
-      "e": "Field geology accidents most often occur when approaching cliffs, crossing streams in flood, or during heat exposure — first-aid training is recommended."
+      "e": "Field geology accidents most often occur when approaching cliffs, crossing streams in flood, or during heat exposure: first-aid training is recommended."
     },
     {
       "tid": 20,
@@ -223,7 +223,7 @@ QDB_EN[20] = {
         "A simple narrative account of the day's events, without measurements or precise location of observations"
       ],
       "c": 0,
-      "e": "The field notebook is the irreplaceable primary document — its rigor determines the quality of the map and of later interpretations. It must be understandable to a third party."
+      "e": "The field notebook is the irreplaceable primary document; its rigor determines the quality of the map and of later interpretations. It must be understandable to a third party."
     },
     {
       "tid": 20,
@@ -238,7 +238,7 @@ QDB_EN[20] = {
         "Grain size (clay/silt/sand/gravel), sorting, grain roundness, cementation, color and visible sedimentary structures"
       ],
       "c": 3,
-      "e": "Systematic description enables classification (arkosic sandstone, conglomerate, wacke) and interpretation of the depositional environment — it follows a standardized protocol (Folk, 1954, for sandstones)."
+      "e": "Systematic description enables classification (arkosic sandstone, conglomerate, wacke) and interpretation of the depositional environment; it follows a standardized protocol (Folk, 1954, for sandstones)."
     },
     {
       "tid": 20,
@@ -253,7 +253,7 @@ QDB_EN[20] = {
         "~10 m horizontally, like a consumer receiver"
       ],
       "c": 1,
-      "e": "DGPS (SBAS or RTK corrections) reaches 1–3 cm in RTK mode — used for precise mining and geotechnical surveys. Standard L1 GPS gives 3–10 m of horizontal accuracy. Detail: < 1 m horizontally (vs. 5–10 m for a standard GPS) — essential for large-scale surveys (1:5,000 or finer)."
+      "e": "DGPS (SBAS or RTK corrections) reaches 1–3 cm in RTK mode, used for precise mining and geotechnical surveys. Standard L1 GPS gives 3–10 m of horizontal accuracy. Detail: < 1 m horizontally (vs. 5–10 m for a standard GPS), essential for large-scale surveys (1:5,000 or finer)."
     },
     {
       "tid": 20,
@@ -268,7 +268,7 @@ QDB_EN[20] = {
         "Locate deep reservoirs and estimate the nature of the fluids they contain"
       ],
       "c": 1,
-      "e": "Photogeology (aerial or satellite, visible and infrared) is the first step of any geological survey — lineaments identified on imagery are then verified and characterized in the field."
+      "e": "Photogeology (aerial or satellite, visible and infrared) is the first step of any geological survey: lineaments identified on imagery are then verified and characterized in the field."
     },
     {
       "tid": 20,
@@ -283,7 +283,7 @@ QDB_EN[20] = {
         "Blanks, certified reference materials and duplicate samples"
       ],
       "c": 3,
-      "e": "QAQC is mandatory for any report compliant with the JORC/NI43-101/PERC codes — without it, analytical results cannot be used for a resource estimate."
+      "e": "QAQC is mandatory for any report compliant with the JORC/NI43-101/PERC codes; without it, analytical results cannot be used for a resource estimate."
     },
     {
       "tid": 20,
@@ -298,7 +298,7 @@ QDB_EN[20] = {
         "Wear a dust mask and enter quickly, leaving companions outside"
       ],
       "c": 2,
-      "e": "Confined-space accidents (asphyxiation, explosion) are often fatal — French regulations (Labor Code) require a formal lockout and authorization procedure before any entry."
+      "e": "Confined-space accidents (asphyxiation, explosion) are often fatal: French regulations (Labor Code) require a formal lockout and authorization procedure before any entry."
     }
   ],
   "1": [
@@ -375,7 +375,7 @@ QDB_EN[20] = {
         "To measure the sample's exact orientation afterward, in the laboratory"
       ],
       "c": 1,
-      "e": "Once extracted, the structural context and the relationships with neighboring layers are lost — irreplaceable information."
+      "e": "Once extracted, the structural context and the relationships with neighboring layers are lost, irreplaceable information."
     },
     {
       "tid": 20,
@@ -432,7 +432,7 @@ QDB_EN[20] = {
         "Batteries run out, and devices break down"
       ],
       "c": 3,
-      "e": "Golden rule: always keep a paper backup. A dead battery, a drop, rain — a notebook never breaks down."
+      "e": "Golden rule: always keep a paper backup. A dead battery, a drop, rain: a notebook never breaks down."
     },
     {
       "tid": 20,
@@ -462,7 +462,7 @@ QDB_EN[20] = {
         "Measure beds and plot contacts to scale, accounting for dip and topography"
       ],
       "c": 3,
-      "e": "True thickness e = apparent thickness × sin(dip − slope angle) for a section perpendicular to the layers — the topographic correction is essential for cross-sections in rugged terrain."
+      "e": "True thickness e = apparent thickness × sin(dip − slope angle) for a section perpendicular to the layers: the topographic correction is essential for cross-sections in rugged terrain."
     },
     {
       "tid": 20,
@@ -477,7 +477,7 @@ QDB_EN[20] = {
         "Measure the mechanical strength of rocks from topographic base maps"
       ],
       "c": 0,
-      "e": "Geological GIS integrates vector data (contacts, faults, measurement points), raster data (DEMs, satellite images) and description databases — it has become the standard tool for geological mapping."
+      "e": "Geological GIS integrates vector data (contacts, faults, measurement points), raster data (DEMs, satellite images) and description databases; it has become the standard tool for geological mapping."
     },
     {
       "tid": 20,
@@ -492,7 +492,7 @@ QDB_EN[20] = {
         "Apparent dip depends on the age of the beds and becomes zero in old terrain"
       ],
       "c": 0,
-      "e": "The apparent-dip correction (Busk, 1929; Ragan, 2009) is fundamental for balanced cross-sections and structural interpretations — a 20° error in dip can radically change the interpretation."
+      "e": "The apparent-dip correction (Busk, 1929; Ragan, 2009) is fundamental for balanced cross-sections and structural interpretations: a 20° error in dip can radically change the interpretation."
     },
     {
       "tid": 20,
@@ -537,7 +537,7 @@ QDB_EN[20] = {
         "Facies and their characteristics on a vertical column drawn to scale"
       ],
       "c": 3,
-      "e": "The sedimentary log (graphic log) is the standard tool of field sedimentology — its notation system (BRGM, Selley) allows comparison between outcrops and correlation between sections."
+      "e": "The sedimentary log (graphic log) is the standard tool of field sedimentology; its notation system (BRGM, Selley) allows comparison between outcrops and correlation between sections."
     },
     {
       "tid": 20,
@@ -552,7 +552,7 @@ QDB_EN[20] = {
         "Dates for the formations flown over, including those covered by soils"
       ],
       "c": 2,
-      "e": "Drone photogrammetry (Agisoft, Pix4D) produces 3D outcrop models on which dips can be measured digitally (CloudCompare, Move) — a revolution for mapping inaccessible cliffs."
+      "e": "Drone photogrammetry (Agisoft, Pix4D) produces 3D outcrop models on which dips can be measured digitally (CloudCompare, Move): a revolution for mapping inaccessible cliffs."
     },
     {
       "tid": 20,
@@ -582,7 +582,7 @@ QDB_EN[20] = {
         "Extrapolate the geology of a neighboring desert region without ground checks"
       ],
       "c": 1,
-      "e": "In covered terrain, airborne LiDAR reveals the topography beneath the vegetation cover (e.g., the discovery of Maya sites in Guatemala) — it has become indispensable for regional mapping in tropical areas."
+      "e": "In covered terrain, airborne LiDAR reveals the topography beneath the vegetation cover (e.g., the discovery of Maya sites in Guatemala); it has become indispensable for regional mapping in tropical areas."
     },
     {
       "tid": 20,
@@ -597,7 +597,7 @@ QDB_EN[20] = {
         "Date surfaces of the real outcrop from their filmed color"
       ],
       "c": 2,
-      "e": "Applications like StraboSpot (ICDP), FieldMove (Petex) and Hololens headsets allow observations to be annotated directly on the digital outcrop — a revolution for both teaching and professional practice."
+      "e": "Applications like StraboSpot (ICDP), FieldMove (Petex) and Hololens headsets allow observations to be annotated directly on the digital outcrop: a revolution for both teaching and professional practice."
     }
   ],
   "2": [
@@ -764,7 +764,7 @@ QDB_EN[20] = {
         "Herbaria, fossil collections, museum catalogs and bibliographies"
       ],
       "c": 1,
-      "e": "Multi-scale consistency is the quality criterion for a structural interpretation — outcrop-scale structures must be compatible with map-scale geometry and regional kinematics."
+      "e": "Multi-scale consistency is the quality criterion for a structural interpretation: outcrop-scale structures must be compatible with map-scale geometry and regional kinematics."
     },
     {
       "tid": 20,
@@ -794,7 +794,7 @@ QDB_EN[20] = {
         "Fracture directions (joint sets), block shapes (angular debris), similar rock or soil densities, and mechanical criteria (UCS, RQD)"
       ],
       "c": 1,
-      "e": "Long-distance (inter-basin) correlation requires several independent criteria — a single marker may be diachronous or local, whereas several concordant criteria give a robust correlation."
+      "e": "Long-distance (inter-basin) correlation requires several independent criteria: a single marker may be diachronous or local, whereas several concordant criteria give a robust correlation."
     },
     {
       "tid": 20,
@@ -809,7 +809,7 @@ QDB_EN[20] = {
         "A tourist guide, a restaurant list and light town clothing"
       ],
       "c": 1,
-      "e": "Geological expeditions to remote areas (the Arctic, deserts, tropical forests) require a safety plan approved by the institution — the STOP rule (Stop, Think, Observe, Plan) applies to any incident."
+      "e": "Geological expeditions to remote areas (the Arctic, deserts, tropical forests) require a safety plan approved by the institution: the STOP rule (Stop, Think, Observe, Plan) applies to any incident."
     },
     {
       "tid": 20,
@@ -824,7 +824,7 @@ QDB_EN[20] = {
         "Mineral identification, textural relationships and small-scale deformation features"
       ],
       "c": 3,
-      "e": "Thin-section petrography (transmitted polarized-light microscopy) is the fundamental tool of petrology — it reveals mineral parageneses, deformation textures and alteration features impossible to see with the naked eye."
+      "e": "Thin-section petrography (transmitted polarized-light microscopy) is the fundamental tool of petrology; it reveals mineral parageneses, deformation textures and alteration features impossible to see with the naked eye."
     },
     {
       "tid": 20,
@@ -839,7 +839,7 @@ QDB_EN[20] = {
         "Record georeferenced observations, images and orientation measurements"
       ],
       "c": 3,
-      "e": "Mobile geology apps (FieldMove Clino, Stereonet Mobile, StraboSpot) combine structural measurements, a field database and cloud syncing — they reduce transcription errors and speed up surveying."
+      "e": "Mobile geology apps (FieldMove Clino, Stereonet Mobile, StraboSpot) combine structural measurements, a field database and cloud syncing; they reduce transcription errors and speed up surveying."
     },
     {
       "tid": 20,
@@ -854,7 +854,7 @@ QDB_EN[20] = {
         "Tide gauges, weather buoys, anemometers, and plankton nets"
       ],
       "c": 1,
-      "e": "Marine geological mapping (IFREMER, GEOMAR, USGS) combines MBES bathymetry, side-scan imaging, coring and ROVs to characterize the geology of the ocean floor — a rapidly expanding field given growing interest in seabed mineral resources."
+      "e": "Marine geological mapping (IFREMER, GEOMAR, USGS) combines MBES bathymetry, side-scan imaging, coring and ROVs to characterize the geology of the ocean floor: a rapidly expanding field given growing interest in seabed mineral resources."
     },
     {
       "tid": 20,
@@ -869,7 +869,7 @@ QDB_EN[20] = {
         "Findable, accessible, interoperable, and reusable data"
       ],
       "c": 3,
-      "e": "Geoscience data portals (Pangaea, SESAR, GeoNetwork) follow the FAIR standards — open science is increasingly requiring the sharing of primary field data."
+      "e": "Geoscience data portals (Pangaea, SESAR, GeoNetwork) follow the FAIR standards: open science is increasingly requiring the sharing of primary field data."
     },
     {
       "tid": 20,
@@ -1021,7 +1021,7 @@ QDB_EN[20] = {
         "Excel with custom macros to generate the lithology columns"
       ],
       "c": 2,
-      "e": "Strater and LogPlot generate logs in professional formats (LAS, DLIS) compatible with well-log software. Detail: Strater (Golden Software) or LogPlot (RockWare) — standard LAS formats."
+      "e": "Strater and LogPlot generate logs in professional formats (LAS, DLIS) compatible with well-log software. Detail: Strater (Golden Software) or LogPlot (RockWare), standard LAS formats."
     },
     {
       "tid": 20,
@@ -1051,7 +1051,7 @@ QDB_EN[20] = {
         "Direct detection of aquifers located beneath the scanned outcrops, without resorting to conventional electrical geophysics or boreholes"
       ],
       "c": 2,
-      "e": "TLS (Riegl, Faro, Leica) produces dense point clouds (>100 points/cm²) from which automated algorithms extract fracture sets (FACETS, ScanLine) — a revolution for field structural geology."
+      "e": "TLS (Riegl, Faro, Leica) produces dense point clouds (>100 points/cm²) from which automated algorithms extract fracture sets (FACETS, ScanLine): a revolution for field structural geology."
     },
     {
       "tid": 20,
@@ -1066,7 +1066,7 @@ QDB_EN[20] = {
         "A weather check at departure, a fast vehicle, and a camera"
       ],
       "c": 2,
-      "e": "Surveys on active volcanoes (OVPF, OVSG) and in post-earthquake zones require coordination with monitoring services — the basic rule is: never proceed if conditions are uncertain."
+      "e": "Surveys on active volcanoes (OVPF, OVSG) and in post-earthquake zones require coordination with monitoring services; the basic rule is: never proceed if conditions are uncertain."
     },
     {
       "tid": 20,
@@ -1081,7 +1081,7 @@ QDB_EN[20] = {
         "Displaying old data in color to illustrate reports"
       ],
       "c": 2,
-      "e": "The Model-Driven Exploration (MDE) concept uses field data to continuously update the 3D geological model, which in turn optimizes where the next observations should be made — leading to faster convergence toward a coherent model."
+      "e": "The Model-Driven Exploration (MDE) concept uses field data to continuously update the 3D geological model, which in turn optimizes where the next observations should be made, leading to faster convergence toward a coherent model."
     },
     {
       "tid": 20,
@@ -1096,7 +1096,7 @@ QDB_EN[20] = {
         "Aerial photographs and tide gauges suited to coastal settings"
       ],
       "c": 2,
-      "e": "Underground geolocation is a major safety and productivity issue — UWB systems (Zebra, Quuppa) reach 30 cm accuracy and allow real-time tracking of personnel and equipment."
+      "e": "Underground geolocation is a major safety and productivity issue: UWB systems (Zebra, Quuppa) reach 30 cm accuracy and allow real-time tracking of personnel and equipment."
     },
     {
       "tid": 20,
@@ -1111,7 +1111,7 @@ QDB_EN[20] = {
         "Polished core surfaces, museum displays, heated storage and loans after an exhibition"
       ],
       "c": 1,
-      "e": "Core repositories (ICDP Cologne, IODP Bremen, BGS Keyworth) preserve millions of meters of core accessible to scientists — description standards follow the IODP or Geological Society codes."
+      "e": "Core repositories (ICDP Cologne, IODP Bremen, BGS Keyworth) preserve millions of meters of core accessible to scientists; description standards follow the IODP or Geological Society codes."
     },
     {
       "tid": 20,
@@ -1126,7 +1126,7 @@ QDB_EN[20] = {
         "Relate structures to relief and choose a route"
       ],
       "c": 3,
-      "e": "The IGN 1:25,000 topographic map is the standard navigation tool for French field geologists — reading contour lines makes it possible to anticipate the geology (the river V-rule, cuesta relief)."
+      "e": "The IGN 1:25,000 topographic map is the standard navigation tool for French field geologists; reading contour lines makes it possible to anticipate the geology (the river V-rule, cuesta relief)."
     },
     {
       "tid": 20,
@@ -1156,7 +1156,7 @@ QDB_EN[20] = {
         "Apply the same preventive measures to each destination, whatever the season or the mission's risks"
       ],
       "c": 2,
-      "e": "Tropical diseases (malaria, dengue, schistosomiasis) are the leading health risk for geologists working in sub-Saharan Africa, Southeast Asia and the Amazon — pre-mission medical preparation is essential."
+      "e": "Tropical diseases (malaria, dengue, schistosomiasis) are the leading health risk for geologists working in sub-Saharan Africa, Southeast Asia and the Amazon: pre-mission medical preparation is essential."
     },
     {
       "tid": 20,
@@ -1171,7 +1171,7 @@ QDB_EN[20] = {
         "Infer shear-wave velocity structure from ambient seismic noise"
       ],
       "c": 3,
-      "e": "Array ambient-noise analysis (SPAC, array microtremor, or H/V at a single station) is used for city-scale seismic micro-zoning — it produces Vs30 maps (an EC8 parameter) within days over areas of several km²."
+      "e": "Array ambient-noise analysis (SPAC, array microtremor, or H/V at a single station) is used for city-scale seismic micro-zoning; it produces Vs30 maps (an EC8 parameter) within days over areas of several km²."
     },
     {
       "tid": 20,
@@ -1186,7 +1186,7 @@ QDB_EN[20] = {
         "Strict sampling protocols (triple rinsing, well purging, nitrogen conditioning for oxidation-sensitive parameters) to ensure representativeness and avoid contamination"
       ],
       "c": 3,
-      "e": "The AFNOR NF X31-615 guideline and US EPA protocols define the sampling conditions needed to ensure the representativeness of groundwater samples — critical for contaminated site and soil (SSP) investigations."
+      "e": "The AFNOR NF X31-615 guideline and US EPA protocols define the sampling conditions needed to ensure the representativeness of groundwater samples, critical for contaminated site and soil (SSP) investigations."
     }
   ],
   "4": [
@@ -1338,7 +1338,7 @@ QDB_EN[20] = {
         "Classification of rocks and minerals, naming of stages and standard color codes"
       ],
       "c": 2,
-      "e": "Geoethics (the 2016 Cape Town Statement, IAPG) extends geological ethics to the social and environmental dimension — particularly for exploration projects in areas inhabited by vulnerable communities."
+      "e": "Geoethics (the 2016 Cape Town Statement, IAPG) extends geological ethics to the social and environmental dimension, particularly for exploration projects in areas inhabited by vulnerable communities."
     },
     {
       "tid": 20,
@@ -1353,7 +1353,7 @@ QDB_EN[20] = {
         "The dating of lithologies, fractures, and their filling on core images"
       ],
       "c": 0,
-      "e": "AI systems (Corescan HCI, Terracore) analyze thousands of meters of core in a few hours with >95% consistency for lithology — they are deployed in major Australian and Canadian mines."
+      "e": "AI systems (Corescan HCI, Terracore) analyze thousands of meters of core in a few hours with >95% consistency for lithology; they are deployed in major Australian and Canadian mines."
     },
     {
       "tid": 20,
@@ -1368,7 +1368,7 @@ QDB_EN[20] = {
         "Collecting and sharing geological observations with public participation"
       ],
       "c": 3,
-      "e": "Thousands of citizen observations have contributed to mapping landslide deposits, exposed minerals and felt earthquakes — their critical integration into professional databases remains an active methodological challenge."
+      "e": "Thousands of citizen observations have contributed to mapping landslide deposits, exposed minerals and felt earthquakes; their critical integration into professional databases remains an active methodological challenge."
     },
     {
       "tid": 20,
@@ -1383,7 +1383,7 @@ QDB_EN[20] = {
         "Measure rock strength from surface roughness"
       ],
       "c": 2,
-      "e": "SfM (Agisoft Metashape, RealityCapture) produces point clouds comparable to terrestrial LiDAR from ordinary photos — this revolution democratizes 3D structural geology, making outcrop models accessible to all geologists."
+      "e": "SfM (Agisoft Metashape, RealityCapture) produces point clouds comparable to terrestrial LiDAR from ordinary photos: this revolution democratizes 3D structural geology, making outcrop models accessible to all geologists."
     },
     {
       "tid": 20,
@@ -1398,7 +1398,7 @@ QDB_EN[20] = {
         "Heavy seismic surveys, which in practice cannot be deployed as quickly as simple visual field measurements"
       ],
       "c": 2,
-      "e": "In the first 24–72 hours after an event, a Rapid Geotechnical Assessment is needed to prioritize the zones to be evacuated — the Schmidt hammer and visual classifications are the only tools practical under emergency conditions."
+      "e": "In the first 24–72 hours after an event, a Rapid Geotechnical Assessment is needed to prioritize the zones to be evacuated: the Schmidt hammer and visual classifications are the only tools practical under emergency conditions."
     },
     {
       "tid": 20,
@@ -1413,7 +1413,7 @@ QDB_EN[20] = {
         "A photographic archive linking each sample to its collector"
       ],
       "c": 2,
-      "e": "The chain of custody is the legal document demonstrating sample integrity — any break in it invalidates the results for use in a certified resource/reserve report."
+      "e": "The chain of custody is the legal document demonstrating sample integrity: any break in it invalidates the results for use in a certified resource/reserve report."
     },
     {
       "tid": 20,
@@ -1428,7 +1428,7 @@ QDB_EN[20] = {
         "Changes in rock ages and the need to revise geological maps"
       ],
       "c": 2,
-      "e": "Permafrost thaw (Siberia, Alaska, Canada) destabilizes Arctic field bases and exposes new ground ice — periglacial mapping must be updated in near real time in some regions."
+      "e": "Permafrost thaw (Siberia, Alaska, Canada) destabilizes Arctic field bases and exposes new ground ice: periglacial mapping must be updated in near real time in some regions."
     },
     {
       "tid": 20,
@@ -1443,7 +1443,7 @@ QDB_EN[20] = {
         "The analysis of soils, sediments and mineral dust in a forensic investigation"
       ],
       "c": 3,
-      "e": "Forensic geology (Kenneth Pye, John Hunter) identifies the provenance of sediments, minerals or pollen found on suspects or vehicles — it has helped solve major criminal cases in the United Kingdom and the United States."
+      "e": "Forensic geology (Kenneth Pye, John Hunter) identifies the provenance of sediments, minerals or pollen found on suspects or vehicles; it has helped solve major criminal cases in the United Kingdom and the United States."
     },
     {
       "tid": 20,
@@ -1458,7 +1458,7 @@ QDB_EN[20] = {
         "Concrete strength replaces ground investigation in planning"
       ],
       "c": 1,
-      "e": "Environmental geology (urban geology) is recognized as a discipline in its own right — under French regulations, Risk Prevention Plans, impact assessments and local urban plans must incorporate geological data."
+      "e": "Environmental geology (urban geology) is recognized as a discipline in its own right: under French regulations, Risk Prevention Plans, impact assessments and local urban plans must incorporate geological data."
     }
   ]
 };

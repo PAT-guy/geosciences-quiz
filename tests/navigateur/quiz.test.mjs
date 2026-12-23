@@ -487,6 +487,64 @@ describe('bilan de fin de quiz', { concurrency: 4 }, () => {
   });
 });
 
+describe('reprise sur l’accueil', { concurrency: 4 }, () => {
+  test('la séance du jour mêle échéances, erreurs et nouveautés', async (t) => {
+    const past = Date.now() - 1000;
+    const due = [1, 2, 3, 4, 5, 6, 7].map((n) => [`fr-01-00${n}`, { ef: 2.5, interval: 1, reps: 1, due: past }]);
+    const { page } = await open(t, {
+      saved: {
+        sm2: Object.fromEntries(due),
+        errors: ['fr-02-001', 'fr-02-002', 'fr-02-003'].map((uid) => ({ uid, wrongText: 'choix', tid: 1, lvl: 0, ts: 1, n: 1 })),
+        last: { tid: 4, lvl: 1 },
+      },
+    });
+    assert.equal(await page.locator('#session-desc').textContent(), 'Questions : 5 à revoir, 2 erreurs à reprendre, 3 nouvelles');
+    await page.locator('#session-btn').click();
+    const qs = await page.evaluate(() => state.cur.qs.map((q) => ({ uid: q.uid, tid: q.tid, lvl: q.lvl })));
+    assert.equal(new Set(qs.map((q) => q.uid)).size, 10);
+    assert.ok(qs.slice(7).every((q) => q.tid === 4 && q.lvl === 1));
+    for (let i = 0; i < 10; i++) {
+      await reply(page);
+      await page.locator('#next-btn').click();
+    }
+    const after = await stored(page);
+    assert.equal(after.errors.length, 1);
+    assert.match(after.session, /^\d{4}-\d\d-\d\d$/);
+    await page.getByRole('button', { name: 'Accueil', exact: true }).last().click();
+    assert.equal(await page.locator('#session-name').textContent(), 'Séance du jour faite ✓');
+  });
+
+  test('un nouveau visiteur reçoit dix questions du premier niveau', async (t) => {
+    const { page } = await open(t);
+    assert.ok(await page.locator('#resume-btn').isHidden());
+    await page.locator('#session-btn').click();
+    assert.deepEqual(await page.evaluate(() => [state.cur.qs.length, state.cur.qs.every((q) => q.lvl === 0)]), [10, true]);
+  });
+
+  test('« Continuer » rouvre le niveau à faire ou l’étape du cours', async (t) => {
+    const { page } = await open(t, { saved: { last: { tid: 1, lvl: 0 }, progress: { '1_0': { tid: 1, lvl: 0, score: 9, total: 10, done: true } } } });
+    await page.locator('#resume-btn').click();
+    assert.deepEqual(await page.evaluate(() => [state.cur.tid, state.cur.lvl]), [1, 1]);
+    await page.evaluate(() => go('courses'));
+    await page.waitForFunction(() => document.querySelector('#courses-home').textContent.length > 200);
+    const step = await page.evaluate(() => {
+      openCourse('terre-couches');
+      _activeLevel = 1;
+      renderCourseModule();
+      return document.getElementById('courses-module').textContent;
+    });
+    await page.reload();
+    await page.locator('#resume-btn').click();
+    await page.waitForFunction(() => document.getElementById('courses-module').textContent.length > 200);
+    assert.equal(await page.locator('#courses-module').textContent(), step);
+  });
+
+  test('une position abîmée est ignorée', async (t) => {
+    const { page } = await open(t, { saved: { last: { course: 'toString', tid: 'constructor', lvl: 99 } } });
+    assert.ok(await page.locator('#resume-btn').isHidden());
+  });
+});
+
 describe('examen', { concurrency: 4 }, () => {
   test('la copie rendue est notée, avec les questions sans réponse', async (t) => {
     const { page, dialogs } = await open(t);

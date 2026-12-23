@@ -28,7 +28,7 @@ QDB_EN[11] = {
         "The precise salinity of the water in which the sediment was deposited"
       ],
       "c": 2,
-      "e": "The stoss (upstream) side is gentle, the lee (downstream) side is steep — they indicate the flow direction of the current."
+      "e": "The stoss (upstream) side is gentle, the lee (downstream) side is steep; they indicate the flow direction of the current."
     },
     {
       "tid": 11,
@@ -679,7 +679,7 @@ QDB_EN[11] = {
         "Calculate the primary porosity of the sandstone from the average size of the detrital zircons"
       ],
       "c": 0,
-      "e": "Zircons preserve the U-Pb ages of source rocks — their age spectrum identifies drainage basins and paleodrainage systems."
+      "e": "Zircons preserve the U-Pb ages of source rocks; their age spectrum identifies drainage basins and paleodrainage systems."
     },
     {
       "tid": 11,
@@ -694,7 +694,7 @@ QDB_EN[11] = {
         "Very high-temperature diagenesis (>200°C), typical of deep basin burial"
       ],
       "c": 0,
-      "e": "Reflux of brines (high Mg/Ca) from evaporitic lagoons replaces calcite with dolomite — the classic model for massive dolostones (Adams & Rhodes 1960)."
+      "e": "Reflux of brines (high Mg/Ca) from evaporitic lagoons replaces calcite with dolomite, the classic model for massive dolostones (Adams & Rhodes 1960)."
     },
     {
       "tid": 11,
@@ -709,7 +709,7 @@ QDB_EN[11] = {
         "Dolomite does not exist in metamorphic rocks, unlike recrystallized calcite"
       ],
       "c": 2,
-      "e": "The direct precipitation of dolomite is kinetically inhibited at ambient T (SO₄²⁻ poisoning, Mg hydration barrier) — sulfate-reducing bacteria can lift this inhibition."
+      "e": "The direct precipitation of dolomite is kinetically inhibited at ambient T (SO₄²⁻ poisoning, Mg hydration barrier): sulfate-reducing bacteria can lift this inhibition."
     },
     {
       "uid": "en-11-061",
@@ -1002,7 +1002,7 @@ QDB_EN[11] = {
         "A simple systematic analytical error affecting all mass spectrometers used"
       ],
       "c": 0,
-      "e": "Organic carbon (methane, organic matter) is depleted in ¹³C; its massive release into the ocean-atmosphere system rapidly lowers the δ¹³C of contemporaneous marine carbonates — a classic signature of hyperthermal events (e.g. PETM). OAEs are instead mainly marked by a positive δ¹³C excursion linked to enhanced organic carbon burial, though a brief negative excursion can nonetheless mark their onset. Detail: A massive release of isotopically light carbon (methane or CO₂) into the ocean-atmosphere system."
+      "e": "Organic carbon (methane, organic matter) is depleted in ¹³C; its massive release into the ocean-atmosphere system rapidly lowers the δ¹³C of contemporaneous marine carbonates: a classic signature of hyperthermal events (e.g. PETM). OAEs are instead mainly marked by a positive δ¹³C excursion linked to enhanced organic carbon burial, though a brief negative excursion can nonetheless mark their onset. Detail: A massive release of isotopically light carbon (methane or CO₂) into the ocean-atmosphere system."
     },
     {
       "uid": "en-11-074",
@@ -1062,7 +1062,7 @@ QDB_EN[11] = {
         "A reversal of flow direction with deposition concentrated near the headwaters"
       ],
       "c": 1,
-      "e": "Temporary storage and release of sediment in the transfer system (floodplain, piedmont) damp and delay signals — a buffering phenomenon that complicates the direct reading of climatic or tectonic forcing in stratigraphic series. Detail: A delayed and damped (buffered) transient signal before reaching the receiving basin."
+      "e": "Temporary storage and release of sediment in the transfer system (floodplain, piedmont) damp and delay signals: a buffering phenomenon that complicates the direct reading of climatic or tectonic forcing in stratigraphic series. Detail: A delayed and damped (buffered) transient signal before reaching the receiving basin."
     },
     {
       "uid": "en-11-079",
@@ -1074,7 +1074,7 @@ QDB_EN[11] = {
         "A purely analytical artifact from insufficient subsurface data resolution"
       ],
       "c": 1,
-      "e": "Unlike allogenic controls (external: eustasy, climate, tectonics), autogenic processes result from the depositional system's own dynamics (e.g. avulsion of deltaic channels, lobe compensation), which can generate cyclicity without any change in external forcing — a major interpretive issue in high-resolution sequence stratigraphy. Detail: The depositional system's own internal dynamics (avulsion, lobe migration)."
+      "e": "Unlike allogenic controls (external: eustasy, climate, tectonics), autogenic processes result from the depositional system's own dynamics (e.g. avulsion of deltaic channels, lobe compensation), which can generate cyclicity without any change in external forcing: a major interpretive issue in high-resolution sequence stratigraphy. Detail: The depositional system's own internal dynamics (avulsion, lobe migration)."
     },
     {
       "uid": "en-11-080",

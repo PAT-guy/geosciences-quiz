@@ -190,7 +190,7 @@ QDB_EN[6] = {
         "Fossil fish skeletons: scales, otoliths, teeth, and vertebrae"
       ],
       "c": 0,
-      "e": "Trace fossils are often preserved where body fossils are not — they reveal the behavior (locomotion, predation, burrowing) of organisms."
+      "e": "Trace fossils are often preserved where body fossils are not; they reveal the behavior (locomotion, predation, burrowing) of organisms."
     },
     {
       "tid": 6,
@@ -235,7 +235,7 @@ QDB_EN[6] = {
         "Evolutionary lineages tend to produce larger-bodied individuals over time"
       ],
       "c": 3,
-      "e": "Cope's rule (1887) is observed in many lineages (equids, cetaceans, proboscideans) but is not universal — extinctions often favor smaller forms."
+      "e": "Cope's rule (1887) is observed in many lineages (equids, cetaceans, proboscideans) but is not universal: extinctions often favor smaller forms."
     },
     {
       "tid": 6,
@@ -265,7 +265,7 @@ QDB_EN[6] = {
         "Traces of activity such as burrows, trackways and coprolites"
       ],
       "c": 0,
-      "e": "Planktonic foraminifera (0.1-2 mm) are the principal biostratigraphic tool for the marine Mesozoic-Cenozoic — their zonation provides a resolution of less than 1 Ma."
+      "e": "Planktonic foraminifera (0.1-2 mm) are the principal biostratigraphic tool for the marine Mesozoic-Cenozoic; their zonation provides a resolution of less than 1 Ma."
     },
     {
       "tid": 6,
@@ -280,7 +280,7 @@ QDB_EN[6] = {
         "A layer rich in reworked fossils of different ages"
       ],
       "c": 1,
-      "e": "Lagerstätten reveal biodiversity invisible in ordinary deposits — the Burgess Shale transformed our understanding of the Cambrian fauna (Conway Morris, Gould). Detail: Exceptional preservation of soft tissues and whole organisms (Burgess Shale, Solnhofen)."
+      "e": "Lagerstätten reveal biodiversity invisible in ordinary deposits: the Burgess Shale transformed our understanding of the Cambrian fauna (Conway Morris, Gould). Detail: Exceptional preservation of soft tissues and whole organisms (Burgess Shale, Solnhofen)."
     }
   ],
   "1": [
@@ -447,7 +447,7 @@ QDB_EN[6] = {
         "Shared derived characters (synapomorphies), defining monophyletic clades"
       ],
       "c": 3,
-      "e": "Cladistics revolutionized systematics — it replaced traditional taxonomy with phylogenetic trees based on matrices of morphological or molecular characters."
+      "e": "Cladistics revolutionized systematics; it replaced traditional taxonomy with phylogenetic trees based on matrices of morphological or molecular characters."
     },
     {
       "tid": 6,
@@ -477,7 +477,7 @@ QDB_EN[6] = {
         "The exclusive origin of vertebrates, without diversification of other phyla"
       ],
       "c": 2,
-      "e": "The Burgess Shale (British Columbia) and Chengjiang (Yunnan, China) reveal the remarkable diversity of the Cambrian fauna — arthropods, echinoderms, basal chordates, and problematic forms."
+      "e": "The Burgess Shale (British Columbia) and Chengjiang (Yunnan, China) reveal the remarkable diversity of the Cambrian fauna: arthropods, echinoderms, basal chordates, and problematic forms."
     },
     {
       "tid": 6,
@@ -492,7 +492,7 @@ QDB_EN[6] = {
         "They survive identically in all marine and continental environments"
       ],
       "c": 1,
-      "e": "Ammonite zones provide stratigraphic resolution of less than 1 Ma in the Jurassic and Cretaceous — they form the backbone of worldwide Mesozoic biostratigraphy. Detail: They evolve very rapidly (new species roughly every 0.5-2 Ma) and have a worldwide distribution."
+      "e": "Ammonite zones provide stratigraphic resolution of less than 1 Ma in the Jurassic and Cretaceous; they form the backbone of worldwide Mesozoic biostratigraphy. Detail: They evolve very rapidly (new species roughly every 0.5-2 Ma) and have a worldwide distribution."
     },
     {
       "tid": 6,
@@ -507,7 +507,7 @@ QDB_EN[6] = {
         "A matter of color: dark organisms better withstand solar radiation"
       ],
       "c": 0,
-      "e": "At the K-Pg boundary: birds (theropods) survived, pterosaurs disappeared. Nocturnal mammals survived, large reptiles disappeared — selectivity depends on the nature of the disturbance."
+      "e": "At the K-Pg boundary: birds (theropods) survived, pterosaurs disappeared. Nocturnal mammals survived, large reptiles disappeared; selectivity depends on the nature of the disturbance."
     },
     {
       "tid": 6,
@@ -522,7 +522,7 @@ QDB_EN[6] = {
         "Estimate water temperature by comparing the mean shell size of each group"
       ],
       "c": 2,
-      "e": "Integrated multi-group biostratigraphy (planktonic foraminifera + calcareous nannofossils) provides a resolution of ~200,000 years in the marine Cenozoic — the standard for IODP drilling."
+      "e": "Integrated multi-group biostratigraphy (planktonic foraminifera + calcareous nannofossils) provides a resolution of ~200,000 years in the marine Cenozoic, the standard for IODP drilling."
     },
     {
       "tid": 6,
@@ -537,7 +537,7 @@ QDB_EN[6] = {
         "They are marine invertebrates with a perforate, chambered calcareous test"
       ],
       "c": 0,
-      "e": "Conodonts (small phosphatic elements of primitive vertebrates) are the dominant stratigraphic fossils of the marine Paleozoic-Triassic — their thermal alteration index (CAI) also serves as a geothermometer."
+      "e": "Conodonts (small phosphatic elements of primitive vertebrates) are the dominant stratigraphic fossils of the marine Paleozoic-Triassic; their thermal alteration index (CAI) also serves as a geothermometer."
     },
     {
       "tid": 6,
@@ -552,7 +552,7 @@ QDB_EN[6] = {
         "Organisms with hard parts from shallow marine environments"
       ],
       "c": 3,
-      "e": "These taphonomic biases (the Signor-Lipps effect, the pull of the Recent) distort our perception of past biodiversity — the true Paleozoic diversity was probably far greater than the record suggests."
+      "e": "These taphonomic biases (the Signor-Lipps effect, the pull of the Recent) distort our perception of past biodiversity: the true Paleozoic diversity was probably far greater than the record suggests."
     },
     {
       "tid": 6,
@@ -582,7 +582,7 @@ QDB_EN[6] = {
         "Diversification of a lineage into different ecological niches"
       ],
       "c": 3,
-      "e": "Adaptive radiation is often triggered by the colonization of new territory (archipelagos, post-extinction settings) that frees up ecological niches — Darwin observed it in the Galápagos finches."
+      "e": "Adaptive radiation is often triggered by the colonization of new territory (archipelagos, post-extinction settings) that frees up ecological niches; Darwin observed it in the Galápagos finches."
     }
   ],
   "2": [
@@ -674,7 +674,7 @@ QDB_EN[6] = {
         "Abrupt warming linked to the Siberian Traps, followed by widespread anoxia"
       ],
       "c": 2,
-      "e": "O-S extinction (443 Ma, ~86% of species): two pulses — glaciation (low sea level) and deglaciation (anoxia and transgression)."
+      "e": "O-S extinction (443 Ma, ~86% of species): two pulses: glaciation (low sea level) and deglaciation (anoxia and transgression)."
     },
     {
       "tid": 6,
@@ -764,7 +764,7 @@ QDB_EN[6] = {
         "The integration of tree uncertainty and temporal calibration by dated fossils"
       ],
       "c": 3,
-      "e": "The Bayesian approach gives posterior probabilities on clades and divergence ages — essential for Total Evidence Dating analyses combining morphology and genetics."
+      "e": "The Bayesian approach gives posterior probabilities on clades and divergence ages, essential for Total Evidence Dating analyses combining morphology and genetics."
     },
     {
       "tid": 6,
@@ -779,7 +779,7 @@ QDB_EN[6] = {
         "The similarity acquired by two distant lineages living in the same environment"
       ],
       "c": 0,
-      "e": "The Lazarus effect (Jablonski, 1986) explains discontinuous stratigraphic distributions — it highlights preservation biases and the incompleteness of the fossil record."
+      "e": "The Lazarus effect (Jablonski, 1986) explains discontinuous stratigraphic distributions; it highlights preservation biases and the incompleteness of the fossil record."
     },
     {
       "tid": 6,
@@ -854,7 +854,7 @@ QDB_EN[6] = {
         "Their presence in peat makes them markers of continental deposits"
       ],
       "c": 2,
-      "e": "Coccoliths (2-20 µm) are observed under the SEM and under polarized-light optical microscopy — the Martini and Okada-Bukry zonations structure marine Cenozoic biostratigraphy."
+      "e": "Coccoliths (2-20 µm) are observed under the SEM and under polarized-light optical microscopy; the Martini and Okada-Bukry zonations structure marine Cenozoic biostratigraphy."
     },
     {
       "tid": 6,
@@ -869,7 +869,7 @@ QDB_EN[6] = {
         "Its prolonged duration and its preferential targets: coral reefs, trilobites, nautiloids"
       ],
       "c": 3,
-      "e": "The Frasnian-Famennian extinction (~374 Ma) destroyed coral reefs for roughly 30 Ma — proposed causes include volcanism (the Viluy LIP), climatic cooling, and marine anoxia. Detail: Its prolonged duration (~20 Ma) and its preferential targets: coral reefs, trilobites, nautiloids."
+      "e": "The Frasnian-Famennian extinction (~374 Ma) destroyed coral reefs for roughly 30 Ma; proposed causes include volcanism (the Viluy LIP), climatic cooling, and marine anoxia. Detail: Its prolonged duration (~20 Ma) and its preferential targets: coral reefs, trilobites, nautiloids."
     },
     {
       "tid": 6,
@@ -899,7 +899,7 @@ QDB_EN[6] = {
         "Precise radiochronological dating of the layers containing the fossils"
       ],
       "c": 0,
-      "e": "δ¹⁵N becomes enriched by ~3‰ per trophic level — this method, combined with bite marks and coprolites, allows reconstruction of the food chains of ancient ecosystems."
+      "e": "δ¹⁵N becomes enriched by ~3‰ per trophic level: this method, combined with bite marks and coprolites, allows reconstruction of the food chains of ancient ecosystems."
     }
   ],
   "3": [
@@ -916,7 +916,7 @@ QDB_EN[6] = {
         "Bone growth, dental rings and estimated body temperature"
       ],
       "c": 1,
-      "e": "TED (tip dating or tip-and-node dating) integrates fossils as terminal taxa in the tree rather than as mere calibrators — it reduces uncertainty on divergence ages."
+      "e": "TED (tip dating or tip-and-node dating) integrates fossils as terminal taxa in the tree rather than as mere calibrators; it reduces uncertainty on divergence ages."
     },
     {
       "tid": 6,
@@ -946,7 +946,7 @@ QDB_EN[6] = {
         "Extreme cooling, the closure of oceans, and the retreat of shelves"
       ],
       "c": 0,
-      "e": "No single factor explains the Cambrian explosion — the currently favored view is the simultaneous emergence of permissive environmental conditions and genetic and ecological innovations."
+      "e": "No single factor explains the Cambrian explosion: the currently favored view is the simultaneous emergence of permissive environmental conditions and genetic and ecological innovations."
     },
     {
       "tid": 6,
@@ -961,7 +961,7 @@ QDB_EN[6] = {
         "It concerns the growth of an individual, from embryo to adult, studied in the laboratory"
       ],
       "c": 0,
-      "e": "Macroevolution (diversification of body plans, Cope's rule, mass extinctions) operates on timescales (Ma) inaccessible to direct observation — only the fossil record gives access to it."
+      "e": "Macroevolution (diversification of body plans, Cope's rule, mass extinctions) operates on timescales (Ma) inaccessible to direct observation: only the fossil record gives access to it."
     },
     {
       "tid": 6,
@@ -976,7 +976,7 @@ QDB_EN[6] = {
         "The complete functional structure of Early Pleistocene paleo-ecosystems"
       ],
       "c": 1,
-      "e": "Neanderthal aDNA (Pääbo, Nobel Prize 2022) revealed 1-4% Neanderthal introgression in the genome of non-African Homo sapiens — a revolution in our understanding of human evolution."
+      "e": "Neanderthal aDNA (Pääbo, Nobel Prize 2022) revealed 1-4% Neanderthal introgression in the genome of non-African Homo sapiens: a revolution in our understanding of human evolution."
     },
     {
       "tid": 6,
@@ -1006,7 +1006,7 @@ QDB_EN[6] = {
         "The adaptive radiation of mammals after the K-Pg crisis"
       ],
       "c": 3,
-      "e": "The great diversification of mammals (Cenozoic) is the paradigmatic example of post-extinction adaptive radiation — in 65 Ma it produced as much morphological diversity as the preceding 200 Ma of the dinosaur era."
+      "e": "The great diversification of mammals (Cenozoic) is the paradigmatic example of post-extinction adaptive radiation; in 65 Ma it produced as much morphological diversity as the preceding 200 Ma of the dinosaur era."
     },
     {
       "tid": 6,
@@ -1021,7 +1021,7 @@ QDB_EN[6] = {
         "Gradual extinctions do not really exist, all being in fact instantaneous"
       ],
       "c": 2,
-      "e": "The Signor-Lipps effect (1982) is a fundamental bias in paleontology — it makes it difficult to distinguish a truly gradual extinction from a synchronous one that is poorly preserved."
+      "e": "The Signor-Lipps effect (1982) is a fundamental bias in paleontology; it makes it difficult to distinguish a truly gradual extinction from a synchronous one that is poorly preserved."
     },
     {
       "tid": 6,
@@ -1036,7 +1036,7 @@ QDB_EN[6] = {
         "Fossilized proteins, preserved up to ~2 Ma in age"
       ],
       "c": 3,
-      "e": "Paleoproteomics (Welker et al.) has analyzed collagen from Homo antecessor (800 ka) and enamel from Gigantopithecus (~2 Ma) — a revolution for hominin phylogenetics beyond the limit of aDNA. Detail: Fossilized proteins (collagen, tooth enamel), preserved up to ~2 Ma in age."
+      "e": "Paleoproteomics (Welker et al.) has analyzed collagen from Homo antecessor (800 ka) and enamel from Gigantopithecus (~2 Ma); a revolution for hominin phylogenetics beyond the limit of aDNA. Detail: Fossilized proteins (collagen, tooth enamel), preserved up to ~2 Ma in age."
     },
     {
       "tid": 6,

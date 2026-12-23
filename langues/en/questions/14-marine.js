@@ -28,7 +28,7 @@ QDB_EN[14] = {
         "A depth < 200 m, a variable width, and a slope < 0.5°"
       ],
       "c": 3,
-      "e": "The shelf is the submerged extension of the continent — rich in resources (oil, gas, minerals, fisheries), it covers ~8% of the ocean surface. Detail: A depth < 200 m, a variable width (1–1,000 km), and a slope < 0.5°."
+      "e": "The shelf is the submerged extension of the continent: rich in resources (oil, gas, minerals, fisheries), it covers ~8% of the ocean surface. Detail: A depth < 200 m, a variable width (1–1,000 km), and a slope < 0.5°."
     },
     {
       "tid": 14,
@@ -58,7 +58,7 @@ QDB_EN[14] = {
         "About 3.5 g/kg, like slightly mineralized freshwater"
       ],
       "c": 1,
-      "e": "Ocean salinity is nearly constant at 35 g/kg (variations of 33–37 PSU by region) — a balance between river input, precipitation, and evaporation. Detail: About 35 g/kg (35 PSU), the global average ocean value."
+      "e": "Ocean salinity is nearly constant at 35 g/kg (variations of 33–37 PSU by region): a balance between river input, precipitation, and evaporation. Detail: About 35 g/kg (35 PSU), the global average ocean value."
     },
     {
       "tid": 14,
@@ -150,7 +150,7 @@ QDB_EN[14] = {
         "It is the shallowest, confined to the top few meters of the water column"
       ],
       "c": 0,
-      "e": "The ACC (140 Sv = 140 × 10⁶ m³/s) is 100 times greater than all the world's rivers combined — it redistributes heat between the oceans."
+      "e": "The ACC (140 Sv = 140 × 10⁶ m³/s) is 100 times greater than all the world's rivers combined; it redistributes heat between the oceans."
     },
     {
       "tid": 14,
@@ -165,7 +165,7 @@ QDB_EN[14] = {
         "Rounded fluvial gravels and tills"
       ],
       "c": 2,
-      "e": "The CCD (~4.5 km) dissolves carbonates — below it, only radiolarian silica persists. Red clays accumulate in the deepest zones. Detail: Calcareous foraminiferal oozes (above the CCD) and siliceous radiolarian oozes (at greater depth)."
+      "e": "The CCD (~4.5 km) dissolves carbonates: below it, only radiolarian silica persists. Red clays accumulate in the deepest zones. Detail: Calcareous foraminiferal oozes (above the CCD) and siliceous radiolarian oozes (at greater depth)."
     },
     {
       "tid": 14,
@@ -195,7 +195,7 @@ QDB_EN[14] = {
         "Epicontinental seas, too shallow for their formation"
       ],
       "c": 1,
-      "e": "The Clarion-Clipperton Zone (Pacific) holds the largest nodule resources — their exploitation raises major environmental concerns."
+      "e": "The Clarion-Clipperton Zone (Pacific) holds the largest nodule resources; their exploitation raises major environmental concerns."
     },
     {
       "tid": 14,
@@ -210,7 +210,7 @@ QDB_EN[14] = {
         "The winter rise of deep water"
       ],
       "c": 2,
-      "e": "The permanent thermocline (~200–1,000 m) separates warm surface waters from cold deep waters — the seasonal thermocline develops and disappears each year."
+      "e": "The permanent thermocline (~200–1,000 m) separates warm surface waters from cold deep waters; the seasonal thermocline develops and disappears each year."
     },
     {
       "tid": 14,
@@ -240,7 +240,7 @@ QDB_EN[14] = {
         "Earth's rotation and the shape of the coasts"
       ],
       "c": 2,
-      "e": "NADW and AABW sink and feed the global abyssal circulation — disrupted by climate warming, it threatens heat transport to northern Europe."
+      "e": "NADW and AABW sink and feed the global abyssal circulation; disrupted by climate warming, it threatens heat transport to northern Europe."
     },
     {
       "tid": 14,
@@ -255,7 +255,7 @@ QDB_EN[14] = {
         "Coastal winds push surface waters onshore, forcing warm nutrient-poor water downward"
       ],
       "c": 1,
-      "e": "Upwelling zones (Peru, Namibia, California, Morocco) are the most productive — they account for >25% of world fish catches despite covering <1% of the ocean surface. Detail: Coastal winds transport surface waters offshore (Ekman transport), drawing up nutrient-rich deep water."
+      "e": "Upwelling zones (Peru, Namibia, California, Morocco) are the most productive; they account for >25% of world fish catches despite covering <1% of the ocean surface. Detail: Coastal winds transport surface waters offshore (Ekman transport), drawing up nutrient-rich deep water."
     },
     {
       "tid": 14,
@@ -392,7 +392,7 @@ QDB_EN[14] = {
         "Salinity variations, which modify the density and trajectory of currents"
       ],
       "c": 2,
-      "e": "Submarine canyons (e.g., Congo, La Jolla) channel sediments from the shelf to the deep basins — they are the primary pathways for margin-to-basin sediment transfer."
+      "e": "Submarine canyons (e.g., Congo, La Jolla) channel sediments from the shelf to the deep basins; they are the primary pathways for margin-to-basin sediment transfer."
     },
     {
       "tid": 14,
@@ -407,7 +407,7 @@ QDB_EN[14] = {
         "Gravity (lunar tides), magnetic field, solar activity, and atmospheric composition"
       ],
       "c": 0,
-      "e": "Relative sea level can rise even if global eustatic sea level falls (if local subsidence is strong) — crucial for coastal hazard management."
+      "e": "Relative sea level can rise even if global eustatic sea level falls (if local subsidence is strong), crucial for coastal hazard management."
     },
     {
       "tid": 14,
@@ -422,7 +422,7 @@ QDB_EN[14] = {
         "Slow to fast, with distinct morphologies"
       ],
       "c": 3,
-      "e": "Slow ridges have a deep axial valley (rift); fast ridges have a bulging axis without a rift — a fundamental control on morphology and hydrothermal activity. Detail: Slow (1–3 cm/yr, Atlantic Ridge) to fast (8–16 cm/yr, East Pacific Rise), with distinct morphologies."
+      "e": "Slow ridges have a deep axial valley (rift); fast ridges have a bulging axis without a rift: a fundamental control on morphology and hydrothermal activity. Detail: Slow (1–3 cm/yr, Atlantic Ridge) to fast (8–16 cm/yr, East Pacific Rise), with distinct morphologies."
     },
     {
       "tid": 14,
@@ -437,7 +437,7 @@ QDB_EN[14] = {
         "Lithospheric rebound following removal of the ice load"
       ],
       "c": 3,
-      "e": "The melting of the ice sheets (~10 km thick) relieved the asthenospheric mantle, which is slowly rising — Scandinavia is still rising at 8 mm/yr."
+      "e": "The melting of the ice sheets (~10 km thick) relieved the asthenospheric mantle, which is slowly rising: Scandinavia is still rising at 8 mm/yr."
     },
     {
       "tid": 14,
@@ -572,7 +572,7 @@ QDB_EN[14] = {
         "Both result from the horizontal sliding of two plates along a transform fault"
       ],
       "c": 0,
-      "e": "An active margin typically combines a trench, an accretionary wedge, and a volcanic arc, all generated by the subduction of an oceanic plate — unlike passive margins, which are non-seismic and lack active volcanism."
+      "e": "An active margin typically combines a trench, an accretionary wedge, and a volcanic arc, all generated by the subduction of an oceanic plate, unlike passive margins, which are non-seismic and lack active volcanism."
     }
   ],
   "3": [
@@ -634,7 +634,7 @@ QDB_EN[14] = {
         "Hydrostatic pressure, unrelated to topography or water density"
       ],
       "c": 2,
-      "e": "The marine Bouguer anomaly reveals density contrasts in the crust — sedimentary basins (negative anomaly), mafic crust or ophiolites (positive anomaly)."
+      "e": "The marine Bouguer anomaly reveals density contrasts in the crust: sedimentary basins (negative anomaly), mafic crust or ophiolites (positive anomaly)."
     },
     {
       "tid": 14,
@@ -679,7 +679,7 @@ QDB_EN[14] = {
         "Rise of the Moho, linked to generalized crustal thinning across the entire margin"
       ],
       "c": 0,
-      "e": "Pull-apart basins (e.g., the Dead Sea, the Gulf of Corinth) develop at extensional releasing bends of strike-slip faults — with subsidence rates >1 mm/yr."
+      "e": "Pull-apart basins (e.g., the Dead Sea, the Gulf of Corinth) develop at extensional releasing bends of strike-slip faults, with subsidence rates >1 mm/yr."
     },
     {
       "tid": 14,
@@ -694,7 +694,7 @@ QDB_EN[14] = {
         "Light there allows deep photosynthesis"
       ],
       "c": 1,
-      "e": "The SWI hosts the most intense chemical gradients in the ocean — the fluxes of NO₃⁻, PO₄³⁻, NH₄⁺, H₂S, and CH₄ across this interface regulate ocean productivity."
+      "e": "The SWI hosts the most intense chemical gradients in the ocean: the fluxes of NO₃⁻, PO₄³⁻, NH₄⁺, H₂S, and CH₄ across this interface regulate ocean productivity."
     },
     {
       "tid": 14,
@@ -709,7 +709,7 @@ QDB_EN[14] = {
         "Increase ocean salinity, with the formation of offshore salt deposits"
       ],
       "c": 0,
-      "e": "The debate between catastrophic release (the clathrate gun hypothesis) and gradual release remains open — current measured fluxes are low but could accelerate nonlinearly."
+      "e": "The debate between catastrophic release (the clathrate gun hypothesis) and gradual release remains open: current measured fluxes are low but could accelerate nonlinearly."
     },
     {
       "tid": 14,
@@ -724,7 +724,7 @@ QDB_EN[14] = {
         "Crystal size in the rock, indicative of the cooling rate of the associated magma"
       ],
       "c": 1,
-      "e": "OIB (e.g., Hawaii, Réunion, Iceland) have isotopic and geochemical signatures distinct from MORB — they sample a deeper, enriched mantle (plume), not depleted by oceanic crust extraction."
+      "e": "OIB (e.g., Hawaii, Réunion, Iceland) have isotopic and geochemical signatures distinct from MORB; they sample a deeper, enriched mantle (plume), not depleted by oceanic crust extraction."
     },
     {
       "uid": "en-14-061",
@@ -876,7 +876,7 @@ QDB_EN[14] = {
         "Tidal range and coastal-current direction"
       ],
       "c": 2,
-      "e": "Dynamic topography (mantle upwelling) can vary by ±1 km — it biases reconstructions of sea level and the geomorphology of margins."
+      "e": "Dynamic topography (mantle upwelling) can vary by ±1 km; it biases reconstructions of sea level and the geomorphology of margins."
     },
     {
       "tid": 14,
@@ -891,7 +891,7 @@ QDB_EN[14] = {
         "That MORB and OIB come from the same source, with an identical degree of melting from one site to another"
       ],
       "c": 1,
-      "e": "Mantle heterogeneity (HIMU, EM1, EM2, DMM, FOZO reservoirs) is mapped through the Sr-Nd-Pb-Hf isotopes of basalts — a record of crustal recycling over billions of years."
+      "e": "Mantle heterogeneity (HIMU, EM1, EM2, DMM, FOZO reservoirs) is mapped through the Sr-Nd-Pb-Hf isotopes of basalts: a record of crustal recycling over billions of years."
     },
     {
       "tid": 14,
@@ -936,7 +936,7 @@ QDB_EN[14] = {
         "The absence of fine-scale thermohaline circulation, a phenomenon limited to the largest ocean basins"
       ],
       "c": 0,
-      "e": "Mesoscale eddies play a major role in meridional heat transport (a substantial share depending on the region, particularly in the Southern Ocean) — their numerical resolution has transformed our understanding of ocean mixing and transport. Detail: A major role of mesoscale eddies (10–300 km) in the transport of heat and organic matter."
+      "e": "Mesoscale eddies play a major role in meridional heat transport (a substantial share depending on the region, particularly in the Southern Ocean); their numerical resolution has transformed our understanding of ocean mixing and transport. Detail: A major role of mesoscale eddies (10–300 km) in the transport of heat and organic matter."
     },
     {
       "tid": 14,

@@ -10,7 +10,7 @@ QDB[16] = {
         "~500 000 ans, en utilisant des techniques d'enrichissement isotopique préalable"
       ],
       "c": 2,
-      "e": "La demi-vie du ¹⁴C est ~5 730 ans — après 8–10 demi-vies (~50 ka), le signal est inférieur à la limite de détection des spectromètres AMS. Précision : ~50 000 ans (après, la teneur en ¹⁴C est trop faible pour être mesurée précisément)."
+      "e": "La demi-vie du ¹⁴C est ~5 730 ans ; après 8–10 demi-vies (~50 ka), le signal est inférieur à la limite de détection des spectromètres AMS. Précision : ~50 000 ans (après, la teneur en ¹⁴C est trop faible pour être mesurée précisément)."
     },
     {
       "uid": "fr-16-003",
@@ -422,7 +422,7 @@ QDB[16] = {
         "⁸⁷Sr se désintègre en ⁸⁷Rb avec une période de ~5 730 ans, permettant de dater les sols récents"
       ],
       "c": 1,
-      "e": "La géochronologie Rb-Sr (isochrone) date les roches de quelques millions à >4 Ga — elle donne aussi des informations sur l'évolution du manteau via ⁸⁷Sr/⁸⁶Sr. Précision : ⁸⁷Rb se désintègre en ⁸⁷Sr avec une période de ~49 Ga, permettant de dater les roches riches en Rb (granites, pegmatites, micas)."
+      "e": "La géochronologie Rb-Sr (isochrone) date les roches de quelques millions à >4 Ga ; elle donne aussi des informations sur l'évolution du manteau via ⁸⁷Sr/⁸⁶Sr. Précision : ⁸⁷Rb se désintègre en ⁸⁷Sr avec une période de ~49 Ga, permettant de dater les roches riches en Rb (granites, pegmatites, micas)."
     },
     {
       "uid": "fr-16-032",
@@ -458,7 +458,7 @@ QDB[16] = {
         "La solubilité des minéraux en fonction de la température du système hydrothermal considéré"
       ],
       "c": 2,
-      "e": "Les diagrammes Eh-pH définissent les conditions de stabilité des oxydes/hydroxydes (Fe, Mn, S, As) — essentiels pour prédire le comportement des polluants."
+      "e": "Les diagrammes Eh-pH définissent les conditions de stabilité des oxydes/hydroxydes (Fe, Mn, S, As), essentiels pour prédire le comportement des polluants."
     },
     {
       "uid": "fr-16-035",
@@ -530,7 +530,7 @@ QDB[16] = {
         "Un profil identique à celui du shale moyen (PAAS), sans fractionnement océanique ni anomalie de cérium"
       ],
       "c": 2,
-      "e": "Les REE en eau de mer tracent les sources (terrigènes, hydrothermaux), les processus biogéochimiques (scavenging) et les échanges eau-sédiment — traceurs de paléocirculation océanique."
+      "e": "Les REE en eau de mer tracent les sources (terrigènes, hydrothermaux), les processus biogéochimiques (scavenging) et les échanges eau-sédiment, traceurs de paléocirculation océanique."
     }
   ],
   "3": [
@@ -664,7 +664,7 @@ QDB[16] = {
         "La demi-vie de ²³⁸U est extrêmement courte comparée à l'âge des plus anciennes roches terrestres connues"
       ],
       "c": 2,
-      "e": "La haute température de fermeture du zircon (>900°C) préserve le système U-Pb même lors de métamorphismes granulitiques — permettant de dater des événements à >4 Ga."
+      "e": "La haute température de fermeture du zircon (>900°C) préserve le système U-Pb même lors de métamorphismes granulitiques, permettant de dater des événements à >4 Ga."
     },
     {
       "uid": "fr-16-052",
@@ -724,7 +724,7 @@ QDB[16] = {
         "Les isotopes stables présents dans les eaux, sans considération de leur spéciation chimique associée"
       ],
       "c": 0,
-      "e": "PHREEQC (USGS) est le logiciel standard de spéciation hydrochimique — utilisé pour modéliser la dissolution/précipitation de minéraux, le transport réactif et la contamination."
+      "e": "PHREEQC (USGS) est le logiciel standard de spéciation hydrochimique : utilisé pour modéliser la dissolution/précipitation de minéraux, le transport réactif et la contamination."
     },
     {
       "uid": "fr-16-057",
@@ -736,7 +736,7 @@ QDB[16] = {
         "Des éléments redox et les rapports soufre/carbone"
       ],
       "c": 3,
-      "e": "Mo et V s'enrichissent en conditions euxiniques (H₂S + anoxique) par 10–1000× vs eaux oxiques — traceurs puissants de l'oxydo-réduction paléo-océanique."
+      "e": "Mo et V s'enrichissent en conditions euxiniques (H₂S + anoxique) par 10–1000× vs eaux oxiques, traceurs puissants de l'oxydo-réduction paléo-océanique."
     },
     {
       "uid": "fr-16-058",
@@ -930,7 +930,7 @@ QDB[16] = {
         "Si la composition de la late veneer est identique à celle du manteau lunaire échantillonné par Apollo"
       ],
       "c": 2,
-      "e": "Le modèle standard prédit un manteau appauvri en PGE lors de la ségrégation du noyau — l'excès observé nécessite 0,5% de masse de chondrites ajoutées tardivement."
+      "e": "Le modèle standard prédit un manteau appauvri en PGE lors de la ségrégation du noyau : l'excès observé nécessite 0,5% de masse de chondrites ajoutées tardivement."
     },
     {
       "uid": "fr-16-074",
@@ -954,7 +954,7 @@ QDB[16] = {
         "Les cycles saisonniers, la météo et les échanges entre villes"
       ],
       "c": 1,
-      "e": "GEOCARB III intègre l'altération silicatée, le volcanisme, l'évolution végétale et la tectonique — chaque paramètre génère des incertitudes majeures sur les reconstructions de CO₂."
+      "e": "GEOCARB III intègre l'altération silicatée, le volcanisme, l'évolution végétale et la tectonique : chaque paramètre génère des incertitudes majeures sur les reconstructions de CO₂."
     },
     {
       "uid": "fr-16-076",
@@ -1002,7 +1002,7 @@ QDB[16] = {
         "La réouverture possible du système"
       ],
       "c": 3,
-      "e": "Les isochrones Sm-Nd peuvent être perturbées par l'altération, le métamorphisme et les biais d'échantillonnage — à interpréter avec précaution en contexte fortement métamorphisé."
+      "e": "Les isochrones Sm-Nd peuvent être perturbées par l'altération, le métamorphisme et les biais d'échantillonnage, à interpréter avec précaution en contexte fortement métamorphisé."
     },
     {
       "uid": "fr-16-080",
@@ -1014,7 +1014,7 @@ QDB[16] = {
         "Une même source pour les MORB et les basaltes d’îles"
       ],
       "c": 1,
-      "e": "L'hétérogénéité du manteau (réservoirs HIMU, EM1, EM2, DMM, FOZO) est cartographiée via les isotopes Sr-Nd-Pb-Hf des basaltes — mémoire du recyclage de la croûte sur des milliards d'années."
+      "e": "L'hétérogénéité du manteau (réservoirs HIMU, EM1, EM2, DMM, FOZO) est cartographiée via les isotopes Sr-Nd-Pb-Hf des basaltes, mémoire du recyclage de la croûte sur des milliards d'années."
     }
   ]
 };

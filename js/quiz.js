@@ -13,6 +13,8 @@ function startLevel(tid, lvl) {
   state.cur.done = false;
   state.cur.missed = [];
   state.cur.qs = getQ(tid, lvl, 10).map(shuffleOptions);
+  state.last = { tid, lvl };
+  save();
   if (!state.cur.qs.length) {
     document.getElementById("q-area").innerHTML =
       '<p style="color:var(--muted);font-style:italic">Pas de questions pour ce niveau. Essayez un autre niveau.</p>';
@@ -76,9 +78,9 @@ function renderQ() {
     if (remaining <= 3 && qs.length > 3) {
       goalHint.style.display = "block";
       goalHint.textContent =
-        remaining === 1
-          ? "🏁 Dernière question !"
-          : `Plus que ${remaining} questions !`;
+        state.lang === "en"
+          ? remaining === 1 ? "Last question!" : `Only ${remaining} questions left!`
+          : remaining === 1 ? "Dernière question !" : `Plus que ${remaining} questions !`;
     } else {
       goalHint.style.display = "none";
     }
@@ -134,13 +136,13 @@ function answer(chosen) {
     if (i === correct) {
       b.classList.add("correct");
       if (oltr) oltr.innerHTML += ' <span aria-hidden="true">✓</span>';
-      b.setAttribute("aria-label", b.textContent.trim() + (en ? " — correct answer" : " — bonne réponse"));
+      b.setAttribute("aria-label", b.textContent.trim() + (en ? ", correct answer" : ", bonne réponse"));
     } else if (i === chosen && !isRight) {
       b.classList.add("wrong");
       if (oltr) oltr.innerHTML += ' <span aria-hidden="true">✗</span>';
       b.setAttribute(
         "aria-label",
-        b.textContent.trim() + (en ? " — your answer, incorrect" : " — réponse choisie, incorrecte"),
+        b.textContent.trim() + (en ? ", your answer, incorrect" : ", réponse choisie, incorrecte"),
       );
     }
   });
@@ -180,8 +182,8 @@ function answer(chosen) {
   document.getElementById("next-btn").style.display = "";
   const previousSM2 = q.uid && state.sm2[q.uid];
   recordAnswer(q, chosen, isRight);
-  if (isRight && state.cur.mode === "errors") removeError(q);
-  if (isRight && previousSM2?.due <= Date.now() && state.cur.mode === "sm2")
+  if (isRight && (state.cur.mode === "errors" || q.fromErrors)) removeError(q);
+  if (isRight && previousSM2?.due <= Date.now() && ["sm2", "session"].includes(state.cur.mode))
     renderSM2Rating(q, previousSM2);
   document.getElementById("live-sc").textContent = state.cur.score;
   document.getElementById("live-tot").textContent = idx + 1;
@@ -214,6 +216,10 @@ function showResults() {
   state.cur.done = true;
   stopExamTimer();
   if (state.cur.mode === "exam") gradeExam();
+  if (state.cur.mode === "session") {
+    state.session = dayKey();
+    save();
+  }
   document.getElementById("q-area").style.display = "none";
   const { score, qs, tid, lvl, mode } = state.cur;
   const total = qs.length;
@@ -371,6 +377,7 @@ function renderResultButtons(pct) {
     if (lvl < 4 && pct < 70) steps.push(next);
   }
   if (tid < 0 && mode === "micro") steps.push([en ? "3 more questions" : "3 autres questions", startMicroQuiz, "express"]);
+  if (mode === "session") steps.push([en ? "Another session" : "Une autre séance", startSession, "daily"]);
   if (tid < 0 && mode === "express") steps.push([en ? "Another round" : "Une autre série", startExpress, "express"]);
   if (tid >= 0) steps.push([themeCareersLabel(tid), () => goThemeCareers(tid), "career"]);
   steps.push([en ? "Home" : "Accueil", () => go("home"), "home"]);

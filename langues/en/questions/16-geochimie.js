@@ -13,7 +13,7 @@ QDB_EN[16] = {
         "~500,000 years, using prior isotopic enrichment techniques"
       ],
       "c": 2,
-      "e": "The half-life of ¹⁴C is ~5,730 years — after 8–10 half-lives (~50 ka), the signal falls below the detection limit of AMS spectrometers. Detail: ~50,000 years (beyond which the ¹⁴C content is too low to measure precisely)."
+      "e": "The half-life of ¹⁴C is ~5,730 years: after 8–10 half-lives (~50 ka), the signal falls below the detection limit of AMS spectrometers. Detail: ~50,000 years (beyond which the ¹⁴C content is too low to measure precisely)."
     },
     {
       "uid": "en-16-041",
@@ -320,7 +320,7 @@ QDB_EN[16] = {
         "⁸⁷Sr decays to ⁸⁷Rb with a half-life of ~5,730 years, making it possible to date recent soils"
       ],
       "c": 1,
-      "e": "Rb-Sr geochronology (isochrons) dates rocks from a few million years to > 4 Ga — it also informs on mantle evolution via ⁸⁷Sr/⁸⁶Sr. Detail: ⁸⁷Rb decays to ⁸⁷Sr with a half-life of ~49 Ga, allowing Rb-rich rocks (granites, pegmatites, micas) to be dated."
+      "e": "Rb-Sr geochronology (isochrons) dates rocks from a few million years to > 4 Ga; it also informs on mantle evolution via ⁸⁷Sr/⁸⁶Sr. Detail: ⁸⁷Rb decays to ⁸⁷Sr with a half-life of ~49 Ga, allowing Rb-rich rocks (granites, pegmatites, micas) to be dated."
     },
     {
       "tid": 16,
@@ -380,7 +380,7 @@ QDB_EN[16] = {
         "Mineral solubility as a function of temperature in the hydrothermal system considered"
       ],
       "c": 2,
-      "e": "Eh-pH diagrams define the stability conditions of oxides/hydroxides (Fe, Mn, S, As) — essential for predicting pollutant behavior."
+      "e": "Eh-pH diagrams define the stability conditions of oxides/hydroxides (Fe, Mn, S, As), essential for predicting pollutant behavior."
     },
     {
       "tid": 16,
@@ -607,7 +607,7 @@ QDB_EN[16] = {
         "The half-life of ²³⁸U is extremely short compared to the age of the oldest known terrestrial rocks"
       ],
       "c": 2,
-      "e": "Zircon's high closure temperature (>900°C) preserves the U-Pb system even through granulite-facies metamorphism — enabling dating of events older than 4 Ga."
+      "e": "Zircon's high closure temperature (>900°C) preserves the U-Pb system even through granulite-facies metamorphism, enabling dating of events older than 4 Ga."
     },
     {
       "tid": 16,
@@ -667,7 +667,7 @@ QDB_EN[16] = {
         "Stable isotopes present in water, without considering their chemical speciation"
       ],
       "c": 0,
-      "e": "PHREEQC (USGS) is the standard hydrochemical speciation software — used to model mineral dissolution/precipitation, reactive transport, and contamination."
+      "e": "PHREEQC (USGS) is the standard hydrochemical speciation software, used to model mineral dissolution/precipitation, reactive transport, and contamination."
     },
     {
       "tid": 16,
@@ -682,7 +682,7 @@ QDB_EN[16] = {
         "Redox elements and sulfur/carbon ratios"
       ],
       "c": 3,
-      "e": "Mo and V become enriched 10–1000× relative to oxic waters under euxinic (H₂S + anoxic) conditions — powerful tracers of paleo-oceanic redox state."
+      "e": "Mo and V become enriched 10–1000× relative to oxic waters under euxinic (H₂S + anoxic) conditions, powerful tracers of paleo-oceanic redox state."
     },
     {
       "tid": 16,
@@ -757,7 +757,7 @@ QDB_EN[16] = {
         "Patterns identical to those of average shale (PAAS)"
       ],
       "c": 2,
-      "e": "REE in seawater trace sources (terrigenous, hydrothermal), biogeochemical processes (scavenging), and water-sediment exchange — tracers of paleocirculation."
+      "e": "REE in seawater trace sources (terrigenous, hydrothermal), biogeochemical processes (scavenging), and water-sediment exchange, tracers of paleocirculation."
     },
     {
       "tid": 16,
@@ -909,7 +909,7 @@ QDB_EN[16] = {
         "Whether the composition of the late veneer is identical to that of the lunar mantle sampled by Apollo"
       ],
       "c": 2,
-      "e": "The standard model predicts a PGE-depleted mantle from core segregation — the observed excess requires 0.5% by mass of chondritic material added late."
+      "e": "The standard model predicts a PGE-depleted mantle from core segregation: the observed excess requires 0.5% by mass of chondritic material added late."
     },
     {
       "tid": 16,
@@ -939,7 +939,7 @@ QDB_EN[16] = {
         "Seasonal cycles, weather and urban exchanges"
       ],
       "c": 1,
-      "e": "GEOCARB III integrates silicate weathering, volcanism, vegetation evolution, and tectonics — each parameter introduces major uncertainty into CO₂ reconstructions."
+      "e": "GEOCARB III integrates silicate weathering, volcanism, vegetation evolution, and tectonics; each parameter introduces major uncertainty into CO₂ reconstructions."
     },
     {
       "tid": 16,
@@ -999,7 +999,7 @@ QDB_EN[16] = {
         "The possible mobility of Sm and Nd during metamorphism, which can disturb isochrons"
       ],
       "c": 3,
-      "e": "Sm-Nd isochrons can be disturbed by alteration, metamorphism, and sampling bias — they must be interpreted cautiously in strongly metamorphosed settings."
+      "e": "Sm-Nd isochrons can be disturbed by alteration, metamorphism, and sampling bias; they must be interpreted cautiously in strongly metamorphosed settings."
     },
     {
       "tid": 16,
@@ -1014,7 +1014,7 @@ QDB_EN[16] = {
         "A common source for MORB and ocean island basalts"
       ],
       "c": 1,
-      "e": "Mantle heterogeneity (HIMU, EM1, EM2, DMM, FOZO reservoirs) is mapped through Sr-Nd-Pb-Hf isotopes in basalts — a memory of crustal recycling over billions of years."
+      "e": "Mantle heterogeneity (HIMU, EM1, EM2, DMM, FOZO reservoirs) is mapped through Sr-Nd-Pb-Hf isotopes in basalts: a memory of crustal recycling over billions of years."
     },
     {
       "uid": "en-16-071",

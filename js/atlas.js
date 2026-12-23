@@ -201,7 +201,7 @@ function renderAtlas(kind) {
     dialog.querySelector("h3").textContent = items.length===2 ? tr("Comparaison","Comparison") : tr("Identification","Identification");
     dialog.querySelector(".atlas-data").innerHTML =
       `<div class="atlas-pair">${items.map(e=>`<div><div class="atlas-art">${illustration(e)}</div><h4>${e.name}</h4><small>${e.group}</small></div>`).join("")}</div>`+
-      labels.map((label,i)=>`<section><b>${label}</b><div class="atlas-pair">${items.map(e=>`<p>${e.values[i] ?? "—"}</p>`).join("")}</div></section>`).join("")+
+      labels.map((label,i)=>`<section><b>${label}</b><div class="atlas-pair">${items.map(e=>`<p>${e.values[i] ?? "–"}</p>`).join("")}</div></section>`).join("")+
       `<button class="atlas-course">${tr("Voir la fiche de cours","Open course sheet")} →</button>`;
     dialog.querySelector(".atlas-course").onclick = () => {
       dialog.close();
@@ -324,7 +324,7 @@ function renderAtlas(kind) {
     attempts.forEach(attempt => {
       const row = document.createElement("button");
       row.textContent = (attempt.correct ? "✓ " : "✗ ") + attempt.target.name +
-        (attempt.correct ? "" : " — " + tr("Ta réponse", "Your answer") + " · " + attempt.chosen.name);
+        (attempt.correct ? "" : " · " + tr("Ta réponse", "Your answer") + " · " + attempt.chosen.name);
       row.onclick = () => inspect([attempt.target]);
       list.append(row);
     });

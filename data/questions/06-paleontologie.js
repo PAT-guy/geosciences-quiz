@@ -130,7 +130,7 @@ QDB[6] = {
         "Avoir une coquille épaisse, un mode de vie fixé et une préférence marquée pour les fonds rocheux"
       ],
       "c": 1,
-      "e": "Les ammonites, foraminifères planctoniques et graptolites sont d'excellents fossiles stratigraphiques — ils évoluent rapidement, sont abondants et ont une distribution mondiale."
+      "e": "Les ammonites, foraminifères planctoniques et graptolites sont d'excellents fossiles stratigraphiques ; ils évoluent rapidement, sont abondants et ont une distribution mondiale."
     },
     {
       "uid": "fr-06-012",
@@ -154,7 +154,7 @@ QDB[6] = {
         "Les squelettes fossiles de poissons : écailles, otolithes, dents et vertèbres"
       ],
       "c": 0,
-      "e": "Les ichnofossiles sont souvent préservés là où les corps ne le sont pas — ils révèlent le comportement (locomotion, prédation, terricole) des organismes."
+      "e": "Les ichnofossiles sont souvent préservés là où les corps ne le sont pas ; ils révèlent le comportement (locomotion, prédation, terricole) des organismes."
     },
     {
       "uid": "fr-06-014",
@@ -190,7 +190,7 @@ QDB[6] = {
         "Les lignées évolutives tendent à produire des individus de plus grande taille au cours du temps"
       ],
       "c": 3,
-      "e": "La règle de Cope (1887) est observée dans de nombreuses lignées (équidés, cétacés, proboscidiens) mais n'est pas universelle — les extinctions favorisent souvent les formes plus petites."
+      "e": "La règle de Cope (1887) est observée dans de nombreuses lignées (équidés, cétacés, proboscidiens) mais n'est pas universelle : les extinctions favorisent souvent les formes plus petites."
     },
     {
       "uid": "fr-06-017",
@@ -214,7 +214,7 @@ QDB[6] = {
         "Des traces d’activité telles que terriers, pistes et coprolithes"
       ],
       "c": 0,
-      "e": "Les foraminifères planctoniques (0,1–2 mm) sont les outils biostratigraphiques principaux du Mésozoïque-Cénozoïque marin — leur zonation permet une résolution < 1 Ma."
+      "e": "Les foraminifères planctoniques (0,1–2 mm) sont les outils biostratigraphiques principaux du Mésozoïque-Cénozoïque marin ; leur zonation permet une résolution < 1 Ma."
     },
     {
       "uid": "fr-06-019",
@@ -226,7 +226,7 @@ QDB[6] = {
         "Une couche riche en fossiles remaniés d’âges différents"
       ],
       "c": 1,
-      "e": "Les Lagerstätten révèlent une biodiversité invisible dans les gisements ordinaires — le Burgess Shale a transformé notre compréhension de la faune cambrienne (Conway Morris, Gould). Précision : Une conservation exceptionnelle de tissus mous et d'organismes entiers (Burgess Shale, Solnhofen)."
+      "e": "Les Lagerstätten révèlent une biodiversité invisible dans les gisements ordinaires : le Burgess Shale a transformé notre compréhension de la faune cambrienne (Conway Morris, Gould). Précision : Une conservation exceptionnelle de tissus mous et d'organismes entiers (Burgess Shale, Solnhofen)."
     }
   ],
   "1": [
@@ -360,7 +360,7 @@ QDB[6] = {
         "Les caractères dérivés partagés (synapomorphies), définissant des clades monophylétiques"
       ],
       "c": 3,
-      "e": "La cladistique révolutionne la systématique — elle remplace la taxonomie traditionnelle par des arbres phylogénétiques basés sur des matrices de caractères morphologiques ou moléculaires."
+      "e": "La cladistique révolutionne la systématique : elle remplace la taxonomie traditionnelle par des arbres phylogénétiques basés sur des matrices de caractères morphologiques ou moléculaires."
     },
     {
       "uid": "fr-06-031",
@@ -384,7 +384,7 @@ QDB[6] = {
         "Le début exclusif des vertébrés, sans diversification des autres embranchements"
       ],
       "c": 2,
-      "e": "Le Burgess Shale (Colombie-Britannique) et Chengjiang (Yunnan, Chine) révèlent la diversité remarquable de la faune cambrienne — arthropodes, échinodermes, chordés basaux et formes problématiques."
+      "e": "Le Burgess Shale (Colombie-Britannique) et Chengjiang (Yunnan, Chine) révèlent la diversité remarquable de la faune cambrienne : arthropodes, échinodermes, chordés basaux et formes problématiques."
     },
     {
       "uid": "fr-06-033",
@@ -396,7 +396,7 @@ QDB[6] = {
         "Elles survivent identiquement dans tous les environnements marins et continentaux"
       ],
       "c": 1,
-      "e": "Les zones d'ammonites permettent une résolution stratigraphique < 1 Ma dans le Jurassique et le Crétacé — elles sont l'ossature de la biostratigraphie mésozoïque mondiale. Précision : Elles évoluent très rapidement (nouvelles espèces tous les ~0,5-2 Ma) et ont une distribution mondiale."
+      "e": "Les zones d'ammonites permettent une résolution stratigraphique < 1 Ma dans le Jurassique et le Crétacé ; elles sont l'ossature de la biostratigraphie mésozoïque mondiale. Précision : Elles évoluent très rapidement (nouvelles espèces tous les ~0,5-2 Ma) et ont une distribution mondiale."
     },
     {
       "uid": "fr-06-034",
@@ -408,7 +408,7 @@ QDB[6] = {
         "Une question de couleur : les organismes sombres résistent mieux au rayonnement solaire"
       ],
       "c": 0,
-      "e": "À la K-Pg : les oiseaux (theropodes) survivent, les pterosaures disparaissent. Les mammifères nocturnes survivent, les grands reptiles disparaissent — la sélectivité dépend de la nature de la perturbation."
+      "e": "À la K-Pg : les oiseaux (theropodes) survivent, les pterosaures disparaissent. Les mammifères nocturnes survivent, les grands reptiles disparaissent : la sélectivité dépend de la nature de la perturbation."
     },
     {
       "uid": "fr-06-035",
@@ -420,7 +420,7 @@ QDB[6] = {
         "Estimer la température de l’eau, en comparant la taille moyenne des coquilles de chaque groupe"
       ],
       "c": 2,
-      "e": "La biostratigraphie intégrée multi-groupes (foraminifères planctoniques + nannofossiles calcaires) donne une résolution de ~200 000 ans dans le Cénozoïque marin — standard des forages IODP."
+      "e": "La biostratigraphie intégrée multi-groupes (foraminifères planctoniques + nannofossiles calcaires) donne une résolution de ~200 000 ans dans le Cénozoïque marin, standard des forages IODP."
     },
     {
       "uid": "fr-06-036",
@@ -432,7 +432,7 @@ QDB[6] = {
         "Ce sont des invertébrés marins pourvus d'un test calcaire perforé et cloisonné"
       ],
       "c": 0,
-      "e": "Les conodontes (petits éléments phosphatés de vertébrés primitifs) sont les fossiles stratigraphiques dominants du Paléozoïque-Trias marin — leur alterabilité thermique (CAI) est aussi un géothermomètre."
+      "e": "Les conodontes (petits éléments phosphatés de vertébrés primitifs) sont les fossiles stratigraphiques dominants du Paléozoïque-Trias marin ; leur alterabilité thermique (CAI) est aussi un géothermomètre."
     },
     {
       "uid": "fr-06-037",
@@ -444,7 +444,7 @@ QDB[6] = {
         "Les organismes à parties dures des milieux marins peu profonds"
       ],
       "c": 3,
-      "e": "Ces biais taphonomiques (Signor-Lipps effect, pull of the recent) déforment notre perception de la biodiversité passée — la diversité réelle paléozoïque était probablement bien supérieure au registre."
+      "e": "Ces biais taphonomiques (Signor-Lipps effect, pull of the recent) déforment notre perception de la biodiversité passée : la diversité réelle paléozoïque était probablement bien supérieure au registre."
     },
     {
       "uid": "fr-06-038",
@@ -468,7 +468,7 @@ QDB[6] = {
         "La diversification d’une lignée dans différentes niches écologiques"
       ],
       "c": 3,
-      "e": "La radiation adaptative est souvent déclenchée par la colonisation d'un nouveau territoire (archipels, après extinctions) qui libère des niches écologiques — Darwin l'a observée chez les pinsons des Galapagos."
+      "e": "La radiation adaptative est souvent déclenchée par la colonisation d'un nouveau territoire (archipels, après extinctions) qui libère des niches écologiques : Darwin l'a observée chez les pinsons des Galapagos."
     }
   ],
   "2": [
@@ -614,7 +614,7 @@ QDB[6] = {
         "L'intégration de l'incertitude des arbres et la calibration temporelle par des fossiles datés"
       ],
       "c": 3,
-      "e": "L'approche bayésienne donne des probabilités postérieures sur les clades et les âges de divergence — essentielle pour les analyses Total Evidence Dating combinant morphologie et génétique."
+      "e": "L'approche bayésienne donne des probabilités postérieures sur les clades et les âges de divergence, essentielle pour les analyses Total Evidence Dating combinant morphologie et génétique."
     },
     {
       "uid": "fr-06-052",
@@ -626,7 +626,7 @@ QDB[6] = {
         "La ressemblance acquise par deux lignées éloignées vivant dans un même milieu"
       ],
       "c": 0,
-      "e": "L'effet Lazare (Jablonski, 1986) explique des distributions stratigraphiques discontinues — il souligne les biais de préservation et l'incomplétude du registre fossile."
+      "e": "L'effet Lazare (Jablonski, 1986) explique des distributions stratigraphiques discontinues : il souligne les biais de préservation et l'incomplétude du registre fossile."
     },
     {
       "uid": "fr-06-053",
@@ -686,7 +686,7 @@ QDB[6] = {
         "Leur présence dans les tourbes en fait des repères des dépôts continentaux"
       ],
       "c": 2,
-      "e": "Les coccolithes (2–20 µm) sont observés au MEB et au microscope optique polarisé — les zones de Martini et Okada-Bukry structurent la biostratigraphie du Cénozoïque marin."
+      "e": "Les coccolithes (2–20 µm) sont observés au MEB et au microscope optique polarisé : les zones de Martini et Okada-Bukry structurent la biostratigraphie du Cénozoïque marin."
     },
     {
       "uid": "fr-06-058",
@@ -698,7 +698,7 @@ QDB[6] = {
         "Sa durée prolongée et ses cibles préférentielles : récifs coralliens, trilobites, nautiloïdes"
       ],
       "c": 3,
-      "e": "L'extinction du Frasnien-Famennien (~374 Ma) a détruit les récifs coralliens pendant ~30 Ma — les causes proposées incluent volcanisme (LIP Viluy), refroidissement climatique et anoxie marine. Précision : Sa durée prolongée (~20 Ma) et ses cibles préférentielles : récifs coralliens, trilobites, nautiloïdes."
+      "e": "L'extinction du Frasnien-Famennien (~374 Ma) a détruit les récifs coralliens pendant ~30 Ma : les causes proposées incluent volcanisme (LIP Viluy), refroidissement climatique et anoxie marine. Précision : Sa durée prolongée (~20 Ma) et ses cibles préférentielles : récifs coralliens, trilobites, nautiloïdes."
     },
     {
       "uid": "fr-06-059",
@@ -722,7 +722,7 @@ QDB[6] = {
         "Les datations radiochronologiques précises des couches contenant les fossiles"
       ],
       "c": 0,
-      "e": "Le δ¹⁵N s'enrichit de ~3‰ par niveau trophique — cette méthode, couplée aux traces de morsures et aux coprolithes, permet de reconstituer les chaînes alimentaires des écosystèmes anciens."
+      "e": "Le δ¹⁵N s'enrichit de ~3‰ par niveau trophique : cette méthode, couplée aux traces de morsures et aux coprolithes, permet de reconstituer les chaînes alimentaires des écosystèmes anciens."
     }
   ],
   "3": [
@@ -736,7 +736,7 @@ QDB[6] = {
         "La croissance osseuse, les anneaux dentaires et la température corporelle estimée"
       ],
       "c": 1,
-      "e": "Le TED (tip dating ou tip-and-node dating) intègre les fossiles comme terminaux dans l'arbre plutôt que comme simples calibrateurs — il réduit l'incertitude sur les âges de divergence."
+      "e": "Le TED (tip dating ou tip-and-node dating) intègre les fossiles comme terminaux dans l'arbre plutôt que comme simples calibrateurs : il réduit l'incertitude sur les âges de divergence."
     },
     {
       "uid": "fr-06-062",
@@ -760,7 +760,7 @@ QDB[6] = {
         "Un refroidissement extrême, la fermeture des océans et le recul des plateformes"
       ],
       "c": 0,
-      "e": "Aucun facteur seul n'explique l'explosion du Cambrien — c'est l'émergence simultanée de conditions environnementales permissives et d'innovations génétiques et écologiques qui est retenue."
+      "e": "Aucun facteur seul n'explique l'explosion du Cambrien : c'est l'émergence simultanée de conditions environnementales permissives et d'innovations génétiques et écologiques qui est retenue."
     },
     {
       "uid": "fr-06-064",
@@ -772,7 +772,7 @@ QDB[6] = {
         "Elle concerne la croissance d’un individu, de l’embryon à l’adulte, étudiée en laboratoire"
       ],
       "c": 0,
-      "e": "La macroévolution (diversification des plans d'organisation, règle de Cope, extinctions de masse) opère à des échelles de temps (Ma) inaccessibles à l'observation directe — seul le registre fossile y donne accès."
+      "e": "La macroévolution (diversification des plans d'organisation, règle de Cope, extinctions de masse) opère à des échelles de temps (Ma) inaccessibles à l'observation directe : seul le registre fossile y donne accès."
     },
     {
       "uid": "fr-06-065",
@@ -784,7 +784,7 @@ QDB[6] = {
         "La structure fonctionnelle complète des paléo-écosystèmes du Pléistocène ancien"
       ],
       "c": 1,
-      "e": "L'aDNA de Néandertal (Pääbo, Nobel 2022) a révélé 1–4% d'introgression néandertalienne dans le génome des Homo sapiens non-africains — révolution dans notre compréhension de l'évolution humaine."
+      "e": "L'aDNA de Néandertal (Pääbo, Nobel 2022) a révélé 1–4% d'introgression néandertalienne dans le génome des Homo sapiens non-africains, révolution dans notre compréhension de l'évolution humaine."
     },
     {
       "uid": "fr-06-066",
@@ -808,7 +808,7 @@ QDB[6] = {
         "La radiation adaptative des mammifères après la crise K-Pg"
       ],
       "c": 3,
-      "e": "La grande diversification des mammifères (Cénozoïque) est l'exemple paradigmatique de radiation adaptative post-extinction — elle a produit en 65 Ma autant de diversité morphologique que les 200 Ma précédents de l'ère des dinosaures."
+      "e": "La grande diversification des mammifères (Cénozoïque) est l'exemple paradigmatique de radiation adaptative post-extinction ; elle a produit en 65 Ma autant de diversité morphologique que les 200 Ma précédents de l'ère des dinosaures."
     },
     {
       "uid": "fr-06-068",
@@ -820,7 +820,7 @@ QDB[6] = {
         "Les extinctions graduelles n'existent pas réellement, toutes étant en fait instantanées"
       ],
       "c": 2,
-      "e": "L'effet Signor-Lipps (1982) est un biais fondamental de la paléontologie — il rend difficile de distinguer une extinction réellement graduelle d'une extinction synchrone mal préservée."
+      "e": "L'effet Signor-Lipps (1982) est un biais fondamental de la paléontologie : il rend difficile de distinguer une extinction réellement graduelle d'une extinction synchrone mal préservée."
     },
     {
       "uid": "fr-06-069",
@@ -832,7 +832,7 @@ QDB[6] = {
         "Protéines fossilisées, préservées jusqu'à ~2 Ma d'ancienneté"
       ],
       "c": 3,
-      "e": "La paléoprotéomique (Welker et al.) a analysé le collagène de Homo antecessor (800 ka) et l'émail de Gigantopithecus (~2 Ma) — révolution pour la phylogénétique des hominines au-delà de la limite de l'aDNA. Précision : Protéines fossilisées (collagène, émail dentaire), préservées jusqu'à ~2 Ma d'ancienneté."
+      "e": "La paléoprotéomique (Welker et al.) a analysé le collagène de Homo antecessor (800 ka) et l'émail de Gigantopithecus (~2 Ma) ; révolution pour la phylogénétique des hominines au-delà de la limite de l'aDNA. Précision : Protéines fossilisées (collagène, émail dentaire), préservées jusqu'à ~2 Ma d'ancienneté."
     },
     {
       "uid": "fr-06-070",

@@ -130,7 +130,7 @@ QDB[5] = {
         "La nappe libre contient une eau douce récente et la nappe captive une eau salée ancienne, piégée lors du dépôt des sédiments"
       ],
       "c": 2,
-      "e": "Dans un aquifère captif, le niveau piézométrique monte au-dessus du toit de l'aquifère — un forage artésien jaillit spontanément si ce niveau dépasse la surface."
+      "e": "Dans un aquifère captif, le niveau piézométrique monte au-dessus du toit de l'aquifère : un forage artésien jaillit spontanément si ce niveau dépasse la surface."
     },
     {
       "uid": "fr-05-012",
@@ -142,7 +142,7 @@ QDB[5] = {
         "Q = K × i × A, avec K la conductivité hydraulique, i le gradient hydraulique et A la section de l'écoulement"
       ],
       "c": 3,
-      "e": "La loi de Darcy est le fondement de l'hydrogéologie quantitative — K (m/s) varie de 10⁻¹² (argile) à 10⁻¹ m/s (gravier)."
+      "e": "La loi de Darcy est le fondement de l'hydrogéologie quantitative ; K (m/s) varie de 10⁻¹² (argile) à 10⁻¹ m/s (gravier)."
     },
     {
       "uid": "fr-05-013",
@@ -166,7 +166,7 @@ QDB[5] = {
         "L’âge de l’eau et la température de recharge de l’aquifère, à partir du rabattement"
       ],
       "c": 2,
-      "e": "L'interprétation par la méthode de Theis ou Cooper-Jacob donne T (m²/s) et S (sans dimension) — paramètres fondamentaux pour calculer les rabattements et les zones de capture."
+      "e": "L'interprétation par la méthode de Theis ou Cooper-Jacob donne T (m²/s) et S (sans dimension), paramètres fondamentaux pour calculer les rabattements et les zones de capture."
     },
     {
       "uid": "fr-05-015",
@@ -202,7 +202,7 @@ QDB[5] = {
         "Une carte de la qualité chimique de l'eau, établie à partir d'analyses physico-chimiques"
       ],
       "c": 1,
-      "e": "Les courbes isopièzes (équipotentielles) sont perpendiculaires aux lignes d'écoulement si l'aquifère est isotrope — le gradient hydraulique i = ΔH/ΔL indique la pente de la nappe."
+      "e": "Les courbes isopièzes (équipotentielles) sont perpendiculaires aux lignes d'écoulement si l'aquifère est isotrope : le gradient hydraulique i = ΔH/ΔL indique la pente de la nappe."
     },
     {
       "uid": "fr-05-018",
@@ -214,7 +214,7 @@ QDB[5] = {
         "Il renferme une eau fossile du Crétacé, protégée des nitrates et exploitée comme réserve de secours nationale"
       ],
       "c": 0,
-      "e": "La craie (Crétacé supérieur) est un aquifère majeur du Bassin Parisien — sa perméabilité de fracture le rend productif mais vulnérable aux nitrates et pesticides agricoles."
+      "e": "La craie (Crétacé supérieur) est un aquifère majeur du Bassin Parisien : sa perméabilité de fracture le rend productif mais vulnérable aux nitrates et pesticides agricoles."
     },
     {
       "uid": "fr-05-019",
@@ -432,7 +432,7 @@ QDB[5] = {
         "L’équation de transport des solutés dans la zone non saturée, par une solution analytique"
       ],
       "c": 0,
-      "e": "MODFLOW (1984, révisé régulièrement) est le code de simulation d'écoulement souterrain le plus utilisé mondialement — il peut être couplé à MT3D pour le transport de soluté."
+      "e": "MODFLOW (1984, révisé régulièrement) est le code de simulation d'écoulement souterrain le plus utilisé mondialement ; il peut être couplé à MT3D pour le transport de soluté."
     },
     {
       "uid": "fr-05-037",
@@ -444,7 +444,7 @@ QDB[5] = {
         "Réduire volontairement la transmissivité des aquifères pour limiter les prélèvements"
       ],
       "c": 1,
-      "e": "Les techniques MAR (Managed Aquifer Recharge) incluent l'infiltration par bassins, l'injection par puits et les planchers perméables — utilisées en Inde, Espagne, USA, Israël."
+      "e": "Les techniques MAR (Managed Aquifer Recharge) incluent l'infiltration par bassins, l'injection par puits et les planchers perméables : utilisées en Inde, Espagne, USA, Israël."
     },
     {
       "uid": "fr-05-038",
@@ -662,7 +662,7 @@ QDB[5] = {
         "Identifier précisément les contaminants organiques dissous dans les eaux prélevées"
       ],
       "c": 2,
-      "e": "Les eaux météoriques s'alignent sur la GMWL de Craig (1961). Les eaux évaporées s'écartent vers des δ¹⁸O plus élevés — outil fondamental pour tracer les mélanges et identifier les sources."
+      "e": "Les eaux météoriques s'alignent sur la GMWL de Craig (1961). Les eaux évaporées s'écartent vers des δ¹⁸O plus élevés, outil fondamental pour tracer les mélanges et identifier les sources."
     },
     {
       "uid": "fr-05-056",
@@ -686,7 +686,7 @@ QDB[5] = {
         "La capillarité de l'eau dans des tubes cylindriques rigides de rayon uniforme"
       ],
       "c": 0,
-      "e": "L'équation de Richards est fortement non-linéaire — sa résolution numérique (HYDRUS, Feflow) est coûteuse. Les modèles conceptuels simplifiés (GR, réservoir) sont préférés à l'échelle bassin."
+      "e": "L'équation de Richards est fortement non-linéaire ; sa résolution numérique (HYDRUS, Feflow) est coûteuse. Les modèles conceptuels simplifiés (GR, réservoir) sont préférés à l'échelle bassin."
     },
     {
       "uid": "fr-05-058",
@@ -710,7 +710,7 @@ QDB[5] = {
         "Des liquides denses migrent en profondeur et entretiennent la contamination"
       ],
       "c": 3,
-      "e": "Les DNAPL forment des réservoirs résiduels dans les zones de faible perméabilité — leur dissolution lente alimente la nappe pendant des décennies. Les techniques d'assainissement (ISCO, biostimulation) sont limitées en efficacité."
+      "e": "Les DNAPL forment des réservoirs résiduels dans les zones de faible perméabilité : leur dissolution lente alimente la nappe pendant des décennies. Les techniques d'assainissement (ISCO, biostimulation) sont limitées en efficacité."
     },
     {
       "uid": "fr-05-084",

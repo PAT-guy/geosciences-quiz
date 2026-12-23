@@ -29,7 +29,7 @@ var CAREER_QUIZ_V2 = {
       dims: ["terrain", "bureau"],
       opts: [
         {
-          txt: "Je pars quand même — la météo, c'est pas ma priorité",
+          txt: "Je pars quand même : la météo, c'est pas ma priorité",
           scores: [10, 1],
         },
         {
@@ -41,7 +41,7 @@ var CAREER_QUIZ_V2 = {
           scores: [5, 6],
         },
         {
-          txt: "Je réorganise en fonction — s'adapter, c'est le métier",
+          txt: "Je réorganise en fonction : s'adapter, c'est le métier",
           scores: [5, 5],
         },
       ],
@@ -75,16 +75,16 @@ var CAREER_QUIZ_V2 = {
       dims: ["terrain", "bureau"],
       opts: [
         {
-          txt: "Le terrain, sans hésiter — les rapports, c'est la corvée",
+          txt: "Le terrain, sans hésiter : les rapports, c'est la corvée",
           scores: [10, 2],
         },
         {
-          txt: "Le rapport — structurer une analyse me passionne",
+          txt: "Le rapport : structurer une analyse me passionne",
           scores: [2, 10],
         },
         { txt: "Les deux m'attirent selon le moment", scores: [6, 6] },
         {
-          txt: "Dépend du sujet — certains rapports sont vraiment intéressants",
+          txt: "Dépend du sujet : certains rapports sont vraiment intéressants",
           scores: [4, 7],
         },
       ],
@@ -95,7 +95,7 @@ var CAREER_QUIZ_V2 = {
       dims: ["certitude", "exploration"],
       opts: [
         {
-          txt: "De l'excitation — l'incertitude, c'est la richesse de la géologie",
+          txt: "De l'excitation : l'incertitude, c'est la richesse de la géologie",
           scores: [2, 10],
         },
         {
@@ -161,7 +161,7 @@ var CAREER_QUIZ_V2 = {
       dims: ["certitude", "exploration"],
       opts: [
         {
-          txt: "C'est frustrant mais c'est le jeu — ça forge l'expérience",
+          txt: "C'est frustrant mais c'est le jeu, ça forge l'expérience",
           scores: [3, 9],
         },
         {
@@ -188,11 +188,11 @@ var CAREER_QUIZ_V2 = {
           scores: [10],
         },
         {
-          txt: "Régulièrement mais pas tout le temps — je travaille seul aussi",
+          txt: "Régulièrement mais pas tout le temps : je travaille seul aussi",
           scores: [6],
         },
         {
-          txt: "Peu — je préfère me concentrer sur mes données et mon travail",
+          txt: "Peu : je préfère me concentrer sur mes données et mon travail",
           scores: [2],
         },
         {
@@ -219,7 +219,7 @@ var CAREER_QUIZ_V2 = {
           scores: [3],
         },
         {
-          txt: "Je lui envoie un lien ou un doc — je ne suis pas prof",
+          txt: "Je lui envoie un lien ou un doc : je ne suis pas prof",
           scores: [1],
         },
       ],
@@ -230,7 +230,7 @@ var CAREER_QUIZ_V2 = {
       dims: ["contact"],
       opts: [
         {
-          txt: "C'est une de mes motivations profondes — la transmission m'anime",
+          txt: "C'est une de mes motivations profondes : la transmission m'anime",
           scores: [10],
         },
         {
@@ -253,7 +253,7 @@ var CAREER_QUIZ_V2 = {
       dims: ["mobilite"],
       opts: [
         {
-          txt: "C'est exactement ce que je cherche — l'aventure est une motivation",
+          txt: "C'est exactement ce que je cherche : l'aventure est une motivation",
           scores: [10],
         },
         {
@@ -265,7 +265,7 @@ var CAREER_QUIZ_V2 = {
           scores: [3],
         },
         {
-          txt: "Non — ma vie personnelle et ma stabilité géographique sont prioritaires",
+          txt: "Non : ma vie personnelle et ma stabilité géographique sont prioritaires",
           scores: [1],
         },
       ],
@@ -276,7 +276,7 @@ var CAREER_QUIZ_V2 = {
       dims: ["mobilite"],
       opts: [
         {
-          txt: "Je postule sans hésiter — c'est une opportunité que je ne rate pas",
+          txt: "Je postule sans hésiter : c'est une opportunité que je ne rate pas",
           scores: [10],
         },
         {
@@ -288,7 +288,7 @@ var CAREER_QUIZ_V2 = {
           scores: [4],
         },
         {
-          txt: "Je ne postule pas — l'expatriation n'entre pas dans mon projet de vie",
+          txt: "Je ne postule pas : l'expatriation n'entre pas dans mon projet de vie",
           scores: [1],
         },
       ],
@@ -299,12 +299,12 @@ var CAREER_QUIZ_V2 = {
       dims: ["mobilite"],
       opts: [
         {
-          txt: "Un mode de vie que je trouve attractif — immersion totale puis vrai repos",
+          txt: "Un mode de vie que je trouve attractif, immersion totale puis vrai repos",
           scores: [10],
         },
         { txt: "Acceptable si la rémunération compense bien", scores: [6] },
         {
-          txt: "Difficile à envisager sur la durée — besoin d'un rythme plus régulier",
+          txt: "Difficile à envisager sur la durée, besoin d'un rythme plus régulier",
           scores: [3],
         },
         { txt: "Incompatible avec ma vie personnelle", scores: [1] },
@@ -385,19 +385,19 @@ var CAREER_QUIZ_V2 = {
       dims: ["terrain", "bureau", "labo", "exploration"],
       opts: [
         {
-          txt: "Lire dans les roches l'histoire de la Terre — c'est du déchiffrement",
+          txt: "Lire dans les roches l'histoire de la Terre : c'est du déchiffrement",
           scores: [6, 3, 5, 8],
         },
         {
-          txt: "La modélisation numérique — donner des chiffres à des processus complexes",
+          txt: "La modélisation numérique : donner des chiffres à des processus complexes",
           scores: [1, 9, 3, 5],
         },
         {
-          txt: "L'exploration — chercher ce qui n'a pas encore été trouvé",
+          txt: "L'exploration : chercher ce qui n'a pas encore été trouvé",
           scores: [7, 2, 2, 10],
         },
         {
-          txt: "L'application — résoudre un problème concret qui a un impact immédiat",
+          txt: "L'application : résoudre un problème concret qui a un impact immédiat",
           scores: [4, 6, 3, 5],
         },
       ],
@@ -448,19 +448,19 @@ var CAREER_QUIZ_V2 = {
       dims: ["terrain", "bureau", "labo", "contact", "impact"],
       opts: [
         {
-          txt: "Hydrogéologie — l'eau souterraine, c'est vital et passionnant",
+          txt: "Hydrogéologie : l'eau souterraine, c'est vital et passionnant",
           scores: [6, 6, 3, 6, 9],
         },
         {
-          txt: "Exploration minière ou pétrolière — trouver des ressources",
+          txt: "Exploration minière ou pétrolière : trouver des ressources",
           scores: [7, 5, 2, 4, 5],
         },
         {
-          txt: "Géotechnique / risques — construire sur un sol sûr, protéger les gens",
+          txt: "Géotechnique / risques : construire sur un sol sûr, protéger les gens",
           scores: [6, 6, 2, 7, 8],
         },
         {
-          txt: "Recherche / pétrologie / géochimie — comprendre les processus profonds",
+          txt: "Recherche / pétrologie / géochimie : comprendre les processus profonds",
           scores: [3, 5, 8, 4, 5],
         },
       ],
@@ -494,19 +494,19 @@ var CAREER_QUIZ_V2 = {
       dims: ["certitude", "exploration", "contact", "mobilite"],
       opts: [
         {
-          txt: "Expert technique reconnu dans mon domaine — être la référence",
+          txt: "Expert technique reconnu dans mon domaine : être la référence",
           scores: [7, 5, 3, 4],
         },
         {
-          txt: "Entrepreneur / consultant — créer de la valeur avec mon expertise",
+          txt: "Entrepreneur / consultant : créer de la valeur avec mon expertise",
           scores: [4, 8, 5, 7],
         },
         {
-          txt: "Manager d'une équipe pluridisciplinaire — faire grandir les autres",
+          txt: "Manager d'une équipe pluridisciplinaire : faire grandir les autres",
           scores: [8, 3, 9, 3],
         },
         {
-          txt: "Chercheur — repousser les frontières de la connaissance",
+          txt: "Chercheur : repousser les frontières de la connaissance",
           scores: [3, 10, 4, 5],
         },
       ],
@@ -540,15 +540,15 @@ var CAREER_QUIZ_V2 = {
       dims: ["exploration", "certitude", "impact"],
       opts: [
         {
-          txt: "En surface — affleurement, cartographie, ce qu'on voit",
+          txt: "En surface : affleurement, cartographie, ce qu'on voit",
           scores: [3, 7, 6],
         },
         {
-          txt: "Les premiers mètres à quelques centaines — fondations, aquifères, SSP",
+          txt: "Les premiers mètres à quelques centaines : fondations, aquifères, SSP",
           scores: [4, 8, 8],
         },
         {
-          txt: "Quelques kilomètres — réservoirs, géothermie profonde, ressources",
+          txt: "Quelques kilomètres : réservoirs, géothermie profonde, ressources",
           scores: [9, 4, 7],
         },
         {
@@ -563,7 +563,7 @@ var CAREER_QUIZ_V2 = {
       dims: ["bureau", "certitude", "exploration"],
       opts: [
         {
-          txt: "J'adore — lire le sous-sol comme un livre, c'est fascinant",
+          txt: "J'adore : lire le sous-sol comme un livre, c'est fascinant",
           scores: [8, 5, 9],
         },
         {
@@ -586,19 +586,19 @@ var CAREER_QUIZ_V2 = {
       dims: ["terrain", "mobilite", "certitude", "exploration"],
       opts: [
         {
-          txt: "Le géologue de puits — je suis là 24h/24 sur le site",
+          txt: "Le géologue de puits : je suis là 24h/24 sur le site",
           scores: [9, 9, 5, 7],
         },
         {
-          txt: "L'ingénieur réservoir — j'interprète les données depuis le bureau",
+          txt: "L'ingénieur réservoir : j'interprète les données depuis le bureau",
           scores: [2, 3, 8, 5],
         },
         {
-          txt: "Le géophysicien — j'ai conçu le programme sismique en amont",
+          txt: "Le géophysicien : j'ai conçu le programme sismique en amont",
           scores: [3, 4, 7, 6],
         },
         {
-          txt: "Le géologue de surface — j'ai fourni le modèle structural de départ",
+          txt: "Le géologue de surface : j'ai fourni le modèle structural de départ",
           scores: [6, 5, 5, 7],
         },
       ],

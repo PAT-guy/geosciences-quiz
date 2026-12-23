@@ -23,7 +23,7 @@ window.COURSES_EN = [
                   "The inner core"
                 ],
                 "c": 2,
-                "e": "The outer core (2,900–5,100 km) is liquid — the movements of molten metal generate the Earth's magnetic field."
+                "e": "The outer core (2,900–5,100 km) is liquid; the movements of molten metal generate the Earth's magnetic field."
               },
               {
                 "q": "The thickness of oceanic crust is approximately:",
@@ -70,7 +70,7 @@ window.COURSES_EN = [
                   "The plates move apart",
                   "One plate sinks beneath the other (subduction)",
                   "The plates slide laterally past each other",
-                  "Nothing — plate boundaries are fixed"
+                  "Nothing: plate boundaries are fixed"
                 ],
                 "c": 1,
                 "e": "At a subduction zone, the (denser) oceanic plate sinks beneath the continental plate, generating volcanoes and earthquakes."
@@ -84,13 +84,13 @@ window.COURSES_EN = [
                   "10 m per century"
                 ],
                 "c": 1,
-                "e": "Plates move at 1 to 20 cm/year — comparable to the growth rate of your fingernails. Over 50 Ma, the Atlantic has widened by ~1,000 km."
+                "e": "Plates move at 1 to 20 cm/year, comparable to the growth rate of your fingernails. Over 50 Ma, the Atlantic has widened by ~1,000 km."
               }
             ]
           },
           {
             "title": "Earthquakes: measuring and locating tremors",
-            "content": "An earthquake suddenly releases the energy built up by friction between two rock blocks along a <strong>fault</strong>. The starting point of the rupture, at depth, is the <strong>hypocenter</strong> (or focus); its vertical projection at the surface is the <strong>epicenter</strong>. Seismographs record two main families of waves: <strong>P waves</strong> (compression, the fastest, travel through solids and liquids) and <strong>S waves</strong> (shear, slower, blocked by liquids). <strong>Magnitude</strong> measures the energy released at the source; <strong>intensity</strong> describes the damage felt at a given location — two complementary but distinct scales.",
+            "content": "An earthquake suddenly releases the energy built up by friction between two rock blocks along a <strong>fault</strong>. The starting point of the rupture, at depth, is the <strong>hypocenter</strong> (or focus); its vertical projection at the surface is the <strong>epicenter</strong>. Seismographs record two main families of waves: <strong>P waves</strong> (compression, the fastest, travel through solids and liquids) and <strong>S waves</strong> (shear, slower, blocked by liquids). <strong>Magnitude</strong> measures the energy released at the source; <strong>intensity</strong> describes the damage felt at a given location, two complementary but distinct scales.",
             "quiz": [
               {
                 "q": "What is the difference between an earthquake's hypocenter and epicenter?",
@@ -109,17 +109,17 @@ window.COURSES_EN = [
                   "The P wave",
                   "The S wave",
                   "Both P and S waves",
-                  "Neither — both travel through it"
+                  "Neither; both travel through it"
                 ],
                 "c": 1,
-                "e": "S waves (shear waves) cannot travel through liquids, unlike P waves (compression waves) — this was key evidence that the outer core is liquid."
+                "e": "S waves (shear waves) cannot travel through liquids, unlike P waves (compression waves): this was key evidence that the outer core is liquid."
               },
               {
                 "q": "What does an earthquake's magnitude measure, as opposed to its intensity?",
                 "opts": [
                   "The energy released at the source, while intensity describes locally felt damage",
                   "The locally felt damage, while intensity measures the energy at the source",
-                  "The same thing — they are synonyms",
+                  "The same thing; they are synonyms",
                   "Only the depth of the focus"
                 ],
                 "c": 0,
@@ -213,7 +213,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Divergent boundaries: mid-ocean ridges and continental rifting",
-            "content": "At <strong>divergent boundaries</strong>, two plates pull apart and the mantle rises to fill the gap, partially melting by decompression. On the ocean floor, this process forms the <strong>mid-ocean ridges</strong>, an underwater mountain chain over 60,000 km long where new basaltic oceanic crust is born. On a continent, thinning of the lithosphere creates a <strong>continental rift</strong> (such as the East African Rift): the crust stretches and collapses into blocks along normal faults, and if extension continues, an ocean can eventually open — this is how oceans are born, in a cycle that can take tens of millions of years.",
+            "content": "At <strong>divergent boundaries</strong>, two plates pull apart and the mantle rises to fill the gap, partially melting by decompression. On the ocean floor, this process forms the <strong>mid-ocean ridges</strong>, an underwater mountain chain over 60,000 km long where new basaltic oceanic crust is born. On a continent, thinning of the lithosphere creates a <strong>continental rift</strong> (such as the East African Rift): the crust stretches and collapses into blocks along normal faults, and if extension continues, an ocean can eventually open; this is how oceans are born, in a cycle that can take tens of millions of years.",
             "quiz": [
               {
                 "q": "What happens at a mid-ocean ridge?",
@@ -252,7 +252,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Earthquakes: From Fault to Seismogram",
-            "content": "An earthquake originates in the <strong>brittle lithosphere</strong> when tectonic stress exceeds rock strength. The rupture releases elastic energy as <strong>seismic waves</strong>. The <strong>focus</strong> (hypocenter) is the point of rupture at depth; the <strong>epicenter</strong> is the point on the surface directly above it. <strong>P</strong> waves (primary, compressional) arrive first; <strong>S</strong> waves (secondary, shear) follow. Magnitude (Mw) measures the energy released — each unit represents ~30× more energy.",
+            "content": "An earthquake originates in the <strong>brittle lithosphere</strong> when tectonic stress exceeds rock strength. The rupture releases elastic energy as <strong>seismic waves</strong>. The <strong>focus</strong> (hypocenter) is the point of rupture at depth; the <strong>epicenter</strong> is the point on the surface directly above it. <strong>P</strong> waves (primary, compressional) arrive first; <strong>S</strong> waves (secondary, shear) follow. Magnitude (Mw) measures the energy released; each unit represents ~30× more energy.",
             "quiz": [
               {
                 "q": "Which seismic wave arrives first at the recording station?",
@@ -375,7 +375,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Major orogenic cycles: from collision to erosion",
-            "content": "An <strong>orogeny</strong> (mountain-building event) most often results from the closing of an ocean followed by the collision of two continental masses, as in the Himalayas (India-Asia collision) or the Alps. The crust, too buoyant to subduct, thickens by stacking thrust sheets, folds, and metamorphoses at depth. This crustal shortening raises relief that is then attacked by <strong>erosion</strong>: the full orogenic cycle — collision, thickening, exhumation by erosion, and isostatic rebound — spans tens to about a hundred million years. <strong>Isostatic rebound</strong> illustrates the equilibrium of the lithosphere, which \"floats\" on the asthenosphere: as a range is lightened by erosion, it partially rises again, like an iceberg emerging further when unloaded.",
+            "content": "An <strong>orogeny</strong> (mountain-building event) most often results from the closing of an ocean followed by the collision of two continental masses, as in the Himalayas (India-Asia collision) or the Alps. The crust, too buoyant to subduct, thickens by stacking thrust sheets, folds, and metamorphoses at depth. This crustal shortening raises relief that is then attacked by <strong>erosion</strong>: the full orogenic cycle (collision, thickening, exhumation by erosion, and isostatic rebound) spans tens to about a hundred million years. <strong>Isostatic rebound</strong> illustrates the equilibrium of the lithosphere, which \"floats\" on the asthenosphere: as a range is lightened by erosion, it partially rises again, like an iceberg emerging further when unloaded.",
             "quiz": [
               {
                 "q": "Why does continental crust generally not subduct during a collision?",
@@ -425,7 +425,7 @@ window.COURSES_EN = [
                   "10³⁵ Pa·s"
                 ],
                 "c": 2,
-                "e": "10²¹ Pa·s — millions of trillions of times more viscous than water. This is what allows the mantle to be solid in the short term but flow over millions of years."
+                "e": "10²¹ Pa·s, millions of trillions of times more viscous than water. This is what allows the mantle to be solid in the short term but flow over millions of years."
               },
               {
                 "q": "Where do mantle plumes originate from?",
@@ -447,7 +447,7 @@ window.COURSES_EN = [
                   "~3,500°C (close to the core)"
                 ],
                 "c": 2,
-                "e": "Tp is the temperature the material would have at the surface without adiabatic cooling. Plumes (~1,500°C) are hotter than normal mantle (~1,350°C) — so they melt more easily."
+                "e": "Tp is the temperature the material would have at the surface without adiabatic cooling. Plumes (~1,500°C) are hotter than normal mantle (~1,350°C), so they melt more easily."
               }
             ]
           }
@@ -468,7 +468,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "The 3 Main Rock Families",
-            "content": "Every rock belongs to one of these 3 families. <strong>Igneous rocks</strong> form by the cooling of magma — plutonic at depth (granite, gabbro) or volcanic at the surface (basalt, rhyolite). <strong>Sedimentary rocks</strong> result from the accumulation of sediment (sandstone, limestone, clay, coal). <strong>Metamorphic rocks</strong> are older rocks transformed by heat and pressure (schist, gneiss, marble). These families transform into one another: this is the <strong>rock cycle</strong>.",
+            "content": "Every rock belongs to one of these 3 families. <strong>Igneous rocks</strong> form by the cooling of magma: plutonic at depth (granite, gabbro) or volcanic at the surface (basalt, rhyolite). <strong>Sedimentary rocks</strong> result from the accumulation of sediment (sandstone, limestone, clay, coal). <strong>Metamorphic rocks</strong> are older rocks transformed by heat and pressure (schist, gneiss, marble). These families transform into one another: this is the <strong>rock cycle</strong>.",
             "quiz": [
               {
                 "q": "Granite is a rock that is:",
@@ -479,7 +479,7 @@ window.COURSES_EN = [
                   "Surface volcanic"
                 ],
                 "c": 2,
-                "e": "Granite crystallizes slowly at depth (over millions of years) — its large, visible crystals distinguish it from fine-textured volcanic rocks."
+                "e": "Granite crystallizes slowly at depth (over millions of years); its large, visible crystals distinguish it from fine-textured volcanic rocks."
               },
               {
                 "q": "Where does limestone come from?",
@@ -529,7 +529,7 @@ window.COURSES_EN = [
                   "Nesosilicates"
                 ],
                 "c": 2,
-                "e": "Phyllosilicates (micas, chlorite, clays) have a sheet structure of SiO₄ tetrahedra that gives them perfect basal cleavage — they easily split into thin flakes."
+                "e": "Phyllosilicates (micas, chlorite, clays) have a sheet structure of SiO₄ tetrahedra that gives them perfect basal cleavage; they easily split into thin flakes."
               },
               {
                 "q": "Quartz has a hardness of 7 on the Mohs scale. It is therefore scratched by:",
@@ -546,7 +546,7 @@ window.COURSES_EN = [
           },
           {
             "title": "The Rock Cycle: From Melting to Sedimentation",
-            "content": "No rock is permanent — all of them evolve within the <strong>rock cycle</strong>, a continuous process spanning tens to hundreds of millions of years. <br><br><strong>Magmatism:</strong> Partial melting of the mantle (or the lower crust) generates a magma. This magma can crystallize slowly at depth → <em>plutonic rock</em> with large crystals (granite: quartz + feldspar + mica), or rise rapidly to the surface → <em>volcanic rock</em> with small crystals or a glassy texture (basalt: pyroxene + olivine + plagioclase). <br><br><strong>Weathering and sedimentation:</strong> Rocks exposed at the surface break down through mechanical weathering (freeze-thaw, thermal expansion) and chemical weathering (hydrolysis of feldspars → clays + ions). Particles are transported by rivers, wind, or ice, and deposited in basins (seas, lakes, deltas). <em>Diagenesis</em> consolidates them: compaction + cementation = sedimentary rock. <br><br><strong>Metamorphism:</strong> burial increases P and T → solid-state recrystallization. Each mineral assemblage defines a <em>metamorphic facies</em>: greenschist (200–400°C), amphibolite (500–650°C), granulite (>700°C), blueschist (high P – subduction). Partial melting of metamorphic rocks (anatexis) closes the cycle by regenerating a magma.",
+            "content": "No rock is permanent: all of them evolve within the <strong>rock cycle</strong>, a continuous process spanning tens to hundreds of millions of years. <br><br><strong>Magmatism:</strong> Partial melting of the mantle (or the lower crust) generates a magma. This magma can crystallize slowly at depth → <em>plutonic rock</em> with large crystals (granite: quartz + feldspar + mica), or rise rapidly to the surface → <em>volcanic rock</em> with small crystals or a glassy texture (basalt: pyroxene + olivine + plagioclase). <br><br><strong>Weathering and sedimentation:</strong> Rocks exposed at the surface break down through mechanical weathering (freeze-thaw, thermal expansion) and chemical weathering (hydrolysis of feldspars → clays + ions). Particles are transported by rivers, wind, or ice, and deposited in basins (seas, lakes, deltas). <em>Diagenesis</em> consolidates them: compaction + cementation = sedimentary rock. <br><br><strong>Metamorphism:</strong> burial increases P and T → solid-state recrystallization. Each mineral assemblage defines a <em>metamorphic facies</em>: greenschist (200–400°C), amphibolite (500–650°C), granulite (>700°C), blueschist (high P – subduction). Partial melting of metamorphic rocks (anatexis) closes the cycle by regenerating a magma.",
             "quiz": [
               {
                 "q": "Diagenesis transforms sediment into rock through:",
@@ -579,7 +579,7 @@ window.COURSES_EN = [
                   "The chemical weathering of feldspars"
                 ],
                 "c": 1,
-                "e": "Anatexis is the partial melting of a metamorphic rock at high temperature (>650°C), which produces migmatites — mixed rocks with a granitic leucosome (melt) and a dark residual melanosome."
+                "e": "Anatexis is the partial melting of a metamorphic rock at high temperature (>650°C), which produces migmatites, mixed rocks with a granitic leucosome (melt) and a dark residual melanosome."
               }
             ]
           },
@@ -607,7 +607,7 @@ window.COURSES_EN = [
                   "An exclusively sedimentary origin"
                 ],
                 "c": 1,
-                "e": "Mafic rocks are dark and rich in iron (Fe) and magnesium (Mg) — hence the name, a contraction of 'MAgnesium' and 'Ferric'."
+                "e": "Mafic rocks are dark and rich in iron (Fe) and magnesium (Mg), hence the name, a contraction of 'MAgnesium' and 'Ferric'."
               },
               {
                 "q": "Which volcanic equivalent corresponds to gabbro (a mafic plutonic rock)?",
@@ -758,7 +758,7 @@ window.COURSES_EN = [
                   "Gneiss"
                 ],
                 "c": 2,
-                "e": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂ — effervescence is characteristic of carbonates (limestone, dolomite). Quick and reliable in the field."
+                "e": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂: effervescence is characteristic of carbonates (limestone, dolomite). Quick and reliable in the field."
               },
               {
                 "q": "A mineral that scratches glass has a hardness of:",
@@ -870,7 +870,7 @@ window.COURSES_EN = [
           },
           {
             "title": "The QAPF classification and magmatic series",
-            "content": "The <strong>QAPF diagram</strong> (Quartz, Alkali feldspar, Plagioclase, Feldspathoids) is the IUGS reference tool for classifying and naming a coarse-grained igneous rock from the modal proportions of its light-colored minerals. It distinguishes, for example, a granite (rich in quartz and alkali feldspar) from a syenite (poor in quartz, rich in alkali feldspar) or a diorite (dominated by plagioclase). Beyond classification, <strong>magmatic series</strong> — tholeiitic, calc-alkaline, alkaline — group rock suites linked by a shared parent magma evolving through fractional crystallization or crustal contamination; identifying them, via diagrams such as AFM or TAS, directly informs the geodynamic setting of formation (ridge, volcanic arc, intraplate hotspot).",
+            "content": "The <strong>QAPF diagram</strong> (Quartz, Alkali feldspar, Plagioclase, Feldspathoids) is the IUGS reference tool for classifying and naming a coarse-grained igneous rock from the modal proportions of its light-colored minerals. It distinguishes, for example, a granite (rich in quartz and alkali feldspar) from a syenite (poor in quartz, rich in alkali feldspar) or a diorite (dominated by plagioclase). Beyond classification, <strong>magmatic series</strong> (tholeiitic, calc-alkaline, alkaline) group rock suites linked by a shared parent magma evolving through fractional crystallization or crustal contamination; identifying them, via diagrams such as AFM or TAS, directly informs the geodynamic setting of formation (ridge, volcanic arc, intraplate hotspot).",
             "quiz": [
               {
                 "q": "What is the QAPF classification of an igneous rock based on?",
@@ -909,7 +909,7 @@ window.COURSES_EN = [
           },
           {
             "title": "QAPF Classification and Thermodynamics",
-            "content": "The <strong>QAPF</strong> classification (Streckeisen) classifies plutonic rocks according to the modal proportions of Quartz (Q), Alkali Feldspar (A), Plagioclase (P), and Feldspathoid (F). Bowen's reaction series predicts the order of crystallization: olivine → pyroxene → amphibole → biotite (discontinuous series) and An100 → Ab100 (plagioclases, continuous series). <strong>Oxygen fugacity</strong> fO₂ controls the Fe²⁺/Fe³⁺ ratio and the crystallization of oxides. A basalt's liquidus temperature (~1,200°C) is ~400°C higher than a granite's (~800°C) because basalts have lower SiO₂ contents — the less polymerized silicate network lowers viscosity and the solidus.",
+            "content": "The <strong>QAPF</strong> classification (Streckeisen) classifies plutonic rocks according to the modal proportions of Quartz (Q), Alkali Feldspar (A), Plagioclase (P), and Feldspathoid (F). Bowen's reaction series predicts the order of crystallization: olivine → pyroxene → amphibole → biotite (discontinuous series) and An100 → Ab100 (plagioclases, continuous series). <strong>Oxygen fugacity</strong> fO₂ controls the Fe²⁺/Fe³⁺ ratio and the crystallization of oxides. A basalt's liquidus temperature (~1,200°C) is ~400°C higher than a granite's (~800°C) because basalts have lower SiO₂ contents; the less polymerized silicate network lowers viscosity and the solidus.",
             "quiz": [
               {
                 "q": "A granite contains >35% modal quartz and A/(A+P) > 0.65. What is it called in the QAPF classification?",
@@ -931,7 +931,7 @@ window.COURSES_EN = [
                   "It becomes enriched in silica during crystallization"
                 ],
                 "c": 1,
-                "e": "Bowen's discontinuous series is an order of thermal crystallization — olivine crystallizes above 1,600°C, biotite around 700°C."
+                "e": "Bowen's discontinuous series is an order of thermal crystallization: olivine crystallizes above 1,600°C, biotite around 700°C."
               },
               {
                 "q": "Why are basalts less viscous than rhyolites?",
@@ -996,7 +996,7 @@ window.COURSES_EN = [
                   "Volcanoes always form at mountain summits"
                 ],
                 "c": 1,
-                "e": "This fundamental principle (Steno, 1669) is the basis of relative stratigraphy — unless the sequence has been tectonically overturned."
+                "e": "This fundamental principle (Steno, 1669) is the basis of relative stratigraphy, unless the sequence has been tectonically overturned."
               }
             ]
           },
@@ -1032,7 +1032,7 @@ window.COURSES_EN = [
                   "The Precambrian",
                   "The Mesozoic",
                   "Only the recent Cenozoic",
-                  "No particular era — they still exist today"
+                  "No particular era; they still exist today"
                 ],
                 "c": 1,
                 "e": "Ammonites, coiled-shell marine mollusks, thrived and diversified greatly during the Mesozoic (the age of dinosaurs), before going extinct at the end of the Cretaceous."
@@ -1125,7 +1125,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Biostratigraphy and correlation between basins",
-            "content": "<strong>Biostratigraphy</strong> uses the succession of fossil faunas and floras to divide time into <strong>biozones</strong> — intervals defined by the appearance, abundance, or disappearance of one or more species. By comparing biozones recognized in different sedimentary basins, sometimes separated by oceans, geologists establish <strong>correlations</strong>: two layers containing the same fossil assemblages are considered contemporaneous, even if their lithology differs radically (limestone here, sandstone there). This method, historically the basis of the geological time scale, remains essential in petroleum exploration for correlating boreholes several kilometers apart.",
+            "content": "<strong>Biostratigraphy</strong> uses the succession of fossil faunas and floras to divide time into <strong>biozones</strong>: intervals defined by the appearance, abundance, or disappearance of one or more species. By comparing biozones recognized in different sedimentary basins, sometimes separated by oceans, geologists establish <strong>correlations</strong>: two layers containing the same fossil assemblages are considered contemporaneous, even if their lithology differs radically (limestone here, sandstone there). This method, historically the basis of the geological time scale, remains essential in petroleum exploration for correlating boreholes several kilometers apart.",
             "quiz": [
               {
                 "q": "What is a biozone in biostratigraphy?",
@@ -1136,7 +1136,7 @@ window.COURSES_EN = [
                   "A type of metamorphic rock"
                 ],
                 "c": 1,
-                "e": "A biozone is a stratigraphic interval characterized by a particular fossil content — its appearance, range of abundance, or disappearance serves as a time marker."
+                "e": "A biozone is a stratigraphic interval characterized by a particular fossil content; its appearance, range of abundance, or disappearance serves as a time marker."
               },
               {
                 "q": "Why can two layers of very different lithology (limestone and sandstone) be correlated using biostratigraphy?",
@@ -1164,7 +1164,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Absolute Dating: Radiochronology",
-            "content": "<strong>Radiochronology</strong> uses radioactive decay to measure the absolute age of rocks. An unstable parent isotope decays into a stable daughter isotope at a known rate (half-life t½). By measuring the parent/daughter ratio with a <strong>mass spectrometer</strong>, the age can be calculated. Common systems include: <strong>U-Pb on zircon</strong> (t½ = 4.47 Ga for ²³⁸U→²⁰⁶Pb) — the most precise, ±0.1%; <strong>K-Ar and Ar-Ar</strong> for volcanic rocks (t½ = 1.25 Ga); <strong>¹⁴C</strong> for recent organic matter (<50,000 years, t½ = 5,730 years); <strong>Rb-Sr and Sm-Nd</strong> for metamorphic rocks and eclogites.",
+            "content": "<strong>Radiochronology</strong> uses radioactive decay to measure the absolute age of rocks. An unstable parent isotope decays into a stable daughter isotope at a known rate (half-life t½). By measuring the parent/daughter ratio with a <strong>mass spectrometer</strong>, the age can be calculated. Common systems include: <strong>U-Pb on zircon</strong> (t½ = 4.47 Ga for ²³⁸U→²⁰⁶Pb), the most precise, ±0.1%; <strong>K-Ar and Ar-Ar</strong> for volcanic rocks (t½ = 1.25 Ga); <strong>¹⁴C</strong> for recent organic matter (<50,000 years, t½ = 5,730 years); <strong>Rb-Sr and Sm-Nd</strong> for metamorphic rocks and eclogites.",
             "quiz": [
               {
                 "q": "Why is zircon ideal for U-Pb dating?",
@@ -1175,7 +1175,7 @@ window.COURSES_EN = [
                   "It crystallizes only in volcanic basalts"
                 ],
                 "c": 1,
-                "e": "Zircon (ZrSiO₄) incorporates U (similar to Zr) but excludes Pb during crystallization — all measured Pb comes from decay. Its high closure temperature (>900°C) preserves the system even through metamorphism."
+                "e": "Zircon (ZrSiO₄) incorporates U (similar to Zr) but excludes Pb during crystallization; all measured Pb comes from decay. Its high closure temperature (>900°C) preserves the system even through metamorphism."
               },
               {
                 "q": "¹⁴C dating can be used for materials up to:",
@@ -1186,7 +1186,7 @@ window.COURSES_EN = [
                   "500,000 years"
                 ],
                 "c": 2,
-                "e": "The half-life of ¹⁴C is 5,730 years — after ~8–10 half-lives (~50,000 years), the residual amount is too small to measure precisely, even by AMS."
+                "e": "The half-life of ¹⁴C is 5,730 years: after ~8–10 half-lives (~50,000 years), the residual amount is too small to measure precisely, even by AMS."
               },
               {
                 "q": "What is the half-life of an isotope?",
@@ -1197,7 +1197,7 @@ window.COURSES_EN = [
                   "The average age of the studied rock"
                 ],
                 "c": 1,
-                "e": "The half-life is constant and independent of temperature, pressure, and chemical environment — which is what makes radiochronology a reliable clock."
+                "e": "The half-life is constant and independent of temperature, pressure, and chemical environment, which is what makes radiochronology a reliable clock."
               }
             ]
           }
@@ -1287,7 +1287,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Magnetostratigraphy and the geomagnetic polarity time scale",
-            "content": "When a rock forms (lava crystallization, deposition of fine sediment), certain magnetic minerals align with the Earth's magnetic field at that moment, recording its <strong>polarity</strong> — normal (as today) or reversed. Because Earth's magnetic field reverses globally and almost instantaneously on a geological scale (within a few thousand years), the succession of normal- and reversed-polarity intervals in a rock pile forms a signature — <strong>magnetostratigraphy</strong> — comparable to a barcode. By correlating it to the <strong>geomagnetic polarity time scale</strong>, established worldwide notably through the symmetric stripes of the ocean floor, a sedimentary or volcanic sequence can be dated with a precision that usefully complements biostratigraphy and radiometric geochronology.",
+            "content": "When a rock forms (lava crystallization, deposition of fine sediment), certain magnetic minerals align with the Earth's magnetic field at that moment, recording its <strong>polarity</strong>, normal (as today) or reversed. Because Earth's magnetic field reverses globally and almost instantaneously on a geological scale (within a few thousand years), the succession of normal- and reversed-polarity intervals in a rock pile forms a signature (<strong>magnetostratigraphy</strong>) comparable to a barcode. By correlating it to the <strong>geomagnetic polarity time scale</strong>, established worldwide notably through the symmetric stripes of the ocean floor, a sedimentary or volcanic sequence can be dated with a precision that usefully complements biostratigraphy and radiometric geochronology.",
             "quiz": [
               {
                 "q": "What do a rock's magnetic minerals record when it forms?",
@@ -1326,18 +1326,18 @@ window.COURSES_EN = [
           },
           {
             "title": "Sequence Stratigraphy and Cyclostratigraphy",
-            "content": "<strong>Sequence stratigraphy</strong> (Vail, 1977) analyzes sedimentary sequences bounded by discontinuities (unconformities) controlled by eustasy, tectonics, and sediment supply. A sequence is divided into: the <strong>LST</strong> (Lowstand Systems Tract), the <strong>TST</strong> (Transgressive Systems Tract), and the <strong>HST</strong> (Highstand Systems Tract). <strong>Cyclostratigraphy</strong> calibrates sequences against Milankovitch cycles — eccentricity (100 ka, 405 ka), obliquity (41 ka), precession (21 ka) — allowing a precision of ±20 ka over the last 65 Ma. The maximum flooding surface (MFS) is often a <strong>condensed section</strong> rich in organic matter (a potential petroleum seal or source).",
+            "content": "<strong>Sequence stratigraphy</strong> (Vail, 1977) analyzes sedimentary sequences bounded by discontinuities (unconformities) controlled by eustasy, tectonics, and sediment supply. A sequence is divided into: the <strong>LST</strong> (Lowstand Systems Tract), the <strong>TST</strong> (Transgressive Systems Tract), and the <strong>HST</strong> (Highstand Systems Tract). <strong>Cyclostratigraphy</strong> calibrates sequences against Milankovitch cycles: eccentricity (100 ka, 405 ka), obliquity (41 ka), precession (21 ka), allowing a precision of ±20 ka over the last 65 Ma. The maximum flooding surface (MFS) is often a <strong>condensed section</strong> rich in organic matter (a potential petroleum seal or source).",
             "quiz": [
               {
                 "q": "In sequence stratigraphy, the maximum flooding surface (MFS) marks:",
                 "opts": [
                   "The base of the sequence (unconformity)",
                   "The lowest sea level",
-                  "The moment when the rate of sea-level rise exceeds the sedimentation rate — the point of maximum transgression",
+                  "The moment when the rate of sea-level rise exceeds the sedimentation rate, the point of maximum transgression",
                   "The boundary between the TST and the LST"
                 ],
                 "c": 2,
-                "e": "The MFS separates the TST (transgression) from the HST (regression). It is often represented by a condensed section rich in organic matter — a potential petroleum source rock."
+                "e": "The MFS separates the TST (transgression) from the HST (regression). It is often represented by a condensed section rich in organic matter: a potential petroleum source rock."
               },
               {
                 "q": "The 100 ka Milankovitch cycle corresponds to:",
@@ -1354,7 +1354,7 @@ window.COURSES_EN = [
                 "q": "What does GSSP mean in stratigraphy?",
                 "opts": [
                   "Global Stratigraphic Standard Point",
-                  "Global Boundary Stratotype Section and Point — the \"golden spike\" defining a chronostratigraphic boundary",
+                  "Global Boundary Stratotype Section and Point: the \"golden spike\" defining a chronostratigraphic boundary",
                   "Geological Survey of Stratigraphic Profiles",
                   "Global Sedimentation and Sequence Program"
                 ],
@@ -1413,13 +1413,13 @@ window.COURSES_EN = [
                   "Friction between tectonic plates exclusively"
                 ],
                 "c": 1,
-                "e": "The Earth produces ~47 TW of heat — radioactivity of U, Th, K elements in the crust (~50%) + primordial heat from formation (~50%). This flux is exploitable through geothermal energy."
+                "e": "The Earth produces ~47 TW of heat: radioactivity of U, Th, K elements in the crust (~50%) + primordial heat from formation (~50%). This flux is exploitable through geothermal energy."
               }
             ]
           },
           {
             "title": "Industrial rocks and construction materials: everyday resources",
-            "content": "Beyond metals and hydrocarbons, <strong>industrial rocks and minerals</strong> are the geological resources consumed in the greatest volume day to day. <strong>Limestone</strong> and <strong>clay</strong> are used to make cement; <strong>sand</strong> and <strong>gravel</strong> (aggregates) form concrete and roads; <strong>gypsum</strong> becomes plaster; <strong>rock salt</strong> (halite) supplies the chemical industry. Extracted from quarries rather than deep mines, these materials weigh heavily: a person in an industrialized country consumes on average several tonnes of aggregates per year, just for buildings and infrastructure — an invisible but essential resource.",
+            "content": "Beyond metals and hydrocarbons, <strong>industrial rocks and minerals</strong> are the geological resources consumed in the greatest volume day to day. <strong>Limestone</strong> and <strong>clay</strong> are used to make cement; <strong>sand</strong> and <strong>gravel</strong> (aggregates) form concrete and roads; <strong>gypsum</strong> becomes plaster; <strong>rock salt</strong> (halite) supplies the chemical industry. Extracted from quarries rather than deep mines, these materials weigh heavily: a person in an industrialized country consumes on average several tonnes of aggregates per year, just for buildings and infrastructure, an invisible but essential resource.",
             "quiz": [
               {
                 "q": "Which rocks are mainly used to make cement?",
@@ -1464,7 +1464,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Contaminated Sites and Soils and Critical Resources",
-            "content": "<strong>Contaminated sites and soils</strong> result from past industrial activity (heavy metals, hydrocarbons, chlorinated solvents, PFAS). Remediation follows 3 steps: <strong>diagnosis</strong> (drilling, analysis), <strong>risk assessment</strong> (site history review, quantitative risk assessment), and a <strong>management plan</strong> (remediation, containment, monitoring). <strong>Critical minerals</strong> for the energy transition — lithium (batteries), cobalt (EVs), neodymium (wind turbine magnets), tellurium (photovoltaics) — are concentrated in few countries, creating geopolitical risks. France has resources in Li (Massif Central), Ni (New Caledonia), and deep geothermal energy (Alsace, Auvergne).",
+            "content": "<strong>Contaminated sites and soils</strong> result from past industrial activity (heavy metals, hydrocarbons, chlorinated solvents, PFAS). Remediation follows 3 steps: <strong>diagnosis</strong> (drilling, analysis), <strong>risk assessment</strong> (site history review, quantitative risk assessment), and a <strong>management plan</strong> (remediation, containment, monitoring). <strong>Critical minerals</strong> for the energy transition, lithium (batteries), cobalt (EVs), neodymium (wind turbine magnets), tellurium (photovoltaics), are concentrated in few countries, creating geopolitical risks. France has resources in Li (Massif Central), Ni (New Caledonia), and deep geothermal energy (Alsace, Auvergne).",
             "quiz": [
               {
                 "q": "Why do PFAS (per- and polyfluoroalkyl substances) pose a particular environmental problem?",
@@ -1475,7 +1475,7 @@ window.COURSES_EN = [
                   "They only contaminate clay soils"
                 ],
                 "c": 2,
-                "e": "PFAS (\"forever chemicals\") resist biodegradation. Concentrations above 0.1 µg/L (WHO threshold) are detected around military bases, airports, and fluorochemical plants — their remediation is extremely costly."
+                "e": "PFAS (\"forever chemicals\") resist biodegradation. Concentrations above 0.1 µg/L (WHO threshold) are detected around military bases, airports, and fluorochemical plants; their remediation is extremely costly."
               },
               {
                 "q": "Which mineral is essential for electric vehicle batteries?",
@@ -1503,7 +1503,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Mineral exploration: from geochemical clues to drilling",
-            "content": "Finding a workable deposit is a progressive process that gradually reduces uncertainty. It starts with <strong>regional reconnaissance</strong> (geological mapping, satellite imagery, airborne geophysics) to identify favorable areas. Next comes <strong>geochemical sampling</strong> of soils, stream sediments, or rocks, looking for anomalies in indicator elements. Ground <strong>geophysical surveys</strong> (magnetics, gravimetry, induced polarization) then refine the target at depth. Finally, <strong>exploration drilling</strong> — core drilling or destructive drilling with cuttings sampling — confirms (or rules out) the presence, thickness, and grade of the mineralized body, the only direct proof allowing a promising target to become a quantified resource under international standards.",
+            "content": "Finding a workable deposit is a progressive process that gradually reduces uncertainty. It starts with <strong>regional reconnaissance</strong> (geological mapping, satellite imagery, airborne geophysics) to identify favorable areas. Next comes <strong>geochemical sampling</strong> of soils, stream sediments, or rocks, looking for anomalies in indicator elements. Ground <strong>geophysical surveys</strong> (magnetics, gravimetry, induced polarization) then refine the target at depth. Finally, <strong>exploration drilling</strong> (core drilling or destructive drilling with cuttings sampling) confirms (or rules out) the presence, thickness, and grade of the mineralized body, the only direct proof allowing a promising target to become a quantified resource under international standards.",
             "quiz": [
               {
                 "q": "In what order does a mineral exploration campaign typically proceed?",
@@ -1548,7 +1548,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Deep Geothermal Energy, CCS, and Geological Hydrogen",
-            "content": "<strong>Deep EGS geothermal energy</strong> (Enhanced Geothermal Systems) hydraulically fractures granitic basement to create an artificial heat exchanger — enormous potential but a risk of induced seismicity (Basel, 2006: M3.4, project halted). <strong>Geological CO₂ storage</strong> (CCS) injects supercritical CO₂ (P > 7.4 MPa, depth > 800 m) into saline aquifers or depleted reservoirs — caprock integrity and monitoring are critical. <strong>Natural hydrogen</strong> (geological H₂, \"gold hydrogen\") has been discovered in accumulations in West Africa, Mali, and Russia — formed by serpentinization: 3FeO + H₂O → Fe₃O₄ + H₂. Huge potential, with exploration underway in France (Lorraine).",
+            "content": "<strong>Deep EGS geothermal energy</strong> (Enhanced Geothermal Systems) hydraulically fractures granitic basement to create an artificial heat exchanger: enormous potential but a risk of induced seismicity (Basel, 2006: M3.4, project halted). <strong>Geological CO₂ storage</strong> (CCS) injects supercritical CO₂ (P > 7.4 MPa, depth > 800 m) into saline aquifers or depleted reservoirs: caprock integrity and monitoring are critical. <strong>Natural hydrogen</strong> (geological H₂, \"gold hydrogen\") has been discovered in accumulations in West Africa, Mali, and Russia, formed by serpentinization: 3FeO + H₂O → Fe₃O₄ + H₂. Huge potential, with exploration underway in France (Lorraine).",
             "quiz": [
               {
                 "q": "Why must CO₂ be stored below 800 m depth?",
@@ -1581,7 +1581,7 @@ window.COURSES_EN = [
                   "Radioactive contamination of water"
                 ],
                 "c": 1,
-                "e": "The Basel project (Switzerland, 2006) had to be halted after an M3.4 event induced by stimulation — jeopardizing the entire project. Microseismic monitoring and \"traffic light\" protocols are now mandatory."
+                "e": "The Basel project (Switzerland, 2006) had to be halted after an M3.4 event induced by stimulation, jeopardizing the entire project. Microseismic monitoring and \"traffic light\" protocols are now mandatory."
               }
             ]
           },
@@ -1620,7 +1620,7 @@ window.COURSES_EN = [
                   "A unit measuring metal grade"
                 ],
                 "c": 1,
-                "e": "Embodied energy refers to all the energy consumed throughout a material's production cycle — extraction, processing, transport — even before it is used."
+                "e": "Embodied energy refers to all the energy consumed throughout a material's production cycle (extraction, processing, transport) even before it is used."
               }
             ]
           }
@@ -1652,7 +1652,7 @@ window.COURSES_EN = [
                   "Hazard is measured in money, risk in probability"
                 ],
                 "c": 1,
-                "e": "This distinction is fundamental in risk management — an earthquake in the desert (high hazard, no exposure) carries low risk. The same earthquake beneath Tokyo (massive exposure) is catastrophic."
+                "e": "This distinction is fundamental in risk management: an earthquake in the desert (high hazard, no exposure) carries low risk. The same earthquake beneath Tokyo (massive exposure) is catastrophic."
               },
               {
                 "q": "What is the leading natural hazard in terms of insurance payouts in France?",
@@ -1663,7 +1663,7 @@ window.COURSES_EN = [
                   "Volcanic eruptions"
                 ],
                 "c": 2,
-                "e": "Clay shrink-swell cost about €1.5 billion a year in France between 2018 and 2022, according to the reinsurer CCR, up from €375 million between 1995 and 2015. Expansive clays (smectites) shrink during droughts (cracking) and swell upon rewetting — mainly affecting individual homes with shallow foundations."
+                "e": "Clay shrink-swell cost about €1.5 billion a year in France between 2018 and 2022, according to the reinsurer CCR, up from €375 million between 1995 and 2015. Expansive clays (smectites) shrink during droughts (cracking) and swell upon rewetting, mainly affecting individual homes with shallow foundations."
               },
               {
                 "q": "The risk prevention plan (PPR) is:",
@@ -1674,7 +1674,7 @@ window.COURSES_EN = [
                   "A post-disaster relief plan"
                 ],
                 "c": 1,
-                "e": "The PPR (Barnier Law, 1995) carries the force of a public-utility easement — it overrides local zoning plans. Red zones may prohibit any new construction, while blue zones impose technical requirements."
+                "e": "The PPR (Barnier Law, 1995) carries the force of a public-utility easement; it overrides local zoning plans. Red zones may prohibit any new construction, while blue zones impose technical requirements."
               }
             ]
           },
@@ -1713,7 +1713,7 @@ window.COURSES_EN = [
                   "The river's source upstream"
                 ],
                 "c": 1,
-                "e": "The floodplain is the area a river occupies during major floods, beyond its usual channel — mapping it is essential for regulating urbanization in at-risk zones."
+                "e": "The floodplain is the area a river occupies during major floods, beyond its usual channel; mapping it is essential for regulating urbanization in at-risk zones."
               }
             ]
           }
@@ -1833,7 +1833,7 @@ window.COURSES_EN = [
                   "Only the mayor's aesthetic opinion",
                   "The requirements of the PPR applicable to the plot",
                   "The planned building's color",
-                  "No regulatory document — it is a free decision"
+                  "No regulatory document; it is a free decision"
                 ],
                 "c": 1,
                 "e": "Once approved, a PPR is directly enforceable: it can legally justify refusing a building permit or impose specific technical requirements."
@@ -1859,7 +1859,7 @@ window.COURSES_EN = [
                 "q": "The factor of safety (FS) of a slope is:",
                 "opts": [
                   "Always equal to 2 for natural terrain",
-                  "The ratio of resisting forces to driving forces — FS < 1 = failure, FS > 1.3 = stable depending on the application",
+                  "The ratio of resisting forces to driving forces; FS < 1 = failure, FS > 1.3 = stable depending on the application",
                   "The shear strength of the rock in MPa",
                   "The percentage of clay in the soil"
                 ],
@@ -1976,7 +1976,7 @@ window.COURSES_EN = [
                   "The number of occupants present at the time of the earthquake"
                 ],
                 "c": 1,
-                "e": "Seismic vulnerability depends on factors intrinsic to the building's structure: structural type, regularity in plan and elevation, and quality of execution — independent of the seismic hazard itself."
+                "e": "Seismic vulnerability depends on factors intrinsic to the building's structure: structural type, regularity in plan and elevation, and quality of execution, independent of the seismic hazard itself."
               },
               {
                 "q": "What does Eurocode 8 mainly aim for in an ordinary building in a seismic zone?",
@@ -2004,7 +2004,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Topography, GIS, and Hazard Mapping",
-            "content": "<strong>Digital topography</strong> (national LiDAR, 1 m resolution, >5 points/m²) reveals micro-relief hidden beneath vegetation — old landslides, faults, karst dolines. <strong>Bare-earth LiDAR</strong> has revolutionized hazard mapping by identifying thousands of previously unmapped dormant landslides. <strong>InSAR</strong> (Sentinel-1 radar interferometry) measures surface deformation with a sensitivity of a few mm/year across millions of pixels simultaneously. In France, the seismic hazard map (<strong>PS92 zoning</strong>, later EC8, zones 1 to 5) classifies the territory according to the design ground acceleration ag. <strong>Hydraulic modeling</strong> (HEC-RAS 2D) simulates floods for flood risk prevention plans (PPRi).",
+            "content": "<strong>Digital topography</strong> (national LiDAR, 1 m resolution, >5 points/m²) reveals micro-relief hidden beneath vegetation: old landslides, faults, karst dolines. <strong>Bare-earth LiDAR</strong> has revolutionized hazard mapping by identifying thousands of previously unmapped dormant landslides. <strong>InSAR</strong> (Sentinel-1 radar interferometry) measures surface deformation with a sensitivity of a few mm/year across millions of pixels simultaneously. In France, the seismic hazard map (<strong>PS92 zoning</strong>, later EC8, zones 1 to 5) classifies the territory according to the design ground acceleration ag. <strong>Hydraulic modeling</strong> (HEC-RAS 2D) simulates floods for flood risk prevention plans (PPRi).",
             "quiz": [
               {
                 "q": "Bare-earth LiDAR is revolutionizing hazard mapping because:",
@@ -2026,7 +2026,7 @@ window.COURSES_EN = [
                   "±10 cm (standard GPS level)"
                 ],
                 "c": 2,
-                "e": "SAR interferometry (phase difference between 2 satellite passes 6–12 days apart) detects displacements of a few millimeters — enabling monitoring of active landslides, subsidence, and volcanic activity."
+                "e": "SAR interferometry (phase difference between 2 satellite passes 6–12 days apart) detects displacements of a few millimeters, enabling monitoring of active landslides, subsidence, and volcanic activity."
               },
               {
                 "q": "The EC8 (Eurocode 8) seismic zoning in France classifies the territory into:",
@@ -2037,7 +2037,7 @@ window.COURSES_EN = [
                   "Zones by département with no intensity gradient"
                 ],
                 "c": 1,
-                "e": "EC8 zones (ag from 0.4 m/s² in zone 1 to >3.0 m/s² in zone 5) govern the earthquake-resistant building codes — the Antilles (zone 5), the Alps, and the Pyrenees (zones 3–4) are the most exposed areas of France."
+                "e": "EC8 zones (ag from 0.4 m/s² in zone 1 to >3.0 m/s² in zone 5) govern the earthquake-resistant building codes: the Antilles (zone 5), the Alps, and the Pyrenees (zones 3–4) are the most exposed areas of France."
               }
             ]
           }
@@ -2058,7 +2058,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Where does oil come from?",
-            "content": "Oil and natural gas originate from <strong>organic matter</strong> (plankton, microscopic algae) that accumulated on the floor of ancient seas or lakes, mixed with fine sediment. Progressively buried under increasingly thick layers, this organic matter undergoes, over <strong>millions of years</strong>, a rise in temperature and pressure that slowly transforms it into oil and gas — a bit like an organic soup simmering very slowly in a natural underground oven. The organic-rich rock where this transformation takes place is called the <strong>source rock</strong>.",
+            "content": "Oil and natural gas originate from <strong>organic matter</strong> (plankton, microscopic algae) that accumulated on the floor of ancient seas or lakes, mixed with fine sediment. Progressively buried under increasingly thick layers, this organic matter undergoes, over <strong>millions of years</strong>, a rise in temperature and pressure that slowly transforms it into oil and gas: a bit like an organic soup simmering very slowly in a natural underground oven. The organic-rich rock where this transformation takes place is called the <strong>source rock</strong>.",
             "quiz": [
               {
                 "q": "What is the raw material at the origin of oil?",
@@ -2097,7 +2097,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Sedimentary basins: cradles of petroleum",
-            "content": "A <strong>sedimentary basin</strong> is a vast depression in the Earth's crust where thick piles of sediment accumulate over millions of years. It is within these basins that the three essential ingredients for petroleum formation come together: a <strong>source rock</strong> rich in organic matter, enough burial to heat it, and a geological history long and stable enough for the petroleum formed to migrate and accumulate without being destroyed. Not every sedimentary basin is petroleum-bearing: the right combination of sedimentation, temperature, and time is required — which is why exploration always begins with a thorough study of the basin as a whole, before targeting a specific prospect.",
+            "content": "A <strong>sedimentary basin</strong> is a vast depression in the Earth's crust where thick piles of sediment accumulate over millions of years. It is within these basins that the three essential ingredients for petroleum formation come together: a <strong>source rock</strong> rich in organic matter, enough burial to heat it, and a geological history long and stable enough for the petroleum formed to migrate and accumulate without being destroyed. Not every sedimentary basin is petroleum-bearing: the right combination of sedimentation, temperature, and time is required, which is why exploration always begins with a thorough study of the basin as a whole, before targeting a specific prospect.",
             "quiz": [
               {
                 "q": "What is a sedimentary basin?",
@@ -2119,7 +2119,7 @@ window.COURSES_EN = [
                   "Because petroleum requires the presence of active volcanoes"
                 ],
                 "c": 1,
-                "e": "Petroleum formation requires an organic-rich source rock, enough burial to heat it, and a stable geological history enabling migration and preservation of hydrocarbons — not all basins meet these conditions."
+                "e": "Petroleum formation requires an organic-rich source rock, enough burial to heat it, and a stable geological history enabling migration and preservation of hydrocarbons; not all basins meet these conditions."
               },
               {
                 "q": "What does petroleum exploration in a new region generally start with?",
@@ -2349,7 +2349,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Conventional and unconventional resources",
-            "content": "In a <strong>conventional</strong> deposit, hydrocarbons have migrated out of the source rock and accumulated in a porous and permeable reservoir rock, trapped beneath a seal — a classic vertical well is then enough to produce them. In <strong>unconventional</strong> resources (shale oil and shale gas), the hydrocarbons remain trapped directly within the source rock itself (often a very low-permeability clay or shale), which then acts as both source rock and reservoir. Producing them requires <strong>horizontal drilling</strong> to maximize contact with the layer, combined with <strong>hydraulic fracturing</strong> (injecting water, sand and additives under high pressure) which creates a network of artificial fractures to allow the fluids to flow. These techniques, developed at large scale notably in the Permian Basin (United States) or the Vaca Muerta formation (Argentina), have profoundly reshaped the global hydrocarbon market, while also raising environmental debates (water consumption, induced seismicity, wastewater management).",
+            "content": "In a <strong>conventional</strong> deposit, hydrocarbons have migrated out of the source rock and accumulated in a porous and permeable reservoir rock, trapped beneath a seal: a classic vertical well is then enough to produce them. In <strong>unconventional</strong> resources (shale oil and shale gas), the hydrocarbons remain trapped directly within the source rock itself (often a very low-permeability clay or shale), which then acts as both source rock and reservoir. Producing them requires <strong>horizontal drilling</strong> to maximize contact with the layer, combined with <strong>hydraulic fracturing</strong> (injecting water, sand and additives under high pressure) which creates a network of artificial fractures to allow the fluids to flow. These techniques, developed at large scale notably in the Permian Basin (United States) or the Vaca Muerta formation (Argentina), have profoundly reshaped the global hydrocarbon market, while also raising environmental debates (water consumption, induced seismicity, wastewater management).",
             "quiz": [
               {
                 "q": "What is the fundamental difference between a conventional deposit and an unconventional shale-type deposit?",
@@ -2403,7 +2403,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Drilling a well: the rotary drilling principle",
-            "content": "A drilling rig rotates a long string of steel pipe — the <strong>drill string</strong> — at the end of which a <strong>drill bit</strong> attacks the rock at depth. But rotation alone would not be enough: a fluid called <strong>drilling mud</strong> circulates in a closed loop, much like a circulatory system. It flows down the inside of the pipe, passes through the bit, then returns to the surface through the space between the pipe and the borehole wall (the <strong>annulus</strong>), carrying the rock cuttings with it. This mud actually performs <strong>four functions</strong> at once: carrying cuttings to the surface, controlling downhole pressure, cooling and lubricating the bit, and stabilizing the borehole walls.",
+            "content": "A drilling rig rotates a long string of steel pipe (the <strong>drill string</strong>) at the end of which a <strong>drill bit</strong> attacks the rock at depth. But rotation alone would not be enough: a fluid called <strong>drilling mud</strong> circulates in a closed loop, much like a circulatory system. It flows down the inside of the pipe, passes through the bit, then returns to the surface through the space between the pipe and the borehole wall (the <strong>annulus</strong>), carrying the rock cuttings with it. This mud actually performs <strong>four functions</strong> at once: carrying cuttings to the surface, controlling downhole pressure, cooling and lubricating the bit, and stabilizing the borehole walls.",
             "quiz": [
               {
                 "q": "What is the string of steel pipe connecting the surface to the drill bit called?",
@@ -2487,7 +2487,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Casing and cementing: building a solid well",
-            "content": "Drilling proceeds in stages: after each interval, a steel pipe (the <strong>casing</strong>) is run into the hole and then <strong>cemented</strong> against the wall, before drilling continues deeper with a narrower diameter — hence the telescoping shape of the finished well. This strategy is not just about mechanical strength: each casing string isolates a problematic geological zone (an aquifer to protect, an unstable formation, an abnormally pressured zone) before drilling tackles the next one with a denser mud. The <strong>cement</strong>, pumped into the annulus between the casing and the rock, serves a dual purpose: it mechanically anchors the pipe and, above all, ensures <strong>isolation</strong> between the layers penetrated, preventing fluids from migrating from one formation to another along the well.",
+            "content": "Drilling proceeds in stages: after each interval, a steel pipe (the <strong>casing</strong>) is run into the hole and then <strong>cemented</strong> against the wall, before drilling continues deeper with a narrower diameter, hence the telescoping shape of the finished well. This strategy is not just about mechanical strength: each casing string isolates a problematic geological zone (an aquifer to protect, an unstable formation, an abnormally pressured zone) before drilling tackles the next one with a denser mud. The <strong>cement</strong>, pumped into the annulus between the casing and the rock, serves a dual purpose: it mechanically anchors the pipe and, above all, ensures <strong>isolation</strong> between the layers penetrated, preventing fluids from migrating from one formation to another along the well.",
             "quiz": [
               {
                 "q": "What is pumped into the annulus between the casing and the borehole wall?",
@@ -2526,7 +2526,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Well control: the BOP and a culture of safety",
-            "content": "<strong>Well control</strong> first relies on a balance of pressures: as long as the pressure exerted by the mud column (which depends on its density) remains greater than the pressure of the fluids contained in the rock, no formation fluid can enter the well — this is the <strong>primary barrier</strong>. If this balance is upset (a more highly pressured formation than expected, mud losses...), an uncontrolled influx of fluid called a <strong>kick</strong> can occur. The <strong>BOP</strong> (Blowout Preventer), a stack of hydraulic valves installed at the wellhead, then serves as the <strong>secondary barrier</strong>: it can seal off the annulus completely, or even shear and seal the well within seconds. This <strong>independent double-barrier</strong> principle, verified before any sensitive operation, lies at the heart of the industry's safety culture — a reminder that the margin for error, in this line of work, is slim.",
+            "content": "<strong>Well control</strong> first relies on a balance of pressures: as long as the pressure exerted by the mud column (which depends on its density) remains greater than the pressure of the fluids contained in the rock, no formation fluid can enter the well; this is the <strong>primary barrier</strong>. If this balance is upset (a more highly pressured formation than expected, mud losses...), an uncontrolled influx of fluid called a <strong>kick</strong> can occur. The <strong>BOP</strong> (Blowout Preventer), a stack of hydraulic valves installed at the wellhead, then serves as the <strong>secondary barrier</strong>: it can seal off the annulus completely, or even shear and seal the well within seconds. This <strong>independent double-barrier</strong> principle, verified before any sensitive operation, lies at the heart of the industry's safety culture: a reminder that the margin for error, in this line of work, is slim.",
             "quiz": [
               {
                 "q": "What does the \"primary barrier\" represent in the control of a well being drilled?",
@@ -2571,7 +2571,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Well logging: reading the subsurface through a cable",
-            "content": "Once the well is drilled, measurement tools are lowered on a cable (or built into the drill string) to continuously record the physical properties of the rocks penetrated: these are <strong>well logs</strong>. The <strong>gamma-ray</strong> log measures the natural radioactivity of the rocks, higher in clays than in clean sandstones or carbonates — it helps distinguish reservoir layers from impermeable barriers. <strong>Resistivity</strong> exploits an essential physical contrast: salt water conducts electric current well, whereas oil and gas are insulators; a highly resistive zone within a porous reservoir is therefore a strong signal of hydrocarbon presence. Finally, the <strong>neutron</strong> and <strong>density</strong> tools, combined, allow the <strong>total porosity</strong> of the rock to be estimated, i.e. its storage capacity. Overlaid at the same depth, these measurements form the well's petrophysical identity card.",
+            "content": "Once the well is drilled, measurement tools are lowered on a cable (or built into the drill string) to continuously record the physical properties of the rocks penetrated: these are <strong>well logs</strong>. The <strong>gamma-ray</strong> log measures the natural radioactivity of the rocks, higher in clays than in clean sandstones or carbonates; it helps distinguish reservoir layers from impermeable barriers. <strong>Resistivity</strong> exploits an essential physical contrast: salt water conducts electric current well, whereas oil and gas are insulators; a highly resistive zone within a porous reservoir is therefore a strong signal of hydrocarbon presence. Finally, the <strong>neutron</strong> and <strong>density</strong> tools, combined, allow the <strong>total porosity</strong> of the rock to be estimated, i.e. its storage capacity. Overlaid at the same depth, these measurements form the well's petrophysical identity card.",
             "quiz": [
               {
                 "q": "What does the gamma-ray tool mainly measure in well logging?",
@@ -2787,7 +2787,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Geotechnical site investigation: boreholes and in-situ tests",
-            "content": "Before any construction project, a <strong>geotechnical site investigation</strong> characterizes the soil and subsurface at the site. It combines <strong>boreholes</strong> — cored (continuous samples brought up intact) or destructive (real-time analysis of drilling parameters) — with <strong>in-situ tests</strong> performed directly in the ground, such as the <strong>penetrometer</strong> (which measures soil resistance to a probe being pushed in) or the <strong>pressuremeter</strong> (which measures soil deformability under laterally applied pressure). This data, supplemented by laboratory tests on the collected samples, allows engineers to choose a suitable foundation type and anticipate risks (settlement, landslides, liquefaction) before the first shovel even hits the ground.",
+            "content": "Before any construction project, a <strong>geotechnical site investigation</strong> characterizes the soil and subsurface at the site. It combines <strong>boreholes</strong>, cored (continuous samples brought up intact) or destructive (real-time analysis of drilling parameters), with <strong>in-situ tests</strong> performed directly in the ground, such as the <strong>penetrometer</strong> (which measures soil resistance to a probe being pushed in) or the <strong>pressuremeter</strong> (which measures soil deformability under laterally applied pressure). This data, supplemented by laboratory tests on the collected samples, allows engineers to choose a suitable foundation type and anticipate risks (settlement, landslides, liquefaction) before the first shovel even hits the ground.",
             "quiz": [
               {
                 "q": "What is the difference between a cored borehole and a destructive borehole?",
@@ -2916,7 +2916,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "RQD, GSI and slope stability: assessing the quality of the ground",
-            "content": "A rock mass is almost never a perfectly sound rock: it is crossed by fractures, joints and discontinuities that reduce its overall strength. The <strong>RQD</strong> (Rock Quality Designation) provides a first quantitative measure: during a core drilling, the percentage of recovered core in sound pieces longer than 10 cm is calculated over the total drilled length — a high RQD indicates a lightly fractured rock mass, a low RQD a heavily broken-up one. The <strong>GSI</strong> (Geological Strength Index) complements this approach with a qualitative field assessment, on a scale from 10 (very degraded rock mass) to 100 (practically intact rock), taking into account both the structure of the rock mass and the condition of the discontinuities. These indices directly influence <strong>slope stability</strong>: on a slope, the forces pushing the mass downward (its own weight, infiltrated water) are opposed by the forces holding it back (friction and cohesion along a potential failure surface). The ratio between these two forces defines the <strong>factor of safety FS</strong>: above 1, the slope is stable; below 1, failure becomes likely — and a poor-quality rock mass (low RQD or GSI) strongly reduces this factor.",
+            "content": "A rock mass is almost never a perfectly sound rock: it is crossed by fractures, joints and discontinuities that reduce its overall strength. The <strong>RQD</strong> (Rock Quality Designation) provides a first quantitative measure: during a core drilling, the percentage of recovered core in sound pieces longer than 10 cm is calculated over the total drilled length; a high RQD indicates a lightly fractured rock mass, a low RQD a heavily broken-up one. The <strong>GSI</strong> (Geological Strength Index) complements this approach with a qualitative field assessment, on a scale from 10 (very degraded rock mass) to 100 (practically intact rock), taking into account both the structure of the rock mass and the condition of the discontinuities. These indices directly influence <strong>slope stability</strong>: on a slope, the forces pushing the mass downward (its own weight, infiltrated water) are opposed by the forces holding it back (friction and cohesion along a potential failure surface). The ratio between these two forces defines the <strong>factor of safety FS</strong>: above 1, the slope is stable; below 1, failure becomes likely, and a poor-quality rock mass (low RQD or GSI) strongly reduces this factor.",
             "quiz": [
               {
                 "q": "How is the RQD calculated from a drill core?",
@@ -2955,7 +2955,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Laboratory tests and effective stress: measuring what you cannot see",
-            "content": "To design a structure, the engineer needs numerical values, not just field observations. The <strong>triaxial test</strong> consists of placing a cylindrical soil sample in a cell where a lateral confining pressure is applied, followed by an increasing axial load until failure: this yields the <strong>cohesion (c)</strong> and the <strong>internal friction angle (φ)</strong>, the two parameters governing the soil's shear strength. The <strong>oedometer test</strong>, meanwhile, measures the compressibility of a fine-grained soil under successive load increments, allowing the pore water to drain progressively: it is this phenomenon that <strong>Terzaghi</strong> formalized with the concept of <strong>effective stress</strong>. He showed that the total stress applied to a saturated soil is split between the pore water pressure (which transmits no mechanical strength) and the effective stress, actually carried by the grain skeleton — it is this latter one, and this one alone, that controls the strength and settlement of the soil.",
+            "content": "To design a structure, the engineer needs numerical values, not just field observations. The <strong>triaxial test</strong> consists of placing a cylindrical soil sample in a cell where a lateral confining pressure is applied, followed by an increasing axial load until failure: this yields the <strong>cohesion (c)</strong> and the <strong>internal friction angle (φ)</strong>, the two parameters governing the soil's shear strength. The <strong>oedometer test</strong>, meanwhile, measures the compressibility of a fine-grained soil under successive load increments, allowing the pore water to drain progressively: it is this phenomenon that <strong>Terzaghi</strong> formalized with the concept of <strong>effective stress</strong>. He showed that the total stress applied to a saturated soil is split between the pore water pressure (which transmits no mechanical strength) and the effective stress, actually carried by the grain skeleton; it is this latter one, and this one alone, that controls the strength and settlement of the soil.",
             "quiz": [
               {
                 "q": "What does a triaxial test on a soil sample allow you to determine?",
@@ -3039,7 +3039,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Tunnel support: rock bolts, shotcrete and the convergence-confinement balance",
-            "content": "Digging a tunnel means locally removing the support that the rock or soil in place used to provide: the stresses that once acted on that volume must now redistribute themselves around the newly created void. Without intervention, the walls deform inward — this is called <strong>convergence</strong> — and can eventually collapse if the rock mass is of poor quality. Two support techniques, often combined, limit this deformation: <strong>rock bolts</strong>, long metal rods grouted into radial boreholes, which tie the rock blocks together and directly reinforce the strength of the surrounding rock mass; and <strong>shotcrete</strong> (sprayed concrete), a thin layer of concrete sprayed directly onto the wall, which confines the surface and limits rockfall. The engineer's art lies in finding the right <strong>convergence-confinement balance</strong>: installing the support too late lets the rock mass deform excessively, or even fail; installing it too early and too rigidly forces it to carry an unnecessarily high load. The goal is to install the support at the moment when the rock mass reaction curve and the support reaction curve balance each other, at an acceptable deformation.",
+            "content": "Digging a tunnel means locally removing the support that the rock or soil in place used to provide: the stresses that once acted on that volume must now redistribute themselves around the newly created void. Without intervention, the walls deform inward (this is called <strong>convergence</strong>) and can eventually collapse if the rock mass is of poor quality. Two support techniques, often combined, limit this deformation: <strong>rock bolts</strong>, long metal rods grouted into radial boreholes, which tie the rock blocks together and directly reinforce the strength of the surrounding rock mass; and <strong>shotcrete</strong> (sprayed concrete), a thin layer of concrete sprayed directly onto the wall, which confines the surface and limits rockfall. The engineer's art lies in finding the right <strong>convergence-confinement balance</strong>: installing the support too late lets the rock mass deform excessively, or even fail; installing it too early and too rigidly forces it to carry an unnecessarily high load. The goal is to install the support at the moment when the rock mass reaction curve and the support reaction curve balance each other, at an acceptable deformation.",
             "quiz": [
               {
                 "q": "What does \"convergence\" represent when digging a tunnel?",
@@ -3093,7 +3093,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Open pit or underground: who decides?",
-            "content": "Faced with a deposit, the mining engineer must choose between two broad exploitation strategies: the <strong>open pit</strong> (digging from the surface, in successive benches) or the <strong>underground mine</strong> (drifts and shafts leading directly to the ore). This choice depends on three main factors: the <strong>depth</strong> of the deposit, its <strong>geometry</strong> (wide and tabular, or narrow and vein-like) and its <strong>grade</strong>. <br><br>At the surface, a pit makes it possible to extract large volumes at a low cost per tonne — but the deeper you go, the more waste rock must be removed to reach each tonne of ore, somewhat like emptying an entire lake to recover a coin dropped at the bottom. Past a certain depth threshold, this <strong>stripping ratio</strong> (waste-to-ore ratio) becomes too costly: it then becomes more economical to reach the deposit directly through underground drifts, which are more selective but more expensive per tonne extracted.",
+            "content": "Faced with a deposit, the mining engineer must choose between two broad exploitation strategies: the <strong>open pit</strong> (digging from the surface, in successive benches) or the <strong>underground mine</strong> (drifts and shafts leading directly to the ore). This choice depends on three main factors: the <strong>depth</strong> of the deposit, its <strong>geometry</strong> (wide and tabular, or narrow and vein-like) and its <strong>grade</strong>. <br><br>At the surface, a pit makes it possible to extract large volumes at a low cost per tonne, but the deeper you go, the more waste rock must be removed to reach each tonne of ore, somewhat like emptying an entire lake to recover a coin dropped at the bottom. Past a certain depth threshold, this <strong>stripping ratio</strong> (waste-to-ore ratio) becomes too costly: it then becomes more economical to reach the deposit directly through underground drifts, which are more selective but more expensive per tonne extracted.",
             "quiz": [
               {
                 "q": "Which factor, along with depth, most drives the preference for an underground mine over an open pit?",
@@ -3132,7 +3132,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Resource, reserve and cut-off grade",
-            "content": "Two words that are often confused in mining: <strong>resource</strong> and <strong>reserve</strong>. The resource is a purely geological estimate of the quantity of metal present in the ground, obtained from drilling and modeling — somewhat like the total balance shown on a bank statement, without accounting for what can actually be withdrawn. <br><br>The reserve, on the other hand, retains only the portion of that resource that is <strong>economically and technically viable</strong> to extract at current prices, costs and technologies: it is the money you can actually spend today. This sorting relies on the <strong>cut-off grade</strong>: the minimum metal concentration below which extracting and processing the ore costs more than it earns. Since it depends on the metal price, the cut-off grade — and therefore the size of the reserve — varies with the market: a rise in the price of gold can turn a previously too-poor resource into a profitable reserve, without a single additional gram of metal having been discovered.",
+            "content": "Two words that are often confused in mining: <strong>resource</strong> and <strong>reserve</strong>. The resource is a purely geological estimate of the quantity of metal present in the ground, obtained from drilling and modeling: somewhat like the total balance shown on a bank statement, without accounting for what can actually be withdrawn. <br><br>The reserve, on the other hand, retains only the portion of that resource that is <strong>economically and technically viable</strong> to extract at current prices, costs and technologies: it is the money you can actually spend today. This sorting relies on the <strong>cut-off grade</strong>: the minimum metal concentration below which extracting and processing the ore costs more than it earns. Since it depends on the metal price, the cut-off grade (and therefore the size of the reserve) varies with the market: a rise in the price of gold can turn a previously too-poor resource into a profitable reserve, without a single additional gram of metal having been discovered.",
             "quiz": [
               {
                 "q": "What is the essential difference between a mineral resource and a mineral reserve?",
@@ -3171,7 +3171,7 @@ window.COURSES_EN = [
           },
           {
             "title": "The life cycle of a mine: from exploration to closure",
-            "content": "A mine goes through several distinct <strong>phases</strong>, often spread over several decades. <strong>Exploration</strong> identifies and quantifies the deposit. The <strong>feasibility study</strong> assesses its technical and economic viability before any major investment. <strong>Construction</strong> builds the infrastructure (access roads, processing plant, housing). <strong>Operation</strong>, the productive phase, can last from a few years to several decades depending on the deposit's size. Finally, <strong>closure and rehabilitation</strong> restore the site — revegetation, long-term tailings management, water quality monitoring — a legal and environmental obligation increasingly built into the project from the design stage, rather than treated as a simple end-of-life formality.",
+            "content": "A mine goes through several distinct <strong>phases</strong>, often spread over several decades. <strong>Exploration</strong> identifies and quantifies the deposit. The <strong>feasibility study</strong> assesses its technical and economic viability before any major investment. <strong>Construction</strong> builds the infrastructure (access roads, processing plant, housing). <strong>Operation</strong>, the productive phase, can last from a few years to several decades depending on the deposit's size. Finally, <strong>closure and rehabilitation</strong> restore the site (revegetation, long-term tailings management, water quality monitoring), a legal and environmental obligation increasingly built into the project from the design stage, rather than treated as a simple end-of-life formality.",
             "quiz": [
               {
                 "q": "What are, in order, the main phases of a mine's life cycle?",
@@ -3216,7 +3216,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Underground: mining methods and rock mass quality",
-            "content": "Once underground, several <strong>mining methods</strong> make it possible to recover ore depending on the shape of the deposit and the strength of the rock. The <strong>room-and-pillar</strong> method leaves columns of rock in place to support the roof, suited to flat-lying deposits such as coal or potash. <strong>Sublevel stoping</strong> drills long holes from intermediate drifts to blast large volumes of ore in steeper veins. <strong>Block caving</strong> triggers, at the base of a massive deposit, a controlled collapse that propagates upward under its own weight — the fragmented ore is recovered through drawpoints. <br><br>The choice between these methods depends directly on the <strong>quality of the rock mass</strong>, assessed in the field using the <strong>RQD</strong> (Rock Quality Designation) index: the lengths of drill-core pieces longer than 10 cm are added up, then divided by the total drilled length. A high RQD (lightly fractured rock) allows large open excavations; a low RQD requires reinforced ground support or more cautious methods.",
+            "content": "Once underground, several <strong>mining methods</strong> make it possible to recover ore depending on the shape of the deposit and the strength of the rock. The <strong>room-and-pillar</strong> method leaves columns of rock in place to support the roof, suited to flat-lying deposits such as coal or potash. <strong>Sublevel stoping</strong> drills long holes from intermediate drifts to blast large volumes of ore in steeper veins. <strong>Block caving</strong> triggers, at the base of a massive deposit, a controlled collapse that propagates upward under its own weight: the fragmented ore is recovered through drawpoints. <br><br>The choice between these methods depends directly on the <strong>quality of the rock mass</strong>, assessed in the field using the <strong>RQD</strong> (Rock Quality Designation) index: the lengths of drill-core pieces longer than 10 cm are added up, then divided by the total drilled length. A high RQD (lightly fractured rock) allows large open excavations; a low RQD requires reinforced ground support or more cautious methods.",
             "quiz": [
               {
                 "q": "Which underground method leaves columns of rock in place to support the roof?",
@@ -3255,7 +3255,7 @@ window.COURSES_EN = [
           },
           {
             "title": "From ore to metal: processing and acid mine drainage",
-            "content": "The extracted ore is not pure metal: it must first be prepared. <strong>Crushing</strong> reduces blocks several tens of centimeters across into centimeter-sized fragments, then <strong>grinding</strong> turns them into a fine powder, releasing the grains of the valuable mineral trapped in the gangue. Next comes <strong>concentration</strong>, which separates the valuable mineral from the waste rock: <strong>flotation</strong> uses air bubbles and chemical reagents to selectively float sulfide grains (copper, lead, zinc) while the gangue sinks, producing a rich concentrate and tailings (waste) stored in ponds. <br><br>It is precisely these tailings that pose the site's main environmental risk: when they contain <strong>pyrite</strong> (FeS₂), its contact with water and atmospheric oxygen triggers an oxidation reaction that produces highly acidic water loaded with dissolved metals — <strong>acid mine drainage</strong> (AMD). This reaction, often accelerated by bacteria, can continue for decades after a mine closes if the tailings are not properly contained.",
+            "content": "The extracted ore is not pure metal: it must first be prepared. <strong>Crushing</strong> reduces blocks several tens of centimeters across into centimeter-sized fragments, then <strong>grinding</strong> turns them into a fine powder, releasing the grains of the valuable mineral trapped in the gangue. Next comes <strong>concentration</strong>, which separates the valuable mineral from the waste rock: <strong>flotation</strong> uses air bubbles and chemical reagents to selectively float sulfide grains (copper, lead, zinc) while the gangue sinks, producing a rich concentrate and tailings (waste) stored in ponds. <br><br>It is precisely these tailings that pose the site's main environmental risk: when they contain <strong>pyrite</strong> (FeS₂), its contact with water and atmospheric oxygen triggers an oxidation reaction that produces highly acidic water loaded with dissolved metals, <strong>acid mine drainage</strong> (AMD). This reaction, often accelerated by bacteria, can continue for decades after a mine closes if the tailings are not properly contained.",
             "quiz": [
               {
                 "q": "In what order is raw ore prepared before concentration?",
@@ -3300,7 +3300,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Pillars, stress concentration and rock mass quality",
-            "content": "When ore is removed at depth, the weight of the overlying ground does not disappear: it redistributes onto the remaining pillars and walls, causing <strong>stress concentration</strong> — somewhat like removing a stone from a dry-stone bridge, where the weight of the bridge is transferred onto the neighboring stones. The narrower a pillar is relative to the excavated height, the higher the stress it carries; sizing it correctly (width, height, layout) is essential to avoid sudden crushing failure. <br><br>This design relies on <strong>rock mass classification</strong> systems such as the <strong>RMR</strong> (Rock Mass Rating) or Hoek's <strong>GSI</strong> (Geological Strength Index), which combine the strength of the intact rock with the spacing and condition of the fractures to assign a quality rating — from roughly 10 (very degraded rock mass) to 100 (practically intact rock). This rating directly governs the strength parameters used in stability calculations, and therefore the size of pillars or the ground support required for a given excavation.",
+            "content": "When ore is removed at depth, the weight of the overlying ground does not disappear: it redistributes onto the remaining pillars and walls, causing <strong>stress concentration</strong>, somewhat like removing a stone from a dry-stone bridge, where the weight of the bridge is transferred onto the neighboring stones. The narrower a pillar is relative to the excavated height, the higher the stress it carries; sizing it correctly (width, height, layout) is essential to avoid sudden crushing failure. <br><br>This design relies on <strong>rock mass classification</strong> systems such as the <strong>RMR</strong> (Rock Mass Rating) or Hoek's <strong>GSI</strong> (Geological Strength Index), which combine the strength of the intact rock with the spacing and condition of the fractures to assign a quality rating, from roughly 10 (very degraded rock mass) to 100 (practically intact rock). This rating directly governs the strength parameters used in stability calculations, and therefore the size of pillars or the ground support required for a given excavation.",
             "quiz": [
               {
                 "q": "What happens to the stresses around an underground excavation when ore is removed?",
@@ -3423,7 +3423,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Backfilling to mine better: cemented paste backfill",
-            "content": "Once an underground stope has been emptied of its ore, leaving it open is not a trivial matter: it weakens neighboring pillars and can encourage <strong>subsidence</strong> (surface settlement). <strong>Cemented paste backfill</strong> (CPB) addresses this problem by directly recycling processing tailings (the same fine waste mentioned earlier) mixed with a binder (3 to 6% cement) to obtain a thick paste, pumped into the empty stope where it hardens within days or weeks, reaching a strength of roughly 0.5 to 5 MPa. <br><br>This backfill plays several roles at once: it supports the walls and limits pillar convergence, it often makes it possible to <strong>recover part of the ore left in the pillars</strong> once neighboring stopes have been consolidated — ore that would otherwise be permanently lost — and, by containing sulfide tailings underground rather than at the surface, it greatly reduces exposure to oxygen and rainwater, and therefore the risk of acid mine drainage. This is a typical example where an environmental constraint (managing tailings) becomes a technical and economic lever (ground support, ore recovery).",
+            "content": "Once an underground stope has been emptied of its ore, leaving it open is not a trivial matter: it weakens neighboring pillars and can encourage <strong>subsidence</strong> (surface settlement). <strong>Cemented paste backfill</strong> (CPB) addresses this problem by directly recycling processing tailings (the same fine waste mentioned earlier) mixed with a binder (3 to 6% cement) to obtain a thick paste, pumped into the empty stope where it hardens within days or weeks, reaching a strength of roughly 0.5 to 5 MPa. <br><br>This backfill plays several roles at once: it supports the walls and limits pillar convergence, it often makes it possible to <strong>recover part of the ore left in the pillars</strong> once neighboring stopes have been consolidated (ore that would otherwise be permanently lost) and, by containing sulfide tailings underground rather than at the surface, it greatly reduces exposure to oxygen and rainwater, and therefore the risk of acid mine drainage. This is a typical example where an environmental constraint (managing tailings) becomes a technical and economic lever (ground support, ore recovery).",
             "quiz": [
               {
                 "q": "What is the main role of cemented paste backfill (CPB) in an emptied underground stope?",
@@ -3445,7 +3445,7 @@ window.COURSES_EN = [
                   "Because it turns the tailings into marketable ore"
                 ],
                 "c": 2,
-                "e": "By placing sulfide tailings underground rather than at the surface, exposure to atmospheric oxygen and rainwater — the two conditions required for pyrite oxidation — is greatly reduced."
+                "e": "By placing sulfide tailings underground rather than at the surface, exposure to atmospheric oxygen and rainwater (the two conditions required for pyrite oxidation) is greatly reduced."
               },
               {
                 "q": "Where does the raw material for cemented paste backfill come from?",
@@ -3477,7 +3477,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "From parent rock to sediment: weathering and erosion",
-            "content": "Every sediment begins with the destruction of a pre-existing rock. <strong>Weathering</strong> refers to its breakdown in place, driven by climate: <strong>physical</strong> weathering (freeze-thaw cycles, temperature changes) fragments the rock without changing its composition, while <strong>chemical</strong> weathering (dissolution, hydrolysis, oxidation) transforms certain minerals into new products, such as clays formed from the weathering of feldspars. <strong>Erosion</strong> then takes over, tearing away and moving these particles. The result of this chain of processes is a mixture of detrital grains (quartz, clays, rock fragments) that will be transported and later deposited elsewhere — the starting point of the entire sedimentary cycle.",
+            "content": "Every sediment begins with the destruction of a pre-existing rock. <strong>Weathering</strong> refers to its breakdown in place, driven by climate: <strong>physical</strong> weathering (freeze-thaw cycles, temperature changes) fragments the rock without changing its composition, while <strong>chemical</strong> weathering (dissolution, hydrolysis, oxidation) transforms certain minerals into new products, such as clays formed from the weathering of feldspars. <strong>Erosion</strong> then takes over, tearing away and moving these particles. The result of this chain of processes is a mixture of detrital grains (quartz, clays, rock fragments) that will be transported and later deposited elsewhere, the starting point of the entire sedimentary cycle.",
             "quiz": [
               {
                 "q": "What is the difference between physical and chemical weathering?",
@@ -3516,7 +3516,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Sediment transport: agents and grain-size sorting",
-            "content": "Sediments are transported by different <strong>agents</strong> — water (rivers, marine currents), wind, ice (glaciers), or gravity (rockfalls) — each leaving a recognizable signature. During transport, particles undergo <strong>grain-size sorting</strong>: the greater the transport distance and energy, the longer the finest grains stay in suspension while coarser grains settle quickly. This sorting is accompanied by progressive <strong>rounding</strong> and <strong>wear</strong> of the grains through friction. A wind-blown dune sand, sorted and rounded over long distances, is thus easily distinguished from a glacial sediment (till), unsorted and angular, transported without sorting by ice.",
+            "content": "Sediments are transported by different <strong>agents</strong>: water (rivers, marine currents), wind, ice (glaciers), or gravity (rockfalls): each leaving a recognizable signature. During transport, particles undergo <strong>grain-size sorting</strong>: the greater the transport distance and energy, the longer the finest grains stay in suspension while coarser grains settle quickly. This sorting is accompanied by progressive <strong>rounding</strong> and <strong>wear</strong> of the grains through friction. A wind-blown dune sand, sorted and rounded over long distances, is thus easily distinguished from a glacial sediment (till), unsorted and angular, transported without sorting by ice.",
             "quiz": [
               {
                 "q": "What is grain-size sorting during sediment transport?",
@@ -3594,7 +3594,7 @@ window.COURSES_EN = [
                   "Indicating an exclusively deep-ocean depositional environment"
                 ],
                 "c": 1,
-                "e": "Desiccation cracks form when fine, water-saturated sediment is exposed to air and dries, cracking into polygons — they therefore indicate a temporary period of subaerial exposure, typical of environments like floodplains or lagoons."
+                "e": "Desiccation cracks form when fine, water-saturated sediment is exposed to air and dries, cracking into polygons; they therefore indicate a temporary period of subaerial exposure, typical of environments like floodplains or lagoons."
               }
             ]
           },
@@ -3627,7 +3627,7 @@ window.COURSES_EN = [
               {
                 "q": "Where does the boundary between diagenesis and metamorphism lie?",
                 "opts": [
-                  "There is no boundary — they are synonyms",
+                  "There is no boundary; they are synonyms",
                   "Diagenesis stops, by definition, before the higher temperatures and pressures where metamorphism begins",
                   "Metamorphism always precedes diagenesis",
                   "Diagenesis only applies to igneous rocks"
@@ -3645,7 +3645,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Sequence stratigraphy: eustatic cycles and systems tracts",
-            "content": "<strong>Sequence stratigraphy</strong> interprets the sedimentary stack as a response to variations in <strong>relative sea level</strong>, combining eustatic (global) fluctuations with local basin subsidence. A <strong>depositional sequence</strong> is divided into <strong>systems tracts</strong>: the lowstand systems tract (coarse deposits near the shelf edge, often in submarine fans), the transgressive systems tract (sea level rises, coarse sedimentation retreats toward the coast), and the highstand systems tract (renewed progradation once sea level stabilizes). The <strong>discontinuity surfaces</strong> separating these tracts — notably the maximum flooding surface and the surface of forced regression — are correlatable across the basin, and sometimes beyond, making sequence stratigraphy a powerful predictive tool in petroleum exploration.",
+            "content": "<strong>Sequence stratigraphy</strong> interprets the sedimentary stack as a response to variations in <strong>relative sea level</strong>, combining eustatic (global) fluctuations with local basin subsidence. A <strong>depositional sequence</strong> is divided into <strong>systems tracts</strong>: the lowstand systems tract (coarse deposits near the shelf edge, often in submarine fans), the transgressive systems tract (sea level rises, coarse sedimentation retreats toward the coast), and the highstand systems tract (renewed progradation once sea level stabilizes). The <strong>discontinuity surfaces</strong> separating these tracts (notably the maximum flooding surface and the surface of forced regression) are correlatable across the basin, and sometimes beyond, making sequence stratigraphy a powerful predictive tool in petroleum exploration.",
             "quiz": [
               {
                 "q": "What does sequence stratigraphy fundamentally rely on?",
@@ -3738,7 +3738,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Stress and strain: how a rock deforms",
-            "content": "When a rock is subjected to <strong>stress</strong> (a force per unit area), it responds with <strong>strain</strong> that typically follows three stages. The <strong>elastic</strong> domain: the rock deforms but returns to its original shape if the stress stops. If the stress increases beyond a limit (the <strong>elastic limit</strong>), the deformation becomes <strong>permanent</strong> — it can be <strong>ductile</strong> (the rock flows without breaking, like modeling clay) or <strong>brittle</strong> (the rock fractures suddenly). A rock's behavior depends on its nature, temperature, confining pressure, and strain rate: the same rock can behave in a brittle way at the surface and ductile at depth, where temperature and pressure are higher.",
+            "content": "When a rock is subjected to <strong>stress</strong> (a force per unit area), it responds with <strong>strain</strong> that typically follows three stages. The <strong>elastic</strong> domain: the rock deforms but returns to its original shape if the stress stops. If the stress increases beyond a limit (the <strong>elastic limit</strong>), the deformation becomes <strong>permanent</strong>; it can be <strong>ductile</strong> (the rock flows without breaking, like modeling clay) or <strong>brittle</strong> (the rock fractures suddenly). A rock's behavior depends on its nature, temperature, confining pressure, and strain rate: the same rock can behave in a brittle way at the surface and ductile at depth, where temperature and pressure are higher.",
             "quiz": [
               {
                 "q": "What happens if the stress on an elastically deformed rock stops?",
@@ -3861,7 +3861,7 @@ window.COURSES_EN = [
           },
           {
             "title": "Measuring a structure: strike, dip and the geologist's compass",
-            "content": "To describe the orientation of a bedding plane or fault plane in the field, geologists measure two values with a <strong>geologic compass</strong>. <strong>Strike</strong> is the orientation of the line of intersection between the plane and a horizontal plane, expressed in degrees relative to north. <strong>Dip</strong> is the angle of inclination of the plane relative to horizontal, measured perpendicular to the strike, along with its direction (dip always \"points\" toward the downward slope of the inclined plane). These measurements, plotted on a map using a standardized symbol (a T-shape with a number indicating the dip angle), allow geologists to reconstruct the three-dimensional underground geometry of a fold or fault from point observations at the surface — the foundation of every structural geological map.",
+            "content": "To describe the orientation of a bedding plane or fault plane in the field, geologists measure two values with a <strong>geologic compass</strong>. <strong>Strike</strong> is the orientation of the line of intersection between the plane and a horizontal plane, expressed in degrees relative to north. <strong>Dip</strong> is the angle of inclination of the plane relative to horizontal, measured perpendicular to the strike, along with its direction (dip always \"points\" toward the downward slope of the inclined plane). These measurements, plotted on a map using a standardized symbol (a T-shape with a number indicating the dip angle), allow geologists to reconstruct the three-dimensional underground geometry of a fold or fault from point observations at the surface, the foundation of every structural geological map.",
             "quiz": [
               {
                 "q": "What does the strike (or azimuth) of a geological plane measure?",
@@ -3872,7 +3872,7 @@ window.COURSES_EN = [
                   "The mineralogical composition of the plane"
                 ],
                 "c": 1,
-                "e": "Strike corresponds to the orientation, expressed in degrees relative to north, of the horizontal line contained within the measured plane — that is, the intersection of that plane with a horizontal plane."
+                "e": "Strike corresponds to the orientation, expressed in degrees relative to north, of the horizontal line contained within the measured plane, that is, the intersection of that plane with a horizontal plane."
               },
               {
                 "q": "In what direction, relative to the strike, is dip measured?",
@@ -3906,7 +3906,7 @@ window.COURSES_EN = [
         "sections": [
           {
             "title": "Kinematic indicators in ductile shear zones",
-            "content": "In a <strong>ductile shear zone</strong>, rocks flow plastically without a clean break, but develop internal structures that reveal the <strong>sense of shear</strong>. <strong>Sigma clasts</strong> and <strong>delta clasts</strong> — rigid grains surrounded by an asymmetric tail of more ductile material — point in the direction of relative motion. <strong>Mylonitic foliation (S)</strong> and <strong>shear bands (C)</strong> together form the <strong>S-C fabric</strong>: the acute angle between these two families of planes directly indicates the sense of shear. At the grain scale, <strong>oblique extinction</strong> of certain minerals (quartz, micas) under polarized light reveals a crystal rotation consistent with the sense of deformation. Combined, these indicators allow the kinematics of a shear zone to be confidently reconstructed, essential for understanding the tectonic evolution of a mountain range.",
+            "content": "In a <strong>ductile shear zone</strong>, rocks flow plastically without a clean break, but develop internal structures that reveal the <strong>sense of shear</strong>. <strong>Sigma clasts</strong> and <strong>delta clasts</strong> (rigid grains surrounded by an asymmetric tail of more ductile material) point in the direction of relative motion. <strong>Mylonitic foliation (S)</strong> and <strong>shear bands (C)</strong> together form the <strong>S-C fabric</strong>: the acute angle between these two families of planes directly indicates the sense of shear. At the grain scale, <strong>oblique extinction</strong> of certain minerals (quartz, micas) under polarized light reveals a crystal rotation consistent with the sense of deformation. Combined, these indicators allow the kinematics of a shear zone to be confidently reconstructed, essential for understanding the tectonic evolution of a mountain range.",
             "quiz": [
               {
                 "q": "What are sigma clasts and delta clasts in a ductile shear zone?",

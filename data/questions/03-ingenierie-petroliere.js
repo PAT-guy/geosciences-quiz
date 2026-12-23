@@ -460,7 +460,7 @@ QDB[3] = {
         "Des fractures d’orientation aléatoire par rapport au cisaillement"
       ],
       "c": 0,
-      "e": "Les fractures de Riedel se développent en séquence lors du cisaillement progressif — les R se forment en premier, puis X, P et Y au fur et à mesure que la déformation se localise sur la zone principale."
+      "e": "Les fractures de Riedel se développent en séquence lors du cisaillement progressif : les R se forment en premier, puis X, P et Y au fur et à mesure que la déformation se localise sur la zone principale."
     },
     {
       "uid": "fr-03-039",
@@ -472,7 +472,7 @@ QDB[3] = {
         "Mesurant les vitesses de déformation actuelles par GPS le long du profil de la coupe"
       ],
       "c": 0,
-      "e": "La restauration (bed-length conservation, area conservation) est le test clé d'une coupe équilibrée — si les unités ne se restaurent pas sans gaps ni overlaps, l'interprétation structurale est incohérente."
+      "e": "La restauration (bed-length conservation, area conservation) est le test clé d'une coupe équilibrée : si les unités ne se restaurent pas sans gaps ni overlaps, l'interprétation structurale est incohérente."
     },
     {
       "uid": "fr-03-040",
@@ -484,7 +484,7 @@ QDB[3] = {
         "Le pli se développe au voisinage de la terminaison d’une faille inverse en propagation"
       ],
       "c": 3,
-      "e": "Les fault-propagation folds (Suppe & Medwedeff 1990) montrent une asymétrie caractéristique — le flanc raide du pli coïncide avec la trace de faille. Modèle dominant dans les chaînes plissées du Jura, des Appalaches et du Zagros."
+      "e": "Les fault-propagation folds (Suppe & Medwedeff 1990) montrent une asymétrie caractéristique : le flanc raide du pli coïncide avec la trace de faille. Modèle dominant dans les chaînes plissées du Jura, des Appalaches et du Zagros."
     }
   ],
   "4": [
@@ -582,7 +582,7 @@ QDB[3] = {
         "La faille dégage une forte anomalie de chaleur, conforme au frottement attendu pour une roche sèche"
       ],
       "c": 2,
-      "e": "L'absence de pic de chaleur sur San Andreas (Lachenbruch & Sass 1980) implique un coefficient de friction µ < 0,1 — beaucoup plus faible que les valeurs de laboratoire (~0,6). L'explication par la serpentinite, le talc ou la haute pression de fluide est débattue."
+      "e": "L'absence de pic de chaleur sur San Andreas (Lachenbruch & Sass 1980) implique un coefficient de friction µ < 0,1, beaucoup plus faible que les valeurs de laboratoire (~0,6). L'explication par la serpentinite, le talc ou la haute pression de fluide est débattue."
     },
     {
       "uid": "fr-03-049",
@@ -594,7 +594,7 @@ QDB[3] = {
         "Comptant le nombre de grains visibles sur une coupe 2D et en appliquant une corrélation empirique"
       ],
       "c": 1,
-      "e": "La pétrophysique numérique résout les équations d'écoulement (Stokes, Navier-Stokes ou Lattice-Boltzmann) directement sur la géométrie 3D des pores segmentée par tomographie, sans passer par une carotte physique — complément ou substitut aux mesures de laboratoire pour les échantillons rares ou fragiles."
+      "e": "La pétrophysique numérique résout les équations d'écoulement (Stokes, Navier-Stokes ou Lattice-Boltzmann) directement sur la géométrie 3D des pores segmentée par tomographie, sans passer par une carotte physique, complément ou substitut aux mesures de laboratoire pour les échantillons rares ou fragiles."
     },
     {
       "uid": "fr-03-050",

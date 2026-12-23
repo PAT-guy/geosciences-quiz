@@ -26,7 +26,7 @@ function renderFiche(container, tid, lvl) {
   container.innerHTML = `
 <div class="fiche-card">
 <div class="fiche-hdr" onclick="this.nextElementSibling.classList.toggle('open');this.setAttribute('aria-expanded',this.nextElementSibling.classList.contains('open'))" role="button" tabindex="0" aria-expanded="true" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}">
-<span class="fiche-hdr-title">${svgIcon(t.icon)} ${t.name} — ${LEVELS[+lvl].name}</span>
+<span class="fiche-hdr-title">${svgIcon(t.icon)} ${t.name} · ${LEVELS[+lvl].name}</span>
 <span class="fiche-hdr-badge" aria-hidden="true">⌄</span>
 </div>
 <div class="fiche-body open">

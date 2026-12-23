@@ -7,7 +7,7 @@ window.MINERALS_EN = [
     "col": "Colorless to white/gray/pink",
     "sys": "Trigonal",
     "g": "Tectosilicate",
-    "m": "Hardness 7 — the most abundant mineral in the crust. Undulose extinction under crossed polarizers (XPL).",
+    "m": "Hardness 7, the most abundant mineral in the crust. Undulose extinction under crossed polarizers (XPL).",
     "use": "Reservoir rock, glass, ceramics"
   },
   {
@@ -139,7 +139,7 @@ window.MINERALS_EN = [
     "col": "White/pale green",
     "sys": "Monoclinic",
     "g": "Phyllosilicate",
-    "m": "Hardness 1 — the softest mineral. Greasy feel. Serpentinization and low-temperature metamorphism.",
+    "m": "Hardness 1, the softest mineral. Greasy feel. Serpentinization and low-temperature metamorphism.",
     "use": "Cosmetics, ceramics, paint"
   },
   {
@@ -623,7 +623,7 @@ window.MINERALS_EN = [
     "col": "White/colorless",
     "sys": "Monoclinic",
     "g": "Sulfate",
-    "m": "Hardness 2 — scratched by a fingernail. Common evaporite. Selenite (large crystals).",
+    "m": "Hardness 2, scratched by a fingernail. Common evaporite. Selenite (large crystals).",
     "use": "Plaster, cement, agriculture"
   },
   {

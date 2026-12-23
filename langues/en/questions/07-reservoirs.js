@@ -193,7 +193,7 @@ QDB_EN[7] = {
         "The dissolution of carbonate grains and fracturing during uplift"
       ],
       "c": 0,
-      "e": "The initial porosity of a sand (~40%) can be reduced to below 5% by deep diagenetic cementation — the reservoir-quality window generally lies between 1 and 4 km of burial. Detail: Mechanical grain compaction during burial together with chemical cementation (silica, calcite)."
+      "e": "The initial porosity of a sand (~40%) can be reduced to below 5% by deep diagenetic cementation; the reservoir-quality window generally lies between 1 and 4 km of burial. Detail: Mechanical grain compaction during burial together with chemical cementation (silica, calcite)."
     },
     {
       "tid": 7,
@@ -223,7 +223,7 @@ QDB_EN[7] = {
         "Its permeability depends on its detrital quartz content"
       ],
       "c": 2,
-      "e": "Carbonate reservoirs (limestones, dolomites) account for ~60% of global HC reserves — their heterogeneity requires dual-porosity/dual-permeability modeling. Detail: Its porosity is often secondary (vugs, fractures) and spatially highly heterogeneous."
+      "e": "Carbonate reservoirs (limestones, dolomites) account for ~60% of global HC reserves; their heterogeneity requires dual-porosity/dual-permeability modeling. Detail: Its porosity is often secondary (vugs, fractures) and spatially highly heterogeneous."
     },
     {
       "tid": 7,
@@ -238,7 +238,7 @@ QDB_EN[7] = {
         "The distribution of fluids within the pores, according to pore-throat size"
       ],
       "c": 3,
-      "e": "Pc = 2γ cos θ / r (Young-Laplace). Capillary pressure opposes buoyancy — it limits the height of the hydrocarbon column within micropores."
+      "e": "Pc = 2γ cos θ / r (Young-Laplace). Capillary pressure opposes buoyancy; it limits the height of the hydrocarbon column within micropores."
     },
     {
       "tid": 7,
@@ -268,7 +268,7 @@ QDB_EN[7] = {
         "Cemented fractures can store a lot of fluid in a large pore volume"
       ],
       "c": 0,
-      "e": "Fracture permeability can be 100 to 10,000 times higher than matrix permeability — naturally fractured reservoirs are exploited throughout the Middle East, in Iran, and in Latin America."
+      "e": "Fracture permeability can be 100 to 10,000 times higher than matrix permeability: naturally fractured reservoirs are exploited throughout the Middle East, in Iran, and in Latin America."
     },
     {
       "tid": 7,
@@ -283,7 +283,7 @@ QDB_EN[7] = {
         "Formation-water salinity, above which salt precipitates"
       ],
       "c": 1,
-      "e": "Seal capacity is the maximum capillary pressure difference the cap rock can withstand — it determines the producible column height."
+      "e": "Seal capacity is the maximum capillary pressure difference the cap rock can withstand; it determines the producible column height."
     },
     {
       "tid": 7,
@@ -298,7 +298,7 @@ QDB_EN[7] = {
         "Reservoir depth, since heterogeneous layers undergo greater subsidence"
       ],
       "c": 2,
-      "e": "Heterogeneity at the lamina scale (varves, tidal laminae), the facies scale, and the field scale each control recovery differently — a heterogeneous reservoir has reduced sweep efficiency."
+      "e": "Heterogeneity at the lamina scale (varves, tidal laminae), the facies scale, and the field scale each control recovery differently: a heterogeneous reservoir has reduced sweep efficiency."
     }
   ],
   "1": [
@@ -420,7 +420,7 @@ QDB_EN[7] = {
         "They increase water saturation"
       ],
       "c": 1,
-      "e": "Kaolinite clogs pores and fibrous illite lines pore walls, reducing their effective radius — illite can reduce permeability by a factor of 10 to 100. Chlorite coatings sometimes help preserve porosity."
+      "e": "Kaolinite clogs pores and fibrous illite lines pore walls, reducing their effective radius: illite can reduce permeability by a factor of 10 to 100. Chlorite coatings sometimes help preserve porosity."
     },
     {
       "tid": 7,
@@ -465,7 +465,7 @@ QDB_EN[7] = {
         "Texture, sorting, and diagenetic changes"
       ],
       "c": 3,
-      "e": "The Kozeny-Carman k-φ relation (k ∝ φ³/[(1-φ)²S²]) depends on the specific surface area S — clays increase S and dramatically reduce k even at high porosity."
+      "e": "The Kozeny-Carman k-φ relation (k ∝ φ³/[(1-φ)²S²]) depends on the specific surface area S; clays increase S and dramatically reduce k even at high porosity."
     },
     {
       "tid": 7,
@@ -480,7 +480,7 @@ QDB_EN[7] = {
         "The stress-equilibrium equations around the drill bit in a radial mesh"
       ],
       "c": 1,
-      "e": "Reservoir simulators (compositional or black-oil) predict future production under different scenarios — they are calibrated (history matching) against historical production data."
+      "e": "Reservoir simulators (compositional or black-oil) predict future production under different scenarios; they are calibrated (history matching) against historical production data."
     },
     {
       "tid": 7,
@@ -495,7 +495,7 @@ QDB_EN[7] = {
         "Measure pressure and sample fluids"
       ],
       "c": 3,
-      "e": "The Modular Formation Dynamics Tester (MDT, Schlumberger) measures pressure at multiple points, determines mobility (k/µ), and samples fluids — a fundamental tool for reservoir characterization."
+      "e": "The Modular Formation Dynamics Tester (MDT, Schlumberger) measures pressure at multiple points, determines mobility (k/µ), and samples fluids: a fundamental tool for reservoir characterization."
     },
     {
       "tid": 7,
@@ -525,7 +525,7 @@ QDB_EN[7] = {
         "The limited vertical resolution, too coarse for thin bodies"
       ],
       "c": 3,
-      "e": "The vertical resolution of 3D seismic is ~10-15 m for reservoirs at 2-3 km depth — reservoir bodies thinner than that fall below the resolution threshold and must be predicted geostatistically. Detail: The limited vertical resolution (λ/4, roughly 5-15 m), too coarse for thin bodies."
+      "e": "The vertical resolution of 3D seismic is ~10-15 m for reservoirs at 2-3 km depth: reservoir bodies thinner than that fall below the resolution threshold and must be predicted geostatistically. Detail: The limited vertical resolution (λ/4, roughly 5-15 m), too coarse for thin bodies."
     },
     {
       "tid": 7,
@@ -540,7 +540,7 @@ QDB_EN[7] = {
         "Maintain reservoir pressure and displace oil toward the producing wells"
       ],
       "c": 3,
-      "e": "Waterflooding is the most widely used secondary recovery technique — the mobility ratio M = (kw/µw)/(ko/µo) controls displacement efficiency (M < 1 = favorable)."
+      "e": "Waterflooding is the most widely used secondary recovery technique: the mobility ratio M = (kw/µw)/(ko/µo) controls displacement efficiency (M < 1 = favorable)."
     },
     {
       "tid": 7,
@@ -600,7 +600,7 @@ QDB_EN[7] = {
         "Rapid cooling of the mud on contact with the rock can weld the drill string to the casing"
       ],
       "c": 0,
-      "e": "Controlling pore pressure (Ppore) is fundamental to drilling mud design (mud density × g × depth > Ppore) — the window between pore pressure and fracture pressure can be very narrow in HPHT wells."
+      "e": "Controlling pore pressure (Ppore) is fundamental to drilling mud design (mud density × g × depth > Ppore): the window between pore pressure and fracture pressure can be very narrow in HPHT wells."
     }
   ],
   "2": [
@@ -764,7 +764,7 @@ QDB_EN[7] = {
         "The absolute permeability of the rock divided by the viscosity of the phase"
       ],
       "c": 0,
-      "e": "Relative permeability curves (krw, kro, krg vs. saturation) control fluid displacement in the reservoir — they are measured on cores by forced imbibition or drainage."
+      "e": "Relative permeability curves (krw, kro, krg vs. saturation) control fluid displacement in the reservoir; they are measured on cores by forced imbibition or drainage."
     },
     {
       "tid": 7,
@@ -779,7 +779,7 @@ QDB_EN[7] = {
         "The age of reservoir diagenesis, estimated by radiometric dating of authigenic cements"
       ],
       "c": 2,
-      "e": "SCAL supplements routine core analysis (porosity, k, Sw) with dynamic properties — critical input data for reservoir simulation and EOR studies."
+      "e": "SCAL supplements routine core analysis (porosity, k, Sw) with dynamic properties, critical input data for reservoir simulation and EOR studies."
     },
     {
       "tid": 7,
@@ -809,7 +809,7 @@ QDB_EN[7] = {
         "The spread of the permeability distribution"
       ],
       "c": 3,
-      "e": "Vdp quantifies the permeability variation of a layered reservoir — a Vdp > 0.7 indicates strong heterogeneity requiring an adapted production strategy (WAG, polymer flooding)."
+      "e": "Vdp quantifies the permeability variation of a layered reservoir: a Vdp > 0.7 indicates strong heterogeneity requiring an adapted production strategy (WAG, polymer flooding)."
     },
     {
       "tid": 7,
@@ -824,7 +824,7 @@ QDB_EN[7] = {
         "Dissolution of paraffins and asphaltenes by a solvent injected together with the recovery water"
       ],
       "c": 2,
-      "e": "Polymer flooding (HPAM, xanthan) is economically viable for heterogeneous reservoirs with oil viscosity above 5 cP — it improves recovery by an average of 5-15% of the OOIP."
+      "e": "Polymer flooding (HPAM, xanthan) is economically viable for heterogeneous reservoirs with oil viscosity above 5 cP; it improves recovery by an average of 5-15% of the OOIP."
     },
     {
       "tid": 7,
@@ -839,7 +839,7 @@ QDB_EN[7] = {
         "It requires a core porosity measurement at each time step"
       ],
       "c": 0,
-      "e": "For tight oil/shale wells, the standard Arps DCA (transient b=1 to 2, then b→0) fails to converge — adapted models (SEPD, Duong) or numerical simulations are required."
+      "e": "For tight oil/shale wells, the standard Arps DCA (transient b=1 to 2, then b→0) fails to converge; adapted models (SEPD, Duong) or numerical simulations are required."
     },
     {
       "tid": 7,
@@ -854,7 +854,7 @@ QDB_EN[7] = {
         "Low-resolution 2D seismic, incapable of resolving individual fractures at the reservoir scale"
       ],
       "c": 1,
-      "e": "Naturally fractured reservoirs (NFR) in the Middle East and Asia hold more than 40% of global reserves — their characterization and modeling (dual media) is a major technical challenge."
+      "e": "Naturally fractured reservoirs (NFR) in the Middle East and Asia hold more than 40% of global reserves; their characterization and modeling (dual media) is a major technical challenge."
     },
     {
       "tid": 7,
@@ -869,7 +869,7 @@ QDB_EN[7] = {
         "Calculate the chemical composition of the reservoir gas by surface chromatography"
       ],
       "c": 2,
-      "e": "The interference test is the only method that directly measures interwell connectivity at the field scale — it reveals permeability barriers not identified by individual well logs."
+      "e": "The interference test is the only method that directly measures interwell connectivity at the field scale; it reveals permeability barriers not identified by individual well logs."
     },
     {
       "tid": 7,
@@ -884,7 +884,7 @@ QDB_EN[7] = {
         "Tensile fractures propagate along the sedimentary bedding planes"
       ],
       "c": 1,
-      "e": "The orientation of hydraulic fractures is controlled by the in-situ stress regime — in sedimentary basins under a normal stress regime, vertical fractures propagate along SHmax, which guides the orientation of horizontal well completions."
+      "e": "The orientation of hydraulic fractures is controlled by the in-situ stress regime; in sedimentary basins under a normal stress regime, vertical fractures propagate along SHmax, which guides the orientation of horizontal well completions."
     },
     {
       "tid": 7,
@@ -899,7 +899,7 @@ QDB_EN[7] = {
         "Dating cementation from the chemistry of core images"
       ],
       "c": 2,
-      "e": "DRP (micro-CT combined with lattice-Boltzmann or FVM methods) produces petrophysical properties on volumes of a few mm³ — it is especially useful for shales, whose properties are difficult to measure physically."
+      "e": "DRP (micro-CT combined with lattice-Boltzmann or FVM methods) produces petrophysical properties on volumes of a few mm³; it is especially useful for shales, whose properties are difficult to measure physically."
     }
   ],
   "3": [
@@ -961,7 +961,7 @@ QDB_EN[7] = {
         "Recover residual oil in depleted conventional reservoirs by polymer injection"
       ],
       "c": 1,
-      "e": "SAGD (Butler 1994) injects steam into an upper horizontal well — the heat lowers the viscosity of the heavy oil (<1° API), which then flows by gravity toward a lower producing well. Detail: Extract extra-heavy oils (oil sands, Athabasca) by injecting steam to create a gravity drainage chamber."
+      "e": "SAGD (Butler 1994) injects steam into an upper horizontal well: the heat lowers the viscosity of the heavy oil (<1° API), which then flows by gravity toward a lower producing well. Detail: Extract extra-heavy oils (oil sands, Athabasca) by injecting steam to create a gravity drainage chamber."
     },
     {
       "tid": 7,
@@ -976,7 +976,7 @@ QDB_EN[7] = {
         "The ratio between the initial production rate and the average rate over the life of the field"
       ],
       "c": 2,
-      "e": "RF depends on the drive mechanism, fluid viscosity, reservoir quality, and recovery techniques — EOR aims to increase RF beyond what primary and secondary recovery achieve."
+      "e": "RF depends on the drive mechanism, fluid viscosity, reservoir quality, and recovery techniques; EOR aims to increase RF beyond what primary and secondary recovery achieve."
     },
     {
       "tid": 7,
@@ -991,7 +991,7 @@ QDB_EN[7] = {
         "Tracking surface deformation with satellite radar images"
       ],
       "c": 1,
-      "e": "4D seismic has revolutionized reservoir management in the North Sea (Ekofisk, Sleipner, Schiehallion) — it allows the imaging of water displacement fronts and the identification of undrained zones."
+      "e": "4D seismic has revolutionized reservoir management in the North Sea (Ekofisk, Sleipner, Schiehallion); it allows the imaging of water displacement fronts and the identification of undrained zones."
     },
     {
       "tid": 7,

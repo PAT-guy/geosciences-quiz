@@ -13,7 +13,7 @@ QDB_EN[12] = {
         "The minimum grade uniformly imposed by the JORC reporting standard"
       ],
       "c": 0,
-      "e": "Cut-off depends on the metal price, extraction costs, and metallurgical recovery rate — it defines the reserve/waste boundary."
+      "e": "Cut-off depends on the metal price, extraction costs, and metallurgical recovery rate; it defines the reserve/waste boundary."
     },
     {
       "tid": 12,
@@ -192,7 +192,7 @@ QDB_EN[12] = {
         "Granitic pegmatites and alluvial placers, concentrating nickel by gravity sorting"
       ],
       "c": 0,
-      "e": "Ni-Cu-PGE sulfides form by magmatic immiscibility; laterites form by tropical weathering of ultramafic rocks — each accounts for ~50% of world production."
+      "e": "Ni-Cu-PGE sulfides form by magmatic immiscibility; laterites form by tropical weathering of ultramafic rocks; each accounts for ~50% of world production."
     },
     {
       "tid": 12,
@@ -237,7 +237,7 @@ QDB_EN[12] = {
         "Resources refer to metals, whereas reserves refer to fossil fuels"
       ],
       "c": 2,
-      "e": "Converting resources to reserves requires a feasibility study demonstrating technical and economic viability — a fundamental distinction in mining finance."
+      "e": "Converting resources to reserves requires a feasibility study demonstrating technical and economic viability: a fundamental distinction in mining finance."
     },
     {
       "tid": 12,
@@ -335,7 +335,7 @@ QDB_EN[12] = {
         "Epithermal systems (Au-Ag) and porphyries (Cu-Mo-Au) linked to magmatic-hydrothermal fluids"
       ],
       "c": 3,
-      "e": "Subduction generates hydrous calc-alkaline magmas — the fluids released create epithermal systems and porphyries at depth."
+      "e": "Subduction generates hydrous calc-alkaline magmas; the fluids released create epithermal systems and porphyries at depth."
     },
     {
       "tid": 12,
@@ -395,7 +395,7 @@ QDB_EN[12] = {
         "Mid-ocean ridges, by hydrothermal alteration of freshly formed basalts"
       ],
       "c": 1,
-      "e": "Phosphorites (e.g., Morocco, Jordan, Florida) form in upwelling zones by biochemical precipitation — Morocco holds ~70% of world reserves."
+      "e": "Phosphorites (e.g., Morocco, Jordan, Florida) form in upwelling zones by biochemical precipitation; Morocco holds ~70% of world reserves."
     },
     {
       "tid": 12,
@@ -500,7 +500,7 @@ QDB_EN[12] = {
         "In situ multi-element analysis, with sufficient precision for real-time grade control"
       ],
       "c": 3,
-      "e": "pXRF (portable XRF) is revolutionizing grade control in mining — it analyzes ~30 elements in 60 seconds in the field, guiding sampling and drilling decisions."
+      "e": "pXRF (portable XRF) is revolutionizing grade control in mining; it analyzes ~30 elements in 60 seconds in the field, guiding sampling and drilling decisions."
     },
     {
       "uid": "en-12-044",
@@ -620,7 +620,7 @@ QDB_EN[12] = {
         "Their exclusive use as substitute iron ores in modern steelmaking"
       ],
       "c": 1,
-      "e": "Kaolin is used in ceramics/papermaking, talc in lubrication and cosmetics, and barite (high density) in drilling muds — none of them is exploited for a metal. Detail: Their physicochemical properties (ceramics/paper, lubrication, density) without metal extraction."
+      "e": "Kaolin is used in ceramics/papermaking, talc in lubrication and cosmetics, and barite (high density) in drilling muds: none of them is exploited for a metal. Detail: Their physicochemical properties (ceramics/paper, lubrication, density) without metal extraction."
     },
     {
       "uid": "en-12-060",
@@ -632,7 +632,7 @@ QDB_EN[12] = {
         "They are absorbed by plant roots, which concentrate them as soluble carbonates"
       ],
       "c": 1,
-      "e": "In a tropical climate, poorly soluble elements (Al, Fe, Ti) remain in place and become relatively enriched, while the more mobile Ca, Na, Mg, K, and Si are leached out — the mechanism underlying the formation of laterites and bauxites."
+      "e": "In a tropical climate, poorly soluble elements (Al, Fe, Ti) remain in place and become relatively enriched, while the more mobile Ca, Na, Mg, K, and Si are leached out, the mechanism underlying the formation of laterites and bauxites."
     }
   ],
   "3": [
@@ -694,7 +694,7 @@ QDB_EN[12] = {
         "The linear correlation between two different metals measured on the same samples"
       ],
       "c": 0,
-      "e": "The variogram quantifies how grade variance increases with distance h — it is the basis of all kriging and geostatistical simulation."
+      "e": "The variogram quantifies how grade variance increases with distance h; it is the basis of all kriging and geostatistical simulation."
     },
     {
       "tid": 12,
@@ -709,7 +709,7 @@ QDB_EN[12] = {
         "Continental rifting settings with Fe-rich magmatism and oxidizing hydrothermal fluids"
       ],
       "c": 3,
-      "e": "IOCG deposits (Cu-Au-U-REE) are associated with episodes of rifting and alkaline magmatism — Olympic Dam (South Australia) holds the world's largest U and Cu reserves."
+      "e": "IOCG deposits (Cu-Au-U-REE) are associated with episodes of rifting and alkaline magmatism; Olympic Dam (South Australia) holds the world's largest U and Cu reserves."
     },
     {
       "tid": 12,
@@ -724,7 +724,7 @@ QDB_EN[12] = {
         "Fractional crystallization enriching the residual liquid in LREE, precipitating bastnäsite and monazite"
       ],
       "c": 3,
-      "e": "Carbonatites (CO₃-rich igneous rocks) are the main primary source of LREE — Bayan Obo (China, ~50% of world REE) and Mountain Pass (USA)."
+      "e": "Carbonatites (CO₃-rich igneous rocks) are the main primary source of LREE: Bayan Obo (China, ~50% of world REE) and Mountain Pass (USA)."
     },
     {
       "tid": 12,
@@ -754,7 +754,7 @@ QDB_EN[12] = {
         "Integrating wind, rainfall, and relief data into a climate model to predict site erosion"
       ],
       "c": 1,
-      "e": "Geometallurgy replaces the estimation of a single average recovery with a 3D map of metallurgical behavior — optimizing the mine plan."
+      "e": "Geometallurgy replaces the estimation of a single average recovery with a 3D map of metallurgical behavior, optimizing the mine plan."
     },
     {
       "tid": 12,
@@ -799,7 +799,7 @@ QDB_EN[12] = {
         "Resource/reserve reporting standards in Europe, aligned with the JORC and NI 43-101 codes"
       ],
       "c": 3,
-      "e": "PERC 2017 is compatible with the international CRIRSCO framework — European geologists can report under PERC for EU financial markets."
+      "e": "PERC 2017 is compatible with the international CRIRSCO framework: European geologists can report under PERC for EU financial markets."
     },
     {
       "uid": "en-12-061",
@@ -871,7 +871,7 @@ QDB_EN[12] = {
         "Variations in magnetic susceptibility related to the presence of magnetite in the host rock"
       ],
       "c": 0,
-      "e": "IP measures chargeability (the capacity to store a temporary electrical charge), which is particularly sensitive to disseminated sulfides even in low proportions — complementary to EM methods for conductive massive sulfides."
+      "e": "IP measures chargeability (the capacity to store a temporary electrical charge), which is particularly sensitive to disseminated sulfides even in low proportions, complementary to EM methods for conductive massive sulfides."
     },
     {
       "uid": "en-12-067",
@@ -883,7 +883,7 @@ QDB_EN[12] = {
         "Measure the estimation variance of the kriging used to build the block model"
       ],
       "c": 0,
-      "e": "By varying the cut-off grade, the grade-tonnage curve illustrates the trade-off: a higher cut-off reduces the mineable tonnage but increases the average grade — a key tool for economic evaluation."
+      "e": "By varying the cut-off grade, the grade-tonnage curve illustrates the trade-off: a higher cut-off reduces the mineable tonnage but increases the average grade; a key tool for economic evaluation."
     },
     {
       "uid": "en-12-068",
@@ -895,7 +895,7 @@ QDB_EN[12] = {
         "Identify the sulfur source of the sulfides within the mineralized zone"
       ],
       "c": 1,
-      "e": "The U-Pb system on zircon, which is little affected by thermal resetting, gives the crystallization age of the porphyritic magma — often supplemented by Re-Os dating of sulfides to date the mineralization event itself."
+      "e": "The U-Pb system on zircon, which is little affected by thermal resetting, gives the crystallization age of the porphyritic magma, often supplemented by Re-Os dating of sulfides to date the mineralization event itself."
     },
     {
       "uid": "en-12-069",
@@ -990,7 +990,7 @@ QDB_EN[12] = {
         "It raises fluid pressure, stabilizing metal complexes and favoring their transport"
       ],
       "c": 1,
-      "e": "The loss of H₂S during boiling destabilizes the bisulfide complexes transporting gold, causing its rapid precipitation — a key mechanism behind the high gold grades of some epithermal bonanza veins. Detail: It causes the loss of gases (CO₂, H₂S), destabilizing metal complexes and triggering their precipitation."
+      "e": "The loss of H₂S during boiling destabilizes the bisulfide complexes transporting gold, causing its rapid precipitation: a key mechanism behind the high gold grades of some epithermal bonanza veins. Detail: It causes the loss of gases (CO₂, H₂S), destabilizing metal complexes and triggering their precipitation."
     },
     {
       "uid": "en-12-073",
@@ -1014,7 +1014,7 @@ QDB_EN[12] = {
         "Silicate at high temperature and high salinity, organic at lower temperature and basic pH"
       ],
       "c": 0,
-      "e": "Depending on physicochemical conditions, gold migrates as chloride complexes (AuCl₂⁻, in hot, saline, acidic-to-neutral environments) or bisulfide complexes (Au(HS)₂⁻, in reduced, near-neutral environments) — the destabilization of these complexes controls deposition."
+      "e": "Depending on physicochemical conditions, gold migrates as chloride complexes (AuCl₂⁻, in hot, saline, acidic-to-neutral environments) or bisulfide complexes (Au(HS)₂⁻, in reduced, near-neutral environments): the destabilization of these complexes controls deposition."
     },
     {
       "uid": "en-12-075",
@@ -1050,7 +1050,7 @@ QDB_EN[12] = {
         "Rapid detrital sedimentation of ferromagnesian particles eroded from neighboring continents"
       ],
       "c": 0,
-      "e": "These crusts grow very slowly (a few mm per million years) through the hydrogenetic precipitation of Fe-Mn colloids from seawater, which adsorb cobalt and other metals — they are of interest for deep-sea exploration."
+      "e": "These crusts grow very slowly (a few mm per million years) through the hydrogenetic precipitation of Fe-Mn colloids from seawater, which adsorb cobalt and other metals; they are of interest for deep-sea exploration."
     },
     {
       "uid": "en-12-078",
@@ -1062,7 +1062,7 @@ QDB_EN[12] = {
         "Mechanical concentration by gravitational sorting of rare earth-bearing heavy minerals in an alluvial placer"
       ],
       "c": 1,
-      "e": "Lateritic weathering of a granite releases REE, which are adsorbed in ionic form onto the clays (kaolinite, halloysite) of the residual profile — they are extracted by simple ion exchange (ammonium sulfate), without heavy processing."
+      "e": "Lateritic weathering of a granite releases REE, which are adsorbed in ionic form onto the clays (kaolinite, halloysite) of the residual profile; they are extracted by simple ion exchange (ammonium sulfate), without heavy processing."
     },
     {
       "uid": "en-12-079",

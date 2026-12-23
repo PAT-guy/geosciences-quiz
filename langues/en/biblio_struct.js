@@ -6,7 +6,7 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "themes",
         "auteurs": "Allègre C.",
-        "titre": "Introduction à une histoire naturelle — La Terre à nu",
+        "titre": "Introduction à une histoire naturelle: La Terre à nu",
         "ed": "Fayard, 2006",
         "note": "Masterful popularization of Earth geology by a leading geochemist.",
         "lien": ""
@@ -16,7 +16,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Press F., Siever R., Grotzinger J., Jordan T.",
         "titre": "Understanding Earth",
         "ed": "W.H. Freeman, 7e éd. 2014",
-        "note": "The world reference textbook in general geology — clear, illustrated, rigorous.",
+        "note": "The world reference textbook in general geology: clear, illustrated, rigorous.",
         "lien": ""
       },
       {
@@ -54,7 +54,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Deer W.A., Howie R.A., Zussman J.",
         "titre": "An Introduction to the Rock-Forming Minerals",
         "ed": "Longman, 3e éd. 2013",
-        "note": "The bible of rock-forming mineralogy — Deer, Howie & Zussman (DHZ).",
+        "note": "The bible of rock-forming mineralogy: Deer, Howie & Zussman (DHZ).",
         "lien": ""
       },
       {
@@ -70,7 +70,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Le Maître R.W. (éd.)",
         "titre": "Igneous Rocks: A Classification and Glossary of Terms (IUGS)",
         "ed": "Cambridge UP, 2e éd. 2002",
-        "note": "Official IUGS classification of igneous rocks — QAPF and TAS.",
+        "note": "Official IUGS classification of igneous rocks, QAPF and TAS.",
         "lien": ""
       },
       {
@@ -86,7 +86,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Mindat.org",
         "titre": "Mineralogy Database",
         "ed": "en ligne",
-        "note": "Global mineral database — properties, photos, localities.",
+        "note": "Global mineral database: properties, photos, localities.",
         "lien": "https://www.mindat.org"
       },
       {
@@ -108,7 +108,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Faure G., Mensing T.M.",
         "titre": "Isotopes: Principles and Applications",
         "ed": "Wiley, 3e éd. 2005",
-        "note": "Reference on isotope geochemistry — dating, tracers, cosmochemistry.",
+        "note": "Reference on isotope geochemistry: dating, tracers, cosmochemistry.",
         "lien": ""
       },
       {
@@ -154,7 +154,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Gradstein F.M., Ogg J.G., Schmitz M., Ogg G. (éds)",
         "titre": "The Geologic Time Scale 2020",
         "ed": "Elsevier, 2020",
-        "note": "The absolute reference for the geological time scale — GTS2020.",
+        "note": "The absolute reference for the geological time scale, GTS2020.",
         "lien": ""
       },
       {
@@ -175,7 +175,7 @@ window.BIBLIO_STRUCT_EN = [
       },
       {
         "type": "web",
-        "auteurs": "ICS — International Commission on Stratigraphy",
+        "auteurs": "ICS: International Commission on Stratigraphy",
         "titre": "Chart stratigraphique internationale",
         "ed": "en ligne",
         "note": "The official, up-to-date chart of the geological time scale.",
@@ -184,7 +184,7 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "web",
         "auteurs": "Paleobiology Database",
-        "titre": "PBDB — Fossil Occurrences",
+        "titre": "PBDB: Fossil Occurrences",
         "ed": "en ligne",
         "note": "Global database of fossil occurrences, freely accessible.",
         "lien": "https://paleobiodb.org"
@@ -208,7 +208,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Twiss R.J., Moores E.M.",
         "titre": "Structural Geology",
         "ed": "W.H. Freeman, 2e éd. 2007",
-        "note": "The reference textbook in structural geology — from faults to accretionary prisms.",
+        "note": "The reference textbook in structural geology, from faults to accretionary prisms.",
         "lien": ""
       },
       {
@@ -224,7 +224,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Kearey P., Klepeis K., Vine F.",
         "titre": "Global Tectonics",
         "ed": "Wiley-Blackwell, 3e éd. 2009",
-        "note": "Global-scale plate tectonics — ridges, subduction zones, collisions.",
+        "note": "Global-scale plate tectonics: ridges, subduction zones, collisions.",
         "lien": ""
       },
       {
@@ -240,7 +240,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Vine F.J., Matthews D.H.",
         "titre": "Magnetic anomalies over oceanic ridges",
         "ed": "Nature 199, 1963",
-        "note": "The magnetic proof of seafloor spreading — a revolution in tectonics.",
+        "note": "The magnetic proof of seafloor spreading: a revolution in tectonics.",
         "lien": ""
       }
     ]
@@ -262,7 +262,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Marsily G. de",
         "titre": "Hydrogéologie quantitative",
         "ed": "Masson, 1981",
-        "note": "The classic French reference — still widely used for its mathematical rigor.",
+        "note": "The classic French reference, still widely used for its mathematical rigor.",
         "lien": ""
       },
       {
@@ -276,7 +276,7 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "web",
         "auteurs": "BRGM",
-        "titre": "Infoterre — portail de données hydrogéologiques",
+        "titre": "Infoterre: portail de données hydrogéologiques",
         "ed": "en ligne",
         "note": "Access to French subsurface data: boreholes, aquifers, water quality.",
         "lien": "https://infoterre.brgm.fr"
@@ -294,7 +294,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Theis C.V.",
         "titre": "The relation between the lowering of the piezometric surface and the rate and duration of discharge of a well",
         "ed": "Trans. AGU 16, 1935",
-        "note": "The founding article of quantitative hydrogeology — the Theis method.",
+        "note": "The founding article of quantitative hydrogeology, the Theis method.",
         "lien": ""
       }
     ]
@@ -308,7 +308,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Selley R.C.",
         "titre": "Elements of Petroleum Geology",
         "ed": "Elsevier, 3e éd. 2014",
-        "note": "Comprehensive introduction to petroleum geology — systems, reservoirs, traps.",
+        "note": "Comprehensive introduction to petroleum geology: systems, reservoirs, traps.",
         "lien": ""
       },
       {
@@ -338,7 +338,7 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "article",
         "auteurs": "Magoon L.B., Dow W.G.",
-        "titre": "The petroleum system — from source to trap",
+        "titre": "The petroleum system: from source to trap",
         "ed": "AAPG Memoir 60, 1994",
         "note": "Formal definition of the petroleum system concept.",
         "lien": ""
@@ -362,7 +362,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Pirajno F.",
         "titre": "Hydrothermal Mineral Deposits",
         "ed": "Springer, 2009",
-        "note": "Comprehensive reference on hydrothermal mineralization — VMS, porphyries, epithermal deposits.",
+        "note": "Comprehensive reference on hydrothermal mineralization: VMS, porphyries, epithermal deposits.",
         "lien": ""
       },
       {
@@ -370,7 +370,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Sinclair A.J., Blackwell G.H.",
         "titre": "Applied Mineral Inventory Estimation",
         "ed": "Cambridge UP, 2002",
-        "note": "Methods for mineral resource estimation — applied geostatistics.",
+        "note": "Methods for mineral resource estimation, applied geostatistics.",
         "lien": ""
       },
       {
@@ -386,12 +386,12 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Kesler S.E., Simon A.C.",
         "titre": "Mineral Resources, Economics and the Environment",
         "ed": "Cambridge UP, 2e éd. 2015",
-        "note": "Economic geology and environmental issues — including critical minerals.",
+        "note": "Economic geology and environmental issues, including critical minerals.",
         "lien": ""
       },
       {
         "type": "web",
-        "auteurs": "AIE — Agence Internationale de l'Énergie",
+        "auteurs": "AIE: Agence Internationale de l'Énergie",
         "titre": "Critical Minerals Report 2023",
         "ed": "IEA, en ligne",
         "note": "Annual report on critical minerals for the energy transition.",
@@ -416,7 +416,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Das B.M.",
         "titre": "Principles of Geotechnical Engineering",
         "ed": "Cengage, 9e éd. 2018",
-        "note": "Comprehensive introduction to geotechnical engineering — testing, foundations, settlement.",
+        "note": "Comprehensive introduction to geotechnical engineering: testing, foundations, settlement.",
         "lien": ""
       },
       {
@@ -429,10 +429,10 @@ window.BIBLIO_STRUCT_EN = [
       },
       {
         "type": "web",
-        "auteurs": "BRGM — Géorisques",
+        "auteurs": "BRGM: Géorisques",
         "titre": "Portail national des risques naturels",
         "ed": "en ligne",
-        "note": "Mapping of natural hazards in France — risk prevention plans, hazards, historical events.",
+        "note": "Mapping of natural hazards in France: risk prevention plans, hazards, historical events.",
         "lien": "https://www.georisques.gouv.fr"
       },
       {
@@ -440,7 +440,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Bieniawski Z.T.",
         "titre": "Engineering Rock Mass Classifications",
         "ed": "Wiley, 1989",
-        "note": "The RMR rock mass classification system — a world reference.",
+        "note": "The RMR rock mass classification system: a world reference.",
         "lien": ""
       },
       {
@@ -448,7 +448,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Barton N., Lien R., Lunde J.",
         "titre": "Engineering classification of rock masses for the design of tunnel support",
         "ed": "Rock Mechanics 6(4), 1974",
-        "note": "Barton's Q-system — rock mass classification for tunnels.",
+        "note": "Barton's Q-system, rock mass classification for tunnels.",
         "lien": ""
       }
     ]
@@ -462,7 +462,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Sheriff R.E., Geldart L.P.",
         "titre": "Exploration Seismology",
         "ed": "Cambridge UP, 2e éd. 1995",
-        "note": "The reference on exploration seismology — theory and petroleum applications.",
+        "note": "The reference on exploration seismology, theory and petroleum applications.",
         "lien": ""
       },
       {
@@ -470,7 +470,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Telford W.M., Geldart L.P., Sheriff R.E.",
         "titre": "Applied Geophysics",
         "ed": "Cambridge UP, 2e éd. 1990",
-        "note": "Comprehensive treatise on applied geophysics — gravity, magnetics, electrical, seismic.",
+        "note": "Comprehensive treatise on applied geophysics: gravity, magnetics, electrical, seismic.",
         "lien": ""
       },
       {
@@ -484,7 +484,7 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "web",
         "auteurs": "ESA Copernicus",
-        "titre": "Open Access Hub — Données Sentinel",
+        "titre": "Open Access Hub: Données Sentinel",
         "ed": "en ligne",
         "note": "Open access portal for Sentinel-1, 2, 3, 5P imagery.",
         "lien": "https://scihub.copernicus.eu"
@@ -532,7 +532,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Lisiecki L.E., Raymo M.E.",
         "titre": "A Pliocene-Pleistocene stack of 57 globally distributed benthic δ18O records",
         "ed": "Paleoceanography 20, 2005",
-        "note": "The LR04 curve — the world reference for Pleistocene glacial cycles.",
+        "note": "The LR04 curve, the world reference for Pleistocene glacial cycles.",
         "lien": ""
       },
       {
@@ -546,7 +546,7 @@ window.BIBLIO_STRUCT_EN = [
     ]
   },
   {
-    "cat": "French Textbooks — Prep School & First Year",
+    "cat": "French Textbooks: Prep School & First Year",
     "icon": "library",
     "refs": [
       {
@@ -562,15 +562,15 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Renard M., Lagabrielle Y., Martin E.",
         "titre": "Éléments de Géologie",
         "ed": "Dunod, 16e éd. 2018",
-        "note": "The most comprehensive French university textbook — from mineralogy to geodynamics.",
+        "note": "The most comprehensive French university textbook, from mineralogy to geodynamics.",
         "lien": ""
       },
       {
         "type": "themes",
         "auteurs": "Cuvelier G. et al.",
-        "titre": "Géologie — Classes préparatoires BCPST",
+        "titre": "Géologie: Classes préparatoires BCPST",
         "ed": "Belin, 2e éd. 2017",
-        "note": "Reference for BCPST prep classes — full syllabus with rigor.",
+        "note": "Reference for BCPST prep classes, full syllabus with rigor.",
         "lien": ""
       },
       {
@@ -586,7 +586,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Boulvain F., Coen-Aubert M.",
         "titre": "Géologie sédimentaire",
         "ed": "Presses Univ. Liège, 2013",
-        "note": "Comprehensive French textbook on sedimentology — open access.",
+        "note": "Comprehensive French textbook on sedimentology, open access.",
         "lien": "https://orbi.uliege.be/handle/2268/158589"
       },
       {
@@ -606,9 +606,9 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "article",
         "auteurs": "Société Géologique de France",
-        "titre": "BSGF — Bulletin de la Société Géologique de France",
+        "titre": "BSGF: Bulletin de la Société Géologique de France",
         "ed": "EDP Sciences",
-        "note": "The leading French-language geology journal — open access for older articles.",
+        "note": "The leading French-language geology journal, open access for older articles.",
         "lien": "https://www.bsgf.fr"
       },
       {
@@ -624,7 +624,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Mineralogical Society of America",
         "titre": "Elements",
         "ed": "MSA, bimestriel",
-        "note": "Thematic review journal in geosciences — accessible, high-quality articles.",
+        "note": "Thematic review journal in geosciences: accessible, high-quality articles.",
         "lien": "https://elementsmagazine.org"
       },
       {
@@ -632,7 +632,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Geological Society of America",
         "titre": "Geology",
         "ed": "GSA, mensuel",
-        "note": "Short, high-impact geology letters — ideal for following scientific developments.",
+        "note": "Short, high-impact geology letters, ideal for following scientific developments.",
         "lien": "https://pubs.geoscienceworld.org/gsa/geology"
       },
       {
@@ -640,7 +640,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "European Geosciences Union",
         "titre": "Solid Earth / HESS",
         "ed": "EGU, open access",
-        "note": "Fully open-access EGU journals — reference in geology and hydrology.",
+        "note": "Fully open-access EGU journals, reference in geology and hydrology.",
         "lien": "https://www.solid-earth.net"
       },
       {
@@ -668,7 +668,7 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "web",
         "auteurs": "BRGM",
-        "titre": "Dessous des terres — Podcast BRGM",
+        "titre": "Dessous des terres: Podcast BRGM",
         "ed": "Spotify / Deezer",
         "note": "BRGM explores the resources, hazards and challenges of the French subsurface.",
         "lien": "https://www.brgm.fr/fr/publications-ouvrages/podcast"
@@ -692,7 +692,7 @@ window.BIBLIO_STRUCT_EN = [
     ]
   },
   {
-    "cat": "Online Resources — Training & Tools",
+    "cat": "Online Resources: Training & Tools",
     "icon": "web",
     "refs": [
       {
@@ -705,7 +705,7 @@ window.BIBLIO_STRUCT_EN = [
       },
       {
         "type": "web",
-        "auteurs": "GeoLearning — MIT OpenCourseWare",
+        "auteurs": "GeoLearning: MIT OpenCourseWare",
         "titre": "Earth, Atmospheric and Planetary Sciences",
         "ed": "MIT, en ligne",
         "note": "Freely accessible MIT university courses in geosciences.",
@@ -721,7 +721,7 @@ window.BIBLIO_STRUCT_EN = [
       },
       {
         "type": "web",
-        "auteurs": "IRIS — Incorporated Research Institutions for Seismology",
+        "auteurs": "IRIS: Incorporated Research Institutions for Seismology",
         "titre": "Earthquake Browser & Seismic Monitor",
         "ed": "en ligne",
         "note": "Global seismicity and educational resources on seismic waves.",
@@ -748,7 +748,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "PANGAEA",
         "titre": "Publisher for Earth & Environmental Science",
         "ed": "en ligne",
-        "note": "Repository of open geoscience data — cores, geochemistry, sediments.",
+        "note": "Repository of open geoscience data: cores, geochemistry, sediments.",
         "lien": "https://www.pangaea.de"
       },
       {
@@ -756,13 +756,13 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "UniLaSalle Beauvais",
         "titre": "Ressources pédagogiques géosciences",
         "ed": "en ligne",
-        "note": "Internal UniLaSalle resource portal — accessible via the student intranet (ENT).",
+        "note": "Internal UniLaSalle resource portal, accessible via the student intranet (ENT).",
         "lien": "https://www.unilasalle.fr"
       }
     ]
   },
   {
-    "cat": "French Textbooks — Prep School & First/Second Year",
+    "cat": "French Textbooks: Prep School & First/Second Year",
     "icon": "library",
     "refs": [
       {
@@ -770,15 +770,15 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Foucault A., Raoult J.-F.",
         "titre": "Dictionnaire de géologie",
         "ed": "Dunod, 8e éd. 2014",
-        "note": "The reference dictionary in French — rigorous definitions, clear diagrams. Essential.",
+        "note": "The reference dictionary in French: rigorous definitions, clear diagrams. Essential.",
         "lien": ""
       },
       {
         "type": "themes",
         "auteurs": "Cuvelier G.",
-        "titre": "Géologie — cours et exercices résolus (BCPST)",
+        "titre": "Géologie: cours et exercices résolus (BCPST)",
         "ed": "Dunod, 2018",
-        "note": "BCPST prep — covers stratigraphy, tectonics, petrology and geodynamics with worked exercises.",
+        "note": "BCPST prep: covers stratigraphy, tectonics, petrology and geodynamics with worked exercises.",
         "lien": ""
       },
       {
@@ -786,7 +786,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Renard M., Lagabrielle Y., Martin E., de Rafélis M.",
         "titre": "Éléments de géologie",
         "ed": "Dunod, 16e éd. 2018",
-        "note": "The reference French university textbook — first to third year, comprehensive and well illustrated.",
+        "note": "The reference French university textbook: first to third year, comprehensive and well illustrated.",
         "lien": ""
       },
       {
@@ -800,7 +800,7 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "themes",
         "auteurs": "Dercourt J., Paquet J.",
-        "titre": "Géologie — objets, méthodes et modèles",
+        "titre": "Géologie: objets, méthodes et modèles",
         "ed": "Dunod, 12e éd. 2007",
         "note": "Classic textbook for French preparatory classes for the grandes écoles.",
         "lien": ""
@@ -810,7 +810,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Pellerin J., Helluin M.",
         "titre": "Les roches et leur observation",
         "ed": "Belin, 2009",
-        "note": "Rock identification in the field and in thin section — ideal for beginners.",
+        "note": "Rock identification in the field and in thin section, ideal for beginners.",
         "lien": ""
       }
     ]
@@ -822,7 +822,7 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "web",
         "auteurs": "Société Géologique de France",
-        "titre": "Géosciences en baladodiffusion — SGF Podcast",
+        "titre": "Géosciences en baladodiffusion: SGF Podcast",
         "ed": "SGF, en ligne",
         "note": "Interviews with French geoscientists about their research and careers.",
         "lien": "https://www.sgfpodcast.fr"
@@ -830,23 +830,23 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "web",
         "auteurs": "BRGM",
-        "titre": "BRGM Podcast — Les géosciences pour la société",
+        "titre": "BRGM Podcast: Les géosciences pour la société",
         "ed": "BRGM, en ligne",
         "note": "Explaining the major geological issues (water, hazards, energy) with BRGM experts.",
         "lien": "https://podcast.ausha.co/brgm"
       },
       {
         "type": "web",
-        "auteurs": "AGU — American Geophysical Union",
+        "auteurs": "AGU: American Geophysical Union",
         "titre": "Third Pod from the Sun",
         "ed": "AGU, en ligne",
-        "note": "English-language geoscience podcast — accessible stories of discoveries and researchers.",
+        "note": "English-language geoscience podcast, accessible stories of discoveries and researchers.",
         "lien": "https://thirdpodfromthesun.com"
       },
       {
         "type": "web",
         "auteurs": "CNRS",
-        "titre": "Cambrousse — le podcast terrain du CNRS",
+        "titre": "Cambrousse: le podcast terrain du CNRS",
         "ed": "CNRS, en ligne",
         "note": "Field accounts from CNRS researchers in geosciences, biology and the environment.",
         "lien": "https://www.cnrs.fr/fr/podcast/cambrousse"
@@ -856,7 +856,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Météo-France / ONERC",
         "titre": "Le Podcast Climat",
         "ed": "en ligne",
-        "note": "Scientific explanation of climate issues — complementary to the geosciences.",
+        "note": "Scientific explanation of climate issues, complementary to the geosciences.",
         "lien": "https://meteofrance.com/actualites-et-dossiers/comprendre-le-climat/podcast-climat"
       }
     ]
@@ -870,7 +870,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Benton M.J.",
         "titre": "Vertebrate Palaeontology",
         "ed": "Wiley-Blackwell, 4e éd. 2014",
-        "note": "Reference textbook in vertebrate paleontology — from fish to mammals, with phylogeny and stratigraphic context.",
+        "note": "Reference textbook in vertebrate paleontology, from fish to mammals, with phylogeny and stratigraphic context.",
         "lien": ""
       },
       {
@@ -878,7 +878,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Prothero D.R.",
         "titre": "Bringing Fossils to Life",
         "ed": "Columbia UP, 3e éd. 2013",
-        "note": "Comprehensive introduction to invertebrate and vertebrate paleontology — taphonomy, systematics, phylogeny.",
+        "note": "Comprehensive introduction to invertebrate and vertebrate paleontology: taphonomy, systematics, phylogeny.",
         "lien": ""
       },
       {
@@ -886,7 +886,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Clarkson E.N.K.",
         "titre": "Invertebrate Palaeontology and Evolution",
         "ed": "Blackwell, 4e éd. 1998",
-        "note": "Classic textbook on marine invertebrate paleontology — trilobites, brachiopods, cephalopods.",
+        "note": "Classic textbook on marine invertebrate paleontology: trilobites, brachiopods, cephalopods.",
         "lien": ""
       },
       {
@@ -902,15 +902,15 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Alvarez W. et al.",
         "titre": "Extraterrestrial cause for the Cretaceous-Tertiary extinction",
         "ed": "Science 208, 1980",
-        "note": "The article proposing a meteorite impact as the cause of the K-Pg extinction — a revolution in paleontology.",
+        "note": "The article proposing a meteorite impact as the cause of the K-Pg extinction: a revolution in paleontology.",
         "lien": ""
       },
       {
         "type": "web",
         "auteurs": "Paleobiology Database",
-        "titre": "PBDB — Fossil Occurrences",
+        "titre": "PBDB: Fossil Occurrences",
         "ed": "en ligne",
-        "note": "Global database of Phanerozoic fossil occurrences — freely accessible.",
+        "note": "Global database of Phanerozoic fossil occurrences, freely accessible.",
         "lien": "https://paleobiodb.org"
       },
       {
@@ -918,7 +918,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Fossilworks",
         "titre": "Interface Paleobiology Database",
         "ed": "en ligne",
-        "note": "Public interface to the PBDB — search by taxon, period, locality.",
+        "note": "Public interface to the PBDB: search by taxon, period, locality.",
         "lien": "https://fossilworks.org"
       }
     ]
@@ -930,7 +930,7 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "themes",
         "auteurs": "Cas R.A.F., Wright J.V.",
-        "titre": "Volcanic Successions — Modern and Ancient",
+        "titre": "Volcanic Successions: Modern and Ancient",
         "ed": "Chapman & Hall, 1987",
         "note": "Comprehensive reference on volcanology: eruption types, pyroclastic deposits, environments.",
         "lien": ""
@@ -940,7 +940,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Schmincke H.-U.",
         "titre": "Volcanism",
         "ed": "Springer, 2004",
-        "note": "Modern synthesis of physical and chemical volcanology — from magma to hazards.",
+        "note": "Modern synthesis of physical and chemical volcanology, from magma to hazards.",
         "lien": ""
       },
       {
@@ -948,7 +948,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Turcotte D.L., Schubert G.",
         "titre": "Geodynamics",
         "ed": "Cambridge UP, 3e éd. 2014",
-        "note": "Reference textbook in quantitative geodynamics — tectonics, heat, gravity, isostasy.",
+        "note": "Reference textbook in quantitative geodynamics: tectonics, heat, gravity, isostasy.",
         "lien": ""
       },
       {
@@ -956,7 +956,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Morgan W.J.",
         "titre": "Rises, trenches, great faults and crustal blocks",
         "ed": "J. Geophys. Res. 73, 1968",
-        "note": "The founding article on hotspots and rigid plates — with Hess and McKenzie, a pillar of plate tectonics.",
+        "note": "The founding article on hotspots and rigid plates, with Hess and McKenzie, a pillar of plate tectonics.",
         "lien": ""
       },
       {
@@ -964,7 +964,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Smithsonian Institution",
         "titre": "Global Volcanism Program",
         "ed": "en ligne",
-        "note": "Database of all active volcanoes and their eruptive history — real-time monitoring.",
+        "note": "Database of all active volcanoes and their eruptive history, real-time monitoring.",
         "lien": "https://volcano.si.edu"
       },
       {
@@ -972,7 +972,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "IPGP",
         "titre": "Observatoires volcanologiques français",
         "ed": "en ligne",
-        "note": "French volcanological observatories — OVPF (Réunion), OVSG (Guadeloupe), OVSM (Martinique) — monitoring and bulletins.",
+        "note": "French volcanological observatories: OVPF (Réunion), OVSG (Guadeloupe), OVSM (Martinique), monitoring and bulletins.",
         "lien": "https://www.ipgp.fr"
       }
     ]
@@ -986,7 +986,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Bradley R.S.",
         "titre": "Paleoclimatology: Reconstructing Climates of the Quaternary",
         "ed": "Elsevier, 3e éd. 2015",
-        "note": "Comprehensive reference on paleoclimatic methods and archives — cores, pollen, corals, speleothems.",
+        "note": "Comprehensive reference on paleoclimatic methods and archives: cores, pollen, corals, speleothems.",
         "lien": ""
       },
       {
@@ -994,7 +994,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Lowe J.J., Walker M.J.C.",
         "titre": "Reconstructing Quaternary Environments",
         "ed": "Routledge, 3e éd. 2014",
-        "note": "Methods for reconstructing Quaternary environments — glaciations, interglacials, dating.",
+        "note": "Methods for reconstructing Quaternary environments: glaciations, interglacials, dating.",
         "lien": ""
       },
       {
@@ -1002,7 +1002,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Lisiecki L.E., Raymo M.E.",
         "titre": "A Plio-Pleistocene stack of 57 benthic δ18O records",
         "ed": "Paleoceanography 20, 2005",
-        "note": "The LR04 curve — the world reference for Pleistocene glacial cycles from benthic foraminifera.",
+        "note": "The LR04 curve, the world reference for Pleistocene glacial cycles from benthic foraminifera.",
         "lien": ""
       },
       {
@@ -1010,7 +1010,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "EPICA Community Members",
         "titre": "Eight glacial cycles from an Antarctic ice core",
         "ed": "Nature 429, 2004",
-        "note": "800,000 years of CO2 and temperature recorded in EPICA Dome C ice — evidence of Milankovitch cycles.",
+        "note": "800,000 years of CO2 and temperature recorded in EPICA Dome C ice, evidence of Milankovitch cycles.",
         "lien": ""
       },
       {
@@ -1018,7 +1018,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "WGMS",
         "titre": "World Glacier Monitoring Service",
         "ed": "en ligne",
-        "note": "Monitoring and database of the world's glaciers since 1894 — free access to volume change data.",
+        "note": "Monitoring and database of the world's glaciers since 1894, free access to volume change data.",
         "lien": "https://wgms.ch"
       },
       {
@@ -1026,7 +1026,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "NOAA Paleoclimatology",
         "titre": "World Data Service for Paleoclimatology",
         "ed": "en ligne",
-        "note": "Global archive of paleoclimate data — ice cores, speleothems, corals, pollen.",
+        "note": "Global archive of paleoclimate data: ice cores, speleothems, corals, pollen.",
         "lien": "https://www.ncdc.noaa.gov/data-access/paleoclimatology-data"
       }
     ]
@@ -1040,7 +1040,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Deer W.A., Howie R.A., Zussman J.",
         "titre": "An Introduction to the Rock-Forming Minerals",
         "ed": "Longman, 3e éd. 2013",
-        "note": "The bible of rock-forming mineralogy — DHZ: an exhaustive reference on silicate minerals.",
+        "note": "The bible of rock-forming mineralogy, DHZ: an exhaustive reference on silicate minerals.",
         "lien": ""
       },
       {
@@ -1048,7 +1048,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Klein C., Dutrow B.",
         "titre": "Manual of Mineral Science",
         "ed": "Wiley, 23e éd. 2007",
-        "note": "The world reference mineralogy textbook, successor to Dana — crystallography, physical properties.",
+        "note": "The world reference mineralogy textbook, successor to Dana: crystallography, physical properties.",
         "lien": ""
       },
       {
@@ -1056,7 +1056,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Rollinson H.",
         "titre": "Using Geochemical Data: Evaluation, Presentation, Interpretation",
         "ed": "Longman, 1993",
-        "note": "Practical guide to interpreting geochemical data — diagrams, normalization, discrimination.",
+        "note": "Practical guide to interpreting geochemical data: diagrams, normalization, discrimination.",
         "lien": ""
       },
       {
@@ -1072,7 +1072,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "RRUFF Project",
         "titre": "Raman & IR Spectra Database",
         "ed": "en ligne",
-        "note": "Reference Raman and infrared spectra for mineral identification — University of Arizona.",
+        "note": "Reference Raman and infrared spectra for mineral identification, University of Arizona.",
         "lien": "https://rruff.info"
       },
       {
@@ -1080,7 +1080,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Webmineral.com",
         "titre": "Crystallographic Mineral Data",
         "ed": "en ligne",
-        "note": "Crystallographic data and physical properties of minerals — useful for identification.",
+        "note": "Crystallographic data and physical properties of minerals, useful for identification.",
         "lien": "https://www.webmineral.com"
       }
     ]
@@ -1094,7 +1094,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Sigurdsson H. et al.",
         "titre": "Encyclopedia of Volcanoes",
         "ed": "Academic Press, 2e éd. 2015",
-        "note": "The world's encyclopedic reference on volcanism — processes, types, hazards.",
+        "note": "The world's encyclopedic reference on volcanism: processes, types, hazards.",
         "lien": ""
       },
       {
@@ -1102,13 +1102,13 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Francis P., Oppenheimer C.",
         "titre": "Volcanoes",
         "ed": "Oxford UP, 2e éd. 2004",
-        "note": "Accessible and comprehensive textbook on volcanology — phenomena, hazards, monitoring.",
+        "note": "Accessible and comprehensive textbook on volcanology: phenomena, hazards, monitoring.",
         "lien": ""
       },
       {
         "type": "web",
         "auteurs": "Global Volcanism Program",
-        "titre": "Smithsonian Institution — Volcanoes of the World",
+        "titre": "Smithsonian Institution: Volcanoes of the World",
         "ed": "Smithsonian, en ligne",
         "note": "Global database of active, erupting and Holocene volcanoes.",
         "lien": "https://volcano.si.edu"
@@ -1118,7 +1118,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "OVSG-IPGP",
         "titre": "Observatoire Volcanologique de Guadeloupe",
         "ed": "IPGP, en ligne",
-        "note": "Real-time monitoring of La Soufrière de Guadeloupe — data and bulletins.",
+        "note": "Real-time monitoring of La Soufrière de Guadeloupe, data and bulletins.",
         "lien": "https://www.ipgp.fr/fr/ovsg"
       },
       {
@@ -1126,7 +1126,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Le Bas M.J. et al.",
         "titre": "A chemical classification of volcanic rocks based on the total alkali-silica content",
         "ed": "J. Petrol. 27(3), 1986",
-        "note": "The TAS diagram for classifying volcanic rocks — international IUGS reference.",
+        "note": "The TAS diagram for classifying volcanic rocks, international IUGS reference.",
         "lien": ""
       }
     ]
@@ -1140,7 +1140,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Hoek E., Bray J.W.",
         "titre": "Rock Slope Engineering",
         "ed": "Institution of Mining and Metallurgy, 4e éd. 2005",
-        "note": "World reference for rock slope stability — calculation methods and case studies.",
+        "note": "World reference for rock slope stability, calculation methods and case studies.",
         "lien": ""
       },
       {
@@ -1148,7 +1148,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Terzaghi K., Peck R.B., Mesri G.",
         "titre": "Soil Mechanics in Engineering Practice",
         "ed": "Wiley, 3e éd. 1996",
-        "note": "Terzaghi's classic soil mechanics text — consolidation, bearing capacity, settlement.",
+        "note": "Terzaghi's classic soil mechanics text: consolidation, bearing capacity, settlement.",
         "lien": ""
       },
       {
@@ -1162,7 +1162,7 @@ window.BIBLIO_STRUCT_EN = [
       {
         "type": "web",
         "auteurs": "Rocscience",
-        "titre": "RS2, Slide, Unwedge — logiciels géotechnique",
+        "titre": "RS2, Slide, Unwedge: logiciels géotechnique",
         "ed": "Rocscience, en ligne",
         "note": "Professional reference software suite for geotechnical engineering (student versions available).",
         "lien": "https://www.rocscience.com"
@@ -1172,7 +1172,7 @@ window.BIBLIO_STRUCT_EN = [
         "auteurs": "Hoek E., Brown E.T.",
         "titre": "Empirical strength criterion for rock masses",
         "ed": "J. Geotech. Eng. ASCE 106, 1980",
-        "note": "The Hoek-Brown failure criterion — a world reference for rock mass strength.",
+        "note": "The Hoek-Brown failure criterion: a world reference for rock mass strength.",
         "lien": ""
       }
     ]

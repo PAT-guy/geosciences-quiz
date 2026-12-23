@@ -94,7 +94,7 @@ QDB[9] = {
         "Des vibrations sismiques induites, comparables à celles des tirs de mine à ciel ouvert"
       ],
       "c": 2,
-      "e": "Les ruptures de parcs à résidus (Brumadinho, Brésil 2019 : 270 morts ; Samarco 2015) ont provoqué des catastrophes environnementales majeures — la réglementation de stabilité des digues est de plus en plus sévère."
+      "e": "Les ruptures de parcs à résidus (Brumadinho, Brésil 2019 : 270 morts ; Samarco 2015) ont provoqué des catastrophes environnementales majeures : la réglementation de stabilité des digues est de plus en plus sévère."
     },
     {
       "uid": "fr-09-009",
@@ -142,7 +142,7 @@ QDB[9] = {
         "Traitement du minerai, puis découverte du gisement, puis extraction"
       ],
       "c": 1,
-      "e": "Un projet minier suit un cycle de vie type : exploration (prospection, forages), évaluation (ressources/réserves), exploitation (extraction et traitement), puis fermeture et réhabilitation du site — cette dernière étant planifiée et budgétée dès la conception du projet."
+      "e": "Un projet minier suit un cycle de vie type : exploration (prospection, forages), évaluation (ressources/réserves), exploitation (extraction et traitement), puis fermeture et réhabilitation du site, cette dernière étant planifiée et budgétée dès la conception du projet."
     }
   ],
   "1": [
@@ -156,7 +156,7 @@ QDB[9] = {
         "L'exploitation de filons subverticaux étroits, remblayés à l'avancement"
       ],
       "c": 1,
-      "e": "La méthode room and pillar laisse 30–50% du minerai en piliers — la récupération est améliorée par le pilier recovery (abattage des piliers en retraite progressive) mais au risque de subsidence."
+      "e": "La méthode room and pillar laisse 30–50% du minerai en piliers : la récupération est améliorée par le pilier recovery (abattage des piliers en retraite progressive) mais au risque de subsidence."
     },
     {
       "uid": "fr-09-014",
@@ -168,7 +168,7 @@ QDB[9] = {
         "L’angle des talus, la largeur des banquettes et la pente des rampes"
       ],
       "c": 1,
-      "e": "Le fonçage de puits est l'opération la plus coûteuse et risquée d'un projet minier souterrain — il conditionne toute la durée de vie de la mine (débit, ventilation, accès)."
+      "e": "Le fonçage de puits est l'opération la plus coûteuse et risquée d'un projet minier souterrain ; il conditionne toute la durée de vie de la mine (débit, ventilation, accès)."
     },
     {
       "uid": "fr-09-015",
@@ -192,7 +192,7 @@ QDB[9] = {
         "Simuler l'écoulement des eaux de mine dans les galeries et chantiers souterrains"
       ],
       "c": 2,
-      "e": "Le block model (Vulcan, Surpac, Leapfrog) est le modèle de référence en mine — chaque bloc a une teneur estimée par krigeage et une classification (ressource/stérile) selon la cut-off grade."
+      "e": "Le block model (Vulcan, Surpac, Leapfrog) est le modèle de référence en mine : chaque bloc a une teneur estimée par krigeage et une classification (ressource/stérile) selon la cut-off grade."
     },
     {
       "uid": "fr-09-017",
@@ -204,7 +204,7 @@ QDB[9] = {
         "L'emplacement des rampes d'accès réduisant la distance parcourue par les camions de la mine"
       ],
       "c": 1,
-      "e": "LG (et ses implémentations modernes : Whittle, Datamine) cherche le contenant 3D de valeur maximale sous contrainte de pentes de talus — fondement de tout projet minier à ciel ouvert."
+      "e": "LG (et ses implémentations modernes : Whittle, Datamine) cherche le contenant 3D de valeur maximale sous contrainte de pentes de talus, fondement de tout projet minier à ciel ouvert."
     },
     {
       "uid": "fr-09-018",
@@ -216,7 +216,7 @@ QDB[9] = {
         "L’effondrement gravitaire contrôlé du minerai vers des points de soutirage"
       ],
       "c": 3,
-      "e": "Le block caving (Ex. Chuquicamata underground, El Teniente) exploite la fracturation naturelle — la fragmentation dépend de l'Index de cavabilité (MRMR, RMR)."
+      "e": "Le block caving (Ex. Chuquicamata underground, El Teniente) exploite la fracturation naturelle : la fragmentation dépend de l'Index de cavabilité (MRMR, RMR)."
     },
     {
       "uid": "fr-09-019",
@@ -228,7 +228,7 @@ QDB[9] = {
         "Des compteurs de tonnage et un GPS pour suivre la productivité des engins"
       ],
       "c": 2,
-      "e": "Le radar à balayage de surface (Slope Stability Radar, SSR) détecte des déplacements de 0,1 mm sur des talus à 1 km — il a permis d'évacuer des chantiers avant des ruptures majeures (ex. Escondida 2007)."
+      "e": "Le radar à balayage de surface (Slope Stability Radar, SSR) détecte des déplacements de 0,1 mm sur des talus à 1 km ; il a permis d'évacuer des chantiers avant des ruptures majeures (ex. Escondida 2007)."
     },
     {
       "uid": "fr-09-020",
@@ -240,7 +240,7 @@ QDB[9] = {
         "La gestion des impacts, la surveillance, la fermeture et son financement"
       ],
       "c": 3,
-      "e": "La garantie financière pour la réhabilitation est obligatoire en France (code minier) et dans la plupart des pays — elle couvre les coûts de dépollution et de réhabilitation post-fermeture."
+      "e": "La garantie financière pour la réhabilitation est obligatoire en France (code minier) et dans la plupart des pays : elle couvre les coûts de dépollution et de réhabilitation post-fermeture."
     },
     {
       "uid": "fr-09-021",
@@ -264,7 +264,7 @@ QDB[9] = {
         "La dilution, le rejet en rivière et la décantation, selon les règles de gestion des sables"
       ],
       "c": 2,
-      "e": "Le cyanure (DL50 = 1 mg/kg chez l'humain) nécessite un confinement total — l'ICMC certifie les mines respectant les meilleures pratiques de gestion, réduisant le risque de déversements accidentels."
+      "e": "Le cyanure (DL50 = 1 mg/kg chez l'humain) nécessite un confinement total : l'ICMC certifie les mines respectant les meilleures pratiques de gestion, réduisant le risque de déversements accidentels."
     },
     {
       "uid": "fr-09-064",
@@ -300,7 +300,7 @@ QDB[9] = {
         "Les carbonates des stériles se dissolvent en présence d’eau de pluie et libèrent des bicarbonates"
       ],
       "c": 1,
-      "e": "Le DMA est le principal risque environnemental des mines de sulfures — son pH peut descendre à <2, mobilisant les métaux lourds (Cu, Zn, As, Pb) dans les eaux réceptrices."
+      "e": "Le DMA est le principal risque environnemental des mines de sulfures ; son pH peut descendre à <2, mobilisant les métaux lourds (Cu, Zn, As, Pb) dans les eaux réceptrices."
     }
   ],
   "2": [
@@ -374,7 +374,7 @@ QDB[9] = {
         "Le test de Los Angeles, qui évalue la résistance à l'abrasion des granulats"
       ],
       "c": 2,
-      "e": "L'UCS (MPa) est la résistance de référence des roches — du calcaire tendre (10 MPa) au quartzite (300 MPa). Il calibre les systèmes de classification RMR et Q."
+      "e": "L'UCS (MPa) est la résistance de référence des roches, du calcaire tendre (10 MPa) au quartzite (300 MPa). Il calibre les systèmes de classification RMR et Q."
     },
     {
       "uid": "fr-09-032",
@@ -386,7 +386,7 @@ QDB[9] = {
         "La couleur, la dureté Mohs, l’éclat et la minéralogie de la roche"
       ],
       "c": 2,
-      "e": "Le Q de Barton (1974) couvre 6 ordres de grandeur (0,001–1000) — il est directement utilisé pour dimensionner le soutènement des galeries et des cavernes souterraines."
+      "e": "Le Q de Barton (1974) couvre 6 ordres de grandeur (0,001–1000) ; il est directement utilisé pour dimensionner le soutènement des galeries et des cavernes souterraines."
     },
     {
       "uid": "fr-09-033",
@@ -398,7 +398,7 @@ QDB[9] = {
         "La pression interstitielle des fluides dans les pores des roches encaissantes"
       ],
       "c": 2,
-      "e": "La sismologie de mine (mine seismology) surveille les événements microsismiques induits par l'exploitation — le rock burst (éjection violente de roches) est le principal risque dans les mines profondes."
+      "e": "La sismologie de mine (mine seismology) surveille les événements microsismiques induits par l'exploitation : le rock burst (éjection violente de roches) est le principal risque dans les mines profondes."
     },
     {
       "uid": "fr-09-034",
@@ -422,7 +422,7 @@ QDB[9] = {
         "La simple clôture physique du périmètre minier, sans traitement des sols contaminés"
       ],
       "c": 0,
-      "e": "La fermeture de mine (mine closure) est réglementée dans la plupart des juridictions — la garantie financière (cautionnement) doit couvrir l'ensemble des coûts de réhabilitation même en cas de faillite de l'opérateur."
+      "e": "La fermeture de mine (mine closure) est réglementée dans la plupart des juridictions : la garantie financière (cautionnement) doit couvrir l'ensemble des coûts de réhabilitation même en cas de faillite de l'opérateur."
     },
     {
       "uid": "fr-09-036",
@@ -470,7 +470,7 @@ QDB[9] = {
         "La stabilité sous l’effet des forces résistantes, motrices et de l’eau"
       ],
       "c": 3,
-      "e": "Les analyses de stabilité de talus (Bishop, Morgenstern-Price, MEF) sont réglementairement obligatoires — un FS < 1,2 en conditions saturées est dangereux."
+      "e": "Les analyses de stabilité de talus (Bishop, Morgenstern-Price, MEF) sont réglementairement obligatoires : un FS < 1,2 en conditions saturées est dangereux."
     },
     {
       "uid": "fr-09-040",
@@ -568,7 +568,7 @@ QDB[9] = {
         "L'absence de soutènement des parois, favorisant un effondrement contrôlé des épontes"
       ],
       "c": 0,
-      "e": "La dilution (apport de stérile) réduit la teneur tête de l'usine et donc la récupération — dans les gisements aurifères à haute teneur (>10 g/t Au), même 5% de dilution peut réduire significativement la rentabilité."
+      "e": "La dilution (apport de stérile) réduit la teneur tête de l'usine et donc la récupération ; dans les gisements aurifères à haute teneur (>10 g/t Au), même 5% de dilution peut réduire significativement la rentabilité."
     },
     {
       "uid": "fr-09-048",
@@ -580,7 +580,7 @@ QDB[9] = {
         "Combler les vides et améliorer la stabilité après extraction du minerai"
       ],
       "c": 3,
-      "e": "Le Paste Fill (remblai pâteux cimenté, 3–7% de ciment) est la technique standard dans les mines souterraines modernes — il permet de récupérer 90–95% du minerai en incluant les piliers."
+      "e": "Le Paste Fill (remblai pâteux cimenté, 3–7% de ciment) est la technique standard dans les mines souterraines modernes ; il permet de récupérer 90–95% du minerai en incluant les piliers."
     },
     {
       "uid": "fr-09-049",
@@ -592,7 +592,7 @@ QDB[9] = {
         "Les cours du métal et le taux d’actualisation pour régler la vitesse des broyeurs"
       ],
       "c": 0,
-      "e": "Le broyage représente 30–50% de la consommation énergétique totale d'une mine — l'optimisation du circuit (SAG+ball mill, HPGR) peut réduire l'énergie spécifique de 20–30%."
+      "e": "Le broyage représente 30–50% de la consommation énergétique totale d'une mine : l'optimisation du circuit (SAG+ball mill, HPGR) peut réduire l'énergie spécifique de 20–30%."
     },
     {
       "uid": "fr-09-050",
@@ -604,7 +604,7 @@ QDB[9] = {
         "L’espacement tient compte de la variabilité spatiale et de la précision recherchée"
       ],
       "c": 3,
-      "e": "La maille de forage optimale (Kriging efficiency) dépend de la structure spatiale du gisement — trop large → incertitude élevée, trop serrée → coût d'exploration excessif sans gain d'information."
+      "e": "La maille de forage optimale (Kriging efficiency) dépend de la structure spatiale du gisement : trop large → incertitude élevée, trop serrée → coût d'exploration excessif sans gain d'information."
     },
     {
       "uid": "fr-09-051",
@@ -616,7 +616,7 @@ QDB[9] = {
         "La valeur attendue d’une meilleure décision grâce à des informations supplémentaires"
       ],
       "c": 3,
-      "e": "Le VOI (Value of Information) est un outil d'aide à la décision basé sur la théorie bayésienne — il compare le coût marginal de l'information à la réduction d'incertitude sur la valeur du projet."
+      "e": "Le VOI (Value of Information) est un outil d'aide à la décision basé sur la théorie bayésienne : il compare le coût marginal de l'information à la réduction d'incertitude sur la valeur du projet."
     },
     {
       "uid": "fr-09-052",
@@ -640,7 +640,7 @@ QDB[9] = {
         "La découverte d’au moins trois gisements voisins de même type dans la région"
       ],
       "c": 2,
-      "e": "La distinction ressources/réserves est fondamentale — les réserves Proven (mesurées) et Probable (indiquées) nécessitent une étude de préfaisabilité ou faisabilité complète."
+      "e": "La distinction ressources/réserves est fondamentale : les réserves Proven (mesurées) et Probable (indiquées) nécessitent une étude de préfaisabilité ou faisabilité complète."
     }
   ],
   "4": [
@@ -714,7 +714,7 @@ QDB[9] = {
         "À fort pendage, avec des terrains et un minerai suffisamment résistants"
       ],
       "c": 3,
-      "e": "Le shrinkage stoping présente l'inconvénient d'immobiliser le minerai pendant toute la durée d'exploitation du chantier — il est remplacé par les méthodes longitudinales en retraite dans la plupart des mines modernes."
+      "e": "Le shrinkage stoping présente l'inconvénient d'immobiliser le minerai pendant toute la durée d'exploitation du chantier ; il est remplacé par les méthodes longitudinales en retraite dans la plupart des mines modernes."
     },
     {
       "uid": "fr-09-060",
@@ -726,7 +726,7 @@ QDB[9] = {
         "Nom du gisement, date de découverte, langue du pays et fuseau horaire"
       ],
       "c": 2,
-      "e": "La tornado chart (diagramme en tornade) visualise la sensibilité relative de la VAN aux différents paramètres — le prix du métal et les coûts d'exploitation dominent généralement (>50% de la variance)."
+      "e": "La tornado chart (diagramme en tornade) visualise la sensibilité relative de la VAN aux différents paramètres : le prix du métal et les coûts d'exploitation dominent généralement (>50% de la variance)."
     },
     {
       "uid": "fr-09-061",
@@ -738,7 +738,7 @@ QDB[9] = {
         "Des stocks de minerai constitués avant l’étude du marché"
       ],
       "c": 0,
-      "e": "Les mines intelligentes (Oyu Tolgoi, Boliden Aitik) combinent flottes autonomes, optimisation de la chaîne de valeur en temps réel et maintenance prédictive — réduction des coûts de 15–25% et amélioration de la sécurité."
+      "e": "Les mines intelligentes (Oyu Tolgoi, Boliden Aitik) combinent flottes autonomes, optimisation de la chaîne de valeur en temps réel et maintenance prédictive, réduction des coûts de 15–25% et amélioration de la sécurité."
     },
     {
       "uid": "fr-09-062",
@@ -750,7 +750,7 @@ QDB[9] = {
         "La demande en eau concurrence d’autres usages dans une région peu arrosée"
       ],
       "c": 3,
-      "e": "La désalinisation (Antofagasta Minerals) et le recyclage des eaux de procédé sont maintenant obligatoires dans les nouvelles mines en zones arides — l'eau est souvent plus précieuse que l'énergie pour ces projets."
+      "e": "La désalinisation (Antofagasta Minerals) et le recyclage des eaux de procédé sont maintenant obligatoires dans les nouvelles mines en zones arides : l'eau est souvent plus précieuse que l'énergie pour ces projets."
     },
     {
       "uid": "fr-09-063",

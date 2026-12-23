@@ -6,7 +6,7 @@ const GISEMENTS_FR = [
     pays: "Arabie Saoudite",
     lat: 24.5,
     lon: 49,
-    prod: "3,8 Mb/j — plus grand gisement mondial",
+    prod: "3,8 Mb/j, plus grand gisement mondial",
     desc: "Gisement pétrolier supergéant dans les carbonates jurassiques. Découvert en 1948, il représente ~8% de la production mondiale.",
   },
   {
@@ -117,7 +117,7 @@ const GISEMENTS_FR = [
     lat: 54,
     lon: 87,
     prod: "250 Mt/an (bassin Kouzbass)",
-    desc: "Bassin de Kouzbass — premier bassin houiller de Russie. Charbons du Carbonifère à Permien, cokéfiables.",
+    desc: "Bassin de Kouzbass, premier bassin houiller de Russie. Charbons du Carbonifère à Permien, cokéfiables.",
   },
   {
     id: "g13",
@@ -137,7 +137,7 @@ const GISEMENTS_FR = [
     lat: 37.5,
     lon: 112,
     prod: "1 Gt/an",
-    desc: "Province du charbon en Chine — représente ~30% de la production nationale. Charbons du Carbonifère-Permien.",
+    desc: "Province du charbon en Chine, représente ~30% de la production nationale. Charbons du Carbonifère-Permien.",
   },
   {
     id: "g15",
@@ -146,7 +146,7 @@ const GISEMENTS_FR = [
     pays: "Chili",
     lat: -24.3,
     lon: -69,
-    prod: "1,2 Mt Cu/an — plus grande mine mondiale",
+    prod: "1,2 Mt Cu/an, plus grande mine mondiale",
     desc: "Porphyre cuprifère andin géant. Cuivre hypogène et supergène dans un complexe porphyrique de l’Éocène supérieur à l’Oligocène.",
   },
   {
@@ -197,7 +197,7 @@ const GISEMENTS_FR = [
     lat: 40.5,
     lon: -112.1,
     prod: "0,22 Mt Cu/an",
-    desc: "Porphyre cuprifère de l'Utah. L'une des plus vieilles mines à ciel ouvert du monde — cratère visible depuis l'espace.",
+    desc: "Porphyre cuprifère de l'Utah. L'une des plus vieilles mines à ciel ouvert du monde, cratère visible depuis l'espace.",
   },
   {
     id: "g21",
@@ -227,7 +227,7 @@ const GISEMENTS_FR = [
     lat: 51.7,
     lon: 36.2,
     prod: "100 Mt/an",
-    desc: "Anomalie magnétique de Koursk — plus grande réserve de fer d'Europe. BIF du Précambrien sous couverture sédimentaire.",
+    desc: "Anomalie magnétique de Koursk, plus grande réserve de fer d'Europe. BIF du Précambrien sous couverture sédimentaire.",
   },
   {
     id: "g24",
@@ -257,7 +257,7 @@ const GISEMENTS_FR = [
     lat: -23,
     lon: -66.5,
     prod: "60 kt Li/an",
-    desc: "Salars andins argentins — troisième producteur mondial. Triangle du lithium (Chili, Bolivie, Argentine) = 60% des réserves mondiales.",
+    desc: "Salars andins argentins, troisième producteur mondial. Triangle du lithium (Chili, Bolivie, Argentine) = 60% des réserves mondiales.",
   },
   {
     id: "g27",
@@ -266,7 +266,7 @@ const GISEMENTS_FR = [
     pays: "Australie",
     lat: -33.9,
     lon: 116.1,
-    prod: "Spodumène — 1er producteur mondial",
+    prod: "Spodumène, 1er producteur mondial",
     desc: "Pegmatite lithifère géante d'Australie occidentale. Minerai dur (spodumène) avec 2,5% Li₂O, envoyé en Chine pour raffinage.",
   },
   {
@@ -287,7 +287,7 @@ const GISEMENTS_FR = [
     lat: 41.8,
     lon: 110,
     prod: "60% de la production mondiale",
-    desc: "Carbonatite géante — gisement de terres rares le plus grand au monde. Bastnaesite et monazite dans des roches dolomitiques liées à des carbonatites mésoprotérozoïques.",
+    desc: "Carbonatite géante, gisement de terres rares le plus grand au monde. Bastnaesite et monazite dans des roches dolomitiques liées à des carbonatites mésoprotérozoïques.",
   },
   {
     id: "g30",
@@ -307,7 +307,7 @@ const GISEMENTS_FR = [
     lat: -26.4,
     lon: 122.2,
     prod: "Réserves: 18 Mt REO",
-    desc: "Carbonatite altérée — concentrée en surface par latéritisation. Gisement de terres rares légères (La, Ce, Nd).",
+    desc: "Carbonatite altérée, concentrée en surface par latéritisation. Gisement de terres rares légères (La, Ce, Nd).",
   },
   {
     id: "g32",
@@ -316,7 +316,7 @@ const GISEMENTS_FR = [
     pays: "Groenland",
     lat: 61.5,
     lon: -45.5,
-    prod: "Projet — 2e réserve mondiale hors Chine",
+    prod: "Projet, 2e réserve mondiale hors Chine",
     desc: "Complexe igné alcalin avec terres rares + uranium. Potentiel géopolitique majeur pour l'Europe.",
   },
   {
@@ -327,7 +327,7 @@ const GISEMENTS_FR = [
     lat: 58.5,
     lon: -107,
     prod: "22% production mondiale",
-    desc: "Gisements discordants à très haute teneur (>20% U₃O₈). McArthur River — mine la plus riche au monde.",
+    desc: "Gisements discordants à très haute teneur (>20% U₃O₈). McArthur River, mine la plus riche au monde.",
   },
   {
     id: "g34",
@@ -357,7 +357,7 @@ const GISEMENTS_FR = [
     lat: -30.5,
     lon: 136.9,
     prod: "Réserves: 1er rang mondial",
-    desc: "Olympic Dam — gisement IOCG polymétallique : U, Cu, Au, Ag. Extraction souterraine dans le granite hématitisé.",
+    desc: "Olympic Dam, gisement IOCG polymétallique : U, Cu, Au, Ag. Extraction souterraine dans le granite hématitisé.",
   },
   {
     id: "g37",
@@ -377,7 +377,7 @@ const GISEMENTS_FR = [
     lat: 46.5,
     lon: -81,
     prod: "60 kt Ni/an",
-    desc: "Impact météoritique géant il y a 1,85 Ga — a mis en place les gisements magmatiques Ni-Cu-PGM dans la brèche d'impact.",
+    desc: "Impact météoritique géant il y a 1,85 Ga, a mis en place les gisements magmatiques Ni-Cu-PGM dans la brèche d'impact.",
   },
   {
     id: "g39",
@@ -407,7 +407,7 @@ const GISEMENTS_FR = [
     lat: -26.2,
     lon: 27.5,
     prod: "100 t Au/an",
-    desc: "Paléoplacers archéens — ont fourni ~50% de l'or extrait dans l'histoire humaine. Mines jusqu'à 4 km de profondeur.",
+    desc: "Paléoplacers archéens : ont fourni ~50% de l'or extrait dans l'histoire humaine. Mines jusqu'à 4 km de profondeur.",
   },
   {
     id: "g42",
@@ -416,7 +416,7 @@ const GISEMENTS_FR = [
     pays: "Ouzbékistan",
     lat: 41.5,
     lon: 63.8,
-    prod: "60 t Au/an — 2e mine mondiale",
+    prod: "60 t Au/an, 2e mine mondiale",
     desc: "Gisement orogénique dans les terrane paléozoïques. Mine à ciel ouvert géante dans le désert de Kyzylkoum.",
   },
   {
@@ -446,7 +446,7 @@ const GISEMENTS_FR = [
     pays: "USA",
     lat: 38.8,
     lon: -122.8,
-    prod: "725 MWe — plus grand complexe géothermal",
+    prod: "725 MWe, plus grand complexe géothermal",
     desc: "Vapeur sèche dans un pluton granitique. Premier producteur géothermal mondial d'électricité.",
   },
   {
@@ -487,7 +487,7 @@ const GISEMENTS_FR = [
     lat: 54.6,
     lon: -0.8,
     prod: "1,5 Mt KCl/an (UK)",
-    desc: "Évaporites du Permien (Zechstein). La potasse est la principale source de potassium des engrais — ressource stratégique agricole.",
+    desc: "Évaporites du Permien (Zechstein). La potasse est la principale source de potassium des engrais, ressource stratégique agricole.",
   },
   {
     id: "g50",
@@ -496,8 +496,8 @@ const GISEMENTS_FR = [
     pays: "Maroc",
     lat: 32.9,
     lon: -6.9,
-    prod: "18 Mt phosphates/an — 1er rang mondial",
-    desc: "OCP Maroc — 75% des réserves mondiales de phosphates. Phosphorites crétacées et éocènes. Ressource stratégique pour l'agriculture mondiale.",
+    prod: "18 Mt phosphates/an, 1er rang mondial",
+    desc: "OCP Maroc, 75% des réserves mondiales de phosphates. Phosphorites crétacées et éocènes. Ressource stratégique pour l'agriculture mondiale.",
   },
   {
     id: "g51",
@@ -547,7 +547,7 @@ const GISEMENTS_FR = [
     lat: -10.7,
     lon: 25.5,
     prod: "~70% de la production mondiale de cobalt",
-    desc: "Gisements sédimentaires cuivre-cobalt du Copperbelt katangais. La RDC domine l'offre mondiale de cobalt, minéral critique pour les batteries lithium-ion — enjeux majeurs de traçabilité et de conditions d'extraction artisanale (creusage manuel).",
+    desc: "Gisements sédimentaires cuivre-cobalt du Copperbelt katangais. La RDC domine l'offre mondiale de cobalt, minéral critique pour les batteries lithium-ion, enjeux majeurs de traçabilité et de conditions d'extraction artisanale (creusage manuel).",
   },
   {
     id: "g56",
@@ -592,7 +592,7 @@ const GISEMENTS_FR = [
   {
     id: "g60",
     type: "oil",
-    nom: "Athabasca — sables bitumineux (Canada)",
+    nom: "Athabasca : sables bitumineux (Canada)",
     pays: "Canada",
     lat: 57,
     lon: -111.5,
@@ -687,7 +687,7 @@ const GISEMENTS_FR = [
     lat: 43,
     lon: 106.9,
     prod: "Un des plus grands gisements de cuivre-or en développement",
-    desc: "Gisement porphyrique cuivre-or-molybdène du désert de Gobi, en cours de développement souterrain — l'une des mines les plus profondes au monde une fois achevée.",
+    desc: "Gisement porphyrique cuivre-or-molybdène du désert de Gobi, en cours de développement souterrain : l'une des mines les plus profondes au monde une fois achevée.",
   },
   {
     id: "g70",
@@ -807,7 +807,7 @@ const GISEMENTS_FR = [
     lat: 19.4,
     lon: -92.3,
     prod: "Autrefois l'un des plus grands champs offshore au monde",
-    desc: "Champ pétrolier de la baie de Campeche lié à l'impact de Chicxulub (les brèches d'impact forment le réservoir). L'injection d'azote a permis un pic à 2,1 Mb/j en 2004, suivi d'un déclin spectaculaire — cas d'école de gestion de réservoir.",
+    desc: "Champ pétrolier de la baie de Campeche lié à l'impact de Chicxulub (les brèches d'impact forment le réservoir). L'injection d'azote a permis un pic à 2,1 Mb/j en 2004, suivi d'un déclin spectaculaire, cas d'école de gestion de réservoir.",
   },
   {
     id: "g82",
@@ -847,7 +847,7 @@ const GISEMENTS_FR = [
     lat: 53.2,
     lon: 6.8,
     prod: "Un des plus grands gisements de gaz jamais découverts",
-    desc: "Découvert en 1959, ce gisement supergéant a façonné le marché gazier européen pendant des décennies. Sa production a été arrêtée en 2023 à cause de la sismicité induite (séismes liés à la compaction du réservoir) — cas emblématique de risque géologique anthropique.",
+    desc: "Découvert en 1959, ce gisement supergéant a façonné le marché gazier européen pendant des décennies. Sa production a été arrêtée en 2023 à cause de la sismicité induite (séismes liés à la compaction du réservoir), cas emblématique de risque géologique anthropique.",
   },
   {
     id: "g86",
@@ -917,7 +917,7 @@ const GISEMENTS_FR = [
     lat: -38.6,
     lon: 176.1,
     prod: "Une des premières grandes centrales géothermiques au monde",
-    desc: "Champ géothermique de la zone volcanique de Taupo, en exploitation depuis 1958 — un des tout premiers grands projets géothermiques mondiaux, pionnier des technologies encore utilisées aujourd'hui.",
+    desc: "Champ géothermique de la zone volcanique de Taupo, en exploitation depuis 1958 : un des tout premiers grands projets géothermiques mondiaux, pionnier des technologies encore utilisées aujourd'hui.",
   },
   {
     id: "g93",
@@ -946,7 +946,7 @@ const GISEMENTS_FR = [
     pays: "Koweït",
     lat: 29,
     lon: 47.95,
-    prod: "~1,7 Mb/j — un des plus grands champs pétroliers au monde",
+    prod: "~1,7 Mb/j : un des plus grands champs pétroliers au monde",
     desc: "Gisement supergéant découvert en 1938 dans les grès crétacés du groupe Wara. Deuxième plus grand champ pétrolier conventionnel au monde après Ghawar, pilier de l'économie koweïtienne.",
   },
   {
@@ -992,7 +992,7 @@ const GISEMENTS_FR = [
   {
     id: "g100",
     type: "oil",
-    nom: "Zelten — bassin de Syrte (Libye)",
+    nom: "Zelten : bassin de Syrte (Libye)",
     pays: "Libye",
     lat: 28.9,
     lon: 19.3,
@@ -1002,7 +1002,7 @@ const GISEMENTS_FR = [
   {
     id: "g101",
     type: "oil",
-    nom: "Lago Agrio — bassin de l'Oriente (Équateur)",
+    nom: "Lago Agrio : bassin de l'Oriente (Équateur)",
     pays: "Équateur",
     lat: 0.1,
     lon: -76.9,
@@ -1042,7 +1042,7 @@ const GISEMENTS_FR = [
   {
     id: "g105",
     type: "gas",
-    nom: "San Alberto / San Antonio — bassin de Tarija (Bolivie)",
+    nom: "San Alberto / San Antonio : bassin de Tarija (Bolivie)",
     pays: "Bolivie",
     lat: -21.9,
     lon: -63.7,
@@ -1082,7 +1082,7 @@ const GISEMENTS_FR = [
   {
     id: "g109",
     type: "gas",
-    nom: "Hides — PNG LNG (Papouasie-Nouvelle-Guinée)",
+    nom: "Hides : PNG LNG (Papouasie-Nouvelle-Guinée)",
     pays: "Papouasie-Nouvelle-Guinée",
     lat: -5.85,
     lon: 142.95,
@@ -1466,7 +1466,7 @@ const GISEMENTS_FR = [
     pays: "Canada",
     lat: 64.1,
     lon: -139.4,
-    prod: "Ruée vers l'or de 1896-1899 — ~12,5 Moz Au extraits",
+    prod: "Ruée vers l'or de 1896-1899 : ~12,5 Moz Au extraits",
     desc: "Placers alluviaux du Yukon, dans les graviers des affluents de la rivière Klondike (Bonanza Creek, Eldorado Creek). Symbole mondial des ruées vers l'or, elle a attiré plus de 100 000 chercheurs d'or en quelques années.",
   },
   {
@@ -1476,7 +1476,7 @@ const GISEMENTS_FR = [
     pays: "Russie",
     lat: 57.9,
     lon: 111,
-    prod: "Réserves: >1 300 t Au — un des plus grands gisements non exploités au monde",
+    prod: "Réserves: >1 300 t Au, un des plus grands gisements non exploités au monde",
     desc: "Gisement d'or orogénique disséminé dans des métasédiments protérozoïques de Sibérie orientale. Découvert dans les années 1960, il reste largement sous-exploité malgré des réserves colossales, en raison de son enclavement et de sa teneur relativement faible.",
   },
   {
@@ -1486,7 +1486,7 @@ const GISEMENTS_FR = [
     pays: "RD Congo",
     lat: 3.2,
     lon: 29.6,
-    prod: "~800 000 oz Au/an — plus grande mine d'or d'Afrique centrale",
+    prod: "~800 000 oz Au/an, plus grande mine d'or d'Afrique centrale",
     desc: "Gisement d'or orogénique dans la ceinture de roches vertes paléoprotérozoïque du Kibalien, nord-est de la RDC. Exploité conjointement par Barrick et AngloGold Ashanti, avec une centrale hydroélectrique dédiée en zone isolée.",
   },
   {
@@ -1497,7 +1497,7 @@ const GISEMENTS_FR = [
     lat: 18.9,
     lon: -70.2,
     prod: "~800 000 oz Au/an",
-    desc: "Gisement épithermal à haute sulfidation dans des roches volcaniques crétacées. Minerai réfractaire riche en sulfures, traité par oxydation sous pression — une des plus grandes mines d'or des Amériques.",
+    desc: "Gisement épithermal à haute sulfidation dans des roches volcaniques crétacées. Minerai réfractaire riche en sulfures, traité par oxydation sous pression : une des plus grandes mines d'or des Amériques.",
   },
   {
     id: "g151",
@@ -1616,7 +1616,7 @@ const GISEMENTS_FR = [
     pays: "Angola",
     lat: -9.3,
     lon: 20.6,
-    prod: "~6-7 Mct/an — 4e plus grande pipe kimberlitique au monde",
+    prod: "~6-7 Mct/an, 4e plus grande pipe kimberlitique au monde",
     desc: "Pipe kimberlitique crétacée de 800 m de diamètre en Lunda Sul, l'une des plus vastes au monde par sa surface. Pilier de l'industrie diamantifère angolaise depuis 1994.",
   },
   {
@@ -1647,7 +1647,7 @@ const GISEMENTS_FR = [
     lat: 30.5,
     lon: 35.8,
     prod: "Jordanie: ~8-9 Mt phosphates/an, 5e exportateur mondial",
-    desc: "Phosphorites crétacées-paléogènes du sud jordanien (bassin d'Eshidiya/Al-Abiad), exploitées à ciel ouvert — le plus grand site minier du pays. La Jordanie compte parmi les premiers exportateurs mondiaux de phosphate, ressource clé de son économie.",
+    desc: "Phosphorites crétacées-paléogènes du sud jordanien (bassin d'Eshidiya/Al-Abiad), exploitées à ciel ouvert : le plus grand site minier du pays. La Jordanie compte parmi les premiers exportateurs mondiaux de phosphate, ressource clé de son économie.",
   },
   {
     id: "g166",
@@ -1676,7 +1676,7 @@ const GISEMENTS_FR = [
     pays: "Chine",
     lat: 37,
     lon: 94.9,
-    prod: "Bassin du Qaidam — cœur de la production chinoise de potasse (~6 Mt KCl/an)",
+    prod: "Bassin du Qaidam, cœur de la production chinoise de potasse (~6 Mt KCl/an)",
     desc: "Lac salé quaternaire du bassin de Qaidam, sur le plateau du Qinghai. Évaporites riches en potassium exploitées pour compenser la faible dotation naturelle de la Chine en potasse, dont elle reste un importateur majeur.",
   },
   {
@@ -2059,9 +2059,9 @@ const GISEMENT_EXTRA = {
   },
   g03: {
     operator_fr:
-      "Tengizchevroil (TCO) — consortium Chevron/ExxonMobil/KazMunayGas/LukArco",
+      "Tengizchevroil (TCO), consortium Chevron/ExxonMobil/KazMunayGas/LukArco",
     operator_en:
-      "Tengizchevroil (TCO) — Chevron/ExxonMobil/KazMunayGas/LukArco consortium",
+      "Tengizchevroil (TCO), Chevron/ExxonMobil/KazMunayGas/LukArco consortium",
     since: "1991",
   },
   g04: { operator_fr: "Petrobras", operator_en: "Petrobras", since: "1977" },
@@ -2072,14 +2072,14 @@ const GISEMENT_EXTRA = {
     since: "1946",
   },
   g09: {
-    operator_fr: "QatarEnergy (Dôme Nord) / NIOC (South Pars) — champ partagé",
-    operator_en: "QatarEnergy (North Dome) / NIOC (South Pars) — shared field",
+    operator_fr: "QatarEnergy (Dôme Nord) / NIOC (South Pars), champ partagé",
+    operator_en: "QatarEnergy (North Dome) / NIOC (South Pars), shared field",
     since: "1991",
   },
   g65: { operator_fr: "Sonatrach", operator_en: "Sonatrach", since: "1961" },
   g85: {
-    operator_fr: "NAM (Nederlandse Aardolie Maatschappij — Shell/ExxonMobil)",
-    operator_en: "NAM (Nederlandse Aardolie Maatschappij — Shell/ExxonMobil)",
+    operator_fr: "NAM (Nederlandse Aardolie Maatschappij, Shell/ExxonMobil)",
+    operator_en: "NAM (Nederlandse Aardolie Maatschappij, Shell/ExxonMobil)",
     since_fr: "1963–2023 (fermé)",
     since_en: "1963–2023 (closed)",
   },

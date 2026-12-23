@@ -43,7 +43,7 @@ QDB_EN[15] = {
         "Large lahars, triggered by rapid melting of summit snow"
       ],
       "c": 0,
-      "e": "Hawaiian shield volcanoes (hot spot) emit low-viscosity basalt — the lava flows slowly, posing a hazard mainly to property."
+      "e": "Hawaiian shield volcanoes (hot spot) emit low-viscosity basalt: the lava flows slowly, posing a hazard mainly to property."
     },
     {
       "uid": "en-15-040",
@@ -91,7 +91,7 @@ QDB_EN[15] = {
         "Fluid, very extensive lava flows"
       ],
       "c": 1,
-      "e": "On May 8, 1902, a pyroclastic flow destroyed Saint-Pierre within minutes, killing approximately 28,000 to 30,000 people — a founding event of modern volcanology."
+      "e": "On May 8, 1902, a pyroclastic flow destroyed Saint-Pierre within minutes, killing approximately 28,000 to 30,000 people: a founding event of modern volcanology."
     },
     {
       "uid": "en-15-047",
@@ -103,7 +103,7 @@ QDB_EN[15] = {
         "Ocean tides, whose pull affects continental slopes"
       ],
       "c": 0,
-      "e": "Infiltration of rainwater increases pore pressure and reduces the soil's shear strength — this is, along with earthquakes, the main trigger of landslides."
+      "e": "Infiltration of rainwater increases pore pressure and reduces the soil's shear strength: this is, along with earthquakes, the main trigger of landslides."
     },
     {
       "uid": "en-15-048",
@@ -174,7 +174,7 @@ QDB_EN[15] = {
         "Planning documents that delimit risk zones and set building rules"
       ],
       "c": 3,
-      "e": "PPRNs carry the force of a public-utility easement — they override local land-use plans and can prohibit construction in red zones or impose requirements in blue zones."
+      "e": "PPRNs carry the force of a public-utility easement; they override local land-use plans and can prohibit construction in red zones or impose requirements in blue zones."
     },
     {
       "tid": 15,
@@ -204,7 +204,7 @@ QDB_EN[15] = {
         "Mainly meteorological data, particularly atmospheric pressure and local wind direction"
       ],
       "c": 2,
-      "e": "Eruptive precursors combine harmonic tremor, deflation/inflation (GPS), SO₂ flux, and geochemical shifts — their integration enables early warning."
+      "e": "Eruptive precursors combine harmonic tremor, deflation/inflation (GPS), SO₂ flux, and geochemical shifts; their integration enables early warning."
     },
     {
       "tid": 15,
@@ -249,7 +249,7 @@ QDB_EN[15] = {
         "The probability of a natural hazard occurring in a given territory and period"
       ],
       "c": 2,
-      "e": "Resilience (Holling 1973) goes beyond resistance — it includes absorption, adaptation, and transformation of the system after a disaster (Sendai Framework)."
+      "e": "Resilience (Holling 1973) goes beyond resistance; it includes absorption, adaptation, and transformation of the system after a disaster (Sendai Framework)."
     },
     {
       "tid": 15,
@@ -332,7 +332,7 @@ QDB_EN[15] = {
         "The sensitivity of clays to changes in water content"
       ],
       "c": 3,
-      "e": "LL, PL, and PI (plasticity index) characterize the behavior of fine-grained soils — a high PI indicates a highly plastic soil that is potentially unstable when saturated."
+      "e": "LL, PL, and PI (plasticity index) characterize the behavior of fine-grained soils: a high PI indicates a highly plastic soil that is potentially unstable when saturated."
     },
     {
       "tid": 15,
@@ -362,7 +362,7 @@ QDB_EN[15] = {
         "Velocity, volume (rockfall < 100 m³; rockslide 100 m³–10⁶ m³; avalanche > 10⁶ m³), and transport mechanism"
       ],
       "c": 3,
-      "e": "These gravity-driven movements have distinct kinematic characteristics and impact zones — important for hazard mapping and protective structure design."
+      "e": "These gravity-driven movements have distinct kinematic characteristics and impact zones, important for hazard mapping and protective structure design."
     },
     {
       "tid": 15,
@@ -437,7 +437,7 @@ QDB_EN[15] = {
         "Fluid withdrawal from the subsurface, causing compaction and subsidence of the reservoir rock"
       ],
       "c": 1,
-      "e": "Induced earthquakes (typically M < 3, occasionally M > 4) result from fault reactivation via changes in effective pressure — subject to growing regulation."
+      "e": "Induced earthquakes (typically M < 3, occasionally M > 4) result from fault reactivation via changes in effective pressure, subject to growing regulation."
     },
     {
       "tid": 15,
@@ -452,7 +452,7 @@ QDB_EN[15] = {
         "About 50 km"
       ],
       "c": 2,
-      "e": "The Benioff zone extends to ~700 km — deep earthquakes (> 300 km) are rare but important for mapping the geometry of subducted plates. Detail: ~700 km depth (deep earthquakes within the subducting slab during the olivine → spinel transformation)."
+      "e": "The Benioff zone extends to ~700 km: deep earthquakes (> 300 km) are rare but important for mapping the geometry of subducted plates. Detail: ~700 km depth (deep earthquakes within the subducting slab during the olivine → spinel transformation)."
     },
     {
       "tid": 15,
@@ -509,7 +509,7 @@ QDB_EN[15] = {
         "An exclusive sensitivity to surface waves, ignoring P and S body waves"
       ],
       "c": 1,
-      "e": "ML saturates for large earthquakes because it is based on the maximum amplitude of a seismogram, which stops growing proportionally to the actual energy beyond a certain rupture size — hence the use of Mw."
+      "e": "ML saturates for large earthquakes because it is based on the maximum amplitude of a seismogram, which stops growing proportionally to the actual energy beyond a certain rupture size, hence the use of Mw."
     },
     {
       "uid": "en-15-051",
@@ -545,7 +545,7 @@ QDB_EN[15] = {
         "Direct mechanical erosion of fine particles by the flow of pumped water"
       ],
       "c": 1,
-      "e": "According to Terzaghi's principle of effective stress, a drop in pore pressure transfers increased load to the solid skeleton, which compacts — documented cases in Mexico City or Venice."
+      "e": "According to Terzaghi's principle of effective stress, a drop in pore pressure transfers increased load to the solid skeleton, which compacts; documented cases in Mexico City or Venice."
     },
     {
       "uid": "en-15-054",
@@ -754,7 +754,7 @@ QDB_EN[15] = {
         "Determining liability, regulating industry, and calibrating hazard models"
       ],
       "c": 3,
-      "e": "Courts increasingly recognize operator liability for induced seismicity — traffic-light protocols attempt to cap maximum magnitudes."
+      "e": "Courts increasingly recognize operator liability for induced seismicity; traffic-light protocols attempt to cap maximum magnitudes."
     },
     {
       "uid": "en-15-060",
@@ -802,7 +802,7 @@ QDB_EN[15] = {
         "The reconstruction cost of a building after an earthquake, as a percentage of its initial value"
       ],
       "c": 0,
-      "e": "Fragility curves statistically relate the intensity of ground motion (PGA, spectrum) to the probability of exceeding different damage states — a central tool of HAZUS-type methods and vulnerability studies."
+      "e": "Fragility curves statistically relate the intensity of ground motion (PGA, spectrum) to the probability of exceeding different damage states: a central tool of HAZUS-type methods and vulnerability studies."
     },
     {
       "uid": "en-15-064",
@@ -826,7 +826,7 @@ QDB_EN[15] = {
         "The annual premium paid by the insured in an exposed area"
       ],
       "c": 1,
-      "e": "The PML serves as a reference for the design of critical structures and for reinsurance pricing — it corresponds to an extreme loading scenario associated with a given return period, not an average. Detail: The estimated financial loss for a defined extreme scenario (e.g., a 475-year return period)."
+      "e": "The PML serves as a reference for the design of critical structures and for reinsurance pricing; it corresponds to an extreme loading scenario associated with a given return period, not an average. Detail: The estimated financial loss for a defined extreme scenario (e.g., a 475-year return period)."
     },
     {
       "uid": "en-15-066",
@@ -874,7 +874,7 @@ QDB_EN[15] = {
         "Contamination from a nearby eruption"
       ],
       "c": 1,
-      "e": "The 2011 Tohoku earthquake generated a tsunami exceeding the protection height designed for the site, flooding the backup generators and causing loss of cooling — a textbook case of underestimating the design hazard."
+      "e": "The 2011 Tohoku earthquake generated a tsunami exceeding the protection height designed for the site, flooding the backup generators and causing loss of cooling: a textbook case of underestimating the design hazard."
     }
   ],
   "4": [
@@ -936,7 +936,7 @@ QDB_EN[15] = {
         "Extreme events follow a normal distribution centered on the mean of observations"
       ],
       "c": 1,
-      "e": "Pareto (power-law) distributions of natural disasters imply that rare events dominate total damage — the standard model underestimates risk."
+      "e": "Pareto (power-law) distributions of natural disasters imply that rare events dominate total damage; the standard model underestimates risk."
     },
     {
       "tid": 15,
@@ -951,7 +951,7 @@ QDB_EN[15] = {
         "Conditional probabilities of linked scenarios"
       ],
       "c": 3,
-      "e": "The event tree (Sparks et al.) breaks down uncertainty in eruptive behavior into probabilistic branches — used at Vesuvius, Etna, and Merapi for emergency planning."
+      "e": "The event tree (Sparks et al.) breaks down uncertainty in eruptive behavior into probabilistic branches, used at Vesuvius, Etna, and Merapi for emergency planning."
     },
     {
       "uid": "en-15-070",
@@ -987,7 +987,7 @@ QDB_EN[15] = {
         "A continental earthquake followed by a river flood"
       ],
       "c": 1,
-      "e": "The 1896 Sanriku earthquake, often cited as an example, generated a deadly tsunami disproportionate to relatively moderate shaking, owing to a slow rupture near the trench — a concept formalized by Kanamori (1972)."
+      "e": "The 1896 Sanriku earthquake, often cited as an example, generated a deadly tsunami disproportionate to relatively moderate shaking, owing to a slow rupture near the trench: a concept formalized by Kanamori (1972)."
     },
     {
       "uid": "en-15-073",
@@ -1035,7 +1035,7 @@ QDB_EN[15] = {
         "A natural phenomenon (storm, eruption) occurring in an uninhabited region, generating limited economic losses"
       ],
       "c": 1,
-      "e": "NaTech events combine an initial natural hazard (earthquake, tsunami, flood) with a cascading technological failure — Fukushima (2011) is the most extensively studied case in recent scientific literature."
+      "e": "NaTech events combine an initial natural hazard (earthquake, tsunami, flood) with a cascading technological failure: Fukushima (2011) is the most extensively studied case in recent scientific literature."
     },
     {
       "uid": "en-15-077",
@@ -1071,7 +1071,7 @@ QDB_EN[15] = {
         "Remove the uncertainty from hazard models"
       ],
       "c": 1,
-      "e": "Neural networks trained for phase picking (e.g., PhaseNet) have significantly increased the completeness of seismic catalogs by detecting microearthquakes undetectable by classical methods — raw network data remain indispensable."
+      "e": "Neural networks trained for phase picking (e.g., PhaseNet) have significantly increased the completeness of seismic catalogs by detecting microearthquakes undetectable by classical methods: raw network data remain indispensable."
     }
   ]
 };

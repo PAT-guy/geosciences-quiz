@@ -238,7 +238,7 @@ QDB[2] = {
         "Grès à haute porosité, offrant une forte perméabilité"
       ],
       "c": 2,
-      "e": "Les évaporites (halite, anhydrite) sont les meilleures couvertures — perméabilité quasi-nulle et pression capillaire très élevée. Les argiles sont aussi utilisées."
+      "e": "Les évaporites (halite, anhydrite) sont les meilleures couvertures : perméabilité quasi-nulle et pression capillaire très élevée. Les argiles sont aussi utilisées."
     }
   ],
   "1": [
@@ -408,7 +408,7 @@ QDB[2] = {
         "La base de la zone de stabilité des hydrates, gaz libre sous-jacent"
       ],
       "c": 3,
-      "e": "Le BSR est subparallèle au fond marin (il suit l'isotherme ~20°C) et coupe les réflecteurs sédimentaires — signe indirect de la présence d'hydrates de méthane."
+      "e": "Le BSR est subparallèle au fond marin (il suit l'isotherme ~20°C) et coupe les réflecteurs sédimentaires, signe indirect de la présence d'hydrates de méthane."
     },
     {
       "uid": "fr-02-035",
@@ -420,7 +420,7 @@ QDB[2] = {
         "Détecter les fluides par la variation d’amplitude avec l’angle"
       ],
       "c": 3,
-      "e": "L'AVO exploite la dépendance angulaire des coefficients de réflexion (Zoeppritz) — une anomalie AVO de classe III (amplitude croissante avec offset) est typique des sables à gaz."
+      "e": "L'AVO exploite la dépendance angulaire des coefficients de réflexion (Zoeppritz) : une anomalie AVO de classe III (amplitude croissante avec offset) est typique des sables à gaz."
     },
     {
       "uid": "fr-02-036",
@@ -480,7 +480,7 @@ QDB[2] = {
         "L'huile en gaz condensat et gaz sec à T > 150–180°C"
       ],
       "c": 3,
-      "e": "Au-delà de la fenêtre à huile (>1,3 %Ro, T > 150°C), les chaînes carbonées longues se fragmentent thermiquement en molécules plus légères — gaz condensat puis gaz sec. Précision : L'huile (C₁₅+) en gaz condensat et gaz sec (C₁-C₄) à T > 150–180°C."
+      "e": "Au-delà de la fenêtre à huile (>1,3 %Ro, T > 150°C), les chaînes carbonées longues se fragmentent thermiquement en molécules plus légères : gaz condensat puis gaz sec. Précision : L'huile (C₁₅+) en gaz condensat et gaz sec (C₁-C₄) à T > 150–180°C."
     }
   ],
   "2": [
@@ -578,7 +578,7 @@ QDB[2] = {
         "Les terminaisons de réflecteurs"
       ],
       "c": 3,
-      "e": "Les terminaisons de réflecteurs (onlap, offlap, truncation) permettent de définir des séquences et d'identifier les discordances — un onlap marque par exemple une transgression."
+      "e": "Les terminaisons de réflecteurs (onlap, offlap, truncation) permettent de définir des séquences et d'identifier les discordances : un onlap marque par exemple une transgression."
     },
     {
       "uid": "fr-02-049",
@@ -626,7 +626,7 @@ QDB[2] = {
         "La composition isotopique du gaz naturel produit"
       ],
       "c": 1,
-      "e": "EASY%Ro intègre l'histoire T-t par 20 réactions parallèles calibrées — il remplace les modèles simples (TTI de Waples) et est implémenté dans tous les logiciels de modélisation de bassin. Précision : La réflectance de la vitrinite selon l'histoire T-t (cinétique parallèle)."
+      "e": "EASY%Ro intègre l'histoire T-t par 20 réactions parallèles calibrées ; il remplace les modèles simples (TTI de Waples) et est implémenté dans tous les logiciels de modélisation de bassin. Précision : La réflectance de la vitrinite selon l'histoire T-t (cinétique parallèle)."
     },
     {
       "uid": "fr-02-053",
@@ -674,7 +674,7 @@ QDB[2] = {
         "La perméabilité k, via logs gamma ray et température"
       ],
       "c": 1,
-      "e": "L'équation d'Archie est fondamentale en pétrophysique — Rw est la résistivité de l'eau de formation, m le ciment exponentiel, n l'exposant de saturation."
+      "e": "L'équation d'Archie est fondamentale en pétrophysique : Rw est la résistivité de l'eau de formation, m le ciment exponentiel, n l'exposant de saturation."
     },
     {
       "uid": "fr-02-057",
@@ -722,7 +722,7 @@ QDB[2] = {
         "Elle remplace les sources actives par le bruit des microséismes"
       ],
       "c": 1,
-      "e": "La FWI (algorithme gradient, code SEISCOPE) produit des modèles de vitesse à résolution décamétrique — révolution pour l'imagerie sub-salifère et les réservoirs fracturés."
+      "e": "La FWI (algorithme gradient, code SEISCOPE) produit des modèles de vitesse à résolution décamétrique, révolution pour l'imagerie sub-salifère et les réservoirs fracturés."
     },
     {
       "uid": "fr-02-061",
@@ -844,7 +844,7 @@ QDB[2] = {
         "La composition en argile du réservoir"
       ],
       "c": 1,
-      "e": "L'AVAZ détecte les fractures subverticales alignées, qui créent une anisotropie HTI se traduisant par une variation azimutale de l'amplitude — utile pour cartographier leur orientation."
+      "e": "L'AVAZ détecte les fractures subverticales alignées, qui créent une anisotropie HTI se traduisant par une variation azimutale de l'amplitude, utile pour cartographier leur orientation."
     },
     {
       "uid": "fr-02-071",
@@ -904,7 +904,7 @@ QDB[2] = {
         "Localiser les failles actives traversant le réservoir"
       ],
       "c": 0,
-      "e": "Les biomarqueurs (terpanes, stéranes, porphyrines) sont des marqueurs moléculaires de l'héritage biologique — leur stéréochimie évolue avec la maturité thermique."
+      "e": "Les biomarqueurs (terpanes, stéranes, porphyrines) sont des marqueurs moléculaires de l'héritage biologique : leur stéréochimie évolue avec la maturité thermique."
     },
     {
       "uid": "fr-02-076",
@@ -928,7 +928,7 @@ QDB[2] = {
         "Des réservoirs peu profonds à huile lourde, nécessitant une injection de vapeur"
       ],
       "c": 0,
-      "e": "Les défis HPHT (ex. Elgin-Franklin en mer du Nord) incluent les effluents supercritiques, la corrosion accélérée et les difficultés de contrôle de puits — technologie en cours de développement."
+      "e": "Les défis HPHT (ex. Elgin-Franklin en mer du Nord) incluent les effluents supercritiques, la corrosion accélérée et les difficultés de contrôle de puits, technologie en cours de développement."
     },
     {
       "uid": "fr-02-078",
@@ -940,7 +940,7 @@ QDB[2] = {
         "Les réserves changent de propriétaire si la production ralentit"
       ],
       "c": 2,
-      "e": "Le Carbon Tracker Initiative estime que 60–80% des réserves fossiles prouvées doivent rester dans le sol pour limiter le réchauffement à 1,5°C — enjeu financier majeur pour l'industrie."
+      "e": "Le Carbon Tracker Initiative estime que 60–80% des réserves fossiles prouvées doivent rester dans le sol pour limiter le réchauffement à 1,5°C, enjeu financier majeur pour l'industrie."
     },
     {
       "uid": "fr-02-079",
@@ -1038,7 +1038,7 @@ QDB[2] = {
         "Des mesures de pression de pore interpolées entre les tests de puits"
       ],
       "c": 0,
-      "e": "L'inversion sismique (Roger Connolly, 1999) convertit les réflectivités en impédances absolues — corrélées aux logs pour prédire porosité et lithologie inter-puits."
+      "e": "L'inversion sismique (Roger Connolly, 1999) convertit les réflectivités en impédances absolues, corrélées aux logs pour prédire porosité et lithologie inter-puits."
     },
     {
       "uid": "fr-02-087",
@@ -1050,7 +1050,7 @@ QDB[2] = {
         "Un contact huile-eau plan, au sein d’un anticlinal fermé"
       ],
       "c": 1,
-      "e": "Dans les shales, la roche mère est aussi le réservoir — les HC n'ont pas migré dans un piège conventionnel. La production dépend entièrement de la stimulation (fracking)."
+      "e": "Dans les shales, la roche mère est aussi le réservoir : les HC n'ont pas migré dans un piège conventionnel. La production dépend entièrement de la stimulation (fracking)."
     },
     {
       "uid": "fr-02-088",
@@ -1074,7 +1074,7 @@ QDB[2] = {
         "Sédimentation rapide, transfert de pression et génération de HC"
       ],
       "c": 3,
-      "e": "Les bassins deltaïques à sédimentation rapide (Niger, Mississippi, NW Shelf australien) sont particulièrement sujets aux surpressions — cartographiées par la sismique et le D-exponent."
+      "e": "Les bassins deltaïques à sédimentation rapide (Niger, Mississippi, NW Shelf australien) sont particulièrement sujets aux surpressions, cartographiées par la sismique et le D-exponent."
     },
     {
       "uid": "fr-02-090",
@@ -1098,7 +1098,7 @@ QDB[2] = {
         "Abandon des données de puits, sans usage pour le stockage ou la chaleur"
       ],
       "c": 0,
-      "e": "Les compétences sur le sous-sol (forage, sismique, modélisation de réservoir) sont directement transférables au CCS, à la géothermie EGS et au stockage H₂ — secteurs en forte croissance."
+      "e": "Les compétences sur le sous-sol (forage, sismique, modélisation de réservoir) sont directement transférables au CCS, à la géothermie EGS et au stockage H₂, secteurs en forte croissance."
     },
     {
       "uid": "fr-02-092",
@@ -1110,7 +1110,7 @@ QDB[2] = {
         "Le comportement de phase pour la simulation"
       ],
       "c": 3,
-      "e": "L'équation d'état (Peng-Robinson, SRK) calée sur les données PVT du laboratoire est le moteur de la simulation de réservoir — indispensable pour prédire le comportement de production. Précision : Le comportement de phase (bulle, rosée) pour la simulation."
+      "e": "L'équation d'état (Peng-Robinson, SRK) calée sur les données PVT du laboratoire est le moteur de la simulation de réservoir, indispensable pour prédire le comportement de production. Précision : Le comportement de phase (bulle, rosée) pour la simulation."
     },
     {
       "uid": "fr-02-093",
@@ -1122,7 +1122,7 @@ QDB[2] = {
         "L’âge du caprock et sa corrélation avec les séries voisines"
       ],
       "c": 0,
-      "e": "Le caprock integrity est le critère de sécurité principal du CCS — les critères de rupture (Mohr-Coulomb pour les failles, contrainte de traction pour l'ouverture de fractures) doivent être respectés."
+      "e": "Le caprock integrity est le critère de sécurité principal du CCS : les critères de rupture (Mohr-Coulomb pour les failles, contrainte de traction pour l'ouverture de fractures) doivent être respectés."
     },
     {
       "uid": "fr-02-094",

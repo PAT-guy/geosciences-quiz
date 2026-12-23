@@ -52,8 +52,8 @@ function renderCourses() {
         icon: "compass",
         label: "Fondamentaux",
         labelEN: "Fundamentals",
-        sub: "Commencez ici — le socle commun avant toute spécialisation",
-        subEN: "Start here — the shared foundation before any specialization",
+        sub: "Commencez ici : le socle commun avant toute spécialisation",
+        subEN: "Start here: the shared foundation before any specialization",
         ids: ["terre-couches", "roches-mineraux", "temps-geologique"],
       },
       {
@@ -139,6 +139,8 @@ function renderCourseModule() {
   mod.style.display = "";
   const lvl = c.modules[_activeLevel];
   const sec = lvl.sections[_activeSection];
+  state.last = { course: c.id, module: _activeLevel, section: _activeSection };
+  save();
   mod.innerHTML = `
 <button class="back-btn" onclick="renderCourses()">← Retour aux modules</button>
 <div style="display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap">
@@ -173,7 +175,7 @@ ${
   _activeSection === lvl.sections.length - 1
     ? `
 <div style="margin-top:16px;padding:12px 16px;background:var(--cream);border:1px solid var(--border);border-left:3px solid ${c.color};display:flex;align-items:center;gap:12px;flex-wrap:wrap">
-<div style="flex:1;font-size:.87rem;color:var(--ink)">Module terminé — teste tes connaissances dans le quiz complet.</div>
+<div style="flex:1;font-size:.87rem;color:var(--ink)">Module terminé : teste tes connaissances dans le quiz complet.</div>
 <button class="btn-p" onclick="startTheme(COURSE_THEME_MAP['${c.id}']||0)">${svgIcon("target")} Lancer le quiz →</button>
 </div>`
     : ""

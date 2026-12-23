@@ -554,7 +554,7 @@ QDB[17] = {
         "La présence systématique de végétation aquatique flottante détectée à la surface"
       ],
       "c": 2,
-      "e": "L'eau lisse présente une rétrodiffusion quasi-nulle en SAR (spécular reflection) — idéal pour cartographier les inondations sous couvert nuageux (Sentinel-1, bande C)."
+      "e": "L'eau lisse présente une rétrodiffusion quasi-nulle en SAR (spécular reflection), idéal pour cartographier les inondations sous couvert nuageux (Sentinel-1, bande C)."
     },
     {
       "uid": "fr-17-047",

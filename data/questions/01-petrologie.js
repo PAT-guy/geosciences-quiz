@@ -142,7 +142,7 @@ QDB[1] = {
         "Le granite se forme à plus grande profondeur dans la croûte"
       ],
       "c": 2,
-      "e": "La frontière granite/granodiorite est fixée à 65% de plagioclase dans le total des feldspaths, soit A/(A+P)=0,35 (QAPF) — c'est la plagioclase, non le feldspath alcalin, qui définit ce seuil."
+      "e": "La frontière granite/granodiorite est fixée à 65% de plagioclase dans le total des feldspaths, soit A/(A+P)=0,35 (QAPF) : c'est le plagioclase, non le feldspath alcalin, qui définit ce seuil."
     },
     {
       "uid": "fr-01-013",
@@ -214,7 +214,7 @@ QDB[1] = {
         "Des zones de dorsale médio-océanique à fort flux thermique"
       ],
       "c": 0,
-      "e": "La glaucophane (amphibole bleue sodique) se forme à P > 0,7 GPa et T < 400°C — marqueur des gradients géothermiques froids de subduction."
+      "e": "La glaucophane (amphibole bleue sodique) se forme à P > 0,7 GPa et T < 400°C, marqueur des gradients géothermiques froids de subduction."
     },
     {
       "uid": "fr-01-019",
@@ -238,7 +238,7 @@ QDB[1] = {
         "T° 400–500°C et P° 1,5–2,5 GPa, gradient froid de subduction"
       ],
       "c": 0,
-      "e": "Le faciès amphibolite est le plus courant dans les ceintures orogéniques — il correspond à la zone de l'hornblende, staurotide et kyanite de Barrow."
+      "e": "Le faciès amphibolite est le plus courant dans les ceintures orogéniques ; il correspond à la zone de l'hornblende, staurotide et kyanite de Barrow."
     }
   ],
   "1": [
@@ -372,7 +372,7 @@ QDB[1] = {
         "L'obsidienne est une roche métamorphique, la rhyolite volcanique"
       ],
       "c": 2,
-      "e": "Rhyolite et obsidienne ont la même composition felsique (SiO₂ > 70%) — seule la texture diffère selon la vitesse de refroidissement."
+      "e": "Rhyolite et obsidienne ont la même composition felsique (SiO₂ > 70%) : seule la texture diffère selon la vitesse de refroidissement."
     },
     {
       "uid": "fr-01-032",
@@ -420,7 +420,7 @@ QDB[1] = {
         "Un liquide basaltique riche en magnésium"
       ],
       "c": 0,
-      "e": "Les granites de type S (Chappell & White) sont peralumineux (corindon normatif) — issus de la fusion de sédiments métamorphiques en zone de collision."
+      "e": "Les granites de type S (Chappell & White) sont peralumineux (corindon normatif), issus de la fusion de sédiments métamorphiques en zone de collision."
     },
     {
       "uid": "fr-01-036",
@@ -432,7 +432,7 @@ QDB[1] = {
         "Une origine sédimentaire puis métamorphique"
       ],
       "c": 0,
-      "e": "Gabbro et basalte ont la même composition (mafique), seule la taille des cristaux diffère — refroidissement lent en profondeur vs rapide en surface."
+      "e": "Gabbro et basalte ont la même composition (mafique), seule la taille des cristaux diffère : refroidissement lent en profondeur vs rapide en surface."
     },
     {
       "uid": "fr-01-037",
@@ -614,7 +614,7 @@ QDB[1] = {
         "La croissance du zircon dans son contexte géologique"
       ],
       "c": 3,
-      "e": "Le zircon (ZrSiO₄) incorpore U et exclut Pb à la cristallisation — sa haute Tc préserve le système U-Pb même lors des métamorphismes granulitiques."
+      "e": "Le zircon (ZrSiO₄) incorpore U et exclut Pb à la cristallisation : sa haute Tc préserve le système U-Pb même lors des métamorphismes granulitiques."
     },
     {
       "uid": "fr-01-052",
@@ -650,7 +650,7 @@ QDB[1] = {
         "Des signatures géochimiques se rapprochant de la croûte assimilée"
       ],
       "c": 3,
-      "e": "La contamination crustale (AFC, DePaolo 1981) modifie les isotopes Sr-Nd-Pb et les ratios Nb/La, Th/Nb, Ce/Pb — signature identifiable dans les basaltes intra-continentaux."
+      "e": "La contamination crustale (AFC, DePaolo 1981) modifie les isotopes Sr-Nd-Pb et les ratios Nb/La, Th/Nb, Ce/Pb, signature identifiable dans les basaltes intra-continentaux."
     },
     {
       "uid": "fr-01-055",
@@ -736,7 +736,7 @@ QDB[1] = {
         "Elle déduit la température de la couleur des minéraux au microscope"
       ],
       "c": 2,
-      "e": "Les pseudosections (en système NCKFMASHTi ou MnNCKFMASH) définissent les champs P-T de stabilité de l'assemblage observé — outil central de la pétrologie métamorphique moderne."
+      "e": "Les pseudosections (en système NCKFMASHTi ou MnNCKFMASH) définissent les champs P-T de stabilité de l'assemblage observé, outil central de la pétrologie métamorphique moderne."
     },
     {
       "uid": "fr-01-062",
@@ -772,7 +772,7 @@ QDB[1] = {
         "Des minéraux métamorphiques, une foliation et des isotopes sédimentaires"
       ],
       "c": 1,
-      "e": "Le mélange magmatique est fréquent dans les chambres des stratovolcans — il peut déclencher des éruptions par déstabilisation thermique et chimique du magma réservoir."
+      "e": "Le mélange magmatique est fréquent dans les chambres des stratovolcans ; il peut déclencher des éruptions par déstabilisation thermique et chimique du magma réservoir."
     },
     {
       "uid": "fr-01-065",
@@ -808,7 +808,7 @@ QDB[1] = {
         "Cendres < 2 mm, lapilli 2–64 mm, blocs et bombes > 64 mm"
       ],
       "c": 3,
-      "e": "Cette classification granulométrique des téphras (Walker 1973) est universelle en volcanologie — les cendres fines (<63 µm) peuvent voyager plusieurs fois autour de la Terre."
+      "e": "Cette classification granulométrique des téphras (Walker 1973) est universelle en volcanologie : les cendres fines (<63 µm) peuvent voyager plusieurs fois autour de la Terre."
     },
     {
       "uid": "fr-01-068",
@@ -844,7 +844,7 @@ QDB[1] = {
         "Les profils de résistivité électrique et la teneur en silice des gneiss"
       ],
       "c": 0,
-      "e": "Le chemin P-T-t (pression-température-temps) reconstitue l'histoire complète d'enfouissement et d'exhumation — outil central de la tectonique des chaînes de collision."
+      "e": "Le chemin P-T-t (pression-température-temps) reconstitue l'histoire complète d'enfouissement et d'exhumation, outil central de la tectonique des chaînes de collision."
     }
   ],
   "4": [
@@ -930,7 +930,7 @@ QDB[1] = {
         "Stable à toutes les pressions du manteau, avec une teneur en chrome constante"
       ],
       "c": 1,
-      "e": "La péridotite à spinelle (< 80 km) vs à grenat (> 80 km) — les basaltes alcalins (fusion profonde, faible F) échantillonnent la source à grenat."
+      "e": "La péridotite à spinelle (< 80 km) vs à grenat (> 80 km) : les basaltes alcalins (fusion profonde, faible F) échantillonnent la source à grenat."
     },
     {
       "uid": "fr-01-078",
@@ -990,7 +990,7 @@ QDB[1] = {
         "L’obduction de lithosphère océanique formée au-dessus d’une zone de subduction"
       ],
       "c": 3,
-      "e": "L'ophiolite d'Oman (Sémail) représente 15 000 km² de lithosphère océanique obductée — sa composition bonitique et ses signatures SSZ indiquent une formation en contexte d'arc-avant."
+      "e": "L'ophiolite d'Oman (Sémail) représente 15 000 km² de lithosphère océanique obductée : sa composition bonitique et ses signatures SSZ indiquent une formation en contexte d'arc-avant."
     },
     {
       "uid": "fr-01-083",
@@ -1002,7 +1002,7 @@ QDB[1] = {
         "La reconstitution indirecte des paléo-pressions subies"
       ],
       "c": 1,
-      "e": "La magnétite titanique (Ti-magnétite) dans les basaltes enregistre le champ magnétique lors du refroidissement — fondement de la magnétostratigraphie et de la datation des dorsales."
+      "e": "La magnétite titanique (Ti-magnétite) dans les basaltes enregistre le champ magnétique lors du refroidissement, fondement de la magnétostratigraphie et de la datation des dorsales."
     },
     {
       "uid": "fr-01-084",
@@ -1014,7 +1014,7 @@ QDB[1] = {
         "Les minéraux tardifs associés à une pegmatite granitique"
       ],
       "c": 0,
-      "e": "La controverse restite vs contamination (White & Chappell) porte sur l'origine des enclaves dans les granites de type S — restite (minéraux non fondus) ou contamination crustale assimilée."
+      "e": "La controverse restite vs contamination (White & Chappell) porte sur l'origine des enclaves dans les granites de type S : restite (minéraux non fondus) ou contamination crustale assimilée."
     }
   ]
 };

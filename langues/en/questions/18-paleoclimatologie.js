@@ -392,7 +392,7 @@ QDB_EN[18] = {
         "Winter insolation at the equator, controlled by eccentricity"
       ],
       "c": 1,
-      "e": "Cool summers at 65°N fail to melt the previous winter's snow, allowing ice to accumulate — the Adhémar/Milankovitch theory."
+      "e": "Cool summers at 65°N fail to melt the previous winter's snow, allowing ice to accumulate, the Adhémar/Milankovitch theory."
     },
     {
       "tid": 18,
@@ -966,7 +966,7 @@ QDB_EN[18] = {
         "A measurable, lasting change in Earth's rotational axis"
       ],
       "c": 1,
-      "e": "Svensmark (1997) proposed that GCRs ionize the atmosphere, promoting aerosol nucleation and increased cloud cover — a correlation is observed, but the mechanism is debated."
+      "e": "Svensmark (1997) proposed that GCRs ionize the atmosphere, promoting aerosol nucleation and increased cloud cover: a correlation is observed, but the mechanism is debated."
     },
     {
       "uid": "en-18-071",
@@ -1002,7 +1002,7 @@ QDB_EN[18] = {
         "The ~100 kyr glacial cycle is longer than the record held in Antarctic ice cores"
       ],
       "c": 0,
-      "e": "Eccentricity modulates the insolation received by Earth only very slightly compared with obliquity or precession, which makes the dominant 100 ka climatic response observed since the Mid-Pleistocene Transition disproportionate — a problem that remains debated."
+      "e": "Eccentricity modulates the insolation received by Earth only very slightly compared with obliquity or precession, which makes the dominant 100 ka climatic response observed since the Mid-Pleistocene Transition disproportionate: a problem that remains debated."
     },
     {
       "uid": "en-18-074",
@@ -1026,7 +1026,7 @@ QDB_EN[18] = {
         "The absolute age of the analyzed sediment, determined radiometrically"
       ],
       "c": 0,
-      "e": "The δD of leaf waxes reflects, with a known biosynthetic offset, that of the water used by the plant, which is itself linked to the source and intensity of precipitation — a valuable proxy for past hydroclimate."
+      "e": "The δD of leaf waxes reflects, with a known biosynthetic offset, that of the water used by the plant, which is itself linked to the source and intensity of precipitation: a valuable proxy for past hydroclimate."
     },
     {
       "uid": "en-18-076",

@@ -70,7 +70,7 @@ QDB[8] = {
         "Calculer le taux d'expansion des dorsales à partir des bandes symétriques d'anomalies"
       ],
       "c": 3,
-      "e": "Les basaltes figent l'orientation du champ magnétique terrestre lors de leur refroidissement à la dorsale, enregistrant les inversions successives sous forme de bandes symétriques de polarité normale/inverse — leur largeur, combinée à l'échelle des inversions, donne le taux d'expansion."
+      "e": "Les basaltes figent l'orientation du champ magnétique terrestre lors de leur refroidissement à la dorsale, enregistrant les inversions successives sous forme de bandes symétriques de polarité normale/inverse ; leur largeur, combinée à l'échelle des inversions, donne le taux d'expansion."
     },
     {
       "uid": "fr-08-007",
@@ -130,7 +130,7 @@ QDB[8] = {
         "Les ondes acoustiques se réfléchissent aux interfaces entre formations d'impédances acoustiques différentes (Z=ρ×Vp)"
       ],
       "c": 3,
-      "e": "Le coefficient de réflexion R = (Z₂−Z₁)/(Z₂+Z₁) à chaque interface — il est positif si Z₂ > Z₁ (déphasage nul) et négatif dans le cas contraire."
+      "e": "Le coefficient de réflexion R = (Z₂−Z₁)/(Z₂+Z₁) à chaque interface ; il est positif si Z₂ > Z₁ (déphasage nul) et négatif dans le cas contraire."
     },
     {
       "uid": "fr-08-012",
@@ -154,7 +154,7 @@ QDB[8] = {
         "La densité des formations géologiques, révélée par les variations de l'accélération de la pesanteur"
       ],
       "c": 2,
-      "e": "Les anomalies magnétiques révèlent la distribution des minéraux ferromagnétiques (magnétite, pyrrhotine) — utiles pour cartographier les socles, les dykes et les sulfures massifs."
+      "e": "Les anomalies magnétiques révèlent la distribution des minéraux ferromagnétiques (magnétite, pyrrhotine), utiles pour cartographier les socles, les dykes et les sulfures massifs."
     },
     {
       "uid": "fr-08-014",
@@ -178,7 +178,7 @@ QDB[8] = {
         "Mesurer la vitesse des ondes S transmises depuis une source sismique en surface"
       ],
       "c": 2,
-      "e": "Les méthodes EM (domaine temporel ou fréquentiel) induisent des courants dans le sous-sol conducteur — elles pénètrent jusqu'à plusieurs centaines de mètres et sont insensibles au couvert végétal."
+      "e": "Les méthodes EM (domaine temporel ou fréquentiel) induisent des courants dans le sous-sol conducteur ; elles pénètrent jusqu'à plusieurs centaines de mètres et sont insensibles au couvert végétal."
     },
     {
       "uid": "fr-08-016",
@@ -190,7 +190,7 @@ QDB[8] = {
         "La densité de la roche, mesurée par rétrodiffusion d'un rayonnement gamma émis"
       ],
       "c": 2,
-      "e": "Le gamma-ray (API) est le log de lithologie le plus utilisé — il permet de distinguer les niveaux argileux des niveaux propres (grès, calcaires) et d'identifier les minéraux uranium porteurs."
+      "e": "Le gamma-ray (API) est le log de lithologie le plus utilisé ; il permet de distinguer les niveaux argileux des niveaux propres (grès, calcaires) et d'identifier les minéraux uranium porteurs."
     },
     {
       "uid": "fr-08-017",
@@ -202,7 +202,7 @@ QDB[8] = {
         "La géométrie exacte des failles, cartographiée par interprétation structurale directe"
       ],
       "c": 1,
-      "e": "La tomographie sismique (à l'échelle crustale ou de champ pétrolier) est analogue au scanner médical — les vitesses Vp/Vs révèlent lithologie, saturation et température."
+      "e": "La tomographie sismique (à l'échelle crustale ou de champ pétrolier) est analogue au scanner médical : les vitesses Vp/Vs révèlent lithologie, saturation et température."
     },
     {
       "uid": "fr-08-018",
@@ -238,7 +238,7 @@ QDB[8] = {
         "Les variations de densité des formations, révélées par des mesures gravimétriques de détail"
       ],
       "c": 1,
-      "e": "L'IP mesure la chargeabilité (mV/V ou ms) — les sulfures disséminés (pyrite, chalcopyrite, galène) produisent un effet IP prononcé utilisé en exploration des métaux de base."
+      "e": "L'IP mesure la chargeabilité (mV/V ou ms) : les sulfures disséminés (pyrite, chalcopyrite, galène) produisent un effet IP prononcé utilisé en exploration des métaux de base."
     }
   ],
   "1": [
@@ -276,7 +276,7 @@ QDB[8] = {
         "La sismique doit rester peu coûteuse, sans traitement en profondeur avancé"
       ],
       "c": 2,
-      "e": "PSDM : nécessaire dans les structures complexes (flancs de dômes de sel, zones de chevauchement) où les fortes variations latérales de vitesse distordent l'image en temps — seule une migration en profondeur restitue correctement la géométrie."
+      "e": "PSDM : nécessaire dans les structures complexes (flancs de dômes de sel, zones de chevauchement) où les fortes variations latérales de vitesse distordent l'image en temps ; seule une migration en profondeur restitue correctement la géométrie."
     },
     {
       "uid": "fr-08-024",
@@ -432,7 +432,7 @@ QDB[8] = {
         "La variation des amplitudes réfléchies avec l’angle, sensible aux roches et aux fluides"
       ],
       "c": 3,
-      "e": "Les classes AVO (I à IV) caractérisent le comportement sable/argile — une anomalie de classe III (bright spot croissant avec l'offset) est typique des sables à gaz non consolidés."
+      "e": "Les classes AVO (I à IV) caractérisent le comportement sable/argile : une anomalie de classe III (bright spot croissant avec l'offset) est typique des sables à gaz non consolidés."
     },
     {
       "uid": "fr-08-037",
@@ -444,7 +444,7 @@ QDB[8] = {
         "Cartographier les anomalies magnétiques de surface liées aux corps intrusifs profonds"
       ],
       "c": 1,
-      "e": "La GPTS (Gradstein et al.) code les chrons normaux (N) et inversés (R) depuis 160 Ma — calée sur les datations radiométriques des anomalies magnétiques des dorsales."
+      "e": "La GPTS (Gradstein et al.) code les chrons normaux (N) et inversés (R) depuis 160 Ma, calée sur les datations radiométriques des anomalies magnétiques des dorsales."
     },
     {
       "uid": "fr-08-038",
@@ -456,7 +456,7 @@ QDB[8] = {
         "L'atténuation des ondes P avec la distance, liée au facteur de qualité Q du milieu"
       ],
       "c": 1,
-      "e": "MASW extrait la courbe de dispersion des ondes de Rayleigh (vitesse de phase vs fréquence) et l'inverse pour obtenir Vs(z) — standard pour la classification EC8 des sites (Vs,30)."
+      "e": "MASW extrait la courbe de dispersion des ondes de Rayleigh (vitesse de phase vs fréquence) et l'inverse pour obtenir Vs(z) : standard pour la classification EC8 des sites (Vs,30)."
     },
     {
       "uid": "fr-08-039",

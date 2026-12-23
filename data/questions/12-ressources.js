@@ -10,7 +10,7 @@ QDB[12] = {
         "La teneur minimale imposée uniformément par la norme de reporting JORC"
       ],
       "c": 0,
-      "e": "La cut-off dépend du prix du métal, des coûts d'extraction et du taux de récupération métallurgique — elle définit la frontière réserve/stérile."
+      "e": "La cut-off dépend du prix du métal, des coûts d'extraction et du taux de récupération métallurgique : elle définit la frontière réserve/stérile."
     },
     {
       "uid": "fr-12-003",
@@ -144,7 +144,7 @@ QDB[12] = {
         "Des pegmatites granitiques et des placers alluviaux, concentrant le nickel par tri gravitaire"
       ],
       "c": 0,
-      "e": "Les sulfures Ni-Cu-PGE se forment par immiscibilité magmatique ; les latérites par altération tropicale d'ultramafiques — chacun représente ~50% de la production mondiale."
+      "e": "Les sulfures Ni-Cu-PGE se forment par immiscibilité magmatique ; les latérites par altération tropicale d'ultramafiques : chacun représente ~50% de la production mondiale."
     },
     {
       "uid": "fr-12-007",
@@ -168,7 +168,7 @@ QDB[12] = {
         "Les ressources concernent les métaux, tandis que les réserves concernent les combustibles fossiles"
       ],
       "c": 2,
-      "e": "La conversion ressources → réserves nécessite une étude de faisabilité démontrant la rentabilité technico-économique — différence fondamentale en finance minière."
+      "e": "La conversion ressources → réserves nécessite une étude de faisabilité démontrant la rentabilité technico-économique, différence fondamentale en finance minière."
     },
     {
       "uid": "fr-12-011",
@@ -264,7 +264,7 @@ QDB[12] = {
         "Les systèmes épithermaux (Au-Ag) et les porphyres (Cu-Mo-Au) liés aux fluides magmatiques-hydrothermaux"
       ],
       "c": 3,
-      "e": "La subduction génère des magmas calco-alcalins hydratés — les fluides libérés créent des systèmes épithermaux et des porphyres en profondeur."
+      "e": "La subduction génère des magmas calco-alcalins hydratés : les fluides libérés créent des systèmes épithermaux et des porphyres en profondeur."
     },
     {
       "uid": "fr-12-026",
@@ -300,7 +300,7 @@ QDB[12] = {
         "Intégrer les données de vent, de pluie et de relief dans un modèle climatique pour prédire l’érosion du site"
       ],
       "c": 1,
-      "e": "La géométallurgie remplace l'estimation d'une récupération moyenne par une cartographie 3D des comportements métallurgiques — optimisant le plan minier."
+      "e": "La géométallurgie remplace l'estimation d'une récupération moyenne par une cartographie 3D des comportements métallurgiques, optimisant le plan minier."
     },
     {
       "uid": "fr-12-029",
@@ -326,7 +326,7 @@ QDB[12] = {
         "Les dorsales médio-océaniques, par altération hydrothermale des basaltes fraîchement formés"
       ],
       "c": 1,
-      "e": "Les phosphorites (ex. Maroc, Jordanie, Floride) se forment dans les zones d'upwelling par précipitation biochimique — le Maroc contient ~70% des réserves mondiales."
+      "e": "Les phosphorites (ex. Maroc, Jordanie, Floride) se forment dans les zones d'upwelling par précipitation biochimique : le Maroc contient ~70% des réserves mondiales."
     },
     {
       "uid": "fr-12-010",
@@ -458,7 +458,7 @@ QDB[12] = {
         "Leur usage exclusif comme minerais de fer de substitution dans la sidérurgie moderne"
       ],
       "c": 1,
-      "e": "Le kaolin sert en céramique/papeterie, le talc en lubrification et cosmétique, la barytine (forte densité) en boues de forage — aucun n'est exploité pour un métal. Précision : Leurs propriétés physico-chimiques (céramique/papier, lubrification, densité) sans extraction de métal."
+      "e": "Le kaolin sert en céramique/papeterie, le talc en lubrification et cosmétique, la barytine (forte densité) en boues de forage : aucun n'est exploité pour un métal. Précision : Leurs propriétés physico-chimiques (céramique/papier, lubrification, densité) sans extraction de métal."
     },
     {
       "uid": "fr-12-039",
@@ -470,7 +470,7 @@ QDB[12] = {
         "Ils sont absorbés par les racines des plantes, qui les concentrent sous forme de carbonates solubles"
       ],
       "c": 1,
-      "e": "En climat tropical, les éléments peu solubles (Al, Fe, Ti) restent en place et s'enrichissent relativement tandis que Ca, Na, Mg, K et Si, plus mobiles, sont lessivés — mécanisme à l'origine des latérites et bauxites."
+      "e": "En climat tropical, les éléments peu solubles (Al, Fe, Ti) restent en place et s'enrichissent relativement tandis que Ca, Na, Mg, K et Si, plus mobiles, sont lessivés, mécanisme à l'origine des latérites et bauxites."
     },
     {
       "uid": "fr-12-040",
@@ -554,7 +554,7 @@ QDB[12] = {
         "La cristallisation fractionnée enrichissant le liquide résiduel en LREE, précipitant bastnäsite et monazite"
       ],
       "c": 3,
-      "e": "Les carbonatites (roches magmatiques riches en CO₃) sont les principales sources primaires de LREE — Bayan Obo (Chine, ~50% REE mondiaux) et Mountain Pass (USA)."
+      "e": "Les carbonatites (roches magmatiques riches en CO₃) sont les principales sources primaires de LREE : Bayan Obo (Chine, ~50% REE mondiaux) et Mountain Pass (USA)."
     },
     {
       "uid": "fr-12-047",
@@ -578,7 +578,7 @@ QDB[12] = {
         "Les standards de reporting des ressources/réserves en Europe, alignés avec les codes JORC et NI 43-101"
       ],
       "c": 3,
-      "e": "PERC 2017 est compatible avec le CRIRSCO international — les géologues européens peuvent reporter selon PERC pour les marchés financiers de l'UE."
+      "e": "PERC 2017 est compatible avec le CRIRSCO international : les géologues européens peuvent reporter selon PERC pour les marchés financiers de l'UE."
     }
   ],
   "3": [
@@ -652,7 +652,7 @@ QDB[12] = {
         "Variations de susceptibilité magnétique liées à la présence de magnétite dans l'encaissant"
       ],
       "c": 0,
-      "e": "La PI mesure la chargeabilité (capacité à stocker une charge électrique temporaire), particulièrement sensible aux sulfures disséminés même en faible proportion — complémentaire de l'EM pour les sulfures massifs conducteurs."
+      "e": "La PI mesure la chargeabilité (capacité à stocker une charge électrique temporaire), particulièrement sensible aux sulfures disséminés même en faible proportion, complémentaire de l'EM pour les sulfures massifs conducteurs."
     },
     {
       "uid": "fr-12-055",
@@ -664,7 +664,7 @@ QDB[12] = {
         "Mesurer la variance d'estimation du krigeage utilisé pour construire le modèle de blocs"
       ],
       "c": 0,
-      "e": "En faisant varier la teneur de coupure, la courbe teneur-tonnage montre l'arbitrage : une coupure plus élevée réduit le tonnage exploitable mais augmente la teneur moyenne — outil clé de l'évaluation économique."
+      "e": "En faisant varier la teneur de coupure, la courbe teneur-tonnage montre l'arbitrage : une coupure plus élevée réduit le tonnage exploitable mais augmente la teneur moyenne, outil clé de l'évaluation économique."
     },
     {
       "uid": "fr-12-056",
@@ -676,7 +676,7 @@ QDB[12] = {
         "Mesurer la température de dépôt des sulfures associés à la minéralisation"
       ],
       "c": 1,
-      "e": "Le système U-Pb sur zircon, peu sensible à la réouverture thermique, donne l'âge de cristallisation du magma porphyrique — souvent complété par la datation Re-Os des sulfures pour dater l'épisode de minéralisation lui-même."
+      "e": "Le système U-Pb sur zircon, peu sensible à la réouverture thermique, donne l'âge de cristallisation du magma porphyrique, souvent complété par la datation Re-Os des sulfures pour dater l'épisode de minéralisation lui-même."
     },
     {
       "uid": "fr-12-057",
@@ -724,7 +724,7 @@ QDB[12] = {
         "La corrélation linéaire entre deux métaux différents mesurés sur les mêmes échantillons"
       ],
       "c": 0,
-      "e": "Le variogramme quantifie comment la variance des teneurs augmente avec la distance h — il est la base de tout krigeage et simulation géostatistique."
+      "e": "Le variogramme quantifie comment la variance des teneurs augmente avec la distance h ; il est la base de tout krigeage et simulation géostatistique."
     },
     {
       "uid": "fr-12-061",
@@ -810,7 +810,7 @@ QDB[12] = {
         "Elle augmente la pression du fluide, stabilisant les complexes métalliques et favorisant leur transport"
       ],
       "c": 1,
-      "e": "La perte de H₂S lors de l'ébullition déstabilise les complexes bisulfurés transportant l'or, provoquant sa précipitation rapide — mécanisme clé de la haute teneur en or de certains filons épithermaux (bonanza). Précision : Elle entraîne la perte de gaz (CO₂, H₂S), déstabilisant les complexes métalliques et provoquant leur précipitation."
+      "e": "La perte de H₂S lors de l'ébullition déstabilise les complexes bisulfurés transportant l'or, provoquant sa précipitation rapide, mécanisme clé de la haute teneur en or de certains filons épithermaux (bonanza). Précision : Elle entraîne la perte de gaz (CO₂, H₂S), déstabilisant les complexes métalliques et provoquant leur précipitation."
     },
     {
       "uid": "fr-12-068",
@@ -834,7 +834,7 @@ QDB[12] = {
         "Silicatés à haute température et forte salinité, organiques à température plus basse et pH basique"
       ],
       "c": 0,
-      "e": "Selon les conditions physico-chimiques, l'or migre sous forme de complexes chlorurés (AuCl₂⁻, milieux salins chauds et acides à neutres) ou bisulfurés (Au(HS)₂⁻, milieux réduits proches de la neutralité) — la déstabilisation de ces complexes contrôle le dépôt."
+      "e": "Selon les conditions physico-chimiques, l'or migre sous forme de complexes chlorurés (AuCl₂⁻, milieux salins chauds et acides à neutres) ou bisulfurés (Au(HS)₂⁻, milieux réduits proches de la neutralité) : la déstabilisation de ces complexes contrôle le dépôt."
     },
     {
       "uid": "fr-12-070",
@@ -870,7 +870,7 @@ QDB[12] = {
         "Sédimentation détritique rapide de particules ferromagnésiennes érodées depuis les continents voisins"
       ],
       "c": 0,
-      "e": "Ces croûtes croissent très lentement (quelques mm par million d'années) par précipitation hydrogénétique de colloïdes de Fe-Mn depuis l'eau de mer, qui adsorbent le cobalt et d'autres métaux — elles intéressent l'exploration des grands fonds."
+      "e": "Ces croûtes croissent très lentement (quelques mm par million d'années) par précipitation hydrogénétique de colloïdes de Fe-Mn depuis l'eau de mer, qui adsorbent le cobalt et d'autres métaux : elles intéressent l'exploration des grands fonds."
     },
     {
       "uid": "fr-12-073",
@@ -882,7 +882,7 @@ QDB[12] = {
         "Concentration mécanique par tri gravitaire des minéraux lourds porteurs de terres rares dans un placer alluvial"
       ],
       "c": 1,
-      "e": "L'altération latéritique d'un granite libère les REE, adsorbées sous forme ionique sur les argiles (kaolinite, halloysite) du profil résiduel — elles sont extraites par simple échange ionique (sulfate d'ammonium), sans traitement lourd."
+      "e": "L'altération latéritique d'un granite libère les REE, adsorbées sous forme ionique sur les argiles (kaolinite, halloysite) du profil résiduel ; elles sont extraites par simple échange ionique (sulfate d'ammonium), sans traitement lourd."
     },
     {
       "uid": "fr-12-074",
@@ -930,7 +930,7 @@ QDB[12] = {
         "Des contextes de rifting continental avec magmatisme riche en Fe et fluides hydrothermaux oxydants"
       ],
       "c": 3,
-      "e": "Les IOCG (Cu-Au-U-REE) sont associés à des épisodes de rifting et de magmatisme alcalin — Olympic Dam (S. Australie) contient les plus grandes réserves mondiales d'U et Cu."
+      "e": "Les IOCG (Cu-Au-U-REE) sont associés à des épisodes de rifting et de magmatisme alcalin ; Olympic Dam (S. Australie) contient les plus grandes réserves mondiales d'U et Cu."
     },
     {
       "uid": "fr-12-078",

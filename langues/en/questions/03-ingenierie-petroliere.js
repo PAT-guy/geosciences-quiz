@@ -571,7 +571,7 @@ QDB_EN[3] = {
         "Randomly oriented fractures unrelated to the shear direction"
       ],
       "c": 0,
-      "e": "Riedel fractures develop in sequence during progressive shear — the R fractures form first, then X, P, and Y as deformation localizes onto the principal zone."
+      "e": "Riedel fractures develop in sequence during progressive shear: the R fractures form first, then X, P, and Y as deformation localizes onto the principal zone."
     },
     {
       "tid": 3,
@@ -586,7 +586,7 @@ QDB_EN[3] = {
         "Measuring present-day deformation rates by GPS along the section's profile"
       ],
       "c": 0,
-      "e": "Restoration (bed-length conservation, area conservation) is the key test of a balanced cross-section — if the units cannot be restored without gaps or overlaps, the structural interpretation is inconsistent."
+      "e": "Restoration (bed-length conservation, area conservation) is the key test of a balanced cross-section: if the units cannot be restored without gaps or overlaps, the structural interpretation is inconsistent."
     },
     {
       "tid": 3,
@@ -601,7 +601,7 @@ QDB_EN[3] = {
         "The fold develops near the tip of a propagating reverse fault"
       ],
       "c": 3,
-      "e": "Fault-propagation folds (Suppe & Medwedeff 1990) show a characteristic asymmetry — the fold's steep limb coincides with the fault trace. This model dominates in the fold belts of the Jura, the Appalachians, and the Zagros."
+      "e": "Fault-propagation folds (Suppe & Medwedeff 1990) show a characteristic asymmetry; the fold's steep limb coincides with the fault trace. This model dominates in the fold belts of the Jura, the Appalachians, and the Zagros."
     }
   ],
   "4": [
@@ -723,7 +723,7 @@ QDB_EN[3] = {
         "The fault produces a strong heat anomaly, consistent with the friction expected for dry rock"
       ],
       "c": 2,
-      "e": "The absence of a heat-flow peak on the San Andreas Fault (Lachenbruch & Sass 1980) implies a coefficient of friction µ < 0.1 — far lower than laboratory values (~0.6). The explanation involving serpentinite, talc, or high fluid pressure remains debated."
+      "e": "The absence of a heat-flow peak on the San Andreas Fault (Lachenbruch & Sass 1980) implies a coefficient of friction µ < 0.1, far lower than laboratory values (~0.6). The explanation involving serpentinite, talc, or high fluid pressure remains debated."
     }
   ]
 };

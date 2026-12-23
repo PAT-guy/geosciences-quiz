@@ -3,11 +3,11 @@ window.TERRAIN_EN = [
     "titre": "Basic equipment",
     "icon": "backpack",
     "items": [
-      "Waterproof field notebook + HB pencil (never a pen — it smears in the rain)",
+      "Waterproof field notebook + HB pencil (never a pen; it smears in the rain)",
       "Compass-clinometer (Brunton or Freiberger): strike + dip of beds",
       "Geological hammer: flat-headed (sedimentary) or pointed-headed (hard rock)",
       "×10 hand lens (naturalist's loupe): mineral identification in the field",
-      "Dilute hydrochloric acid (10% HCl): carbonate effervescence test — GLOVES mandatory",
+      "Dilute hydrochloric acid (10% HCl): carbonate effervescence test, GLOVES mandatory",
       "Magnet: detection of magnetite and magnetic sulfides",
       "GPS + external battery + phone with offline topographic map",
       "Labeled sample bags + permanent marker + Swiss army knife",
@@ -18,7 +18,7 @@ window.TERRAIN_EN = [
     "titre": "Measuring dip and strike",
     "icon": "compass",
     "items": [
-      "Place the compass flat on the surface — level bubbles centered",
+      "Place the compass flat on the surface, level bubbles centered",
       "Read the strike azimuth: N000–360° (parallel to the horizontal line of the plane)",
       "Tilt the compass to measure the dip with the clinometer (0–90°)",
       "Note the dip direction (toward which cardinal point the bed plunges)",
@@ -47,14 +47,14 @@ window.TERRAIN_EN = [
     "titre": "Sample collection",
     "icon": "hammer",
     "items": [
-      "Always sample from fresh rock — exclude the weathered surface and lichen cover",
+      "Always sample from fresh rock, exclude the weathered surface and lichen cover",
       "Minimum size for thin section: 10×10×5 cm",
       "Minimum size for U-Pb dating (zircon extraction): 1 to 2 kg",
       "Label IMMEDIATELY: number, GPS location, orientation if needed",
       "For an oriented sample: mark magnetic North and the dip direction",
       "Sampling is prohibited in National Nature Reserves without a prefectural waiver",
       "Ask permission from the landowner and/or the town hall",
-      "Wrap in newspaper or foam — avoid airtight plastic bags (condensation)"
+      "Wrap in newspaper or foam, avoid airtight plastic bags (condensation)"
     ]
   },
   {
@@ -93,7 +93,7 @@ window.TERRAIN_EN = [
       "FieldMove (Petex): digital structural data entry, geotagged photos, GIS export",
       "Mergin Maps + QGIS: customizable forms, real-time desktop synchronization",
       "Define the CRS (RGF93/Lambert-93 in France) BEFORE any data collection",
-      "Always keep a backup paper notebook — battery failure, shock, and rain can disable devices",
+      "Always keep a backup paper notebook: battery failure, shock, and rain can disable devices",
       "Useful apps: Rockd (world geology), PeakFinder (relief), SteadyGPS (accuracy)",
       "Drone (UAV): overlap ≥80%, RTK GCPs (<5 cm), flight <40 m AGL for <2 cm/pixel resolution",
       "SfM photogrammetry (Agisoft Metashape, OpenDroneMap): 3D outcrop model"
@@ -104,10 +104,10 @@ window.TERRAIN_EN = [
     "icon": "rock",
     "items": [
       "Color: use the Munsell chart, dry and wet",
-      "Texture: coarse-grained (visible crystals) / fine-grained / glassy / clastic — note grain size",
-      "Main minerals: quartz, feldspars, micas, ferromagnesian minerals — luster, cleavage, color",
-      "Structure: massive / bedded / foliated / schistose / brecciated — note orientation and spacing",
-      "Weathering: grade 0 (fresh) to 5 (fully weathered) — note the color of weathered surfaces",
+      "Texture: coarse-grained (visible crystals) / fine-grained / glassy / clastic, note grain size",
+      "Main minerals: quartz, feldspars, micas, ferromagnesian minerals; luster, cleavage, color",
+      "Structure: massive / bedded / foliated / schistose / brecciated, note orientation and spacing",
+      "Weathering: grade 0 (fresh) to 5 (fully weathered), note the color of weathered surfaces",
       "Reaction to dilute HCl: effervescence = carbonate, no reaction = silica or clay"
     ]
   },
@@ -115,7 +115,7 @@ window.TERRAIN_EN = [
     "titre": "Measuring a stratigraphic section",
     "icon": "scroll",
     "items": [
-      "Choose a continuous, representative outcrop — note the GPS coordinates of start and end",
+      "Choose a continuous, representative outcrop, note the GPS coordinates of start and end",
       "Measure cumulative thicknesses bed by bed with a tape measure or graduated staff",
       "For each unit: lithology, color, texture, fossil content, lower boundary (sharp / gradational / erosive)",
       "Draw to scale in the notebook (1 cm = 1 m) with the standardized lithological column",
@@ -140,11 +140,11 @@ window.TERRAIN_EN = [
     "icon": "helmet",
     "items": [
       "Helmet mandatory below any cliff or active working face",
-      "Never work alone under an overhang — always tell someone",
+      "Never work alone under an overhang, always tell someone",
       "In a quarry: written authorization from the site manager and compliance with HSE rules",
       "Safety goggles when hammering samples",
       "No excessive sample collection at protected sites (APPB, Nature Reserve, Geotope)",
-      "By the sea: check the tides — never remain in a cove that is closing off"
+      "By the sea: check the tides; never remain in a cove that is closing off"
     ]
   }
 ];

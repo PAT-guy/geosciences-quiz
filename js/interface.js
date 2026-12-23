@@ -205,7 +205,7 @@ function startSurprise() {
     toast,
     t.icon,
     t.name +
-      " — Niveau " +
+      " · Niveau " +
       ["Initié", "Apprenti", "Confirmé", "Expert", "Maître"][lvl],
   );
   document.body.appendChild(toast);

@@ -23,7 +23,7 @@ var COURSES = [
                   "Le noyau interne"
                 ],
                 "c": 2,
-                "e": "Le noyau externe (2 900–5 100 km) est liquide — les mouvements de métal en fusion génèrent le champ magnétique terrestre."
+                "e": "Le noyau externe (2 900–5 100 km) est liquide : les mouvements de métal en fusion génèrent le champ magnétique terrestre."
               },
               {
                 "q": "L'épaisseur de la croûte océanique est d'environ :",
@@ -70,7 +70,7 @@ var COURSES = [
                   "Les plaques s'écartent",
                   "Une plaque plonge sous l'autre (subduction)",
                   "Les plaques glissent latéralement",
-                  "Rien — les frontières sont fixes"
+                  "Rien, les frontières sont fixes"
                 ],
                 "c": 1,
                 "e": "À une zone de subduction, la plaque océanique (plus dense) plonge sous la plaque continentale, créant des volcans et des séismes."
@@ -84,13 +84,13 @@ var COURSES = [
                   "10 m par siècle"
                 ],
                 "c": 1,
-                "e": "Les plaques se déplacent de 1 à 20 cm/an — comparable à la vitesse de croissance de vos ongles. En 50 Ma, l'Atlantique s'est élargi de ~1 000 km."
+                "e": "Les plaques se déplacent de 1 à 20 cm/an, comparable à la vitesse de croissance de vos ongles. En 50 Ma, l'Atlantique s'est élargi de ~1 000 km."
               }
             ]
           },
           {
             "title": "Les séismes : mesurer et localiser les secousses",
-            "content": "Un séisme libère brutalement l'énergie accumulée par les frottements entre deux blocs rocheux le long d'une <strong>faille</strong>. Le point de départ de la rupture, en profondeur, est l'<strong>hypocentre</strong> (ou foyer) ; sa projection à la verticale à la surface est l'<strong>épicentre</strong>. Les sismographes enregistrent deux grandes familles d'ondes : les <strong>ondes P</strong> (compression, les plus rapides, traversent solides et liquides) et les <strong>ondes S</strong> (cisaillement, plus lentes, bloquées par les liquides). La <strong>magnitude</strong> mesure l'énergie libérée à la source ; l'<strong>intensité</strong> décrit les dégâts ressentis en un lieu donné — deux échelles complémentaires mais bien distinctes.",
+            "content": "Un séisme libère brutalement l'énergie accumulée par les frottements entre deux blocs rocheux le long d'une <strong>faille</strong>. Le point de départ de la rupture, en profondeur, est l'<strong>hypocentre</strong> (ou foyer) ; sa projection à la verticale à la surface est l'<strong>épicentre</strong>. Les sismographes enregistrent deux grandes familles d'ondes : les <strong>ondes P</strong> (compression, les plus rapides, traversent solides et liquides) et les <strong>ondes S</strong> (cisaillement, plus lentes, bloquées par les liquides). La <strong>magnitude</strong> mesure l'énergie libérée à la source ; l'<strong>intensité</strong> décrit les dégâts ressentis en un lieu donné, deux échelles complémentaires mais bien distinctes.",
             "quiz": [
               {
                 "q": "Quelle est la différence entre l'hypocentre et l'épicentre d'un séisme ?",
@@ -112,7 +112,7 @@ var COURSES = [
                   "Aucune des deux, elles se propagent toutes les deux"
                 ],
                 "c": 1,
-                "e": "Les ondes S (cisaillement) ne se propagent pas dans les liquides, contrairement aux ondes P (compression) — c'est un argument clé ayant permis de démontrer que le noyau externe est liquide."
+                "e": "Les ondes S (cisaillement) ne se propagent pas dans les liquides, contrairement aux ondes P (compression) : c'est un argument clé ayant permis de démontrer que le noyau externe est liquide."
               },
               {
                 "q": "Que mesure la magnitude d'un séisme, par opposition à son intensité ?",
@@ -135,7 +135,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Le volcanisme : magmas, viscosité et types d'éruptions",
-            "content": "Le style d'une éruption volcanique dépend avant tout de la <strong>viscosité du magma</strong>, elle-même contrôlée par sa teneur en silice (SiO₂) et sa teneur en gaz dissous (H₂O, CO₂, SO₂). Les magmas <strong>basaltiques</strong> (45–52 % SiO₂) sont fluides et laissent les gaz s'échapper progressivement : ils donnent des éruptions <strong>effusives</strong>, en coulées régulières, typiques des volcans boucliers comme le Kilauea ou les volcans islandais. Les magmas <strong>andésitiques à rhyolitiques</strong> (>60 % SiO₂) sont visqueux : les gaz dissous ne peuvent s'échapper facilement pendant la remontée, la pression interne augmente jusqu'à une fragmentation brutale du magma en cendres et ponces — c'est l'éruption <strong>explosive</strong> de type plinien, caractéristique des stratovolcans des zones de subduction (Pinatubo 1991, Krakatoa 1883). L'intensité de ces éruptions est quantifiée par l'<strong>indice d'explosivité volcanique (VEI)</strong>, une échelle logarithmique de 0 à 8 fondée principalement sur le volume de matériaux émis : chaque degré représente environ un facteur 10 en volume. Le Pinatubo (1991) atteint un VEI 6 (~10 km³ de matériel émis), tandis que les plus grandes éruptions connues, dites supervolcaniques (Toba, il y a environ 74 000 ans), atteignent un VEI 8 (>1 000 km³).",
+            "content": "Le style d'une éruption volcanique dépend avant tout de la <strong>viscosité du magma</strong>, elle-même contrôlée par sa teneur en silice (SiO₂) et sa teneur en gaz dissous (H₂O, CO₂, SO₂). Les magmas <strong>basaltiques</strong> (45–52 % SiO₂) sont fluides et laissent les gaz s'échapper progressivement : ils donnent des éruptions <strong>effusives</strong>, en coulées régulières, typiques des volcans boucliers comme le Kilauea ou les volcans islandais. Les magmas <strong>andésitiques à rhyolitiques</strong> (>60 % SiO₂) sont visqueux : les gaz dissous ne peuvent s'échapper facilement pendant la remontée, la pression interne augmente jusqu'à une fragmentation brutale du magma en cendres et ponces ; c'est l'éruption <strong>explosive</strong> de type plinien, caractéristique des stratovolcans des zones de subduction (Pinatubo 1991, Krakatoa 1883). L'intensité de ces éruptions est quantifiée par l'<strong>indice d'explosivité volcanique (VEI)</strong>, une échelle logarithmique de 0 à 8 fondée principalement sur le volume de matériaux émis : chaque degré représente environ un facteur 10 en volume. Le Pinatubo (1991) atteint un VEI 6 (~10 km³ de matériel émis), tandis que les plus grandes éruptions connues, dites supervolcaniques (Toba, il y a environ 74 000 ans), atteignent un VEI 8 (>1 000 km³).",
             "quiz": [
               {
                 "q": "Pourquoi un magma rhyolitique donne-t-il plutôt des éruptions explosives qu'un magma basaltique ?",
@@ -146,7 +146,7 @@ var COURSES = [
                   "Parce qu'il est plus riche en silice, donc plus visqueux, ce qui piège les gaz dissous et favorise leur accumulation sous pression"
                 ],
                 "c": 3,
-                "e": "La teneur élevée en silice augmente fortement la viscosité du magma rhyolitique ; les gaz dissous (H₂O, CO₂, SO₂) ne peuvent s'échapper facilement lors de la remontée, la pression interne s'accumule jusqu'à une fragmentation brutale — d'où le caractère explosif de l'éruption, contrairement au magma basaltique, fluide, qui laisse les gaz s'échapper progressivement."
+                "e": "La teneur élevée en silice augmente fortement la viscosité du magma rhyolitique ; les gaz dissous (H₂O, CO₂, SO₂) ne peuvent s'échapper facilement lors de la remontée, la pression interne s'accumule jusqu'à une fragmentation brutale, d'où le caractère explosif de l'éruption, contrairement au magma basaltique, fluide, qui laisse les gaz s'échapper progressivement."
               },
               {
                 "q": "L'indice d'explosivité volcanique (VEI) est une échelle logarithmique. Que signifie concrètement le passage d'un VEI 5 à un VEI 6 ?",
@@ -168,13 +168,13 @@ var COURSES = [
                   "Le stratovolcan explosif en zone de subduction"
                 ],
                 "c": 0,
-                "e": "Un magma basaltique fluide et pauvre en gaz piégés s'écoule en coulées relativement régulières, construisant un édifice à pente douce : le volcan bouclier, dont le Kilauea à Hawaï est l'exemple emblématique — à l'opposé des stratovolcans explosifs formés de magmas visqueux en zone de subduction."
+                "e": "Un magma basaltique fluide et pauvre en gaz piégés s'écoule en coulées relativement régulières, construisant un édifice à pente douce : le volcan bouclier, dont le Kilauea à Hawaï est l'exemple emblématique, à l'opposé des stratovolcans explosifs formés de magmas visqueux en zone de subduction."
               }
             ]
           },
           {
             "title": "Le champ magnétique terrestre et le paléomagnétisme",
-            "content": "Le champ magnétique terrestre est généré par la <strong>géodynamo</strong> : les mouvements de convection du fer liquide dans le noyau externe, couplés à la rotation terrestre, entretiennent un champ globalement dipolaire. Ce champ n'est pas figé : il s'inverse de façon irrégulière au cours du temps géologique, alternant entre polarité <strong>normale</strong> (comme aujourd'hui) et polarité <strong>inverse</strong>, avec des chrons durant de quelques dizaines de milliers à plusieurs millions d'années. Lorsqu'un magma basaltique se refroidit au niveau d'une dorsale océanique, les minéraux ferrimagnétiques qu'il contient (magnétite) s'orientent selon le champ ambiant et l'enregistrent — c'est le <strong>paléomagnétisme</strong>. Le résultat est un jeu de <strong>bandes magnétiques symétriques</strong> de part et d'autre de l'axe de la dorsale, alternant polarité normale et inverse comme un code-barres : cette découverte, formalisée par l'hypothèse de <strong>Vine, Matthews et Morley (1963)</strong>, a fourni la preuve décisive de l'expansion océanique et donc de la tectonique des plaques. La largeur de chaque bande, combinée à la durée connue du chron correspondant, permet même de calculer la <strong>vitesse d'expansion</strong> de la dorsale.",
+            "content": "Le champ magnétique terrestre est généré par la <strong>géodynamo</strong> : les mouvements de convection du fer liquide dans le noyau externe, couplés à la rotation terrestre, entretiennent un champ globalement dipolaire. Ce champ n'est pas figé : il s'inverse de façon irrégulière au cours du temps géologique, alternant entre polarité <strong>normale</strong> (comme aujourd'hui) et polarité <strong>inverse</strong>, avec des chrons durant de quelques dizaines de milliers à plusieurs millions d'années. Lorsqu'un magma basaltique se refroidit au niveau d'une dorsale océanique, les minéraux ferrimagnétiques qu'il contient (magnétite) s'orientent selon le champ ambiant et l'enregistrent : c'est le <strong>paléomagnétisme</strong>. Le résultat est un jeu de <strong>bandes magnétiques symétriques</strong> de part et d'autre de l'axe de la dorsale, alternant polarité normale et inverse comme un code-barres : cette découverte, formalisée par l'hypothèse de <strong>Vine, Matthews et Morley (1963)</strong>, a fourni la preuve décisive de l'expansion océanique et donc de la tectonique des plaques. La largeur de chaque bande, combinée à la durée connue du chron correspondant, permet même de calculer la <strong>vitesse d'expansion</strong> de la dorsale.",
             "quiz": [
               {
                 "q": "Qu'est-ce qui génère le champ magnétique terrestre ?",
@@ -213,7 +213,7 @@ var COURSES = [
           },
           {
             "title": "Les frontières divergentes : dorsales océaniques et rifting continental",
-            "content": "Aux <strong>frontières divergentes</strong>, deux plaques s'écartent et le manteau remonte pour combler l'espace créé, fondant partiellement par décompression. Sur le plancher océanique, ce processus forme les <strong>dorsales médio-océaniques</strong>, chaîne de montagnes sous-marines longue de plus de 60 000 km où naît une nouvelle croûte océanique basaltique. Sur un continent, l'amincissement de la lithosphère crée un <strong>rift continental</strong> (comme le Grand Rift est-africain) : la croûte s'étire, s'effondre en blocs le long de failles normales, et si l'extension se poursuit, un océan peut finir par s'ouvrir — c'est ainsi que naissent les océans, dans un cycle qui peut prendre des dizaines de millions d'années.",
+            "content": "Aux <strong>frontières divergentes</strong>, deux plaques s'écartent et le manteau remonte pour combler l'espace créé, fondant partiellement par décompression. Sur le plancher océanique, ce processus forme les <strong>dorsales médio-océaniques</strong>, chaîne de montagnes sous-marines longue de plus de 60 000 km où naît une nouvelle croûte océanique basaltique. Sur un continent, l'amincissement de la lithosphère crée un <strong>rift continental</strong> (comme le Grand Rift est-africain) : la croûte s'étire, s'effondre en blocs le long de failles normales, et si l'extension se poursuit, un océan peut finir par s'ouvrir ; c'est ainsi que naissent les océans, dans un cycle qui peut prendre des dizaines de millions d'années.",
             "quiz": [
               {
                 "q": "Que se passe-t-il au niveau d'une dorsale médio-océanique ?",
@@ -336,7 +336,7 @@ var COURSES = [
           },
           {
             "title": "Les grands cycles orogéniques : de la collision à l'érosion",
-            "content": "Une <strong>orogenèse</strong> (formation de chaîne de montagnes) résulte le plus souvent de la fermeture d'un océan puis de la collision de deux masses continentales, comme dans l'Himalaya (collision Inde-Asie) ou les Alpes. La croûte, trop légère pour subducter, s'épaissit par empilement de nappes de charriage, se plisse et se métamorphise en profondeur. Ce raccourcissement crustal élève des reliefs qui sont ensuite attaqués par l'<strong>érosion</strong> : le cycle orogénique complet — collision, épaississement, exhumation par érosion et rebond isostatique — s'étend sur des dizaines à une centaine de millions d'années. Le <strong>rebond isostatique</strong> illustre l'équilibre de la lithosphère qui \"flotte\" sur l'asthénosphère : en s'allégeant par érosion, une chaîne remonte partiellement, comme un iceberg qui émerge davantage lorsqu'on le déleste.",
+            "content": "Une <strong>orogenèse</strong> (formation de chaîne de montagnes) résulte le plus souvent de la fermeture d'un océan puis de la collision de deux masses continentales, comme dans l'Himalaya (collision Inde-Asie) ou les Alpes. La croûte, trop légère pour subducter, s'épaissit par empilement de nappes de charriage, se plisse et se métamorphise en profondeur. Ce raccourcissement crustal élève des reliefs qui sont ensuite attaqués par l'<strong>érosion</strong> : le cycle orogénique complet (collision, épaississement, exhumation par érosion et rebond isostatique) s'étend sur des dizaines à une centaine de millions d'années. Le <strong>rebond isostatique</strong> illustre l'équilibre de la lithosphère qui \"flotte\" sur l'asthénosphère : en s'allégeant par érosion, une chaîne remonte partiellement, comme un iceberg qui émerge davantage lorsqu'on le déleste.",
             "quiz": [
               {
                 "q": "Pourquoi la croûte continentale ne subducte-t-elle généralement pas lors d'une collision ?",
@@ -390,7 +390,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Les 3 grandes familles de roches",
-            "content": "Toutes les roches appartiennent à l'une de ces 3 familles. Les <strong>roches magmatiques</strong> (ignées) se forment par refroidissement du magma — plutoniques en profondeur (granite, gabbro) ou volcaniques en surface (basalte, rhyolite). Les <strong>roches sédimentaires</strong> résultent de l'accumulation de sédiments (grès, calcaire, argile, charbon). Les <strong>roches métamorphiques</strong> sont d'anciennes roches transformées par la chaleur et la pression (schiste, gneiss, marbre). Ces familles se transforment les unes en les autres : c'est le <strong>cycle des roches</strong>.",
+            "content": "Toutes les roches appartiennent à l'une de ces 3 familles. Les <strong>roches magmatiques</strong> (ignées) se forment par refroidissement du magma : plutoniques en profondeur (granite, gabbro) ou volcaniques en surface (basalte, rhyolite). Les <strong>roches sédimentaires</strong> résultent de l'accumulation de sédiments (grès, calcaire, argile, charbon). Les <strong>roches métamorphiques</strong> sont d'anciennes roches transformées par la chaleur et la pression (schiste, gneiss, marbre). Ces familles se transforment les unes en les autres : c'est le <strong>cycle des roches</strong>.",
             "quiz": [
               {
                 "q": "Le granite est une roche :",
@@ -401,7 +401,7 @@ var COURSES = [
                   "Volcanique de surface"
                 ],
                 "c": 2,
-                "e": "Le granite cristallise lentement en profondeur (des millions d'années) — ses grands cristaux visibles à l'œil nu le distinguent des roches volcaniques à texture fine."
+                "e": "Le granite cristallise lentement en profondeur (des millions d'années) : ses grands cristaux visibles à l'œil nu le distinguent des roches volcaniques à texture fine."
               },
               {
                 "q": "D'où vient le calcaire ?",
@@ -451,7 +451,7 @@ var COURSES = [
                   "Nésosilicates"
                 ],
                 "c": 2,
-                "e": "Les phyllosilicates (micas, chlorite, argiles) ont une structure en feuillets de tétraèdres SiO₄ qui leur confère un clivage parfait basal — ils se séparent facilement en lamelles minces."
+                "e": "Les phyllosilicates (micas, chlorite, argiles) ont une structure en feuillets de tétraèdres SiO₄ qui leur confère un clivage parfait basal ; ils se séparent facilement en lamelles minces."
               },
               {
                 "q": "Le quartz a une dureté de 7 sur l'échelle de Mohs. Il est donc rayé par :",
@@ -468,7 +468,7 @@ var COURSES = [
           },
           {
             "title": "Le cycle des roches : de la fusion à la sédimentation",
-            "content": "Aucune roche n est permanente — toutes évoluent dans le <strong>cycle des roches</strong>, processus continu sur des dizaines à des centaines de millions d années. <br><br><strong>Magmatisme :</strong> La fusion partielle du manteau (ou de la croûte inférieure) génère un magma. Ce magma peut cristalliser lentement en profondeur → <em>roche plutonique</em> à grands cristaux (granite : quartz + feldspath + mica), ou remonter rapidement en surface → <em>roche volcanique</em> à petits cristaux ou vitreuse (basalte : pyroxène + olivine + plagioclase). <br><br><strong>Altération et sédimentation :</strong> Les roches exposées en surface se fragmentent par altération mécanique (gel-dégel, expansion thermique) et chimique (hydrolyse des feldspaths → argiles + ions). Les particules sont transportées par les cours d eau, le vent ou la glace, et déposées dans des bassins (mers, lacs, deltas). La <em>diagenèse</em> les consolide : compaction + cimentation = roche sédimentaire. <br><br><strong>Métamorphisme :</strong> l enfouissement augmente P et T → recristallisation à l état solide. Chaque assemblage minéral définit un <em>faciès métamorphique</em> : schiste vert (200–400°C), amphibolite (500–650°C), granulite (>700°C), schiste bleu (haute P – subduction). La fusion partielle des roches métamorphiques (anatexie) referme le cycle en régénérant un magma.",
+            "content": "Aucune roche n est permanente : toutes évoluent dans le <strong>cycle des roches</strong>, processus continu sur des dizaines à des centaines de millions d années. <br><br><strong>Magmatisme :</strong> La fusion partielle du manteau (ou de la croûte inférieure) génère un magma. Ce magma peut cristalliser lentement en profondeur → <em>roche plutonique</em> à grands cristaux (granite : quartz + feldspath + mica), ou remonter rapidement en surface → <em>roche volcanique</em> à petits cristaux ou vitreuse (basalte : pyroxène + olivine + plagioclase). <br><br><strong>Altération et sédimentation :</strong> Les roches exposées en surface se fragmentent par altération mécanique (gel-dégel, expansion thermique) et chimique (hydrolyse des feldspaths → argiles + ions). Les particules sont transportées par les cours d eau, le vent ou la glace, et déposées dans des bassins (mers, lacs, deltas). La <em>diagenèse</em> les consolide : compaction + cimentation = roche sédimentaire. <br><br><strong>Métamorphisme :</strong> l enfouissement augmente P et T → recristallisation à l état solide. Chaque assemblage minéral définit un <em>faciès métamorphique</em> : schiste vert (200–400°C), amphibolite (500–650°C), granulite (>700°C), schiste bleu (haute P – subduction). La fusion partielle des roches métamorphiques (anatexie) referme le cycle en régénérant un magma.",
             "quiz": [
               {
                 "q": "La diagenèse transforme les sédiments en roche par :",
@@ -501,7 +501,7 @@ var COURSES = [
                   "L'altération chimique des feldspaths"
                 ],
                 "c": 1,
-                "e": "L'anatexie est la fusion partielle d'une roche métamorphique à haute température (>650°C), qui produit des migmatites — roches mixtes avec un leucosome granitique (fondu) et un mélasome résiduel sombre."
+                "e": "L'anatexie est la fusion partielle d'une roche métamorphique à haute température (>650°C), qui produit des migmatites, roches mixtes avec un leucosome granitique (fondu) et un mélasome résiduel sombre."
               }
             ]
           },
@@ -529,7 +529,7 @@ var COURSES = [
                   "Une origine exclusivement sédimentaire"
                 ],
                 "c": 1,
-                "e": "Les roches mafiques sont sombres et riches en fer (Fe) et magnésium (Mg) — d'où leur nom, contraction de 'MAgnésium' et 'Ferrique'."
+                "e": "Les roches mafiques sont sombres et riches en fer (Fe) et magnésium (Mg), d'où leur nom, contraction de 'MAgnésium' et 'Ferrique'."
               },
               {
                 "q": "Quel équivalent volcanique correspond au gabbro (roche plutonique mafique) ?",
@@ -574,7 +574,7 @@ var COURSES = [
                   "Parce qu'elle se forme uniquement par métamorphisme de contact"
                 ],
                 "c": 0,
-                "e": "Le feldspath s'altère chimiquement plus facilement que le quartz ; sa préservation en grande proportion dans une arkose indique une érosion et un transport rapides depuis une source proche (souvent un socle granitique), sans le temps nécessaire à une altération poussée — d'où une maturité minéralogique faible."
+                "e": "Le feldspath s'altère chimiquement plus facilement que le quartz ; sa préservation en grande proportion dans une arkose indique une érosion et un transport rapides depuis une source proche (souvent un socle granitique), sans le temps nécessaire à une altération poussée, d'où une maturité minéralogique faible."
               },
               {
                 "q": "Selon l'échelle de Wentworth, dans quelle catégorie granulométrique se situe une particule de 0,5 mm ?",
@@ -613,7 +613,7 @@ var COURSES = [
                   "Hématite, magnétite, pyrite, chalcopyrite"
                 ],
                 "c": 2,
-                "e": "La série de Barrow décrit l'apparition progressive, avec l'augmentation du degré métamorphique, de la chlorite, puis de la biotite, du grenat, de la staurotide, et enfin de la kyanite ou de la sillimanite aux conditions les plus intenses — une séquence associée à un gradient P/T modéré typique des zones internes d'une chaîne de collision."
+                "e": "La série de Barrow décrit l'apparition progressive, avec l'augmentation du degré métamorphique, de la chlorite, puis de la biotite, du grenat, de la staurotide, et enfin de la kyanite ou de la sillimanite aux conditions les plus intenses : une séquence associée à un gradient P/T modéré typique des zones internes d'une chaîne de collision."
               },
               {
                 "q": "En quoi le métamorphisme de contact autour d'une intrusion magmatique diffère-t-il typiquement du métamorphisme régional ?",
@@ -675,7 +675,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Diagrammes de phases binaires et cristallisation fractionnée",
-            "content": "Un <strong>diagramme de phases binaire</strong> représente, en fonction de la température et de la composition d'un mélange à deux composants, les champs de stabilité du liquide, du solide et de leur coexistence. Dans un système à <strong>eutectique simple</strong> (par exemple diopside-anorthite), les courbes de <strong>liquidus</strong> partant des points de fusion des pôles purs se rejoignent au <strong>point eutectique</strong> E, température minimale à laquelle un liquide peut exister ; en dessous du <strong>solidus</strong> (ligne horizontale), tout est solide. Lorsqu'un magma de composition intermédiaire se refroidit, il commence à cristalliser le minéral dont le liquidus est atteint en premier ; le liquide résiduel s'enrichit alors en l'autre composant jusqu'à atteindre l'eutectique, où les deux phases cristallisent simultanément. Dans un système à <strong>solution solide continue</strong> comme les plagioclases (albite-anorthite), la composition du cristal en équilibre avec le liquide évolue continûment le long du <strong>solidus</strong> à mesure que le refroidissement progresse (série continue de Bowen) : les premiers cristaux sont plus riches en anorthite (pôle calcique, à plus haute température de fusion), les derniers plus riches en albite. La <strong>cristallisation fractionnée</strong> — lorsque les cristaux précoces sont extraits du liquide par gravité (sédimentation dans une chambre magmatique) avant réaction complète avec lui — éloigne le système de l'équilibre et produit une différenciation magmatique marquée, illustrée par les <strong>cumulats stratifiés</strong> des grandes intrusions litées comme le Skaergaard (Groenland) ou le Bushveld (Afrique du Sud).",
+            "content": "Un <strong>diagramme de phases binaire</strong> représente, en fonction de la température et de la composition d'un mélange à deux composants, les champs de stabilité du liquide, du solide et de leur coexistence. Dans un système à <strong>eutectique simple</strong> (par exemple diopside-anorthite), les courbes de <strong>liquidus</strong> partant des points de fusion des pôles purs se rejoignent au <strong>point eutectique</strong> E, température minimale à laquelle un liquide peut exister ; en dessous du <strong>solidus</strong> (ligne horizontale), tout est solide. Lorsqu'un magma de composition intermédiaire se refroidit, il commence à cristalliser le minéral dont le liquidus est atteint en premier ; le liquide résiduel s'enrichit alors en l'autre composant jusqu'à atteindre l'eutectique, où les deux phases cristallisent simultanément. Dans un système à <strong>solution solide continue</strong> comme les plagioclases (albite-anorthite), la composition du cristal en équilibre avec le liquide évolue continûment le long du <strong>solidus</strong> à mesure que le refroidissement progresse (série continue de Bowen) : les premiers cristaux sont plus riches en anorthite (pôle calcique, à plus haute température de fusion), les derniers plus riches en albite. La <strong>cristallisation fractionnée</strong>, lorsque les cristaux précoces sont extraits du liquide par gravité (sédimentation dans une chambre magmatique) avant réaction complète avec lui, éloigne le système de l'équilibre et produit une différenciation magmatique marquée, illustrée par les <strong>cumulats stratifiés</strong> des grandes intrusions litées comme le Skaergaard (Groenland) ou le Bushveld (Afrique du Sud).",
             "quiz": [
               {
                 "q": "Dans un diagramme de phases binaire à eutectique simple, que représente le point eutectique E ?",
@@ -714,7 +714,7 @@ var COURSES = [
           },
           {
             "title": "Géothermobarométrie et chemins P-T-t en pétrologie métamorphique",
-            "content": "La <strong>géothermobarométrie</strong> quantifie les conditions de pression et de température auxquelles une roche métamorphique a atteint l'équilibre, à partir de la composition chimique de minéraux coexistants. Un <strong>géothermomètre</strong> exploite une réaction d'échange, sensible surtout à la température : l'échange Fe-Mg entre grenat et biotite, par exemple, dépend fortement de T mais peu de P. Un <strong>géobaromètre</strong> exploite une réaction nettement plus sensible à la pression : l'équilibre <strong>GASP</strong> (Grenat-Al₂SiO₅-Quartz-Plagioclase) est l'un des plus utilisés en pétrologie des roches pélitiques. Combinés, ces outils permettent de reconstruire un <strong>chemin P-T-t</strong> (pression-température-temps) retraçant l'histoire tectono-métamorphique complète d'une roche : dans un contexte orogénique de collision, le chemin est typiquement <strong>horaire (clockwise)</strong> — enfouissement rapide (la pression augmente plus vite que la température, faible gradient géothermique en profondeur), puis pic métamorphique, puis <strong>décompression quasi isotherme</strong> lors de l'exhumation tectonique (la roche remonte plus vite qu'elle ne refroidit). Les trois polymorphes du silicate d'alumine — andalousite (basse P), kyanite (haute P) et sillimanite (haute T) — définissent, via leurs limites de stabilité, un repère P-T essentiel pour situer un chemin métamorphique sur un diagramme, et des logiciels de modélisation thermodynamique comme <strong>THERMOCALC</strong> permettent aujourd'hui de calculer des <strong>grilles pétrogénétiques</strong> complètes plutôt que des équilibres isolés.",
+            "content": "La <strong>géothermobarométrie</strong> quantifie les conditions de pression et de température auxquelles une roche métamorphique a atteint l'équilibre, à partir de la composition chimique de minéraux coexistants. Un <strong>géothermomètre</strong> exploite une réaction d'échange, sensible surtout à la température : l'échange Fe-Mg entre grenat et biotite, par exemple, dépend fortement de T mais peu de P. Un <strong>géobaromètre</strong> exploite une réaction nettement plus sensible à la pression : l'équilibre <strong>GASP</strong> (Grenat-Al₂SiO₅-Quartz-Plagioclase) est l'un des plus utilisés en pétrologie des roches pélitiques. Combinés, ces outils permettent de reconstruire un <strong>chemin P-T-t</strong> (pression-température-temps) retraçant l'histoire tectono-métamorphique complète d'une roche : dans un contexte orogénique de collision, le chemin est typiquement <strong>horaire (clockwise)</strong> : enfouissement rapide (la pression augmente plus vite que la température, faible gradient géothermique en profondeur), puis pic métamorphique, puis <strong>décompression quasi isotherme</strong> lors de l'exhumation tectonique (la roche remonte plus vite qu'elle ne refroidit). Les trois polymorphes du silicate d'alumine, andalousite (basse P), kyanite (haute P) et sillimanite (haute T), définissent, via leurs limites de stabilité, un repère P-T essentiel pour situer un chemin métamorphique sur un diagramme, et des logiciels de modélisation thermodynamique comme <strong>THERMOCALC</strong> permettent aujourd'hui de calculer des <strong>grilles pétrogénétiques</strong> complètes plutôt que des équilibres isolés.",
             "quiz": [
               {
                 "q": "Quelle est la différence fondamentale entre un géothermomètre et un géobaromètre en pétrologie métamorphique ?",
@@ -753,7 +753,7 @@ var COURSES = [
           },
           {
             "title": "La classification QAPF et les séries magmatiques",
-            "content": "Le <strong>diagramme QAPF</strong> (Quartz, Alcalins, Plagioclase, Feldspathoïdes) est l'outil de référence de l'IUGS pour classer et nommer une roche magmatique grenue à partir des proportions modales de ses minéraux clairs. Il permet de distinguer, par exemple, un granite (riche en quartz et feldspath alcalin) d'une syénite (pauvre en quartz, riche en feldspath alcalin) ou d'une diorite (dominée par le plagioclase). Au-delà de la classification, les <strong>séries magmatiques</strong> — tholéiitique, calco-alcaline, alcaline — regroupent des suites de roches liées par un même magma parent évoluant par cristallisation fractionnée ou contamination crustale ; leur identification, via des diagrammes comme AFM ou TAS, renseigne directement sur le contexte géodynamique de formation (dorsale, arc volcanique, point chaud intraplaque).",
+            "content": "Le <strong>diagramme QAPF</strong> (Quartz, Alcalins, Plagioclase, Feldspathoïdes) est l'outil de référence de l'IUGS pour classer et nommer une roche magmatique grenue à partir des proportions modales de ses minéraux clairs. Il permet de distinguer, par exemple, un granite (riche en quartz et feldspath alcalin) d'une syénite (pauvre en quartz, riche en feldspath alcalin) ou d'une diorite (dominée par le plagioclase). Au-delà de la classification, les <strong>séries magmatiques</strong> (tholéiitique, calco-alcaline, alcaline) regroupent des suites de roches liées par un même magma parent évoluant par cristallisation fractionnée ou contamination crustale ; leur identification, via des diagrammes comme AFM ou TAS, renseigne directement sur le contexte géodynamique de formation (dorsale, arc volcanique, point chaud intraplaque).",
             "quiz": [
               {
                 "q": "Sur quoi repose la classification QAPF d'une roche magmatique ?",
@@ -840,7 +840,7 @@ var COURSES = [
                   "Les volcans se forment toujours au sommet des montagnes"
                 ],
                 "c": 1,
-                "e": "Ce principe fondamental (Sténon, 1669) est la base de la stratigraphie relative — sauf si la série a été tectoniquement retournée."
+                "e": "Ce principe fondamental (Sténon, 1669) est la base de la stratigraphie relative, sauf si la série a été tectoniquement retournée."
               }
             ]
           },
@@ -969,7 +969,7 @@ var COURSES = [
           },
           {
             "title": "La biostratigraphie et les corrélations entre bassins",
-            "content": "La <strong>biostratigraphie</strong> utilise la succession des faunes et flores fossiles pour découper le temps en <strong>biozones</strong> — intervalles définis par l'apparition, l'abondance ou la disparition d'une ou plusieurs espèces. En comparant les biozones reconnues dans des bassins sédimentaires différents, parfois séparés par des océans, les géologues établissent des <strong>corrélations</strong> : deux couches contenant les mêmes assemblages fossiles sont considérées contemporaines, même si leur lithologie diffère radicalement (calcaire ici, grès là-bas). Cette méthode, historiquement à la base de l'échelle des temps géologiques, reste essentielle en exploration pétrolière pour corréler des puits de forage distants de plusieurs kilomètres.",
+            "content": "La <strong>biostratigraphie</strong> utilise la succession des faunes et flores fossiles pour découper le temps en <strong>biozones</strong> : intervalles définis par l'apparition, l'abondance ou la disparition d'une ou plusieurs espèces. En comparant les biozones reconnues dans des bassins sédimentaires différents, parfois séparés par des océans, les géologues établissent des <strong>corrélations</strong> : deux couches contenant les mêmes assemblages fossiles sont considérées contemporaines, même si leur lithologie diffère radicalement (calcaire ici, grès là-bas). Cette méthode, historiquement à la base de l'échelle des temps géologiques, reste essentielle en exploration pétrolière pour corréler des puits de forage distants de plusieurs kilomètres.",
             "quiz": [
               {
                 "q": "Qu'est-ce qu'une biozone en biostratigraphie ?",
@@ -980,7 +980,7 @@ var COURSES = [
                   "Un type de roche métamorphique"
                 ],
                 "c": 1,
-                "e": "Une biozone est un intervalle stratigraphique caractérisé par un contenu fossile particulier — son apparition, son extension d'abondance ou sa disparition servent de repères temporels."
+                "e": "Une biozone est un intervalle stratigraphique caractérisé par un contenu fossile particulier ; son apparition, son extension d'abondance ou sa disparition servent de repères temporels."
               },
               {
                 "q": "Pourquoi peut-on corréler deux couches de lithologies très différentes (calcaire et grès) grâce à la biostratigraphie ?",
@@ -1053,7 +1053,7 @@ var COURSES = [
           },
           {
             "title": "Le GSSP : définir formellement les limites du temps géologique",
-            "content": "Les limites entre étages, périodes ou ères ne sont pas fixées arbitrairement : elles sont ratifiées par la Commission Internationale de Stratigraphie (ICS) sous la forme d'un <strong>GSSP</strong> (Global Boundary Stratotype Section and Point), un point de référence physique choisi dans un affleurement précis. Un bon candidat GSSP présente une sédimentation continue, un marqueur reconnaissable à l'échelle mondiale (fossile index, inversion magnétique, anomalie isotopique) et une accessibilité pour vérification. La base du Quaternaire est ainsi fixée au GSSP de Monte San Nicola (Sicile) à 2,58 Ma, calé sur l'inversion paléomagnétique Gauss-Matuyama qui marque le début des grands cycles glaciaires.<br><br>Certaines limites très anciennes, surtout dans le Précambrien, ne disposent d'aucune coupe rocheuse continue permettant un GSSP : elles sont alors définies par un <strong>GSSA</strong> (Global Standard Stratigraphic Age), un âge numérique fixé par convention — par exemple la base du Protérozoïque à 2 500 Ma. Le GSSP ancre les frontières du temps dans un objet géologique réel et vérifiable, tandis que le GSSA les ancre dans un nombre, faute d'enregistrement rocheux suffisant.",
+            "content": "Les limites entre étages, périodes ou ères ne sont pas fixées arbitrairement : elles sont ratifiées par la Commission Internationale de Stratigraphie (ICS) sous la forme d'un <strong>GSSP</strong> (Global Boundary Stratotype Section and Point), un point de référence physique choisi dans un affleurement précis. Un bon candidat GSSP présente une sédimentation continue, un marqueur reconnaissable à l'échelle mondiale (fossile index, inversion magnétique, anomalie isotopique) et une accessibilité pour vérification. La base du Quaternaire est ainsi fixée au GSSP de Monte San Nicola (Sicile) à 2,58 Ma, calé sur l'inversion paléomagnétique Gauss-Matuyama qui marque le début des grands cycles glaciaires.<br><br>Certaines limites très anciennes, surtout dans le Précambrien, ne disposent d'aucune coupe rocheuse continue permettant un GSSP : elles sont alors définies par un <strong>GSSA</strong> (Global Standard Stratigraphic Age), un âge numérique fixé par convention, par exemple la base du Protérozoïque à 2 500 Ma. Le GSSP ancre les frontières du temps dans un objet géologique réel et vérifiable, tandis que le GSSA les ancre dans un nombre, faute d'enregistrement rocheux suffisant.",
             "quiz": [
               {
                 "q": "Qu'est-ce qu'un GSSP en stratigraphie internationale ?",
@@ -1092,7 +1092,7 @@ var COURSES = [
           },
           {
             "title": "La magnétostratigraphie et l'échelle des inversions du champ magnétique",
-            "content": "Lorsqu'une roche se forme (cristallisation d'une lave, dépôt de sédiments fins), certains minéraux magnétiques s'alignent sur le champ magnétique terrestre du moment, enregistrant sa <strong>polarité</strong> — normale (comme aujourd'hui) ou inverse. Comme le champ magnétique terrestre s'inverse de façon globale et quasi instantanée à l'échelle géologique (en quelques milliers d'années), la succession d'intervalles à polarité normale et inverse dans une pile de roches forme une signature — la <strong>magnétostratigraphie</strong> — comparable à un code-barres. En la corrélant à l'<strong>échelle des inversions géomagnétiques</strong>, établie à l'échelle mondiale notamment grâce aux bandes symétriques du plancher océanique, on peut dater une séquence sédimentaire ou volcanique avec une précision qui complète utilement la biostratigraphie et la géochronologie radiométrique.",
+            "content": "Lorsqu'une roche se forme (cristallisation d'une lave, dépôt de sédiments fins), certains minéraux magnétiques s'alignent sur le champ magnétique terrestre du moment, enregistrant sa <strong>polarité</strong>, normale (comme aujourd'hui) ou inverse. Comme le champ magnétique terrestre s'inverse de façon globale et quasi instantanée à l'échelle géologique (en quelques milliers d'années), la succession d'intervalles à polarité normale et inverse dans une pile de roches forme une signature (la <strong>magnétostratigraphie</strong>) comparable à un code-barres. En la corrélant à l'<strong>échelle des inversions géomagnétiques</strong>, établie à l'échelle mondiale notamment grâce aux bandes symétriques du plancher océanique, on peut dater une séquence sédimentaire ou volcanique avec une précision qui complète utilement la biostratigraphie et la géochronologie radiométrique.",
             "quiz": [
               {
                 "q": "Qu'enregistrent les minéraux magnétiques d'une roche lors de sa formation ?",
@@ -1179,7 +1179,7 @@ var COURSES = [
                   "Le frottement des plaques tectoniques exclusivement"
                 ],
                 "c": 1,
-                "e": "La Terre produit ~47 TW de chaleur — radioactivité des éléments U, Th, K dans la croûte (~50%) + chaleur primordiale de formation (~50%). Ce flux est exploitable par géothermie."
+                "e": "La Terre produit ~47 TW de chaleur : radioactivité des éléments U, Th, K dans la croûte (~50%) + chaleur primordiale de formation (~50%). Ce flux est exploitable par géothermie."
               }
             ]
           },
@@ -1230,7 +1230,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Sites et Sols Pollués (SSP) et ressources critiques",
-            "content": "Les <strong>Sites et Sols Pollués (SSP)</strong> résultent d'activités industrielles passées (métaux lourds, hydrocarbures, solvants chlorés, PFAS). La réhabilitation suit 3 étapes : <strong>diagnostic</strong> (forages, analyses), <strong>évaluation des risques</strong> (IEM, EQRS) et <strong>plan de gestion</strong> (dépollution, confinement, surveillance). Les <strong>minerais critiques</strong> pour la transition énergétique — lithium (batteries), cobalt (EV), néodyme (aimants éoliens), tellure (photovoltaïque) — sont concentrés dans peu de pays, créant des risques géopolitiques. La France dispose de ressources en Li (Massif Central), Ni (Nouvelle-Calédonie) et géothermie profonde (Alsace, Auvergne).",
+            "content": "Les <strong>Sites et Sols Pollués (SSP)</strong> résultent d'activités industrielles passées (métaux lourds, hydrocarbures, solvants chlorés, PFAS). La réhabilitation suit 3 étapes : <strong>diagnostic</strong> (forages, analyses), <strong>évaluation des risques</strong> (IEM, EQRS) et <strong>plan de gestion</strong> (dépollution, confinement, surveillance). Les <strong>minerais critiques</strong> pour la transition énergétique, lithium (batteries), cobalt (EV), néodyme (aimants éoliens), tellure (photovoltaïque), sont concentrés dans peu de pays, créant des risques géopolitiques. La France dispose de ressources en Li (Massif Central), Ni (Nouvelle-Calédonie) et géothermie profonde (Alsace, Auvergne).",
             "quiz": [
               {
                 "q": "Les PFAS (polyfluoroalkylés) posent un problème environnemental particulier car :",
@@ -1241,7 +1241,7 @@ var COURSES = [
                   "Ils ne contaminent que les sols argileux"
                 ],
                 "c": 2,
-                "e": "Les PFAS ('forever chemicals') résistent à la biodégradation. Des concentrations > 0,1 µg/L (seuil OMS) sont détectées autour des bases militaires, aéroports et industries fluorochimiques — leur remédiation est extrêmement coûteuse."
+                "e": "Les PFAS ('forever chemicals') résistent à la biodégradation. Des concentrations > 0,1 µg/L (seuil OMS) sont détectées autour des bases militaires, aéroports et industries fluorochimiques ; leur remédiation est extrêmement coûteuse."
               },
               {
                 "q": "Quel minéral est indispensable aux batteries des véhicules électriques ?",
@@ -1314,7 +1314,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Géothermie profonde, CCS et hydrogène géologique",
-            "content": "La <strong>géothermie profonde EGS</strong> (Enhanced Geothermal Systems) fracture hydrauliquement le socle granitique pour créer un échangeur de chaleur artificiel — potentiel énorme mais risque de sismicité induite (Basel 2006 : M3,4, arrêt du projet). Le <strong>stockage géologique de CO₂</strong> (CCS) injecte le CO₂ supercritique (P > 7,4 MPa, profondeur > 800 m) dans des aquifères salins ou des réservoirs déplétés — l'intégrité du caprock et la surveillance sont critiques. L'<strong>hydrogène naturel</strong> (H₂ géologique, \"gold hydrogen\") est découvert dans des accumulations en Afrique de l'Ouest, Mali, Russie — formation par serpentinisation : 3FeO + H₂O → Fe₃O₄ + H₂. Potentiel énorme, explorations en cours en France (Lorraine).",
+            "content": "La <strong>géothermie profonde EGS</strong> (Enhanced Geothermal Systems) fracture hydrauliquement le socle granitique pour créer un échangeur de chaleur artificiel : potentiel énorme mais risque de sismicité induite (Basel 2006 : M3,4, arrêt du projet). Le <strong>stockage géologique de CO₂</strong> (CCS) injecte le CO₂ supercritique (P > 7,4 MPa, profondeur > 800 m) dans des aquifères salins ou des réservoirs déplétés : l'intégrité du caprock et la surveillance sont critiques. L'<strong>hydrogène naturel</strong> (H₂ géologique, \"gold hydrogen\") est découvert dans des accumulations en Afrique de l'Ouest, Mali, Russie, formation par serpentinisation : 3FeO + H₂O → Fe₃O₄ + H₂. Potentiel énorme, explorations en cours en France (Lorraine).",
             "quiz": [
               {
                 "q": "Pourquoi le CO₂ doit-il être stocké à plus de 800 m de profondeur ?",
@@ -1347,7 +1347,7 @@ var COURSES = [
                   "La contamination radioactive des eaux"
                 ],
                 "c": 1,
-                "e": "Le projet de Bâle (Suisse, 2006) a dû être stoppé après un M3,4 induit par la stimulation — compromettant tout le projet. La surveillance microsismique et les protocoles \"traffic light\" sont maintenant obligatoires."
+                "e": "Le projet de Bâle (Suisse, 2006) a dû être stoppé après un M3,4 induit par la stimulation, compromettant tout le projet. La surveillance microsismique et les protocoles \"traffic light\" sont maintenant obligatoires."
               }
             ]
           },
@@ -1418,7 +1418,7 @@ var COURSES = [
                   "L'aléa se mesure en argent, le risque en probabilité"
                 ],
                 "c": 1,
-                "e": "Cette distinction est fondamentale en gestion des risques — un séisme dans le désert (aléa fort, enjeux nuls) a un risque faible. Le même séisme sous Tokyo (enjeux immenses) est catastrophique."
+                "e": "Cette distinction est fondamentale en gestion des risques : un séisme dans le désert (aléa fort, enjeux nuls) a un risque faible. Le même séisme sous Tokyo (enjeux immenses) est catastrophique."
               },
               {
                 "q": "Quel est le premier risque naturel en coût d'indemnisation en France ?",
@@ -1429,7 +1429,7 @@ var COURSES = [
                   "Les éruptions volcaniques"
                 ],
                 "c": 2,
-                "e": "Le RGA a coûté environ 1,5 Md€ par an en France entre 2018 et 2022, selon la CCR, contre 375 M€ entre 1995 et 2015. Les argiles gonflantes (smectites) se rétractent en sécheresse (fissures) et gonflent lors de la réhumidification — affectant surtout les maisons individuelles à fondations superficielles."
+                "e": "Le RGA a coûté environ 1,5 Md€ par an en France entre 2018 et 2022, selon la CCR, contre 375 M€ entre 1995 et 2015. Les argiles gonflantes (smectites) se rétractent en sécheresse (fissures) et gonflent lors de la réhumidification, affectant surtout les maisons individuelles à fondations superficielles."
               },
               {
                 "q": "Le PPR (Plan de Prévention des Risques) est :",
@@ -1440,7 +1440,7 @@ var COURSES = [
                   "Un plan de secours post-catastrophe"
                 ],
                 "c": 1,
-                "e": "Le PPR (loi Barnier 1995) a force de servitude d'utilité publique — il s'impose au PLU. Les zones rouges peuvent interdire toute construction nouvelle, les zones bleues imposent des prescriptions techniques."
+                "e": "Le PPR (loi Barnier 1995) a force de servitude d'utilité publique ; il s'impose au PLU. Les zones rouges peuvent interdire toute construction nouvelle, les zones bleues imposent des prescriptions techniques."
               }
             ]
           },
@@ -1479,7 +1479,7 @@ var COURSES = [
                   "La source de la rivière en amont"
                 ],
                 "c": 1,
-                "e": "Le lit majeur est la zone que la rivière occupe lors des crues importantes, au-delà de son lit mineur habituel — sa cartographie est essentielle pour réglementer l'urbanisation en zone à risque."
+                "e": "Le lit majeur est la zone que la rivière occupe lors des crues importantes, au-delà de son lit mineur habituel ; sa cartographie est essentielle pour réglementer l'urbanisation en zone à risque."
               }
             ]
           }
@@ -1614,7 +1614,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Microzonage sismique et effets de site",
-            "content": "Un même séisme peut provoquer des dégâts très différents selon la géologie locale : c'est l'<strong>effet de site</strong>. Le contraste d'impédance entre sédiments meubles et substratum rocheux amplifie et allonge la durée des vibrations. On estime la fréquence de résonance d'une couche meuble par l'approximation du quart d'onde : <strong>f₀ = Vs / (4H)</strong>, Vs étant la vitesse des ondes de cisaillement et H l'épaisseur de la couche. Le séisme de Mexico (1985, M 8,1), épicentre à ~400 km, a été amplifié d'un facteur 4 à 5 dans les argiles lacustres du centre-ville, avec des destructions sélectives sur les bâtiments dont la fréquence propre coïncidait avec celle du sol.<br><br>Pour cartographier ces effets sans attendre un séisme, la méthode <strong>H/V</strong> exploite le bruit de fond sismique ambiant pour estimer f₀ en tout point. Le <strong>microzonage sismique</strong> croise ces classes de réponse — définies par le <strong>Vs30</strong> de l'Eurocode 8 (vitesse moyenne sur les 30 premiers mètres, classes A à E) — avec l'aléa régional, pour produire une carte d'amplification qui calibre localement les spectres de dimensionnement.",
+            "content": "Un même séisme peut provoquer des dégâts très différents selon la géologie locale : c'est l'<strong>effet de site</strong>. Le contraste d'impédance entre sédiments meubles et substratum rocheux amplifie et allonge la durée des vibrations. On estime la fréquence de résonance d'une couche meuble par l'approximation du quart d'onde : <strong>f₀ = Vs / (4H)</strong>, Vs étant la vitesse des ondes de cisaillement et H l'épaisseur de la couche. Le séisme de Mexico (1985, M 8,1), épicentre à ~400 km, a été amplifié d'un facteur 4 à 5 dans les argiles lacustres du centre-ville, avec des destructions sélectives sur les bâtiments dont la fréquence propre coïncidait avec celle du sol.<br><br>Pour cartographier ces effets sans attendre un séisme, la méthode <strong>H/V</strong> exploite le bruit de fond sismique ambiant pour estimer f₀ en tout point. Le <strong>microzonage sismique</strong> croise ces classes de réponse, définies par le <strong>Vs30</strong> de l'Eurocode 8 (vitesse moyenne sur les 30 premiers mètres, classes A à E), avec l'aléa régional, pour produire une carte d'amplification qui calibre localement les spectres de dimensionnement.",
             "quiz": [
               {
                 "q": "Qu'est-ce qu'un effet de site en sismologie ?",
@@ -1703,7 +1703,7 @@ var COURSES = [
                   "Du nombre d'occupants présents au moment du séisme"
                 ],
                 "c": 1,
-                "e": "La vulnérabilité sismique dépend de facteurs structurels intrinsèques au bâtiment : type de structure, régularité en plan et en élévation, qualité d'exécution — indépendamment de l'aléa sismique lui-même."
+                "e": "La vulnérabilité sismique dépend de facteurs structurels intrinsèques au bâtiment : type de structure, régularité en plan et en élévation, qualité d'exécution, indépendamment de l'aléa sismique lui-même."
               },
               {
                 "q": "Que vise principalement l'Eurocode 8 pour un bâtiment courant en zone sismique ?",
@@ -1746,7 +1746,7 @@ var COURSES = [
         "sections": [
           {
             "title": "D'où vient le pétrole ?",
-            "content": "Le pétrole et le gaz naturel proviennent de la <strong>matière organique</strong> (plancton, algues microscopiques) accumulée au fond d'anciennes mers ou lacs, mélangée à des sédiments fins. Enfouie progressivement sous des couches de plus en plus épaisses, cette matière organique subit, sur des <strong>millions d'années</strong>, une hausse de température et de pression qui la transforme lentement en pétrole et en gaz — un peu comme une soupe organique qui mijoterait très lentement dans un four naturel souterrain. La roche riche en matière organique où se produit cette transformation est appelée <strong>roche mère</strong>.",
+            "content": "Le pétrole et le gaz naturel proviennent de la <strong>matière organique</strong> (plancton, algues microscopiques) accumulée au fond d'anciennes mers ou lacs, mélangée à des sédiments fins. Enfouie progressivement sous des couches de plus en plus épaisses, cette matière organique subit, sur des <strong>millions d'années</strong>, une hausse de température et de pression qui la transforme lentement en pétrole et en gaz, un peu comme une soupe organique qui mijoterait très lentement dans un four naturel souterrain. La roche riche en matière organique où se produit cette transformation est appelée <strong>roche mère</strong>.",
             "quiz": [
               {
                 "q": "Quelle est la matière première à l'origine du pétrole ?",
@@ -1785,7 +1785,7 @@ var COURSES = [
           },
           {
             "title": "Les bassins sédimentaires : berceaux du pétrole",
-            "content": "Un <strong>bassin sédimentaire</strong> est une vaste dépression de la croûte terrestre où s'accumulent, sur des millions d'années, d'épaisses piles de sédiments. C'est dans ces bassins que se réunissent les trois ingrédients indispensables à la formation du pétrole : une <strong>roche mère</strong> riche en matière organique, un enfouissement suffisant pour la chauffer, et une histoire géologique assez longue et stable pour que le pétrole formé migre et s'accumule sans être détruit. Tous les bassins sédimentaires ne sont pas pétroliers : il faut la bonne combinaison de sédimentation, de température et de temps — c'est pourquoi l'exploration commence toujours par une étude approfondie du bassin dans son ensemble, avant de cibler un prospect précis.",
+            "content": "Un <strong>bassin sédimentaire</strong> est une vaste dépression de la croûte terrestre où s'accumulent, sur des millions d'années, d'épaisses piles de sédiments. C'est dans ces bassins que se réunissent les trois ingrédients indispensables à la formation du pétrole : une <strong>roche mère</strong> riche en matière organique, un enfouissement suffisant pour la chauffer, et une histoire géologique assez longue et stable pour que le pétrole formé migre et s'accumule sans être détruit. Tous les bassins sédimentaires ne sont pas pétroliers : il faut la bonne combinaison de sédimentation, de température et de temps ; c'est pourquoi l'exploration commence toujours par une étude approfondie du bassin dans son ensemble, avant de cibler un prospect précis.",
             "quiz": [
               {
                 "q": "Qu'est-ce qu'un bassin sédimentaire ?",
@@ -1807,7 +1807,7 @@ var COURSES = [
                   "Parce que le pétrole nécessite obligatoirement la présence de volcans actifs"
                 ],
                 "c": 1,
-                "e": "La formation du pétrole nécessite une roche mère riche en matière organique, un enfouissement suffisant pour la chauffer, et une histoire géologique stable permettant la migration et la préservation des hydrocarbures — tous les bassins ne réunissent pas ces conditions."
+                "e": "La formation du pétrole nécessite une roche mère riche en matière organique, un enfouissement suffisant pour la chauffer, et une histoire géologique stable permettant la migration et la préservation des hydrocarbures : tous les bassins ne réunissent pas ces conditions."
               },
               {
                 "q": "Par quoi commence généralement l'exploration pétrolière dans une nouvelle région ?",
@@ -2037,7 +2037,7 @@ var COURSES = [
           },
           {
             "title": "Ressources conventionnelles et non conventionnelles",
-            "content": "Dans un gisement <strong>conventionnel</strong>, les hydrocarbures ont migré hors de la roche mère et se sont accumulés dans une roche réservoir poreuse et perméable, piégée sous une couverture — un puits vertical classique suffit alors à les produire. Dans les ressources <strong>non conventionnelles</strong> (huile et gaz de schiste), les hydrocarbures restent piégés directement dans la roche mère elle-même (souvent une argile ou un schiste très peu perméable), qui joue alors à la fois le rôle de roche mère et de réservoir. Leur exploitation nécessite un <strong>forage horizontal</strong> pour maximiser le contact avec la couche, associé à une <strong>fracturation hydraulique</strong> (injection d'eau, de sable et d'additifs sous haute pression) qui crée un réseau de fractures artificielles pour permettre l'écoulement des fluides. Ces techniques, développées à grande échelle notamment dans le bassin Permien (États-Unis) ou la formation Vaca Muerta (Argentine), ont profondément modifié le marché mondial des hydrocarbures, tout en soulevant des débats environnementaux (consommation d'eau, sismicité induite, gestion des eaux usées).",
+            "content": "Dans un gisement <strong>conventionnel</strong>, les hydrocarbures ont migré hors de la roche mère et se sont accumulés dans une roche réservoir poreuse et perméable, piégée sous une couverture : un puits vertical classique suffit alors à les produire. Dans les ressources <strong>non conventionnelles</strong> (huile et gaz de schiste), les hydrocarbures restent piégés directement dans la roche mère elle-même (souvent une argile ou un schiste très peu perméable), qui joue alors à la fois le rôle de roche mère et de réservoir. Leur exploitation nécessite un <strong>forage horizontal</strong> pour maximiser le contact avec la couche, associé à une <strong>fracturation hydraulique</strong> (injection d'eau, de sable et d'additifs sous haute pression) qui crée un réseau de fractures artificielles pour permettre l'écoulement des fluides. Ces techniques, développées à grande échelle notamment dans le bassin Permien (États-Unis) ou la formation Vaca Muerta (Argentine), ont profondément modifié le marché mondial des hydrocarbures, tout en soulevant des débats environnementaux (consommation d'eau, sismicité induite, gestion des eaux usées).",
             "quiz": [
               {
                 "q": "Quelle est la différence fondamentale entre un gisement conventionnel et un gisement non conventionnel de type schiste ?",
@@ -2091,7 +2091,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Forer un puits : le principe du forage rotary",
-            "content": "Une plate-forme de forage fait tourner un long train de tiges d'acier — la <strong>garniture de forage</strong> — au bout duquel un <strong>trépan</strong> attaque la roche en profondeur. Mais la rotation seule ne suffirait pas : un fluide appelé <strong>boue de forage</strong> circule en circuit fermé, un peu comme un système sanguin. Elle descend par l'intérieur des tiges, traverse le trépan, puis remonte à la surface par l'espace entre les tiges et la paroi du puits (l'<strong>espace annulaire</strong>), en entraînant avec elle les débris de roche. Cette boue remplit en réalité <strong>quatre fonctions</strong> à la fois : évacuer les débris vers la surface, contrôler la pression du sous-sol, refroidir et lubrifier le trépan, et stabiliser les parois du trou.",
+            "content": "Une plate-forme de forage fait tourner un long train de tiges d'acier (la <strong>garniture de forage</strong>) au bout duquel un <strong>trépan</strong> attaque la roche en profondeur. Mais la rotation seule ne suffirait pas : un fluide appelé <strong>boue de forage</strong> circule en circuit fermé, un peu comme un système sanguin. Elle descend par l'intérieur des tiges, traverse le trépan, puis remonte à la surface par l'espace entre les tiges et la paroi du puits (l'<strong>espace annulaire</strong>), en entraînant avec elle les débris de roche. Cette boue remplit en réalité <strong>quatre fonctions</strong> à la fois : évacuer les débris vers la surface, contrôler la pression du sous-sol, refroidir et lubrifier le trépan, et stabiliser les parois du trou.",
             "quiz": [
               {
                 "q": "Comment appelle-t-on l'ensemble des tiges d'acier qui relient la surface au trépan ?",
@@ -2175,7 +2175,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Le tubage et la cimentation : bâtir un puits solide",
-            "content": "Le forage progresse par étapes : après chaque intervalle, un tube d'acier (le <strong>casing</strong>) est descendu puis <strong>cimenté</strong> contre la paroi, avant de poursuivre plus profond avec un diamètre plus étroit — d'où l'aspect télescopique du puits terminé. Cette stratégie n'est pas qu'une question de solidité mécanique : chaque tubage isole une zone géologique problématique (une nappe d'eau à protéger, une formation instable, une zone à pression anormale) avant que le forage n'attaque la suivante avec une boue plus dense. Le <strong>ciment</strong>, injecté dans l'espace annulaire entre le casing et la roche, remplit un double rôle : il fixe mécaniquement le tube et surtout il assure l'<strong>étanchéité</strong> entre les couches traversées, empêchant les fluides de migrer d'une formation à l'autre le long du puits.",
+            "content": "Le forage progresse par étapes : après chaque intervalle, un tube d'acier (le <strong>casing</strong>) est descendu puis <strong>cimenté</strong> contre la paroi, avant de poursuivre plus profond avec un diamètre plus étroit, d'où l'aspect télescopique du puits terminé. Cette stratégie n'est pas qu'une question de solidité mécanique : chaque tubage isole une zone géologique problématique (une nappe d'eau à protéger, une formation instable, une zone à pression anormale) avant que le forage n'attaque la suivante avec une boue plus dense. Le <strong>ciment</strong>, injecté dans l'espace annulaire entre le casing et la roche, remplit un double rôle : il fixe mécaniquement le tube et surtout il assure l'<strong>étanchéité</strong> entre les couches traversées, empêchant les fluides de migrer d'une formation à l'autre le long du puits.",
             "quiz": [
               {
                 "q": "Que pompe-t-on dans l'espace annulaire entre le casing et la paroi du puits ?",
@@ -2214,7 +2214,7 @@ var COURSES = [
           },
           {
             "title": "Le contrôle du puits : BOP et culture de la sécurité",
-            "content": "Le <strong>contrôle du puits</strong> repose d'abord sur un équilibre des pressions : tant que la pression exercée par la colonne de boue (qui dépend de sa densité) reste supérieure à la pression des fluides contenus dans la roche, aucun fluide de formation ne peut entrer dans le puits — c'est la <strong>barrière primaire</strong>. Si cet équilibre est rompu (formation plus pressurisée que prévu, perte de boue...), un afflux incontrôlé de fluide appelé <strong>venue</strong> peut se produire. Le <strong>BOP</strong> (Blowout Preventer), empilement de vannes hydrauliques installé en tête de puits, constitue alors la <strong>barrière secondaire</strong> : il peut fermer hermétiquement l'espace annulaire, voire sectionner et obturer le puits en quelques secondes. Cette logique de <strong>double barrière indépendante</strong>, vérifiée avant toute opération sensible, est au cœur de la culture de sécurité de l'industrie — un rappel que la marge d'erreur, dans ce métier, est réduite.",
+            "content": "Le <strong>contrôle du puits</strong> repose d'abord sur un équilibre des pressions : tant que la pression exercée par la colonne de boue (qui dépend de sa densité) reste supérieure à la pression des fluides contenus dans la roche, aucun fluide de formation ne peut entrer dans le puits ; c'est la <strong>barrière primaire</strong>. Si cet équilibre est rompu (formation plus pressurisée que prévu, perte de boue...), un afflux incontrôlé de fluide appelé <strong>venue</strong> peut se produire. Le <strong>BOP</strong> (Blowout Preventer), empilement de vannes hydrauliques installé en tête de puits, constitue alors la <strong>barrière secondaire</strong> : il peut fermer hermétiquement l'espace annulaire, voire sectionner et obturer le puits en quelques secondes. Cette logique de <strong>double barrière indépendante</strong>, vérifiée avant toute opération sensible, est au cœur de la culture de sécurité de l'industrie : un rappel que la marge d'erreur, dans ce métier, est réduite.",
             "quiz": [
               {
                 "q": "Que représente la « barrière primaire » dans le contrôle d'un puits en cours de forage ?",
@@ -2259,7 +2259,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Les diagraphies : lire le sous-sol à travers un câble",
-            "content": "Une fois le puits foré, des outils de mesure sont descendus au bout d'un câble (ou intégrés à la garniture) pour enregistrer en continu les propriétés physiques des roches traversées : ce sont les <strong>diagraphies</strong>. Le <strong>gamma-ray</strong> mesure la radioactivité naturelle des roches, plus élevée dans les argiles que dans les grès ou les carbonates propres — il permet de distinguer les couches réservoirs des barrières imperméables. La <strong>résistivité</strong> exploite un contraste physique essentiel : l'eau salée conduit bien le courant électrique, alors que le pétrole et le gaz sont isolants ; une zone très résistive dans un réservoir poreux est donc un signal fort de présence d'hydrocarbures. Enfin, les outils <strong>neutron</strong> et <strong>densité</strong>, combinés, permettent d'estimer la <strong>porosité totale</strong> de la roche, c'est-à-dire sa capacité de stockage. Superposées sur une même profondeur, ces mesures forment la carte d'identité pétrophysique du puits.",
+            "content": "Une fois le puits foré, des outils de mesure sont descendus au bout d'un câble (ou intégrés à la garniture) pour enregistrer en continu les propriétés physiques des roches traversées : ce sont les <strong>diagraphies</strong>. Le <strong>gamma-ray</strong> mesure la radioactivité naturelle des roches, plus élevée dans les argiles que dans les grès ou les carbonates propres ; il permet de distinguer les couches réservoirs des barrières imperméables. La <strong>résistivité</strong> exploite un contraste physique essentiel : l'eau salée conduit bien le courant électrique, alors que le pétrole et le gaz sont isolants ; une zone très résistive dans un réservoir poreux est donc un signal fort de présence d'hydrocarbures. Enfin, les outils <strong>neutron</strong> et <strong>densité</strong>, combinés, permettent d'estimer la <strong>porosité totale</strong> de la roche, c'est-à-dire sa capacité de stockage. Superposées sur une même profondeur, ces mesures forment la carte d'identité pétrophysique du puits.",
             "quiz": [
               {
                 "q": "Que mesure principalement l'outil gamma-ray en diagraphie ?",
@@ -2475,7 +2475,7 @@ var COURSES = [
           },
           {
             "title": "La reconnaissance géotechnique : sondages et essais in situ",
-            "content": "Avant tout projet de construction, une <strong>reconnaissance géotechnique</strong> permet de caractériser le sol et le sous-sol sur le site. Elle combine des <strong>sondages</strong> — carottés (échantillons continus remontés intacts) ou destructifs (analyse des paramètres de forage en temps réel) — et des <strong>essais in situ</strong> réalisés directement dans le terrain, comme le <strong>pénétromètre</strong> (qui mesure la résistance du sol à l'enfoncement d'une pointe) ou le <strong>pressiomètre</strong> (qui mesure la déformabilité du sol sous une pression appliquée latéralement). Ces données, complétées par des essais de laboratoire sur les échantillons prélevés, permettent de choisir un type de fondation adapté et d'anticiper les risques (tassements, glissements, liquéfaction) avant même le premier coup de pelle.",
+            "content": "Avant tout projet de construction, une <strong>reconnaissance géotechnique</strong> permet de caractériser le sol et le sous-sol sur le site. Elle combine des <strong>sondages</strong>, carottés (échantillons continus remontés intacts) ou destructifs (analyse des paramètres de forage en temps réel), et des <strong>essais in situ</strong> réalisés directement dans le terrain, comme le <strong>pénétromètre</strong> (qui mesure la résistance du sol à l'enfoncement d'une pointe) ou le <strong>pressiomètre</strong> (qui mesure la déformabilité du sol sous une pression appliquée latéralement). Ces données, complétées par des essais de laboratoire sur les échantillons prélevés, permettent de choisir un type de fondation adapté et d'anticiper les risques (tassements, glissements, liquéfaction) avant même le premier coup de pelle.",
             "quiz": [
               {
                 "q": "Quelle est la différence entre un sondage carotté et un sondage destructif ?",
@@ -2604,7 +2604,7 @@ var COURSES = [
         "sections": [
           {
             "title": "RQD, GSI et stabilité des pentes : évaluer la qualité du terrain",
-            "content": "Un massif rocheux n'est presque jamais une roche parfaitement saine : il est traversé de fractures, de joints et de discontinuités qui réduisent sa résistance globale. Le <strong>RQD</strong> (Rock Quality Designation) donne une première mesure quantitative : lors d'un carottage, on calcule le pourcentage de carotte récupérée en morceaux sains de plus de 10 cm sur la longueur totale forée — un RQD élevé signale un massif peu fracturé, un RQD faible un massif très découpé. Le <strong>GSI</strong> (Geological Strength Index) complète cette approche par une évaluation qualitative sur le terrain, sur une échelle de 10 (massif très dégradé) à 100 (roche pratiquement intacte), tenant compte à la fois de la structure du massif et de l'état des discontinuités. Ces indices influencent directement la <strong>stabilité des pentes</strong> : sur un versant, les forces qui poussent la masse vers le bas (son propre poids, l'eau infiltrée) s'opposent aux forces qui la retiennent (frottement et cohésion le long d'une surface de rupture potentielle). Le rapport entre ces deux forces définit le <strong>facteur de sécurité FS</strong> : au-dessus de 1, la pente est stable ; en dessous de 1, la rupture devient probable — et un massif de mauvaise qualité (RQD ou GSI faible) réduit fortement ce facteur.",
+            "content": "Un massif rocheux n'est presque jamais une roche parfaitement saine : il est traversé de fractures, de joints et de discontinuités qui réduisent sa résistance globale. Le <strong>RQD</strong> (Rock Quality Designation) donne une première mesure quantitative : lors d'un carottage, on calcule le pourcentage de carotte récupérée en morceaux sains de plus de 10 cm sur la longueur totale forée ; un RQD élevé signale un massif peu fracturé, un RQD faible un massif très découpé. Le <strong>GSI</strong> (Geological Strength Index) complète cette approche par une évaluation qualitative sur le terrain, sur une échelle de 10 (massif très dégradé) à 100 (roche pratiquement intacte), tenant compte à la fois de la structure du massif et de l'état des discontinuités. Ces indices influencent directement la <strong>stabilité des pentes</strong> : sur un versant, les forces qui poussent la masse vers le bas (son propre poids, l'eau infiltrée) s'opposent aux forces qui la retiennent (frottement et cohésion le long d'une surface de rupture potentielle). Le rapport entre ces deux forces définit le <strong>facteur de sécurité FS</strong> : au-dessus de 1, la pente est stable ; en dessous de 1, la rupture devient probable, et un massif de mauvaise qualité (RQD ou GSI faible) réduit fortement ce facteur.",
             "quiz": [
               {
                 "q": "Comment calcule-t-on le RQD à partir d'une carotte de forage ?",
@@ -2643,7 +2643,7 @@ var COURSES = [
           },
           {
             "title": "Essais de laboratoire et contrainte effective : mesurer ce qu'on ne voit pas",
-            "content": "Pour dimensionner un ouvrage, l'ingénieur a besoin de valeurs chiffrées, pas seulement d'observations de terrain. L'<strong>essai triaxial</strong> consiste à placer un échantillon cylindrique de sol dans une cellule où l'on applique une pression de confinement latérale puis une charge axiale croissante jusqu'à la rupture : on en déduit la <strong>cohésion (c)</strong> et l'<strong>angle de frottement interne (φ)</strong>, les deux paramètres qui gouvernent la résistance au cisaillement du sol. L'<strong>essai oedométrique</strong>, lui, mesure la compressibilité d'un sol fin sous des paliers de charge successifs, en laissant l'eau interstitielle s'évacuer progressivement : c'est ce phénomène que <strong>Terzaghi</strong> a formalisé avec le concept de <strong>contrainte effective</strong>. Il a montré que la contrainte totale appliquée à un sol saturé se répartit entre la pression de l'eau dans les pores (qui ne transmet aucune résistance mécanique) et la contrainte effective, réellement supportée par le squelette de grains — c'est cette dernière, et elle seule, qui contrôle la résistance et le tassement du sol.",
+            "content": "Pour dimensionner un ouvrage, l'ingénieur a besoin de valeurs chiffrées, pas seulement d'observations de terrain. L'<strong>essai triaxial</strong> consiste à placer un échantillon cylindrique de sol dans une cellule où l'on applique une pression de confinement latérale puis une charge axiale croissante jusqu'à la rupture : on en déduit la <strong>cohésion (c)</strong> et l'<strong>angle de frottement interne (φ)</strong>, les deux paramètres qui gouvernent la résistance au cisaillement du sol. L'<strong>essai oedométrique</strong>, lui, mesure la compressibilité d'un sol fin sous des paliers de charge successifs, en laissant l'eau interstitielle s'évacuer progressivement : c'est ce phénomène que <strong>Terzaghi</strong> a formalisé avec le concept de <strong>contrainte effective</strong>. Il a montré que la contrainte totale appliquée à un sol saturé se répartit entre la pression de l'eau dans les pores (qui ne transmet aucune résistance mécanique) et la contrainte effective, réellement supportée par le squelette de grains : c'est cette dernière, et elle seule, qui contrôle la résistance et le tassement du sol.",
             "quiz": [
               {
                 "q": "Que permet de déterminer un essai triaxial sur un échantillon de sol ?",
@@ -2727,7 +2727,7 @@ var COURSES = [
           },
           {
             "title": "Le soutènement des tunnels : boulons, béton projeté et équilibre convergence-confinement",
-            "content": "Creuser une galerie, c'est retirer localement le soutien qu'apportait la roche ou le sol en place : les contraintes qui s'exerçaient autrefois sur ce volume doivent désormais se redistribuer autour du vide créé. Sans intervention, les parois se déforment vers l'intérieur — on parle de <strong>convergence</strong> — et peuvent finir par s'effondrer si le massif est de mauvaise qualité. Deux techniques de soutènement, souvent combinées, limitent cette déformation : les <strong>boulons d'ancrage</strong>, de longues tiges métalliques scellées dans des forages radiaux, qui relient les blocs de roche entre eux et renforcent directement la résistance du massif environnant ; et le <strong>béton projeté</strong> (shotcrete), une fine couche de béton pulvérisée immédiatement sur la paroi, qui confine la surface et limite les chutes de blocs. L'art de l'ingénieur consiste à trouver le bon <strong>équilibre convergence-confinement</strong> : poser le soutènement trop tard laisse le massif se déformer excessivement, voire se rompre ; le poser trop tôt et trop rigide lui fait porter une charge inutilement élevée. L'objectif est d'installer le soutènement au moment où la courbe de réaction du massif et celle du soutènement s'équilibrent, à une déformation acceptable.",
+            "content": "Creuser une galerie, c'est retirer localement le soutien qu'apportait la roche ou le sol en place : les contraintes qui s'exerçaient autrefois sur ce volume doivent désormais se redistribuer autour du vide créé. Sans intervention, les parois se déforment vers l'intérieur (on parle de <strong>convergence</strong>) et peuvent finir par s'effondrer si le massif est de mauvaise qualité. Deux techniques de soutènement, souvent combinées, limitent cette déformation : les <strong>boulons d'ancrage</strong>, de longues tiges métalliques scellées dans des forages radiaux, qui relient les blocs de roche entre eux et renforcent directement la résistance du massif environnant ; et le <strong>béton projeté</strong> (shotcrete), une fine couche de béton pulvérisée immédiatement sur la paroi, qui confine la surface et limite les chutes de blocs. L'art de l'ingénieur consiste à trouver le bon <strong>équilibre convergence-confinement</strong> : poser le soutènement trop tard laisse le massif se déformer excessivement, voire se rompre ; le poser trop tôt et trop rigide lui fait porter une charge inutilement élevée. L'objectif est d'installer le soutènement au moment où la courbe de réaction du massif et celle du soutènement s'équilibrent, à une déformation acceptable.",
             "quiz": [
               {
                 "q": "Que représente la « convergence » lors du creusement d'une galerie ?",
@@ -2781,7 +2781,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Ciel ouvert ou souterrain : qui décide ?",
-            "content": "Face à un gisement, l'ingénieur minier doit choisir entre deux grandes stratégies d'exploitation : la <strong>fosse à ciel ouvert</strong> (creuser depuis la surface, en gradins successifs) ou la <strong>mine souterraine</strong> (galeries et puits menant directement au minerai). Ce choix dépend de trois facteurs principaux : la <strong>profondeur</strong> du gisement, sa <strong>géométrie</strong> (large et tabulaire, ou étroit et filonien) et sa <strong>teneur</strong> en métal. <br><br>En surface, une fosse permet d'extraire de grands volumes à faible coût par tonne — mais plus on descend, plus il faut retirer de roche stérile pour atteindre chaque tonne de minerai, un peu comme vider tout un lac pour récupérer une pièce tombée au fond. Passé un certain seuil de profondeur, ce <strong>rapport stérile/minerai</strong> devient trop coûteux : il devient alors plus économique de rejoindre directement le gisement par des galeries souterraines, plus sélectives mais plus chères à la tonne extraite.",
+            "content": "Face à un gisement, l'ingénieur minier doit choisir entre deux grandes stratégies d'exploitation : la <strong>fosse à ciel ouvert</strong> (creuser depuis la surface, en gradins successifs) ou la <strong>mine souterraine</strong> (galeries et puits menant directement au minerai). Ce choix dépend de trois facteurs principaux : la <strong>profondeur</strong> du gisement, sa <strong>géométrie</strong> (large et tabulaire, ou étroit et filonien) et sa <strong>teneur</strong> en métal. <br><br>En surface, une fosse permet d'extraire de grands volumes à faible coût par tonne, mais plus on descend, plus il faut retirer de roche stérile pour atteindre chaque tonne de minerai, un peu comme vider tout un lac pour récupérer une pièce tombée au fond. Passé un certain seuil de profondeur, ce <strong>rapport stérile/minerai</strong> devient trop coûteux : il devient alors plus économique de rejoindre directement le gisement par des galeries souterraines, plus sélectives mais plus chères à la tonne extraite.",
             "quiz": [
               {
                 "q": "Quel facteur pousse le plus, avec la profondeur, à préférer une mine souterraine à une fosse à ciel ouvert ?",
@@ -2820,7 +2820,7 @@ var COURSES = [
           },
           {
             "title": "Ressource, réserve et teneur de coupure",
-            "content": "Deux mots que l'on confond souvent en exploitation minière : la <strong>ressource</strong> et la <strong>réserve</strong>. La ressource est une estimation purement géologique de la quantité de métal présente dans le sol, obtenue à partir de sondages et de modèles — un peu comme le solde total affiché sur un relevé bancaire, sans tenir compte de ce qu'on peut réellement retirer. <br><br>La réserve, elle, ne retient que la part de cette ressource qu'il est <strong>économiquement et techniquement viable</strong> d'extraire avec les prix, les coûts et les technologies actuels : c'est l'argent que l'on peut vraiment dépenser aujourd'hui. Ce tri s'appuie sur la <strong>teneur de coupure</strong> : la concentration minimale en métal en dessous de laquelle extraire et traiter le minerai coûte plus cher que ce qu'il rapporte. Comme elle dépend du prix du métal, la teneur de coupure — et donc la taille de la réserve — varie avec le marché : une hausse du prix de l'or peut transformer une ressource jusque-là trop pauvre en réserve rentable, sans qu'un seul gramme de métal supplémentaire n'ait été découvert.",
+            "content": "Deux mots que l'on confond souvent en exploitation minière : la <strong>ressource</strong> et la <strong>réserve</strong>. La ressource est une estimation purement géologique de la quantité de métal présente dans le sol, obtenue à partir de sondages et de modèles, un peu comme le solde total affiché sur un relevé bancaire, sans tenir compte de ce qu'on peut réellement retirer. <br><br>La réserve, elle, ne retient que la part de cette ressource qu'il est <strong>économiquement et techniquement viable</strong> d'extraire avec les prix, les coûts et les technologies actuels : c'est l'argent que l'on peut vraiment dépenser aujourd'hui. Ce tri s'appuie sur la <strong>teneur de coupure</strong> : la concentration minimale en métal en dessous de laquelle extraire et traiter le minerai coûte plus cher que ce qu'il rapporte. Comme elle dépend du prix du métal, la teneur de coupure (et donc la taille de la réserve) varie avec le marché : une hausse du prix de l'or peut transformer une ressource jusque-là trop pauvre en réserve rentable, sans qu'un seul gramme de métal supplémentaire n'ait été découvert.",
             "quiz": [
               {
                 "q": "Quelle est la différence essentielle entre une ressource et une réserve minière ?",
@@ -2859,7 +2859,7 @@ var COURSES = [
           },
           {
             "title": "Le cycle de vie d'une mine : de l'exploration à la fermeture",
-            "content": "Une mine traverse plusieurs <strong>phases</strong> bien distinctes, souvent étalées sur plusieurs décennies. L'<strong>exploration</strong> identifie et quantifie le gisement. L'<strong>étude de faisabilité</strong> évalue sa rentabilité technique et économique avant tout investissement majeur. La <strong>construction</strong> bâtit les infrastructures (accès, usine de traitement, logements). L'<strong>exploitation</strong>, phase productive, peut durer de quelques années à plusieurs décennies selon la taille du gisement. Enfin, la <strong>fermeture et réhabilitation</strong> remettent le site en état — revégétalisation, gestion à long terme des résidus, surveillance de la qualité de l'eau — une obligation légale et environnementale de plus en plus intégrée dès la conception du projet, et non plus traitée comme une simple formalité de fin de vie.",
+            "content": "Une mine traverse plusieurs <strong>phases</strong> bien distinctes, souvent étalées sur plusieurs décennies. L'<strong>exploration</strong> identifie et quantifie le gisement. L'<strong>étude de faisabilité</strong> évalue sa rentabilité technique et économique avant tout investissement majeur. La <strong>construction</strong> bâtit les infrastructures (accès, usine de traitement, logements). L'<strong>exploitation</strong>, phase productive, peut durer de quelques années à plusieurs décennies selon la taille du gisement. Enfin, la <strong>fermeture et réhabilitation</strong> remettent le site en état (revégétalisation, gestion à long terme des résidus, surveillance de la qualité de l'eau), une obligation légale et environnementale de plus en plus intégrée dès la conception du projet, et non plus traitée comme une simple formalité de fin de vie.",
             "quiz": [
               {
                 "q": "Quelles sont, dans l'ordre, les grandes phases du cycle de vie d'une mine ?",
@@ -2904,7 +2904,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Sous terre : méthodes d'exploitation et qualité du massif",
-            "content": "Une fois sous terre, plusieurs <strong>méthodes d'exploitation</strong> permettent de récupérer le minerai selon la forme du gisement et la résistance de la roche. La méthode <strong>chambres-et-piliers</strong> laisse des colonnes de roche en place pour soutenir le toit, adaptée aux gisements plats comme le charbon ou la potasse. Le <strong>sous-niveaux abattus</strong> (sublevel stoping) fore de longs trous depuis des galeries intermédiaires pour abattre de grands volumes de minerai dans des filons plus verticaux. Le <strong>block caving</strong> provoque, à la base d'un gisement massif, un effondrement contrôlé qui se propage vers le haut sous son propre poids — le minerai fragmenté est récupéré par des points de soutirage. <br><br>Le choix entre ces méthodes dépend directement de la <strong>qualité du massif rocheux</strong>, évaluée sur le terrain grâce à l'indice <strong>RQD</strong> (Rock Quality Designation) : on additionne la longueur des morceaux de carotte de forage supérieurs à 10 cm, puis on divise par la longueur totale forée. Un RQD élevé (roche peu fracturée) autorise de grandes excavations ouvertes ; un RQD faible impose un soutènement renforcé ou des méthodes plus prudentes.",
+            "content": "Une fois sous terre, plusieurs <strong>méthodes d'exploitation</strong> permettent de récupérer le minerai selon la forme du gisement et la résistance de la roche. La méthode <strong>chambres-et-piliers</strong> laisse des colonnes de roche en place pour soutenir le toit, adaptée aux gisements plats comme le charbon ou la potasse. Le <strong>sous-niveaux abattus</strong> (sublevel stoping) fore de longs trous depuis des galeries intermédiaires pour abattre de grands volumes de minerai dans des filons plus verticaux. Le <strong>block caving</strong> provoque, à la base d'un gisement massif, un effondrement contrôlé qui se propage vers le haut sous son propre poids : le minerai fragmenté est récupéré par des points de soutirage. <br><br>Le choix entre ces méthodes dépend directement de la <strong>qualité du massif rocheux</strong>, évaluée sur le terrain grâce à l'indice <strong>RQD</strong> (Rock Quality Designation) : on additionne la longueur des morceaux de carotte de forage supérieurs à 10 cm, puis on divise par la longueur totale forée. Un RQD élevé (roche peu fracturée) autorise de grandes excavations ouvertes ; un RQD faible impose un soutènement renforcé ou des méthodes plus prudentes.",
             "quiz": [
               {
                 "q": "Quelle méthode souterraine laisse des colonnes de roche en place pour soutenir le toit ?",
@@ -2943,7 +2943,7 @@ var COURSES = [
           },
           {
             "title": "Du minerai au métal : traitement et drainage minier acide",
-            "content": "Le minerai extrait n'est pas du métal pur : il faut d'abord le préparer. Le <strong>concassage</strong> réduit les blocs de plusieurs dizaines de centimètres en fragments centimétriques, puis le <strong>broyage</strong> les transforme en une poudre fine, libérant les grains du minéral utile emprisonnés dans la gangue. Vient ensuite la <strong>concentration</strong>, qui sépare le minéral valorisable de la roche stérile : la <strong>flottation</strong> exploite des bulles d'air et des réactifs chimiques pour faire flotter sélectivement les grains de sulfures (cuivre, plomb, zinc) tandis que la gangue coule, produisant un concentré riche et des résidus (stériles) stockés dans des bassins. <br><br>Ce sont justement ces résidus qui posent le principal risque environnemental du site : lorsqu'ils contiennent de la <strong>pyrite</strong> (FeS₂), son contact avec l'eau et l'oxygène de l'air déclenche une réaction d'oxydation qui produit une eau très acide chargée en métaux dissous — le <strong>drainage minier acide</strong> (DMA). Cette réaction, souvent accélérée par des bactéries, peut se poursuivre pendant des décennies après la fermeture d'une mine si les résidus ne sont pas correctement confinés.",
+            "content": "Le minerai extrait n'est pas du métal pur : il faut d'abord le préparer. Le <strong>concassage</strong> réduit les blocs de plusieurs dizaines de centimètres en fragments centimétriques, puis le <strong>broyage</strong> les transforme en une poudre fine, libérant les grains du minéral utile emprisonnés dans la gangue. Vient ensuite la <strong>concentration</strong>, qui sépare le minéral valorisable de la roche stérile : la <strong>flottation</strong> exploite des bulles d'air et des réactifs chimiques pour faire flotter sélectivement les grains de sulfures (cuivre, plomb, zinc) tandis que la gangue coule, produisant un concentré riche et des résidus (stériles) stockés dans des bassins. <br><br>Ce sont justement ces résidus qui posent le principal risque environnemental du site : lorsqu'ils contiennent de la <strong>pyrite</strong> (FeS₂), son contact avec l'eau et l'oxygène de l'air déclenche une réaction d'oxydation qui produit une eau très acide chargée en métaux dissous, le <strong>drainage minier acide</strong> (DMA). Cette réaction, souvent accélérée par des bactéries, peut se poursuivre pendant des décennies après la fermeture d'une mine si les résidus ne sont pas correctement confinés.",
             "quiz": [
               {
                 "q": "Dans quel ordre le minerai brut est-il préparé avant la concentration ?",
@@ -2988,7 +2988,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Piliers, contraintes et qualité du massif",
-            "content": "Lorsqu'on retire du minerai en profondeur, le poids des terrains sus-jacents ne disparaît pas : il se redistribue sur les piliers et les parois restants, provoquant une <strong>concentration de contraintes</strong> — un peu comme lorsqu'on retire une pierre d'un pont en pierres sèches, le poids du pont se reporte sur les pierres voisines. Plus un pilier est étroit par rapport à la hauteur excavée, plus la contrainte qu'il supporte augmente ; le dimensionner correctement (largeur, hauteur, disposition) est essentiel pour éviter un écrasement brutal. <br><br>Cette conception s'appuie sur des systèmes de <strong>classification du massif rocheux</strong> comme le <strong>RMR</strong> (Rock Mass Rating) ou le <strong>GSI</strong> (Geological Strength Index) de Hoek, qui combinent la résistance de la roche intacte, l'espacement et l'état des fractures pour attribuer une note de qualité — d'environ 10 (massif très dégradé) à 100 (roche pratiquement intacte). Cette note conditionne directement les paramètres de résistance utilisés dans les calculs de stabilité, et donc la taille des piliers ou le soutènement nécessaire pour une excavation donnée.",
+            "content": "Lorsqu'on retire du minerai en profondeur, le poids des terrains sus-jacents ne disparaît pas : il se redistribue sur les piliers et les parois restants, provoquant une <strong>concentration de contraintes</strong>, un peu comme lorsqu'on retire une pierre d'un pont en pierres sèches, le poids du pont se reporte sur les pierres voisines. Plus un pilier est étroit par rapport à la hauteur excavée, plus la contrainte qu'il supporte augmente ; le dimensionner correctement (largeur, hauteur, disposition) est essentiel pour éviter un écrasement brutal. <br><br>Cette conception s'appuie sur des systèmes de <strong>classification du massif rocheux</strong> comme le <strong>RMR</strong> (Rock Mass Rating) ou le <strong>GSI</strong> (Geological Strength Index) de Hoek, qui combinent la résistance de la roche intacte, l'espacement et l'état des fractures pour attribuer une note de qualité, d'environ 10 (massif très dégradé) à 100 (roche pratiquement intacte). Cette note conditionne directement les paramètres de résistance utilisés dans les calculs de stabilité, et donc la taille des piliers ou le soutènement nécessaire pour une excavation donnée.",
             "quiz": [
               {
                 "q": "Que se passe-t-il pour les contraintes autour d'une excavation souterraine lorsqu'on retire du minerai ?",
@@ -3111,7 +3111,7 @@ var COURSES = [
           },
           {
             "title": "Remblayer pour mieux extraire : le remblai en pâte cimentée",
-            "content": "Une fois un chantier souterrain vidé de son minerai, le laisser béant n'est pas anodin : il fragilise les piliers voisins et peut favoriser la <strong>subsidence</strong> (affaissement en surface). Le <strong>remblai cimenté en pâte</strong> (CPB, paste backfill) répond à ce problème en recyclant directement les résidus de traitement (les mêmes stériles fins évoqués plus haut) mélangés à un liant (3 à 6 % de ciment) pour obtenir une pâte épaisse, pompée dans le chantier vide où elle durcit en quelques jours ou semaines, atteignant une résistance de l'ordre de 0,5 à 5 MPa. <br><br>Ce remblai joue plusieurs rôles à la fois : il soutient les parois et limite la convergence des piliers, il permet souvent de <strong>récupérer une partie du minerai laissé dans les piliers</strong> une fois les chantiers voisins consolidés — un minerai autrement définitivement perdu — et, en confinant les résidus sulfurés sous terre plutôt qu'en surface, il réduit fortement l'exposition à l'oxygène et à l'eau de pluie, donc le risque de drainage minier acide. C'est un exemple typique où une contrainte environnementale (gérer les résidus) devient un levier technique et économique (soutènement, récupération de minerai).",
+            "content": "Une fois un chantier souterrain vidé de son minerai, le laisser béant n'est pas anodin : il fragilise les piliers voisins et peut favoriser la <strong>subsidence</strong> (affaissement en surface). Le <strong>remblai cimenté en pâte</strong> (CPB, paste backfill) répond à ce problème en recyclant directement les résidus de traitement (les mêmes stériles fins évoqués plus haut) mélangés à un liant (3 à 6 % de ciment) pour obtenir une pâte épaisse, pompée dans le chantier vide où elle durcit en quelques jours ou semaines, atteignant une résistance de l'ordre de 0,5 à 5 MPa. <br><br>Ce remblai joue plusieurs rôles à la fois : il soutient les parois et limite la convergence des piliers, il permet souvent de <strong>récupérer une partie du minerai laissé dans les piliers</strong> une fois les chantiers voisins consolidés (un minerai autrement définitivement perdu) et, en confinant les résidus sulfurés sous terre plutôt qu'en surface, il réduit fortement l'exposition à l'oxygène et à l'eau de pluie, donc le risque de drainage minier acide. C'est un exemple typique où une contrainte environnementale (gérer les résidus) devient un levier technique et économique (soutènement, récupération de minerai).",
             "quiz": [
               {
                 "q": "Quel est le rôle principal du remblai cimenté en pâte (CPB) dans un chantier souterrain vidé ?",
@@ -3204,7 +3204,7 @@ var COURSES = [
           },
           {
             "title": "Le cycle de l'eau et la recharge des nappes",
-            "content": "Le <strong>cycle de l'eau</strong> décrit le mouvement continu de l'eau entre l'atmosphère, la surface et le sous-sol. Une partie des précipitations ruisselle vers les rivières, une autre s'évapore ou est absorbée par les plantes (évapotranspiration), et une dernière partie s'<strong>infiltre</strong> dans le sol pour rejoindre, en profondeur, la <strong>nappe d'eau souterraine</strong> — c'est la <strong>recharge</strong>. Cette part infiltrée dépend fortement de la nature du sol (perméable ou imperméable), de la pente du terrain, de la végétation et de l'intensité des pluies. Une nappe se recharge donc lentement, souvent sur plusieurs mois voire plusieurs années entre la pluie et son arrivée effective dans l'aquifère, ce qui explique l'inertie caractéristique des ressources en eau souterraine face aux sécheresses ou aux pluies exceptionnelles.",
+            "content": "Le <strong>cycle de l'eau</strong> décrit le mouvement continu de l'eau entre l'atmosphère, la surface et le sous-sol. Une partie des précipitations ruisselle vers les rivières, une autre s'évapore ou est absorbée par les plantes (évapotranspiration), et une dernière partie s'<strong>infiltre</strong> dans le sol pour rejoindre, en profondeur, la <strong>nappe d'eau souterraine</strong> : c'est la <strong>recharge</strong>. Cette part infiltrée dépend fortement de la nature du sol (perméable ou imperméable), de la pente du terrain, de la végétation et de l'intensité des pluies. Une nappe se recharge donc lentement, souvent sur plusieurs mois voire plusieurs années entre la pluie et son arrivée effective dans l'aquifère, ce qui explique l'inertie caractéristique des ressources en eau souterraine face aux sécheresses ou aux pluies exceptionnelles.",
             "quiz": [
               {
                 "q": "Que désigne la 'recharge' d'une nappe d'eau souterraine ?",
@@ -3226,7 +3226,7 @@ var COURSES = [
                   "De la position géographique par rapport à l'équateur uniquement"
                 ],
                 "c": 1,
-                "e": "L'infiltration dépend de plusieurs facteurs combinés : perméabilité du sol, pente du terrain, couverture végétale et intensité des précipitations — un sol imperméable ou une pluie très intense favorisent plutôt le ruissellement."
+                "e": "L'infiltration dépend de plusieurs facteurs combinés : perméabilité du sol, pente du terrain, couverture végétale et intensité des précipitations ; un sol imperméable ou une pluie très intense favorisent plutôt le ruissellement."
               },
               {
                 "q": "Pourquoi les nappes souterraines réagissent-elles avec un temps de retard aux sécheresses ou aux fortes pluies ?",
@@ -3549,7 +3549,7 @@ var COURSES = [
           },
           {
             "title": "Les grandes familles de méthodes géophysiques : un aperçu",
-            "content": "La géophysique regroupe des méthodes très variées, chacune sensible à une <strong>propriété physique</strong> différente du sous-sol. Les méthodes <strong>sismiques</strong> exploitent la propagation d'ondes mécaniques pour imager les structures géologiques. Les méthodes <strong>potentielles</strong> (gravimétrie, magnétisme) mesurent des variations naturelles de la gravité ou du champ magnétique liées à la densité ou à la composition des roches. Les méthodes <strong>électriques et électromagnétiques</strong> exploitent la résistivité des roches, très sensible à la présence d'eau, d'argile ou de minerais conducteurs. Enfin, les <strong>diagraphies</strong> mesurent directement les propriétés physiques le long d'un forage. Le choix d'une méthode — ou souvent leur combinaison — dépend de la question posée, de la profondeur visée et du contraste physique recherché entre la cible et son environnement.",
+            "content": "La géophysique regroupe des méthodes très variées, chacune sensible à une <strong>propriété physique</strong> différente du sous-sol. Les méthodes <strong>sismiques</strong> exploitent la propagation d'ondes mécaniques pour imager les structures géologiques. Les méthodes <strong>potentielles</strong> (gravimétrie, magnétisme) mesurent des variations naturelles de la gravité ou du champ magnétique liées à la densité ou à la composition des roches. Les méthodes <strong>électriques et électromagnétiques</strong> exploitent la résistivité des roches, très sensible à la présence d'eau, d'argile ou de minerais conducteurs. Enfin, les <strong>diagraphies</strong> mesurent directement les propriétés physiques le long d'un forage. Le choix d'une méthode (ou souvent leur combinaison) dépend de la question posée, de la profondeur visée et du contraste physique recherché entre la cible et son environnement.",
             "quiz": [
               {
                 "q": "Sur quoi reposent les méthodes géophysiques dites 'potentielles' comme la gravimétrie et le magnétisme ?",
@@ -3855,7 +3855,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Voir et cartographier la Terre à distance",
-            "content": "La <strong>télédétection</strong> consiste à observer et mesurer la surface de la Terre sans contact direct, en captant le rayonnement électromagnétique réfléchi ou émis par le sol, l'eau ou la végétation depuis un satellite, un avion ou un drone. Un <strong>SIG</strong> (système d'information géographique) est le logiciel qui organise ensuite ces observations en <strong>couches</strong> superposées et géoréférencées — topographie, géologie, hydrographie, occupation du sol — que l'on peut croiser pour répondre à une question spatiale.<br><br>En géologie, ces outils permettent de cartographier de vastes zones inaccessibles à pied, de repérer des affleurements ou des failles depuis l'espace, de surveiller un volcan ou un glissement de terrain dans le temps, et de préparer une mission de terrain en ciblant à l'avance les secteurs les plus intéressants.",
+            "content": "La <strong>télédétection</strong> consiste à observer et mesurer la surface de la Terre sans contact direct, en captant le rayonnement électromagnétique réfléchi ou émis par le sol, l'eau ou la végétation depuis un satellite, un avion ou un drone. Un <strong>SIG</strong> (système d'information géographique) est le logiciel qui organise ensuite ces observations en <strong>couches</strong> superposées et géoréférencées (topographie, géologie, hydrographie, occupation du sol) que l'on peut croiser pour répondre à une question spatiale.<br><br>En géologie, ces outils permettent de cartographier de vastes zones inaccessibles à pied, de repérer des affleurements ou des failles depuis l'espace, de surveiller un volcan ou un glissement de terrain dans le temps, et de préparer une mission de terrain en ciblant à l'avance les secteurs les plus intéressants.",
             "quiz": [
               {
                 "q": "La télédétection consiste principalement à :",
@@ -3894,7 +3894,7 @@ var COURSES = [
           },
           {
             "title": "Qu'est-ce qu'un SIG ? Superposer des cartes pour comprendre un territoire",
-            "content": "Un <strong>Système d'Information Géographique (SIG)</strong> est un logiciel qui organise, superpose et analyse des données <strong>géoréférencées</strong> — c'est-à-dire localisées précisément sur Terre grâce à des coordonnées. Chaque type d'information (géologie, relief, hydrographie, routes, zones à risque) forme une <strong>couche</strong> indépendante ; en superposant plusieurs couches, un SIG permet de croiser des informations qui seraient invisibles séparément, par exemple pour identifier les zones où un aléa géologique recoupe une zone urbanisée. Contrairement à une simple image ou carte papier, chaque objet d'un SIG (un point, une ligne, un polygone) est associé à une <strong>base de données attributaire</strong> : on peut ainsi interroger la carte (\"quelles communes sont en zone inondable ?\") et pas seulement la regarder.",
+            "content": "Un <strong>Système d'Information Géographique (SIG)</strong> est un logiciel qui organise, superpose et analyse des données <strong>géoréférencées</strong>, c'est-à-dire localisées précisément sur Terre grâce à des coordonnées. Chaque type d'information (géologie, relief, hydrographie, routes, zones à risque) forme une <strong>couche</strong> indépendante ; en superposant plusieurs couches, un SIG permet de croiser des informations qui seraient invisibles séparément, par exemple pour identifier les zones où un aléa géologique recoupe une zone urbanisée. Contrairement à une simple image ou carte papier, chaque objet d'un SIG (un point, une ligne, un polygone) est associé à une <strong>base de données attributaire</strong> : on peut ainsi interroger la carte (\"quelles communes sont en zone inondable ?\") et pas seulement la regarder.",
             "quiz": [
               {
                 "q": "Que signifie 'géoréférencé' pour une donnée utilisée dans un SIG ?",
@@ -4107,7 +4107,7 @@ var COURSES = [
         "sections": [
           {
             "title": "L'InSAR : mesurer des déformations millimétriques depuis l'espace",
-            "content": "L'<strong>interférométrie radar (InSAR)</strong> compare la phase de deux images radar acquises depuis la même orbite à des dates différentes : tout déplacement du sol entre les deux passages — même de quelques millimètres — modifie légèrement le trajet parcouru par l'onde et se traduit par un décalage de phase mesurable. Cette technique cartographie ainsi la <strong>subsidence</strong> de bassins sédimentaires ou de zones minières, le glissement lent de versants instables, ou le gonflement d'un édifice volcanique avant une éruption, sur de vastes surfaces et sans capteur au sol.<br><br>Sa limite principale est la <strong>décorrélation</strong> : lorsque la surface change trop entre deux acquisitions (végétation, labour, neige), le signal perd sa cohérence et la mesure devient impossible. Les approches multi-temporelles combinent alors de nombreuses paires d'images pour isoler des pixels stables dans le temps et suivre leur déformation sur plusieurs années avec une précision millimétrique, même lorsque des interférogrammes isolés restent bruités.",
+            "content": "L'<strong>interférométrie radar (InSAR)</strong> compare la phase de deux images radar acquises depuis la même orbite à des dates différentes : tout déplacement du sol entre les deux passages (même de quelques millimètres) modifie légèrement le trajet parcouru par l'onde et se traduit par un décalage de phase mesurable. Cette technique cartographie ainsi la <strong>subsidence</strong> de bassins sédimentaires ou de zones minières, le glissement lent de versants instables, ou le gonflement d'un édifice volcanique avant une éruption, sur de vastes surfaces et sans capteur au sol.<br><br>Sa limite principale est la <strong>décorrélation</strong> : lorsque la surface change trop entre deux acquisitions (végétation, labour, neige), le signal perd sa cohérence et la mesure devient impossible. Les approches multi-temporelles combinent alors de nombreuses paires d'images pour isoler des pixels stables dans le temps et suivre leur déformation sur plusieurs années avec une précision millimétrique, même lorsque des interférogrammes isolés restent bruités.",
             "quiz": [
               {
                 "q": "Le principe physique à la base d'une mesure InSAR repose sur :",
@@ -4146,7 +4146,7 @@ var COURSES = [
           },
           {
             "title": "Hyperspectral, apprentissage automatique et chaîne géorisque intégrée",
-            "content": "L'imagerie <strong>hyperspectrale</strong> multiplie les bandes spectrales étroites et contiguës (parfois plusieurs centaines), donnant à chaque pixel un spectre de réflectance quasi continu suffisamment détaillé pour identifier directement certains minéraux par leur signature d'absorption, là où l'imagerie multispectrale classique ne fait que les suggérer.<br><br>Les algorithmes d'<strong>apprentissage automatique</strong> (forêts aléatoires, réseaux de neurones) exploitent ces signatures conjointement à d'autres couches — géologie connue, MNT, indices spectraux — pour produire des cartes de probabilité lithologique ou de susceptibilité aux mouvements de terrain, plus rapides à mettre à jour qu'une cartographie manuelle.<br><br>Une évaluation de géorisque complète assemble ainsi, dans un même SIG, l'imagerie optique et radar, l'InSAR pour la déformation active, le MNT et ses dérivées pour la morphologie, et la classification automatique pour la lithologie — chaque couche contraignant et validant les autres avant qu'une équipe ne se rende sur le terrain pour vérifier les secteurs jugés les plus critiques.",
+            "content": "L'imagerie <strong>hyperspectrale</strong> multiplie les bandes spectrales étroites et contiguës (parfois plusieurs centaines), donnant à chaque pixel un spectre de réflectance quasi continu suffisamment détaillé pour identifier directement certains minéraux par leur signature d'absorption, là où l'imagerie multispectrale classique ne fait que les suggérer.<br><br>Les algorithmes d'<strong>apprentissage automatique</strong> (forêts aléatoires, réseaux de neurones) exploitent ces signatures conjointement à d'autres couches (géologie connue, MNT, indices spectraux) pour produire des cartes de probabilité lithologique ou de susceptibilité aux mouvements de terrain, plus rapides à mettre à jour qu'une cartographie manuelle.<br><br>Une évaluation de géorisque complète assemble ainsi, dans un même SIG, l'imagerie optique et radar, l'InSAR pour la déformation active, le MNT et ses dérivées pour la morphologie, et la classification automatique pour la lithologie : chaque couche contraignant et validant les autres avant qu'une équipe ne se rende sur le terrain pour vérifier les secteurs jugés les plus critiques.",
             "quiz": [
               {
                 "q": "L'imagerie hyperspectrale permet d'identifier directement certains minéraux parce que :",
@@ -4200,7 +4200,7 @@ var COURSES = [
         "sections": [
           {
             "title": "De la roche mère au sédiment : altération et érosion",
-            "content": "Tout sédiment commence par la destruction d'une roche préexistante. L'<strong>altération</strong> désigne sa décomposition sur place, sous l'effet du climat : l'altération <strong>physique</strong> (gel-dégel, variations de température) fragmente la roche sans changer sa composition, tandis que l'altération <strong>chimique</strong> (dissolution, hydrolyse, oxydation) transforme certains minéraux en de nouveaux produits, comme les argiles issues de l'altération des feldspaths. L'<strong>érosion</strong> prend ensuite le relais pour arracher et déplacer ces particules. Le résultat de cette chaîne de processus est un mélange de grains détritiques (quartz, argiles, fragments de roche) qui sera transporté, puis déposé plus loin — le point de départ de tout le cycle sédimentaire.",
+            "content": "Tout sédiment commence par la destruction d'une roche préexistante. L'<strong>altération</strong> désigne sa décomposition sur place, sous l'effet du climat : l'altération <strong>physique</strong> (gel-dégel, variations de température) fragmente la roche sans changer sa composition, tandis que l'altération <strong>chimique</strong> (dissolution, hydrolyse, oxydation) transforme certains minéraux en de nouveaux produits, comme les argiles issues de l'altération des feldspaths. L'<strong>érosion</strong> prend ensuite le relais pour arracher et déplacer ces particules. Le résultat de cette chaîne de processus est un mélange de grains détritiques (quartz, argiles, fragments de roche) qui sera transporté, puis déposé plus loin : le point de départ de tout le cycle sédimentaire.",
             "quiz": [
               {
                 "q": "Quelle est la différence entre altération physique et altération chimique ?",
@@ -4239,7 +4239,7 @@ var COURSES = [
           },
           {
             "title": "Le transport sédimentaire : agents et tri granulométrique",
-            "content": "Les sédiments sont transportés par différents <strong>agents</strong> — l'eau (fleuves, courants marins), le vent, la glace (glaciers) ou la gravité (éboulements) — chacun laissant une signature reconnaissable. Pendant le transport, les particules subissent un <strong>tri granulométrique</strong> : plus la distance et l'énergie du transport sont importantes, plus les grains les plus fins restent en suspension longtemps tandis que les grains grossiers se déposent rapidement. Ce tri s'accompagne d'un <strong>arrondissement</strong> et d'une <strong>usure</strong> progressive des grains par frottement. Un sable éolien de dune, trié et arrondi sur de longues distances, se distingue ainsi facilement d'un sédiment glaciaire (till), non trié et anguleux, transporté sans tri par la glace.",
+            "content": "Les sédiments sont transportés par différents <strong>agents</strong>, l'eau (fleuves, courants marins), le vent, la glace (glaciers) ou la gravité (éboulements), chacun laissant une signature reconnaissable. Pendant le transport, les particules subissent un <strong>tri granulométrique</strong> : plus la distance et l'énergie du transport sont importantes, plus les grains les plus fins restent en suspension longtemps tandis que les grains grossiers se déposent rapidement. Ce tri s'accompagne d'un <strong>arrondissement</strong> et d'une <strong>usure</strong> progressive des grains par frottement. Un sable éolien de dune, trié et arrondi sur de longues distances, se distingue ainsi facilement d'un sédiment glaciaire (till), non trié et anguleux, transporté sans tri par la glace.",
             "quiz": [
               {
                 "q": "Qu'est-ce que le tri granulométrique pendant le transport sédimentaire ?",
@@ -4317,7 +4317,7 @@ var COURSES = [
                   "À indiquer un environnement de dépôt exclusivement océanique profond"
                 ],
                 "c": 1,
-                "e": "Les fentes de dessiccation se forment quand un sédiment fin, saturé en eau, est exposé à l'air et sèche en se craquelant en polygones — elles indiquent donc une période d'exondation temporaire, typique de milieux comme les plaines d'inondation ou les lagunes."
+                "e": "Les fentes de dessiccation se forment quand un sédiment fin, saturé en eau, est exposé à l'air et sèche en se craquelant en polygones ; elles indiquent donc une période d'exondation temporaire, typique de milieux comme les plaines d'inondation ou les lagunes."
               }
             ]
           },
@@ -4368,7 +4368,7 @@ var COURSES = [
         "sections": [
           {
             "title": "La stratigraphie séquentielle : cycles eustatiques et cortèges sédimentaires",
-            "content": "La <strong>stratigraphie séquentielle</strong> interprète l'empilement des sédiments comme la réponse aux variations du <strong>niveau marin relatif</strong>, combinant les fluctuations eustatiques (globales) et la subsidence locale du bassin. Une <strong>séquence de dépôt</strong> se découpe en <strong>cortèges sédimentaires</strong> : le cortège de bas niveau marin (dépôts grossiers proches du bord de plateforme, souvent en éventails sous-marins), le cortège transgressif (le niveau marin monte, la sédimentation grossière recule vers la côte), et le cortège de haut niveau marin (progradation renouvelée une fois le niveau marin stabilisé). Les <strong>surfaces de discontinuité</strong> qui séparent ces cortèges — notamment la surface d'inondation maximale et la surface de régression forcée — sont corrélables à l'échelle du bassin, voire au-delà, faisant de la stratigraphie séquentielle un outil puissant de prédiction en exploration pétrolière.",
+            "content": "La <strong>stratigraphie séquentielle</strong> interprète l'empilement des sédiments comme la réponse aux variations du <strong>niveau marin relatif</strong>, combinant les fluctuations eustatiques (globales) et la subsidence locale du bassin. Une <strong>séquence de dépôt</strong> se découpe en <strong>cortèges sédimentaires</strong> : le cortège de bas niveau marin (dépôts grossiers proches du bord de plateforme, souvent en éventails sous-marins), le cortège transgressif (le niveau marin monte, la sédimentation grossière recule vers la côte), et le cortège de haut niveau marin (progradation renouvelée une fois le niveau marin stabilisé). Les <strong>surfaces de discontinuité</strong> qui séparent ces cortèges (notamment la surface d'inondation maximale et la surface de régression forcée) sont corrélables à l'échelle du bassin, voire au-delà, faisant de la stratigraphie séquentielle un outil puissant de prédiction en exploration pétrolière.",
             "quiz": [
               {
                 "q": "Sur quoi repose fondamentalement la stratigraphie séquentielle ?",
@@ -4461,7 +4461,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Contrainte et déformation : comment une roche se déforme",
-            "content": "Quand une roche est soumise à une <strong>contrainte</strong> (une force rapportée à une surface), elle répond par une <strong>déformation</strong> qui suit typiquement trois stades. Le domaine <strong>élastique</strong> : la roche se déforme mais reprend sa forme initiale si la contrainte cesse. Si la contrainte augmente au-delà d'une limite (la <strong>limite d'élasticité</strong>), la déformation devient <strong>permanente</strong> — elle peut être <strong>ductile</strong> (la roche s'écoule sans se rompre, comme de la pâte à modeler) ou <strong>cassante</strong> (la roche se fracture brutalement). Le comportement d'une roche dépend de sa nature, de la température, de la pression de confinement et de la vitesse de déformation : une même roche peut se comporter de façon cassante en surface et ductile en profondeur, où température et pression sont plus élevées.",
+            "content": "Quand une roche est soumise à une <strong>contrainte</strong> (une force rapportée à une surface), elle répond par une <strong>déformation</strong> qui suit typiquement trois stades. Le domaine <strong>élastique</strong> : la roche se déforme mais reprend sa forme initiale si la contrainte cesse. Si la contrainte augmente au-delà d'une limite (la <strong>limite d'élasticité</strong>), la déformation devient <strong>permanente</strong> ; elle peut être <strong>ductile</strong> (la roche s'écoule sans se rompre, comme de la pâte à modeler) ou <strong>cassante</strong> (la roche se fracture brutalement). Le comportement d'une roche dépend de sa nature, de la température, de la pression de confinement et de la vitesse de déformation : une même roche peut se comporter de façon cassante en surface et ductile en profondeur, où température et pression sont plus élevées.",
             "quiz": [
               {
                 "q": "Que se passe-t-il si une roche déformée élastiquement voit la contrainte cesser ?",
@@ -4584,7 +4584,7 @@ var COURSES = [
           },
           {
             "title": "Mesurer une structure : direction, pendage et la boussole de géologue",
-            "content": "Pour décrire l'orientation d'une couche ou d'un plan de faille sur le terrain, le géologue mesure deux valeurs avec une <strong>boussole de géologue</strong>. La <strong>direction</strong> (ou azimut) est l'orientation de la ligne d'intersection du plan avec un plan horizontal, exprimée en degrés par rapport au nord. Le <strong>pendage</strong> est l'angle d'inclinaison du plan par rapport à l'horizontale, mesuré perpendiculairement à la direction, ainsi que son sens (le pendage \"pointe\" toujours vers le bas de la pente du plan incliné). Ces mesures, reportées sur une carte à l'aide d'un symbole normalisé (un té avec un chiffre indiquant l'angle de pendage), permettent de reconstituer en trois dimensions la géométrie souterraine d'un pli ou d'une faille à partir d'observations ponctuelles en surface — la base de toute carte géologique structurale.",
+            "content": "Pour décrire l'orientation d'une couche ou d'un plan de faille sur le terrain, le géologue mesure deux valeurs avec une <strong>boussole de géologue</strong>. La <strong>direction</strong> (ou azimut) est l'orientation de la ligne d'intersection du plan avec un plan horizontal, exprimée en degrés par rapport au nord. Le <strong>pendage</strong> est l'angle d'inclinaison du plan par rapport à l'horizontale, mesuré perpendiculairement à la direction, ainsi que son sens (le pendage \"pointe\" toujours vers le bas de la pente du plan incliné). Ces mesures, reportées sur une carte à l'aide d'un symbole normalisé (un té avec un chiffre indiquant l'angle de pendage), permettent de reconstituer en trois dimensions la géométrie souterraine d'un pli ou d'une faille à partir d'observations ponctuelles en surface : la base de toute carte géologique structurale.",
             "quiz": [
               {
                 "q": "Que mesure la direction (ou azimut) d'un plan géologique ?",
@@ -4595,7 +4595,7 @@ var COURSES = [
                   "La composition minéralogique du plan"
                 ],
                 "c": 1,
-                "e": "La direction correspond à l'orientation, exprimée en degrés par rapport au nord, de la ligne horizontale contenue dans le plan mesuré — c'est-à-dire l'intersection de ce plan avec un plan horizontal."
+                "e": "La direction correspond à l'orientation, exprimée en degrés par rapport au nord, de la ligne horizontale contenue dans le plan mesuré, c'est-à-dire l'intersection de ce plan avec un plan horizontal."
               },
               {
                 "q": "Dans quelle direction, par rapport à la direction (azimut), le pendage est-il mesuré ?",
@@ -4629,7 +4629,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Les indicateurs cinématiques dans les zones de cisaillement ductile",
-            "content": "Dans une <strong>zone de cisaillement ductile</strong>, les roches s'écoulent plastiquement sans rupture nette, mais développent des structures internes qui permettent de déterminer le <strong>sens de cisaillement</strong>. Les <strong>sigma-clasts</strong> et <strong>delta-clasts</strong> — des grains rigides entourés d'une traîne asymétrique de matériau plus ductile — pointent dans le sens du mouvement relatif. La <strong>foliation mylonitique (S)</strong> et les <strong>bandes de cisaillement (C)</strong> forment ensemble le <strong>fabric S-C</strong> : l'angle aigu entre ces deux familles de plans indique directement le sens du cisaillement. À l'échelle du grain, l'<strong>extinction oblique</strong> de certains minéraux (quartz, micas) sous lumière polarisée révèle une rotation cristalline cohérente avec le sens de déformation. Combinés, ces indicateurs permettent de reconstituer avec confiance la cinématique d'une zone de cisaillement, essentielle pour comprendre l'évolution tectonique d'une chaîne de montagnes.",
+            "content": "Dans une <strong>zone de cisaillement ductile</strong>, les roches s'écoulent plastiquement sans rupture nette, mais développent des structures internes qui permettent de déterminer le <strong>sens de cisaillement</strong>. Les <strong>sigma-clasts</strong> et <strong>delta-clasts</strong> (des grains rigides entourés d'une traîne asymétrique de matériau plus ductile) pointent dans le sens du mouvement relatif. La <strong>foliation mylonitique (S)</strong> et les <strong>bandes de cisaillement (C)</strong> forment ensemble le <strong>fabric S-C</strong> : l'angle aigu entre ces deux familles de plans indique directement le sens du cisaillement. À l'échelle du grain, l'<strong>extinction oblique</strong> de certains minéraux (quartz, micas) sous lumière polarisée révèle une rotation cristalline cohérente avec le sens de déformation. Combinés, ces indicateurs permettent de reconstituer avec confiance la cinématique d'une zone de cisaillement, essentielle pour comprendre l'évolution tectonique d'une chaîne de montagnes.",
             "quiz": [
               {
                 "q": "Que sont les sigma-clasts et delta-clasts dans une zone de cisaillement ductile ?",

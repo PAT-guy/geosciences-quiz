@@ -70,7 +70,7 @@ QDB[13] = {
         "La taille de ses grains, du plus fin au plus grossier"
       ],
       "c": 3,
-      "e": "L'analyse granulométrique (tamisage, sédimentométrie) classe les particules par taille croissante : argile, silt, sable, gravier — base de toute classification de sol."
+      "e": "L'analyse granulométrique (tamisage, sédimentométrie) classe les particules par taille croissante : argile, silt, sable, gravier, base de toute classification de sol."
     },
     {
       "uid": "fr-13-012",
@@ -156,7 +156,7 @@ QDB[13] = {
         "La nappe phréatique monte jusqu'à saturer complètement la couche de sable superficielle"
       ],
       "c": 1,
-      "e": "La liquéfaction détruit la résistance au cisaillement — catastrophique pour les fondations et remblais (ex. Niigata 1964, Christchurch 2011)."
+      "e": "La liquéfaction détruit la résistance au cisaillement, catastrophique pour les fondations et remblais (ex. Niigata 1964, Christchurch 2011)."
     },
     {
       "uid": "fr-13-014",
@@ -168,7 +168,7 @@ QDB[13] = {
         "La contrainte de rupture en traction sur un disque fendu"
       ],
       "c": 2,
-      "e": "Rc, exprimée en MPa, est la contrainte de rupture d'une éprouvette de roche soumise à une compression axiale simple, sans confinement latéral — un paramètre de base en mécanique des roches."
+      "e": "Rc, exprimée en MPa, est la contrainte de rupture d'une éprouvette de roche soumise à une compression axiale simple, sans confinement latéral : un paramètre de base en mécanique des roches."
     },
     {
       "uid": "fr-13-016",
@@ -240,7 +240,7 @@ QDB[13] = {
         "La conformité aux normes d'accessibilité, sans vérification de la stabilité géotechnique"
       ],
       "c": 2,
-      "e": "L'Eurocode 7 impose la vérification aux ELU (stabilité) et ELS (déformations) — le contrôle des déformations est souvent dimensionnant en milieu contraint."
+      "e": "L'Eurocode 7 impose la vérification aux ELU (stabilité) et ELS (déformations) : le contrôle des déformations est souvent dimensionnant en milieu contraint."
     },
     {
       "uid": "fr-13-023",
@@ -276,7 +276,7 @@ QDB[13] = {
         "Les ouvrages provisoires démontés avant l’apparition des tassements"
       ],
       "c": 1,
-      "e": "L'ISS montre que la structure rigide et le sol déformable interagissent — les fondations sur argile molle peuvent redistribuer des charges de façon non prévue par un calcul découplé."
+      "e": "L'ISS montre que la structure rigide et le sol déformable interagissent : les fondations sur argile molle peuvent redistribuer des charges de façon non prévue par un calcul découplé."
     }
   ],
   "2": [
@@ -290,7 +290,7 @@ QDB[13] = {
         "Une carbonatation accélérée du béton par pénétration profonde du CO₂ atmosphérique dans la matrice cimentaire"
       ],
       "c": 0,
-      "e": "La RAG (ex. opale, certains cherts) produit un gel siliceux qui gonfle en présence d'humidité, fissurant le béton de l'intérieur — diagnostic crucial pour les ouvrages d'art."
+      "e": "La RAG (ex. opale, certains cherts) produit un gel siliceux qui gonfle en présence d'humidité, fissurant le béton de l'intérieur, diagnostic crucial pour les ouvrages d'art."
     },
     {
       "uid": "fr-13-007",
@@ -374,7 +374,7 @@ QDB[13] = {
         "Teneur en eau, limite de liquidité et plasticité"
       ],
       "c": 2,
-      "e": "La formule de Terzaghi (1943) somme trois termes — cohésion, surcharge latérale et poids du sol sous la fondation — pondérés par les facteurs de portance Nc, Nq et Nγ."
+      "e": "La formule de Terzaghi (1943) somme trois termes (cohésion, surcharge latérale et poids du sol sous la fondation) pondérés par les facteurs de portance Nc, Nq et Nγ."
     },
     {
       "uid": "fr-13-032",
@@ -458,7 +458,7 @@ QDB[13] = {
         "10 à 20 GPa"
       ],
       "c": 1,
-      "e": "E des sols varie de ~1 MPa (argile molle) à ~80 MPa (sable dense) contre ~200 GPa pour l'acier — crucial pour les calculs de tassement élastique."
+      "e": "E des sols varie de ~1 MPa (argile molle) à ~80 MPa (sable dense) contre ~200 GPa pour l'acier, crucial pour les calculs de tassement élastique."
     },
     {
       "uid": "fr-13-039",
@@ -482,7 +482,7 @@ QDB[13] = {
         "Le produit du poids du pieu (γ × volume) et du module du béton (E), divisé par sa longueur (L)"
       ],
       "c": 1,
-      "e": "La portance des pieux (NF P 94-262, norme française d'application de l'Eurocode 7, qui a remplacé le fascicule 62) combine le frottement latéral et la résistance en pointe — dépend de la nature du sol et de la méthode de forage. Source : https://www.techniques-ingenieur.fr/en/resources/article/ti541/geotechnical-design-according-to-eurocode-7-and-its-application-standards-c240/v2/dimensioning-deep-foundations-norme-nf-p-94-262-3"
+      "e": "La portance des pieux (NF P 94-262, norme française d'application de l'Eurocode 7, qui a remplacé le fascicule 62) combine le frottement latéral et la résistance en pointe et dépend de la nature du sol et de la méthode de forage. Source : https://www.techniques-ingenieur.fr/en/resources/article/ti541/geotechnical-design-according-to-eurocode-7-and-its-application-standards-c240/v2/dimensioning-deep-foundations-norme-nf-p-94-262-3"
     },
     {
       "uid": "fr-13-041",
@@ -532,7 +532,7 @@ QDB[13] = {
         "La profondeur, le tracé, la section et la durée du chantier"
       ],
       "c": 2,
-      "e": "Le RMR (Bieniawski, 1989) combine plusieurs paramètres — résistance de la roche, RQD, espacement et état des discontinuités, conditions hydrauliques, puis correction selon l'orientation — pour noter la qualité globale du massif."
+      "e": "Le RMR (Bieniawski, 1989) combine plusieurs paramètres : résistance de la roche, RQD, espacement et état des discontinuités, conditions hydrauliques, puis correction selon l'orientation, pour noter la qualité globale du massif."
     },
     {
       "uid": "fr-13-045",
@@ -592,7 +592,7 @@ QDB[13] = {
         "La résistance au cisaillement non drainée mesurée en fin d'essai"
       ],
       "c": 1,
-      "e": "La pression de gonflement est la contrainte verticale qu'il faut appliquer à l'échantillon maintenu à volume constant pour contrer l'expansion provoquée par sa remise en eau — paramètre clé pour dimensionner des fondations sur argiles gonflantes."
+      "e": "La pression de gonflement est la contrainte verticale qu'il faut appliquer à l'échantillon maintenu à volume constant pour contrer l'expansion provoquée par sa remise en eau, paramètre clé pour dimensionner des fondations sur argiles gonflantes."
     },
     {
       "uid": "fr-13-050",
@@ -616,7 +616,7 @@ QDB[13] = {
         "L’application de facteurs partiels aux actions et résistances"
       ],
       "c": 3,
-      "e": "Les Design Approaches DA1, DA2 et DA3 de l'EC7 se distinguent par la façon dont les coefficients partiels sont appliqués — sur les actions, sur les propriétés des matériaux ou sur les résistances — et à quel stade du calcul. La seconde génération les remplace par des cas de vérification, VC1 à VC4. Source : https://www.issmge.org/uploads/publications/51/127/ARCSMGE2024-269.pdf"
+      "e": "Les Design Approaches DA1, DA2 et DA3 de l'EC7 se distinguent par la façon dont les coefficients partiels sont appliqués (sur les actions, sur les propriétés des matériaux ou sur les résistances) et à quel stade du calcul. La seconde génération les remplace par des cas de vérification, VC1 à VC4. Source : https://www.issmge.org/uploads/publications/51/127/ARCSMGE2024-269.pdf"
     },
     {
       "uid": "fr-13-052",
@@ -640,7 +640,7 @@ QDB[13] = {
         "La température du massif rocheux traversé par le forage"
       ],
       "c": 2,
-      "e": "L'inclinomètre mesure le profil de déplacement horizontal le long d'un tubage vertical ; une rupture de pente dans ce profil localise la surface de glissement active — outil clé de surveillance des mouvements de terrain."
+      "e": "L'inclinomètre mesure le profil de déplacement horizontal le long d'un tubage vertical ; une rupture de pente dans ce profil localise la surface de glissement active, outil clé de surveillance des mouvements de terrain."
     },
     {
       "uid": "fr-13-054",
@@ -676,7 +676,7 @@ QDB[13] = {
         "K₀ = Cu / σ'v, rapport entre la cohésion non drainée et la contrainte verticale effective"
       ],
       "c": 0,
-      "e": "La formule de Jaky (1944) estime K₀ ≈ 1 – sin(φ') pour les sols NC — fondamentale pour les calculs de poussée sur les murs de soutènement."
+      "e": "La formule de Jaky (1944) estime K₀ ≈ 1 – sin(φ') pour les sols NC, fondamentale pour les calculs de poussée sur les murs de soutènement."
     },
     {
       "uid": "fr-13-057",
@@ -700,7 +700,7 @@ QDB[13] = {
         "τ = E × γ, où E est le module d'Young et γ la déformation angulaire du sol"
       ],
       "c": 1,
-      "e": "Mohr-Coulomb est le critère de référence en géotechnique — il relie la résistance au cisaillement (τ) aux contraintes effectives (σ'n) via c' et φ'."
+      "e": "Mohr-Coulomb est le critère de référence en géotechnique : il relie la résistance au cisaillement (τ) aux contraintes effectives (σ'n) via c' et φ'."
     },
     {
       "uid": "fr-13-059",
@@ -724,7 +724,7 @@ QDB[13] = {
         "Un gonflement rapide pendant la montée de la pression interstitielle, décrit par le coefficient Cv"
       ],
       "c": 2,
-      "e": "Cα = Δe / Δlog(t) — pour les tourbes et argiles organiques, la consolidation secondaire peut dépasser la primaire et se poursuivre pendant des décennies."
+      "e": "Cα = Δe / Δlog(t) ; pour les tourbes et argiles organiques, la consolidation secondaire peut dépasser la primaire et se poursuivre pendant des décennies."
     },
     {
       "uid": "fr-13-061",
@@ -736,7 +736,7 @@ QDB[13] = {
         "Observer sans modifier le projet, même si les mesures révèlent un comportement défavorable"
       ],
       "c": 2,
-      "e": "La méthode observationnelle (EC7) est adaptée aux situations à fort aléa géologique — elle exige des plans d'urgence prédéfinis pour chaque scénario défavorable."
+      "e": "La méthode observationnelle (EC7) est adaptée aux situations à fort aléa géologique : elle exige des plans d'urgence prédéfinis pour chaque scénario défavorable."
     },
     {
       "uid": "fr-13-062",
@@ -760,7 +760,7 @@ QDB[13] = {
         "Déterminer la minéralogie des argiles au contact de la fibre"
       ],
       "c": 1,
-      "e": "La métrologie BOTDR donne des profils de déformation tous les 0,5–1 m sur des distances de 1–50 km — révolutionnaire pour les grands ouvrages linéaires."
+      "e": "La métrologie BOTDR donne des profils de déformation tous les 0,5–1 m sur des distances de 1–50 km, révolutionnaire pour les grands ouvrages linéaires."
     }
   ],
   "4": [
@@ -810,7 +810,7 @@ QDB[13] = {
         "La résistance au cisaillement à la pression de confinement appliquée"
       ],
       "c": 2,
-      "e": "La courbe de rétention (SWRC), modélisée par Van Genuchten (1980), décrit la relation entre teneur en eau (ou degré de saturation) et succion matricielle — donnée d'entrée essentielle pour la modélisation des écoulements non saturés et de la stabilité des pentes. Précision : La teneur en eau (ou saturation) à la succion matricielle du sol."
+      "e": "La courbe de rétention (SWRC), modélisée par Van Genuchten (1980), décrit la relation entre teneur en eau (ou degré de saturation) et succion matricielle, donnée d'entrée essentielle pour la modélisation des écoulements non saturés et de la stabilité des pentes. Précision : La teneur en eau (ou saturation) à la succion matricielle du sol."
     },
     {
       "uid": "fr-13-068",
@@ -858,7 +858,7 @@ QDB[13] = {
         "Calculer les coefficients partiels de sécurité imposés par l'Eurocode 7"
       ],
       "c": 1,
-      "e": "Les méthodes d'apprentissage automatique (krigeage, forêts aléatoires, processus gaussiens) sont utilisées en recherche pour interpoler et prédire la variabilité spatiale des paramètres géotechniques à partir de données éparses, en appui — non en remplacement — des essais in situ et de laboratoire."
+      "e": "Les méthodes d'apprentissage automatique (krigeage, forêts aléatoires, processus gaussiens) sont utilisées en recherche pour interpoler et prédire la variabilité spatiale des paramètres géotechniques à partir de données éparses, en appui (non en remplacement) des essais in situ et de laboratoire."
     },
     {
       "uid": "fr-13-072",
@@ -870,7 +870,7 @@ QDB[13] = {
         "Congeler temporairement le sol en profondeur pour stabiliser une excavation provisoire"
       ],
       "c": 2,
-      "e": "La MICP (Microbially Induced Calcite Precipitation) exploite l'activité de bactéries uréolytiques (ex. Sporosarcina pasteurii) pour précipiter de la calcite entre les grains, cimentant le sol de façon plus écologique — technique d'amélioration des sols en plein essor en recherche."
+      "e": "La MICP (Microbially Induced Calcite Precipitation) exploite l'activité de bactéries uréolytiques (ex. Sporosarcina pasteurii) pour précipiter de la calcite entre les grains, cimentant le sol de façon plus écologique, technique d'amélioration des sols en plein essor en recherche."
     },
     {
       "uid": "fr-13-073",
@@ -894,7 +894,7 @@ QDB[13] = {
         "Étant indépendante de la profondeur des dépôts et de la nature du substratum rocheux"
       ],
       "c": 1,
-      "e": "L'amplification sismique maximale se produit à la fréquence fondamentale f₀ = Vs/4H — catastrophique quand f₀ coïncide avec la fréquence propre des structures."
+      "e": "L'amplification sismique maximale se produit à la fréquence fondamentale f₀ = Vs/4H, catastrophique quand f₀ coïncide avec la fréquence propre des structures."
     },
     {
       "uid": "fr-13-075",
@@ -930,7 +930,7 @@ QDB[13] = {
         "Les fondations sur granite sain soumises à une charge permanente"
       ],
       "c": 1,
-      "e": "Les éoliennes offshore appliquent ~10⁷–10⁸ cycles de charge — la fatigue cyclique des argiles peut réduire la résistance et causer des tassements cumulatifs non classiques."
+      "e": "Les éoliennes offshore appliquent ~10⁷–10⁸ cycles de charge : la fatigue cyclique des argiles peut réduire la résistance et causer des tassements cumulatifs non classiques."
     },
     {
       "uid": "fr-13-078",
@@ -942,7 +942,7 @@ QDB[13] = {
         "Modéliser la perméabilité des roches fracturées à partir de leur réseau de fissures"
       ],
       "c": 0,
-      "e": "MPM combine les avantages des méthodes lagrangiennes (suivi des particules) et eulériennes (maillage fixe) — idéal pour les problèmes de grandes déformations."
+      "e": "MPM combine les avantages des méthodes lagrangiennes (suivi des particules) et eulériennes (maillage fixe), idéal pour les problèmes de grandes déformations."
     },
     {
       "uid": "fr-13-079",
@@ -954,7 +954,7 @@ QDB[13] = {
         "Une fonction linéaire de la pression de confinement, comme dans le critère de Mohr-Coulomb"
       ],
       "c": 1,
-      "e": "Hoek-Brown est non-linéaire et adapté aux masses rocheuses fracturées — il est traduit en paramètres Mohr-Coulomb équivalents (c', φ') pour les calculs pratiques."
+      "e": "Hoek-Brown est non-linéaire et adapté aux masses rocheuses fracturées ; il est traduit en paramètres Mohr-Coulomb équivalents (c', φ') pour les calculs pratiques."
     },
     {
       "uid": "fr-13-080",
