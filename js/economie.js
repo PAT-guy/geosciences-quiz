@@ -144,7 +144,7 @@ ${sim.inputs
   ).join("")}</div>
 <h3 class="eco-h">${t("Notions à connaître", "Key ideas")}</h3>
 <div class="eco-notions">${ECONOMY.notions.map(([title, text]) => `<div class="card"><h4>${title[at]}</h4><p>${text[at]}</p></div>`).join("")}</div>
-<h3 class="eco-h">${t("Premier salaire", "Starting pay")}</h3>
+<h3 class="eco-h">${t("Premier emploi", "First job")}</h3>
 ${ecoFigures(ECONOMY.pay)}
 <p class="career-note">${t(
     `Chiffres relevés en ${ECONOMY.checked[0]}, chacun avec sa source. Les effectifs de géoscientifiques par filière ne figurent pas ici, faute de statistique publique fiable trouvée. Avant de citer un chiffre dans un rapport, ouvre la source.`,

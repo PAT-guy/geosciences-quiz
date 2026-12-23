@@ -63,7 +63,7 @@ const ECONOMY = {
         [["12,4 Md$", "$12.4 billion"], ["de budgets d'exploration dans le monde en 2025, dont la moitié pour l'or", "in exploration budgets worldwide in 2025, half of it for gold"], "sp-explo"],
         [["− 46 %", "−46%"], ["sur les budgets d'exploration du lithium en 2025 : les prix commandent", "in lithium exploration budgets in 2025: prices rule"], "sp-explo"],
         [["plus de × 3", "more than ×3"], ["pour la demande de lithium d'ici 2040, scénario des politiques énoncées", "for lithium demand by 2040, stated policies scenario"], "aie-mineraux"],
-        [["25 %", "25%"], ["de déficit de cuivre en 2035 avec les projets connus", "copper shortfall in 2035 with announced projects"], "aie-mineraux"],
+        [["25 %", "25%"], ["environ : le déficit de cuivre prévu en 2035 avec les projets connus", "or so: the copper shortfall expected in 2035 with announced projects"], "aie-mineraux"],
         [["10 / 40 / 25 %", "10 / 40 / 25%"], ["de la consommation annuelle de l'UE en matières stratégiques à extraire, transformer et recycler sur place en 2030", "of annual EU consumption of strategic raw materials to be mined, processed and recycled at home by 2030"], "crma"],
         [["34 000 t/an", "34,000 t/year"], ["d'hydroxyde de lithium visées par le projet EMILI, dans l'Allier", "of lithium hydroxide targeted by the EMILI project in central France"], "emili"],
       ],
@@ -188,7 +188,8 @@ const ECONOMY = {
   pay: [
     [["39 000 €", "€39,000"], ["salaire brut annuel médian des jeunes ingénieurs, toutes spécialités, hors primes (promotion 2025)", "median gross annual pay of new engineering graduates in France, all fields, excluding bonuses (class of 2025)"], "cge"],
     [["77,5 %", "77.5%"], ["de taux net d'emploi pour ces ingénieurs, en baisse de 4,9 points sur un an", "net employment rate for these engineers, down 4.9 points in a year"], "cge"],
-    [["38 750 €", "€38,750"], ["salaire brut annuel moyen à l'embauche, ingénieur géosciences et environnement UniLaSalle (2025)", "average gross starting pay, UniLaSalle geoscience and environment engineers (2025)"], "onisep"],
+    [["40 348 €", "€40,348"], ["salaire brut annuel moyen à l'embauche, ingénieur géosciences et environnement UniLaSalle (2026), hors primes ; 45 031 € primes comprises", "average gross starting pay, UniLaSalle geoscience and environment engineers (2026), excluding bonuses; €45,031 with bonuses"], "onisep"],
+    [["21 %", "21%"], ["de ces diplômés UniLaSalle vont en géotechnique et BTP ; 17 % dans l'énergie, 17 % dans l'eau et l'environnement, 17 % dans les ressources minérales", "of these UniLaSalle graduates go into geotechnics and construction; 17% into energy, 17% into water and environment, 17% into mineral resources"], "onisep"],
   ],
   // Notions : [titre, texte]
   notions: [
