@@ -1141,10 +1141,6 @@ main {
   height: 3px;
   background: linear-gradient(90deg, #4a3020, #a07850, var(--gold));
 }
-.res-stars {
-  font-size: 1.5rem;
-  margin-bottom: 5px;
-}
 .res-title {
   font-family: "Playfair Display", serif;
   font-size: 1.5rem;
@@ -2097,6 +2093,7 @@ select:focus-visible,
   *::before,
   *::after {
     animation-duration: 0.001ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
@@ -2536,3 +2533,44 @@ header, .hero { background: #112f36; }
 /* Raccourcis clavier : inutiles à signaler sur un écran tactile */
 .key-hint { display: none; margin: 8px 0 12px; font-size: .7rem; color: var(--muted); }
 @media (hover: hover) and (pointer: fine) { .key-hint:not([hidden]) { display: block; } }
+
+/* Bilan de fin de quiz */
+#r-title:focus { outline: none; }
+.res-ring { position: relative; width: 148px; height: 148px; margin: 10px auto 8px; display: grid; place-items: center; }
+.res-ring svg { position: absolute; inset: 0; transform: rotate(-90deg); }
+.res-ring circle { fill: none; stroke: #ffffff1f; stroke-width: 9; }
+.res-ring .ring-fill { stroke: #ffda92; stroke-dasharray: var(--pct, 0) 100; animation: ring-fill .9s ease-out; }
+#s-quiz .res-ring .res-score { font-size: 2rem; }
+#s-quiz .res-btns { margin-bottom: 18px; }
+#s-quiz .res-btns button { min-height: 44px; padding: 9px 16px; font: 600 .88rem system-ui,sans-serif; }
+#s-quiz .res-btns .btn-p { background: #ffd18b; color: #142e31; }
+#s-quiz .res-btns .btn-p:hover { background: #ffe3af; }
+#r-strata p { font: 600 .88rem system-ui,sans-serif; margin-bottom: 8px; }
+.strata { list-style: none; display: flex; flex-direction: column-reverse; border-radius: 10px; overflow: hidden; margin-bottom: 20px; }
+.strata li { padding: 6px 14px; font: .8rem/1.4 system-ui,sans-serif; color: var(--muted); background: var(--paper); border-top: 1px dashed var(--lt-border); }
+.strata .on { color: #fff; border-top-color: transparent; background: var(--layer); }
+.strata li:nth-child(1) { --layer: #5f3a2e; }
+.strata li:nth-child(2) { --layer: #8a4230; }
+.strata li:nth-child(3) { --layer: #a34f2c; }
+.strata li:nth-child(4) { --layer: #7a5f2a; }
+.strata li:nth-child(5) { --layer: #2c6a66; }
+.strata .new { font-weight: 700; animation: layer-in .6s .5s ease-out backwards; }
+#r-missed h3 { font-size: 1.05rem; margin-bottom: 10px; }
+#r-missed ul { list-style: none; display: grid; gap: 10px; }
+#r-missed li { padding: 12px 14px; border-radius: 10px; background: var(--paper); font: .9rem/1.5 system-ui,sans-serif; }
+#r-missed .missed-answer { margin-top: 4px; color: var(--quiz-ok); font-weight: 600; }
+
+/* Animations courtes ; « réduire les animations » les neutralise plus haut. */
+@keyframes fade { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+@keyframes ring-fill { from { stroke-dasharray: 0 100; } }
+@keyframes layer-in { from { opacity: 0; transform: translateY(-18px); } }
+div[id^="s-"] { animation: fade .22s ease-out; }
+.obt { animation: rise .24s ease-out backwards; }
+.obt:nth-child(2) { animation-delay: .04s; }
+.obt:nth-child(3) { animation-delay: .08s; }
+.obt:nth-child(4) { animation-delay: .12s; }
+.obt.pop-correct { animation: pop-correct .45s ease; }
+.expl.show, .res-box, .intent-card.open .intent-actions, details[open] > :not(summary) { animation: rise .24s ease-out; }
+.btn-p, .btn-s { transition: transform .12s, background .18s, border-color .18s; }
+:is(.btn-p, .btn-s, .obt):active:not(:disabled) { transform: scale(.98); }

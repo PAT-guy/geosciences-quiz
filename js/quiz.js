@@ -11,6 +11,7 @@ function startLevel(tid, lvl) {
   state.cur.idx = 0;
   state.cur.score = 0;
   state.cur.done = false;
+  state.cur.missed = [];
   state.cur.qs = getQ(tid, lvl, 10).map(shuffleOptions);
   if (!state.cur.qs.length) {
     document.getElementById("q-area").innerHTML =
@@ -83,6 +84,7 @@ function renderQ() {
     }
   }
   document.getElementById("q-txt").textContent = q.q;
+  animateIn(document.querySelector("#q-area .qbox"));
   document.getElementById("q-figure").innerHTML = figureHTML(q);
   document.getElementById("key-hint").hidden = !!q.type;
   const letters = ["A", "B", "C", "D"];
@@ -101,6 +103,15 @@ function renderQ() {
   if (exam) return renderExamControls();
   linkifyGlossary(document.getElementById("q-txt"));
   if (!q.type) linkifyGlossary(document.getElementById("opts"));
+}
+// Entrée discrète d'un élément déjà présent dans la page ; les éléments recréés
+// à chaque affichage sont animés par la feuille de style.
+function animateIn(el) {
+  if (!el?.animate || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  el.animate(
+    [{ opacity: 0, transform: "translateY(8px)" }, { opacity: 1, transform: "none" }],
+    { duration: 240, easing: "ease-out" },
+  );
 }
 function answer(chosen) {
   if (state.cur.done) return;
@@ -187,6 +198,7 @@ function recordAnswer(q, chosen, isRight) {
       state.stats.bestStreak = state.stats.streak;
   } else {
     state.stats.streak = 0;
+    (state.cur.missed ||= []).push(q);
     addError(q, chosen, q.tid ?? state.cur.tid, q.lvl ?? state.cur.lvl);
   }
   state.stats.total = (state.stats.total || 0) + 1;
@@ -210,17 +222,14 @@ function showResults() {
   // bas. Se comparer à sa propre meilleure tentative motive sans dépendre d'un
   // classement social (impossible ici, l'appli tourne sans backend).
   let prevBest = null,
-    isNewRecord = false,
-    isTiedRecord = false;
+    isNewRecord = false;
   if (tid >= 0 && lvl >= 0) {
     const key = tid + "_" + lvl;
     prevBest = state.progress[key] ? state.progress[key].score : null;
-    if (prevBest != null) {
-      if (score > prevBest) isNewRecord = true;
-      else if (score === prevBest && score > 0) isTiedRecord = true;
-    }
+    if (prevBest != null && score > prevBest) isNewRecord = true;
   }
-  let newTitleUnlocked = null;
+  let newTitleUnlocked = null,
+    newLevel = false;
   if (tid >= 0 && lvl >= 0) {
     const key = tid + "_" + lvl;
     if (!state.progress[key])
@@ -235,7 +244,8 @@ function showResults() {
     // Effet d'identité : si cette réussite fait franchir un palier de titre sur
     // le thème (Apprenti/Confirmé/Maître), on le signale explicitement plutôt
     // que de laisser l'utilisateur le découvrir seul sur la carte du thème.
-    if (!wasDone && pct >= 70 && typeof THEMES !== "undefined" && THEMES[tid]) {
+    newLevel = !wasDone && pct >= 70;
+    if (newLevel && typeof THEMES !== "undefined" && THEMES[tid]) {
       const doneCountBefore = Array.from({ length: 5 }, (_, l) =>
         l === lvl ? false : !!state.progress[tid + "_" + l]?.done,
       ).filter(Boolean).length;
@@ -247,89 +257,130 @@ function showResults() {
     }
     save();
   }
-  const stars =
-    pct >= 90 ? "⭐⭐⭐" : pct >= 70 ? "⭐⭐" : pct >= 40 ? "⭐" : "";
-  const titles = [
-    "À retravailler !",
-    "Pas mal !",
-    "Bien !",
-    "Excellent !",
-    "Parfait !",
-  ];
-  const ti = pct >= 90 ? 4 : pct >= 70 ? 3 : pct >= 50 ? 2 : pct >= 30 ? 1 : 0;
-  document.getElementById("r-stars").textContent = stars;
-  document.getElementById("r-title").textContent = titles[ti];
+  const en = state.lang === "en";
+  const title =
+    pct === 100
+      ? en ? "Perfect!" : "Sans faute !"
+      : pct >= 90
+        ? "Excellent !"
+        : pct >= 70
+          ? en ? "Well done!" : "Bien joué !"
+          : pct >= 40
+            ? en ? "Getting there" : "Ça avance"
+            : en ? "Needs more work" : "À retravailler";
+  const titleEl = document.getElementById("r-title");
+  titleEl.textContent = en ? title.replace(" !", "!") : title;
   document.getElementById("r-score").textContent = `${score}/${total}`;
-  document.getElementById("r-pct").textContent = `${pct}% de réussite`;
+  document.getElementById("r-pct").textContent = en ? `${pct}% correct` : `${pct} % de réussite`;
+  document.getElementById("r-ring").style.setProperty("--pct", pct);
   const recordEl = document.getElementById("r-record");
-  if (recordEl) {
-    if (isNewRecord)
-      recordEl.innerHTML = `<span class="record-badge">🏆 Nouveau record ! (précédent : ${prevBest}/${total})</span>`;
-    else if (isTiedRecord)
-      recordEl.innerHTML = `<span class="record-badge tied">Ton record sur ce niveau : ${prevBest}/${total}</span>`;
-    else if (prevBest != null && prevBest > score)
-      recordEl.innerHTML = `<span class="record-badge tied">Ton record sur ce niveau : ${prevBest}/${total}</span>`;
-    else recordEl.innerHTML = "";
-  }
-  // Goal-gradient au moment du bilan : si le niveau n'est pas validé, dire
-  // précisément combien de bonnes réponses manquent est plus actionnable et
-  // motivant qu'un pourcentage qu'il faut soi-même traduire en effort restant.
-  const goalGapEl = document.getElementById("r-goal-gap");
-  if (goalGapEl) {
-    if (tid >= 0 && lvl >= 0 && pct < 70) {
-      const needed = Math.ceil(total * 0.7) - score;
-      goalGapEl.innerHTML = `<div class="goal-gap-text">Il te manque ${needed} bonne${needed > 1 ? "s" : ""} réponse${needed > 1 ? "s" : ""} pour valider ce niveau (70% requis).</div>`;
-    } else goalGapEl.innerHTML = "";
-  }
-  // Récompense variable : un bonus surprise imprévisible, pas garanti à chaque
-  // quiz, active le circuit de renforcement bien plus qu'une récompense fixe
-  // et attendue (c'est le ressort des loot/gacha, utilisé ici de façon anodine).
-  const surpriseEl = document.getElementById("r-surprise");
-  if (surpriseEl) {
-    surpriseEl.innerHTML = "";
-    if (newTitleUnlocked) {
-      surpriseEl.innerHTML = `<div class="surprise-reward">🎖 <b>Titre débloqué : ${newTitleUnlocked.title} en ${newTitleUnlocked.theme}</b></div>`;
-    } else if (score > 0 && Math.random() < 0.25) {
-      const bonuses = [
-        "🎁 Bonus surprise : cette série compte double dans ta tête (et c'est déjà ça).",
-        "✨ Coup de chance : tu fais partie du quart de réviseurs qui voient ce message aujourd'hui.",
-        "🍀 Bonus du jour : rejoue ce thème dans 24h, la répétition espacée adore ça.",
-        "🎯 Surprise : ta régularité compte plus que ce score précis. Continue.",
-      ];
-      surpriseEl.innerHTML = `<div class="surprise-reward">${bonuses[Math.floor(Math.random() * bonuses.length)]}</div>`;
-    }
-  }
-  document.getElementById("r-grid").innerHTML = [
-    { v: score, l: "Correctes" },
-    { v: total - score, l: "Erreurs" },
-    { v: pct + "%", l: "Réussite" },
-    { v: state.stats.streak, l: "Série" },
-  ]
-    .map(
-      (s) =>
-        `<div class="rs"><div class="rs-v">${s.v}</div><div class="rs-l">${s.l}</div></div>`,
-    )
-    .join("");
-  const btns = [];
-  if (tid >= 0)
-    btns.push(
-      `<button class="btn-p" onclick="startLevel(${tid},${lvl})">🔁 Réessayer</button>`,
-    );
-  if (tid >= 0 && lvl < 4)
-    btns.push(
-      `<button class="btn-s" onclick="startLevel(${tid},${lvl + 1})">→ Niveau suivant</button>`,
-    );
-  if (state.errors.length)
-    btns.push(
-      `<button class="btn-s" onclick="startErrorQuiz()">📜 Réviser mes erreurs</button>`,
-    );
-  btns.push(`<button class="btn-s" onclick="go('home')">🏠 Accueil</button>`);
-  document.getElementById("r-btns").innerHTML = btns.join("");
+  if (isNewRecord)
+    recordEl.innerHTML = `<span class="record-badge">🏆 ${en ? `New best! (previous: ${prevBest}/${total})` : `Nouveau record ! (précédent : ${prevBest}/${total})`}</span>`;
+  else if (prevBest)
+    recordEl.innerHTML = `<span class="record-badge tied">${en ? "Your best at this level: " : "Ton record sur ce niveau : "}${prevBest}/${total}</span>`;
+  else recordEl.innerHTML = "";
+  // Dire combien de bonnes réponses manquent est plus utile qu'un pourcentage.
+  const needed = Math.ceil(total * 0.7) - score;
+  const plural = needed > 1 ? "s" : "";
+  document.getElementById("r-goal-gap").innerHTML =
+    tid >= 0 && lvl >= 0 && pct < 70
+      ? `<div class="goal-gap-text">${en ? `${needed} more correct answer${plural} needed to pass this level (70% required).` : `Il te manque ${needed} bonne${plural} réponse${plural} pour valider ce niveau (70 % requis).`}</div>`
+      : "";
+  document.getElementById("r-unlock").innerHTML = newTitleUnlocked
+    ? `<div class="surprise-reward">🎖 <b>${en ? `Title unlocked: ${{ Apprenti: "Apprentice", Confirmé: "Advanced", Maître: "Master" }[newTitleUnlocked.title]} in` : `Titre débloqué : ${newTitleUnlocked.title} en`} ${newTitleUnlocked.theme}</b></div>`
+    : "";
+  renderThemeStrata(tid, newLevel ? lvl : -1);
+  renderMissed();
+  renderResultButtons(pct);
   document.getElementById("res-box").style.display = "block";
+  // Le bouton « Résultats » vient de disparaître : reprendre la lecture ici.
+  titleEl.focus({ preventScroll: true });
   setTimeout(function () {
     var rb = document.getElementById("res-box");
     if (rb) linkifyGlossary(rb);
   }, 80);
+}
+// Les cinq niveaux du thème, empilés comme des couches : le premier est à la base.
+function renderThemeStrata(tid, newLvl) {
+  const el = document.getElementById("r-strata");
+  el.replaceChildren();
+  if (tid < 0 || !THEMES[tid]) return;
+  const en = state.lang === "en";
+  const done = LEVELS.map((_, l) => !!state.progress[tid + "_" + l]?.done);
+  const count = done.filter(Boolean).length;
+  const label = document.createElement("p");
+  label.textContent = en
+    ? `${THEMES[tid].name}: ${count} of ${LEVELS.length} levels passed`
+    : `${THEMES[tid].name} : ${count} niveau${count > 1 ? "x" : ""} validé${count > 1 ? "s" : ""} sur ${LEVELS.length}`;
+  const column = document.createElement("ol");
+  column.className = "strata";
+  LEVELS.forEach((level, l) => {
+    const layer = document.createElement("li");
+    layer.className = (done[l] ? "on" : "") + (l === newLvl ? " new" : "");
+    layer.textContent = level.name + (done[l] ? " ✓" : "");
+    column.append(layer);
+  });
+  el.append(label, column);
+}
+// L'examen affiche déjà sa propre correction, question par question.
+function renderMissed() {
+  const el = document.getElementById("r-missed");
+  el.replaceChildren();
+  const { missed = [], mode } = state.cur;
+  if (!missed.length || mode === "exam") return;
+  const en = state.lang === "en";
+  const heading = document.createElement("h3");
+  heading.textContent = en ? "To review" : "À revoir";
+  const list = document.createElement("ul");
+  missed.forEach((q) => {
+    const item = document.createElement("li");
+    const question = document.createElement("p");
+    question.textContent = q.q;
+    const right = document.createElement("p");
+    right.className = "missed-answer";
+    right.innerHTML = "✓ " + correctText(q);
+    item.append(question, right, courseButton(q));
+    list.append(item);
+  });
+  el.append(heading, list);
+}
+function startMissedQuiz() {
+  const { missed, tid, lvl } = state.cur;
+  const qs = missed.map((q) => ({ ...q, tid: q.tid ?? tid, lvl: q.lvl ?? lvl }));
+  const en = state.lang === "en";
+  startQuizWith(qs, "errors", en ? "📜 My mistakes" : "📜 Mes erreurs", en ? "Review" : "Révision");
+}
+// Le premier bouton est l'étape conseillée.
+function renderResultButtons(pct) {
+  const { tid, lvl, mode, missed = [] } = state.cur;
+  const en = state.lang === "en";
+  const steps = [];
+  if (missed.length)
+    steps.push([
+      en
+        ? `📜 Retry my ${missed.length > 1 ? missed.length + " mistakes" : "mistake"}`
+        : `📜 Reprendre ${missed.length > 1 ? `mes ${missed.length} erreurs` : "mon erreur"}`,
+      startMissedQuiz,
+    ]);
+  if (tid >= 0) {
+    const next = [en ? "→ Next level" : "→ Niveau suivant", () => startLevel(tid, lvl + 1)];
+    const again = [en ? "🔁 Retry the level" : "🔁 Refaire le niveau", () => startLevel(tid, lvl)];
+    if (lvl < 4 && pct >= 70) steps.push(next);
+    steps.push(again);
+    if (lvl < 4 && pct < 70) steps.push(next);
+  }
+  if (tid < 0 && mode === "micro") steps.push([en ? "⚡ 3 more questions" : "⚡ 3 autres questions", startMicroQuiz]);
+  if (tid < 0 && mode === "express") steps.push([en ? "⚡ Another round" : "⚡ Une autre série", startExpress]);
+  steps.push([en ? "🏠 Home" : "🏠 Accueil", () => go("home")]);
+  document.getElementById("r-btns").replaceChildren(
+    ...steps.map(([label, action], i) => {
+      const button = document.createElement("button");
+      button.className = i ? "btn-s" : "btn-p";
+      button.textContent = label;
+      button.onclick = action;
+      return button;
+    }),
+  );
 }
 function buildExpressSelects() {
   const el = document.getElementById("exp-sel");

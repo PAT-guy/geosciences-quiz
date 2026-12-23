@@ -388,6 +388,47 @@ describe('clavier', { concurrency: 4 }, () => {
   });
 });
 
+describe('bilan de fin de quiz', { concurrency: 4 }, () => {
+  test('un niveau validé ajoute sa couche et propose la suite', async (t) => {
+    for (const [lang, next, text] of [['fr', '→ Niveau suivant', /1 niveau validé sur 5/], ['en', '→ Next level', /1 of 5 levels passed/]]) {
+      const { page } = await open(t, { lang });
+      await page.waitForFunction((en) => (state.lang === 'en') === en && QDB[0]?.[0]?.length, lang === 'en');
+      await page.evaluate(() => { startTheme(0); startLevel(0, 0); });
+      const total = await page.evaluate(() => state.cur.qs.length);
+      for (let i = 0; i < total; i++) {
+        await reply(page);
+        await page.locator('#next-btn').click();
+      }
+      assert.match(await page.locator('#r-strata p').textContent(), text);
+      assert.equal(await page.locator('.strata .on').count(), 1);
+      assert.equal(await page.locator('.strata .new').count(), 1);
+      assert.equal(await page.locator('#r-missed li').count(), 0);
+      assert.equal(await page.locator('#r-btns .btn-p').textContent(), next);
+      await page.locator('#r-btns .btn-p').click();
+      assert.equal(await page.evaluate(() => state.cur.lvl), 1);
+    }
+  });
+
+  test('les questions ratées sont listées et se reprennent', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => startMicroQuiz());
+    const missed = await page.evaluate(() => state.cur.qs[1].q);
+    for (const right of [true, false, true]) {
+      await reply(page, right);
+      await page.locator('#next-btn').click();
+    }
+    assert.equal(await page.locator('#r-missed li').count(), 1);
+    assert.equal(await page.locator('#r-missed li p').first().textContent(), missed);
+    assert.equal(await page.evaluate(() => document.activeElement.id), 'r-title');
+    await page.getByRole('button', { name: 'Reprendre mon erreur' }).click();
+    assert.equal(await page.evaluate(() => state.cur.qs.length), 1);
+    await reply(page);
+    await page.locator('#next-btn').click();
+    assert.equal(await page.locator('#r-score').textContent(), '1/1');
+    assert.equal((await stored(page)).errors.length, 0);
+  });
+});
+
 describe('examen', { concurrency: 4 }, () => {
   test('la copie rendue est notée, avec les questions sans réponse', async (t) => {
     const { page, dialogs } = await open(t);
