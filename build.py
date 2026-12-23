@@ -11,7 +11,8 @@ html = (root / "index.html").read_text(encoding="utf-8")
 tag = re.compile(r'<script (?:type="text/plain" data-pack="[^"]+" data-)?src="([^"]+)"></script>')
 scripts = tag.findall(html)
 icons = [f"icones/{path.name}" for path in sorted((root / "icones").glob("*.png"))]
-assets = ["index.html", "manifest.json", "css/style.css", *icons, *scripts]
+images = [f"images/{path.name}" for path in sorted((root / "images").glob("*.jpg"))]
+assets = ["index.html", "manifest.json", "css/style.css", *icons, *images, *scripts]
 version = hashlib.sha256()
 for path in assets:
     version.update((root / path).read_bytes())

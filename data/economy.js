@@ -1,373 +1,203 @@
-var ECONOMY = {
-  "sections": [
+// Économie des géosciences. Textes en paires [français, anglais].
+// Chaque chiffre renvoie à une source de ECONOMY.sources ; sans source, pas de chiffre.
+const ECONOMY = {
+  checked: ["décembre 2026", "December 2026"],
+  sources: {
+    "aie-invest": ["AIE, World Energy Investment 2026", "https://www.iea.org/reports/world-energy-investment-2026"],
+    "aie-mineraux": ["AIE, Global Critical Minerals Outlook 2026", "https://www.iea.org/reports/global-critical-minerals-outlook-2026/outlook"],
+    "sp-explo": ["S&P Global, World Exploration Trends 2026", "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/03/world-exploration-trends-2026-what-the-latest-data-says-about-budgets-risk-appetite-and-the-project-pipeline"],
+    crma: ["Conseil de l'UE, règlement sur les matières premières critiques", "https://www.consilium.europa.eu/en/policies/the-critical-raw-materials-act/"],
+    emili: ["Imerys, projet EMILI", "https://emili.imerys.com/en/emili-project"],
+    unicem: ["UNICEM, manifeste 2026", "https://www.gard.territoriaux.medef.com/uploads/media/default/0020/08/17280-17192-unicem-a4-4p-manifeste-2026.pdf"],
+    "sdes-eau": ["SDES, prélèvements d'eau douce en 2023", "https://www.statistiques.developpement-durable.gouv.fr/les-prelevements-deau-douce-par-usage-en-france-en-2023"],
+    "sdes-potable": ["SDES, prélèvements d'eau en 2020", "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2023-05/datalab_essentiel_310_prelevement_eau_france_2020_juin2023.pdf"],
+    fntp: ["FNTP, l'activité du secteur en chiffres", "https://www.fntp.fr/lactivite-du-secteur-en-chiffres/"],
+    rga: ["Service-Public, nouvelle carte d'exposition des sols argileux", "https://www.service-public.gouv.fr/particuliers/actualites/A18807"],
+    afpg: ["EDF, la géothermie en chiffres (étude AFPG 2025)", "https://www.edf.fr/groupe-edf/comprendre/production/geothermie/geothermie-en-chiffres"],
+    ademe: ["ADEME Île-de-France, dossier de presse, mai 2026", "https://www.ademe.fr/wp-content/uploads/2026/05/2026-05-19-dossier-presse-ademe-ile-de-france.pdf"],
+    "sdes-gaz": ["SDES, Chiffres clés de l'énergie 2026", "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-energie/13-gaz-naturel"],
+    ccs: ["Global CCS Institute, Global Status of CCS 2025", "https://www.globalccsinstitute.com/carbon-capture-stays-the-course-despite-global-headwinds-with-54-rise-in-operational-projects/"],
+    swissre: ["Swiss Re Institute, sigma 1/2026", "https://www.swissre.com/institute/research/sigma-research/sigma-2026-01-natcat-2025-wildfire-storm-risk/"],
+    catnat: ["Banque des Territoires, catastrophes naturelles en 2025", "https://www.banquedesterritoires.fr/catastrophes-naturelles-la-secheresse-lorigine-de-la-moitie-des-degats-assures-en-2025"],
+    pprn: ["Banque des Territoires, rapport de la Cour des comptes sur le fonds Barnier", "https://www.banquedesterritoires.fr/fonds-barnier-la-cour-des-comptes-invite-mieux-cibler-les-aides-selon-lexposition-des-territoires"],
+    euspa: ["EUSPA, EU Space Market Report", "https://www.euspa.europa.eu/pressroom/press-releases/euspa-launches-new-eu-space-market-report"],
+    anr: ["ANR, résultats de l'appel à projets générique 2024", "https://anr.fr/fr/actus/details/news/les-resultats-definitifs-de-lappel-a-projets-generique-aapg-2024/"],
+    cge: ["Enquête insertion CGE 2026, reprise par Planète Grandes Écoles", "https://www.planetegrandesecoles.com/enquete-insertion-cge"],
+    onisep: ["Onisep, ingénieur UniLaSalle géosciences et environnement", "https://www.onisep.fr/ressources/structures-enseignement/hauts-de-france/oise/institut-polytechnique-unilasalle-campus-de-beauvais/diplome-d-ingenieur-de-l-institut-polytechnique-unilasalle-specialite-geosciences-et-environnement"],
+  },
+  // Repères : [valeur, libellé, source]
+  figures: [
+    [["3 400 Md$", "$3.4 trillion"], ["investis dans l'énergie dans le monde, prévision 2026", "invested in energy worldwide, 2026 forecast"], "aie-invest"],
+    [["12,4 Md$", "$12.4 billion"], ["de budgets d'exploration minière en 2025 (métaux non ferreux)", "in mineral exploration budgets in 2025 (nonferrous metals)"], "sp-explo"],
+    [["400 Mt", "400 Mt"], ["de granulats consommés par an en France", "of aggregates used each year in France"], "unicem"],
+    [["29,4 Md m³", "29.4 billion m³"], ["d'eau douce prélevés en France en 2023", "of fresh water withdrawn in France in 2023"], "sdes-eau"],
+    [["220 Md$", "$220 billion"], ["de pertes dues aux catastrophes naturelles en 2025", "in natural catastrophe losses in 2025"], "swissre"],
+    [["55 %", "55%"], ["du territoire exposé au retrait-gonflement des argiles (moyen ou fort)", "of France exposed to clay shrink-swell (medium or high)"], "rga"],
+  ],
+  sectors: [
     {
-      "id": "econ-petrole",
-      "title": "Pétrole & Gaz conventionnel",
-      "icon": "🛢",
-      "color": "#c0392b",
-      "chiffres": [
-        {
-          "k": "Production mondiale pétrole",
-          "v": "~103 Mb/j (2024 — AIE)"
-        },
-        {
-          "k": "Réserves prouvées mondiales",
-          "v": "~1 730 milliards de barils"
-        },
-        {
-          "k": "Prix Brent (référence)",
-          "v": "60–85 $/baril (2024–2025, très variable)"
-        },
-        {
-          "k": "Coût forage offshore profond",
-          "v": "50–200 M$ par puits"
-        },
-        {
-          "k": "CA TotalEnergies 2023",
-          "v": "~219 Md$"
-        },
-        {
-          "k": "Emplois géosciences pétrole FR",
-          "v": "~15 000 directs"
-        },
-        {
-          "k": "Part hydrocarbures dans mix énergie mondial",
-          "v": "~54% (pétrole + gaz, AIE 2023)"
-        },
-        {
-          "k": "Investissements E&P mondiaux 2024",
-          "v": "~570 Md$ (IEA)"
-        }
+      id: "granulats",
+      icon: "rock",
+      name: ["Granulats et matériaux", "Aggregates and building materials"],
+      money: [
+        "Une carrière vend un produit lourd et bon marché. Le transport pèse vite plus que la roche elle-même, donc le marché est local : la valeur d'un gisement dépend autant de sa distance aux chantiers que de sa qualité.",
+        "A quarry sells a heavy, cheap product. Haulage soon costs more than the rock itself, so the market is local: a deposit is worth as much for its distance to building sites as for its quality.",
       ],
-      "filiere": "La chaîne pétrolière part de l'exploration (acquisition sismique 2D/3D → forage exploratoire → évaluation) jusqu'à la production (développement du champ, puits producteurs), le transport (pipelines, tankers) et le raffinage. Chaque étape fait intervenir des géoscientifiques : géologues et géophysiciens à l'exploration, ingénieurs de réservoir au développement, ingénieurs de production et HSE à l'exploitation.\n**Économie du système pétrolier :** Le coût de production varie de <3 $/baril (Arabie Saoudite onshore) à >60 $/baril (sables bitumineux, offshore ultra-profond). La décision d'investissement repose sur le NPV (Net Present Value) et l'IRR (Internal Rate of Return), calculés sur les prix futurs anticipés et le coût du carbone. Les géologues contribuent directement à ces calculs via l'estimation des volumes en place (STOIIP) et des facteurs de récupération.\n**Tendances 2024–2030 :** Le secteur se restructure autour de la décarbonation (CCS intégré, réduction des torchages) tout en maintenant des investissements E&P pour la sécurité énergétique. Les compétences géoscientifiques restent en forte demande, notamment pour les gisements gaziers (transition énergétique) et les projets CCS."
+      drivers: ["Activité du bâtiment et des travaux publics, durée des autorisations, recyclage des déchets de chantier.", "Construction activity, permitting time, recycling of demolition waste."],
+      role: ["Cuber le gisement, contrôler la qualité, préparer le dossier d'autorisation et la remise en état.", "Estimate volumes, control quality, prepare the permit application and the site restoration."],
+      figures: [[["400 Mt", "400 Mt"], ["de granulats consommés par an en France", "of aggregates used each year in France"], "unicem"]],
+      themes: [9, 1],
+      game: "ore-n-co",
     },
     {
-      "id": "econ-mines",
-      "title": "Mines, Métaux & Minéraux critiques",
-      "icon": "⛏",
-      "color": "#7d5a3c",
-      "chiffres": [
-        {
-          "k": "Production mondiale acier (minerai de fer)",
-          "v": "1 900 Mt/an"
-        },
-        {
-          "k": "Prix cuivre (LME)",
-          "v": "8 500–10 500 $/t (clé de l'électrification)"
-        },
-        {
-          "k": "Prix lithium carbonate",
-          "v": "15 000–80 000 $/t (très volatile)"
-        },
-        {
-          "k": "Prix cobalt",
-          "v": "25 000–50 000 $/t (chaîne batterie EV)"
-        },
-        {
-          "k": "Marché mondial secteur minier",
-          "v": "~1 800 Md$/an"
-        },
-        {
-          "k": "Coût ouverture mine de cuivre",
-          "v": "1–5 Md$ (mine moyenne)"
-        },
-        {
-          "k": "Emplois mines (France, carrières incluses)",
-          "v": "~25 000 directs"
-        },
-        {
-          "k": "Croissance demande lithium 2030 vs 2023",
-          "v": "×4 à ×6 (scénario Net Zero IEA)"
-        }
+      id: "mines",
+      icon: "cart",
+      name: ["Mines et métaux critiques", "Mining and critical metals"],
+      money: [
+        "Une société d'exploration dépense pendant des années sans rien vendre. Elle se finance en Bourse ou auprès d'un grand groupe, et sa valeur tient à la ressource qu'elle démontre par forage. L'exploitant, lui, vit de l'écart entre le cours du métal et son coût de production.",
+        "An exploration company spends for years without selling anything. It raises money on the stock market or from a major, and its value rests on the resource it proves by drilling. A mining company lives on the gap between the metal price and its production cost.",
       ],
-      "filiere": "La chaîne minière suit les étapes : prospection géochimique et géophysique → forages d'exploration → estimation des ressources (JORC/NI43-101) → étude de faisabilité préliminaire (PFS) puis définitive (DFS) → financement → construction → exploitation → traitement métallurgique → fermeture et réhabilitation.\n**Facteurs économiques clés :** Le rapport teneur/coût d'exploitation détermine la viabilité. La \"teneur de coupure\" (cut-off grade) fixe la frontière ressource/réserve selon le prix du métal. Un géologue minier qui maîtrise la géostatistique (estimation par krigeage, modélisation de la variabilité spatiale) et les logiciels 3D (Leapfrog, Vulcan) est directement impliqué dans les décisions d'investissement.\n**Minéraux critiques et transition énergétique :** Le lithium, le cobalt, le nickel, les terres rares, le cuivre et le graphite sont les matériaux de la transition électrique. La demande mondiale en lithium devrait être multipliée par 4 à 6 d'ici 2030. Des projets de mines de lithium émergent en Europe (Alsace, Portugal, Finlande) et en France (géothermie-lithium en Alsace). Ce secteur représente une opportunité majeure pour les géoscientifiques formés à l'exploration et à la géologie économique."
+      drivers: ["Cours des métaux, teneur, énergie, délais de permis, acceptation locale.", "Metal prices, grade, energy costs, permitting time, local acceptance."],
+      role: ["Cibler, forer, modéliser la ressource, puis contrôler la teneur pendant l'exploitation.", "Target, drill, model the resource, then control grade during mining."],
+      figures: [
+        [["12,4 Md$", "$12.4 billion"], ["de budgets d'exploration dans le monde en 2025, dont la moitié pour l'or", "in exploration budgets worldwide in 2025, half of it for gold"], "sp-explo"],
+        [["− 46 %", "−46%"], ["sur les budgets d'exploration du lithium en 2025 : les prix commandent", "in lithium exploration budgets in 2025: prices rule"], "sp-explo"],
+        [["plus de × 3", "more than ×3"], ["pour la demande de lithium d'ici 2040, scénario des politiques énoncées", "for lithium demand by 2040, stated policies scenario"], "aie-mineraux"],
+        [["25 %", "25%"], ["de déficit de cuivre en 2035 avec les projets connus", "copper shortfall in 2035 with announced projects"], "aie-mineraux"],
+        [["10 / 40 / 25 %", "10 / 40 / 25%"], ["de la consommation annuelle de l'UE en matières stratégiques à extraire, transformer et recycler sur place en 2030", "of annual EU consumption of strategic raw materials to be mined, processed and recycled at home by 2030"], "crma"],
+        [["34 000 t/an", "34,000 t/year"], ["d'hydroxyde de lithium visées par le projet EMILI, dans l'Allier", "of lithium hydroxide targeted by the EMILI project in central France"], "emili"],
+      ],
+      themes: [12, 9, 16],
+      game: "ore-n-co",
     },
     {
-      "id": "econ-eau",
-      "title": "Eau souterraine & Hydrogéologie",
-      "icon": "💧",
-      "color": "#2471a3",
-      "chiffres": [
-        {
-          "k": "Part eau souterraine dans AEP (France)",
-          "v": "~60% de l'alimentation en eau potable"
-        },
-        {
-          "k": "Marché mondial eau potable et assainissement",
-          "v": "~900 Md$/an"
-        },
-        {
-          "k": "Coût forage AEP (France)",
-          "v": "50 000–500 000 € selon profondeur et aquifère"
-        },
-        {
-          "k": "Débit moyen forage AEP",
-          "v": "10–500 m³/h (selon aquifère)"
-        },
-        {
-          "k": "Marché dépollution sites pollués (France)",
-          "v": "~500 M€/an"
-        },
-        {
-          "k": "Personnes sans accès eau potable (OMS)",
-          "v": "~2,2 milliards dans le monde"
-        },
-        {
-          "k": "Emplois hydrogéologie (France)",
-          "v": "~5 000–8 000 directs"
-        },
-        {
-          "k": "Investissements eau souterraine Africa/Asie (BAD/BM)",
-          "v": ">10 Md$/an"
-        }
+      id: "hydrocarbures",
+      icon: "petroleum",
+      name: ["Pétrole et gaz", "Oil and gas"],
+      money: [
+        "Quelques découvertes paient tous les puits secs. La compagnie partage donc le risque entre associés, et l'État prélève sa part par l'impôt ou le partage de production. Une fois le champ développé, la dépense est faite : on produit tant que le prix couvre le coût d'exploitation.",
+        "A few discoveries pay for all the dry holes. Companies therefore share risk between partners, and the state takes its share through tax or production sharing. Once a field is developed the money is spent: it keeps producing as long as the price covers operating costs.",
       ],
-      "filiere": "La chaîne hydrogéologique va de la prospection (cartographie, géophysique) → aux forages d'exploration → aux pompages d'essai (transmissivité, emmagasinement) → à la modélisation (MODFLOW, FEFLOW) → au captage et à la gestion à long terme de l'aquifère.\n**Économie de l'eau :** Le coût de l'eau varie fortement selon la profondeur de la nappe (forage peu profond vs aquifère profond), la qualité requise (traitement), et la réglementation (périmètres de protection DUP). En France, la directive-cadre sur l'eau (DCE) impose des objectifs de bon état écologique, générant un important marché d'études et de surveillance.\n**Enjeux climatiques :** Les sécheresses récurrentes (2022 en France : restriction dans 93 départements) augmentent structurellement la valeur économique et stratégique des eaux souterraines. Les géoscientifiques spécialisés en hydrogéologie, modélisation et hydrochimie sont parmi les profils les plus recherchés en bureaux d'études environnement.\n**Coopération internationale :** L'accès à l'eau potable est un enjeu de développement majeur — l'AFD, la Banque Mondiale et les ONG (ACF, ACTED) investissent plusieurs milliards par an en Afrique subsaharienne, Asie du Sud et Moyen-Orient, créant des débouchés pour les hydrogéologues francophones."
+      drivers: ["Prix du baril, géopolitique, fiscalité, déclin naturel des champs, politique climatique.", "Oil price, geopolitics, taxation, natural field decline, climate policy."],
+      role: ["Estimer la chance de succès et les volumes, placer les puits, suivre le réservoir.", "Estimate the chance of success and the volumes, place the wells, monitor the reservoir."],
+      figures: [
+        [["< 500 Md$", "< $500 billion"], ["d'investissement pétrolier amont en 2026, troisième année de baisse", "in upstream oil investment in 2026, the third yearly fall"], "aie-invest"],
+        [["2 200 Md$", "$2.2 trillion"], ["pour l'énergie propre, les réseaux et l'efficacité en 2026", "for clean energy, grids and efficiency in 2026"], "aie-invest"],
+      ],
+      themes: [2, 3, 7],
+      game: "geoexplorer",
     },
     {
-      "id": "econ-geothermie",
-      "title": "Géothermie, Stockage & Hydrogène",
-      "icon": "♨️",
-      "color": "#e74c3c",
-      "chiffres": [
-        {
-          "k": "Capacité géothermique France",
-          "v": "~3 500 MWth chauffage + ~16 MWe élec."
-        },
-        {
-          "k": "Coût doublet géothermique IDF",
-          "v": "15–25 M€ (profondeur 1 500–2 000 m)"
-        },
-        {
-          "k": "Nombre doublets géothermiques IDF",
-          "v": "~55 en exploitation"
-        },
-        {
-          "k": "Marché mondial géothermie",
-          "v": "~6 Md$/an (croissance ~10%/an)"
-        },
-        {
-          "k": "Stockage gaz souterrain France",
-          "v": "~130 TWh capacité (1er stockeur européen)"
-        },
-        {
-          "k": "Marché CCS mondial estimé 2030",
-          "v": ">20 Md$/an"
-        },
-        {
-          "k": "Projets H2 souterrain annoncés (Europe)",
-          "v": ">15 projets pilotes à 2025"
-        },
-        {
-          "k": "Investissements Storengy/Teréga 2024",
-          "v": ">500 M€ France"
-        }
+      id: "eau",
+      icon: "water",
+      name: ["Eau souterraine et dépollution", "Groundwater and remediation"],
+      money: [
+        "L'eau se vend peu cher, mais la réglementation crée le travail : autorisations de captage, périmètres de protection, surveillance, diagnostics de sites pollués. Les clients sont des collectivités, des industriels, des agriculteurs et des aménageurs de friches.",
+        "Water sells cheaply, but regulation creates the work: abstraction permits, protection zones, monitoring, contaminated land surveys. Clients are local authorities, industry, farmers and brownfield developers.",
       ],
-      "filiere": "**Géothermie :** La géothermie de chauffage (basse enthalpie, <100°C) est économiquement rentable en France grâce aux doublets dans le Dogger (Bassin de Paris) et le Buntsandstein (Alsace), avec l'appui de l'ADEME. La géothermie électrique (haute enthalpie, >150°C) est principalement développée en Islande, Kenya, Italie (Larderello) et Afrique de l'Est.\n**Stockage souterrain :** La France est le premier pays européen pour le stockage de gaz en cavités (aquifères salins, réservoirs dépletés). Les opérateurs (Storengy, Géostock, Teréga) emploient des géologues et géophysiciens pour caractériser les formations, surveiller l'intégrité et modéliser les comportements dynamiques.\n**CCS et Hydrogène :** Le stockage géologique de CO₂ (CCS) est un levier majeur des politiques Net Zero. Le projet Northern Lights (Norvège) stocke déjà du CO₂ en aquifère salin profond. L'hydrogène souterrain (Power-to-Gas) est au stade pilote — les géoscientifiques travaillent sur la caractérisation des formations hôtes et la réactivité H₂-roche-fluide, domaine entièrement nouveau."
+      drivers: ["Sécheresses, normes de qualité, budgets publics, prix du foncier pour les friches.", "Droughts, quality standards, public budgets, land prices for brownfields."],
+      role: ["Implanter les forages, interpréter les pompages d'essai, modéliser la nappe, retrouver une source de pollution.", "Site boreholes, interpret pumping tests, model the aquifer, trace a pollution source."],
+      figures: [
+        [["2/3", "2/3"], ["des prélèvements pour l'eau potable viennent des nappes (2020)", "of drinking water withdrawals come from aquifers (2020)"], "sdes-potable"],
+        [["19 %", "19%"], ["des prélèvements d'eau douce, tous usages, viennent des nappes (2023)", "of all fresh water withdrawals come from aquifers (2023)"], "sdes-eau"],
+      ],
+      themes: [5, 16],
+      game: "sous-nos-pieds",
     },
     {
-      "id": "econ-btp",
-      "title": "Géotechnique & BTP",
-      "icon": "🏗",
-      "color": "#7f8c8d",
-      "chiffres": [
-        {
-          "k": "Marché BTP France",
-          "v": "~270 Md€/an (2e secteur économique)"
-        },
-        {
-          "k": "Part géotechnique dans coût ouvrage",
-          "v": "1–5% du coût total"
-        },
-        {
-          "k": "Coût sondage géotechnique",
-          "v": "500–5 000 € selon profondeur et essais"
-        },
-        {
-          "k": "Surcoût moyen sinistres géotechniques",
-          "v": "×3 à ×10 le coût étude initiale"
-        },
-        {
-          "k": "CA secteur géotechnique France",
-          "v": "~1 Md€/an"
-        },
-        {
-          "k": "Emplois géotechnique France",
-          "v": "~15 000 directs"
-        },
-        {
-          "k": "Sites ARGIC (retrait-gonflement argiles)",
-          "v": "48% du territoire français exposé"
-        },
-        {
-          "k": "Coût sinistres sécheresse 2022 (RGA)",
-          "v": "~3,5 Md€ (estimation CCR)"
-        }
+      id: "geotechnique",
+      icon: "crane",
+      name: ["Géotechnique et travaux publics", "Geotechnics and civil works"],
+      money: [
+        "Le bureau d'études vend des sondages, des essais et un avis qui engage sa responsabilité. L'étude coûte peu au regard de l'ouvrage, et son intérêt est d'éviter une reprise de fondations ou un arrêt de chantier. La norme NF P 94-500 découpe ces missions de G1 à G5.",
+        "A geotechnical consultancy sells boreholes, tests and an opinion it is liable for. The study costs little compared with the structure, and its value lies in avoiding foundation repairs or a halted site. In France, standard NF P 94-500 divides this work into missions G1 to G5.",
       ],
-      "filiere": "En France, la norme NF P 94-500 structure les missions géotechniques en 5 niveaux (G1 à G5) : G1 = étude préalable de site, G2 = conception, G3/G4 = suivi de travaux, G5 = expertise. Depuis la loi ELAN (2018), une étude géotechnique préalable (G1) est obligatoire pour vendre un terrain constructible non bâti en zone d'exposition moyenne ou forte au retrait-gonflement des argiles (environ 48 % du territoire métropolitain).\n**Grand Paris et grands travaux :** Les métros du Grand Paris Express (200 km de tunnels) représentent le plus grand chantier géotechnique d'Europe. Plus de 300 géologues et géotechniciens y travaillent ou y ont travaillé, pour caractériser les terrains (craie, calcaire grossier, marnes, gypse), dimensionner les soutènements et gérer les surprises géologiques.\n**Risque économique :** Les sinistres géotechniques (tassements différentiels, glissements, fondations sous-dimensionnées) coûtent ~1 Md€/an aux assureurs français. La sécheresse de 2022 a provoqué environ 3,5 Md€ de sinistres (estimation CCR) liés au retrait-gonflement des argiles seul — illustrant l'enjeu économique d'une bonne caractérisation des sols en contexte de changement climatique."
+      drivers: ["Commandes publiques, construction de logements, grands chantiers, sinistres liés à la sécheresse.", "Public contracts, housing construction, major projects, drought-related damage."],
+      role: ["Reconnaître le terrain, choisir les essais, dimensionner, suivre l'exécution.", "Investigate the ground, choose the tests, design, supervise the works."],
+      figures: [
+        [["51,3 Md€", "€51.3 billion"], ["de chiffre d'affaires des travaux publics en France en 2024", "in civil works turnover in France in 2024"], "fntp"],
+        [["12,1 millions", "12.1 million"], ["de maisons en zone argileuse moyenne ou forte, soit 61,5 % du parc", "houses on medium or high shrink-swell clay, 61.5% of the total"], "rga"],
+      ],
+      themes: [13, 15],
+      game: "sous-nos-pieds",
     },
     {
-      "id": "econ-risques",
-      "title": "Risques naturels & Environnement",
-      "icon": "⚡",
-      "color": "#e74c3c",
-      "chiffres": [
-        {
-          "k": "Coût catastrophes naturelles France (moyenne)",
-          "v": "~5 Md€/an (tendance haussière)"
-        },
-        {
-          "k": "Coût sécheresse 2022 France",
-          "v": "~3,5 Md€ (retrait-gonflement argiles, CCR)"
-        },
-        {
-          "k": "Marché études risques naturels France",
-          "v": "~300–500 M€/an"
-        },
-        {
-          "k": "Sites et sols pollués (BASOL)",
-          "v": "~7 000 sites à surveiller/traiter"
-        },
-        {
-          "k": "Coût réhabilitation site industriel moyen",
-          "v": "500 k€ à plusieurs M€"
-        },
-        {
-          "k": "Marché catastrophes (pertes assurées mondial)",
-          "v": "~130 Md$/an (Swiss Re 2023)"
-        },
-        {
-          "k": "Budget PPR (Plans Prévention Risques) France",
-          "v": "~50 M€/an (État + collectivités)"
-        },
-        {
-          "k": "Coût adaptation climatique France (horizon 2050)",
-          "v": ">3 Md€/an estimés"
-        }
+      id: "geothermie",
+      icon: "thermo",
+      name: ["Géothermie et stockage souterrain", "Geothermal energy and underground storage"],
+      money: [
+        "Tout se paie au départ, surtout le forage, puis l'énergie coûte peu pendant des décennies. Le risque de tomber sur un aquifère trop peu productif bloque les financements : des fonds de garantie en couvrent une partie. Le stockage, lui, facture une capacité et une disponibilité.",
+        "Almost everything is paid up front, drilling above all, then the energy costs little for decades. The risk of hitting an aquifer that yields too little scares lenders, so guarantee funds cover part of it. Storage operators charge for capacity and availability.",
       ],
-      "filiere": "Les risques naturels (inondations, glissements de terrain, séismes, mouvements de retrait-gonflement) génèrent un marché structurel et croissant d'études, de cartographie et de surveillance. En France, les PPR (Plans de Prévention des Risques) sont le principal outil réglementaire — ils sont juridiquement opposables et engagent la responsabilité des géologues qui les produisent.\n**Réglementation et marchés :** La loi ELAN (2018) et la réglementation ICPE créent des obligations croissantes d'études géotechniques et environnementales. Le marché de la dépollution (sites BASOL, ICPE) est porté par la reconversion des friches industrielles (France Relance, Fonds Friche).\n**Changement climatique = nouveau moteur de marché :** L'adaptation aux risques climatiques (submersion côtière, sécheresses, crues torrentielles) représente un marché émergent estimé à >3 Md€/an d'ici 2050 en France. Les géomorphologues côtiers, hydrologues et géotechniciens spécialisés en stabilité de versants sont parmi les profils les plus sollicités.\n**Assurances et catastrophes mondiales :** Swiss Re estime les pertes assurées liées aux catastrophes naturelles à ~130 Md$ en 2023 (record). Les assureurs font appel à des géologues experts pour évaluer les aléas et tarifer les risques — un débouché en forte croissance."
+      drivers: ["Prix du gaz, aides publiques, taux d'intérêt, prix du CO₂.", "Gas price, public support, interest rates, CO₂ price."],
+      role: ["Prévoir température et débit, vérifier l'étanchéité de la couverture, surveiller le site.", "Predict temperature and flow, check the seal, monitor the site."],
+      figures: [
+        [["209 000", "209,000"], ["installations de géothermie de surface en France, 4,82 TWh en 2024", "shallow geothermal systems in France, 4.82 TWh in 2024"], "afpg"],
+        [["54", "54"], ["installations de géothermie profonde actives en Île-de-France", "active deep geothermal plants in the Paris region"], "ademe"],
+        [["15", "15"], ["sites de stockage souterrain de gaz en France, dont 11 en aquifère", "underground gas storage sites in France, 11 of them in aquifers"], "sdes-gaz"],
+        [["64 Mt/an", "64 Mt/year"], ["de capacité de captage de CO₂ en service dans le monde, 77 installations (2025)", "of CO₂ capture capacity operating worldwide, 77 facilities (2025)"], "ccs"],
+      ],
+      themes: [5, 7, 3],
+      game: "sous-nos-pieds",
     },
     {
-      "id": "econ-numerique",
-      "title": "Numérique, Données & IA géosciences",
-      "icon": "💻",
-      "color": "#2c3e50",
-      "chiffres": [
-        {
-          "k": "Marché logiciels géosciences (SLB, ESRI...)",
-          "v": "~5 Md$/an"
-        },
-        {
-          "k": "Données sismiques acquises/an",
-          "v": "~150 000 km profils 2D + milliers km² 3D"
-        },
-        {
-          "k": "Marché télédétection satellite",
-          "v": "~5,3 Md$ (2022), +9%/an"
-        },
-        {
-          "k": "Coût acquisition sismique 3D offshore",
-          "v": "5 000–15 000 $/km²"
-        },
-        {
-          "k": "Taille cube sismique 3D typique",
-          "v": "50–500 Go de données brutes"
-        },
-        {
-          "k": "Marché IA appliquée géosciences 2028",
-          "v": ">2 Md$ estimé"
-        },
-        {
-          "k": "Satellites Sentinel (Copernicus) actifs",
-          "v": "6 (données gratuites pour tous)"
-        },
-        {
-          "k": "Startups géosciences levées >10 M$ (2020-24)",
-          "v": "~40 en Europe et Amérique du Nord"
-        }
+      id: "risques",
+      icon: "warning",
+      name: ["Risques naturels et assurance", "Natural hazards and insurance"],
+      money: [
+        "La prévention ne rapporte pas de recette : elle évite une dépense. L'État et les collectivités financent la cartographie et les travaux, les assureurs paient l'estimation du risque. En France, une surprime sur les contrats d'assurance alimente le régime des catastrophes naturelles.",
+        "Prevention brings in no revenue: it avoids a cost. The state and local authorities fund mapping and protection works, insurers pay for risk estimates. In France, a surcharge on insurance policies funds the natural disaster scheme.",
       ],
-      "filiere": "La numérisation des géosciences transforme radicalement tous les secteurs. Les compétences Python, TensorFlow, QGIS et le traitement de données massives deviennent aussi importantes que les compétences géologiques classiques.\n**Données satellitaires :** Les données Copernicus (Sentinel-1 SAR, Sentinel-2 optique) sont gratuites et couvrent la Terre tous les 5 jours. Elles permettent la cartographie géologique automatique, la surveillance des mouvements de terrain (InSAR mm-précision), le suivi des glissements côtiers et la détection des affaissements miniers — tous accessibles à un géologue avec des compétences Python (GDAL, rasterio, snappy).\n**Machine Learning et interprétation sismique :** SLB, CGG et TotalEnergies investissent massivement dans l'IA pour automatiser l'interprétation sismique (picking d'horizons, détection de failles), la prédiction de porosité par inversion, et la modélisation de réservoirs. Ces algorithmes ne remplacent pas le géologue — ils lui permettent de traiter des volumes de données 100× plus importants.\n**Startups et innovation :** Une quarantaine de startups géosciences ont levé >10 M$ en Europe et Amérique du Nord entre 2020 et 2024 (Katalyst, ROGII, Halliburton's iEnergy, Envision Maps). La demande en data scientists avec une formation géosciences est forte et peu satisfaite — un profil différenciant sur le marché."
+      drivers: ["Événements récents, climat, urbanisation, niveau de la surprime.", "Recent events, climate, urban growth, level of the surcharge."],
+      role: ["Cartographier l'aléa, surveiller les versants, conseiller les communes, alimenter les modèles des assureurs.", "Map hazards, monitor slopes, advise towns, feed insurers' models."],
+      figures: [
+        [["107 Md$", "$107 billion"], ["de pertes assurées dans le monde en 2025, sur 220 Md$ de pertes économiques", "in insured losses worldwide in 2025, out of $220 billion in economic losses"], "swissre"],
+        [["3,9 Md€", "€3.9 billion"], ["de sinistres en France pour 2022, dus à plus de 95 % à la sécheresse", "in claims in France for 2022, over 95% of them due to drought"], "catnat"],
+        [["16 000", "16,000"], ["communes et plus dotées d'un plan de prévention opposable", "towns or more covered by a binding risk prevention plan"], "pprn"],
+      ],
+      themes: [15, 13, 17],
+      game: "sous-nos-pieds",
     },
     {
-      "id": "econ-transition",
-      "title": "Transition énergétique & Minéraux critiques",
-      "icon": "⚡",
-      "color": "#27ae60",
-      "chiffres": [
-        {
-          "k": "Investissements mondiaux énergies propres 2024",
-          "v": ">1 800 Md$ (IEA, record)"
-        },
-        {
-          "k": "Déficit cuivre projeté 2030",
-          "v": "~8 Mt/an (Goldman Sachs)"
-        },
-        {
-          "k": "Demande lithium 2030 vs 2023",
-          "v": "×4 à ×6 (scénario NZE IEA)"
-        },
-        {
-          "k": "Marché terres rares 2030",
-          "v": "~20 Md$ (croissance +8%/an)"
-        },
-        {
-          "k": "Projets mines lithium Europe",
-          "v": ">30 en exploration/développement"
-        },
-        {
-          "k": "Budget Plan Minéraux Critiques UE (CRMA)",
-          "v": "Objectif 10% extraction domestique 2030"
-        },
-        {
-          "k": "Emplois transition énergétique France",
-          "v": ">100 000 créations prévues d'ici 2030"
-        },
-        {
-          "k": "CA marché éoliennes offshore France 2035",
-          "v": ">5 Md€/an estimés"
-        }
+      id: "donnees",
+      icon: "satellite",
+      name: ["Données, télédétection et SIG", "Data, remote sensing and GIS"],
+      money: [
+        "Les images Sentinel sont gratuites, donc personne ne paie pour l'image : le client paie l'analyse, le suivi dans le temps ou le logiciel. Les revenus viennent d'abonnements et de contrats publics.",
+        "Sentinel images are free, so nobody pays for the picture: clients pay for analysis, long-term monitoring or software. Revenue comes from subscriptions and public contracts.",
       ],
-      "filiere": "La transition énergétique est le nouveau moteur de la demande en géoscientifiques. Les énergies renouvelables (éolien, solaire, batteries) nécessitent des quantités massives de métaux et minéraux — le cuivre pour l'électrification, le lithium et le cobalt pour les batteries, les terres rares pour les éoliennes et les véhicules électriques.\n**Critical Raw Materials Act (UE, 2024) :** La réglementation européenne impose désormais que 10% des minéraux critiques soient extraits sur le sol européen d'ici 2030. Cela relance l'exploration minière en Europe (France, Portugal, Finlande, Espagne) et crée une demande directe de géologues miniers avec expertise en ressources critiques.\n**Éoliennes offshore :** Le développement de l'éolien offshore (objectif France : 40 GW en 2050) nécessite des études géotechniques marines massives pour chaque parc. La demande de géotechniciens marins, géologues marins et ingénieurs de fondations est en forte croissance.\n**Géothermie-lithium :** En Alsace, le projet Vulcan/Lithium de France extrait du lithium directement dans les eaux géothermales du Rift rhénan — une innovation qui combine géothermie et extraction minière. Ce type de projet, à l'intersection de plusieurs compétences géoscientifiques, illustre les nouveaux métiers de la transition."
+      drivers: ["Données ouvertes, coût du calcul, commandes publiques, automatisation.", "Open data, computing costs, public contracts, automation."],
+      role: ["Relier l'image au terrain, vérifier les résultats automatiques, bâtir des cartes utilisables.", "Tie images to the ground, check automated results, build usable maps."],
+      figures: [[["3,5 → 7,9 Md€", "€3.5 → 7.9 billion"], ["de revenus mondiaux de l'observation de la Terre, de 2024 à 2034 (prévision)", "in worldwide Earth observation revenue, 2024 to 2034 (forecast)"], "euspa"]],
+      themes: [17, 8],
     },
     {
-      "id": "econ-academique",
-      "title": "Recherche & Enseignement géosciences",
-      "icon": "🔬",
-      "color": "#8e44ad",
-      "chiffres": [
-        {
-          "k": "Budget CNRS géosciences (ordre de grandeur)",
-          "v": "~200 M€/an (INSU + INEE)"
-        },
-        {
-          "k": "Nombre chercheurs géosciences CNRS/IRD/BRGM",
-          "v": "~3 000 chercheurs permanents"
-        },
-        {
-          "k": "Publications géosciences France/an",
-          "v": "~8 000 articles internationaux"
-        },
-        {
-          "k": "Nombre étudiants géosciences France",
-          "v": "~15 000 (L1 à M2)"
-        },
-        {
-          "k": "Postes MCF/PU ouverts géosciences/an",
-          "v": "50–80 postes (très sélectif)"
-        },
-        {
-          "k": "Budget ANR projets géosciences",
-          "v": "~50–80 M€/an"
-        },
-        {
-          "k": "Thèses géosciences soutenues/an (France)",
-          "v": "~300"
-        },
-        {
-          "k": "Taux insertion pro géosciences à 2 ans",
-          "v": ">90% (DGESIP 2023)"
-        }
+      id: "recherche",
+      icon: "microscope",
+      name: ["Recherche et enseignement", "Research and teaching"],
+      money: [
+        "Les salaires permanents viennent de l'État. Le matériel, les missions et les contrats courts viennent surtout d'appels à projets, où la plupart des dossiers sont refusés, et de contrats avec des entreprises.",
+        "Permanent salaries come from the state. Equipment, fieldwork and short contracts mostly come from competitive calls, where most proposals are rejected, and from industry contracts.",
       ],
-      "filiere": "La recherche académique en géosciences est portée par le CNRS (Institut National des Sciences de l'Univers – INSU), le BRGM, l'IRD, l'IFREMER et les universités. Elle couvre des thématiques allant de la géodynamique profonde (manteau, noyau) à la géochimie environnementale, en passant par la paléoclimatologie et les géosciences appliquées.\n**Financement :** Les projets de recherche sont financés principalement par l'ANR (Agence Nationale de la Recherche), les programmes européens H2020/Horizon Europe, et les partenariats industriels. Une thèse dure en moyenne 3 ans avec une allocation de ~2 000 €/mois. Le post-doctorat (1–3 ans) est quasi-incontournable pour accéder aux postes permanents.\n**Débouchés :** Contrairement aux idées reçues, un doctorat en géosciences n'est pas limité à la carrière académique. Il ouvre des portes dans les secteurs pétrolier et minier (expertise technique), les bureaux d'études (hydrogéologie, géotechnique), les institutions (BRGM, IGN, DREAL), et de plus en plus dans les startups et le conseil. Le taux d'insertion professionnelle des docteurs en géosciences dépasse 90% à 2 ans."
-    }
-  ]
+      drivers: ["Budget de l'État, programmes européens, priorités climatiques et minières.", "State budget, European programmes, climate and mineral priorities."],
+      role: ["Produire des connaissances, former, conseiller les pouvoirs publics.", "Produce knowledge, teach, advise public authorities."],
+      figures: [[["24,4 %", "24.4%"], ["de réussite à l'appel générique de l'ANR en 2024 : 1 713 projets, 810 M€, toutes disciplines", "success rate for the French ANR generic call in 2024: 1,713 projects, €810 million, all fields"], "anr"]],
+      themes: [18, 16, 4],
+    },
+  ],
+  pay: [
+    [["39 000 €", "€39,000"], ["salaire brut annuel médian des jeunes ingénieurs, toutes spécialités, hors primes (promotion 2025)", "median gross annual pay of new engineering graduates in France, all fields, excluding bonuses (class of 2025)"], "cge"],
+    [["77,5 %", "77.5%"], ["de taux net d'emploi pour ces ingénieurs, en baisse de 4,9 points sur un an", "net employment rate for these engineers, down 4.9 points in a year"], "cge"],
+    [["38 750 €", "€38,750"], ["salaire brut annuel moyen à l'embauche, ingénieur géosciences et environnement UniLaSalle (2025)", "average gross starting pay, UniLaSalle geoscience and environment engineers (2025)"], "onisep"],
+  ],
+  // Notions : [titre, texte]
+  notions: [
+    [["Ressource et réserve", "Resource and reserve"], ["Une ressource est ce que le sol contient et qu'on pourrait raisonnablement extraire. Une réserve est la part dont l'extraction est rentable, démontrée par une étude. Si le cours baisse, la réserve diminue alors que la roche n'a pas changé.", "A resource is what the ground holds and could reasonably be extracted. A reserve is the part that a study has shown to be profitable. If the price falls the reserve shrinks, though the rock has not changed."]],
+    [["Valeur actuelle nette", "Net present value"], ["Un euro reçu dans dix ans vaut moins qu'un euro d'aujourd'hui. La VAN ramène toutes les recettes futures à leur valeur présente, puis retranche l'investissement. C'est pourquoi un retard de permis peut condamner un bon gisement.", "A euro received in ten years is worth less than a euro today. NPV brings all future income back to its present value, then subtracts the investment. This is why a permitting delay can kill a good deposit."]],
+    [["Valeur de l'information", "Value of information"], ["Un levé sismique ou un sondage de plus n'a d'intérêt que s'il peut changer la décision. S'il coûte moins que l'erreur qu'il évite en moyenne, on le fait. Sinon, on décide tout de suite.", "One more seismic survey or borehole is only worth it if it could change the decision. If it costs less than the mistake it avoids on average, do it. Otherwise, decide now."]],
+    [["Courbe de coûts", "Cost curve"], ["On classe les producteurs du moins cher au plus cher. Quand le prix baisse, les derniers ferment en premier. Un gisement riche ou facile d'accès survit aux creux du marché.", "Producers are ranked from cheapest to most expensive. When prices fall, those at the end close first. A rich or accessible deposit survives market lows."]],
+    [["Cycle des matières premières", "Commodity cycle"], ["Un prix élevé lance des projets, mais une mine met souvent plus de dix ans à ouvrir. Quand la production arrive, elle peut dépasser la demande et faire chuter le prix. Le recrutement des géologues suit ces vagues.", "High prices launch projects, but a mine often takes over ten years to open. When output arrives it can exceed demand and push prices down. Hiring of geologists follows these waves."]],
+    [["Sous-produit", "By-product"], ["Le cobalt vient surtout de mines de cuivre ou de nickel, l'indium du zinc. Leur offre dépend donc du métal principal, et une hausse de leur propre prix suffit rarement à augmenter la production.", "Cobalt mostly comes from copper or nickel mines, indium from zinc. Their supply depends on the main metal, and a rise in their own price is rarely enough to increase output."]],
+    [["Coût de fermeture", "Closure cost"], ["Remettre un site en état se paie quand il ne rapporte plus rien. L'exploitant doit donc constituer des garanties financières dès l'ouverture, et ce coût entre dans le calcul de rentabilité.", "Restoring a site has to be paid for once it no longer earns anything. Operators must set aside financial guarantees from the start, and this cost is part of the profitability calculation."]],
+  ],
 };

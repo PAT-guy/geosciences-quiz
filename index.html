@@ -47,6 +47,7 @@
       <div class="sb-label">S'exercer</div>
       <button class="nb" id="nb-exercices" onclick="go('exercices');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg><span class="nb-lbl">Exercices</span></button>
       <button class="nb" id="nb-seismic"   onclick="go('seismic');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-seismic"/></svg><span class="nb-lbl">Analyse sismique</span></button>
+      <button class="nb" id="nb-games"     onclick="go('games');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-game"/></svg><span class="nb-lbl">Jeux</span></button>
       <button class="nb" id="nb-exam"      onclick="go('exam');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-exam"/></svg><span class="nb-lbl">Mode examen</span></button>
       <button class="nb" id="nb-flash"     onclick="go('flash');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-cards"/></svg><span class="nb-lbl">Flashcards</span></button>
       <button class="nb" id="nb-errors"    onclick="go('errors');closeSB()"><svg class="ico" aria-hidden="true"><use href="#i-errors"/></svg><span class="nb-lbl">Mes erreurs</span></button>
@@ -214,12 +215,13 @@
     <div class="intent-card" id="ic-exercer" onclick="toggleIntent('exercer')" role="button" tabindex="0" aria-expanded="false" aria-controls="ia-exercer" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleIntent('exercer')}">
       <div class="intent-card-hdr">
         <span class="intent-icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span>
-        <div><div class="intent-name">S'exercer et se tester</div><div class="intent-desc">Exercices, flashcards, erreurs, examen</div></div>
+        <div><div class="intent-name">S'exercer et se tester</div><div class="intent-desc">Exercices, jeux, flashcards, examen</div></div>
         <span class="intent-chevron">›</span>
       </div>
       <div class="intent-actions" id="ia-exercer">
         <button class="ia-btn" onclick="go('exercices');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></span><span>Exercices</span></button>
         <button class="ia-btn" onclick="go('seismic');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-seismic"/></svg></span><span>Analyse sismique</span></button>
+        <button class="ia-btn" onclick="go('games');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-game"/></svg></span><span>Jeux de géosciences</span><small>3</small></button>
         <button class="ia-btn" onclick="go('flash');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-cards"/></svg></span><span>Flashcards</span></button>
         <button class="ia-btn" onclick="go('errors');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-errors"/></svg></span><span>Mes erreurs</span></button>
         <button class="ia-btn" onclick="go('exam');if(event)event.stopPropagation()"><span class="ia-icon"><svg class="ico" aria-hidden="true"><use href="#i-exam"/></svg></span><span>Mode examen</span></button>
@@ -534,7 +536,8 @@
 <div id="career-modal" role="dialog" aria-modal="true" aria-label="Détails du métier" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9999;align-items:center;justify-content:center;padding:20px" onclick="if(event.target===this)closeCareerModal()"><div id="career-modal-box" style="background:var(--paper);max-width:540px;width:100%;max-height:85vh;overflow-y:auto;padding:20px;border-radius:14px"></div></div>
 
   <div id="s-career-quiz" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg> Quiz d'orientation</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:12px"><span id="orientation-count">28</span> <span>questions, puis six métiers à explorer et la raison de chaque proposition.</span></p><div style="background:var(--cream);border-radius:10px;padding:12px 16px;font-size:.8rem;color:var(--muted);margin-bottom:16px;line-height:1.6"><strong style="color:var(--ink)">À savoir</strong> <span>Ce quiz aide à réfléchir, ce n'est pas un test psychométrique validé. Les profils des métiers sont des estimations. Pour décider, parles-en à un conseiller ou à l'équipe pédagogique d'UniLaSalle.</span></div><div id="career-quiz-area"></div></div>
-  <div id="s-economy" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-economy"/></svg> Économie</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:16px">Chiffres clés des 7 filières géoscientifiques.</p><div id="economy-content"></div></div>
+  <div id="s-games" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-game"/></svg> Jeux de géosciences</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:16px">Trois jeux gratuits pour décider comme un géologue : explorer, reconnaître un site, ouvrir une mine.</p><div id="games-content"></div></div>
+  <div id="s-economy" style="display:none"><button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-economy"/></svg> Économie</h2><p style="font-size:.87rem;color:var(--muted);margin-bottom:16px">Comment chaque filière gagne sa vie, avec des chiffres sourcés et trois simulateurs de décision.</p><div id="economy-content"></div></div>
   <div id="s-map" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">🗺</div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Carte des gisements</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement, à valider avec l'équipe pédagogique d'UniLaSalle Beauvais.</p></div></div>
   <div id="s-schemas" style="display:none"><div style="text-align:center;padding:48px 20px"><div style="font-size:2.5rem;margin-bottom:12px">📐</div><div style="font-family:var(--serif);font-size:1.3rem;margin-bottom:12px">Schémas de cours</div><p style="font-size:.87rem;color:var(--muted);max-width:360px;margin:0 auto;line-height:1.65">Section en cours de développement — les schémas de cours seront ajoutés après validation par les enseignants de géosciences d'UniLaSalle Beauvais.</p></div></div>
   <div id="s-about" style="display:none">
@@ -640,6 +643,7 @@
 <script src="data/assoc.js"></script>
 <script src="data/terrain.js"></script>
 <script src="data/economy.js"></script>
+<script src="data/jeux.js"></script>
 <script type="text/plain" data-pack="en" data-src="langues/en/ui_dict.js"></script>
 <script type="text/plain" data-pack="en" data-src="langues/en/gisements.js"></script>
 <script type="text/plain" data-pack="en" data-src="langues/en/themes.js"></script>
@@ -659,8 +663,6 @@
 <script type="text/plain" data-pack="en" data-src="langues/en/assoc.js"></script>
 <script type="text/plain" data-pack="fiches-en" data-src="langues/en/fiches.js"></script>
 <script type="text/plain" data-pack="en" data-src="langues/en/tools.js"></script>
-<script type="text/plain" data-pack="en" data-src="langues/en/sectors.js"></script>
-<script type="text/plain" data-pack="en" data-src="langues/en/chiffres.js"></script>
 <script type="text/plain" data-pack="en" data-src="langues/en/biblio_struct.js"></script>
 <script type="text/plain" data-pack="fiches-en" data-src="langues/en/fiches_v2.js"></script>
 <script type="text/plain" data-pack="fiches-en" data-src="langues/en/liens_cours.js"></script>
@@ -712,6 +714,7 @@
 <script src="js/stratigraphie.js"></script>
 <script src="js/orientation.js"></script>
 <script src="js/modules.js"></script>
+<script src="js/jeux.js"></script>
 <script src="js/economie.js"></script>
 <script src="js/metiers.js"></script>
 <script src="js/atlas.js"></script>
