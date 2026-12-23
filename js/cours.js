@@ -31,7 +31,8 @@ function renderFiche(container, tid, lvl) {
 </div>
 <div class="fiche-body open">
 <details class="guide" open><summary>${guideTitle()}</summary>${guideBody(tid)}</details>
-${content}</div>
+${content}
+<button type="button" class="btn-s" onclick="goThemeCareers(${t.id})">${svgIcon("career")} ${themeCareersLabel(t.id)}</button></div>
 </div>`;
   setTimeout(function () {
     linkifyGlossary(container);

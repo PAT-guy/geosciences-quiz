@@ -703,6 +703,13 @@ const CAREER_MATCH = {
       };
     }).sort((a, b) => a.dist - b.dist);
   },
+  // Un seul métier par groupe de fiches presque identiques.
+  top(values) {
+    const seen = new Set();
+    return this.rank(values)
+      .filter(({ career }) => !seen.has(career.id) && careerGroup(career.id).forEach((id) => seen.add(id)) === undefined)
+      .slice(0, 6);
+  },
 };
 let _careerPicks = [];
 function startCareerQuiz() {
@@ -814,8 +821,7 @@ ${dims
 <p class="orient-scale">${T.scale}</p>
 <div class="orient-title">${T.jobs}</div>
 <div class="orient-jobs">
-${CAREER_MATCH.rank(values)
-  .slice(0, 6)
+${CAREER_MATCH.top(values)
   .sort((a, b) => b.agree - a.agree)
   .map((m) => {
     const c = m.career;

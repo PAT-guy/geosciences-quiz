@@ -372,6 +372,7 @@ function renderResultButtons(pct) {
   }
   if (tid < 0 && mode === "micro") steps.push([en ? "3 more questions" : "3 autres questions", startMicroQuiz, "express"]);
   if (tid < 0 && mode === "express") steps.push([en ? "Another round" : "Une autre série", startExpress, "express"]);
+  if (tid >= 0) steps.push([themeCareersLabel(tid), () => goThemeCareers(tid), "career"]);
   steps.push([en ? "Home" : "Accueil", () => go("home"), "home"]);
   document.getElementById("r-btns").replaceChildren(
     ...steps.map(([label, action, icon], i) => {

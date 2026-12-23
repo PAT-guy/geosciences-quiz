@@ -22,112 +22,179 @@ function careerColor(c) {
   const fr = (window.CAREERS_FR || CAREERS).find((x) => x.id === c.id);
   return DOMAIN_COLORS[fr.domain];
 }
+function careerStudy(id) {
+  return Object.keys(CAREER_STUDY).find((level) => CAREER_STUDY[level].includes(id)) ?? "bac5";
+}
+function careerGroup(id) {
+  return CAREER_GROUPS.find((group) => group.includes(id)) ?? [id];
+}
+// D'abord les fiches du même groupe, puis thèmes communs et profil ressemblant.
+function careerNeighbours(c, count = 4) {
+  const group = careerGroup(c.id);
+  const far = (o) => {
+    const gap = Math.hypot(...Object.keys(c.profile).map((k) => c.profile[k] - o.profile[k]));
+    const shared = CAREER_THEMES[c.id].filter((t) => CAREER_THEMES[o.id].includes(t)).length;
+    return gap / 4 - 1.2 * shared - (o.domain === c.domain ? 0.5 : 0) - (group.includes(o.id) ? 100 : 0);
+  };
+  return CAREERS.filter((o) => o !== c)
+    .map((o) => [far(o), o])
+    .sort((a, b) => a[0] - b[0])
+    .slice(0, count)
+    .map(([, o]) => o);
+}
+const _careerPick = { study: "", type: "", theme: "" };
+function careersForTheme(tid) {
+  return CAREERS.filter((c) => CAREER_THEMES[c.id].includes(tid));
+}
+// Bouton « métiers liés » des fiches de cours et des résultats de quiz.
+function themeCareersLabel(tid) {
+  const n = careersForTheme(tid).length;
+  return state.lang === "en" ? `Related careers (${n})` : `Métiers liés (${n})`;
+}
+function goThemeCareers(tid) {
+  _careerFilter = "all";
+  _careerSearch = "";
+  Object.assign(_careerPick, { study: "", type: "", theme: String(tid) });
+  go("careers");
+}
+function resetCareerFilters() {
+  _careerFilter = "all";
+  _careerSearch = "";
+  Object.assign(_careerPick, { study: "", type: "", theme: "" });
+  renderCareers();
+}
 function renderCareers() {
   const el = document.getElementById("careers-content");
-  if (!el) return;
-  const T =
-    state.lang === "en"
-      ? {
-          search: "🔍 Search a career…",
-          all: "All",
-          none: "No results.",
-          view: "View career sheet: ",
-          one: " career",
-          many: " careers",
-        }
-      : {
-          search: "🔍 Rechercher un métier…",
-          all: "Tous",
-          none: "Aucun résultat.",
-          view: "Voir la fiche métier : ",
-          one: " métier",
-          many: " métiers",
-        };
+  const en = state.lang === "en";
+  const T = en
+    ? { search: "🔍 Search a career…", all: "All", none: "No career matches these filters.", view: "View career sheet: ", count: (n) => `${n} career${n > 1 ? "s" : ""}`, near: "Similar sheets", reset: "Clear filters" }
+    : { search: "🔍 Rechercher un métier…", all: "Tous", none: "Aucun métier ne correspond à ces filtres.", view: "Voir la fiche métier : ", count: (n) => `${n} métier${n > 1 ? "s" : ""}`, near: "Fiches proches", reset: "Effacer les filtres" };
   const domains = [...new Set(CAREERS.map((c) => c.domain))].sort();
   // Un filtre choisi dans l'autre langue ne correspond plus à aucun domaine.
   if (!domains.includes(_careerFilter)) _careerFilter = "all";
-  if (!document.getElementById("career-search")) {
-    el.innerHTML = `
-<div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap;align-items:center">
-<input id="career-search" type="text" placeholder="${T.search}"
-autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
-style="padding:8px 12px;border:1px solid var(--border);background:var(--card-bg);font-family:inherit;font-size:.87rem;flex:1;min-width:180px;max-width:280px">
-<span id="career-count" style="font-size:.8rem;color:var(--muted)"></span>
-</div>
-<div id="career-filters" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px"></div>
-<div id="career-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px"></div>`;
-    document
-      .getElementById("career-search")
-      .addEventListener("input", function () {
-        _careerSearch = this.value;
-        _updateCareers();
-      });
-  }
-  const inp = document.getElementById("career-search");
-  if (inp) {
-    inp.placeholder = T.search;
-    if (inp !== document.activeElement) inp.value = _careerSearch;
-  }
-  _updateCareers();
-  function _updateCareers() {
-    const srch2 = _careerSearch.toLowerCase();
-    const filtered2 = CAREERS.filter((c) => {
-      const domOk = _careerFilter === "all" || c.domain === _careerFilter;
-      const txtOk =
-        !srch2 ||
-        c.title.toLowerCase().includes(srch2) ||
-        c.domain.toLowerCase().includes(srch2) ||
-        (c.role || "").toLowerCase().includes(srch2);
-      return domOk && txtOk;
-    });
-    const cnt = document.getElementById("career-count");
-    if (cnt)
-      cnt.textContent =
-        filtered2.length +
-        (state.lang === "en"
-          ? filtered2.length > 1
-            ? T.many
-            : T.one
-          : " métier" + (filtered2.length > 1 ? "s" : ""));
-    const flt = document.getElementById("career-filters");
-    if (flt) {
-      flt.innerHTML = `<button class="chip${_careerFilter === "all" ? " on" : ""}" onclick="_careerFilter='all';renderCareers()">
-${T.all} (${CAREERS.length})</button>
-${domains
+  const tag = (key) => CAREER_TAGS[key][en ? 2 : 1];
+  const selects = [
+    ["study", en ? "Minimum education" : "Études minimales", [
+      ["court", en ? "Below bac+5 (from vocational training)" : "Avant bac+5 (dès la formation pro)"],
+      ["bac5", en ? "Bac+5 (Master's degree)" : "Bac+5"],
+      ["doctorat", en ? "PhD" : "Doctorat"],
+    ]],
+    ["type", en ? "Setting" : "Cadre", ["terrain", "bureau", "labo", "mixte"].map((k) => [k, tag(k)])],
+    ["theme", en ? "Quiz theme" : "Thème de quiz", THEMES.map((t) => [t.id, t.name])],
+  ];
+  el.innerHTML = `
+<div class="career-tools">
+<input id="career-search" type="text" placeholder="${T.search}" aria-label="${T.search.slice(3)}"
+autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+${selects
   .map(
-    (d) => `
-<button class="chip${_careerFilter === d ? " on" : ""}" onclick="_careerFilter='${d.replace(/'/g, "\\'")}';renderCareers()">
-${d} (${CAREERS.filter((c) => c.domain === d).length})</button>`,
+    ([key, label, options]) => `<label>${label}
+<select id="career-${key}"><option value="">${key === "study" && !en ? "Toutes" : T.all}</option>${options.map(([value, text]) => `<option value="${value}">${text}</option>`).join("")}</select></label>`,
   )
-  .join("")}`;
-    }
-    // Grille de résultats uniquement
-    const grid = document.getElementById("career-grid");
-    if (grid) {
-      grid.innerHTML =
-        filtered2.length === 0
-          ? `<p style="color:var(--muted);font-style:italic">${T.none}</p>`
-          : filtered2
-              .map((c) => {
-                return `<div onclick="showCareer('${c.id}')" role="button" tabindex="0" aria-label="${T.view}${c.title}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();showCareer('${c.id}')}"
-class="card" style="cursor:pointer">
-<div style="display:flex;align-items:flex-start;gap:10px;margin-bottom:10px">
-<span style="font-size:1.5rem;flex-shrink:0">${c.icon}</span>
-<div style="flex:1;min-width:0">
-<div style="font-family:var(--serif);font-weight:700;font-size:.95rem;color:var(--ink);margin-bottom:2px">${c.title}</div>
-<div style="font-size:.75rem;color:var(--muted)">${c.domain}</div>
+  .join("")}
 </div>
-</div>
-<div style="font-size:.8rem;color:var(--muted);margin-bottom:4px">💰 ${c.salary}</div>
-<div style="font-size:.8rem;color:var(--muted);margin-bottom:10px">📍 ${(c.location || "").split(",").slice(0, 3).join(", ")}</div>
-<div style="display:flex;gap:5px;flex-wrap:wrap">
-${careerTags(c)}
-</div>
-</div>`;
-              })
-              .join("");
-    }
+<div id="career-filters" class="career-chips"></div>
+<p class="career-status"><span id="career-count" role="status"></span> <button type="button" id="career-reset" class="career-link" onclick="resetCareerFilters()">${T.reset}</button></p>
+<div id="career-grid"></div>`;
+  const search = document.getElementById("career-search");
+  search.value = _careerSearch;
+  search.oninput = () => {
+    _careerSearch = search.value;
+    update();
+  };
+  for (const [key] of selects) {
+    const select = document.getElementById("career-" + key);
+    select.value = _careerPick[key];
+    select.onchange = () => {
+      _careerPick[key] = select.value;
+      update();
+    };
   }
+  update();
+  function update() {
+    const words = _careerSearch.trim().toLowerCase();
+    const { study, type, theme } = _careerPick;
+    // Tout sauf le domaine : chaque pastille annonce ce qu'elle donnerait.
+    const base = CAREERS.filter(
+      (c) =>
+        (!study || careerStudy(c.id) === study) &&
+        (!type || c.type === type) &&
+        (!theme || CAREER_THEMES[c.id].includes(+theme)) &&
+        [c.title, c.domain, c.role].some((text) => text.toLowerCase().includes(words)),
+    );
+    const found = base.filter((c) => _careerFilter === "all" || c.domain === _careerFilter);
+    document.getElementById("career-count").textContent = T.count(found.length);
+    document.getElementById("career-reset").hidden = !(words || study || type || theme || _careerFilter !== "all");
+    const chips = document.getElementById("career-filters");
+    chips.replaceChildren(
+      ...["all", ...domains].map((d) => {
+        const chip = document.createElement("button");
+        const n = d === "all" ? base.length : base.filter((c) => c.domain === d).length;
+        chip.className = "chip" + (d === _careerFilter ? " on" : "");
+        chip.textContent = `${d === "all" ? T.all : d} (${n})`;
+        // Un domaine vide encombrerait la liste, sauf s'il est déjà choisi.
+        chip.hidden = !n && d !== _careerFilter;
+        chip.onclick = () => {
+          _careerFilter = d;
+          update();
+          document.querySelector("#career-filters .on").focus();
+        };
+        return chip;
+      }),
+    );
+    const cards = found.filter((c) => found.find((o) => careerGroup(c.id).includes(o.id)) === c);
+    document.getElementById("career-grid").innerHTML = cards.length
+      ? cards
+          .map((c) => {
+            const near = found.filter((o) => o !== c && careerGroup(c.id).includes(o.id));
+            return `<div class="card career-card">
+<button type="button" class="career-open" onclick="showCareer('${c.id}')" aria-label="${T.view}${c.title}">
+<span class="career-head"><span class="orient-icon">${c.icon}</span><span><strong>${c.title}</strong><small>${c.domain}</small></span></span>
+<span>💰 ${c.salary}</span>
+<span>📍 ${c.location.split(",").slice(0, 3).join(", ")}</span>
+<span class="career-tags">${careerTags(c)}</span>
+</button>
+${near.length ? `<div class="career-near">${T.near} ${near.map((o) => `<button type="button" class="career-link" onclick="showCareer('${o.id}')">${o.title}</button>`).join("")}</div>` : ""}
+</div>`;
+          })
+          .join("")
+      : `<p class="career-near">${T.none}</p>`;
+  }
+}
+// Actions d'une fiche métier : la fenêtre se ferme, puis la page demandée s'ouvre.
+function careerThemeQuiz(tid) {
+  closeCareerModal();
+  const next = LEVELS.findIndex((_, l) => !state.progress[tid + "_" + l]?.done);
+  startTheme(tid, Math.max(0, next));
+}
+function careerThemeSheet(tid) {
+  closeCareerModal();
+  // go() recrée la liste des thèmes : choisir seulement ensuite.
+  go("fiches");
+  document.getElementById("fiche-tid").value = tid;
+  showFiche();
+}
+function careerThemesHTML(c) {
+  const en = state.lang === "en";
+  const rows = CAREER_THEMES[c.id].map((tid) => ({
+    ...THEMES[tid],
+    done: LEVELS.filter((_, l) => state.progress[tid + "_" + l]?.done).length,
+  }));
+  const next = rows.find((t) => t.done < LEVELS.length);
+  return `<div class="career-block"><h3>${en ? "Useful themes to review" : "Thèmes utiles à réviser"}</h3>
+${rows
+  .map(
+    (t) => `<div class="career-theme"><span>${svgIcon(t.icon)}</span>
+<span><strong>${t.name}</strong><small>${en ? `${t.done} of ${LEVELS.length} levels passed` : `${t.done} niveau${t.done > 1 ? "x" : ""} sur ${LEVELS.length} validé${t.done > 1 ? "s" : ""}`}${t === next ? (en ? " · start here" : " · à travailler d'abord") : ""}</small>
+<i class="career-meter"><b style="width:${(t.done / LEVELS.length) * 100}%"></b></i></span>
+<button type="button" class="btn-s" onclick="careerThemeSheet(${t.id})" aria-label="${en ? "Course sheet" : "Fiche de cours"} ${t.name}">${en ? "Sheet" : "Fiche"}</button>
+<button type="button" class="btn-p" onclick="careerThemeQuiz(${t.id})" aria-label="Quiz ${t.name}">Quiz</button></div>`,
+  )
+  .join("")}</div>
+<div class="career-block"><h3>${en ? "Related careers" : "Métiers voisins"}</h3><div class="career-chips">
+${careerNeighbours(c)
+  .map((o) => `<button type="button" class="chip" onclick="showCareer('${o.id}')">${o.title}</button>`)
+  .join("")}</div></div>`;
 }
 function showCareer(id) {
   const c = CAREERS.find((x) => x.id === id);
@@ -178,11 +245,14 @@ ${c.competences ? `<div style="margin-bottom:12px;border-radius:10px;background:
 <div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:5px;font-weight:600">🏢 ${T.who}</div>
 <div style="font-size:.87rem;color:var(--ink)">${c.entreprises}</div>
 </div>
+${careerThemesHTML(c)}
 <div style="display:flex;gap:6px;flex-wrap:wrap;border-top:1px solid var(--lt-border);padding-top:10px">
 ${careerTags(c)}
 </div>
 </div>`;
-  window._careerModalOpener = document.activeElement;
+  // D'une fiche à sa voisine, garder l'élément qui a ouvert la première.
+  if (modal.style.display === "none") window._careerModalOpener = document.activeElement;
+  box.scrollTop = 0;
   modal.style.display = "flex";
   const closeBtn = box.querySelector("button");
   if (closeBtn) closeBtn.focus();

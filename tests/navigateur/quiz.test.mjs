@@ -777,7 +777,7 @@ test("orientation : les réponses proches d'un métier le font ressortir, sans p
         const far = q.opts.map((o) => q.dims.reduce((s, d, j) => s + (o.scores[j] - c.profile[d]) ** 2, 0));
         return far.indexOf(Math.min(...far));
       });
-      if (CAREER_MATCH.rank(CAREER_MATCH.profile(picks)).slice(0, 6).some((m) => m.career === c)) hits++;
+      if (CAREER_MATCH.top(CAREER_MATCH.profile(picks)).some((m) => careerGroup(c.id).includes(m.career.id))) hits++;
     }
     return { hits, total: CAREERS.length };
   });
@@ -793,4 +793,55 @@ test("orientation : les réponses proches d'un métier le font ressortir, sans p
   assert.match(await area.textContent(), /critères sur 8 concordent/);
   await area.locator('.orient-jobs button').first().click();
   assert.equal(await page.locator('#career-modal').isVisible(), true);
+});
+
+test('métiers : chaque fiche mène à des thèmes, et chaque thème à des métiers', async (t) => {
+  const { page } = await open(t, { saved: { progress: { '5_0': { tid: 5, lvl: 0, score: 9, total: 10, done: true } } } });
+  const problems = await page.evaluate(() => {
+    const ids = CAREERS.map((c) => c.id);
+    const linked = Object.keys(CAREER_THEMES);
+    const grouped = CAREER_GROUPS.flat();
+    return [
+      ...ids.filter((id) => !CAREER_THEMES[id]?.length || CAREER_THEMES[id].some((tid) => !THEMES[tid])),
+      ...[...linked, ...grouped, ...Object.values(CAREER_STUDY).flat()].filter((id) => !ids.includes(id)),
+      ...grouped.filter((id, i) => grouped.indexOf(id) !== i),
+      ...THEMES.filter((th) => careersForTheme(th.id).length < 2).map((th) => th.name),
+      ...COURSES_IDS().filter((id) => !(id in COURSE_THEME_MAP)),
+    ];
+    function COURSES_IDS() { return ['sedimentologie', 'geologie-structurale']; }
+  });
+  assert.deepEqual(problems, []);
+  await page.evaluate(() => { go('careers'); showCareer('hydrogeologue'); });
+  const box = page.locator('#career-modal-box');
+  assert.match(await box.textContent(), /1 niveau sur 5 validé/);
+  await box.locator('.career-block .chip').first().click();
+  assert.doesNotMatch(await box.locator('div').first().textContent(), /undefined/);
+  await page.evaluate(() => showCareer('hydrogeologue'));
+  await box.getByRole('button', { name: 'Quiz Hydrogéologie' }).click();
+  assert.deepEqual(await page.evaluate(() => [state.cur.tid, state.cur.lvl]), [5, 1]);
+  assert.equal(await page.locator('#career-modal').isVisible(), false);
+  await page.evaluate(() => { showCareer('hydrogeologue'); careerThemeSheet(5); });
+  await page.locator('#fiches-list').getByRole('button', { name: /Métiers liés/ }).click();
+  assert.equal(await page.locator('#career-theme').inputValue(), '5');
+});
+
+test('métiers : les filtres se combinent, se vident et suivent la langue', async (t) => {
+  const { page } = await open(t, { lang: 'en' });
+  await page.waitForFunction(() => state.lang === 'en');
+  await page.evaluate(() => go('careers'));
+  await page.locator('#career-study').selectOption('court');
+  await page.locator('#career-type').selectOption('labo');
+  assert.equal(await page.locator('#career-count').textContent(), '1 career');
+  await page.locator('#career-type').selectOption('');
+  assert.equal(await page.locator('#career-count').textContent(), '13 careers');
+  // Foreur d'eau et technicien de forage d'eau : une carte, deux fiches ouvrables.
+  await page.locator('#career-search').fill('water');
+  const card = page.locator('.career-card', { hasText: 'Water Well Driller' });
+  assert.equal(await card.locator('.career-near button').textContent(), 'Water Drilling Technician');
+  await page.evaluate(() => setLanguage('fr'));
+  assert.equal(await page.locator('#career-study').inputValue(), 'court');
+  await page.locator('#career-search').fill('zzz');
+  assert.match(await page.locator('#career-grid').textContent(), /Aucun métier/);
+  await page.locator('#career-reset').click();
+  assert.equal(await page.locator('#career-count').textContent(), '149 métiers');
 });
