@@ -1,135 +1,154 @@
+// Calculs des trois simulateurs. Montants en millions, sauf la teneur de coupure.
+const ECO_CALC = {
+  // Recettes annuelles constantes, à partir de l'année qui suit le délai.
+  npv({ invest, flow, years, delay, rate }) {
+    let total = -invest;
+    for (let y = 1; y <= years; y++) total += flow / (1 + rate / 100) ** (delay + y);
+    return total;
+  },
+  // gain : valeur d'une découverte, coût du puits non déduit.
+  emv: ({ chance, gain, well }) => (chance / 100) * gain - well,
+  // Teneur en % pour laquelle le métal récupéré paie juste le traitement.
+  cutoff: ({ cost, price, recovery }) => (100 * cost) / (price * (recovery / 100)),
+};
+// Réglages : [identifiant, valeur, minimum, maximum, pas, unité, français, anglais]
+const ECO_SIMS = [
+  {
+    id: "npv",
+    name: ["Rentabilité d'un projet", "Project profitability"],
+    help: ["Augmente seulement le délai avant production et regarde la VAN.", "Increase only the delay before production and watch the NPV."],
+    inputs: [
+      ["invest", 500, 50, 2000, 50, "M€", "Investissement", "Investment"],
+      ["flow", 90, 10, 400, 10, "M€", "Recette nette par an", "Net income per year"],
+      ["years", 12, 3, 40, 1, ["ans", "years"], "Durée de production", "Production life"],
+      ["delay", 3, 0, 15, 1, ["ans", "years"], "Délai avant production", "Delay before production"],
+      ["rate", 8, 0, 15, 1, "%", "Taux d'actualisation", "Discount rate"],
+    ],
+    result(v, en) {
+      const x = ECO_CALC.npv(v);
+      return [
+        `${en ? "NPV" : "VAN"} : ${ecoNumber(x, 0)} M€`,
+        x > 0
+          ? en ? "The project creates value at this rate." : "Le projet crée de la valeur à ce taux."
+          : en ? "The project loses value at this rate, even if it earns back its cost in plain euros." : "Le projet perd de la valeur à ce taux, même s'il rembourse sa mise en euros courants.",
+        x > 0,
+      ];
+    },
+  },
+  {
+    id: "emv",
+    name: ["Forer ou renoncer", "Drill or walk away"],
+    help: ["La chance de succès est le chiffre que l'équipe de géologie doit défendre.", "The chance of success is the figure the geology team has to defend."],
+    inputs: [
+      ["chance", 20, 1, 100, 1, "%", "Chance de succès", "Chance of success"],
+      ["gain", 400, 20, 2000, 20, "M€", "Valeur d'une découverte", "Value of a discovery"],
+      ["well", 60, 1, 200, 1, "M€", "Coût du puits", "Well cost"],
+    ],
+    result(v, en) {
+      const x = ECO_CALC.emv(v);
+      const limit = ecoNumber((100 * v.well) / v.gain, 1);
+      return [
+        `${en ? "Expected value" : "Valeur espérée"} : ${ecoNumber(x, 1)} M€`,
+        v.well >= v.gain
+          ? en ? "The well costs as much as a discovery is worth: no chance of success can justify it." : "Le puits coûte autant que vaut une découverte : aucune chance de succès ne le justifie."
+          : en ? `Drilling pays on average above ${limit}% chance of success. A single well can still be dry.` : `Forer est rentable en moyenne au-dessus de ${limit} % de chance de succès. Un puits isolé peut rester sec.`,
+        x > 0,
+      ];
+    },
+  },
+  {
+    id: "cutoff",
+    name: ["Minerai ou stérile", "Ore or waste"],
+    help: ["Fais baisser le cours : une partie du minerai redevient du stérile.", "Lower the price: part of the ore becomes waste again."],
+    inputs: [
+      ["cost", 20, 5, 100, 1, "€/t", "Coût par tonne de roche traitée", "Cost per tonne of rock processed"],
+      ["price", 9000, 2000, 15000, 100, "€/t", "Cours du cuivre", "Copper price"],
+      ["recovery", 88, 40, 98, 1, "%", "Métal récupéré à l'usine", "Metal recovered at the plant"],
+      ["grade", 0.4, 0.05, 2, 0.05, "%", "Teneur du bloc", "Grade of the block"],
+    ],
+    result(v, en) {
+      const x = ECO_CALC.cutoff(v);
+      const ore = v.grade >= x;
+      return [
+        `${en ? "Cut-off grade" : "Teneur de coupure"} : ${ecoNumber(x, 2)} % Cu`,
+        ore
+          ? en ? "This block is ore: it pays for its own processing." : "Ce bloc est du minerai : il paie son traitement."
+          : en ? "This block is waste: processing it would lose money." : "Ce bloc est du stérile : le traiter ferait perdre de l'argent.",
+        ore,
+      ];
+    },
+  },
+];
+function ecoNumber(x, digits) {
+  // Évite d'afficher « -0 ».
+  const rounded = Number(x.toFixed(digits)) || 0;
+  return rounded.toLocaleString(state.lang === "en" ? "en-GB" : "fr-FR", { maximumFractionDigits: digits });
+}
+function ecoFigures(list) {
+  const at = state.lang === "en" ? 1 : 0;
+  return `<ul class="eco-figures">${list
+    .map(([value, label, src]) => {
+      const [name, url] = ECONOMY.sources[src];
+      return `<li><b>${value[at]}</b><span>${label[at]} <a href="${url}" target="_blank" rel="noopener">${name}</a></span></li>`;
+    })
+    .join("")}</ul>`;
+}
+function ecoSimulate(id) {
+  const sim = ECO_SIMS.find((s) => s.id === id);
+  const en = state.lang === "en";
+  const values = {};
+  for (const [key, , , , , unit] of sim.inputs) {
+    const input = document.getElementById(`eco-${id}-${key}`);
+    values[key] = Number(input.value);
+    const text = `${ecoNumber(values[key], 2)} ${Array.isArray(unit) ? unit[en ? 1 : 0] : unit}`;
+    input.previousElementSibling.lastElementChild.textContent = text;
+    input.setAttribute("aria-valuetext", text);
+  }
+  const [title, note, good] = sim.result(values, en);
+  const out = document.getElementById(`eco-${id}-out`);
+  out.className = "eco-out " + (good ? "good" : "bad");
+  out.innerHTML = `<b>${en ? title.replace(" : ", ": ").replace(" % Cu", "% Cu") : title}</b><span>${note}</span>`;
+}
 function renderEconomy() {
   const el = document.getElementById("economy-content");
   if (!el) return;
-  const _EN = state.lang === "en";
-  const SECTORS_FR = [
-    {
-      icon: "🛢",
-      name: "Hydrocarbures & Énergie",
-      emplois: "~18 000 en France (TotalEnergies, CGG, SLB, IFPEN)",
-      salaire: "42–120 k€/an selon expérience et mobilité internationale",
-      marche:
-        "Marché mondial ~2 500 Md$ (2023). Transition énergétique : baisse des investissements upstream de 30% depuis 2014, mais maintien des besoins en géoscientifiques pour CCS, géothermie profonde et monitoring.",
-      tendance:
-        "↘ upstream conventionnel · ↗ CCS, géothermie EGS, H₂ souterrain",
-      color: "#b87020",
-    },
-    {
-      icon: "⛏",
-      name: "Mines & Ressources minérales",
-      emplois:
-        "~8 000 en France · Marché mondial en forte croissance (minerais critiques)",
-      salaire:
-        "38–90 k€ France · 60–160 k€ international (Canada, Australie, Afrique)",
-      marche:
-        "Demande en Li, Co, Ni, Cu, REE multipliée par 3 à 6 d'ici 2040 (AIE NZE). Investissements exploration mondiaux : ~12 Md$ en 2023, en hausse de 15%/an.",
-      tendance:
-        "↗ minerais critiques (Li, Co, REE) · ↗ réhabilitation sites anciens · ↗ mines urbaines",
-      color: "#5c3d1e",
-    },
-    {
-      icon: "💧",
-      name: "Eau & Environnement",
-      emplois:
-        "~25 000 en France (BRGM, agences, BE environnement, collectivités)",
-      salaire: "30–65 k€/an — secteur public dominant, salaires modérés",
-      marche:
-        "~8 Md€/an en France (études, surveillance, dépollution). Stress hydrique et PFAS : +20% de projets hydrochimie attendus d'ici 2030. Marché global eau : 1 000 Md$/an.",
-      tendance:
-        "↗ stress hydrique · ↗ PFAS / SSP · ↗ gestion quantitative des nappes · ↗ adaptation climatique",
-      color: "#2c6e8a",
-    },
-    {
-      icon: "🏗",
-      name: "Géotechnique & BTP",
-      emplois:
-        "~30 000 en France (BE géotechnique, laboratoires, maîtrise d'ouvrage)",
-      salaire:
-        "32–75 k€/an — marché soutenu par la construction et les infrastructures",
-      marche:
-        "Grand Paris Express, tunnels alpins, éoliennes offshore : investissements >100 Md€ d'infrastructure sur 10 ans générant une demande structurelle en géotechniciens. NF P 94-500 obligatoire depuis 2006.",
-      tendance:
-        "↗ ouvrages souterrains · ↗ éoliennes offshore · ↗ résilience climatique · ↗ RGA (sécheresses)",
-      color: "#4a7c59",
-    },
-    {
-      icon: "🌍",
-      name: "Cartographie & SIG",
-      emplois: "~12 000 en France (IGN, BRGM, collectivités, entreprises tech)",
-      salaire:
-        "32–65 k€/an — forte demande en profils géomatique + data science",
-      marche:
-        "Marché SIG mondial : 14 Md$ en 2023, +12%/an. Télédétection et IA géospatiale : croissance rapide (Google Earth Engine, Copernicus, Sentinel). Le géomaticien devient un data scientist géospatial.",
-      tendance:
-        "↗ IA géospatiale · ↗ données Copernicus · ↗ jumeaux numériques territoriaux · ↗ cloud GIS",
-      color: "#7a5c9e",
-    },
-    {
-      icon: "🔬",
-      name: "Recherche & Enseignement",
-      emplois: "~8 000 (MCF, CR CNRS, IR, post-docs, ingénieurs de recherche)",
-      salaire:
-        "28–70 k€/an selon grade — salaires inférieurs au privé, stabilité élevée",
-      marche:
-        "Financement ANR : ~900 M€/an, taux de succès ~15%. ERC : 1 500 projets/an en Europe. Compétition internationale intense. Postes MCF : ~500–700 publiés/an en France toutes disciplines.",
-      tendance:
-        "↗ géosciences climatiques · ↗ planétologie · = postes stables limités · ↘ chimie analytique classique",
-      color: "#8b1a1a",
-    },
-    {
-      icon: "🌋",
-      name: "Risques & Sécurité civile",
-      emplois: "~5 000 (BRGM, Cerema, DDT, DREAL, collectivités, assurances)",
-      salaire: "30–65 k€/an — secteur majoritairement public",
-      marche:
-        "PPRn : 12 000 plans approuvés en France, 5 000 en cours. Changement climatique : +50% de sinistres naturels attendus d'ici 2050 (référence CCR/France Assureurs). Marché de la modélisation catastrophe naturelle (Cat Nat) : 1 à 2 Md$/an mondial.",
-      tendance:
-        "↗ risques climatiques · ↗ Cat Nat assurances · ↗ aléa sismique nucléaire · ↗ glissements périurbains",
-      color: "#c0392b",
-    },
-  ];
-  const CHIFFRES_FR = [
-    { v: "~110 000", l: "géoscientifiques en France (tous secteurs)" },
-    { v: "3 à 6×", l: "hausse demande minerais critiques d'ici 2040 (AIE)" },
-    { v: "~35 k€", l: "salaire médian débutant Bac+5 géosciences en France" },
-    { v: "95%", l: "taux d'emploi à 6 mois post-master géosciences (GEMAS)" },
-    { v: "+12%/an", l: "croissance marché SIG & télédétection mondial" },
-    { v: "~15%", l: "taux de succès dossiers ANR (recherche publique)" },
-  ];
-  const SECTORS = _EN && window.SECTORS_EN ? window.SECTORS_EN : SECTORS_FR;
-  const CHIFFRES = _EN && window.CHIFFRES_EN ? window.CHIFFRES_EN : CHIFFRES_FR;
+  const en = state.lang === "en";
+  const at = en ? 1 : 0;
+  const t = (fr, english) => (en ? english : fr);
   el.innerHTML = `
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-bottom:24px">
-${CHIFFRES.map(
-  (c) => `
-<div class="card" style="text-align:center">
-<div style="font-family:var(--sans);font-size:1.3rem;color:var(--rust);font-weight:700;margin-bottom:4px">${c.v}</div>
-<div style="font-size:.8rem;color:var(--muted);line-height:1.3">${c.l}</div>
-</div>`,
-).join("")}
-</div>
-<div style="display:flex;flex-direction:column;gap:14px">
-${SECTORS.map(
-  (s) => `
-<div class="card">
-<div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">
-<span style="font-size:1.4rem">${s.icon}</span>
-<div>
-<div style="font-family:var(--serif);font-weight:700;font-size:.95rem;color:var(--ink)">${s.name}</div>
-<div style="font-size:.75rem;color:var(--muted);font-family:var(--sans);margin-top:2px">${s.tendance}</div>
-</div>
-</div>
-<div style="font-size:.8rem;color:var(--muted);margin-bottom:6px">👥 <strong>${_EN ? "Jobs:" : "Emplois :"}</strong> ${s.emplois}</div>
-<div style="font-size:.8rem;color:var(--muted);margin-bottom:8px">💰 <strong>${_EN ? "Salaries:" : "Salaires :"}</strong> ${s.salaire}</div>
-<div style="font-size:.8rem;color:var(--ink);line-height:1.5;border-top:1px solid var(--lt-border);padding-top:8px">${s.marche}</div>
-</div>`,
-).join("")}
-</div>
-<div style="margin-top:20px;padding:14px 16px;border-radius:10px;background:var(--cream);font-size:.8rem;color:var(--muted);line-height:1.6">
-${
-  _EN
-    ? '<strong style="color:var(--ink)">Sources:</strong> GEMAS (French geosciences employment survey), IEA World Energy Outlook 2023, BRGM annual report, INSEE, S&P Global Market Intelligence (mining), Esri GIS Market Report 2023. Indicative data — markets evolve rapidly.'
-    : '<strong style="color:var(--ink)">Sources :</strong> GEMAS (enquête emploi géosciences), AIE World Energy Outlook 2023, BRGM rapport annuel, INSEE, S&P Global Market Intelligence (mining), Esri GIS Market Report 2023. Données indicatives — les marchés évoluent rapidement.'
-}
-</div>`;
+${ecoFigures(ECONOMY.figures).replace("eco-figures", "eco-figures eco-top")}
+<h3 class="eco-h">${t("D'où vient l'argent, filière par filière", "Where the money comes from, sector by sector")}</h3>
+<div class="eco-sectors">${ECONOMY.sectors
+    .map(
+      (s) => `<details class="card eco-sector" id="eco-${s.id}"><summary>${svgIcon(s.icon)}<strong>${s.name[at]}</strong></summary>
+<p>${s.money[at]}</p>
+<dl><dt>${t("Ce qui fait varier l'activité", "What drives activity")}</dt><dd>${s.drivers[at]}</dd>
+<dt>${t("Ce qu'on attend du géologue", "What geologists are paid for")}</dt><dd>${s.role[at]}</dd></dl>
+${ecoFigures(s.figures)}
+<div class="career-chips">${s.themes.map((tid) => `<button type="button" class="chip" onclick="goThemeCareers(${tid})">${t("Métiers :", "Careers:")} ${THEMES[tid].name}</button>`).join("")}</div>
+${s.game ? `<p class="eco-game">${gameLink(s.game)}</p>` : ""}
+</details>`,
+    )
+    .join("")}</div>
+<h3 class="eco-h">${t("Décider avec des chiffres", "Deciding with numbers")}</h3>
+<p class="eco-note">${t("Valeurs de départ inventées pour l'exercice. Les modèles sont simplifiés : ni impôt, ni inflation, ni coût de fermeture.", "Starting values are made up for the exercise. The models are simplified: no tax, inflation or closure cost.")}</p>
+<div class="eco-sims">${ECO_SIMS.map(
+    (sim) => `<section class="card eco-sim"><h4>${sim.name[at]}</h4><p>${sim.help[at]}</p>
+${sim.inputs
+  .map(
+    ([key, value, min, max, step, , fr, english]) =>
+      `<label><span>${t(fr, english)} <output></output></span><input type="range" id="eco-${sim.id}-${key}" min="${min}" max="${max}" step="${step}" value="${value}" oninput="ecoSimulate('${sim.id}')"></label>`,
+  )
+  .join("")}
+<p id="eco-${sim.id}-out" role="status"></p></section>`,
+  ).join("")}</div>
+<h3 class="eco-h">${t("Notions à connaître", "Key ideas")}</h3>
+<div class="eco-notions">${ECONOMY.notions.map(([title, text]) => `<div class="card"><h4>${title[at]}</h4><p>${text[at]}</p></div>`).join("")}</div>
+<h3 class="eco-h">${t("Premier emploi", "First job")}</h3>
+${ecoFigures(ECONOMY.pay)}
+<p class="career-note">${t(
+    `Chiffres relevés en ${ECONOMY.checked[0]}, chacun avec sa source. Les effectifs de géoscientifiques par filière ne figurent pas ici, faute de statistique publique fiable trouvée. Avant de citer un chiffre dans un rapport, ouvre la source.`,
+    `Figures collected in ${ECONOMY.checked[1]}, each with its source. The number of geoscientists per sector is left out because no reliable public statistic was found. Open the source before quoting a figure in a report.`,
+  )}</p>`;
+  ECO_SIMS.forEach((sim) => ecoSimulate(sim.id));
 }

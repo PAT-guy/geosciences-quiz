@@ -440,7 +440,7 @@ test('chaque icône existe et le menu change de langue sans la perdre', async (t
     }
     assert.match(await page.locator('#s-exam h2').textContent(), lang === 'en' ? /Mock Exam/ : /Examen Blanc/);
     assert.match(await page.locator('#s-exam .btn-p').first().textContent(), lang === 'en' ? /Begin/ : /Commencer/);
-    assert.equal(await page.locator('.nb .ico').count(), 29);
+    assert.equal(await page.locator('.nb .ico').count(), 30);
   }
 });
 
@@ -844,4 +844,26 @@ test('métiers : les filtres se combinent, se vident et suivent la langue', asyn
   assert.match(await page.locator('#career-grid').textContent(), /Aucun métier/);
   await page.locator('#career-reset').click();
   assert.equal(await page.locator('#career-count').textContent(), '149 métiers');
+});
+
+test('économie : les simulateurs réagissent et les sources sont liées', async (t) => {
+  const { page } = await open(t);
+  await page.evaluate(() => go('economy'));
+  const out = page.locator('#eco-npv-out');
+  assert.match(await out.innerText(), /crée de la valeur/);
+  await page.locator('#eco-npv-delay').fill('10');
+  assert.match(await out.innerText(), /perd de la valeur/);
+  await page.locator('#eco-mines summary').click();
+  assert.ok(await page.locator('#eco-mines .eco-figures a').first().isVisible());
+});
+
+test('jeux : trois liens vers les jeux, dans un nouvel onglet', async (t) => {
+  const { page } = await open(t);
+  await page.evaluate(() => go('games'));
+  const links = page.locator('#games-content a.btn-p');
+  assert.equal(await links.count(), 3);
+  for (const link of await links.all()) {
+    assert.match(await link.getAttribute('href'), /^https:\/\/pat-guy\.github\.io\/[\w-]+\/$/);
+    assert.equal(await link.getAttribute('target'), '_blank');
+  }
 });

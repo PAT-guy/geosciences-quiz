@@ -1,4 +1,4 @@
-const version = "8aa59f851aa3737a";
+const version = "343897c4112a138b";
 const assets = [
   "index.html",
   "manifest.json",
@@ -7,6 +7,9 @@ const assets = [
   "icones/icone-512.png",
   "icones/iphone-180.png",
   "icones/masque-512.png",
+  "images/jeu-geoexplorer.jpg",
+  "images/jeu-ore-n-co.jpg",
+  "images/jeu-sous-nos-pieds.jpg",
   "js/icones.js",
   "data/themes.js",
   "data/questions/00-mineralogie.js",
@@ -48,6 +51,7 @@ const assets = [
   "data/assoc.js",
   "data/terrain.js",
   "data/economy.js",
+  "data/jeux.js",
   "langues/en/ui_dict.js",
   "langues/en/gisements.js",
   "langues/en/themes.js",
@@ -67,8 +71,6 @@ const assets = [
   "langues/en/assoc.js",
   "langues/en/fiches.js",
   "langues/en/tools.js",
-  "langues/en/sectors.js",
-  "langues/en/chiffres.js",
   "langues/en/biblio_struct.js",
   "langues/en/fiches_v2.js",
   "langues/en/liens_cours.js",
@@ -120,6 +122,7 @@ const assets = [
   "js/stratigraphie.js",
   "js/orientation.js",
   "js/modules.js",
+  "js/jeux.js",
   "js/economie.js",
   "js/metiers.js",
   "js/atlas.js",

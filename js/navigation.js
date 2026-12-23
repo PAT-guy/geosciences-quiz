@@ -183,6 +183,7 @@ function go(sec) {
     var _qa = document.getElementById("career-quiz-area");
     if (_qa) startCareerQuiz();
   }
+  if (sec === "games") renderGames();
   if (sec === "economy") renderEconomy();
   if (sec === "courses") {
     document.getElementById("courses-module").style.display = "none";

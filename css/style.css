@@ -2645,3 +2645,41 @@ symbol .f, symbol .q { stroke: none; }
 .career-meter{display:block;height:5px;margin-top:4px;border-radius:3px;background:var(--lt-border);overflow:hidden}
 .career-meter b{display:block;height:100%;background:var(--gold)}
 .chip[hidden]{display:none}
+.game-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:14px;margin-bottom:16px}
+.game-card{display:flex;flex-direction:column;gap:9px;overflow:hidden;font:.85rem/1.55 var(--sans);color:var(--muted)}
+.game-card img{display:block;width:calc(100% + 32px);height:auto;margin:-14px -16px 4px;border-bottom:1px solid var(--lt-border)}
+.game-card h3{font:700 1.1rem var(--serif);color:var(--ink)}
+.game-card .game-pitch{color:var(--rust);font-weight:600;font-size:.8rem}
+.game-card a{margin-top:auto;text-align:center;text-decoration:none}
+.game-themes{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.78rem}
+.eco-h{font:700 1.15rem var(--serif);color:var(--ink);margin:26px 0 10px}
+.eco-note{font-size:.82rem;color:var(--muted);margin-bottom:12px;line-height:1.55}
+.eco-figures{list-style:none;display:flex;flex-direction:column;gap:9px;margin:12px 0}
+.eco-figures li{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:baseline;font:.83rem/1.45 var(--sans);color:var(--ink)}
+.eco-figures b{font:700 1.02rem/1.25 var(--sans);color:var(--rust)}
+.eco-figures a{display:block;color:var(--muted);font-size:.75rem;text-decoration:underline}
+.eco-top{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:10px;margin:0}
+.eco-top li{display:block;background:var(--card-bg);border:1px solid var(--lt-border);border-radius:12px;padding:12px 14px}
+.eco-top b{display:block;font-size:1.3rem;margin-bottom:3px}
+.eco-sectors{display:flex;flex-direction:column;gap:9px}
+.eco-sector summary{display:flex;align-items:center;gap:10px;min-height:32px;cursor:pointer;list-style:none;font:700 1rem var(--serif)}
+.eco-sector summary::-webkit-details-marker{display:none}
+.eco-sector summary:after{content:"+";margin-left:auto;font:400 1.4rem/1 var(--sans);color:var(--rust)}
+.eco-sector[open] summary:after{content:"−"}
+.eco-sector p,.eco-sector dd,.eco-sim p,.eco-notions p{font:.87rem/1.6 var(--sans)}
+.eco-sector>p{margin-top:10px}
+.eco-sector dt{font:600 .78rem var(--sans);color:var(--rust);margin-top:10px}
+.eco-game a{display:inline-block;text-decoration:none}
+.eco-sims{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:12px}
+.eco-sim{display:flex;flex-direction:column;gap:10px}
+.eco-sim h4,.eco-notions h4{font:700 1rem var(--serif);color:var(--ink)}
+.eco-sim>p{color:var(--muted);font-size:.82rem}
+.eco-sim label{font:.8rem var(--sans);text-transform:none;letter-spacing:0;color:var(--ink)}
+.eco-sim label span{display:flex;justify-content:space-between;gap:8px}
+.eco-sim output{font-weight:700;white-space:nowrap}
+.eco-sim input{width:100%;min-height:28px;accent-color:var(--rust)}
+.eco-sim .eco-out{margin-top:auto;border-left:3px solid var(--wrong);padding:8px 12px;background:var(--cream);border-radius:0 8px 8px 0}
+.eco-sim .eco-out.good{border-color:var(--correct)}
+.eco-out b{display:block;color:var(--ink);font-size:1rem}
+.eco-notions{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:10px}
+.eco-notions p{margin-top:5px;color:var(--muted)}

@@ -1,4 +1,9 @@
 window.UI_DICT = {
+  "Jeux": "Games",
+  "Jeux de géosciences": "Geoscience games",
+  "Exercices, jeux, flashcards, examen": "Exercises, games, flashcards, exam",
+  "Trois jeux gratuits pour décider comme un géologue : explorer, reconnaître un site, ouvrir une mine.": "Three free games to decide like a geologist: explore, investigate a site, open a mine.",
+  "Comment chaque filière gagne sa vie, avec des chiffres sourcés et trois simulateurs de décision.": "How each sector earns its living, with sourced figures and three decision simulators.",
   "Liens utiles": "Useful links",
   "Histoire de la géologie": "History of geology",
   "Économie des géosciences": "Geoscience economy",
@@ -97,7 +102,6 @@ window.UI_DICT = {
   "Thèmes": "Themes",
   "Quiz par thème et niveau": "Quiz by theme and level",
   "S'exercer et se tester": "Practice and test yourself",
-  "Exercices, flashcards, erreurs, examen": "Exercises, flashcards, mistakes, exam",
   "Exercices": "Exercises",
   "🧪 Exercices": "🧪 Exercises",
   "Figures, calculs, remises en ordre et associations. Ces exercices apparaissent aussi dans les quiz par thème et à l'examen.": "Figures, calculations, ordering and matching. These exercises also appear in topic quizzes and in the exam.",
