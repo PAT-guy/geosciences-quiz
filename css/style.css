@@ -2649,6 +2649,7 @@ symbol .f, symbol .q { stroke: none; }
 .game-card h3{font:700 1.1rem var(--serif);color:var(--ink)}
 .game-card .game-pitch{color:var(--rust);font-weight:600;font-size:.8rem}
 .game-card p:not(.game-pitch){text-align:justify;hyphens:none;overflow-wrap:normal}
+.game-card strong{color:var(--ink)}
 .game-card a{margin-top:auto;text-align:center;text-decoration:none}
 .game-themes{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.78rem}
 .eco-h{font:700 1.15rem var(--serif);color:var(--ink);margin:26px 0 10px}

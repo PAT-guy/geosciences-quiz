@@ -13,6 +13,8 @@ ${GAMES.map(
 <h3>${g.name}</h3>
 <p class="game-pitch">${g.pitch[at]} · ${g.time[at]}</p>
 <p>${g.desc[at]}</p>
+<p><strong>${en ? "You practise:" : "Tu t'entraînes à :"}</strong> ${g.learn[at]}</p>
+<p><strong>${en ? "Start with:" : "Pour commencer :"}</strong> ${g.start[at]}</p>
 <a class="btn-p" href="${g.url}" target="_blank" rel="noopener">${en ? "Play" : "Jouer à"} ${g.name} ↗</a>
 <div class="game-themes"><span>${en ? "Review first:" : "À réviser avant :"}</span>
 ${g.themes.map((tid) => `<button type="button" class="chip" onclick="careerThemeQuiz(${tid})">${THEMES[tid].name}</button>`).join("")}</div>
