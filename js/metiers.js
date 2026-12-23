@@ -1,19 +1,19 @@
 // Libellés des étiquettes, partagés par la liste et la fiche.
 const CAREER_TAGS = {
-  terrain: ["🥾", "Terrain", "Field"],
-  bureau: ["💻", "Bureau", "Office"],
-  labo: ["🔬", "Labo", "Lab"],
-  mixte: ["🔀", "Mixte", "Mixed"],
-  certitude: ["✅", "Certitude", "Certainty"],
-  exploration: ["🔍", "Exploration", "Exploration"],
-  equipe: ["👥", "Équipe", "Team"],
-  individuel: ["🧍", "Autonome", "Independent"],
+  terrain: ["boot", "Terrain", "Field"],
+  bureau: ["laptop", "Bureau", "Office"],
+  labo: ["microscope", "Labo", "Lab"],
+  mixte: ["mixed", "Mixte", "Mixed"],
+  certitude: ["check", "Certitude", "Certainty"],
+  exploration: ["search", "Exploration", "Exploration"],
+  equipe: ["people", "Équipe", "Team"],
+  individuel: ["person", "Autonome", "Independent"],
 };
 function careerTags(c) {
   return [c.type, c.mode, c.env]
     .map((key) => {
       const [icon, fr, en] = CAREER_TAGS[key];
-      return `<span style="border-radius:999px;background:var(--cream);color:var(--muted);font-size:.75rem;padding:3px 10px">${icon} ${state.lang === "en" ? en : fr}</span>`;
+      return `<span style="border-radius:999px;background:var(--cream);color:var(--muted);font-size:.75rem;padding:3px 10px">${svgIcon(icon)} ${state.lang === "en" ? en : fr}</span>`;
     })
     .join("");
 }
@@ -67,8 +67,8 @@ function renderCareers() {
   const el = document.getElementById("careers-content");
   const en = state.lang === "en";
   const T = en
-    ? { search: "🔍 Search a career…", all: "All", none: "No career matches these filters.", view: "View career sheet: ", count: (n) => `${n} career${n > 1 ? "s" : ""}`, near: "Similar sheets", reset: "Clear filters" }
-    : { search: "🔍 Rechercher un métier…", all: "Tous", none: "Aucun métier ne correspond à ces filtres.", view: "Voir la fiche métier : ", count: (n) => `${n} métier${n > 1 ? "s" : ""}`, near: "Fiches proches", reset: "Effacer les filtres" };
+    ? { search: "Search a career…", all: "All", none: "No career matches these filters.", view: "View career sheet: ", count: (n) => `${n} career${n > 1 ? "s" : ""}`, near: "Similar sheets", reset: "Clear filters" }
+    : { search: "Rechercher un métier…", all: "Tous", none: "Aucun métier ne correspond à ces filtres.", view: "Voir la fiche métier : ", count: (n) => `${n} métier${n > 1 ? "s" : ""}`, near: "Fiches proches", reset: "Effacer les filtres" };
   const domains = [...new Set(CAREERS.map((c) => c.domain))].sort();
   // Un filtre choisi dans l'autre langue ne correspond plus à aucun domaine.
   if (!domains.includes(_careerFilter)) _careerFilter = "all";
@@ -84,7 +84,7 @@ function renderCareers() {
   ];
   el.innerHTML = `
 <div class="career-tools">
-<input id="career-search" type="text" placeholder="${T.search}" aria-label="${T.search.slice(3)}"
+<input id="career-search" type="text" placeholder="${T.search}" aria-label="${T.search}"
 autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
 ${selects
   .map(
@@ -149,8 +149,8 @@ ${selects
             const near = found.filter((o) => o !== c && careerGroup(c.id).includes(o.id));
             return `<div class="card career-card">
 <button type="button" class="career-open" onclick="showCareer('${c.id}')" aria-label="${T.view}${c.title}">
-<span class="career-head"><span class="orient-icon">${c.icon}</span><span><strong>${c.title}</strong><small>${c.domain}</small></span></span>
-${careerPayLine(c)}<span>📍 ${c.location.split(",").slice(0, 3).join(", ")}</span>
+<span class="career-head"><span class="orient-icon">${svgIcon(c.icon)}</span><span><strong>${c.title}</strong><small>${c.domain}</small></span></span>
+${careerPayLine(c)}<span>${svgIcon("pin")} ${c.location.split(",").slice(0, 3).join(", ")}</span>
 <span class="career-tags">${careerTags(c)}</span>
 </button>
 ${near.length ? `<div class="career-near">${T.near} ${near.map((o) => `<button type="button" class="career-link" onclick="showCareer('${o.id}')">${o.title}</button>`).join("")}</div>` : ""}
@@ -205,7 +205,7 @@ function careerPay(c) {
 }
 function careerPayLine(c) {
   const [first] = careerPay(c);
-  return first ? `<span>💰 ${state.lang === "en" ? "Entry level: " : "Débutant : "}${first.amount} (${first.org})</span>\n` : "";
+  return first ? `<span>${svgIcon("coin")} ${state.lang === "en" ? "Entry level: " : "Débutant : "}${first.amount} (${first.org})</span>\n` : "";
 }
 function careerPayHTML(c) {
   const en = state.lang === "en";
@@ -233,25 +233,25 @@ function showCareer(id) {
   box.innerHTML = `
 <div style="">
 <div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:16px">
-<span style="font-size:2rem">${c.icon}</span>
+<span class="career-icon">${svgIcon(c.icon)}</span>
 <div style="flex:1">
 <div style="font-family:var(--serif);font-size:1.15rem;font-weight:700;color:var(--ink)">${c.title}</div>
-<div style="font-size:.75rem;color:${col};text-transform:uppercase;letter-spacing:.06em;margin-top:2px">${c.domain}</div>
+<div class="career-dom" style="--dom:${col};font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;margin-top:2px">${c.domain}</div>
 </div>
 <button onclick="closeCareerModal()" aria-label="${T.close}"
 style="background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--muted);padding:0;line-height:1">✕</button>
 </div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px">
 <div style="border-radius:10px;background:var(--cream);padding:10px 12px;grid-column:1/-1">
-<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">💰 ${T.salary}</div>
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">${svgIcon("coin")} ${T.salary}</div>
 ${careerPayHTML(c)}
 </div>
 <div style="border-radius:10px;background:var(--cream);padding:10px 12px">
-<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">📍 ${T.place}</div>
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">${svgIcon("pin")} ${T.place}</div>
 <div style="font-size:.87rem;color:var(--ink)">${c.location}</div>
 </div>
 <div style="border-radius:10px;background:var(--cream);padding:10px 12px">
-<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">🎓 ${T.study}</div>
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px">${svgIcon("course")} ${T.study}</div>
 <div style="font-size:.87rem;color:var(--ink)">${c.formation}</div>
 </div>
 </div>
@@ -260,12 +260,12 @@ ${careerPayHTML(c)}
 <div style="font-size:.85rem;color:var(--muted);line-height:1.65">${c.role}</div>
 </div>
 <div style="border-radius:10px;background:var(--cream);padding:10px 13px;margin-bottom:12px">
-<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--rust);margin-bottom:5px;font-weight:600">⚠️ ${T.limits}</div>
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--rust);margin-bottom:5px;font-weight:600">${svgIcon("warning")} ${T.limits}</div>
 <div style="font-size:.87rem;color:var(--muted);line-height:1.6">${c.contraintes}</div>
 </div>
-${c.competences ? `<div style="margin-bottom:12px;border-radius:10px;background:var(--cream);padding:10px 13px"><div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--correct);margin-bottom:4px;font-weight:600">🎓 ${T.skills}</div><div style="font-size:.87rem;color:var(--ink);line-height:1.6">${c.competences}</div></div>` : ""}
+${c.competences ? `<div style="margin-bottom:12px;border-radius:10px;background:var(--cream);padding:10px 13px"><div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--correct);margin-bottom:4px;font-weight:600">${svgIcon("course")} ${T.skills}</div><div style="font-size:.87rem;color:var(--ink);line-height:1.6">${c.competences}</div></div>` : ""}
 <div style="margin-bottom:14px">
-<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:5px;font-weight:600">🏢 ${T.who}</div>
+<div style="font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:5px;font-weight:600">${svgIcon("building")} ${T.who}</div>
 <div style="font-size:.87rem;color:var(--ink)">${c.entreprises}</div>
 </div>
 ${careerThemesHTML(c)}

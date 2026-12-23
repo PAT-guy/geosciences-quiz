@@ -2,7 +2,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-petro",
     "domain": "Petroleum Exploration",
-    "icon": "🛢",
+    "icon": "petroleum",
     "title": "Petroleum Geologist",
     "location": "Paris, Aberdeen, Houston, Dubai, Doha, Stavanger",
     "formation": "Bac+5 (Master's degree) in geosciences, petroleum track; UniLaSalle Resources track",
@@ -27,7 +27,7 @@ window.CAREERS_EN = [
   {
     "id": "geophys-petro",
     "domain": "Petroleum Exploration",
-    "icon": "📡",
+    "icon": "waves",
     "title": "Seismic Geophysicist",
     "location": "Major oil hubs, offshore",
     "formation": "Bac+5 (Master's degree) in geophysics or geosciences",
@@ -52,7 +52,7 @@ window.CAREERS_EN = [
   {
     "id": "ingenieur-reservoir",
     "domain": "Petroleum Exploration",
-    "icon": "⚙️",
+    "icon": "reservoir",
     "title": "Reservoir Engineer",
     "location": "Paris, Aberdeen, Houston, Dubai",
     "formation": "Bac+5 (Master's degree) in petroleum engineering or geosciences",
@@ -77,7 +77,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-minier",
     "domain": "Mining & Quarrying",
-    "icon": "⛏",
+    "icon": "hammer",
     "title": "Mining Geologist",
     "location": "France, Canada, Australia, Sub-Saharan Africa, Latin America",
     "formation": "Bac+5 (Master's degree) in geosciences, mining track; UniLaSalle Geosciences track",
@@ -102,7 +102,7 @@ window.CAREERS_EN = [
   {
     "id": "ingenieur-mines",
     "domain": "Mining & Quarrying",
-    "icon": "🏗",
+    "icon": "cart",
     "title": "Mining Engineer",
     "location": "France, Belgium, Africa, Canada, Australia",
     "formation": "Bac+5 (Master's degree) in mining engineering or mining civil engineering",
@@ -127,7 +127,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-carrieres",
     "domain": "Mining & Quarrying",
-    "icon": "🪨",
+    "icon": "rock",
     "title": "Quarry / Aggregates Geologist",
     "location": "All regions of France, Europe",
     "formation": "Bac+3 to Bac+5 (Bachelor's to Master's) in geology or geotechnics",
@@ -152,7 +152,7 @@ window.CAREERS_EN = [
   {
     "id": "hydrogeologue",
     "domain": "Hydrogeology & Water",
-    "icon": "💧",
+    "icon": "water",
     "title": "Hydrogeologist",
     "location": "All regions of France, international NGOs/agencies",
     "formation": "Bac+5 (Master's degree) in hydrogeology or geosciences, water track; UniLaSalle Water track",
@@ -177,7 +177,7 @@ window.CAREERS_EN = [
   {
     "id": "hydrogeologue-agree",
     "domain": "Hydrogeology & Water",
-    "icon": "🏛",
+    "icon": "history",
     "title": "Approved Hydrogeologist",
     "location": "France (approval by département)",
     "formation": "Bac+5 (Master's degree) + hydrogeology experience + approval from the regional health agency (ARS), granted for five years",
@@ -202,7 +202,7 @@ window.CAREERS_EN = [
   {
     "id": "ingenieur-geo",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🏗",
+    "icon": "crane",
     "title": "Geotechnical Engineer",
     "location": "All major cities in France, Europe",
     "formation": "Bac+5 (Master's degree) in geotechnics or engineering geology; UniLaSalle GEI track",
@@ -227,7 +227,7 @@ window.CAREERS_EN = [
   {
     "id": "expert-fondations",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🏛",
+    "icon": "building",
     "title": "Special Foundations Engineer",
     "location": "France, Europe, emerging markets",
     "formation": "Bac+5 (Master's degree) in geotechnics or civil engineering",
@@ -252,7 +252,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-tunnel",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🚇",
+    "icon": "tunnel",
     "title": "Tunnel Geotechnical Engineer",
     "location": "Greater Paris, Lyon, Bordeaux, internationally",
     "formation": "Bac+5 (Master's degree) in geotechnics or engineering geology",
@@ -277,7 +277,7 @@ window.CAREERS_EN = [
   {
     "id": "ingenieur-geothermie",
     "domain": "Geothermal Energy & Storage",
-    "icon": "♨️",
+    "icon": "thermo",
     "title": "Geothermal Engineer",
     "location": "France (Alsace, Île-de-France, Auvergne), Iceland, Kenya, Italy",
     "formation": "Bac+5 (Master's degree) in geosciences or energy, geothermal specialization",
@@ -302,7 +302,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-stockage",
     "domain": "Geothermal Energy & Storage",
-    "icon": "🏭",
+    "icon": "store",
     "title": "Underground Storage Geologist",
     "location": "France, Netherlands, Germany, Norway",
     "formation": "Bac+5 (Master's degree) in geosciences or petroleum engineering",
@@ -327,7 +327,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-environnement",
     "domain": "Environment & Natural Hazards",
-    "icon": "🌿",
+    "icon": "plant",
     "title": "Environmental / Remediation Geologist",
     "location": "All regions of France, Europe",
     "formation": "Bac+5 (Master's degree) in geosciences, hydrogeology or environment",
@@ -352,7 +352,7 @@ window.CAREERS_EN = [
   {
     "id": "expert-risques",
     "domain": "Environment & Natural Hazards",
-    "icon": "⚡",
+    "icon": "warning",
     "title": "Natural Hazards Expert",
     "location": "France (DDT, CEREMA), international (UNDP, World Bank)",
     "formation": "Bac+5 (Master's degree) in geosciences, geomorphology or geotechnics",
@@ -377,7 +377,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-offshore",
     "domain": "Marine & Offshore Geology",
-    "icon": "🌊",
+    "icon": "rig",
     "title": "Offshore Geologist",
     "location": "North Sea, Atlantic, Persian Gulf, West Africa",
     "formation": "Bac+5 (Master's degree) in marine geosciences or petroleum geology",
@@ -402,7 +402,7 @@ window.CAREERS_EN = [
   {
     "id": "chercheur-cnrs",
     "domain": "Education & Research",
-    "icon": "🔬",
+    "icon": "microscope",
     "title": "Researcher / Associate Professor",
     "location": "All major university cities; international recognition valued",
     "formation": "Bac+8 (Doctorate + post-doc); publications and ANR-funded projects",
@@ -427,7 +427,7 @@ window.CAREERS_EN = [
   {
     "id": "chercheur-applique",
     "domain": "Education & Research",
-    "icon": "🧪",
+    "icon": "flask",
     "title": "R&D Geosciences Engineer",
     "location": "Paris, Lyon, Pau, Grenoble; private R&D centers",
     "formation": "Bac+5 to Bac+8 (Master's to Doctorate) in geosciences; deep technical expertise",
@@ -452,7 +452,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-sig",
     "domain": "Mapping & GIS",
-    "icon": "🗺",
+    "icon": "map",
     "title": "Geosciences GIS Engineer",
     "location": "France (BRGM, agencies, local authorities), Europe",
     "formation": "Bac+5 (Master's degree) in geosciences or geography, GIS track (ArcGIS, QGIS, Python)",
@@ -477,7 +477,7 @@ window.CAREERS_EN = [
   {
     "id": "teledetection",
     "domain": "Mapping & GIS",
-    "icon": "🛰",
+    "icon": "satellite",
     "title": "Remote Sensing Engineer",
     "location": "Toulouse (CNES, Airbus), Paris, Sophia Antipolis",
     "formation": "Bac+5 (Master's degree) in geosciences, geography or specialized computer science",
@@ -502,7 +502,7 @@ window.CAREERS_EN = [
   {
     "id": "prof-svt",
     "domain": "Education & Research",
-    "icon": "📚",
+    "icon": "library",
     "title": "Earth & Life Sciences Teacher",
     "location": "Anywhere in France (postings assigned early in career)",
     "formation": "CAPES in Earth & Life Sciences, open from the Bachelor's degree since the 2026 session, followed by a paid two-year Master's; Agrégation at Master's level",
@@ -527,7 +527,7 @@ window.CAREERS_EN = [
   {
     "id": "enseignant-sup",
     "domain": "Education & Research",
-    "icon": "🏫",
+    "icon": "course",
     "title": "Lecturer-Researcher",
     "location": "Beauvais (UniLaSalle), Paris, all university towns",
     "formation": "Bac+8 (Doctorate) + CNU qualification + competitive exam",
@@ -552,7 +552,7 @@ window.CAREERS_EN = [
   {
     "id": "cosmogeologue",
     "domain": "Education & Research",
-    "icon": "🪐",
+    "icon": "planet",
     "title": "Planetary Geologist",
     "location": "Paris (IPGP), Toulouse (CNES), Houston (NASA), Göttingen",
     "formation": "Bac+8 (Doctorate) in geosciences + planetology; publications and international network",
@@ -577,7 +577,7 @@ window.CAREERS_EN = [
   {
     "id": "consultant-geosciences",
     "domain": "Consulting & Digital",
-    "icon": "💼",
+    "icon": "career",
     "title": "Geosciences Consultant",
     "location": "Paris, London, Houston, Geneva",
     "formation": "Bac+5 (Master's degree) in geosciences + 5–10 years of sector experience",
@@ -602,7 +602,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-nucleaire",
     "domain": "Specialized Fields",
-    "icon": "☢️",
+    "icon": "nuclear",
     "title": "Nuclear Waste Storage Geologist",
     "location": "Bure (Meuse, France), Olkiluoto (Finland), Forsmark (Sweden)",
     "formation": "Bac+5 (Master's degree) in geosciences, engineering geology or hydrogeology",
@@ -627,7 +627,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-maritime",
     "domain": "Marine & Offshore Geology",
-    "icon": "⚓",
+    "icon": "ship",
     "title": "Subsea Offshore Geologist",
     "location": "Brest, Toulon, Aberdeen, Bergen",
     "formation": "Bac+5 (Master's degree) in marine geosciences, geotechnics or ocean engineering",
@@ -652,7 +652,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-administration",
     "domain": "Public Administration & International",
-    "icon": "🏛",
+    "icon": "history",
     "title": "Government Geologist",
     "location": "France (DREAL, DDT, ARS, BRGM, water agencies)",
     "formation": "Bac+5 (Master's degree) in geosciences + Category A civil service exam",
@@ -677,7 +677,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-energie-transition",
     "domain": "Mining & Quarrying",
-    "icon": "⚡",
+    "icon": "battery",
     "title": "Critical Resources Engineer",
     "location": "Paris, Europe, Latin America, Australia",
     "formation": "Bac+5 (Master's degree) in geosciences, mining or economic geology track",
@@ -702,7 +702,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-desastre",
     "domain": "Environment & Natural Hazards",
-    "icon": "🆘",
+    "icon": "warning",
     "title": "Post-Disaster Response Expert",
     "location": "France, international (UN, World Bank)",
     "formation": "Bac+5 (Master's degree) in geosciences + natural hazards experience",
@@ -727,7 +727,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-eau-internationale",
     "domain": "Public Administration & International",
-    "icon": "🌍",
+    "icon": "globe",
     "title": "International Development Hydrogeologist",
     "location": "Sub-Saharan Africa, South Asia, Latin America, Middle East",
     "formation": "Bac+5 (Master's degree) in hydrogeology + international field experience; languages",
@@ -752,7 +752,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-patrimoine",
     "domain": "Education & Research",
-    "icon": "🏛",
+    "icon": "history",
     "title": "Geoheritage / Outreach Geologist",
     "location": "France (nature parks, museums, local authorities)",
     "formation": "Bac+5 (Master's degree) in geosciences + teaching/outreach skills",
@@ -777,7 +777,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-forensic",
     "domain": "Specialized Fields",
-    "icon": "🔍",
+    "icon": "search",
     "title": "Forensic Geologist",
     "location": "France (police forces, laboratories), United Kingdom, United States",
     "formation": "Bac+5 (Master's degree) in geosciences + forensic specialization",
@@ -802,7 +802,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-agro",
     "domain": "Specialized Fields",
-    "icon": "🌱",
+    "icon": "plant",
     "title": "Pedologist / Agronomic Geologist",
     "location": "France (Chambers of Agriculture, INRAE), Europe",
     "formation": "Bac+5 (Master's degree) in geosciences or soil science; pedology specialization",
@@ -827,7 +827,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-mining-finance",
     "domain": "Consulting & Digital",
-    "icon": "💰",
+    "icon": "coin",
     "title": "Mining Sector Financial Analyst",
     "location": "Paris, London, Toronto, Sydney",
     "formation": "Bac+5 (Master's degree) in geosciences + CFA or finance training; dual degree",
@@ -852,7 +852,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-nucleaire-2",
     "domain": "Specialized Fields",
-    "icon": "⚛️",
+    "icon": "atom",
     "title": "Uranium / Nuclear Resources Geologist",
     "location": "France (Orano, CEA), Kazakhstan, Canada, Namibia",
     "formation": "Bac+5 (Master's degree) in geosciences, mining or resources track",
@@ -877,7 +877,7 @@ window.CAREERS_EN = [
   {
     "id": "hydrogeologue-urbain",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🏙",
+    "icon": "building",
     "title": "Urban Hydrogeologist",
     "location": "Major French metropolitan areas, Europe",
     "formation": "Bac+5 (Master's degree) in hydrogeology or geotechnics",
@@ -902,7 +902,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-carriere-industrie",
     "domain": "Mining & Quarrying",
-    "icon": "🏭",
+    "icon": "factory",
     "title": "Industrial Minerals Geologist",
     "location": "All regions of France with mineral deposits, Europe",
     "formation": "Bac+5 (Master's degree) in geology or applied geology",
@@ -927,7 +927,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-metallurgiste",
     "domain": "Mining & Quarrying",
-    "icon": "⚗️",
+    "icon": "factory",
     "title": "Metallurgist / Mineral Processing Engineer",
     "location": "Mine sites (New Caledonia, Africa, South America), head offices (Eramet, Imerys, Umicore)",
     "formation": "Bac+5 (Master's degree) in process engineering, extractive metallurgy or geosciences with a mining track",
@@ -952,7 +952,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-petrophysicien",
     "domain": "Petroleum Exploration",
-    "icon": "📊",
+    "icon": "chart",
     "title": "Petrophysicist",
     "location": "Head offices in Paris/Pau (TotalEnergies), Houston, London, Middle East",
     "formation": "Bac+5 (Master's degree) in geosciences or geophysics, petrophysics/reservoir specialization",
@@ -977,7 +977,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-barrages",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🏞",
+    "icon": "dam",
     "title": "Dam Safety Engineer",
     "location": "France (EDF, CNR), international",
     "formation": "Bac+5 (Master's degree) in geotechnics or civil engineering",
@@ -1002,7 +1002,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-decharges",
     "domain": "Environment & Natural Hazards",
-    "icon": "♻️",
+    "icon": "trash",
     "title": "Landfill Hydrogeologist",
     "location": "France, Europe",
     "formation": "Bac+5 (Master's degree) in hydrogeology or environment",
@@ -1027,7 +1027,7 @@ window.CAREERS_EN = [
   {
     "id": "ingenieur-eau-potable",
     "domain": "Hydrogeology & Water",
-    "icon": "🚰",
+    "icon": "tap",
     "title": "Drinking Water Engineer",
     "location": "France (local authorities, water syndicates), Africa, Asia",
     "formation": "Bac+5 (Master's degree) in hydrogeology, water or civil engineering, water track",
@@ -1052,7 +1052,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-karst",
     "domain": "Hydrogeology & Water",
-    "icon": "🕳",
+    "icon": "cave",
     "title": "Karst Hydrogeologist",
     "location": "France (Massif Central, Causses, Pyrenees, Jura), Mediterranean",
     "formation": "Bac+5 (Master's degree) in hydrogeology, karst specialization",
@@ -1077,7 +1077,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-cote",
     "domain": "Environment & Natural Hazards",
-    "icon": "🌊",
+    "icon": "sea",
     "title": "Coastal Geomorphologist",
     "location": "Brittany, Normandy, Aquitaine, French overseas territories, international",
     "formation": "Bac+5 (Master's degree) in geomorphology, physical geography or marine sciences",
@@ -1102,7 +1102,7 @@ window.CAREERS_EN = [
   {
     "id": "hydro-agri",
     "domain": "Hydrogeology & Water",
-    "icon": "🌾",
+    "icon": "plant",
     "title": "Agricultural / Irrigation Hydrogeologist",
     "location": "France (agricultural areas), Spain, Morocco, Sub-Saharan Africa",
     "formation": "Bac+5 (Master's degree) in hydrogeology or agronomy with water expertise",
@@ -1127,7 +1127,7 @@ window.CAREERS_EN = [
   {
     "id": "ingenieur-mines-souterrain",
     "domain": "Mining & Quarrying",
-    "icon": "⛏",
+    "icon": "cart",
     "title": "Underground Mining Engineer",
     "location": "France, Sub-Saharan Africa, Canada, Scandinavia",
     "formation": "Bac+5 (Master's degree) in mining engineering",
@@ -1152,7 +1152,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-minier-data",
     "domain": "Mining & Quarrying",
-    "icon": "📊",
+    "icon": "chart",
     "title": "Resource Geologist / Deposit Modeler",
     "location": "France, Canada, Australia, Africa",
     "formation": "Bac+5 (Master's degree) in geosciences + software proficiency (Leapfrog, Vulcan, GEMS)",
@@ -1177,7 +1177,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-recycling",
     "domain": "Mining & Quarrying",
-    "icon": "♻️",
+    "icon": "recycle",
     "title": "Urban Mining / Recycling Engineer",
     "location": "France, Germany, Netherlands, Belgium",
     "formation": "Bac+5 (Master's degree) in mining geosciences, metallurgy or materials science",
@@ -1202,7 +1202,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-lithium",
     "domain": "Mining & Quarrying",
-    "icon": "🔋",
+    "icon": "battery",
     "title": "Lithium / Battery Minerals Engineer",
     "location": "France (Alsace, geothermal lithium), Chile, Australia, Portugal",
     "formation": "Bac+5 (Master's degree) in geosciences, mining or economic geology track + fluent English",
@@ -1227,7 +1227,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-H2",
     "domain": "Geothermal Energy & Storage",
-    "icon": "💨",
+    "icon": "molecule",
     "title": "Underground Hydrogen (H2) Storage Geologist",
     "location": "France, Australia, United States, Netherlands",
     "formation": "Bac+5 (Master's degree) in geosciences or petroleum/geothermal engineering",
@@ -1252,7 +1252,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-CO2",
     "domain": "Geothermal Energy & Storage",
-    "icon": "🌿",
+    "icon": "store",
     "title": "CCS Engineer (CO₂ Storage)",
     "location": "Norway, Netherlands, United Kingdom, United States, France",
     "formation": "Bac+5 (Master's degree) in geosciences or petroleum engineering",
@@ -1277,7 +1277,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-sismique-risque",
     "domain": "Environment & Natural Hazards",
-    "icon": "📡",
+    "icon": "seismic",
     "title": "Seismic Hazard Engineer (PSHA)",
     "location": "France (ASNR, CEREMA, consultancies), Japan, United States",
     "formation": "Bac+5 (Master's degree) in geophysics, structural geology or seismology",
@@ -1302,7 +1302,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-inondation",
     "domain": "Environment & Natural Hazards",
-    "icon": "💧",
+    "icon": "drop",
     "title": "Hydrologist / Flood Risk Expert",
     "location": "France (DREAL, consultancies), international",
     "formation": "Bac+5 (Master's degree) in hydrology, hydraulics or geosciences, water track",
@@ -1327,7 +1327,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-glissement",
     "domain": "Environment & Natural Hazards",
-    "icon": "⛰",
+    "icon": "landslide",
     "title": "Landslide Expert",
     "location": "France (Alps, Pyrenees, Massif Central), international",
     "formation": "Bac+5 (Master's degree) in geotechnics, geology or geomorphology",
@@ -1352,7 +1352,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-petrographie-labo",
     "domain": "Consulting & Digital",
-    "icon": "🔬",
+    "icon": "microscope",
     "title": "Petrographer / Laboratory Analyst",
     "location": "France (laboratories, universities), Middle East, international",
     "formation": "Bac+5 (Master's degree) in petrology, geology or geosciences + optical microscopy expertise",
@@ -1377,7 +1377,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-forage",
     "domain": "Petroleum Exploration",
-    "icon": "🔩",
+    "icon": "derrick",
     "title": "Drilling Engineer",
     "location": "North Sea, Gulf of Mexico, Middle East, Africa",
     "formation": "Bac+5 (Master's degree) in petroleum or mechanical engineering + IWCF/IADC certifications",
@@ -1402,7 +1402,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-mud-logger",
     "domain": "Petroleum Exploration",
-    "icon": "📋",
+    "icon": "clipboard",
     "title": "Mud Logger / Wellsite Geologist",
     "location": "Oil platforms, land rigs",
     "formation": "Bac+3 to Bac+5 (Bachelor's to Master's) in geosciences + mud logging training",
@@ -1427,7 +1427,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-telecom",
     "domain": "Mapping & GIS",
-    "icon": "📡",
+    "icon": "hammer",
     "title": "Network / Telecom Geotechnical Engineer",
     "location": "France, Europe, Africa",
     "formation": "Bac+5 (Master's degree) in geotechnics or engineering geology",
@@ -1452,7 +1452,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-digital-twin",
     "domain": "Consulting & Digital",
-    "icon": "🖥",
+    "icon": "laptop",
     "title": "3D Geological Modeling / Digital Twin Engineer",
     "location": "Paris, Pau, Toulouse, Stavanger, Houston",
     "formation": "Bac+5 (Master's degree) in geosciences + Petrel / SKUA-GOCAD / Leapfrog / Python",
@@ -1477,7 +1477,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-eolien-offshore",
     "domain": "Marine & Offshore Geology",
-    "icon": "💨",
+    "icon": "turbine",
     "title": "Offshore Wind Geotechnical Engineer",
     "location": "Brittany, Normandy, Mediterranean, North Sea, Denmark",
     "formation": "Bac+5 (Master's degree) in geotechnics or marine geosciences",
@@ -1502,7 +1502,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-GIS-analyst",
     "domain": "Mapping & GIS",
-    "icon": "🌐",
+    "icon": "map",
     "title": "GIS / Geodata Analyst",
     "location": "Paris, Lyon, Toulouse, anywhere in France (remote work possible)",
     "formation": "Bac+5 (Master's degree) in geography/geomatics or geosciences, GIS track + Python/R",
@@ -1527,7 +1527,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-hydrologie-isotopes",
     "domain": "Consulting & Digital",
-    "icon": "⚗️",
+    "icon": "flask",
     "title": "Geochemist / Hydrogeochemist",
     "location": "Nancy, Strasbourg, Paris, Grenoble, international",
     "formation": "Bac+5 (Master's degree) in geochemistry, chemistry or geosciences, geochemistry track",
@@ -1552,7 +1552,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-communication",
     "domain": "Education & Research",
-    "icon": "📢",
+    "icon": "megaphone",
     "title": "Science Communicator / Geosciences Journalist",
     "location": "Paris (media), Lyon, Bordeaux, or freelance",
     "formation": "Bac+5 (Master's degree) in geosciences + Master's in science journalism or communication",
@@ -1577,7 +1577,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-auditeur",
     "domain": "Consulting & Digital",
-    "icon": "📑",
+    "icon": "clipboard",
     "title": "Technical Auditor / Geosciences Due Diligence",
     "location": "Paris, London, Geneva, Houston",
     "formation": "Bac+5 (Master's degree) in geosciences + 8–12 years of sector experience",
@@ -1602,7 +1602,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-volcanologue",
     "domain": "Environment & Natural Hazards",
-    "icon": "🌋",
+    "icon": "volcano",
     "title": "Volcanologist",
     "location": "IPGP Paris, OVPF Réunion, OVSG Guadeloupe, Naples, Reykjavik",
     "formation": "Bac+8 (Doctorate) in geosciences, volcanology specialization + fieldwork",
@@ -1627,7 +1627,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-pedologue",
     "domain": "Environment & Natural Hazards",
-    "icon": "🌱",
+    "icon": "layers",
     "title": "Pedologist / Soil Geologist",
     "location": "Rural and peri-urban France, Africa, Latin America",
     "formation": "Bac+5 (Master's degree) in geosciences, agronomy or earth sciences, soil track",
@@ -1652,7 +1652,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-cosmo",
     "domain": "Education & Research",
-    "icon": "☄️",
+    "icon": "planet",
     "title": "Cosmochemist / Isotope Geochemist",
     "location": "Paris (IPGP, ENS), Lyon, Clermont-Ferrand, Zurich, Paris",
     "formation": "Bac+8 (Doctorate) in isotope geochemistry, TIMS/MC-ICP-MS",
@@ -1677,7 +1677,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-paleontologue",
     "domain": "Education & Research",
-    "icon": "🦕",
+    "icon": "ammonite",
     "title": "Paleontologist",
     "location": "Paris (MNHN), Lyon, Montpellier, Bordeaux, museums",
     "formation": "Bac+8 (Doctorate) in paleontology, evolution, systematics",
@@ -1702,7 +1702,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-hydrochimiste",
     "domain": "Hydrogeology & Water",
-    "icon": "🧪",
+    "icon": "flask",
     "title": "Hydrochemist / Water Quality Specialist",
     "location": "All regions of France, international NGOs",
     "formation": "Bac+5 (Master's degree) in hydrogeology, water chemistry or geochemistry",
@@ -1727,7 +1727,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-geomorphologue",
     "domain": "Environment & Natural Hazards",
-    "icon": "🏔",
+    "icon": "mountain",
     "title": "Geomorphologist",
     "location": "Mountain and coastal France, universities, consultancies",
     "formation": "Bac+5 to Bac+8 (Master's to Doctorate) in physical geography or geosciences",
@@ -1752,7 +1752,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-tectonicien",
     "domain": "Education & Research",
-    "icon": "🌍",
+    "icon": "fold",
     "title": "Structural Geologist / Tectonicist",
     "location": "Paris, Toulouse, Grenoble, Montpellier, international",
     "formation": "Bac+5 to Bac+8 (Master's to Doctorate) in structural geology and tectonics",
@@ -1777,7 +1777,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-glaciologue",
     "domain": "Environment & Natural Hazards",
-    "icon": "🧊",
+    "icon": "glacier",
     "title": "Glaciologist",
     "location": "Grenoble (IGE), Paris, Toulouse, Tromsø, Bern",
     "formation": "Bac+8 (Doctorate) in glaciology, climatology or geophysics",
@@ -1802,7 +1802,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-sismologue",
     "domain": "Environment & Natural Hazards",
-    "icon": "📡",
+    "icon": "seismic",
     "title": "Seismologist",
     "location": "Paris (IPGP, CEA), Grenoble, Strasbourg, international",
     "formation": "Bac+5 to Bac+8 (Master's to Doctorate) in geophysics, seismology track",
@@ -1827,7 +1827,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-geochimiste-env",
     "domain": "Environment & Natural Hazards",
-    "icon": "⚗️",
+    "icon": "flask",
     "title": "Environmental Geochemist",
     "location": "France, Belgium, Switzerland, consultancies, laboratories",
     "formation": "Bac+5 (Master's degree) in geochemistry, analytical chemistry or geosciences",
@@ -1852,7 +1852,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-drone",
     "domain": "Mapping & GIS",
-    "icon": "🚁",
+    "icon": "drone",
     "title": "Drone / LiDAR Geomatics Specialist",
     "location": "All regions of France, construction, energy, quarries",
     "formation": "Bac+3 to Bac+5 (Bachelor's to Master's) in geomatics, surveying or geosciences + DGAC drone pilot license",
@@ -1877,7 +1877,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-enseignant",
     "domain": "Education & Research",
-    "icon": "📚",
+    "icon": "library",
     "title": "Earth & Life Sciences / Geosciences Teacher",
     "location": "All regions of France",
     "formation": "CAPES from the Bachelor's degree (since 2026) then a paid Master's, Agrégation at Master's level, or Bac+5 (Master's degree) + position in an engineering school",
@@ -1902,7 +1902,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-eau",
     "domain": "Hydrogeology & Water",
-    "icon": "🚰",
+    "icon": "tap",
     "title": "Water Resources Engineer / Drinking Water",
     "location": "France (water syndicates, utilities), Africa, Middle East",
     "formation": "Bac+5 (Master's degree) in hydrogeology, hydraulics or water engineering",
@@ -1927,7 +1927,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-geothermie-profonde",
     "domain": "Geothermal Energy & Storage",
-    "icon": "🔥",
+    "icon": "flame",
     "title": "Deep Geothermal (EGS) Geologist",
     "location": "Alsace, Auvergne, Iceland, Netherlands, Germany",
     "formation": "Bac+5 (Master's degree) in geosciences, geothermal or reservoir specialization",
@@ -1952,7 +1952,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-nuc",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "☢️",
+    "icon": "nuclear",
     "title": "Nuclear Geologist / Geotechnical Engineer",
     "location": "Paris, Cherbourg, Lyon, Geneva (IAEA)",
     "formation": "Bac+5 (Master's degree) in geotechnics, engineering geology or hydrogeology",
@@ -1977,7 +1977,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-consultant-minier",
     "domain": "Consulting & Digital",
-    "icon": "💼",
+    "icon": "career",
     "title": "Mining Strategy Consultant",
     "location": "Paris, London, Melbourne, Toronto, Johannesburg",
     "formation": "Bac+5 (Master's degree) in geosciences + 5–15 years of field/exploration experience",
@@ -2002,7 +2002,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-carrieres-env",
     "domain": "Environment & Natural Hazards",
-    "icon": "🌳",
+    "icon": "tree",
     "title": "Site / Quarry Rehabilitation Engineer",
     "location": "All regions of France, Northern Europe",
     "formation": "Bac+5 (Master's degree) in geosciences, geotechnics or environment",
@@ -2027,7 +2027,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-forage-eau",
     "domain": "Hydrogeology & Water",
-    "icon": "💦",
+    "icon": "water",
     "title": "Water Well Drilling Engineer",
     "location": "France, French-speaking Africa, Middle East",
     "formation": "Bac+3 to Bac+5 (Bachelor's to Master's) in hydrogeology or drilling-focused vocational degree (BTS)",
@@ -2052,7 +2052,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ing-geospatial",
     "domain": "Mapping & GIS",
-    "icon": "🌐",
+    "icon": "globe",
     "title": "Geospatial Data Engineer",
     "location": "Paris, Lyon, Toulouse, Bordeaux, remote work possible",
     "formation": "Bac+5 (Master's degree) in geomatics, geographic computing or geosciences",
@@ -2077,7 +2077,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-barrage",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🏞",
+    "icon": "dam",
     "title": "Dam Geotechnical Engineer",
     "location": "France (EDF), Africa, Southeast Asia, Latin America",
     "formation": "Bac+5 (Master's degree) in geotechnics or engineering geology",
@@ -2102,7 +2102,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-data-scientist",
     "domain": "Consulting & Digital",
-    "icon": "🤖",
+    "icon": "chip",
     "title": "Geosciences / AI Data Scientist",
     "location": "Paris, Pau, Toulouse, Lyon, remote",
     "formation": "Bac+5 (Master's degree) in geosciences + ML/data science training or dual degree",
@@ -2127,7 +2127,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-aero-geophysique",
     "domain": "Mapping & GIS",
-    "icon": "✈️",
+    "icon": "plane",
     "title": "Airborne Geophysicist",
     "location": "Australia, Canada, Africa, Latin America (field campaigns)",
     "formation": "Bac+5 (Master's degree) in geophysics + signal processing skills",
@@ -2152,7 +2152,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-specialiste-argile",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🏺",
+    "icon": "layers",
     "title": "Clay Mineralogy Specialist",
     "location": "Paris, Orléans, Nancy, Toulouse (ceramics, nuclear industry)",
     "formation": "Bac+5 to Bac+8 (Master's to Doctorate) in mineralogy, soil science or geosciences",
@@ -2177,7 +2177,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-manager-hse",
     "domain": "Mining & Quarrying",
-    "icon": "🦺",
+    "icon": "helmet",
     "title": "HSE Manager, Geosciences / Mining",
     "location": "France, Africa, Canada, Australia",
     "formation": "Bac+5 (Master's degree) in geosciences or mining engineering + HSE training",
@@ -2202,7 +2202,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-traceur-isotope",
     "domain": "Education & Research",
-    "icon": "🔭",
+    "icon": "hourglass",
     "title": "Geochronology / Thermochronology Specialist",
     "location": "Paris, Rennes, Grenoble, Lausanne, international",
     "formation": "Bac+8 (Doctorate) in isotope geochemistry, U-Pb, Ar-Ar, AFT dating",
@@ -2227,7 +2227,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ing-littoral",
     "domain": "Marine & Offshore Geology",
-    "icon": "🏖",
+    "icon": "sea",
     "title": "Coastal / Shoreline Geology Engineer",
     "location": "Brest, Bordeaux, Nantes, Montpellier, Caen",
     "formation": "Bac+5 (Master's degree) in marine geosciences, geomorphology or coastal hydraulics",
@@ -2252,7 +2252,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-geomeca",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "⚙️",
+    "icon": "fold",
     "title": "Geomechanics Engineer",
     "location": "Paris, Pau, Toulouse, international mining and petroleum hubs",
     "formation": "Bac+5 (Master's degree) in geotechnics, engineering geology or rock mechanics",
@@ -2277,7 +2277,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ing-dechet",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🗑",
+    "icon": "trash",
     "title": "Waste Facility Geologist / Geotechnical Engineer",
     "location": "All regions of France",
     "formation": "Bac+5 (Master's degree) in geotechnics, hydrogeology or environment",
@@ -2302,7 +2302,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-manager-projet",
     "domain": "Consulting & Digital",
-    "icon": "📊",
+    "icon": "folder",
     "title": "Geosciences Project Manager",
     "location": "Paris, major cities, international",
     "formation": "Bac+5 (Master's degree) in geosciences + field experience + management skills (PMP)",
@@ -2327,7 +2327,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-astrobiologue",
     "domain": "Education & Research",
-    "icon": "🔭",
+    "icon": "planet",
     "title": "Astrobiologist / Planetary Geologist",
     "location": "Paris (IPGP, CEA), Toulouse (CNES), ESA Noordwijk",
     "formation": "Bac+8 (Doctorate) in geosciences or astrophysics, planetology specialization",
@@ -2352,7 +2352,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-pipeline",
     "domain": "Petroleum Exploration",
-    "icon": "🔧",
+    "icon": "pipe",
     "title": "Pipeline Integrity Engineer",
     "location": "Paris, Pau, North Sea, Middle East, Africa",
     "formation": "Bac+5 (Master's degree) in civil engineering, geotechnics or geosciences",
@@ -2377,7 +2377,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-sol-contamine",
     "domain": "Environment & Natural Hazards",
-    "icon": "🧯",
+    "icon": "layers",
     "title": "Contaminated Sites & Soils Engineer",
     "location": "All major cities in France, specialized consultancies",
     "formation": "Bac+5 (Master's degree) in geosciences, hydrogeology or environment",
@@ -2402,7 +2402,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-specialiste-karst",
     "domain": "Hydrogeology & Water",
-    "icon": "🕳",
+    "icon": "cave",
     "title": "Karst Hydrogeology Specialist",
     "location": "Southern France, Jura, Causses, Alps, international",
     "formation": "Bac+5 (Master's degree) in hydrogeology or geology, karst specialization",
@@ -2427,7 +2427,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-expert-judicial",
     "domain": "Consulting & Digital",
-    "icon": "⚖️",
+    "icon": "scales",
     "title": "Forensic Expert Witness, Geosciences",
     "location": "France, Belgium, Switzerland (courts)",
     "formation": "Bac+5 (Master's degree) + 10–20 years' experience + registration on appellate court expert lists",
@@ -2452,7 +2452,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-chef-projet-minier",
     "domain": "Mining & Quarrying",
-    "icon": "🗂",
+    "icon": "folder",
     "title": "Junior Mineral Exploration Project Manager",
     "location": "Paris, Vancouver, Perth, Johannesburg, Lima",
     "formation": "Bac+5 (Master's degree) in geosciences, mining or resources track",
@@ -2477,7 +2477,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-consultant-esg",
     "domain": "Environment & Natural Hazards",
-    "icon": "🌿",
+    "icon": "plant",
     "title": "ESG Consultant, Geosciences",
     "location": "Paris, Lyon, major cities",
     "formation": "Bac+5 (Master's degree) in geosciences + ESG/sustainable development training or CSR Master's",
@@ -2502,7 +2502,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-methodes-forage",
     "domain": "Petroleum Exploration",
-    "icon": "🔩",
+    "icon": "drill",
     "title": "Drilling Methods & Fluids Engineer",
     "location": "Paris, Pau, Aberdeen, Houston, offshore",
     "formation": "Bac+5 (Master's degree) in geosciences, civil engineering or petroleum engineering + drilling specialization",
@@ -2527,7 +2527,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-hydrogeo-conseil",
     "domain": "Hydrogeology & Water",
-    "icon": "🧪",
+    "icon": "water",
     "title": "Approved Consulting Hydrogeologist",
     "location": "All of France, French-speaking Africa",
     "formation": "Bac+5 (Master's degree) in hydrogeology + hydrogeologist approval (ARS procedure) recommended",
@@ -2552,7 +2552,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-charge-risques-collec",
     "domain": "Environment & Natural Hazards",
-    "icon": "🏛",
+    "icon": "building",
     "title": "Natural Hazards Officer (Local Authority)",
     "location": "Anywhere in France : DREAL, DDT, local authorities",
     "formation": "Bac+5 (Master's degree) in geosciences or physical geography, natural hazards track",
@@ -2577,7 +2577,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-patrimoine-naturel",
     "domain": "Education & Research",
-    "icon": "🏞",
+    "icon": "mountain",
     "title": "Natural Heritage Geologist",
     "location": "Anywhere in France : nature parks, museums, local authorities",
     "formation": "Bac+5 (Master's degree) in geosciences + science outreach or museology training",
@@ -2602,7 +2602,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-devops-geo",
     "domain": "Mapping & GIS",
-    "icon": "⚙️",
+    "icon": "gear",
     "title": "Geospatial DevOps Engineer",
     "location": "Major cities, partial remote work",
     "formation": "Bac+5 (Master's degree) in geosciences or geography + development training (Python, SQL, cloud), or computer engineering + geosciences",
@@ -2627,7 +2627,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-analyste-credit-minier",
     "domain": "Mining & Quarrying",
-    "icon": "💹",
+    "icon": "coin",
     "title": "Mining Credit & Finance Analyst",
     "location": "Paris, London, Toronto, New York",
     "formation": "Bac+5 (Master's degree) in geosciences + MBA or finance Master's, or dual mining-finance degree",
@@ -2652,7 +2652,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ssp-senior",
     "domain": "Environment & Natural Hazards",
-    "icon": "🧹",
+    "icon": "layers",
     "title": "Senior Contaminated Sites & Soils Project Manager",
     "location": "Anywhere in France",
     "formation": "Bac+5 (Master's degree) in geosciences, hydrogeology or environmental engineering + contaminated sites training (ADEME, INERIS)",
@@ -2677,7 +2677,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-crm-critiques-eu",
     "domain": "Public Administration & International",
-    "icon": "🇪🇺",
+    "icon": "mineral",
     "title": "Critical Raw Materials Expert (European Commission / JRC)",
     "location": "Brussels, Ispra (Italy), Luxembourg",
     "formation": "Bac+5/8 (Master's or PhD) in economic geology or mineral resources + EPSO competition or national secondment",
@@ -2702,7 +2702,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-inspecteur-icpe",
     "domain": "Public Administration & International",
-    "icon": "🛡️",
+    "icon": "clipboard",
     "title": "Regulated Facilities Inspector (DREAL/DDPP)",
     "location": "All of France (regional DREAL offices, DDPP)",
     "formation": "Bac+5 (Master's degree) in geosciences, environment or process engineering + state engineer competition (IIM) or contract position",
@@ -2727,7 +2727,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-apres-mine",
     "domain": "Public Administration & International",
-    "icon": "🕳️",
+    "icon": "cart",
     "title": "Post-Mining Engineer (GEODERIS)",
     "location": "Nancy, Metz, Alès, Lens, Marseille (former mining basins)",
     "formation": "Bac+5 (Master's degree) in geosciences, geotechnical engineering or mining",
@@ -2752,7 +2752,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ipef",
     "domain": "Public Administration & International",
-    "icon": "🎓",
+    "icon": "course",
     "title": "State Engineer for Bridges, Water and Forests (IPEF)",
     "location": "Paris, regional DREAL offices, ministries, international (embassies)",
     "formation": "Bac+5/6 (Polytechnique, AgroParisTech, engineering schools) + IPEF competition or integration",
@@ -2777,7 +2777,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-expert-extractif-international",
     "domain": "Public Administration & International",
-    "icon": "🌍",
+    "icon": "globe",
     "title": "International Technical Expert, Extractive Sector (AFD / World Bank)",
     "location": "Paris, Washington, West Africa, Latin America, Central Asia",
     "formation": "Bac+5/8 (Master's or PhD) in geosciences, mining track + international field experience; English and often a second language",
@@ -2802,7 +2802,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-hydrographe",
     "domain": "Marine & Offshore Geology",
-    "icon": "🧭",
+    "icon": "ship",
     "title": "Hydrographic Engineer",
     "location": "Brest (SHOM), Toulon, French ports, seagoing missions worldwide",
     "formation": "Bac+5 (Master's degree) in hydrography/marine geomatics (ENSTA, Brest campus, naval schools) or geosciences + specialization",
@@ -2827,7 +2827,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-cables-sous-marins",
     "domain": "Marine & Offshore Geology",
-    "icon": "🔌",
+    "icon": "cable",
     "title": "Submarine Cable Route Engineer",
     "location": "Paris, Nantes, Calais, London, Singapore",
     "formation": "Bac+5 (Master's degree) in marine geosciences or ocean engineering",
@@ -2852,7 +2852,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-pilote-rov",
     "domain": "Marine & Offshore Geology",
-    "icon": "🤖",
+    "icon": "rov",
     "title": "ROV Pilot / Underwater Robotics Engineer",
     "location": "Brest, Marseille, Aberdeen, Singapore, West Africa",
     "formation": "Bac+2 to Bac+5 (BTS/specialized ROV pilot school, or geosciences + underwater robotics training)",
@@ -2877,7 +2877,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-irm-sous-marine",
     "domain": "Marine & Offshore Geology",
-    "icon": "🔧",
+    "icon": "tools",
     "title": "Subsea IRM Engineer (Inspection, Repair, Maintenance)",
     "location": "Aberdeen, Marseille, West Africa, Persian Gulf, Brazil",
     "formation": "Bac+5 (Master's degree) in ocean engineering, marine geosciences or offshore engineering",
@@ -2902,7 +2902,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-gemmologue",
     "domain": "Specialized Fields",
-    "icon": "💎",
+    "icon": "gem",
     "title": "Gemologist",
     "location": "Paris, Antwerp, Geneva, Bangkok, Hong Kong",
     "formation": "Bac+5 (Master's degree) in geosciences (mineralogy/crystallography) + gemology diploma (FGA, DUG, GIA)",
@@ -2927,7 +2927,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-archeologue",
     "domain": "Specialized Fields",
-    "icon": "🏺",
+    "icon": "vase",
     "title": "Geoarchaeologist (INRAP)",
     "location": "All of France (rescue excavations), regional INRAP centers",
     "formation": "Bac+5/8 (Master's or PhD) in geosciences (sedimentology, soil science) + specialization in rescue archaeology",
@@ -2952,7 +2952,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-cat-modeler",
     "domain": "Specialized Fields",
-    "icon": "📉",
+    "icon": "chart",
     "title": "Catastrophe Risk Modeler (CAT Modeler)",
     "location": "Paris, London, Zurich, Munich, New York",
     "formation": "Bac+5 (Master's degree) in geosciences (natural hazards, geophysics) + statistics/programming skills",
@@ -2977,7 +2977,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-terroir-viticole",
     "domain": "Specialized Fields",
-    "icon": "🍇",
+    "icon": "grape",
     "title": "Vineyard Terroir Geologist",
     "location": "Burgundy, Bordeaux, Champagne, Rhône Valley, Alsace",
     "formation": "Bac+5 (Master's degree) in geosciences (petrography, soil science) + terroir mapping experience",
@@ -3002,7 +3002,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-reseau-chaleur-geothermie",
     "domain": "Geothermal Energy & Storage",
-    "icon": "🌡️",
+    "icon": "pipe",
     "title": "Geothermal District Heating Operations Engineer",
     "location": "Greater Paris (Chevilly-Larue, Bobigny), Alsace, Auvergne, Aquitaine",
     "formation": "Bac+5 (Master's degree) in geosciences, energy or thermal engineering",
@@ -3027,7 +3027,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-etudes-geothermie-surface",
     "domain": "Geothermal Energy & Storage",
-    "icon": "🏠",
+    "icon": "home",
     "title": "Shallow Geothermal Design Engineer (ground-source heat pumps)",
     "location": "All regions of France (residential and commercial markets)",
     "formation": "Bac+5 (Master's degree) in geosciences or energy engineering, shallow geothermal specialization",
@@ -3052,7 +3052,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-foreur-geothermie-surface",
     "domain": "Geothermal Energy & Storage",
-    "icon": "🪚",
+    "icon": "drill",
     "title": "Shallow Geothermal Driller / Drilling Technician",
     "location": "All of France (residential and commercial sites)",
     "formation": "Bac+2/3 (BTS in applied geology or drilling, or CQP driller certificate); in-house training is common",
@@ -3077,7 +3077,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-sondeur-geotechnique",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🛠️",
+    "icon": "drill",
     "title": "Geotechnical Driller",
     "location": "All of France (geotechnical consultancy sites)",
     "formation": "Bac+2/3 (BTS in applied geology, CQP driller certificate) or field experience",
@@ -3102,7 +3102,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-technicien-labo-geotechnique",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🧫",
+    "icon": "flask",
     "title": "Geotechnical Laboratory Technician",
     "location": "All of France (regional consultancy laboratories)",
     "formation": "Bac+2/3 (BTS in applied geology, DUT in civil engineering); training in NF P94 standards",
@@ -3127,7 +3127,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-diagnostic-rga",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🏚️",
+    "icon": "crack",
     "title": "Clay Shrink–Swell Geotechnical Assessment Engineer (RGA)",
     "location": "All of France (areas of high/medium clay hazard: Greater Paris, Occitanie, Nouvelle-Aquitaine)",
     "formation": "Bac+5 (Master's degree) in geotechnical engineering or engineering geology",
@@ -3152,7 +3152,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-foreur-exploration-miniere",
     "domain": "Mining & Quarrying",
-    "icon": "⛓️",
+    "icon": "drill",
     "title": "Mineral Exploration Driller",
     "location": "Canada, Australia, West Africa, Latin America",
     "formation": "Vocational diamond driller training or CQP certificate, site experience; company training (Boart Longyear, Foraco)",
@@ -3177,7 +3177,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-geometre-minier",
     "domain": "Mining & Quarrying",
-    "icon": "📐",
+    "icon": "theodolite",
     "title": "Mine Surveyor",
     "location": "Mine sites and quarries (France, Africa, South America, Australia)",
     "formation": "Bac+3/5 in surveying/geomatics (surveying school) + mining specialization",
@@ -3202,7 +3202,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-photogrammetre",
     "domain": "Mapping & GIS",
-    "icon": "🛩️",
+    "icon": "plane",
     "title": "Photogrammetry / Aerial Image Processing Engineer",
     "location": "Paris, Toulouse, Saint-Mandé (IGN), Europe",
     "formation": "Bac+5 (Master's degree) in geomatics/geosciences, photogrammetry and image processing specialization",
@@ -3227,7 +3227,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-cartographe-terrain",
     "domain": "Mapping & GIS",
-    "icon": "🗺️",
+    "icon": "compass",
     "title": "Field Mapping Geologist (geological surveys and maps)",
     "location": "All of France (regional BRGM assignments)",
     "formation": "Bac+5 (Master's degree) in geosciences, solid field mapping experience",
@@ -3252,7 +3252,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-support-logiciels",
     "domain": "Consulting & Digital",
-    "icon": "🖥️",
+    "icon": "laptop",
     "title": "Geoscience Software Support Engineer",
     "location": "Paris, Pau, London, Houston",
     "formation": "Bac+5 (Master's degree) in geosciences + IT skills (software support, scripting)",
@@ -3277,7 +3277,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-commercial-geosciences",
     "domain": "Consulting & Digital",
-    "icon": "🤝",
+    "icon": "handshake",
     "title": "Geoscience Sales Engineer",
     "location": "Paris, Pau, London, Houston, Dubai",
     "formation": "Bac+5 (Master's degree) in geosciences + interest in sales, or dual degree with a business school",
@@ -3302,7 +3302,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-puits-wellsite",
     "domain": "Petroleum Exploration",
-    "icon": "🛢️",
+    "icon": "derrick",
     "title": "Wellsite Geologist",
     "location": "Oil and gas operating bases worldwide (offshore and onshore)",
     "formation": "Bac+5 (Master's degree) in geosciences + drilling site experience (often starting as a mud logger)",
@@ -3327,7 +3327,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-foreur-eau",
     "domain": "Hydrogeology & Water",
-    "icon": "🚿",
+    "icon": "drill",
     "title": "Water Well Driller",
     "location": "All of France, sub-Saharan Africa, South Asia (international assignments)",
     "formation": "Bac+2/3 (CQP water well driller certificate, BTS in applied geology) or site experience",
@@ -3352,7 +3352,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-diagnostic-gaz-sol",
     "domain": "Environment & Natural Hazards",
-    "icon": "☣️",
+    "icon": "gasleak",
     "title": "Soil Gas Assessment Engineer (radon, landfill gas, VOCs)",
     "location": "All of France (high radon potential areas, brownfield sites)",
     "formation": "Bac+5 (Master's degree) in geosciences, environment or health and safety",
@@ -3377,7 +3377,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-wellbore-stability",
     "domain": "Petroleum Exploration",
-    "icon": "🛢",
+    "icon": "drill",
     "title": "Wellbore Stability Engineer (well geomechanics)",
     "location": "Pau, Aberdeen, Houston, Dubai",
     "formation": "Bac+5 (Master's degree) in geosciences or petroleum engineering, geomechanics specialization",
@@ -3402,7 +3402,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-processing-engineer",
     "domain": "Mining & Quarrying",
-    "icon": "⛏",
+    "icon": "gear",
     "title": "Ore Processing Engineer",
     "location": "Mine sites in France/abroad (South America, Africa, Australia)",
     "formation": "Bac+5 (Master's degree) in mineral process engineering",
@@ -3427,7 +3427,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-groundwater-modeler",
     "domain": "Hydrogeology & Water",
-    "icon": "💧",
+    "icon": "laptop",
     "title": "Groundwater Modeler",
     "location": "Consultancies throughout France, international",
     "formation": "Bac+5 (Master's degree) in hydrogeology, groundwater modeling track",
@@ -3452,7 +3452,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-ingenieur-vrd",
     "domain": "Geotechnical Engineering & Construction",
-    "icon": "🚧",
+    "icon": "road",
     "title": "Roads and Utilities Design Engineer (VRD)",
     "location": "Consultancies throughout France",
     "formation": "Bac+5 (Master's degree) in civil or geotechnical engineering",
@@ -3477,7 +3477,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-charge-affaires-geothermie",
     "domain": "Geothermal Energy & Storage",
-    "icon": "🌡",
+    "icon": "thermo",
     "title": "Geothermal Project Development Manager",
     "location": "Greater Paris, Alsace, Aquitaine, international",
     "formation": "Bac+5 (Master's degree) in geosciences or engineering, interest in business development",
@@ -3502,7 +3502,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-compensation-ecologique",
     "domain": "Environment & Natural Hazards",
-    "icon": "🌱",
+    "icon": "plant",
     "title": "Biodiversity / Ecological Offset Engineer",
     "location": "Environmental consultancies throughout France",
     "formation": "Bac+5 (Master's degree) in environment/geosciences, ecology specialization",
@@ -3527,7 +3527,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-fondations-eolien-offshore",
     "domain": "Marine & Offshore Geology",
-    "icon": "🌊",
+    "icon": "turbine",
     "title": "Offshore Wind Foundation Geotechnical Engineer",
     "location": "Nantes, Brest, Le Havre, Scotland, Denmark",
     "formation": "Bac+5 (Master's degree) in offshore geotechnics or maritime civil engineering",
@@ -3552,7 +3552,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-charge-recherche-cnrs",
     "domain": "Education & Research",
-    "icon": "🔬",
+    "icon": "microscope",
     "title": "Research Scientist (CNRS / IRD / BRGM)",
     "location": "University laboratories throughout France, international field missions",
     "formation": "PhD + postdoctoral experience, researcher competition",
@@ -3577,7 +3577,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-fullstack-geospatial",
     "domain": "Mapping & GIS",
-    "icon": "🗺️",
+    "icon": "laptop",
     "title": "Geospatial Developer (full-stack GIS)",
     "location": "Paris, Toulouse, Grenoble, frequent remote work",
     "formation": "Bac+5 (Master's degree) in geomatics or computer science, with geoscience skills",
@@ -3602,7 +3602,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-guide-geotourisme",
     "domain": "Specialized Fields",
-    "icon": "🥾",
+    "icon": "boot",
     "title": "Geological Guide / Geotourism Leader",
     "location": "Mountain areas and UNESCO Geoparks (Chablais, Luberon, Beaujolais, Causses)",
     "formation": "Bac+3/5 in geosciences + mountain leader or tour guide diploma",
@@ -3627,7 +3627,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-unep-mission",
     "domain": "Public Administration & International",
-    "icon": "🌍",
+    "icon": "globe",
     "title": "Natural Resources Program Officer (UN Environment / UNEP)",
     "location": "Nairobi, Geneva, multi-country field missions",
     "formation": "Bac+5/8 (Master's or PhD) in geosciences + international relations, field experience in the Global South",
@@ -3652,7 +3652,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-qse-minier",
     "domain": "Mining & Quarrying",
-    "icon": "🦺",
+    "icon": "helmet",
     "title": "Mine Site QHSE Manager (Quality, Health, Safety, Environment)",
     "location": "Mine sites in France and abroad",
     "formation": "Bac+5 (Master's degree) in QHSE or geosciences + industrial safety specialization",
@@ -3677,7 +3677,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-technicien-forage-eau",
     "domain": "Hydrogeology & Water",
-    "icon": "💧",
+    "icon": "drill",
     "title": "Water Drilling Technician",
     "location": "Drilling sites throughout France",
     "formation": "Bac+2/3 (BTS in applied geology, BP in drilling) or in-house training",
@@ -3702,7 +3702,7 @@ window.CAREERS_EN = [
   {
     "id": "geo-business-analyst-geospatial",
     "domain": "Consulting & Digital",
-    "icon": "📊",
+    "icon": "chart",
     "title": "Geospatial Data Business Analyst",
     "location": "Paris, Lyon, remote work",
     "formation": "Bac+5 (Master's degree) in geosciences/data + data analysis skills",

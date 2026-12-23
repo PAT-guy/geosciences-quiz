@@ -631,24 +631,24 @@ var CAREER_QUIZ_V2 = {
 // Les huit critères : clé, icône, nom, puis ce que veulent dire une note basse et une note haute.
 const CAREER_DIMS = {
   fr: [
-    ["terrain", "🥾", "Terrain", "peu de terrain", "beaucoup de terrain"],
-    ["bureau", "💻", "Bureau", "peu de bureau", "travail de bureau et d'analyse"],
-    ["labo", "🔬", "Labo", "peu de laboratoire", "travail en laboratoire"],
-    ["certitude", "✅", "Certitude", "place à l'incertitude", "cadre structuré"],
-    ["exploration", "🔍", "Exploration", "peu d'exploration", "goût de la découverte"],
-    ["contact", "🤝", "Contact", "travail plutôt en solo", "beaucoup de contacts"],
-    ["mobilite", "✈️", "Mobilité", "peu de déplacements", "forte mobilité"],
-    ["impact", "🎯", "Impact", "expertise technique avant tout", "impact sur la société"],
+    ["terrain", "boot", "Terrain", "peu de terrain", "beaucoup de terrain"],
+    ["bureau", "laptop", "Bureau", "peu de bureau", "travail de bureau et d'analyse"],
+    ["labo", "microscope", "Labo", "peu de laboratoire", "travail en laboratoire"],
+    ["certitude", "check", "Certitude", "place à l'incertitude", "cadre structuré"],
+    ["exploration", "search", "Exploration", "peu d'exploration", "goût de la découverte"],
+    ["contact", "handshake", "Contact", "travail plutôt en solo", "beaucoup de contacts"],
+    ["mobilite", "plane", "Mobilité", "peu de déplacements", "forte mobilité"],
+    ["impact", "target", "Impact", "expertise technique avant tout", "impact sur la société"],
   ],
   en: [
-    ["terrain", "🥾", "Field", "little fieldwork", "a lot of fieldwork"],
-    ["bureau", "💻", "Office", "little office work", "office and analysis work"],
-    ["labo", "🔬", "Lab", "little lab work", "laboratory work"],
-    ["certitude", "✅", "Certainty", "room for uncertainty", "a structured setting"],
-    ["exploration", "🔍", "Exploration", "little exploration", "a taste for discovery"],
-    ["contact", "🤝", "Contact", "mostly solo work", "a lot of contact"],
-    ["mobilite", "✈️", "Mobility", "little travel", "high mobility"],
-    ["impact", "🎯", "Impact", "technical expertise first", "impact on society"],
+    ["terrain", "boot", "Field", "little fieldwork", "a lot of fieldwork"],
+    ["bureau", "laptop", "Office", "little office work", "office and analysis work"],
+    ["labo", "microscope", "Lab", "little lab work", "laboratory work"],
+    ["certitude", "check", "Certainty", "room for uncertainty", "a structured setting"],
+    ["exploration", "search", "Exploration", "little exploration", "a taste for discovery"],
+    ["contact", "handshake", "Contact", "mostly solo work", "a lot of contact"],
+    ["mobilite", "plane", "Mobility", "little travel", "high mobility"],
+    ["impact", "target", "Impact", "technical expertise first", "impact on society"],
   ],
 };
 // Réponses et métiers n'utilisent pas la même échelle : la moyenne des réponses ne
@@ -771,7 +771,7 @@ function _showCareerResult() {
         more: "more than your answers suggest",
         less: "less than your answers suggest",
         view: "View career sheet: ",
-        again: "↩ Start again",
+        again: "Start again",
         all: "See all careers →",
       }
     : {
@@ -790,7 +790,7 @@ function _showCareerResult() {
         more: "plus que dans tes réponses",
         less: "moins que dans tes réponses",
         view: "Voir la fiche métier : ",
-        again: "↩ Recommencer",
+        again: "Recommencer",
         all: "Voir tous les métiers →",
       };
   const dims = CAREER_DIMS[en ? "en" : "fr"];
@@ -806,14 +806,14 @@ function _showCareerResult() {
   el.innerHTML = `
 <div class="orient-profile">
 <div class="orient-title">${T.profile}</div>
-<div class="orient-chips">${top.length ? top.map((d) => `<span>${d[1]} ${say(d[0], values[d[0]])}</span>`).join("") : `<span>${T.flat}</span>`}</div>
+<div class="orient-chips">${top.length ? top.map((d) => `<span>${svgIcon(d[1])} ${say(d[0], values[d[0]])}</span>`).join("") : `<span>${T.flat}</span>`}</div>
 </div>
 ${clear ? "" : `<p class="career-note" id="orient-vague">${T.vague}</p>`}
 <div class="orient-title">${T.dims}</div>
 <div class="orient-dims">
 ${dims
   .map(
-    ([dim, icon, name]) => `<div title="${say(dim, values[dim] || 1)}"><span>${icon}</span><span>${name}</span>
+    ([dim, icon, name]) => `<div title="${say(dim, values[dim] || 1)}"><span>${svgIcon(icon)}</span><span>${name}</span>
 <div class="orient-bar"><i style="left:${50 + Math.min(0, values[dim] / CAREER_MATCH.SPAN) * 50}%;width:${(Math.abs(values[dim]) / CAREER_MATCH.SPAN) * 50}%"></i></div></div>`,
   )
   .join("")}
@@ -828,10 +828,10 @@ ${CAREER_MATCH.top(values)
     const why = m.common.map((p) => say(p.dim, p.job)).join(", ") || T.none;
     return `
 <button class="card" onclick="showCareer('${c.id}')" aria-label="${T.view}${c.title}">
-<span class="orient-icon">${c.icon}</span>
+<span class="orient-icon">${svgIcon(c.icon)}</span>
 <span class="orient-text">
 <strong>${c.title}</strong>
-<small style="color:${careerColor(c)}">${c.domain}</small>
+<small class="career-dom" style="--dom:${careerColor(c)}">${c.domain}</small>
 <span><b>${T.common}</b> ${why}</span>
 ${m.worst ? `<span><b>${T.check}</b> ${dims.find((d) => d[0] === m.worst.dim)[2]}, ${m.worst.job > m.worst.user ? T.more : T.less}</span>` : ""}
 </span>
@@ -841,7 +841,7 @@ ${m.worst ? `<span><b>${T.check}</b> ${dims.find((d) => d[0] === m.worst.dim)[2]
   .join("")}
 </div>
 <div style="display:flex;gap:10px;flex-wrap:wrap">
-<button onclick="startCareerQuiz()" class="btn-p" style="font-size:.87rem">${T.again}</button>
+<button onclick="startCareerQuiz()" class="btn-p" style="font-size:.87rem">${svgIcon("repeat")} ${T.again}</button>
 <button onclick="go('careers')" class="btn-s" style="font-size:.87rem">${T.all}</button>
 </div>`;
 }
