@@ -32,8 +32,8 @@ function renderAtlas(kind) {
     const search = fold([name,group,...values].join(" "));
     return {id,name,group,values,hint,search,x};
   });
-  const illustration = ({x}) => {
-    if (kind === "rocks") return rockFamSVG(x.fam);
+  const illustration = ({x, id}) => {
+    if (kind === "rocks") return rockSVG(id);
     if (kind === "fossils") return fossilCatSVG(x.cat);
     const color = "#215d63";
     return habitShapeSVG(mineralHabitId(x),color) || crystalSVG(x.sys,color);
@@ -57,7 +57,7 @@ function renderAtlas(kind) {
       <button class="atlas-reset">${tr("Réinitialiser","Reset")}</button>
     </div>
     <details class="atlas-drill mineral-key"><summary>${tr("Entraînement à l’identification","Identification practice")}</summary><div class="drill-body"></div></details>
-    <p class="atlas-info"><strong role="status"></strong> · ${tr("Schémas indicatifs par forme ou famille. Sélectionne deux fiches pour les comparer.","Illustrations by shape or family. Select two entries to compare.")}</p>
+    <p class="atlas-info"><strong role="status"></strong> · ${(kind === "rocks" ? tr("Textures schématiques, sans échelle commune. ","Schematic textures, not to a common scale. ") : tr("Schémas indicatifs par forme ou famille. ","Illustrations by shape or family. ")) + tr("Sélectionne deux fiches pour les comparer.","Select two entries to compare.")}</p>
     <div class="atlas-selection" hidden></div>
     <div class="atlas-grid"></div>
     <dialog aria-labelledby="${kind}-dialog-title">

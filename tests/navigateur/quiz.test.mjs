@@ -625,3 +625,76 @@ describe('sauvegarde', { concurrency: 4 }, () => {
     assert.equal((await stored(page)).stats.total, 2);
   });
 });
+
+test('les schémas des cours et du terrain sont complets et lisibles', async (t) => {
+  for (const lang of ['fr', 'en']) {
+    const { page } = await open(t, { lang });
+    await page.evaluate(() => go('courses'));
+    await page.waitForFunction(() => courseList()?.length);
+    const problems = await page.evaluate(() => {
+      const found = [];
+      const sections = courseList().flatMap((c) => c.modules.flatMap((m, i) => m.sections.map((s, j) => `${c.id} ${i}.${j}`)));
+      const drawings = [
+        ...COURSE_DRAWINGS.keys.map((key) => [key, COURSE_DRAWINGS.course(key, key)]),
+        ...TERRAIN.map((x, i) => [`terrain ${i}`, COURSE_DRAWINGS.field(i, x.titre) || 'absent']),
+      ];
+      for (const key of COURSE_DRAWINGS.keys) if (!sections.includes(key)) found.push(`${key}: section absente`);
+      const box = document.createElement('div');
+      box.style.cssText = 'position:fixed;top:0;left:0;width:800px';
+      document.body.append(box);
+      for (const [key, html] of drawings.filter(([, html]) => html)) {
+        box.innerHTML = html;
+        const svg = box.querySelector('svg');
+        if (!svg) { found.push(`${key}: aucun dessin`); continue; }
+        if (/NaN|undefined/.test(html)) found.push(`${key}: coordonnée invalide`);
+        const frame = svg.getBoundingClientRect();
+        const texts = [...svg.querySelectorAll('text')].filter((x) => x.textContent.trim()).map((x) => {
+          const r = x.getBoundingClientRect();
+          return { text: x.textContent, l: r.left, r: r.right, t: r.top + r.height * 0.2, b: r.bottom - r.height * 0.2 };
+        });
+        texts.forEach((a, i) => {
+          if (a.l < frame.left || a.r > frame.right || a.t < frame.top || a.b > frame.bottom) found.push(`${key}: « ${a.text} » sort du cadre`);
+          for (const b of texts.slice(i + 1)) {
+            if (a.l < b.r - 2 && b.l < a.r - 2 && a.t < b.b && b.t < a.b) found.push(`${key}: « ${a.text} » recouvre « ${b.text} »`);
+          }
+        });
+      }
+      box.remove();
+      const rocks = ROCKS.map((_, i) => rockSVG(i));
+      if (rocks.includes('') || new Set(rocks).size !== ROCKS.length) found.push('une roche sans dessin propre');
+      return found;
+    });
+    assert.deepEqual(problems, [], lang);
+  }
+});
+
+test('analyse sismique : chaque section se résout au toucher et au clavier', async (t) => {
+  for (const [lang, right, wrong] of [['fr', /^Exact/, /pas ça/], ['en', /^Correct/, /Not there/]]) {
+    const { page } = await open(t, { lang });
+    await page.waitForFunction((en) => (state.lang === 'en') === en, lang === 'en');
+    await page.evaluate(() => go('seismic'));
+    const canvas = page.locator('#sis-canvas');
+    const touch = async (x, time) => {
+      await canvas.scrollIntoViewIfNeeded();
+      const box = await canvas.boundingBox();
+      await canvas.click({ position: { x: 40 + x * (box.width - 48), y: 26 + (time / 2) * (box.height - 34) } });
+    };
+    const points = [[0.5, 0.37], [0.58, 1], [0.52, 0.88], [0.5, 1.3], [0.2, 0.89], [0.5, 0.98], [0.85, 0.92]];
+    assert.equal(points.length, await page.evaluate(() => SEISMIC.cases.length));
+    for (const [i, [x, time]] of points.entries()) {
+      await touch(0.05, 1.9);
+      assert.match(await page.locator('#sis-msg').textContent(), wrong, `${lang} ${i}`);
+      await touch(x, time);
+      assert.match(await page.locator('#sis-msg').textContent(), right, `${lang} ${i}`);
+      await page.evaluate(() => SEISMIC.next());
+    }
+    assert.match(await page.locator('#sis-count').textContent(), /^7 \/ 7/);
+    // Au clavier : du point de départ au fond marin, puis Entrée.
+    await canvas.focus();
+    for (let i = 0; i < 12; i++) await page.keyboard.press('ArrowDown');
+    await page.keyboard.press('Enter');
+    assert.match(await page.locator('#sis-msg').textContent(), right);
+    await page.evaluate(() => SEISMIC.course());
+    assert.equal(await page.locator('#courses-module h2, #courses-module .back-btn').first().isVisible(), true);
+  }
+});

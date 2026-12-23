@@ -140,7 +140,7 @@ ${m.icon} ${m.level}
 <div class="card" style="margin-bottom:14px">
 <div style="font-family:var(--serif);font-size:1.05rem;color:var(--ink);margin-bottom:12px;font-weight:700">${c.icon} ${sec.title}</div>
 <div style="font-size:.87rem;color:var(--ink);line-height:1.75">${sec.content}</div>
-${sec.svg ? sec.svg : ""}
+${COURSE_DRAWINGS.course(`${c.id} ${_activeLevel}.${_activeSection}`, sec.title)}
 </div>
 <div style="border-radius:10px;background:var(--cream);padding:16px;margin-bottom:12px">
 <div style="font-family:var(--serif);font-size:.95rem;color:var(--ink);margin-bottom:12px;font-weight:700">📝 Vérification des acquis</div>

@@ -1,4 +1,4 @@
-const version = "4655e78d1e54d5c1";
+const version = "2d67a7d875a45e62";
 const assets = [
   "index.html",
   "manifest.json",
@@ -106,6 +106,8 @@ const assets = [
   "js/revision.js",
   "data/pratique.js",
   "js/schemas.js",
+  "js/schemas_cours.js",
+  "js/roches_dessins.js",
   "js/cours.js",
   "js/flashcards.js",
   "js/glossaire.js",
@@ -120,11 +122,11 @@ const assets = [
   "js/atlas.js",
   "js/collections.js",
   "js/outils.js",
+  "js/sismique.js",
   "js/bibliographie.js",
   "js/carte.js",
   "js/ressources.js",
   "js/profil.js",
   "js/interface.js",
-  "js/illustrations.js",
   "js/traduction.js"
 ];
