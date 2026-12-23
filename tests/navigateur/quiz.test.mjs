@@ -904,7 +904,19 @@ test('la page À propos compte les vraies données, dans les deux langues', asyn
     assert.equal(Object.keys(rows).length, 10);
     assert.ok(Object.values(rows).every((n) => n > 0));
     assert.equal(rows.questions, questions);
-    assert.equal(rows.glossary, await page.evaluate(() => (window.GLOSSARY_FR || GLOSSARY).length));
+    assert.equal(rows.glossary, 1037);
     if (lang === 'en') assert.doesNotMatch(text, /À propos|Contenu|Thèmes|Conçu|Disponibilité|Tu as/);
   }
+});
+
+test('en anglais, chaque notion du glossaire est unique et les messages sont traduits', async (t) => {
+  const { page, dialogs } = await open(t, { lang: 'en' });
+  await page.waitForFunction(() => state.lang === 'en');
+  const seen = await page.evaluate(() => ({ en: GLOSSARY.length, fr: GLOSSARY_FR.length, terms: GLOSSARY.map((g) => g.t) }));
+  assert.equal(seen.en, seen.fr);
+  assert.ok(seen.terms.includes('Aquifer') && !seen.terms.includes('Aquifère'));
+  await page.evaluate(() => { state.errors = []; startErrorQuiz(); });
+  assert.equal(dialogs.at(-1), 'No mistakes recorded!');
+  const left = await page.evaluate(() => ['strat', 'dashboard', 'errors', 'daily'].map((s) => { go(s); return document.getElementById('s-' + s).textContent; }).join(' '));
+  assert.doesNotMatch(left, /Hadéen|Cliquez|Pas encore|Aucune erreur|Défi du jour/);
 });

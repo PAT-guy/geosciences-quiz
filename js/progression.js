@@ -333,13 +333,11 @@ function importData(file) {
       );
       return;
     }
+    const en = state.lang === "en";
+    const date = data.exportDate && new Date(data.exportDate).toLocaleDateString(en ? "en-GB" : "fr-FR");
     alert(
-      "✅ Sauvegarde importée avec succès" +
-        (data.exportDate
-          ? " (exportée le " +
-            new Date(data.exportDate).toLocaleDateString("fr-FR") +
-            ")"
-          : "") +
+      (en ? "✅ Backup imported" : "✅ Sauvegarde importée avec succès") +
+        (date ? (en ? ` (exported on ${date})` : ` (exportée le ${date})`) : "") +
         ".",
     );
   };
