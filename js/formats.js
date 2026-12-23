@@ -129,6 +129,8 @@ function renderFormat(q, exam) {
       if (event.key !== "Enter" || exam || submit.disabled) return;
       // Le même appui ne doit pas aussi passer à la question suivante.
       event.preventDefault();
+      // Désactivé avec le focus, le champ avalerait un second appui immédiat.
+      input.blur();
       submit.click();
     };
     const name = document.createElement("span");
