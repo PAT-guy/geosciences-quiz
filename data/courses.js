@@ -1329,7 +1329,7 @@ var COURSES = [
                   "Les éruptions volcaniques"
                 ],
                 "c": 2,
-                "e": "Le RGA coûte ~500 M€/an en France (indemnisations Cat Nat). Les argiles gonflantes (smectites) se rétractent en sécheresse (fissures) et gonflent lors de la réhumidification — affectant surtout les maisons individuelles à fondations superficielles."
+                "e": "Le RGA a coûté environ 1,5 Md€ par an en France entre 2018 et 2022, selon la CCR, contre 375 M€ entre 1995 et 2015. Les argiles gonflantes (smectites) se rétractent en sécheresse (fissures) et gonflent lors de la réhumidification — affectant surtout les maisons individuelles à fondations superficielles."
               },
               {
                 "q": "Le PPR (Plan de Prévention des Risques) est :",
@@ -3095,7 +3095,7 @@ var COURSES = [
         "sections": [
           {
             "title": "Qu'est-ce qu'un aquifère ?",
-            "content": "Sous nos pieds, la roche et le sol contiennent souvent de l'eau : c'est ce qu'on appelle un <strong>aquifère</strong>, une couche capable de stocker de l'eau dans ses pores ou ses fissures et de la laisser circuler. La limite supérieure de cette eau souterraine s'appelle la <strong>nappe phréatique</strong> : au-dessus, le sol contient à la fois de l'air et de l'eau, c'est la zone non saturée ; au-dessous, tous les vides sont remplis d'eau, c'est la zone saturée. Cette eau ne vient pas de nulle part : dans le <strong>cycle de l'eau</strong>, une partie de la pluie s'infiltre lentement à travers le sol jusqu'à atteindre la nappe, un processus appelé <strong>recharge</strong>. C'est cette réserve souterraine, invisible mais immense, qui alimente les puits, les sources naturelles et une grande partie de l'eau potable consommée dans le monde.",
+            "content": "Sous nos pieds, la roche et le sol contiennent souvent de l'eau : c'est ce qu'on appelle un <strong>aquifère</strong>, une couche capable de stocker de l'eau dans ses pores ou ses fissures et de la laisser circuler. La première nappe rencontrée sous la surface s'appelle la <strong>nappe phréatique</strong>. Sa limite supérieure est la surface libre : au-dessus, le sol contient à la fois de l'air et de l'eau, c'est la zone non saturée ; au-dessous, tous les vides sont remplis d'eau, c'est la zone saturée. Cette eau ne vient pas de nulle part : dans le <strong>cycle de l'eau</strong>, une partie de la pluie s'infiltre lentement à travers le sol jusqu'à atteindre la nappe, un processus appelé <strong>recharge</strong>. C'est cette réserve souterraine, invisible mais immense, qui alimente les puits, les sources naturelles et une grande partie de l'eau potable consommée dans le monde.",
             "svg": "<svg viewBox=\"0 0 400 250\" style=\"width:100%;max-width:360px;display:block;margin:12px auto\"><rect width=\"400\" height=\"250\" fill=\"#eaf2f8\" rx=\"8\"/><rect x=\"0\" y=\"60\" width=\"400\" height=\"190\" fill=\"#d9c9a3\"/><rect x=\"0\" y=\"150\" width=\"400\" height=\"100\" fill=\"#7fb3d5\"/><rect x=\"0\" y=\"150\" width=\"400\" height=\"100\" fill=\"#5499c7\" opacity=\"0.4\"/><line x1=\"0\" y1=\"150\" x2=\"400\" y2=\"150\" stroke=\"#1565c0\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/><text x=\"330\" y=\"145\" fill=\"#1565c0\" font-size=\"11\" font-family=\"sans-serif\" font-weight=\"bold\">Nappe (eau)</text><rect x=\"185\" y=\"20\" width=\"14\" height=\"150\" fill=\"#7a7a7a\"/><rect x=\"178\" y=\"10\" width=\"28\" height=\"14\" fill=\"#4a4a4a\"/><line x1=\"192\" y1=\"34\" x2=\"192\" y2=\"150\" stroke=\"#333\" stroke-width=\"1\" stroke-dasharray=\"2,2\"/><text x=\"215\" y=\"30\" fill=\"#3b2a1a\" font-size=\"10\" font-family=\"sans-serif\">Puits</text><text x=\"20\" y=\"80\" fill=\"#3b2a1a\" font-size=\"10\" font-family=\"sans-serif\">Zone non saturée</text><text x=\"20\" y=\"200\" fill=\"#0d3d61\" font-size=\"10\" font-family=\"sans-serif\" font-weight=\"bold\">Zone saturée (aquifère)</text><path d=\"M60,10 C65,25 55,30 60,40\" stroke=\"#1565c0\" stroke-width=\"2\" fill=\"none\"/><path d=\"M100,10 C105,25 95,30 100,40\" stroke=\"#1565c0\" stroke-width=\"2\" fill=\"none\"/><text x=\"45\" y=\"10\" fill=\"#1565c0\" font-size=\"9\" font-family=\"sans-serif\">infiltration</text></svg>",
             "quiz": [
               {
@@ -3110,7 +3110,7 @@ var COURSES = [
                 "e": "Un aquifère est une formation géologique (sable, grès, calcaire fracturé...) dont les pores ou les fissures sont suffisamment nombreux et connectés pour stocker de l'eau et permettre son écoulement, contrairement à une roche imperméable."
               },
               {
-                "q": "Que représente la nappe phréatique dans un aquifère libre ?",
+                "q": "Que représente la surface libre de la nappe phréatique ?",
                 "opts": [
                   "La quantité totale d'eau douce disponible sur un continent",
                   "La profondeur maximale à laquelle un puits peut être creusé",
@@ -3118,7 +3118,7 @@ var COURSES = [
                   "La limite supérieure de la zone saturée en eau, sous laquelle tous les vides sont remplis d'eau"
                 ],
                 "c": 3,
-                "e": "Au-dessus de la nappe phréatique, le sol contient de l'air et de l'eau (zone non saturée) ; au-dessous, tous les vides sont remplis d'eau (zone saturée). C'est cette limite que touche un puits qui commence à donner de l'eau."
+                "e": "Au-dessus de la surface libre, le sol contient de l'air et de l'eau (zone non saturée) ; au-dessous, tous les vides sont remplis d'eau (zone saturée). C'est cette limite que touche un puits qui commence à donner de l'eau."
               },
               {
                 "q": "Comment l'eau de pluie rejoint-elle généralement une nappe souterraine ?",

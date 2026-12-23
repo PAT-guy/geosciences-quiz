@@ -200,10 +200,10 @@ var ECONOMY = {
         },
         {
           "k": "Coût sinistres sécheresse 2022 (RGA)",
-          "v": "~5,5 Md€ (record historique)"
+          "v": "~3,5 Md€ (estimation CCR)"
         }
       ],
-      "filiere": "En France, la norme NF P 94-500 structure les missions géotechniques en 5 niveaux (G1 à G5) : G1 = étude préalable de site, G2 = conception, G3/G4 = suivi de travaux, G5 = expertise. Depuis la loi ELAN (2018), une étude géotechnique G1 est obligatoire pour tout projet de construction en zone exposée au retrait-gonflement des argiles (environ 48% du territoire).\n**Grand Paris et grands travaux :** Les métros du Grand Paris Express (200 km de tunnels) représentent le plus grand chantier géotechnique d'Europe. Plus de 300 géologues et géotechniciens y travaillent ou y ont travaillé, pour caractériser les terrains (craie, calcaire grossier, marnes, gypse), dimensionner les soutènements et gérer les surprises géologiques.\n**Risque économique :** Les sinistres géotechniques (tassements différentiels, glissements, fondations sous-dimensionnées) coûtent ~1 Md€/an aux assureurs français. La sécheresse de 2022 a provoqué 5,5 Md€ de dégâts liés au retrait-gonflement des argiles seul — illustrant l'enjeu économique d'une bonne caractérisation des sols en contexte de changement climatique."
+      "filiere": "En France, la norme NF P 94-500 structure les missions géotechniques en 5 niveaux (G1 à G5) : G1 = étude préalable de site, G2 = conception, G3/G4 = suivi de travaux, G5 = expertise. Depuis la loi ELAN (2018), une étude géotechnique G1 est obligatoire pour tout projet de construction en zone exposée au retrait-gonflement des argiles (environ 48% du territoire).\n**Grand Paris et grands travaux :** Les métros du Grand Paris Express (200 km de tunnels) représentent le plus grand chantier géotechnique d'Europe. Plus de 300 géologues et géotechniciens y travaillent ou y ont travaillé, pour caractériser les terrains (craie, calcaire grossier, marnes, gypse), dimensionner les soutènements et gérer les surprises géologiques.\n**Risque économique :** Les sinistres géotechniques (tassements différentiels, glissements, fondations sous-dimensionnées) coûtent ~1 Md€/an aux assureurs français. La sécheresse de 2022 a provoqué environ 3,5 Md€ de sinistres (estimation CCR) liés au retrait-gonflement des argiles seul — illustrant l'enjeu économique d'une bonne caractérisation des sols en contexte de changement climatique."
     },
     {
       "id": "econ-risques",
@@ -217,7 +217,7 @@ var ECONOMY = {
         },
         {
           "k": "Coût sécheresse 2022 France",
-          "v": "~5,5 Md€ (retrait-gonflement argiles)"
+          "v": "~3,5 Md€ (retrait-gonflement argiles, CCR)"
         },
         {
           "k": "Marché études risques naturels France",
