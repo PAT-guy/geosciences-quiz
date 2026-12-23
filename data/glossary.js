@@ -571,7 +571,7 @@ var GLOSSARY = [
   },
   {
     "t": "Mud weight window",
-    "d": "Plage de densité de boue de forage acceptable pour maintenir la stabilité d'un puits, bornée par la pression minimale (au-delà de laquelle un risque d'effondrement des parois ou de venue apparaît) et la pression maximale (au-delà de laquelle la formation risque de se fracturer sous l'effet de la boue).",
+    "d": "Plage de densités de boue qui garde un puits stable pendant le forage. Au-dessous de la limite basse, les parois peuvent s'effondrer ou les fluides de la formation entrer dans le puits (venue) ; au-dessus de la limite haute, la boue peut fracturer la formation et s'y perdre.",
     "c": "Ingénierie pétrolière"
   },
   {
@@ -2836,7 +2836,7 @@ var GLOSSARY = [
   },
   {
     "t": "Qualified Person (QP)",
-    "d": "Géologue ou ingénieur minier accrédité, professionnellement responsable de l'exactitude des estimations de ressources et réserves selon les codes de reporting (JORC, NI 43-101, PERC).",
+    "d": "Géologue ou ingénieur expérimenté, membre d'un ordre ou d'une association professionnelle reconnue, qui engage sa responsabilité sur les informations techniques publiées selon la norme canadienne NI 43-101. Les codes JORC (Australasie) et PERC (Europe) emploient le terme Competent Person.",
     "c": "Ressources minérales"
   },
   {
@@ -4271,7 +4271,7 @@ var GLOSSARY = [
   },
   {
     "t": "Onlap",
-    "d": "Terminaison stratale d'une strate en biseau contre une surface plus ancienne inclinée, dans le sens de la progradation ou de la transgression.",
+    "d": "Terminaison de strates, horizontales ou peu inclinées à l'origine, qui viennent buter vers l'amont-pendage contre une surface plus ancienne et plus inclinée. Terme français : biseau d'aggradation.",
     "c": "Stratigraphie"
   },
   {

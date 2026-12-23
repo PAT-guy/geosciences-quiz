@@ -288,6 +288,7 @@ describe('chargement à la demande', { concurrency: 4 }, () => {
     const french = await card.textContent();
     await page.locator('#lang-toggle-btn').click();
     await page.waitForFunction(() => state.lang === 'en');
+    assert.equal(await page.title(), 'RévisTerre · The geosciences quiz');
     assert.equal(await page.evaluate(() => questionList(QDB).every((q) => q.uid.startsWith('en-'))), true);
     await page.waitForFunction((french) => document.querySelector('#courses-home [role=button]')?.textContent !== french, french);
     await page.evaluate(() => go('fiches'));
@@ -298,6 +299,7 @@ describe('chargement à la demande', { concurrency: 4 }, () => {
     await page.evaluate(() => go('courses'));
     await card.waitFor();
     assert.equal(await card.textContent(), french);
+    assert.equal(await page.title(), 'RévisTerre · Le quiz des géosciences');
   });
 
   test('un téléchargement impossible est signalé et peut être relancé', async (t) => {

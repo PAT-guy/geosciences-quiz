@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GéoSciences Quiz — Édition Complète Hors Ligne</title>
+<title>RévisTerre · Le quiz des géosciences</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#112f36">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIyIiBmaWxsPSIjMTEyZjM2Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAgNTApIHNjYWxlKDAuOTIpIHRyYW5zbGF0ZSgtNTAgLTQ4LjcpIj48Y2xpcFBhdGggaWQ9ImxvZ28tY291cGUiPjxwYXRoIGQ9Ik0xOS4yNSAzMkEzMC43NSAzMC43NSAwIDEgMSA3MS4zNiA1NC4xMkM2NC41MyA2MC43MiA1OS4yNSA2Mi41IDU5LjI1IDcxSDQwLjc1QzQwLjc1IDU5IDQ0LjUgNTMuNiA1OC41MSA0MC44MUExMi4yNSAxMi4yNSAwIDEgMCAzNy43NSAzMloiLz48L2NsaXBQYXRoPjxnIGNsaXAtcGF0aD0idXJsKCNsb2dvLWNvdXBlKSI+PHBhdGggZD0iTTAgLTQ3LjlMMTAwIC02Ny45TDEwMCAyMS40TDAgNDEuNFoiIGZpbGw9IiNmNmVhZDAiLz48cGF0aCBkPSJNMCA0NS42TDEwMCAyNS42TDEwMCAzOC45TDAgNTguOVoiIGZpbGw9IiNlMmFkNGYiLz48cGF0aCBkPSJNMCA2My4xTDEwMCA0My4xTDEwMCAxNDcuOUwwIDE2Ny45WiIgZmlsbD0iI2Y2ZWFkMCIvPjwvZz48cGF0aCBkPSJNMzkuNSA4Ni41YTEwLjUgMTAuNSAwIDEgMCAyMSAwYTEwLjUgMTAuNSAwIDEgMCAtMjEgMFoiIGZpbGw9IiNlMmFkNGYiLz48L2c+PC9zdmc+">
@@ -15,10 +15,10 @@
 <header>
   <nav aria-label="Navigation principale" style="display:contents">
   <button class="burger-btn" id="burger-btn" onclick="toggleSidebar()" aria-label="Ouvrir/fermer le menu" aria-expanded="false" aria-controls="sidebar">&#9776;</button>
-  <button class="brand" onclick="go('home')" title="Accueil" aria-label="Retour à l'accueil — GéoSciences Quiz">
+  <button class="brand" onclick="go('home')" title="Accueil" aria-label="Retour à l'accueil, RévisTerre">
     <svg class="brand-logo" viewBox="17 -1 66 99" aria-hidden="true"><clipPath id="logo-coupe"><path d="M19.25 32A30.75 30.75 0 1 1 71.36 54.12C64.53 60.72 59.25 62.5 59.25 71H40.75C40.75 59 44.5 53.6 58.51 40.81A12.25 12.25 0 1 0 37.75 32Z"/></clipPath><g clip-path="url(#logo-coupe)"><path d="M0 -48.7L100 -68.7L100 20.9L0 40.9Z" fill="#f6ead0"/><path d="M0 43.5L100 23.5L100 32.3L0 52.3Z" fill="#e2ad4f"/><path d="M0 54.9L100 34.9L100 43.7L0 63.7Z" fill="#6fa8a3"/><path d="M0 66.3L100 46.3L100 148.7L0 168.7Z" fill="#f6ead0"/></g><path d="M40.4 86.5a9.6 9.6 0 1 0 19.2 0a9.6 9.6 0 1 0 -19.2 0Z" fill="#e2ad4f"/></svg>
     <div>
-      <div class="brand-name">GéoSciences Quiz</div>
+      <div class="brand-name">RévisTerre</div>
       <div class="brand-sub">UniLaSalle Beauvais · v3.3</div>
     </div>
   </button>
@@ -153,8 +153,8 @@
       </g>
     </svg>
     <div class="hero-text">
-      <h1 class="hero-title">GéoSciences <em>Quiz</em></h1>
-      <p class="hero-sub">L'outil de révision complet pour les géosciences — UniLaSalle Beauvais.<br>Quiz, fiches de cours, stratigraphie, métiers et plus.</p>
+      <h1 class="hero-title">Révis<em>Terre</em></h1>
+      <p class="hero-sub">L'outil de révision complet pour les géosciences, à UniLaSalle Beauvais.<br>Quiz, fiches de cours, stratigraphie, métiers et plus.</p>
       <div class="hero-stats-row">
         <div class="hero-stat"><span class="hero-stat-n" id="hero-n-q">—</span><span class="hero-stat-l">Questions</span></div>
         <div class="hero-stat"><span class="hero-stat-n">22</span><span class="hero-stat-l">Thèmes</span></div>
@@ -544,7 +544,7 @@
   <button class="back-btn" onclick="go('home')">← Accueil</button><h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg> <span>À propos</span></h2>
 
   <div style="background:var(--surface-dark);color:var(--text-on-dark);padding:20px 22px;margin-bottom:16px;border-radius:12px">
-    <div style="font-size:.75rem;color:rgba(242,236,224,.8);text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px;font-family:var(--sans)">GéoSciences Quiz · v3.3</div>
+    <div style="font-size:.75rem;color:rgba(242,236,224,.8);text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px;font-family:var(--sans)">RévisTerre · v3.3</div>
     <div style="font-family:var(--serif);font-size:1.15rem;color:var(--gold-lt);margin-bottom:8px">Ressource pédagogique libre pour les géosciences</div>
     <div style="font-size:.87rem;color:rgba(242,236,224,.8);line-height:1.65">Conçu pour les étudiants de l’école UniLaSalle Beauvais, formation géosciences et ingénierie du sous-sol.</div>
   </div>
