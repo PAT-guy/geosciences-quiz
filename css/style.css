@@ -2594,3 +2594,30 @@ symbol .f, symbol .q { stroke: none; }
 .sec-hdr:has(> .ico) { gap: .4em; }
 .brand-logo { width: 25px; height: 37px; flex: none; }
 .lvl-dot { display: inline-block; width: .7em; height: .7em; border-radius: 50%; }
+/* Métiers et quiz d'orientation */
+.career-note{background:var(--cream);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 14px;margin:0 0 16px;font-size:.8rem;line-height:1.6;color:var(--muted)}
+.career-note a{color:var(--rust);text-decoration:underline}
+.orient-profile{background:var(--surface-dark);color:var(--text-on-dark);padding:20px 22px;margin-bottom:20px;border-radius:12px}
+.orient-title{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+.orient-profile .orient-title{color:rgba(242,236,224,.75)}
+.orient-chips{display:flex;gap:8px;flex-wrap:wrap}
+.orient-chips span{background:rgba(184,147,58,.2);border:1px solid rgba(184,147,58,.35);border-radius:999px;padding:4px 11px;font-size:.8rem;color:var(--gold-lt)}
+.orient-dims{display:grid;gap:8px}
+.orient-dims>div{display:grid;grid-template-columns:22px 82px 1fr;align-items:center;gap:8px;font-size:.8rem;color:var(--muted)}
+.orient-bar{position:relative;height:8px;background:var(--lt-border);border-radius:4px}
+.orient-bar i{position:absolute;top:0;height:100%;background:var(--gold);border-radius:4px}
+.orient-bar:after{content:"";position:absolute;left:50%;top:-2px;width:1px;height:12px;background:var(--muted)}
+.orient-scale{font-size:.75rem;color:var(--muted);margin:8px 0 22px}
+.orient-jobs{display:flex;flex-direction:column;gap:10px;margin-bottom:22px}
+.orient-jobs .card{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;font:.82rem/1.5 var(--sans);color:var(--muted);cursor:pointer}
+.orient-icon{font-size:1.4rem}
+.orient-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.orient-text strong{font:700 .98rem/1.35 var(--serif);color:var(--ink)}
+.orient-text small{font-size:.75rem}
+.orient-text b{color:var(--ink);font-weight:600}
+.orient-level{width:104px;flex-shrink:0;text-align:center}
+.orient-level b{display:block;border:1px solid var(--lt-border);border-radius:999px;padding:3px 8px;font-size:.78rem;color:var(--ink)}
+.orient-level[data-level="0"] b{background:var(--gold);border-color:var(--gold);color:#112f36}
+.orient-level[data-level="1"] b{border-color:var(--gold)}
+.orient-level small{display:block;margin-top:4px;font-size:.72rem;line-height:1.35}
+@media (max-width:520px){.orient-jobs .card{flex-wrap:wrap}.orient-level{width:100%;display:flex;gap:10px;align-items:center;justify-content:flex-start}.orient-level small{margin:0}}

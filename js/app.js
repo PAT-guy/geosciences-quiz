@@ -45,12 +45,10 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   } catch (e) {}
   try {
-    var _hcc = document.getElementById("home-careers-count");
-    if (_hcc) _hcc.textContent = CAREERS.length;
-    var _ccc = document.getElementById("careers-count");
-    if (_ccc) _ccc.textContent = CAREERS.length;
-    var _imc = document.getElementById("ia-metiers-count");
-    if (_imc) _imc.textContent = CAREERS.length;
+    for (const id of ["home-careers-count", "careers-count", "ia-metiers-count", "about-careers-count"])
+      document.getElementById(id).textContent = CAREERS.length;
+    for (const id of ["ia-orientation-count", "orientation-count"])
+      document.getElementById(id).textContent = CAREER_QUIZ_V2.questions.length;
   } catch (e) {}
   go("home");
   setTimeout(() => {
