@@ -294,15 +294,15 @@ QDB_EN[19] = {
       "lvl": 0,
       "idx": 5,
       "uid": "en-19-006",
-      "q": "Water on Mars today is present in the form of:",
+      "q": "How are the dark seasonal streaks (RSL) on Martian slopes interpreted today?",
       "opts": [
-        "Dry granular flows are an important explanation; a brine origin remains debated",
-        "A vast, permanent liquid ocean covering most of the planet's northern hemisphere, observed by MRO",
-        "Abundant water vapor forming dense clouds and regular precipitation in every season across the whole globe",
-        "Active rivers with permanent flow still carving the valleys visible on the Martian surface today"
+        "Mostly as dry granular flows, with a brine origin still debated",
+        "As recent basaltic lava flows erupted every summer from small fissures",
+        "As traces of seasonal rainfall, observed by the MRO spacecraft",
+        "As permanent rivers fed by melting polar caps"
       ],
       "c": 0,
-      "e": "Recurring slope lineae are not proof of present-day liquid water. Dry mechanisms are favored for many observations."
+      "e": "Recurring slope lineae are not proof of present-day liquid water. Dry mechanisms are favored for many observations. Source: https://www.usgs.gov/publications/granular-flows-recurring-slope-lineae-mars-indicate-a-limited-role-liquid-water"
     },
     {
       "tid": 19,
@@ -317,7 +317,7 @@ QDB_EN[19] = {
         "An icy near side and a rocky far side"
       ],
       "c": 0,
-      "e": "Lunar asymmetry is explained by orbital tilt or an asymmetric forming impact: the crust is ~70 km thick on the far side versus ~40 km on the near side."
+      "e": "Several causes are proposed: uneven cooling facing the still-hot Earth, a giant impact, or accretion of a small companion. The cause remains debated."
     },
     {
       "tid": 19,
@@ -724,7 +724,7 @@ QDB_EN[19] = {
         "Measurements and proposed sources and sinks remain inconsistent"
       ],
       "c": 3,
-      "e": "Webster et al. (2018) reported 0.7 ppb of CH₄ with seasonal variation; Korablev et al. (2019) detected nothing with TGO/ACS. The debate remains open."
+      "e": "Webster et al. (2018) reported about 0.24 to 0.65 ppb of CH₄ depending on the season; Korablev et al. (2019) detected nothing with TGO/ACS. The debate remains open. Source: https://hal-insu.archives-ouvertes.fr/insu-01887409"
     },
     {
       "tid": 19,
@@ -978,7 +978,7 @@ QDB_EN[19] = {
         "Planetary protection and contamination control"
       ],
       "c": 3,
-      "e": "Returning Martian samples raises a major planetary protection issue (containment, quarantine procedures) to avoid biological cross-contamination between Mars and Earth: a central scientific and regulatory challenge of the program."
+      "e": "Returning Martian samples raises a major planetary protection issue (containment, quarantine procedures) to avoid biological cross-contamination between Mars and Earth: a central scientific and regulatory challenge. The program's funding and schedule are uncertain."
     },
     {
       "uid": "en-19-072",

@@ -4,6 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RévisTerre · Le quiz des géosciences</title>
+<meta name="description" content="Quiz gratuit de géosciences, en français et en anglais : 1 810 questions, 22 thèmes, cinq niveaux, examens blancs, fiches de cours et fiches métiers. Fonctionne hors ligne.">
+<link rel="canonical" href="https://pat-guy.github.io/geosciences-quiz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RévisTerre">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://pat-guy.github.io/geosciences-quiz/">
+<meta property="og:title" content="RévisTerre · Le quiz des géosciences">
+<meta property="og:description" content="Quiz gratuit de géosciences, en français et en anglais : 1 810 questions, 22 thèmes, cinq niveaux, examens blancs, fiches de cours et fiches métiers. Fonctionne hors ligne.">
+<meta property="og:image" content="https://pat-guy.github.io/geosciences-quiz/images/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de RévisTerre, un point d'interrogation taillé dans des couches de roche">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#112f36">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgcng9IjIyIiBmaWxsPSIjMTEyZjM2Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTAgNTApIHNjYWxlKDAuOTIpIHRyYW5zbGF0ZSgtNTAgLTQ4LjcpIj48Y2xpcFBhdGggaWQ9ImxvZ28tY291cGUiPjxwYXRoIGQ9Ik0xOS4yNSAzMkEzMC43NSAzMC43NSAwIDEgMSA3MS4zNiA1NC4xMkM2NC41MyA2MC43MiA1OS4yNSA2Mi41IDU5LjI1IDcxSDQwLjc1QzQwLjc1IDU5IDQ0LjUgNTMuNiA1OC41MSA0MC44MUExMi4yNSAxMi4yNSAwIDEgMCAzNy43NSAzMloiLz48L2NsaXBQYXRoPjxnIGNsaXAtcGF0aD0idXJsKCNsb2dvLWNvdXBlKSI+PHBhdGggZD0iTTAgLTQ3LjlMMTAwIC02Ny45TDEwMCAyMS40TDAgNDEuNFoiIGZpbGw9IiNmNmVhZDAiLz48cGF0aCBkPSJNMCA0NS42TDEwMCAyNS42TDEwMCAzOC45TDAgNTguOVoiIGZpbGw9IiNlMmFkNGYiLz48cGF0aCBkPSJNMCA2My4xTDEwMCA0My4xTDEwMCAxNDcuOUwwIDE2Ny45WiIgZmlsbD0iI2Y2ZWFkMCIvPjwvZz48cGF0aCBkPSJNMzkuNSA4Ni41YTEwLjUgMTAuNSAwIDEgMCAyMSAwYTEwLjUgMTAuNSAwIDEgMCAtMjEgMFoiIGZpbGw9IiNlMmFkNGYiLz48L2c+PC9zdmc+">
@@ -104,6 +117,7 @@
   </div>
 </dialog>
 <main id="main-content">
+<h1 class="sr-only" id="site-title" hidden>RévisTerre</h1>
 
 <!-- HOME -->
 <div id="s-home">
@@ -297,6 +311,7 @@
 <div id="s-themes" style="display:none">
   <button class="back-btn" onclick="go('home')">← Accueil</button>
   <h2 class="sec-hdr">Choisir une thématique</h2>
+  <div class="study"><label for="study-level">Mon niveau d'études</label><select id="study-level"></select><span>Les quiz s'ouvrent à ce niveau. Les autres restent accessibles.</span></div>
   <div class="themes-grid" id="themes-grid2"></div>
 </div>
 
@@ -312,7 +327,7 @@
     </div>
   </div>
   <div class="exam-top" id="exam-top" style="display:none">
-    <span style="font-size:.75rem;color:rgba(242,236,224,.42);text-transform:uppercase;letter-spacing:.08em">Examen blanc</span>
+    <span style="font-size:.75rem;color:rgba(242,236,224,.78);text-transform:uppercase;letter-spacing:.08em">Examen blanc</span>
     <div class="exam-timer" id="exam-timer">--:--</div>
     <div class="exam-prog" id="exam-prog">Q 0/0</div>
   </div>
@@ -362,8 +377,8 @@
       <div id="exp-sel" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:5px;margin-top:5px"></div>
     </div>
     <div style="display:flex;gap:11px;align-items:flex-end;flex-wrap:wrap;margin-bottom:11px">
-      <div><label>Niveau</label><select id="exp-lvl"><option value="-1">Aléatoire</option><option value="0">Initié</option><option value="1">Apprenti</option><option value="2">Confirmé</option><option value="3">Expert</option><option value="4">Maître</option></select></div>
-      <div><label>Nb de questions</label><select id="exp-count"><option value="5">5</option><option value="10" selected>10</option><option value="15">15</option></select></div>
+      <div><label for="exp-lvl">Niveau</label><select id="exp-lvl"></select></div>
+      <div><label for="exp-count">Nb de questions</label><select id="exp-count"><option value="5">5</option><option value="10" selected>10</option><option value="15">15</option></select></div>
     </div>
     <button class="btn-p" onclick="startExpress()"><svg class="ico" aria-hidden="true"><use href="#i-express"/></svg> Lancer</button>
   </div>
@@ -383,11 +398,13 @@
   <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-exam"/></svg> Examen Blanc</h2>
   <p class="sec-sub">Questions chronométrées · Bilan détaillé à la fin</p>
   <div class="card">
-    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:11px;margin-bottom:14px">
-      <div><label>Questions</label><select id="exam-n"><option value="10">10</option><option value="20" selected>20</option><option value="30">30</option></select></div>
-      <div><label>Durée</label><select id="exam-t"><option value="0">Sans limite</option><option value="20">20 min</option><option value="30">30 min</option><option value="45" selected>45 min</option><option value="60">60 min</option></select></div>
-      <div><label>Niveau</label><select id="exam-l"><option value="-1">Mixte</option><option value="0">Initié</option><option value="1">Apprenti</option><option value="2">Confirmé</option><option value="3">Expert</option><option value="4">Maître</option></select></div>
+    <div class="exam-form">
+      <div class="exam-matiere"><label for="exam-m">Matière</label><select id="exam-m" onchange="updateExamCount()"></select></div>
+      <div><label for="exam-n">Questions</label><select id="exam-n" onchange="updateExamCount()"><option value="10">10</option><option value="20" selected>20</option><option value="30">30</option></select></div>
+      <div><label for="exam-t">Durée</label><select id="exam-t"><option value="0">Sans limite</option><option value="20">20 min</option><option value="30">30 min</option><option value="45" selected>45 min</option><option value="60">60 min</option></select></div>
+      <div><label for="exam-l">Niveau</label><select id="exam-l" onchange="updateExamCount()"></select></div>
     </div>
+    <p id="exam-count" class="skills-note" role="status"></p>
     <button class="btn-p" onclick="startExam()"><svg class="ico" aria-hidden="true"><use href="#i-exam"/></svg> Commencer</button>
   </div>
 </div>
@@ -458,8 +475,8 @@
   <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-cards"/></svg> Flashcards</h2>
   <p class="sec-sub">Cliquez sur la carte pour révéler · Basées sur les questions de quiz</p>
   <div style="display:flex;gap:9px;align-items:flex-end;margin-bottom:14px;flex-wrap:wrap">
-    <div><label>Thème</label><select id="fc-tid"><option value="">-- Choisir --</option></select></div>
-    <div><label>Niveau</label><select id="fc-lvl"><option value="0">Initié</option><option value="1">Apprenti</option><option value="2" selected>Confirmé</option><option value="3">Expert</option><option value="4">Maître</option></select></div>
+    <div><label for="fc-tid">Thème</label><select id="fc-tid"><option value="">-- Choisir --</option></select></div>
+    <div><label for="fc-lvl">Niveau</label><select id="fc-lvl"></select></div>
     <button class="btn-p" onclick="generateFlash()"><svg class="ico" aria-hidden="true"><use href="#i-cards"/></svg> Générer</button>
     <button class="btn-s" onclick="generateFlashErrors()"><svg class="ico" aria-hidden="true"><use href="#i-errors"/></svg> Depuis mes erreurs</button>
   </div>
@@ -493,6 +510,7 @@
   <div class="res-grid" id="dash-stats"></div>
   <div class="dash-card" id="dash-priorite"></div>
   <div class="dash-card" style="margin-bottom:12px"><h3>Progression par thème</h3><div id="dash-themes-grid"></div></div>
+  <div class="dash-card"><h3><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg> <span>Notions à revoir</span></h3><div id="dash-notions"></div></div>
   <div class="skills-grid">
     <div class="dash-card"><h3><svg class="ico" aria-hidden="true"><use href="#i-trophy"/></svg> Points forts</h3><div id="dash-strong"></div></div>
     <div class="dash-card"><h3><svg class="ico" aria-hidden="true"><use href="#i-warning"/></svg> Points faibles</h3><div id="dash-weak"></div></div>
@@ -536,7 +554,7 @@
   <button class="back-btn" onclick="go('home')">← Accueil</button>
   <h2 class="sec-hdr"><svg class="ico" aria-hidden="true"><use href="#i-map"/></svg> Carte mondiale des ressources géologiques</h2>
   <p class="sec-sub">Gisements énergétiques, miniers et minéraux. Clique sur un marqueur pour les détails</p>
-  <p class="sec-sub" style="font-size:.8rem;opacity:.75">Sources : USGS (United States Geological Survey), données minières et pétrolières publiques, rapports d'opérateurs publics. Données à visée pédagogique, non contractuelles.</p>
+  <p class="sec-sub" style="font-size:.8rem">Sources : USGS (United States Geological Survey), données minières et pétrolières publiques, rapports d'opérateurs publics. Données à visée pédagogique, non contractuelles.</p>
   <div id="geomap-content"></div>
 </div>
 
@@ -720,6 +738,7 @@
 <script src="js/cours.js"></script>
 <script src="js/flashcards.js"></script>
 <script src="js/glossaire.js"></script>
+<script src="js/niveau.js"></script>
 <script src="js/progression.js"></script>
 <script src="js/app.js"></script>
 <script src="js/mineraux.js"></script>

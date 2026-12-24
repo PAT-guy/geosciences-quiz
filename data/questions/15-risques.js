@@ -272,7 +272,7 @@ QDB[15] = {
       "opts": [
         "La résistance mécanique maximale des structures face aux sollicitations sismiques ou hydrauliques",
         "L'absence totale de vulnérabilité d'un territoire face à l'ensemble des aléas naturels possibles",
-        "Absorber un choc, s’adapter et rétablir les fonctions essentielles",
+        "La capacité à absorber un choc, à s’adapter et à rétablir les fonctions essentielles",
         "La probabilité d'occurrence d'un aléa naturel sur un territoire et une durée donnés"
       ],
       "c": 2,
@@ -547,16 +547,16 @@ QDB[15] = {
   ],
   "3": [
     {
-      "uid": "fr-15-046",
-      "q": "L'évaluation du potentiel de liquéfaction par la méthode simplifiée de Seed & Idriss compare :",
+      "uid": "fr-15-080",
+      "q": "Deux quartiers situés à la même distance d'un séisme subissent des dégâts très différents. Quel facteur géologique l'explique souvent ?",
       "opts": [
-        "La sollicitation cyclique due au séisme à la résistance cyclique du sol",
-        "La taille des grains du sol à la distance de l’épicentre",
-        "La limite de liquidité d'Atterberg à la teneur en eau naturelle mesurée en laboratoire",
-        "La profondeur de la nappe à la hauteur du bâtiment"
+        "La couleur des roches qui affleurent en surface",
+        "L'altitude moyenne des bâtiments de chaque quartier",
+        "La polarité du champ magnétique local des roches",
+        "L'amplification des secousses par des sols meubles"
       ],
-      "c": 0,
-      "e": "La méthode simplifiée (Seed & Idriss 1971, actualisée par Youd et al. 2001) compare le rapport de contrainte cyclique induit (CSR) à la résistance cyclique du sol (CRR) estimée par SPT ou CPT, pour calculer un facteur de sécurité vis-à-vis de la liquéfaction."
+      "c": 3,
+      "e": "Des alluvions peu consolidées ralentissent les ondes, augmentent leur amplitude et peuvent entrer en résonance. À Mexico, en 1985, cet effet a aggravé les dégâts à plus de 350 km de l'épicentre."
     },
     {
       "uid": "fr-15-047",
@@ -703,16 +703,16 @@ QDB[15] = {
       "e": "Les modèles de susceptibilité (régression logistique, Random Forest) produisent des cartes probabilistes utiles pour l'urbanisme et les plans de prévention."
     },
     {
-      "uid": "fr-15-059",
-      "q": "L'évaluation de la stabilité sismique des pentes par Newmark évalue :",
+      "uid": "fr-15-081",
+      "q": "Un versant argileux glisse lentement chaque hiver. Pourquoi un drainage est-il souvent plus efficace qu'un mur en pied ?",
       "opts": [
-        "Les déplacements permanents cumulés en intégrant l'accélération sismique dépassant l'accélération critique Ac",
-        "Les tassements différés des argiles en intégrant la dissipation des pressions sous le poids de l’ouvrage",
-        "La portance des fondations superficielles sous sollicitation sismique dynamique cyclique",
-        "La réponse spectrale du sol en fonction de la fréquence des ondes sismiques incidentes"
+        "Il augmente le poids du sol et bloque la surface de glissement",
+        "Il supprime les argiles responsables du mouvement du versant",
+        "Il transforme le glissement lent en une chute de blocs",
+        "Il abaisse la pression d'eau et rend de la résistance au sol"
       ],
-      "c": 0,
-      "e": "L'analyse de Newmark intègre deux fois la part de l'accélérogramme qui dépasse l'accélération critique Ac, ce qui donne un déplacement permanent. Elle sert surtout pour les barrages et les remblais."
+      "c": 3,
+      "e": "La pression interstitielle réduit la contrainte effective sur la surface de rupture. La faire baisser agit sur tout le volume, alors qu'un mur ne retient qu'une partie de la poussée."
     },
     {
       "uid": "fr-15-060",
@@ -778,12 +778,12 @@ QDB[15] = {
     },
     {
       "uid": "fr-15-065",
-      "q": "Le modèle ETAS (Epidemic-Type Aftershock Sequence), utilisé en sismologie statistique, permet de :",
+      "q": "Le modèle ETAS (Epidemic-Type Aftershock Sequence), utilisé en sismologie statistique, décrit :",
       "opts": [
-        "Prédire de façon déterministe la date et le lieu exacts du prochain séisme principal",
+        "La date et le lieu exacts du prochain séisme principal",
         "Des séismes qui en déclenchent d’autres en cascade",
         "La hauteur des tsunamis produits par un séisme lointain",
-        "Cartographier la profondeur du Moho à partir de l'inversion des temps de trajet des ondes"
+        "La profondeur du Moho d'après les temps de trajet des ondes"
       ],
       "c": 1,
       "e": "Proposé par Ogata (1988), l'ETAS traite chaque séisme comme un déclencheur potentiel d'une nouvelle génération de répliques, produisant des séquences en cascade utilisées pour l'estimation probabiliste à court terme."
@@ -898,11 +898,11 @@ QDB[15] = {
     },
     {
       "uid": "fr-15-075",
-      "q": "Le paradoxe du seismic gap en prévision sismique réside dans :",
+      "q": "La limite de la méthode des lacunes sismiques (seismic gaps) en prévision tient au fait que :",
       "opts": [
-        "Le silence sismique prouve la fusion partielle de la faille",
-        "Le silence sismique résulte d’une panne des réseaux locaux",
-        "La définition même de lacune sismique fait l'objet d'un consensus scientifique universellement accepté par tous les sismologues",
+        "Le silence sismique prouve que la faille est devenue inactive",
+        "Le silence sismique signale un séisme très proche",
+        "Le silence sismique donne la date du prochain séisme",
         "Le silence sismique ne prouve pas une accumulation de contrainte"
       ],
       "c": 3,

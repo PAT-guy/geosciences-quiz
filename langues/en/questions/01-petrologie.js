@@ -585,19 +585,16 @@ QDB_EN[1] = {
       "e": "Coesite (P > 2.5 GPa) and diamond in metapelitic gneisses (e.g., Dabie Shan, Dora Maira) prove continental subduction to depths > 90 km."
     },
     {
-      "tid": 1,
-      "lvl": 1,
-      "idx": 19,
-      "uid": "en-01-040",
-      "q": "The TAS (Total Alkali vs Silica) diagram classifies volcanic rocks according to:",
+      "uid": "en-01-088",
+      "q": "A volcanic rock contains quartz and potassium feldspar, with about 72% silica. Which rock is it?",
       "opts": [
-        "Total magnesium and iron",
-        "Modal quartz and feldspar",
-        "Silica and total alumina",
-        "Silica and total alkalis"
+        "An andesite",
+        "A rhyolite",
+        "A basalt",
+        "A phonolite"
       ],
-      "c": 3,
-      "e": "The TAS diagram (Le Bas et al. 1986) is the IUGS standard for naming lavas based on major-element geochemical analyses."
+      "c": 1,
+      "e": "Rhyolite is the volcanic equivalent of granite. Andesite and basalt contain less silica; phonolite carries feldspathoids, which are incompatible with quartz."
     }
   ],
   "2": [
@@ -878,7 +875,7 @@ QDB_EN[1] = {
       "lvl": 3,
       "idx": 3,
       "uid": "en-01-059",
-      "q": "The Nb-Ta paradox in arcs is explained by:",
+      "q": "The negative Nb-Ta anomaly of arc magmas is mainly explained by:",
       "opts": [
         "The retention of Nb-Ta in rutile within the subducting slab",
         "Early and pronounced hornblende fractionation from the magma",

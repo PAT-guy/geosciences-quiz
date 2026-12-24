@@ -34,7 +34,7 @@ QDB[14] = {
         "Métaux et soufre, précipitant au refroidissement"
       ],
       "c": 3,
-      "e": "Les fluides hydrothermaux lessivés la croûte basaltique précipitent des amas sulfurés (VMS) riches en Cu-Zn-Fe à leur contact avec l'eau de mer froide."
+      "e": "Les fluides hydrothermaux, qui ont lessivé la croûte basaltique, précipitent des amas sulfurés (VMS) riches en Cu-Zn-Fe à leur contact avec l'eau de mer froide."
     },
     {
       "uid": "fr-14-004",
@@ -118,7 +118,7 @@ QDB[14] = {
         "Remorquer des filets pour étudier le plancton de surface"
       ],
       "c": 1,
-      "e": "Les navires de forage scientifique comme le JOIDES Resolution extraient des carottes continues de sédiments et de roches, archives précieuses de l'histoire de la Terre."
+      "e": "Les navires de forage scientifique comme le JOIDES Resolution extraient des carottes continues de sédiments et de roches, archives précieuses de l'histoire de la Terre. Le JOIDES Resolution a cessé ses campagnes en 2024. Source : https://www.nsf.gov/geo/updates/announcement-non-renewal-joides-resolution-operations"
     }
   ],
   "1": [
@@ -300,7 +300,7 @@ QDB[14] = {
         "Sous hautes pressions et basses températures, typiquement au-delà de 300 m de profondeur : ressource énergétique potentielle"
       ],
       "c": 3,
-      "e": "Les hydrates contiennent environ deux fois le carbone des réserves conventionnelles d'hydrocarbures. Leur zone de stabilité se situe généralement au-delà de 300–500 m de profondeur ; leur déstabilisation par réchauffement pourrait libérer progressivement du CH₄."
+      "e": "Les hydrates stockent beaucoup de carbone, mais les estimations ont été fortement revues à la baisse. Leur zone de stabilité se situe généralement au-delà de 300–500 m de profondeur ; leur déstabilisation par réchauffement pourrait libérer progressivement du CH₄."
     },
     {
       "uid": "fr-14-028",
@@ -518,7 +518,7 @@ QDB[14] = {
         "La réponse à l’allègement de la charge glaciaire"
       ],
       "c": 3,
-      "e": "La fonte des inlandsis (~10 km d'épaisseur) soulage le manteau asthénosphérique qui remonte lentement : la Scandinavie monte encore 8 mm/an."
+      "e": "La fonte de l'inlandsis (environ 3 km d'épaisseur) soulage le manteau asthénosphérique qui remonte lentement : la Scandinavie monte encore 8 mm/an."
     },
     {
       "uid": "fr-14-044",
@@ -530,7 +530,7 @@ QDB[14] = {
         "Une remontée du Moho, liée à un amincissement crustal généralisé sur l'ensemble de la marge"
       ],
       "c": 0,
-      "e": "Les bassins pull-apart (ex. Mer Morte, Golf de Corinthe) se développent aux relais extensifs des failles décrochantes, avec des vitesses de subsidence > 1 mm/an."
+      "e": "Les bassins pull-apart (ex. mer Morte, mer de Marmara) se développent aux relais extensifs des failles décrochantes, avec des vitesses de subsidence > 1 mm/an."
     },
     {
       "uid": "fr-14-045",
@@ -760,7 +760,7 @@ QDB[14] = {
         "Les émissions de gaz peuvent perturber le climat et l’oxygénation de l’océan"
       ],
       "c": 3,
-      "e": "Les LIP (>10⁶ km³ de basaltes en <1 Ma) sont corrélés avec plusieurs événements anoxiques océaniques (OAE) et extinctions biologiques (ex. Kerguelen, Deccan, CAMP)."
+      "e": "Les LIP (>10⁶ km³ de basaltes en <1 Ma) sont corrélés avec plusieurs événements anoxiques océaniques (OAE) et extinctions biologiques (ex. Ontong Java et l'OAE 1a pour les provinces sous-marines ; CAMP et Trapps de Sibérie pour les continentales)."
     },
     {
       "uid": "fr-14-064",
@@ -910,7 +910,7 @@ QDB[14] = {
     },
     {
       "uid": "fr-14-076",
-      "q": "Le paradoxe de la composition des MORB versus le manteau primitif indique :",
+      "q": "Comparée à celle du manteau primitif, la composition des MORB indique :",
       "opts": [
         "Que le manteau est chimiquement uniforme, avec la même teneur en éléments traces de la croûte au noyau",
         "Que le manteau est chimiquement hétérogène, avec des domaines appauvris, enrichis et des restes de croûte recyclée",

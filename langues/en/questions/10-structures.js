@@ -103,7 +103,7 @@ QDB_EN[10] = {
         "Calculate hydrocarbon reserves (STOIIP = A × h × φ × (1-Sw)/Bo) from well logs"
       ],
       "c": 2,
-      "e": "Stereonet: projection of the orientation of structural elements (planes -> great circles, lines -> poles)."
+      "e": "Stereonet: projection of the orientation of structural elements (planes -> great circles or poles, lines -> points)."
     },
     {
       "tid": 10,
@@ -247,7 +247,7 @@ QDB_EN[10] = {
         "Distributed strain in a zone of ductile deformation"
       ],
       "c": 3,
-      "e": "Ductile shear zones (e.g., the Rennes shear zone, the Cevennes shear zone) accommodate kilometers of horizontal or oblique displacement in the lower crust."
+      "e": "Ductile shear zones (e.g., the South Armorican Shear Zone) accommodate kilometers of horizontal or oblique displacement in the lower crust."
     },
     {
       "tid": 10,
@@ -399,7 +399,7 @@ QDB_EN[10] = {
         "Compressional reactivation of older extensional structures"
       ],
       "c": 3,
-      "e": "Tectonic inversion (e.g., Paris Basin, Pyrenees, North Sea under compression) reactivates normal faults as reverse faults; inversion anticline axes host numerous petroleum traps."
+      "e": "Tectonic inversion (e.g., inverted basins of the Pyrenees and the southern North Sea) reactivates normal faults as reverse faults; inversion anticline axes host numerous petroleum traps."
     },
     {
       "uid": "en-10-061",
@@ -458,7 +458,7 @@ QDB_EN[10] = {
         "The dip direction and angle of a bed from the V-shape traced by its contact with the topography"
       ],
       "c": 3,
-      "e": "V-rule: V opens downslope (dip in the same direction as the slope); V opens upslope (dip > slope); vertical (no V)."
+      "e": "In a valley, the V points upstream if the bed dips upstream, or downstream more gently than the valley floor. It points downstream if the bed dips downstream more steeply than the valley floor. A vertical bed cuts the relief in a straight line."
     },
     {
       "tid": 10,
@@ -473,7 +473,7 @@ QDB_EN[10] = {
         "Ribbon quartz, whose elongated shape indicates the shortening axis of shear"
       ],
       "c": 2,
-      "e": "Kinematic indicators: σ-clasts (recrystallization tails), S-C fabric, C' bands, δ-clasts, mica bookshelf structures, asymmetric boudins."
+      "e": "Kinematic indicators: σ-clasts (recrystallization tails), S-C fabric, C' bands, δ-clasts, feldspar bookshelf (domino) structures, asymmetric boudins."
     },
     {
       "tid": 10,
@@ -652,7 +652,7 @@ QDB_EN[10] = {
         "Strike-slip faults with a reverse component and oblique lineations"
       ],
       "c": 3,
-      "e": "Transpression: D = D_pure shear + D_simple shear → oblique faults, positive flower structures, subhorizontal fabrics (Sanderson & Marchini)."
+      "e": "Transpression: D = D_pure shear + D_simple shear → oblique faults, positive flower structures (Sanderson & Marchini)."
     },
     {
       "tid": 10,
@@ -697,7 +697,7 @@ QDB_EN[10] = {
         "Thermal subsidence is combined with mantle cooling"
       ],
       "c": 1,
-      "e": "Positive flower structures (transpression, e.g., Palmyra fault) reveal a reverse component; negative flower structures (transtension) show a normal component, visible in seismic reflection data."
+      "e": "Positive flower structures (transpression, e.g., some segments of the San Andreas fault) reveal a reverse component; negative flower structures (transtension) show a normal component, visible in seismic reflection data."
     },
     {
       "tid": 10,
@@ -759,7 +759,7 @@ QDB_EN[10] = {
         "Coaxial deformation with the same principal axes of finite strain and strain rate"
       ],
       "c": 2,
-      "e": "Simple shear: γ increases → markers rotate toward the C plane. No thickness perpendicular to shear. X increases, Z decreases, Y = constant. Detail: A progressive rotation of markers toward the shear plane (attractor) and an unbounded extension of the X axis."
+      "e": "Simple shear: γ increases → markers rotate toward the C plane. The thickness of the zone does not change. X increases, Z decreases, Y = constant. Detail: A progressive rotation of markers toward the shear plane (attractor) and an unbounded extension of the X axis."
     },
     {
       "tid": 10,
@@ -879,7 +879,7 @@ QDB_EN[10] = {
         "Rupture size depends on which segments break together"
       ],
       "c": 3,
-      "e": "Multi-segment rupture (e.g., Turkey 2023, Karamanlı sequence, M7.8+7.5) is one of the most difficult phenomena to anticipate in seismology; it can exceed the reference magnitudes of hazard studies."
+      "e": "Multi-segment rupture (e.g., Turkey 2023, Kahramanmaraş sequence, M 7.8 and 7.5) is one of the most difficult phenomena to anticipate in seismology; it can exceed the reference magnitudes of hazard studies."
     },
     {
       "tid": 10,

@@ -223,19 +223,16 @@ QDB_EN[6] = {
       "e": "Permineralization fills pore spaces. Mineral replacement substitutes a mineral for the original material: these are distinct processes."
     },
     {
-      "tid": 6,
-      "lvl": 0,
-      "idx": 15,
-      "uid": "en-06-016",
-      "q": "Cope's rule states that:",
+      "uid": "en-06-082",
+      "q": "In one bed you find reef corals, sea urchins and brachiopods. Which environment does this suggest?",
       "opts": [
-        "Smaller-bodied species generally survive extinction crises better",
-        "Body size determines position in the food chain",
-        "Evolutionary lineages tend to lose bone segments over time",
-        "Evolutionary lineages tend to produce larger-bodied individuals over time"
+        "A shallow, well-oxygenated sea",
+        "A freshwater lake in a cold climate",
+        "An alluvial plain that often dries out",
+        "A very deep oceanic trench"
       ],
-      "c": 3,
-      "e": "Cope's rule (1887) is observed in many lineages (equids, cetaceans, proboscideans) but is not universal: extinctions often favor smaller forms."
+      "c": 0,
+      "e": "Sea urchins and brachiopods are exclusively marine. Reef-building corals live mostly in warm, clear, shallow water."
     },
     {
       "tid": 6,
@@ -285,19 +282,16 @@ QDB_EN[6] = {
   ],
   "1": [
     {
-      "tid": 6,
-      "lvl": 1,
-      "idx": 0,
-      "uid": "en-06-020",
-      "q": "Cope's law is:",
+      "uid": "en-06-083",
+      "q": "A Jurassic fossil is found in a Miocene bed. What is the most common explanation?",
       "opts": [
-        "A universal law applying without exception to all living organisms",
-        "A law of geographic species distribution as a function of climate",
-        "A physical law governing the fossilization of organisms after death",
-        "A trend observed in many vertebrates, but disputed as a universal law"
+        "It was eroded, then redeposited with younger sediment",
+        "The species survived unchanged from the Jurassic to the Miocene",
+        "The fossil sank into the bed after deposition",
+        "The Miocene bed is actually Jurassic in age"
       ],
-      "c": 3,
-      "e": "Cope's 'rule': a trend toward increasing size in vertebrate lineages. Advantages: predator protection, competition, thermoregulation."
+      "c": 0,
+      "e": "This is a reworked fossil. Wear, a different matrix or a mixture of ages help identify it before dating the bed."
     },
     {
       "tid": 6,
@@ -722,34 +716,28 @@ QDB_EN[6] = {
       "e": "Otoliths (CaCO₃, aragonite): daily and annual growth increments → individual age. δ¹⁸O of the layers → seasonal water temperature."
     },
     {
-      "tid": 6,
-      "lvl": 2,
-      "idx": 9,
-      "uid": "en-06-049",
-      "q": "The electromagnetic sounding method (TEM/FDEM) in hydrogeology:",
+      "uid": "en-06-084",
+      "q": "A fossil trackway shows footprints spaced farther and farther apart, left by the same animal. What can be inferred?",
       "opts": [
-        "Measures the depth reached by each borehole",
-        "Measures the intrinsic permeability of the formations penetrated",
-        "Continuously maps variations in the subsurface's electrical conductivity",
-        "Precisely dates the geological formations penetrated by the measurement"
+        "The animal probably grew",
+        "The animal probably sped up",
+        "The sediment hardened as it passed",
+        "Two species walked side by side"
       ],
-      "c": 2,
-      "e": "TEM: measures the subsurface's transient response to induced currents, yielding an electrical conductivity profile (related to salinity, lithology, or contamination) without direct ground contact. A fast method for mapping saltwater intrusion and aquifers."
+      "c": 1,
+      "e": "For the same foot size, a longer stride means a faster gait. Alexander's formula estimates speed from stride length and hip height."
     },
     {
-      "tid": 6,
-      "lvl": 2,
-      "idx": 10,
-      "uid": "en-06-050",
-      "q": "U-Pb CA-ID-TIMS dating on zircon allows resolution of:",
+      "uid": "en-06-088",
+      "q": "Why are pollen grains often preserved when the rest of the plant has vanished?",
       "opts": [
-        "Precise melting temperatures on crushed whole-rock samples",
-        "Burial depths estimated from grain color",
-        "The depositional age of the sediment by dating the youngest detrital zircons (Maximum Depositional Age)",
-        "Very small age differences between selected zircon fractions"
+        "They are made of calcite, which stays stable in acid soils",
+        "They are too small to be buried by sediment",
+        "Their wall contains sporopollenin, a very resistant substance",
+        "They keep living for thousands of years in mud"
       ],
-      "c": 3,
-      "e": "CA-ID-TIMS can resolve very small U–Pb age differences among selected zircon grains or fragments. Identifying growth domains also requires prior imaging and suitable sampling; the method does not itself map core-to-rim structure."
+      "c": 2,
+      "e": "Sporopollenin resists chemical attack and decay, especially without oxygen. Pollen therefore records past vegetation in lakes and peat bogs."
     },
     {
       "tid": 6,
@@ -767,19 +755,16 @@ QDB_EN[6] = {
       "e": "The Bayesian approach gives posterior probabilities on clades and divergence ages, essential for Total Evidence Dating analyses combining morphology and genetics."
     },
     {
-      "tid": 6,
-      "lvl": 2,
-      "idx": 12,
-      "uid": "en-06-052",
-      "q": "The Lazarus effect in paleontology refers to:",
+      "uid": "en-06-085",
+      "q": "Why do ichthyosaurs and dolphins have such similar outlines?",
       "opts": [
-        "The apparent reappearance of a taxon in the fossil record after a gap in preservation",
-        "The actual resurrection of an extinct species by conservation biology techniques",
-        "The gradual, continuous extinction of a taxon over several successive million years",
-        "The similarity acquired by two distant lineages living in the same environment"
+        "By direct inheritance from a common, already marine ancestor",
+        "By gene exchange between marine reptiles and mammals",
+        "By deformation of the fossils during burial",
+        "By convergence, under comparable swimming constraints"
       ],
-      "c": 0,
-      "e": "The Lazarus effect (Jablonski, 1986) explains discontinuous stratigraphic distributions; it highlights preservation biases and the incompleteness of the fossil record."
+      "c": 3,
+      "e": "Ichthyosaurs are reptiles and dolphins are mammals. Their lineages returned to the sea separately; the streamlined shape evolved twice."
     },
     {
       "tid": 6,
@@ -923,7 +908,7 @@ QDB_EN[6] = {
       "lvl": 3,
       "idx": 1,
       "uid": "en-06-062",
-      "q": "The paradox of angiosperm evolution (Darwin's 'abominable mystery') concerns:",
+      "q": "Darwin's 'abominable mystery' about the angiosperms concerns:",
       "opts": [
         "Their complete and rapid disappearance during the K-Pg extinction, 66 Ma ago",
         "Their total, unexplained absence from the Precambrian fossil record",
@@ -1033,10 +1018,10 @@ QDB_EN[6] = {
         "The DNA of all Paleozoic fossils, despite their very great age",
         "Complete DNA sequences, preserved for up to ~200 Ma",
         "The lipid biomarkers of marine organisms deposited during the Jurassic",
-        "Fossilized proteins, preserved up to ~2 Ma in age"
+        "Fossilized proteins, more durable over time than DNA"
       ],
       "c": 3,
-      "e": "Paleoproteomics (Welker et al.) has analyzed collagen from Homo antecessor (800 ka) and enamel from Gigantopithecus (~2 Ma); a revolution for hominin phylogenetics beyond the limit of aDNA. Detail: Fossilized proteins (collagen, tooth enamel), preserved up to ~2 Ma in age."
+      "e": "Paleoproteomics (Welker et al.) has analyzed collagen from Homo antecessor (800 ka) and enamel from Gigantopithecus (~2 Ma); it extends phylogenetics beyond the limit of ancient DNA. Sequences from tooth enamel about twenty million years old were published in 2025. Source: https://eprints.whiterose.ac.uk/id/eprint/229489"
     },
     {
       "tid": 6,
@@ -1051,7 +1036,7 @@ QDB_EN[6] = {
         "The size of museums and the number of active paleontologists in each country"
       ],
       "c": 0,
-      "e": "Without Lagerstätten (Burgess Shale, Chengjiang, Mazon Creek, Messel, Monte San Giorgio), our knowledge of Cambrian, Devonian, and Eocene biodiversity would be radically impoverished."
+      "e": "Without Lagerstätten (Burgess Shale, Chengjiang, Mazon Creek, Messel, Monte San Giorgio), our knowledge of Cambrian, Carboniferous, and Eocene biodiversity would be radically impoverished."
     }
   ],
   "4": [
@@ -1071,19 +1056,16 @@ QDB_EN[6] = {
       "e": "Red Queen hypothesis: biotic extinctions (predators, parasites, and competitors evolve simultaneously) → a constant extinction rate."
     },
     {
-      "tid": 6,
-      "lvl": 4,
-      "idx": 1,
-      "uid": "en-06-072",
-      "q": "The parsimony method (PAUP*, TNT) in paleontological phylogenetics minimizes:",
+      "uid": "en-06-086",
+      "q": "In a phylogenetic analysis, two distant lineages that evolve very fast are wrongly grouped together. What is this artifact called?",
       "opts": [
-        "The total number of taxa included in the analysis, to reduce the tree's computation time",
-        "The discrepancy between the character matrix and the Mk model of evolution (Lewis, 2001)",
-        "The total branch length in Ma, calculated by Bayesian molecular calibration (BEAST2)",
-        "The number of character-state changes (homoplasies = convergences + reversals) on the tree"
+        "The Signor-Lipps effect",
+        "Long-branch attraction",
+        "The pull of the Recent",
+        "Genetic drift"
       ],
-      "c": 3,
-      "e": "Parsimony: the shortest tree (fewer steps) = fewer inferred homoplasies. CI = consistency index."
+      "c": 1,
+      "e": "Many independent changes create chance similarities, which parsimony reads as kinship. Adding intermediate taxa or using a probabilistic model reduces the problem."
     },
     {
       "tid": 6,
@@ -1101,19 +1083,16 @@ QDB_EN[6] = {
       "e": "A negative excursion can reflect light-carbon input or a change in carbon cycling. Increased organic-carbon burial instead favors a positive excursion. Diagenetic alteration must also be considered."
     },
     {
-      "tid": 6,
-      "lvl": 4,
-      "idx": 3,
-      "uid": "en-06-074",
-      "q": "The 'Signor-Lipps' effect (1982) in extinction paleontology biases:",
+      "uid": "en-06-087",
+      "q": "A group has more fossil species in the stages with the most exposed rock. Which bias must be corrected before reading a diversity peak?",
       "opts": [
-        "Extinctions toward younger ages: the last fossil occurrences are post-mortem",
-        "Extinctions toward older ages: the last fossil occurrences predate the true extinction date",
-        "First occurrences toward more recent ages: fossils appear after the true evolutionary origin",
-        "Extinctions toward radiation dates (the Walcott bias), linked to the number of Lagerstätten"
+        "Organism size, which grows with sea level",
+        "Sampling effort, linked to the available rock volume",
+        "Evolutionary rate, constant from stage to stage",
+        "The present latitude of the museums holding the fossils"
       ],
       "c": 1,
-      "e": "Signor-Lipps effect: a collection bias → last occurrences predate the true extinction → extinctions appear gradual."
+      "e": "The more rock is accessible, the more species are found. Rarefaction or equal-coverage sampling allows fairer comparison between stages."
     },
     {
       "tid": 6,

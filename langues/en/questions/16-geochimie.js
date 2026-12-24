@@ -1002,19 +1002,16 @@ QDB_EN[16] = {
       "e": "Sm-Nd isochrons can be disturbed by alteration, metamorphism, and sampling bias; they must be interpreted cautiously in strongly metamorphosed settings."
     },
     {
-      "tid": 16,
-      "lvl": 0,
-      "idx": 39,
-      "uid": "en-16-040",
-      "q": "The paradox between MORB composition and primitive mantle composition indicates:",
+      "uid": "en-16-101",
+      "q": "Two rocks have the same present-day ¹⁴³Nd/¹⁴⁴Nd ratio but very different ages. What must be done before comparing their sources?",
       "opts": [
-        "Chemical homogeneity of the mantle since the Archean",
-        "Mantle heterogeneity and chemically distinct source regions",
-        "That MORB is contaminated by assimilation of the continental crust it passes through",
-        "A common source for MORB and ocean island basalts"
+        "Recalculate each initial ratio at its own age",
+        "Compare the two measured ratios",
+        "Divide each ratio by the strontium content",
+        "Keep the sample that is richest in neodymium"
       ],
-      "c": 1,
-      "e": "Mantle heterogeneity (HIMU, EM1, EM2, DMM, FOZO reservoirs) is mapped through Sr-Nd-Pb-Hf isotopes in basalts: a memory of crustal recycling over billions of years."
+      "c": 0,
+      "e": "¹⁴⁷Sm produces ¹⁴³Nd over time. That share is removed using the age and the Sm/Nd ratio, then the result is expressed as εNd relative to the chondritic reservoir of the same age."
     },
     {
       "uid": "en-16-071",

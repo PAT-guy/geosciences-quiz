@@ -35,29 +35,16 @@ function fossilCatSVG(cat) {
 function renderHistory() {
   const el = document.getElementById("history-items");
   if (!el) return;
-  const cats = [...new Set(HISTORY.map((h) => h.cat))];
-  const colors = {
-    Stratigraphie: "#2980b9",
-    Tectonique: "#c0392b",
-    Géophysique: "#8e44ad",
-    Chronologie: "#27ae60",
-    Paléontologie: "#e67e22",
-    Actualisme: "#16a085",
-    Cartographie: "#2c3e50",
-    Minéralogie: "#7f8c8d",
-    Glaciologie: "#3498db",
-    Numérique: "#1a252f",
-  };
   el.innerHTML =
     `<div style="position:relative">` +
     HISTORY.map(
       (h, i) => `
 <div style="display:flex;gap:16px;margin-bottom:16px;align-items:flex-start">
 <div style="min-width:90px;text-align:right;font-family:var(--sans);font-size:.8rem;color:var(--muted);padding-top:2px">${h.y}</div>
-<div style="width:3px;background:${colors[h.cat] || "var(--border)"};flex-shrink:0;margin-top:2px"></div>
+<div style="width:3px;background:var(--gold);flex-shrink:0;margin-top:2px"></div>
 <div class="card" style="flex:1">
 <div style="display:flex;align-items:center;gap:8px;margin-bottom:5px">
-<span style="background:${colors[h.cat] || "var(--border)"};border-radius:999px;color:white;font-size:.75rem;padding:2px 9px">${h.cat}</span>
+<span class="tag">${h.cat}</span>
 </div>
 <div style="font-family:var(--serif);font-weight:700;font-size:.9rem;margin-bottom:5px">${h.e}</div>
 <div style="font-size:.87rem;color:var(--muted);line-height:1.6">${h.d}</div>

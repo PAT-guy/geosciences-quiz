@@ -1378,7 +1378,7 @@ QDB_EN[4] = {
       "lvl": 4,
       "idx": 13,
       "uid": "en-04-093",
-      "q": "The paradox of Silurian diversification following the Ordovician extinction illustrates:",
+      "q": "The Silurian diversification that followed the end-Ordovician extinction illustrates:",
       "opts": [
         "Diversification of survivors into niches vacated by an extinction",
         "The lasting halt of diversification after the loss of predators",

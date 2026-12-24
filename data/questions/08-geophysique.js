@@ -133,16 +133,16 @@ QDB[8] = {
       "e": "Le coefficient de réflexion R = (Z₂−Z₁)/(Z₂+Z₁) à chaque interface ; il est positif si Z₂ > Z₁ (déphasage nul) et négatif dans le cas contraire."
     },
     {
-      "uid": "fr-08-012",
-      "q": "La gravimétrie mesure les variations de :",
+      "uid": "fr-08-074",
+      "q": "On cherche une cavité vide située à quelques mètres sous un parking. Quel signal gravimétrique attend-on à sa verticale ?",
       "opts": [
-        "L'accélération gravitationnelle g en surface, liée aux contrastes de densité du sous-sol",
-        "La composition chimique élémentaire des roches, déterminée par spectrométrie sur échantillons",
-        "La radioactivité naturelle des formations, émise par les isotopes K, U et Th du sous-sol",
-        "La perméabilité des roches réservoirs, contrôlant l'écoulement des fluides souterrains"
+        "Une légère hausse de la pesanteur",
+        "Une inversion du champ magnétique",
+        "Une forte oscillation de la pesanteur",
+        "Une légère baisse de la pesanteur"
       ],
-      "c": 0,
-      "e": "L'anomalie de Bouguer s'obtient après correction de la marée, de la latitude, de l'altitude, de la dalle de roche et du relief. Les bassins sédimentaires, peu denses, donnent des anomalies négatives."
+      "c": 3,
+      "e": "Un vide est un déficit de masse. La microgravimétrie peut le détecter s'il est assez grand par rapport à sa profondeur, avec des mesures de l'ordre du microgal."
     },
     {
       "uid": "fr-08-013",
@@ -423,16 +423,16 @@ QDB[8] = {
       "e": "Localiser les microséismes induits par une fracturation hydraulique aide à cartographier en 3D la zone stimulée. Ces événements sont le plus souvent de magnitude négative et ne sont pas ressentis en surface."
     },
     {
-      "uid": "fr-08-036",
-      "q": "L'AVO (Amplitude Versus Offset) en géophysique pétrolière utilise :",
+      "uid": "fr-08-075",
+      "q": "Pourquoi les ondes S ne traversent-elles pas une nappe d'eau libre ?",
       "opts": [
-        "La variation de la fréquence dominante du signal avec l'offset source-récepteur",
-        "La variation de la phase du signal réfléchi avec la profondeur de l'interface",
-        "L'atténuation de l'amplitude des ondes avec la distance parcourue dans le sous-sol",
-        "La variation des amplitudes réfléchies avec l’angle, sensible aux roches et aux fluides"
+        "Un liquide absorbe les ondes de compression",
+        "Leur vitesse dépasse celle du son dans l'eau",
+        "Un liquide ne résiste pas au cisaillement",
+        "Elles se réfléchissent sur les sels dissous"
       ],
-      "c": 3,
-      "e": "Les classes AVO (I à IV) caractérisent le comportement sable/argile : une anomalie de classe III (bright spot croissant avec l'offset) est typique des sables à gaz non consolidés."
+      "c": 2,
+      "e": "La vitesse des ondes S vaut √(μ/ρ). Dans un liquide, le module de cisaillement μ est nul, donc elles ne s'y propagent pas. Le noyau externe les arrête pour la même raison."
     },
     {
       "uid": "fr-08-037",

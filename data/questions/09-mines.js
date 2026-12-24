@@ -58,7 +58,7 @@ QDB[9] = {
         "Le traitement thermique"
       ],
       "c": 2,
-      "e": "Les sulfures (notamment la pyrite) exposés à l'eau et à l'air s'oxydent : FeS₂ + O₂ + H₂O → FeSO₄ + H₂SO₄, libérant acide sulfurique et métaux en solution. C'est un problème majeur de réhabilitation des mines abandonnées."
+      "e": "Les sulfures (notamment la pyrite) exposés à l'eau et à l'air s'oxydent : 2 FeS₂ + 7 O₂ + 2 H₂O → 2 FeSO₄ + 2 H₂SO₄, libérant acide sulfurique et métaux en solution. C'est un problème majeur de réhabilitation des mines abandonnées."
     },
     {
       "uid": "fr-09-006",
@@ -228,7 +228,7 @@ QDB[9] = {
         "Des compteurs de tonnage et un GPS pour suivre la productivité des engins"
       ],
       "c": 2,
-      "e": "Le radar à balayage de surface (Slope Stability Radar, SSR) détecte des déplacements de 0,1 mm sur des talus à 1 km ; il a permis d'évacuer des chantiers avant des ruptures majeures (ex. Escondida 2007)."
+      "e": "Le radar à balayage de surface (Slope Stability Radar, SSR) détecte des déplacements de 0,1 mm sur des talus à 1 km ; il a permis d'évacuer des chantiers avant des ruptures majeures."
     },
     {
       "uid": "fr-09-020",
@@ -252,7 +252,7 @@ QDB[9] = {
         "Une dépendance technologique croissante, sans avantage économique mesurable sur le long terme"
       ],
       "c": 2,
-      "e": "Les flottes autonomes (Komatsu AHS, Caterpillar MineStar) opèrent 24h/24 sans temps de repos, réduisent les accidents de 80% et améliorent les performances de 15–20% sur la productivité."
+      "e": "Les flottes autonomes (Komatsu AHS, Caterpillar MineStar) roulent presque sans interruption et éloignent les conducteurs des zones dangereuses. Les gains annoncés viennent surtout des exploitants et des constructeurs."
     },
     {
       "uid": "fr-09-022",
@@ -333,12 +333,12 @@ QDB[9] = {
       "q": "La pression de soutènement critique p_cr en mécanique des roches est :",
       "opts": [
         "La pression de fluide dans les fractures induisant la réactivation hydraulique des failles naturelles",
-        "La pression interne minimale nécessaire pour stabiliser une ouverture souterraine circulaire dans un massif élasto-plastique",
+        "La pression interne en dessous de laquelle une zone plastique apparaît autour d'une ouverture circulaire",
         "La contrainte de cisaillement maximale (τ_max) exercée par la masse rocheuse sur le revêtement béton projeté",
         "La pression lithostatique à la profondeur du chantier, équivalente au gradient géostatique de 25 kPa/m"
       ],
       "c": 1,
-      "e": "p_cr = 2σ_cm/(K+1) - σ_v (Carranza-Torres 2004 pour milieu Hoek-Brown). Si p_support > p_cr → stabilité."
+      "e": "Pour un critère de Mohr-Coulomb et une contrainte hydrostatique σ₀ : p_cr = (2σ₀ − σ_cm)/(1 + k), avec k = (1 + sin φ)/(1 − sin φ). Si la pression de soutènement dépasse p_cr, le massif reste élastique."
     },
     {
       "uid": "fr-09-029",
@@ -504,7 +504,7 @@ QDB[9] = {
       "opts": [
         "La comparaison entre la teneur totale en soufre (%S) et la teneur en Fe³⁺ dans les éluats de lixiviation",
         "La mesure du pH des effluents miniers divisée par le taux d'oxydation de la pyrite en conditions humides",
-        "Comparer NP et AP par le bilan net NNP = NP − AP et le rapport NPR = NP/AP",
+        "La comparaison de NP et AP par le bilan net NNP = NP − AP et le rapport NPR = NP/AP",
         "Le rapport Cu/S (cuivre sur soufre) des minéraux sulfurés, indicateur de la capacité acide résiduelle"
       ],
       "c": 2,
@@ -544,7 +544,7 @@ QDB[9] = {
         "La dilution prévue est intégrée au projet, la dilution imprévue dépasse ce qui était planifié"
       ],
       "c": 3,
-      "e": "Dilution planifiée : incluse dans le modèle minier (épontes, résidus de tirs). Non-planifiée : abattage excessif → plans d'appel."
+      "e": "Dilution planifiée : incluse dans le modèle minier (épontes, résidus de tirs). Non-planifiée : abattage au-delà du contour prévu (hors-profil)."
     },
     {
       "uid": "fr-09-046",
@@ -572,7 +572,7 @@ QDB[9] = {
     },
     {
       "uid": "fr-09-048",
-      "q": "Le remblaimage hydraulique des chantiers miniers exploités sert à :",
+      "q": "Le remblayage hydraulique des chantiers miniers exploités sert à :",
       "opts": [
         "Augmenter artificiellement la teneur résiduelle du gisement restant en place",
         "Améliorer la ventilation naturelle des chantiers souterrains en cours d'exploitation",
@@ -645,16 +645,16 @@ QDB[9] = {
   ],
   "4": [
     {
-      "uid": "fr-09-054",
-      "q": "L'optimisation des fosses ouvertes (open pit) par l'algorithme de Lerchs-Grossman (1965) :",
+      "uid": "fr-09-066",
+      "q": "Dans une mine souterraine profonde, des bruits secs et des projections de roche surviennent près du front. Quel phénomène est en cause ?",
       "opts": [
-        "Minimise le volume total de roche excavée en utilisant la programmation linéaire par simplexe",
-        "Maximise la valeur économique de la fosse par une recherche sur graphe pondéré",
-        "Optimise le séquencement minier (pushback) par méta-heuristique (recuit simulé, algorithme génétique)",
-        "Calcule la teneur de coupure économique optimale selon la méthode de Lane sans contrainte de géométrie"
+        "Un tassement lent de la surface au-dessus de la mine",
+        "Une dissolution du minerai par les eaux d'exhaure",
+        "Un défaut de ventilation dans les galeries d'accès",
+        "Un coup de terrain, dû à des contraintes trop fortes"
       ],
-      "c": 1,
-      "e": "Lerchs-Grossman : pondération des blocs (valeur économique - coût d'extraction) → fosse ultime = sous-graphe de valeur max."
+      "c": 3,
+      "e": "Une roche dure et très chargée peut libérer brutalement son énergie élastique. On suit la microsismicité, on adapte la géométrie des chantiers et on emploie un soutènement capable d'absorber le choc."
     },
     {
       "uid": "fr-09-055",
@@ -678,7 +678,7 @@ QDB[9] = {
         "Des trous de mine (blastholes) longs et grands diamètres (89-165 mm) forés depuis des galeries sous-niveaux"
       ],
       "c": 3,
-      "e": "Sub-level stoping (SLS) : réperages > 15 m, trous longs sur niveaux intermédiaires (15-30 m) → abattage et soutirage."
+      "e": "Sub-level stoping (SLS) : trous longs sur niveaux intermédiaires (15-30 m) → abattage et soutirage."
     },
     {
       "uid": "fr-09-057",

@@ -614,19 +614,16 @@ QDB_EN[8] = {
       "e": "Seismic reflection: P-waves (Vp = 2-7 km/s in rock), recorded by vertical geophones. S-waves are recorded by horizontal geophones."
     },
     {
-      "tid": 8,
-      "lvl": 2,
-      "idx": 1,
-      "uid": "en-08-042",
-      "q": "The NMO (Normal MoveOut) correction in seismic processing is used to:",
+      "uid": "en-08-075",
+      "q": "We are looking for an empty cavity a few meters below a parking lot. Which gravity signal is expected directly above it?",
       "opts": [
-        "Amplify deep reflectors attenuated by the anelastic absorption of the rock (Q factor)",
-        "Align the reflections from the same reflector at different offsets so they can be summed (CDP stack)",
-        "Eliminate multiples (spurious reflections) through predictive deconvolution in the frequency domain",
-        "Convert the data from the time domain (ms) to depth (m) using a 1D velocity model"
+        "A slight increase in gravity",
+        "A reversal of the magnetic field",
+        "A strong oscillation in gravity",
+        "A slight decrease in gravity"
       ],
-      "c": 1,
-      "e": "NMO: ΔtNMO = t0[√(1+(x/Vnmo/t0)²)-1]. The correction aligns the reflections → CMP stack."
+      "c": 3,
+      "e": "A void is a mass deficit. Microgravity surveys can detect it if it is large enough for its depth, with readings of a few microgals."
     },
     {
       "tid": 8,

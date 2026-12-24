@@ -34,6 +34,9 @@ function startQuizWith(qs, mode, title, badge) {
   document.getElementById("qmode-badge").innerHTML = badge
     ? `<div class="mode-badge">${badge}</div>`
     : "";
+  // go() a déjà traduit la page : traduire aussi le titre et le mode.
+  translateNode(document.getElementById("q-title"));
+  translateNode(document.getElementById("qmode-badge"));
   document.getElementById("quiz-back-btn").onclick = () => go("home");
   document.getElementById("res-box").style.display = "none";
   document.getElementById("q-area").style.display = "block";

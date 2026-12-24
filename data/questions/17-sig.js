@@ -124,7 +124,7 @@ QDB[17] = {
   "1": [
     {
       "uid": "fr-17-002",
-      "q": "La radar à ouverture synthétique (SAR) présente l'avantage de :",
+      "q": "Le radar à ouverture synthétique (SAR) présente l'avantage de :",
       "opts": [
         "Fonctionner de jour comme de nuit et à travers la couverture nuageuse grâce aux longueurs d'onde micro-ondes",
         "Offrir une résolution spectrale supérieure à celle des capteurs optiques multispectraux classiques",
@@ -300,7 +300,7 @@ QDB[17] = {
         "Bleu-Vert-Thermique, qui met en évidence la végétation saine en noir"
       ],
       "c": 0,
-      "e": "La composition 4-3-2 (PIR-Rouge-Vert) est standard pour l'analyse de végétation, où les végétaux sains apparaissent en rouge vif. Précision : PIR-Rouge-Vert (fausses couleurs), qui met en évidence la végétation saine en rouge vif."
+      "e": "La composition PIR-Rouge-Vert (bandes 4-3-2 de Landsat 5 et 7, 5-4-3 de Landsat 8 et 9) est standard pour l'analyse de végétation, où les végétaux sains apparaissent en rouge vif. Précision : PIR-Rouge-Vert (fausses couleurs), qui met en évidence la végétation saine en rouge vif."
     },
     {
       "uid": "fr-17-027",
@@ -582,11 +582,11 @@ QDB[17] = {
     },
     {
       "uid": "fr-17-049",
-      "q": "La time series analysis en télédétection permet de :",
+      "q": "L'analyse de séries temporelles en télédétection permet de suivre :",
       "opts": [
         "Les évolutions saisonnières, perturbations et tendances",
-        "Améliorer artificiellement, après coup, la résolution spatiale native des capteurs utilisés",
-        "La forme des bâtiments sur une image isolée",
+        "Les dérives d'orbite et l'usure des capteurs",
+        "La forme des bâtiments sur une image aérienne isolée",
         "La profondeur du socle sous les sédiments"
       ],
       "c": 0,
@@ -752,15 +752,15 @@ QDB[17] = {
     },
     {
       "uid": "fr-17-063",
-      "q": "L'analyse de la polarimétrie SAR (PolSAR) permet de :",
+      "q": "L'analyse de la polarimétrie SAR (PolSAR) renseigne sur :",
       "opts": [
         "Les températures associées aux couleurs de la cible",
-        "Cartographier les températures de surface à partir du signal radar",
+        "Les variations de la pesanteur sous la cible",
         "Les mécanismes de diffusion associés aux propriétés de la cible",
-        "Fusionner des images optiques et des images radar acquises séparément"
+        "La composition chimique de la cible et des sols situés dessous"
       ],
       "c": 2,
-      "e": "La décomposition polarimétriques (Pauli, Freeman-Durden) distingue les cibles artificielles (double rebond) des zones boisées (volumique) et des surfaces lisses."
+      "e": "La décomposition polarimétrique (Pauli, Freeman-Durden) distingue les cibles artificielles (double rebond) des zones boisées (volumique) et des surfaces lisses."
     },
     {
       "uid": "fr-17-064",
@@ -946,12 +946,12 @@ QDB[17] = {
     },
     {
       "uid": "fr-17-079",
-      "q": "La théorie du transfert radiatif (RTM) est utilisée en télédétection pour :",
+      "q": "En télédétection, les modèles de transfert radiatif (RTM) décrivent :",
       "opts": [
         "Les échanges de rayonnement entre atmosphère et surface",
-        "Calculer avec précision les paramètres orbitaux et la géométrie de visée des satellites",
-        "Définir a priori les bandes spectrales optimales à intégrer lors de la conception des capteurs",
-        "Géoréférencer les images radar après leur acquisition et leur traitement initial"
+        "Les paramètres orbitaux et la visée des satellites",
+        "Les vibrations mécaniques du capteur en orbite",
+        "Les déformations du sol entre deux passages radar"
       ],
       "c": 0,
       "e": "Les RTM (MODTRAN, 6S, PROSAIL pour la végétation) permettent de simuler les observations satellitaires et d'inverser les modèles pour retrouver les paramètres de surface."

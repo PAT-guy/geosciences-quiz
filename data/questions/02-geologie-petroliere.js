@@ -372,7 +372,7 @@ QDB[2] = {
         "La pression de saturation en eau de formation associée"
       ],
       "c": 2,
-      "e": "En dessous du point de bulle, le gaz libre réduit la perméabilité relative à l'huile (effet Klinkenberg inverse) et peut bloquer la production si mal géré."
+      "e": "En dessous du point de bulle, le gaz libre réduit la perméabilité relative à l'huile et peut bloquer la production si mal géré."
     },
     {
       "uid": "fr-02-032",
@@ -408,7 +408,7 @@ QDB[2] = {
         "La base de la zone de stabilité des hydrates, gaz libre sous-jacent"
       ],
       "c": 3,
-      "e": "Le BSR est subparallèle au fond marin (il suit l'isotherme ~20°C) et coupe les réflecteurs sédimentaires, signe indirect de la présence d'hydrates de méthane."
+      "e": "Le BSR est subparallèle au fond marin (il suit la base de la zone de stabilité, contrôlée par la température et la pression) et coupe les réflecteurs sédimentaires, signe indirect de la présence d'hydrates de méthane."
     },
     {
       "uid": "fr-02-035",
@@ -550,7 +550,7 @@ QDB[2] = {
       "opts": [
         "La perméabilité moyenne globale du réservoir",
         "L'épaisseur nette totale du réservoir producteur",
-        "La dispersion de la perméabilité verticale",
+        "La variation verticale de la perméabilité",
         "La saturation en eau initiale du réservoir cible"
       ],
       "c": 2,
@@ -605,16 +605,16 @@ QDB[2] = {
       "e": "La réflectance (%Ro) augmente de façon irréversible avec la température et le temps. On ajuste le flux de chaleur et l'érosion du modèle jusqu'à reproduire les valeurs mesurées dans les puits."
     },
     {
-      "uid": "fr-02-051",
-      "q": "Le SGR évalue l'intégrité d'un piège faillé. SGR > 18-20% indique :",
+      "uid": "fr-02-100",
+      "q": "Pourquoi une même faille peut-elle être étanche à un endroit et laisser passer les hydrocarbures à un autre ?",
       "opts": [
-        "Une faille très perméable aux fluides environnants",
-        "Une absence totale de gouge argileux dans la faille",
-        "Une faille normale largement ouverte en surface",
-        "Un gouge argileux probablement étanche aux fluides"
+        "Les roches mises en contact et le remplissage de la faille varient",
+        "Le pétrole change de composition chimique d'un point à l'autre",
+        "Une faille ne devient étanche qu'au-dessus du contact huile-eau",
+        "La gravité s'exerce différemment de chaque côté de la faille"
       ],
-      "c": 3,
-      "e": "Shale Gouge Ratio : % d'argilite dans la colonne faillée incorporée au gouge. SGR > 18-20% → probablement étanche."
+      "c": 0,
+      "e": "Le rejet varie le long d'une faille : un grès peut faire face à une argile ici, à un autre grès plus loin. La quantité d'argile entraînée dans la faille compte aussi."
     },
     {
       "uid": "fr-02-052",
@@ -674,7 +674,7 @@ QDB[2] = {
         "La perméabilité k, via logs gamma ray et température"
       ],
       "c": 1,
-      "e": "L'équation d'Archie est fondamentale en pétrophysique : Rw est la résistivité de l'eau de formation, m le ciment exponentiel, n l'exposant de saturation."
+      "e": "L'équation d'Archie est fondamentale en pétrophysique : Rw est la résistivité de l'eau de formation, m l'exposant de cimentation, n l'exposant de saturation."
     },
     {
       "uid": "fr-02-057",
@@ -710,7 +710,7 @@ QDB[2] = {
         "Une production de pression plus rapide que sa dissipation"
       ],
       "c": 3,
-      "e": "Les surpressions (pression pore > hydrostatique) sont des risques majeurs en forage (kick, blowout). Elles se détectent par sismique (D-exponent, vitesse Vp anormalement basse)."
+      "e": "Les surpressions (pression pore > hydrostatique) sont des risques majeurs en forage (kick, blowout). Avant le forage, des vitesses sismiques Vp anormalement basses les signalent ; pendant le forage, on suit l'exposant d."
     },
     {
       "uid": "fr-02-060",
@@ -734,7 +734,7 @@ QDB[2] = {
         "Les isotopes δ¹³C du méthane et les ratios C₁/(C₂+C₃)"
       ],
       "c": 3,
-      "e": "Le gaz biogénique (bactéries méthanogènes, T < 75°C) est quasi pur en C₁ avec δ¹³C très négatif. Le gaz thermogénique contient C₂+ et a un δ¹³C moins négatif."
+      "e": "Le gaz biogénique (archées méthanogènes, T < 75°C) est quasi pur en C₁ avec δ¹³C très négatif. Le gaz thermogénique contient C₂+ et a un δ¹³C moins négatif."
     }
   ],
   "3": [
@@ -880,7 +880,7 @@ QDB[2] = {
         "Grains de quartz mal cimentés, production de sable fréquente en puits"
       ],
       "c": 1,
-      "e": "Les réservoirs carbonatés (ex. Moyen-Orient : ~70% des réserves mondiales) nécessitent une modélisation double-porosité/double-perméabilité (matrice + fractures). Précision : Porosité multi-échelle (matrice, vugues, fractures), relation non-unique avec k."
+      "e": "Les réservoirs carbonatés (ils portent la plus grande partie des réserves du Moyen-Orient) nécessitent une modélisation double-porosité/double-perméabilité (matrice + fractures). Précision : Porosité multi-échelle (matrice, vugues, fractures), relation non-unique avec k."
     },
     {
       "uid": "fr-02-074",
@@ -892,7 +892,7 @@ QDB[2] = {
         "Des aquifères libres peu profonds, exploités pour l’eau potable"
       ],
       "c": 1,
-      "e": "À P > 7,4 MPa et T > 31°C (conditions du CO₂ supercritique), le CO₂ a une densité proche de l'eau, limitant sa flottabilité et améliorant la sécurité du stockage à long terme. Précision : Des aquifères salins profonds (>800 m), avec couverture imperméable."
+      "e": "À P > 7,4 MPa et T > 31°C (conditions du CO₂ supercritique), le CO₂ devient dense (environ 400 à 800 kg/m³), ce qui réduit le volume à stocker. Il reste plus léger que la saumure et tend à remonter : la couverture est indispensable. Précision : Des aquifères salins profonds (>800 m), avec couverture imperméable."
     },
     {
       "uid": "fr-02-075",
@@ -943,16 +943,16 @@ QDB[2] = {
       "e": "Le Carbon Tracker Initiative estime que 60–80% des réserves fossiles prouvées doivent rester dans le sol pour limiter le réchauffement à 1,5°C, enjeu financier majeur pour l'industrie."
     },
     {
-      "uid": "fr-02-079",
-      "q": "La sismique 4D (time-lapse) en suivi de réservoir détecte :",
+      "uid": "fr-02-101",
+      "q": "Un forage traverse un réservoir vide d'hydrocarbures, mais les grains portent des traces d'huile résiduelle. Quelle explication est la plus probable ?",
       "opts": [
-        "Les variations élastiques liées aux changements de saturation en production",
-        "Les variations de composition minéralogique liées au métamorphisme",
-        "La composition chimique précise du brut échantillonné",
-        "La réactivation des failles suivie en temps réel"
+        "Le piège a contenu du pétrole, puis il a fui",
+        "La roche mère n'a pas atteint la maturité",
+        "Le réservoir était imperméable dès son dépôt",
+        "Le pétrole s'est formé sur place dans le grès"
       ],
       "c": 0,
-      "e": "La 4D (répétition de sismiques 3D à intervalles de production) détecte les variations de Vp/Vs liées aux changements de fluides (huile → eau, HC → CO₂) avec une sensibilité de quelques MPa."
+      "e": "Une paléo-accumulation indique que génération, migration et piégeage ont fonctionné. La couverture ou les failles ont ensuite cédé, par exemple lors d'un basculement ou d'une érosion."
     },
     {
       "uid": "fr-02-080",
@@ -978,7 +978,7 @@ QDB[2] = {
         "Une réaction unique d’ordre zéro à vitesse constante"
       ],
       "c": 1,
-      "e": "EPEN) avec des énergies d'activation distribuées. EPEN : craquage du kérogène modélisé comme un ensemble de réactions parallèles du 1er ordre, chaque réaction ayant une énergie d'activation Ei."
+      "e": "Craquage du kérogène modélisé comme un ensemble de réactions parallèles du 1er ordre, chaque réaction ayant une énergie d'activation Ei."
     },
     {
       "uid": "fr-02-082",
@@ -1014,7 +1014,7 @@ QDB[2] = {
         "IMPES résout explicitement la pression P et la saturation S ensemble"
       ],
       "c": 2,
-      "e": "limite CFL, rapide) ; FI résout tout implicitement (inconditionnellement stable, plus coûteux). IMPES : rapide mais condition CFL sur Δt. Fully Implicit : stable mais Jacobien coûteux. FI préféré pour réservoirs complexes."
+      "e": "IMPES : rapide mais condition CFL sur Δt. Fully Implicit : stable mais Jacobien coûteux. FI préféré pour réservoirs complexes."
     },
     {
       "uid": "fr-02-085",
@@ -1026,7 +1026,7 @@ QDB[2] = {
         "Un puits vertical central, eau froide en haut, pompage en bas"
       ],
       "c": 1,
-      "e": "vapeur injectée en haut réduit la viscosité du bitume qui draine par gravité vers le puits inférieur. SAGD (Butler 1985) : vapeur dans le puits supérieur → bitume chauffé (viscosité 10⁶→10 cP) → drainage gravitaire vers le puits inférieur."
+      "e": "SAGD (Butler 1985) : vapeur dans le puits supérieur → bitume chauffé (viscosité 10⁶→10 cP) → drainage gravitaire vers le puits inférieur."
     },
     {
       "uid": "fr-02-086",
@@ -1038,7 +1038,7 @@ QDB[2] = {
         "Des mesures de pression de pore interpolées entre les tests de puits"
       ],
       "c": 0,
-      "e": "L'inversion sismique (Roger Connolly, 1999) convertit les réflectivités en impédances absolues, corrélées aux logs pour prédire porosité et lithologie inter-puits."
+      "e": "L'inversion sismique convertit les réflectivités en impédances absolues, corrélées aux logs pour prédire porosité et lithologie inter-puits."
     },
     {
       "uid": "fr-02-087",
@@ -1074,7 +1074,7 @@ QDB[2] = {
         "Sédimentation rapide, transfert de pression et génération de HC"
       ],
       "c": 3,
-      "e": "Les bassins deltaïques à sédimentation rapide (Niger, Mississippi, NW Shelf australien) sont particulièrement sujets aux surpressions, cartographiées par la sismique et le D-exponent."
+      "e": "Les bassins deltaïques à sédimentation rapide (Niger, Mississippi, NW Shelf australien) sont particulièrement sujets aux surpressions, cartographiées par la sismique et suivies en forage par l'exposant d."
     },
     {
       "uid": "fr-02-090",

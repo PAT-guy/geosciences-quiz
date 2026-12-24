@@ -178,7 +178,7 @@ QDB_EN[20] = {
         "The elevation of the observation point and atmospheric pressure, read from the altimeter dial built into some models"
       ],
       "c": 0,
-      "e": "Measuring a plane in geology gives: strike (azimuth of the line of steepest descent), dip (angle from horizontal) and dip direction, notation N045/30E or 045/30. Detail: The strike and dip of planar structures (beds, faults, veins) and the orientation of linear structures (fold axis, lineation)."
+      "e": "Measuring a plane in geology gives: strike (azimuth of a horizontal line in the plane), dip (angle from horizontal) and dip direction, for example N045/30SE. Detail: The strike and dip of planar structures (beds, faults, veins) and the orientation of linear structures (fold axis, lineation)."
     },
     {
       "tid": 20,
@@ -597,7 +597,7 @@ QDB_EN[20] = {
         "Date surfaces of the real outcrop from their filmed color"
       ],
       "c": 2,
-      "e": "Applications like StraboSpot (ICDP), FieldMove (Petex) and Hololens headsets allow observations to be annotated directly on the digital outcrop: a revolution for both teaching and professional practice."
+      "e": "Applications like StraboSpot, FieldMove (Petex) and Hololens headsets allow observations to be annotated directly on the digital outcrop: a revolution for both teaching and professional practice."
     }
   ],
   "2": [
@@ -629,7 +629,7 @@ QDB_EN[20] = {
         "A thin dotted line (uncertain or inferred contact)"
       ],
       "c": 0,
-      "e": "BRGM conventions: sharp contact = solid line; gradational = wavy; erosive = jagged (local hiatus)."
+      "e": "Symbols vary between organizations: check the legend. A sharp contact is usually drawn as a straight line, an erosive one as an irregular line."
     },
     {
       "tid": 20,
@@ -916,7 +916,7 @@ QDB_EN[20] = {
         "Add the elevation of the measurement point to the magnetic azimuth"
       ],
       "c": 1,
-      "e": "In France, declination is ~0–2°E. True azimuth = magnetic azimuth + East declination (or − West)."
+      "e": "In mainland France, declination is a few degrees east and slowly increasing: check the current value. True azimuth = magnetic azimuth + East declination (or − West)."
     },
     {
       "tid": 20,
@@ -931,7 +931,7 @@ QDB_EN[20] = {
         "The position of the plane's pole along the E-W diameter of the net"
       ],
       "c": 0,
-      "e": "Method: rotate to bring the great circle onto the E-W line → read the angle from the edge = dip. Precision ±2–3°."
+      "e": "Method: rotate the overlay to align the strike with the N-S axis, then read the angle in from the edge along the E-W axis. Precision ±2–3°."
     },
     {
       "tid": 20,
@@ -1398,7 +1398,7 @@ QDB_EN[20] = {
         "Heavy seismic surveys, which in practice cannot be deployed as quickly as simple visual field measurements"
       ],
       "c": 2,
-      "e": "In the first 24–72 hours after an event, a Rapid Geotechnical Assessment is needed to prioritize the zones to be evacuated: the Schmidt hammer and visual classifications are the only tools practical under emergency conditions."
+      "e": "In the first 24–72 hours after an event, a Rapid Geotechnical Assessment is needed to prioritize the zones to be evacuated: the Schmidt hammer and visual classifications are the simplest tools; drones and ground radar help when available."
     },
     {
       "tid": 20,

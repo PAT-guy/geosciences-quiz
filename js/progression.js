@@ -110,6 +110,7 @@ function buildDashboard() {
     };
   });
   renderSkills();
+  renderWeakNotions();
   const en = state.lang === "en";
   document.getElementById("dash-stats").innerHTML = [
     { v: total || 0, l: "Questions" },
@@ -259,6 +260,7 @@ function exportData() {
     sm2: state.sm2,
     daily: state.daily,
     goal: state.goal,
+    study: state.study,
     last: state.last,
     session: state.session,
   };

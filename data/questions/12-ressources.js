@@ -1,16 +1,16 @@
 QDB[12] = {
   "0": [
     {
-      "uid": "fr-12-002",
-      "q": "La teneur de coupure (cut-off grade) d'un gisement est définie par :",
+      "uid": "fr-12-081",
+      "q": "Pourquoi un gisement de cuivre à 0,5 % peut-il être rentable alors qu'un gisement de fer à 5 % ne l'est pas ?",
       "opts": [
-        "La teneur minimale en métal pour laquelle l'extraction est économiquement rentable",
-        "La teneur moyenne en métal mesurée sur l’ensemble des échantillons du gisement",
-        "La teneur moyenne pondérée de l'ensemble du gisement, tous blocs confondus, sans considération économique",
-        "La teneur minimale imposée uniformément par la norme de reporting JORC"
+        "Le cuivre est plus abondant dans la croûte que le fer",
+        "Le fer ne peut pas être extrait de ses minerais naturels",
+        "Le cuivre vaut beaucoup plus cher par tonne de métal",
+        "Le cuivre se trouve plus près de la surface du sol"
       ],
-      "c": 0,
-      "e": "La cut-off dépend du prix du métal, des coûts d'extraction et du taux de récupération métallurgique : elle définit la frontière réserve/stérile."
+      "c": 2,
+      "e": "La teneur ne suffit pas : il faut la comparer au prix du métal et aux coûts. Le fer, bon marché et abondant, s'exploite en général au-delà de 25 à 30 %."
     },
     {
       "uid": "fr-12-003",
@@ -22,7 +22,7 @@ QDB[12] = {
         "Des nodules polymétalliques de manganèse des grands fonds océaniques, riches en Mn, Ni, Cu et Co"
       ],
       "c": 1,
-      "e": "Le Triangle du lithium (Chili, Argentine, Bolivie) contient >50% des réserves mondiales en saumures ; l'Australie domine avec les spodumènes de Greenbushes."
+      "e": "Le Triangle du lithium (Chili, Argentine, Bolivie) contient environ la moitié des ressources mondiales, dans des saumures ; l'Australie domine avec les spodumènes de Greenbushes."
     },
     {
       "uid": "fr-12-004",
@@ -97,16 +97,16 @@ QDB[12] = {
       "e": "La dureté (échelle de Mohs), le clivage, l'éclat et la densité sont des propriétés physiques simples permettant une identification minéralogique rapide sur le terrain, avant confirmation en laboratoire."
     },
     {
-      "uid": "fr-12-020",
-      "q": "Les évaporites comme le sel gemme et le gypse se forment par :",
+      "uid": "fr-12-082",
+      "q": "Lequel de ces matériaux est, en masse, le plus extrait dans le monde pour la construction ?",
       "opts": [
-        "Concentration progressive des sels dissous lors de l'évaporation d'une eau marine ou lacustre en climat aride",
-        "Précipitation hydrothermale directe de sulfates et chlorures dans des fractures volcaniques profondes",
-        "Altération météorique de roches silicatées riches en calcium sous climat tropical humide",
-        "Accumulation biogénique de coquilles carbonatées dans des lagons peu profonds et bien oxygénés"
+        "Le minerai de cuivre",
+        "Les sables et graviers",
+        "Le sel gemme",
+        "Le gypse"
       ],
-      "c": 0,
-      "e": "En climat aride, l'évaporation d'un bassin marin ou lacustre confiné concentre progressivement les sels dissous jusqu'à leur précipitation séquentielle (carbonates, puis gypse, puis halite)."
+      "c": 1,
+      "e": "Le béton et les routes consomment des dizaines de milliards de tonnes de granulats par an, bien plus que tous les minerais métalliques réunis."
     },
     {
       "uid": "fr-12-022",
@@ -144,7 +144,7 @@ QDB[12] = {
         "Des pegmatites granitiques et des placers alluviaux, concentrant le nickel par tri gravitaire"
       ],
       "c": 0,
-      "e": "Les sulfures Ni-Cu-PGE se forment par immiscibilité magmatique ; les latérites par altération tropicale d'ultramafiques : chacun représente ~50% de la production mondiale."
+      "e": "Les sulfures Ni-Cu-PGE se forment par immiscibilité magmatique ; les latérites par altération tropicale de roches ultramafiques. Les latérites fournissent désormais la plus grande part de la production, portée par l'Indonésie."
     },
     {
       "uid": "fr-12-007",
@@ -180,7 +180,7 @@ QDB[12] = {
         "Sa production concentrée en RDC et la demande liée aux batteries"
       ],
       "c": 3,
-      "e": "La chimie LFP (sans cobalt) gagne du terrain, réduisant la dépendance, mais les batteries NMC restent dépendantes du Co pour l'aviation et l'automobile haut de gamme."
+      "e": "La chimie LFP (sans cobalt) gagne du terrain, réduisant la dépendance, mais les batteries NMC en contiennent encore, là où l'on recherche une forte densité d'énergie."
     },
     {
       "uid": "fr-12-014",
@@ -506,19 +506,19 @@ QDB[12] = {
         "Une altération latéritique tropicale de sulfures préexistants, sous climat chaud et humide"
       ],
       "c": 0,
-      "e": "Les SEDEX (ex. Broken Hill, Sullivan) résultent de fluides chauds chargés en Pb-Zn-Ba-Fe précipitant dans des environnements anoxiques de bassin."
+      "e": "Les SEDEX (ex. Sullivan, McArthur River) résultent de fluides chauds chargés en Pb-Zn-Ba-Fe précipitant dans des environnements anoxiques de bassin."
     },
     {
       "uid": "fr-12-043",
       "q": "La lixiviation en tas (heap leach) pour les minerais d'or à faible teneur consiste à :",
       "opts": [
         "Chauffer une pile de minerai concassé dans un four rotatif volatilisant l’or, récupéré par condensation",
-        "Arroser une pile de minerai concassé avec une solution cyanurée dissolvant l'or, récupéré par électrolyse",
+        "Arroser une pile de minerai concassé avec une solution cyanurée dissolvant l'or, récupéré ensuite sur charbon actif",
         "Flotter les particules d'or à l'aide de tensioactifs et de collecteurs, comme pour les minerais sulfurés",
         "Laver une pile de minerai concassé avec de l’eau douce entraînant l’or, récupéré par tamisage"
       ],
       "c": 1,
-      "e": "Au + 2CN⁻ + ½O₂ + H₂O → [Au(CN)₂]⁻ + OH⁻. Économique pour les gisements à 0,3–1 g/t Au."
+      "e": "4 Au + 8 CN⁻ + O₂ + 2 H₂O → 4 [Au(CN)₂]⁻ + 4 OH⁻. Économique pour les gisements à 0,3–1 g/t Au."
     },
     {
       "uid": "fr-12-044",
@@ -530,7 +530,7 @@ QDB[12] = {
         "Le drainage minier acide des stériles sulfurés et la contamination des eaux souterraines et de surface"
       ],
       "c": 3,
-      "e": "Le DMA (oxydation de la pyrite : FeS₂ + O₂ + H₂O → H₂SO₄ + Fe) est le principal risque environnemental à long terme des sites miniers métallifères."
+      "e": "Le DMA (oxydation de la pyrite, qui libère acide sulfurique et fer) est le principal risque environnemental à long terme des sites miniers métallifères."
     },
     {
       "uid": "fr-12-045",
@@ -640,7 +640,7 @@ QDB[12] = {
         "La profondeur d'érosion actuelle du gisement, sans lien avec les conditions de dépôt"
       ],
       "c": 2,
-      "e": "La température d'homogénéisation et la température de fusion de la glace des inclusions fluides renseignent respectivement sur la température de piégeage et la salinité du fluide hydrothermal minéralisateur."
+      "e": "La température d'homogénéisation et la température de fusion de la glace des inclusions fluides renseignent respectivement sur la température minimale de piégeage et la salinité du fluide hydrothermal minéralisateur."
     },
     {
       "uid": "fr-12-054",
@@ -656,12 +656,12 @@ QDB[12] = {
     },
     {
       "uid": "fr-12-055",
-      "q": "Une courbe teneur-tonnage (grade-tonnage curve), construite à partir du modèle de blocs d'un gisement, sert à :",
+      "q": "Que montre une courbe teneur-tonnage (grade-tonnage curve), construite à partir du modèle de blocs d'un gisement ?",
       "opts": [
         "L’effet de la teneur de coupure sur tonnage et teneur moyenne",
-        "Calculer le prix de vente futur du métal sur les marchés internationaux",
-        "Déterminer la durée de vie exacte de la mine",
-        "Mesurer la variance d'estimation du krigeage utilisé pour construire le modèle de blocs"
+        "L’effet du prix du métal sur la salinité du minerai",
+        "La date de fermeture de la mine selon sa profondeur",
+        "La variance d'estimation du krigeage calculée dans chaque bloc"
       ],
       "c": 0,
       "e": "En faisant varier la teneur de coupure, la courbe teneur-tonnage montre l'arbitrage : une coupure plus élevée réduit le tonnage exploitable mais augmente la teneur moyenne, outil clé de l'évaluation économique."
@@ -954,7 +954,7 @@ QDB[12] = {
         "Une réduction sensible des besoins en cuivre grâce aux gains d'efficacité énergétique des nouvelles technologies"
       ],
       "c": 2,
-      "e": "L'AIE (2023) estime que les mines actuelles et en développement ne couvriront que 50–70% des besoins en Cu, Li, Co projetés pour 2050 en scénario NZE."
+      "e": "L'AIE (2024) estime que les projets annoncés couvriraient en 2035 environ 70 % des besoins en cuivre et 50 % des besoins en lithium si les engagements climatiques sont tenus. Source : https://www.iea.org/reports/global-critical-minerals-outlook-2024/executive-summary"
     },
     {
       "uid": "fr-12-080",

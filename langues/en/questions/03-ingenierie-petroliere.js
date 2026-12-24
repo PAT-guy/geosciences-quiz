@@ -317,7 +317,7 @@ QDB_EN[3] = {
         "Q = k×h×ΔP: a dimensionally incorrect formula (missing viscosity μ and flow length L)"
       ],
       "c": 2,
-      "e": "Radial Darcy's law: Q = (2πkh×(Pe-Pw))/(μ×ln(re/rw)+S). Skin S>0 = damage, S<0 = improvement."
+      "e": "Radial Darcy's law: Q = (2πkh×(Pe-Pw))/(μ×[ln(re/rw)+S]). Skin S>0 = damage, S<0 = improvement."
     },
     {
       "tid": 3,
@@ -457,19 +457,16 @@ QDB_EN[3] = {
   ],
   "3": [
     {
-      "tid": 3,
-      "lvl": 3,
-      "idx": 0,
-      "uid": "en-03-031",
-      "q": "The MBE (Material Balance Equation) for a volumetric gas reservoir (P/Z vs. Gp):",
+      "uid": "en-03-050",
+      "q": "While drilling, the mud level rises in the pits although the pump rate has not changed. What should be suspected?",
       "opts": [
-        "Is a Darcy equation relating flow rate to pressure drop around the well",
-        "Is Hooke's law applied to the elastic deformation of the reservoir rock",
-        "Is the ideal gas equation of state applied without a compressibility factor Z",
-        "P/Z = (Pi/Zi)(1 − Gp/G), where G is initial gas in place"
+        "A loss of mud into a fractured formation",
+        "An influx of formation fluid into the well",
+        "Normal, gradual wear of the drill bit",
+        "Simple cooling of the mud at the surface"
       ],
-      "c": 3,
-      "e": "This relation assumes, among other conditions, a volumetric reservoir without significant water influx. Gas in place is not the same as recoverable reserves."
+      "c": 1,
+      "e": "A pit gain is a classic warning sign of a kick. The crew checks for flow with the pumps off, then shuts the well in if the influx is confirmed."
     },
     {
       "tid": 3,
@@ -571,7 +568,7 @@ QDB_EN[3] = {
         "Randomly oriented fractures unrelated to the shear direction"
       ],
       "c": 0,
-      "e": "Riedel fractures develop in sequence during progressive shear: the R fractures form first, then X, P, and Y as deformation localizes onto the principal zone."
+      "e": "Riedel fractures develop in sequence during progressive shear: the R (and sometimes R′) fractures form first, then the P fractures, and finally the Y fractures, parallel to the principal zone where deformation localizes."
     },
     {
       "tid": 3,
@@ -651,34 +648,28 @@ QDB_EN[3] = {
       "e": "Multi-objective optimization: maximizing NPV under technical constraints (GOR, WOR, reservoir pressure) and economic constraints (CAPEX, OPEX, hydrocarbon prices)."
     },
     {
-      "tid": 3,
-      "lvl": 4,
-      "idx": 3,
-      "uid": "en-03-044",
-      "q": "SGS geostatistics generates:",
+      "uid": "en-03-052",
+      "q": "Two reservoir models match the production history equally well but forecast different reserves. What should be done with them?",
       "opts": [
-        "A smoothed estimate minimizing the variance at each point, used to draw a reference map",
-        "Permeability values calculated with Archie's law from logs, used to correct well tests",
-        "Fault surfaces picked on seismic sections, used to define reservoir compartments",
-        "Multiple equiprobable realizations allowing uncertainty in production forecasts to be quantified"
+        "Keep the model that forecasts more reserves",
+        "Keep the model that contains more grid cells",
+        "Discard both, because one of the two must be wrong",
+        "Keep both and report a range of forecasts"
       ],
       "c": 3,
-      "e": "SGS: N equiprobable realizations reproducing well data and the variogram. The spread of responses quantifies uncertainty."
+      "e": "History matching has no unique solution. Keeping several models that fit the data expresses uncertainty instead of hiding it."
     },
     {
-      "tid": 3,
-      "lvl": 4,
-      "idx": 4,
-      "uid": "en-03-045",
-      "q": "Multi-well deconvolution allows:",
+      "uid": "en-03-051",
+      "q": "A well has a skin of +12. Which action is most likely to raise its rate markedly?",
       "opts": [
-        "Separate the oil and water phases from the resistivity logs of several wells",
-        "Estimate reservoir response from multiple production-rate and pressure histories",
-        "Correct drilling trajectories from the inclination surveys of several wells",
-        "Determination of detailed fluid composition (C1 to C10+) by gas chromatography"
+        "Treating the damaged zone around the well",
+        "Drilling a second well very far from the first",
+        "Increasing the wellhead pressure",
+        "Reducing the perforated reservoir height"
       ],
-      "c": 1,
-      "e": "Multi-well deconvolution (von Schroeter, Levitan) converts raw variable P-Q data into the equivalent unit-rate constant-rate response."
+      "c": 0,
+      "e": "A strongly positive skin reflects an extra pressure drop near the well. Acidizing or a short fracture can remove it. Raising wellhead pressure would lower the rate instead."
     },
     {
       "tid": 3,

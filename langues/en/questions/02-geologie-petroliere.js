@@ -682,7 +682,7 @@ QDB_EN[2] = {
       "opts": [
         "The overall average permeability of the reservoir",
         "The total net thickness of the producing reservoir",
-        "The dispersion of vertical permeability",
+        "The vertical variation of permeability",
         "The initial water saturation of the target reservoir"
       ],
       "c": 2,
@@ -746,19 +746,16 @@ QDB_EN[2] = {
       "e": "Reflectance (%Ro) increases irreversibly with temperature and time. Heat flow and erosion in the model are adjusted until they reproduce the values measured in wells."
     },
     {
-      "tid": 2,
-      "lvl": 2,
-      "idx": 10,
-      "uid": "en-02-051",
-      "q": "The SGR evaluates the integrity of a faulted trap. SGR > 18-20% indicates:",
+      "uid": "en-02-100",
+      "q": "Why can the same fault seal in one place and let hydrocarbons through in another?",
       "opts": [
-        "A fault that is highly permeable to surrounding fluids",
-        "A total absence of clay gouge within the fault",
-        "A normal fault that is wide open at the surface",
-        "A clay gouge that is probably sealing to fluids"
+        "The juxtaposed rocks and the fault fill vary along the fault",
+        "The chemical composition of the oil changes from place to place",
+        "A fault can seal above the oil-water contact",
+        "Gravity acts differently on each side of the fault"
       ],
-      "c": 3,
-      "e": "Shale Gouge Ratio: the % of shale within the faulted interval incorporated into the gouge. SGR > 18-20% → probably sealing."
+      "c": 0,
+      "e": "Throw varies along a fault: a sandstone may face a shale here and another sandstone farther on. The amount of clay dragged into the fault also matters."
     },
     {
       "tid": 2,
@@ -878,7 +875,7 @@ QDB_EN[2] = {
         "Rapid compaction, fluid generation or tectonic loading"
       ],
       "c": 3,
-      "e": "Overpressures (pore pressure > hydrostatic) are major drilling hazards (kick, blowout). They are detected via seismics (D-exponent, anomalously low Vp)."
+      "e": "Overpressures (pore pressure > hydrostatic) are major drilling hazards (kick, blowout). Before drilling, anomalously low seismic velocities reveal them; while drilling, the d-exponent is monitored."
     },
     {
       "tid": 2,
@@ -908,7 +905,7 @@ QDB_EN[2] = {
         "The δ¹³C isotopes of methane and the C₁/(C₂+C₃) ratios"
       ],
       "c": 3,
-      "e": "Biogenic gas (methanogenic bacteria, T < 75°C) is nearly pure C₁ with a very negative δ¹³C. Thermogenic gas contains C₂+ and has a less negative δ¹³C."
+      "e": "Biogenic gas (methanogenic archaea, T < 75°C) is nearly pure C₁ with a very negative δ¹³C. Thermogenic gas contains C₂+ and has a less negative δ¹³C."
     }
   ],
   "3": [
@@ -1090,7 +1087,7 @@ QDB_EN[2] = {
         "Poorly cemented quartz grains that release sand into the well"
       ],
       "c": 1,
-      "e": "Carbonate reservoirs (e.g., Middle East: ~70% of world reserves) require dual-porosity/dual-permeability modeling (matrix + fractures)."
+      "e": "Carbonate reservoirs (they host most Middle Eastern reserves) require dual-porosity/dual-permeability modeling (matrix + fractures)."
     },
     {
       "tid": 2,
@@ -1105,7 +1102,7 @@ QDB_EN[2] = {
         "Shallow unconfined aquifers used for drinking water"
       ],
       "c": 1,
-      "e": "At P > 7.4 MPa and T > 31°C (supercritical CO₂ conditions), CO₂ has a density close to water, limiting its buoyancy and improving the safety of long-term storage. Detail: Deep saline aquifers (>800 m), with an impermeable seal."
+      "e": "At P > 7.4 MPa and T > 31°C (supercritical CO₂ conditions), CO₂ becomes dense (about 400 to 800 kg/m³), which reduces the volume to store. It stays lighter than brine and tends to rise, so the seal is essential. Detail: Deep saline aquifers (>800 m), with an impermeable seal."
     },
     {
       "tid": 2,
@@ -1168,19 +1165,16 @@ QDB_EN[2] = {
       "e": "The Carbon Tracker Initiative estimates that 60-80% of proven fossil reserves must stay in the ground to limit warming to 1.5°C: a major financial issue for the industry."
     },
     {
-      "tid": 2,
-      "lvl": 3,
-      "idx": 17,
-      "uid": "en-02-079",
-      "q": "4D (time-lapse) seismics in reservoir monitoring detects:",
+      "uid": "en-02-101",
+      "q": "A well crosses a reservoir with no producible hydrocarbons, but the grains carry traces of residual oil. What is the most likely explanation?",
       "opts": [
-        "Elastic changes linked to saturation during production",
-        "Changes in mineral composition linked to metamorphism",
-        "The precise chemical composition of the sampled crude",
-        "Fault reactivation tracked in real time"
+        "The source rock did not reach maturity",
+        "The reservoir was impermeable when deposited",
+        "The trap once held oil, then leaked",
+        "The oil formed in place within the sandstone"
       ],
-      "c": 0,
-      "e": "4D (repeated 3D seismic surveys at production intervals) detects Vp/Vs variations linked to fluid changes (oil → water, HC → CO₂) with a sensitivity of a few MPa."
+      "c": 2,
+      "e": "A paleo-accumulation shows that generation, migration and trapping all worked. The seal or the faults then failed, for example during tilting or erosion."
     },
     {
       "tid": 2,
@@ -1287,7 +1281,7 @@ QDB_EN[2] = {
         "Pore-pressure measurements, interpolated between well tests"
       ],
       "c": 0,
-      "e": "Seismic inversion (Roger Connolly, 1999) converts reflectivities into absolute impedances, correlated with logs to predict porosity and lithology between wells."
+      "e": "Seismic inversion converts reflectivities into absolute impedances, correlated with logs to predict porosity and lithology between wells."
     },
     {
       "tid": 2,
@@ -1332,7 +1326,7 @@ QDB_EN[2] = {
         "Pressure generation faster than drainage"
       ],
       "c": 3,
-      "e": "Deltaic basins with rapid sedimentation (Niger, Mississippi, Australian NW Shelf) are particularly prone to overpressure, mapped via seismics and the D-exponent."
+      "e": "Deltaic basins with rapid sedimentation (Niger, Mississippi, Australian NW Shelf) are particularly prone to overpressure, mapped by seismics and tracked while drilling with the d-exponent."
     },
     {
       "tid": 2,

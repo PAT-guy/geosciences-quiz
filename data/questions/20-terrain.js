@@ -142,7 +142,7 @@ QDB[20] = {
         "L'altitude du point d'observation et la pression atmosphérique, lues sur le cadran altimétrique intégré à certains modèles"
       ],
       "c": 0,
-      "e": "La mesure d'un plan en géologie donne : direction (azimut de la ligne de plus grande pente), pendage (angle avec l'horizontale) et sens de pendage, notation N045/30E ou 045/30. Précision : La direction et le pendage des structures planaires (couches, failles, filons) et l'orientation des structures linéaires (axe de pli, linéation)."
+      "e": "La mesure d'un plan en géologie donne : direction (azimut de l'horizontale du plan), pendage (angle avec l'horizontale) et sens de pendage, par exemple N045/30SE. Précision : La direction et le pendage des structures planaires (couches, failles, filons) et l'orientation des structures linéaires (axe de pli, linéation)."
     },
     {
       "uid": "fr-20-013",
@@ -480,7 +480,7 @@ QDB[20] = {
         "Dater les surfaces de l’affleurement réel à partir de leur couleur filmée"
       ],
       "c": 2,
-      "e": "Des applications comme StraboSpot (ICDP), FieldMove (Petex) et des lunettes Hololens permettent d'annoter les observations directement sur l'affleurement numérique, révolution pédagogique et professionnelle."
+      "e": "Des applications comme StraboSpot, FieldMove (Petex) et des lunettes Hololens permettent d'annoter les observations directement sur l'affleurement numérique, révolution pédagogique et professionnelle."
     }
   ],
   "2": [
@@ -506,7 +506,7 @@ QDB[20] = {
         "Ligne pointillée fine (contact incertain ou supposé)"
       ],
       "c": 0,
-      "e": "Conventions BRGM : contact net = trait plein ; graduel = ondulé ; érosif = dentelé (lacune locale)."
+      "e": "Les figurés varient d'un organisme à l'autre : consulter la légende. Un contact net se dessine en général par un trait droit, un contact érosif par un trait irrégulier."
     },
     {
       "uid": "fr-20-043",
@@ -736,7 +736,7 @@ QDB[20] = {
         "Ajouter l’altitude du point de mesure à l’azimut magnétique"
       ],
       "c": 1,
-      "e": "En France, déclinaison ~0-2°E. Azimut géo = azimut magnétique + déclinaison Est (ou − Ouest)."
+      "e": "En France métropolitaine, la déclinaison est de quelques degrés vers l'est et augmente lentement : lire la valeur à jour sur la carte ou sur le site de l'IGN. Azimut géo = azimut magnétique + déclinaison Est (ou − Ouest)."
     },
     {
       "uid": "fr-20-062",
@@ -748,7 +748,7 @@ QDB[20] = {
         "La position du pôle du plan le long du diamètre E-W du canevas"
       ],
       "c": 0,
-      "e": "Méthode : rotation pour amener le grand cercle sur la droite E-W → lire l'angle avec le bord = pendage. Précision ±2-3°."
+      "e": "Méthode : tourner le calque pour aligner la direction du plan sur l'axe N-S, puis lire l'angle depuis le bord le long de l'axe E-W. Précision ±2-3°."
     },
     {
       "uid": "fr-20-063",
@@ -922,10 +922,10 @@ QDB[20] = {
       "uid": "fr-20-077",
       "q": "La gestion de la santé en conditions tropicales lors de missions géologiques impose :",
       "opts": [
-        "Emporter une trousse de premiers secours et attendre les premiers symptômes pour consulter un professionnel",
-        "Le simple port d'un chapeau à large bord et de vêtements légers, sans vaccination ni prophylaxie antipaludéenne préalable",
-        "Préparer avec un professionnel de santé les vaccinations et la prévention adaptées aux risques de la mission",
-        "L'évitement systématique de toute boisson d'origine locale pendant la mission, sans autre précaution sanitaire particulière"
+        "D'emporter une trousse de secours et d'attendre les premiers symptômes pour consulter un professionnel",
+        "De porter un chapeau et des vêtements légers, sans vaccination ni prévention du paludisme avant le départ",
+        "De préparer avec un professionnel de santé les vaccinations et la prévention adaptées aux risques de la mission",
+        "D'éviter les boissons d'origine locale pendant la mission, sans autre précaution sanitaire"
       ],
       "c": 2,
       "e": "Les maladies tropicales (paludisme, dengue, schistosomiase) représentent le premier risque sanitaire pour les géologues travaillant en Afrique subsaharienne, en Asie du Sud-Est et en Amazonie : la préparation médicale pré-mission est indispensable."
@@ -958,12 +958,12 @@ QDB[20] = {
   "4": [
     {
       "uid": "fr-20-080",
-      "q": "Protocole de purge avant prélèvement d'eau représentative dans un forage ?",
+      "q": "Quel protocole suivre pour prélever une eau représentative dans un forage ?",
       "opts": [
         "Une purge adaptée au protocole, avec suivi de la stabilisation des paramètres de terrain",
         "Un prélèvement dès l’ouverture du forage, avec mesure des paramètres au laboratoire",
-        "Filtrer l'échantillon sur une membrane de 0,45 µm avant analyse",
-        "Pomper pendant 5 minutes"
+        "Un prélèvement sans purge, suivi d'une filtration à 0,45 µm",
+        "Une purge de cinq minutes, identique d'un forage à l'autre"
       ],
       "c": 0,
       "e": "Un nombre fixe de volumes ne convient pas à tous les ouvrages. La méthode, le débit et les critères de stabilisation dépendent des objectifs et du contexte hydrogéologique."
@@ -1086,7 +1086,7 @@ QDB[20] = {
         "La datation des lithologies, des fractures et de leur remplissage sur les images de carottes"
       ],
       "c": 0,
-      "e": "Les systèmes d'IA (Corescan HCI, Terracore) analysent des milliers de mètres de carottes en quelques heures avec une cohérence > 95% pour la lithologie ; ils sont déployés dans les grandes mines australiennes et canadiennes."
+      "e": "Les systèmes d'IA (Corescan HCI, Terracore) analysent des milliers de mètres de carottes en quelques heures avec une cohérence qui dépend des données d'entraînement ; ils sont déployés dans les grandes mines australiennes et canadiennes."
     },
     {
       "uid": "fr-20-091",
@@ -1122,7 +1122,7 @@ QDB[20] = {
         "Des relevés sismiques lourds, en pratique impossibles à déployer aussi rapidement que des mesures visuelles simples sur le terrain"
       ],
       "c": 2,
-      "e": "Après un événement, les premières 24–72h nécessitent une évaluation géotechnique rapide (REA) pour prioriser les zones à évacuer : le marteau de Schmidt et les classifications visuelles sont les seuls outils praticables en conditions d'urgence."
+      "e": "Après un événement, les premières 24–72h nécessitent une évaluation rapide pour décider des zones à évacuer. Le marteau de Schmidt et les classifications visuelles sont les plus simples ; drones et radar au sol complètent quand ils sont disponibles."
     },
     {
       "uid": "fr-20-094",
@@ -1146,7 +1146,7 @@ QDB[20] = {
         "La disparition progressive de certaines formations géologiques présentant un intérêt scientifique, sans impact sur les protocoles de sécurité de terrain établis"
       ],
       "c": 2,
-      "e": "Le dégel du pergélisol (Sibérie, Alaska, Canada) déstabilise les bases de terrain arctiques et créé de nouveaux exposés de glace de sol : la cartographie périglaciaire doit être mise à jour en quasi temps réel dans certaines régions."
+      "e": "Le dégel du pergélisol (Sibérie, Alaska, Canada) déstabilise les bases de terrain arctiques et crée de nouveaux affleurements de glace de sol : la cartographie périglaciaire doit être mise à jour en quasi temps réel dans certaines régions."
     },
     {
       "uid": "fr-20-096",

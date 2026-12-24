@@ -7,14 +7,14 @@ function buildStratChart() {
 <p class="sec-sub">Commission Internationale de Stratigraphie (ICS), juin 2026 · 170 unités · Récent en haut · Cliquez pour les détails</p>
 <div style="display:flex;gap:9px;margin-bottom:12px;flex-wrap:wrap;align-items:flex-end">
 <div><label>Affichage</label>
-<select id="strat-view" onchange="renderStrat()">
+<select id="strat-view" aria-label="${state.lang === "en" ? "Period shown" : "Période affichée"}" onchange="renderStrat()">
 <option value="full">Tout (Hadéen→présent)</option>
 <option value="phan" selected>Phanérozoïque détaillé</option>
 <option value="ceno">Cénozoïque uniquement</option>
 </select>
 </div>
 <div><label>Zoom niveau</label>
-<select id="strat-rank" onchange="renderStrat()">
+<select id="strat-rank" aria-label="${state.lang === "en" ? "Ranks shown" : "Rangs affichés"}" onchange="renderStrat()">
 <option value="all">Tous (éons→étages)</option>
 <option value="period">Périodes + Éons/Ères</option>
 <option value="era">Éons + Ères</option>
@@ -25,7 +25,7 @@ Cliquez sur une unité pour les détails
 </div>
 </div>
 <div style="display:flex;gap:12px">
-<div id="strat-chart" style="overflow:auto;flex:1;border:1px solid var(--lt-border);border-radius:12px;background:var(--card-bg);min-height:400px"></div>
+<div id="strat-chart" tabindex="0" role="region" aria-label="${state.lang === "en" ? "Stratigraphic chart" : "Charte stratigraphique"}" style="overflow:auto;flex:1;border:1px solid var(--lt-border);border-radius:12px;background:var(--card-bg);min-height:400px"></div>
 <div id="strat-panel" style="width:260px;min-width:240px;display:none">
 <div id="strat-detail-box" class="card" style="font-size:.8rem;line-height:1.7;position:sticky;top:0"></div>
 </div>

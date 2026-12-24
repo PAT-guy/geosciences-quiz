@@ -1,19 +1,16 @@
 QDB_EN[12] = {
   "0": [
     {
-      "tid": 12,
-      "lvl": 0,
-      "idx": 2,
-      "uid": "en-12-003",
-      "q": "The cut-off grade of a deposit is defined by:",
+      "uid": "en-12-081",
+      "q": "Why can a copper deposit at 0.5% be profitable when an iron deposit at 5% is not?",
       "opts": [
-        "The minimum metal grade at which extraction is economically profitable",
-        "The average metal grade measured over all samples from the deposit",
-        "The weighted average grade of the entire deposit, all blocks combined, without economic consideration",
-        "The minimum grade uniformly imposed by the JORC reporting standard"
+        "Copper is more abundant in the crust than iron",
+        "Copper is worth far more per tonne of metal",
+        "Iron cannot be extracted from its natural ores",
+        "Copper lies closer to the ground surface"
       ],
-      "c": 0,
-      "e": "Cut-off depends on the metal price, extraction costs, and metallurgical recovery rate; it defines the reserve/waste boundary."
+      "c": 1,
+      "e": "Grade alone is not enough: it must be compared with metal price and costs. Iron, cheap and abundant, is generally mined above 25 to 30%."
     },
     {
       "tid": 12,
@@ -28,7 +25,7 @@ QDB_EN[12] = {
         "Deep-sea polymetallic manganese nodules, rich in Mn, Ni, Cu, and Co"
       ],
       "c": 1,
-      "e": "The Lithium Triangle (Chile, Argentina, Bolivia) holds >50% of world brine reserves; Australia dominates with the Greenbushes spodumene deposits."
+      "e": "The Lithium Triangle (Chile, Argentina, Bolivia) holds about half of world resources, in brines; Australia dominates with the Greenbushes spodumene deposits."
     },
     {
       "tid": 12,
@@ -109,16 +106,16 @@ QDB_EN[12] = {
       "e": "Hardness (Mohs scale), cleavage, luster, and density are simple physical properties that allow rapid mineralogical identification in the field, prior to laboratory confirmation."
     },
     {
-      "uid": "en-12-048",
-      "q": "Evaporites such as rock salt and gypsum form by:",
+      "uid": "en-12-082",
+      "q": "Which of these materials is extracted in the largest mass worldwide for construction?",
       "opts": [
-        "Concentration of dissolved salts as water evaporates",
-        "Direct hydrothermal precipitation of sulfates and chlorides in deep volcanic fractures",
-        "Meteoric weathering of calcium-rich silicate rocks under a humid tropical climate",
-        "Biogenic accumulation of carbonate shells in shallow, well-oxygenated lagoons"
+        "Copper ore",
+        "Sand and gravel",
+        "Rock salt",
+        "Gypsum"
       ],
-      "c": 0,
-      "e": "Under an arid climate, evaporation of a confined marine or lacustrine basin progressively concentrates dissolved salts until they precipitate sequentially (carbonates, then gypsum, then halite)."
+      "c": 1,
+      "e": "Concrete and roads use tens of billions of tonnes of aggregate each year, far more than all metal ores combined."
     },
     {
       "uid": "en-12-050",
@@ -192,7 +189,7 @@ QDB_EN[12] = {
         "Granitic pegmatites and alluvial placers, concentrating nickel by gravity sorting"
       ],
       "c": 0,
-      "e": "Ni-Cu-PGE sulfides form by magmatic immiscibility; laterites form by tropical weathering of ultramafic rocks; each accounts for ~50% of world production."
+      "e": "Ni-Cu-PGE sulfides form by magmatic immiscibility; laterites form by tropical weathering of ultramafic rocks. Laterites now supply most of world production, driven by Indonesia."
     },
     {
       "tid": 12,
@@ -252,7 +249,7 @@ QDB_EN[12] = {
         "Acid mine drainage and contamination of groundwater and surface water"
       ],
       "c": 3,
-      "e": "AMD (pyrite oxidation: FeS₂ + O₂ + H₂O → H₂SO₄ + Fe) is the main long-term environmental risk at metalliferous mine sites."
+      "e": "AMD (pyrite oxidation, which releases sulfuric acid and iron) is the main long-term environmental risk at metalliferous mine sites."
     },
     {
       "tid": 12,
@@ -267,7 +264,7 @@ QDB_EN[12] = {
         "Its production concentrated in the DRC and battery-driven demand"
       ],
       "c": 3,
-      "e": "LFP chemistry (cobalt-free) is gaining ground, reducing dependence, but NMC batteries remain dependent on Co for aviation and high-end automotive applications."
+      "e": "LFP chemistry (cobalt-free) is gaining ground, reducing dependence, but NMC batteries still contain it where high energy density is needed."
     },
     {
       "uid": "en-12-042",
@@ -350,7 +347,7 @@ QDB_EN[12] = {
         "Tropical lateritic alteration of pre-existing sulfides, under a hot, humid climate"
       ],
       "c": 0,
-      "e": "SEDEX deposits (e.g., Broken Hill, Sullivan) result from hot fluids charged with Pb-Zn-Ba-Fe precipitating in anoxic basin environments."
+      "e": "SEDEX deposits (e.g., Sullivan, McArthur River) result from hot fluids charged with Pb-Zn-Ba-Fe precipitating in anoxic basin environments."
     },
     {
       "tid": 12,
@@ -360,12 +357,12 @@ QDB_EN[12] = {
       "q": "Heap leaching for low-grade gold ores consists of:",
       "opts": [
         "Heating a pile of crushed ore in a rotary kiln that volatilizes gold, recovered by condensation",
-        "Spraying a pile of crushed ore with a cyanide solution that dissolves the gold, recovered by electrolysis",
+        "Spraying a pile of crushed ore with a cyanide solution that dissolves gold, recovered on activated carbon",
         "Floating gold particles using surfactants and collectors, as is done for sulfide ores",
         "Washing a pile of crushed ore with fresh water that carries gold away, recovered by sieving"
       ],
       "c": 1,
-      "e": "Au + 2CN⁻ + ½O₂ + H₂O → [Au(CN)₂]⁻ + OH⁻. Economical for deposits grading 0.3–1 g/t Au."
+      "e": "4 Au + 8 CN⁻ + O₂ + 2 H₂O → 4 [Au(CN)₂]⁻ + 4 OH⁻. Economical for deposits grading 0.3–1 g/t Au."
     },
     {
       "tid": 12,
@@ -966,7 +963,7 @@ QDB_EN[12] = {
         "A significant reduction in copper needs thanks to energy-efficiency gains from new technologies"
       ],
       "c": 2,
-      "e": "The IEA (2023) estimates that current and developing mines will cover only 50–70% of projected Cu, Li, and Co needs for 2050 under the NZE scenario."
+      "e": "The IEA (2024) estimates that announced projects would meet about 70% of copper needs and 50% of lithium needs in 2035 if climate pledges are met. Source: https://www.iea.org/reports/global-critical-minerals-outlook-2024/executive-summary"
     },
     {
       "uid": "en-12-071",

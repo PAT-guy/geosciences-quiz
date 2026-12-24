@@ -254,7 +254,7 @@ QDB[3] = {
         "Q = k×h×ΔP : formule dimensionnellement incorrecte (manque la viscosité μ et la longueur de flux L)"
       ],
       "c": 2,
-      "e": "Darcy radial : Q = (2πkh×(Pe-Pw))/(μ×ln(re/rw)+S). Skin S>0 = dommage, S<0 = amélioration."
+      "e": "Darcy radial : Q = (2πkh×(Pe-Pw))/(μ×[ln(re/rw)+S]). Skin S>0 = dommage, S<0 = amélioration."
     },
     {
       "uid": "fr-03-022",
@@ -367,16 +367,16 @@ QDB[3] = {
   ],
   "3": [
     {
-      "uid": "fr-03-031",
-      "q": "La MBE (Material Balance Equation) pour un réservoir à gaz volumétrique (P/Z vs Gp) :",
+      "uid": "fr-03-052",
+      "q": "Pendant le forage, le niveau de boue monte dans les bacs alors que le débit injecté n'a pas changé. Que faut-il suspecter ?",
       "opts": [
-        "Est une équation de Darcy reliant le débit à la perte de charge autour du puits",
-        "Est la loi de Hooke appliquée à la déformation élastique de la roche réservoir",
-        "Est l'équation d'état des gaz parfaits appliquée sans facteur de compressibilité Z",
-        "P/Z = (Pi/Zi)(1 − Gp/G), où G est le volume initial de gaz en place"
+        "Une venue de fluide de la formation dans le puits",
+        "Une perte de boue dans une formation fracturée",
+        "Une usure normale et progressive de l'outil",
+        "Un simple refroidissement de la boue en surface"
       ],
-      "c": 3,
-      "e": "Cette relation suppose notamment un réservoir volumétrique sans apport d’eau significatif. Le gaz en place n’est pas identique aux réserves récupérables."
+      "c": 0,
+      "e": "Un gain dans les bacs est un signe d'alerte classique d'une venue. L'équipe vérifie l'écoulement pompes arrêtées, puis ferme le puits si la venue se confirme."
     },
     {
       "uid": "fr-03-032",
@@ -460,7 +460,7 @@ QDB[3] = {
         "Des fractures d’orientation aléatoire par rapport au cisaillement"
       ],
       "c": 0,
-      "e": "Les fractures de Riedel se développent en séquence lors du cisaillement progressif : les R se forment en premier, puis X, P et Y au fur et à mesure que la déformation se localise sur la zone principale."
+      "e": "Les fractures de Riedel se développent en séquence lors du cisaillement progressif : les fractures R (et parfois R′) se forment en premier, puis les P, enfin les Y, parallèles à la zone principale où la déformation se localise."
     },
     {
       "uid": "fr-03-039",
@@ -525,28 +525,28 @@ QDB[3] = {
       "e": "Optimisation multi-objectif : maximiser VPN sous contraintes techniques (GOR, WOR, P_réservoir) et économiques (CAPEX, OPEX, prix HC)."
     },
     {
-      "uid": "fr-03-044",
-      "q": "La géostatistique SGS génère :",
+      "uid": "fr-03-054",
+      "q": "Deux modèles de réservoir reproduisent aussi bien l'historique de production, mais prévoient des réserves différentes. Que faut-il en faire ?",
       "opts": [
-        "Une estimation lissée qui minimise la variance en chaque point",
-        "Des perméabilités calculées par la loi d’Archie à partir des logs",
-        "Des surfaces de failles tracées à partir de la sismique",
-        "Des réalisations conditionnelles pour explorer l’incertitude spatiale"
+        "Retenir le modèle qui prévoit le plus de réserves",
+        "Retenir le modèle qui contient le plus de mailles",
+        "Écarter les deux, car l'un des deux est forcément faux",
+        "Garder les deux et présenter une fourchette de prévisions"
       ],
       "c": 3,
-      "e": "SGS : N réalisations équiprobables reproduisant données de puits et variogramme. Dispersion des réponses → quantification de l'incertitude."
+      "e": "Le calage historique n'a pas de solution unique. Conserver plusieurs modèles compatibles avec les données permet d'exprimer l'incertitude au lieu de la masquer."
     },
     {
-      "uid": "fr-03-045",
-      "q": "La déconvolution multi-puits permet :",
+      "uid": "fr-03-053",
+      "q": "Un puits a un skin de +12. Quelle action a le plus de chances d'augmenter nettement son débit ?",
       "opts": [
-        "Séparer les phases huile et eau à partir des diagraphies de résistivité de plusieurs puits",
-        "Estimer la réponse du réservoir à partir de plusieurs historiques de débit et de pression",
-        "Corriger les trajectoires de forage à partir des mesures d’inclinaison de plusieurs puits",
-        "De déterminer la composition détaillée du fluide (C₁ à C₁₀+) par chromatographie en phase gazeuse"
+        "Traiter la zone endommagée autour du puits",
+        "Forer un second puits très loin du premier",
+        "Augmenter la pression de tête du puits",
+        "Réduire la hauteur perforée du réservoir"
       ],
-      "c": 1,
-      "e": "Déconvolution multi-puits (von Schroeter, Levitan) : convertit données brutes P-Q variables en réponse à débit constant unitaire."
+      "c": 0,
+      "e": "Un skin très positif traduit une perte de charge supplémentaire près du puits. Une acidification ou une fracturation courte peut la supprimer. Augmenter la pression de tête ferait au contraire baisser le débit."
     },
     {
       "uid": "fr-03-046",

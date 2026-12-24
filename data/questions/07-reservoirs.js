@@ -578,7 +578,7 @@ QDB[7] = {
         "Illite fibreuse, issue de la transformation kaolinite + feldspath potassique à plus de 130 °C"
       ],
       "c": 3,
-      "e": "Diagenèse profonde (>130-150 °C) : la réaction kaolinite + feldspath potassique → illite + quartz (réaction de Reesman) produit une illite fibreuse qui obstrue les gorges de pores et réduit fortement la perméabilité."
+      "e": "Diagenèse profonde (>130-150 °C) : la réaction kaolinite + feldspath potassique → illite + quartz produit une illite fibreuse qui obstrue les gorges de pores et réduit fortement la perméabilité."
     },
     {
       "uid": "fr-07-049",
@@ -602,7 +602,7 @@ QDB[7] = {
         "Reproduit les motifs d’une image d’entraînement par statistiques multipoints"
       ],
       "c": 1,
-      "e": "La modélisation par objets (SNESIM, FLUVSIM) place des corps sédimentaires de géométrie paramétrisée (chenaux, lobes) selon des distributions de probabilité calibrées sur des analogues d'affleurement."
+      "e": "La modélisation par objets (ex. FLUVSIM) place des corps sédimentaires de géométrie paramétrisée (chenaux, lobes) selon des distributions de probabilité calibrées sur des analogues d'affleurement."
     },
     {
       "uid": "fr-07-051",
@@ -641,16 +641,16 @@ QDB[7] = {
       "e": "Le couplage géomécanique est critique pour les réservoirs overpressurés (HPHT), les réservoirs compactants (chalk de la mer du Nord), le stockage CO₂ et l'injection de déchets."
     },
     {
-      "uid": "fr-07-054",
-      "q": "Le concept de Dykstra-Parsons coefficient Vdp mesure :",
+      "uid": "fr-07-089",
+      "q": "Dans un réservoir formé de couches très contrastées, que se passe-t-il lors d'une injection d'eau ?",
       "opts": [
-        "La variation spatiale de la porosité totale",
-        "La distribution latérale des fluides dans le réservoir, mesurée par diagraphies de résistivité",
-        "La tortuosité des gorges de pores, déduite de la courbe de pression capillaire (MICP)",
-        "L'hétérogénéité de la perméabilité verticale : Vdp = (k50−k84)/k50, de 0 (homogène) à 1 (très hétérogène)"
+        "L'eau perce tôt par les couches les plus perméables",
+        "L'eau avance à la même vitesse dans toutes les couches",
+        "L'huile des couches peu perméables sort en premier",
+        "L'eau injectée reste bloquée autour du puits injecteur"
       ],
-      "c": 3,
-      "e": "Vdp quantifie la variation de perméabilité d'un réservoir stratifié : un Vdp > 0,7 indique une forte hétérogénéité nécessitant une stratégie de production adaptée (WAG, polymer flooding)."
+      "c": 0,
+      "e": "L'eau emprunte les chemins les plus faciles et laisse derrière elle l'huile des couches serrées. Des polymères ou l'isolation de certains niveaux améliorent le balayage."
     },
     {
       "uid": "fr-07-055",
@@ -686,7 +686,7 @@ QDB[7] = {
         "La sismique 2D basse résolution, incapable de résoudre les fractures individuelles à l'échelle du réservoir"
       ],
       "c": 1,
-      "e": "Les réservoirs naturellement fracturés (NFR) du Moyen-Orient et d'Asie contiennent > 40% des réserves mondiales ; leur caractérisation et modélisation (dual media) est un défi technique majeur."
+      "e": "Les réservoirs naturellement fracturés (NFR) portent une part importante des réserves du Moyen-Orient ; leur caractérisation et modélisation (dual media) est un défi technique majeur."
     },
     {
       "uid": "fr-07-058",
@@ -698,7 +698,7 @@ QDB[7] = {
         "Calculer la composition chimique du gaz du réservoir par chromatographie en surface"
       ],
       "c": 2,
-      "e": "Le test d'interférence est la seule méthode pour mesurer directement la connectivité inter-puits à l'échelle du champ : il révèle les barrières de perméabilité non identifiées par les logs individuels."
+      "e": "Le test d'interférence mesure directement, comme les traceurs, la connectivité inter-puits à l'échelle du champ : il révèle les barrières de perméabilité non identifiées par les logs individuels."
     },
     {
       "uid": "fr-07-059",
@@ -727,16 +727,16 @@ QDB[7] = {
   ],
   "3": [
     {
-      "uid": "fr-07-061",
-      "q": "La méthode MICP (Mercury Injection Capillary Pressure) sur carotte mesure :",
+      "uid": "fr-07-085",
+      "q": "Deux grès ont la même porosité, mais l'un est cent fois moins perméable. Quelle différence l'explique le mieux ?",
       "opts": [
-        "La distribution des tailles de seuils de pores accessibles au mercure",
-        "La perméabilité absolue k par écoulement de mercure sous gradient de pression imposé",
-        "La résistivité électrique ρ du réseau poreux sous différentes saturations de mercure",
-        "La compressibilité uniaxiale cₘ du réseau poreux sous charge mécanique croissante"
+        "Une couleur plus sombre en affleurement",
+        "Un âge géologique plus ancien",
+        "Une densité de grains plus élevée",
+        "Des seuils de pores beaucoup plus étroits"
       ],
-      "c": 0,
-      "e": "La pression d’intrusion est contrôlée par les restrictions d’accès. La méthode ne mesure pas directement une distribution indépendante des tailles de corps de pores."
+      "c": 3,
+      "e": "La perméabilité dépend surtout du diamètre des passages entre les pores, alors que la porosité mesure le volume des vides. Des grains fins ou de l'illite resserrent ces passages."
     },
     {
       "uid": "fr-07-062",
@@ -748,7 +748,7 @@ QDB[7] = {
         "La composition élémentaire de la formation par spectrométrie gamma activé (GST, neutron activation)"
       ],
       "c": 1,
-      "e": "NMR : T2 courts = petits pores (argiles), T2 longs = grands pores. k = C×φ⁴×T2lm² (Timur-Coates)."
+      "e": "NMR : T2 courts = petits pores (argiles), T2 longs = grands pores. k = C×φ⁴×T2lm² (modèle SDR ; Timur-Coates utilise le rapport FFI/BVI)."
     },
     {
       "uid": "fr-07-063",
@@ -760,7 +760,7 @@ QDB[7] = {
         "Le facteur de formation F = R₀/Rw à partir du module d'Young E et de la densité ρ"
       ],
       "c": 2,
-      "e": "Gassmann 1951 : K_sat = K_dry + [1-K_dry/K_min]²/[φ/K_fl+(1-φ)/K_min-K_dry/K_min²]. Base fluid sub modeling."
+      "e": "Gassmann 1951 : K_sat = K_dry + [1-K_dry/K_min]²/[φ/K_fl+(1-φ)/K_min-K_dry/K_min²]. C'est la base de la substitution de fluides."
     },
     {
       "uid": "fr-07-064",
@@ -772,7 +772,7 @@ QDB[7] = {
         "Deux droites de pente m séparées par une dépression liée au transfert matrice→fracture"
       ],
       "c": 3,
-      "e": "Warren-Root : pente m (fractures) → plateau (transfert matrice→fracture λ) → pente m (système total ω). Précision : Deux droites de pente m séparées par une dépression (vallée en S) liée au transfert matrice→fracture."
+      "e": "Warren-Root : pente m (fractures) → transition → pente m (système total). λ fixe le moment de la transition, ω l'écart entre les deux droites. Précision : Deux droites de pente m séparées par une dépression (vallée en S) liée au transfert matrice→fracture."
     },
     {
       "uid": "fr-07-065",
@@ -799,16 +799,16 @@ QDB[7] = {
       "e": "PI (m³/j/MPa) = Q/ΔP. Darcy : PI = 2πkh/(μ[ln(re/rw)+S]). IPR de Vogel pour écoulements diphasiques."
     },
     {
-      "uid": "fr-07-067",
-      "q": "La méthode de déconvolution des essais de puits (von Schroeter, Levitan) permet de :",
+      "uid": "fr-07-090",
+      "q": "Sur une diagraphie, la porosité densité dépasse nettement la porosité neutron dans un grès propre. Quel fluide faut-il suspecter ?",
       "opts": [
-        "Corriger les données de pression du gradient hydrostatique et de la température de fond du puits",
-        "Calculer kh, skin S et rayon d'investigation r à partir des données brutes de débit",
-        "Éliminer les effets de peau (wellbore storage) des données de pression pour obtenir la réponse vraie",
-        "Convertir des pressions à débit variable en réponse à débit constant"
+        "Du gaz",
+        "De l'eau douce",
+        "De l'eau très salée",
+        "Une huile lourde"
       ],
-      "c": 3,
-      "e": "Déconvolution (Schroeter 2004, Levitan 2005) : P(t),Q(t) → g(t) = réponse impulsionnelle = log-log type curve sans artefacts."
+      "c": 0,
+      "e": "Le gaz abaisse la densité de la roche et contient peu d'hydrogène par unité de volume. Les deux courbes se croisent alors, un effet connu sous le nom de « gas crossover »."
     },
     {
       "uid": "fr-07-068",
@@ -835,16 +835,16 @@ QDB[7] = {
       "e": "FMI (Schlumberger) : 192 électrodes sur patins, image résistivité 360°, résolution 5 mm. Fractures, litage, bioturbation."
     },
     {
-      "uid": "fr-07-070",
-      "q": "La technique SAGD (Steam Assisted Gravity Drainage) est utilisée pour :",
+      "uid": "fr-07-086",
+      "q": "Un puits horizontal est foré dans une couche mince soumise à une forte venue d'eau par le bas. Quel avantage apporte-t-il ?",
       "opts": [
-        "Extraire le gaz de schiste (shale gas) par fracturation hydraulique multi-étages en puits horizontal",
-        "Chauffer le bitume et faciliter son drainage gravitaire vers le puits producteur",
-        "Augmenter la perméabilité des grès tight par acidification ou fracturation hydraulique massive",
-        "Récupérer l'huile résiduelle dans les réservoirs conventionnels déplétés par injection de polymères"
+        "Il réduit la dépression appliquée et retarde l'arrivée de l'eau",
+        "Il augmente la saturation en huile initiale de la couche",
+        "Il supprime tout contact entre l'huile et l'aquifère",
+        "Il rend la roche plus perméable à grande distance"
       ],
-      "c": 1,
-      "e": "Le SAGD (Butler 1994) injecte de la vapeur dans un puits horizontal supérieur : la chaleur réduit la viscosité de l'huile lourde (<1°API) qui s'écoule par gravité vers un puits producteur inférieur."
+      "c": 0,
+      "e": "Sa grande longueur en contact avec le réservoir permet de produire autant avec une dépression plus faible. Le cône d'eau se forme donc plus lentement."
     },
     {
       "uid": "fr-07-071",
@@ -859,16 +859,16 @@ QDB[7] = {
       "e": "Le RF dépend du type de drive, de la viscosité des fluides, de la qualité du réservoir et des techniques de récupération : l'EOR vise à augmenter le RF au-delà de la récupération primaire et secondaire."
     },
     {
-      "uid": "fr-07-072",
-      "q": "La surveillance de réservoir par sismique 4D (time-lapse) détecte les changements en :",
+      "uid": "fr-07-087",
+      "q": "Dans deux puits voisins, les pressions mesurées s'alignent sur deux droites parallèles mais décalées. Que faut-il envisager ?",
       "opts": [
-        "Mesurant la pression en continu grâce à des capteurs installés en fond de puits",
-        "Comparant des acquisitions répétées, sensibles à la pression et à la saturation",
-        "Analysant des carottes prélevées à différentes dates pour suivre la porosité",
-        "Suivant les déformations de la surface par des images radar satellitaires"
+        "Deux huiles de densités très différentes",
+        "Deux compartiments séparés par une barrière",
+        "Une même nappe d'huile en équilibre",
+        "Un réservoir en grande partie rempli de gaz"
       ],
       "c": 1,
-      "e": "La sismique 4D a révolutionné la gestion des réservoirs en mer du Nord (Ekofisk, Sleipner, Schiehallion) ; elle permet d'imager les fronts de déplacement d'eau et d'identifier les zones non drainées."
+      "e": "La pente donne la densité du fluide, identique ici. Le décalage montre que les deux zones ne sont pas en équilibre de pression : une faille ou une argile peut les isoler."
     }
   ],
   "4": [
@@ -894,7 +894,7 @@ QDB[7] = {
         "Les pressions-volumes-températures (PVT) des mélanges HC par une équation d'état cubique avec paramètres aᵢⱼ"
       ],
       "c": 3,
-      "e": "PR-EOS : [P+a(T)/V²][V-b]=RT. Paramètres kᵢⱼ (BIC) ajustés sur données PVT. Base des simulateurs compositionnels."
+      "e": "PR-EOS : P = RT/(V−b) − a(T)/[V(V+b)+b(V−b)]. Paramètres kᵢⱼ (BIC) ajustés sur données PVT. Base des simulateurs compositionnels."
     },
     {
       "uid": "fr-07-075",
@@ -909,16 +909,16 @@ QDB[7] = {
       "e": "IMPES : pression P implicite (couplé global) → saturations S explicites (cellule par cellule). CFL : Δt < Δx/(v_Darcy)."
     },
     {
-      "uid": "fr-07-076",
-      "q": "La SGS (Sequential Gaussian Simulation) en géostatistique de réservoir génère :",
+      "uid": "fr-07-088",
+      "q": "Pour passer des carottes au modèle de réservoir, pourquoi ne peut-on pas moyenner simplement les perméabilités ?",
       "opts": [
-        "Un modèle déterministe unique respectant exactement les données de puits par krigeage simple",
-        "N réalisations stochastiques équiprobables reproduisant le variogramme et les données conditionnantes",
-        "Une carte krigée lissée minimisant la variance d’estimation en chaque point de la grille",
-        "Une série de scénarios économiques classés selon le prix du baril et le coût des puits"
+        "La perméabilité d'une carotte change de valeur dès sa remontée en surface",
+        "La moyenne pertinente dépend de la direction de l'écoulement",
+        "La perméabilité varie trop peu pour influencer les écoulements",
+        "La porosité remplace la perméabilité dans une maille"
       ],
       "c": 1,
-      "e": "SGS : simulation séquentielle → N réalisations équiprobables reproduisant γ(h) et hard data. Ensemble pour incertitude P10-P50-P90."
+      "e": "Pour des couches superposées, l'écoulement parallèle suit la moyenne arithmétique et l'écoulement perpendiculaire la moyenne harmonique. Une couche peu perméable peut ainsi bloquer l'écoulement vertical."
     },
     {
       "uid": "fr-07-077",
@@ -942,7 +942,7 @@ QDB[7] = {
         "Une amélioration de la connectivité puits-réservoir : la fracture crée un rayon apparent r_w' >> r_w"
       ],
       "c": 3,
-      "e": "S = -ln(r_w'/r_w) < 0. Pour fracture : r_w' = L_f/2 (demi-longueur). S = -ln(xf/rw) ≈ -7 pour xf=100m, rw=0,1m."
+      "e": "S = -ln(r_w'/r_w) < 0. Pour fracture : de conductivité infinie, r_w' = xf/2, où xf est la demi-longueur. S = −ln(xf/(2 r_w)) ≈ −6,2 pour xf = 100 m et r_w = 0,1 m."
     },
     {
       "uid": "fr-07-079",
@@ -987,10 +987,10 @@ QDB[7] = {
         "F = N(Eo+Eg+Ef,w) où F = production cumulative, N = STOIIP, et les E termes = expansions relatives",
         "F×(Eo+Eg) = N : hyperbole dont l’asymptote donne la pression d’abandon du réservoir étudié",
         "F = STOIIP × FR : production cumulée = STOIIP × facteur de récupération actualisé chaque mois",
-        "F/(Eo+Eg) = N : droite de Havlena-Odeh passant par l'origine si le modèle de drive est correct"
+        "F = N(Eo+Ef,w) : droite passant par l'origine si le mécanisme de drainage supposé est correct"
       ],
       "c": 3,
-      "e": "MBE (Havlena-Odeh) : F/(Eo+mEg+Ef,w) = N. Graphe linéaire si drive mechanism correct → N et m."
+      "e": "Forme générale (Havlena-Odeh) : F = N(Eo + mEg + Ef,w) + We. Une huile sous-saturée n'a pas de gas cap (m = 0). La pente de la droite donne N, l'huile en place."
     }
   ]
 };
