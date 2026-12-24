@@ -7,9 +7,9 @@ QDB_EN[17] = {
       "uid": "en-17-001",
       "q": "The spatial resolution of a satellite sensor is:",
       "opts": [
-        "The frequency at which the satellite passes back over the same site (temporal resolution)",
+        "The frequency at which the satellite passes back over the same site",
         "The number of spectral bands recorded simultaneously by the sensor",
-        "The precision of image georeferencing after geometric correction",
+        "The precision of image georeferencing, related to control points and correction",
         "The ability to distinguish spatial ground detail, related to sensor response and sampling"
       ],
       "c": 3,
@@ -22,10 +22,10 @@ QDB_EN[17] = {
       "uid": "en-17-028",
       "q": "Geological mapping by remote sensing in arid areas is facilitated by:",
       "opts": [
-        "The presence of dense vegetation serving as a lithological indicator",
-        "Limited vegetation exposes the rocks to direct observation",
-        "High soil moisture darkens the rocks",
-        "The systematic proximity of coastal areas and their sediments"
+        "Dense vegetation, which serves as a lithological indicator",
+        "Limited vegetation, which exposes the rocks",
+        "High soil moisture, which darkens the rocks",
+        "The proximity of coasts, which supplies sediment"
       ],
       "c": 1,
       "e": "In desert areas, outcrops are directly visible and VNIR/SWIR spectral signatures allow lithological mapping."
@@ -70,10 +70,10 @@ QDB_EN[17] = {
       "uid": "en-17-044",
       "q": "A map scale of 1:25,000 means that:",
       "opts": [
-        "The map covers an area of 25,000 km²",
+        "1 mm² on the map corresponds to 25,000 mm² on the ground",
         "1 cm on the map corresponds to 25,000 cm on the ground",
-        "1 km on the map corresponds to 25,000 m on the ground",
-        "The map was last updated 25,000 days ago"
+        "1 cm on the map corresponds to 25,000 m on the ground",
+        "1 m on the map corresponds to 25,000 cm on the ground"
       ],
       "c": 1,
       "e": "A scale of 1:25,000 is a reduction ratio: 1 unit on the map represents 25,000 identical units on the ground, i.e. 250 m for every 1 cm."
@@ -150,9 +150,9 @@ QDB_EN[17] = {
       "uid": "en-17-003",
       "q": "The UTM/WGS84 projection is used because:",
       "opts": [
-        "It preserves surface area worldwide within a single continuous system, without division into zones",
+        "It preserves surface area worldwide within a single continuous system",
         "It locally preserves angles and limits distortion within each zone",
-        "It preserves areas and shows the whole globe as a single block without zones",
+        "It represents each country on its own tangent cone, without distortion",
         "It preserves distances between all points and removes scale variation"
       ],
       "c": 1,
@@ -180,8 +180,8 @@ QDB_EN[17] = {
       "uid": "en-17-005",
       "q": "In a GIS, a shapefile (.shp) is a data format that is:",
       "opts": [
-        "Raster, i.e., a regular grid of pixels each carrying a value",
-        "Raster: regular cells that each hold a value",
+        "Image: a compressed, georeferenced photograph",
+        "Raster: a grid of regular cells that each hold a value",
         "Spreadsheet: rows of data without geometry",
         "Vector: geometric entities associated with attributes"
       ],
@@ -258,7 +258,7 @@ QDB_EN[17] = {
         "The frequency with which a given location is re-imaged, i.e., the revisit interval",
         "The ground size of pixels recorded by the sensor",
         "The total number of spectral bands of the sensor",
-        "The ground size of the smallest visible detail, that is, pixel dimension"
+        "The time taken to transmit an image, i.e., its delay in reaching the ground"
       ],
       "c": 0,
       "e": "Sentinel-2 revisits about every 5 days (2 satellites), Landsat every 16 days. Crucial for monitoring temporal phenomena."
@@ -272,7 +272,7 @@ QDB_EN[17] = {
       "opts": [
         "Sensors on the same date",
         "Images from different dates to detect changes",
-        "Current vegetation with historically mapped land use",
+        "Vegetation and soils on the same image",
         "Raster and vector data acquired on the same date"
       ],
       "c": 1,
@@ -286,8 +286,8 @@ QDB_EN[17] = {
       "q": "A DSM differs from a DTM in that:",
       "opts": [
         "A DSM represents bare ground, whereas a DTM includes surface objects",
-        "The DSM excludes vegetation and buildings",
-        "The DSM represents the ocean floor",
+        "A DSM excludes vegetation and buildings, whereas a DTM includes them",
+        "A DSM represents the ocean floor, whereas a DTM represents land",
         "A DSM includes surface objects, whereas a DTM represents bare ground"
       ],
       "c": 3,
@@ -298,7 +298,7 @@ QDB_EN[17] = {
       "lvl": 0,
       "idx": 35,
       "uid": "en-17-036",
-      "q": "The Sentinel constellation (Copernicus Programme) is unique because:",
+      "q": "The Sentinel constellation (Copernicus Programme) stands out for its:",
       "opts": [
         "Commercial images sold on demand by operators",
         "Gravity and magnetic observations of the deep Earth",
@@ -313,7 +313,7 @@ QDB_EN[17] = {
       "q": "A satellite in a sun-synchronous polar orbit, like those used for Earth observation, is characterized by:",
       "opts": [
         "A fixed position permanently above the same point on the equator",
-        "A fixed position above the same point on the equator throughout the day",
+        "A path that follows the equator, without passing over high latitudes",
         "Passes at approximately constant local solar time along repeated tracks",
         "A fixed altitude of 36,000 km, as with geostationary weather satellites"
       ],
@@ -459,12 +459,12 @@ QDB_EN[17] = {
       "lvl": 0,
       "idx": 26,
       "uid": "en-17-027",
-      "q": "The DEM derived from SRTM has a resolution of:",
+      "q": "What does the SRTM radar mission provide?",
       "opts": [
         "An elevation model whose spacing and accuracy depend on product and terrain",
-        "1 m horizontally, comparable to an airborne LiDAR survey",
+        "A natural-color image whose sharpness depends on cloud cover",
         "A geological model whose layer ages and thicknesses depend on the boreholes used",
-        "100 m horizontally, with a stated vertical accuracy of 1 m"
+        "A laser point cloud whose density depends on aircraft speed"
       ],
       "c": 0,
       "e": "Common SRTM products notably have approximately 30 m spacing. Horizontal spacing is not vertical accuracy, which varies with relief and cover."
@@ -477,9 +477,9 @@ QDB_EN[17] = {
       "q": "The FAIR concept applied to remote sensing data implies:",
       "opts": [
         "Making open geospatial data available with standard metadata",
-        "Filtered, aggregated, printed, and archived data",
-        "Maximally compressing raster data to reduce storage volume",
-        "Exclusive and systematic use of closed proprietary file formats"
+        "Making data filtered, aggregated, and archived in paper form",
+        "Compressing raster data in order to reduce storage volume",
+        "Keeping data in proprietary formats readable by their producer"
       ],
       "c": 0,
       "e": "FAIR data are indexed, accessible via API, in standardized formats (GeoTIFF, NetCDF) with complete metadata."
@@ -528,7 +528,7 @@ QDB_EN[17] = {
       "q": "A geodetic datum (e.g., WGS84, NTF) defines:",
       "opts": [
         "The number of spectral bands and the ground resolution of a sensor",
-        "The exact number of spectral bands available on a given sensor",
+        "The set of colors and symbols used on a map",
         "The orbital revisit frequency of a satellite over the same area",
         "The reference ellipsoid and its position relative to Earth's center"
       ],
@@ -600,7 +600,7 @@ QDB_EN[17] = {
       "q": "Digitizing a paper geological map consists of:",
       "opts": [
         "Acquiring new satellite data to replace the existing map",
-        "Print the mapped boundaries at a larger scale",
+        "Printing the mapped boundaries at a larger scale",
         "Converting the mapped boundaries into georeferenced vector features",
         "Transforming a scanned raster image into a digital elevation model"
       ],
@@ -629,7 +629,7 @@ QDB_EN[17] = {
       "q": "SWIR (1.5–2.5 µm) is particularly useful in geology for:",
       "opts": [
         "Measuring surface temperature from thermal radiation emitted by the ground",
-        "Discriminate clays, hydrothermal minerals, and carbonates by their absorption bands",
+        "Discriminating clays, hydrothermal minerals, and carbonates by their absorption bands",
         "Detecting chlorophyllous vegetation through its strong near-infrared reflectance",
         "Mapping the extent of water bodies through their very low spectral reflectance"
       ],
@@ -704,9 +704,9 @@ QDB_EN[17] = {
       "q": "Time-series analysis in remote sensing makes it possible to:",
       "opts": [
         "Detect phenological changes, disturbances, and trends over several decades",
-        "Artificially improve, after the fact, the native spatial resolution of the sensors used",
-        "The shape of buildings in an isolated image",
-        "The depth of basement beneath sediments"
+        "Improve the native spatial resolution of the sensors after acquisition",
+        "Identify the shape of buildings in an isolated image",
+        "Measure the depth of basement beneath sediments"
       ],
       "c": 0,
       "e": "Time series (Landsat since 1972, MODIS since 2000) reveal trends in vegetation, snow cover, and land surface temperature. Detail: Detect phenological changes, disturbances (fires, deforestation), and trends over several decades."
@@ -796,7 +796,7 @@ QDB_EN[17] = {
       "uid": "en-17-064",
       "q": "Linear spectral unmixing in hyperspectral remote sensing assumes that:",
       "opts": [
-        "The spectrum of each pixel corresponds to a pure material chosen at random from neighboring spectra",
+        "The spectrum of each pixel is that of the neighboring pixel, shifted by one spectral band",
         "The spectrum of each pixel is a linear combination of a few pure spectra (endmembers) that it contains",
         "The spectrum of each pixel is that of one pure material (endmember), selected at random from a library",
         "The spectrum of each pixel is the product of the temperature and elevation of the observed terrain"
@@ -808,9 +808,9 @@ QDB_EN[17] = {
       "uid": "en-17-065",
       "q": "Object-based image analysis (OBIA), compared to pixel-by-pixel classification, offers the advantage of:",
       "opts": [
-        "Classify each pixel from its isolated value, without considering shape or neighborhood",
+        "Classifying each pixel from its isolated value, without considering shape or neighborhood",
         "Ignoring the texture information present in the processed image",
-        "Classifies segments using their shape, texture and context",
+        "Classifying segments using their shape, texture and context",
         "Requiring SAR radar data in addition to optical data"
       ],
       "c": 2,
@@ -856,7 +856,7 @@ QDB_EN[17] = {
       "uid": "en-17-069",
       "q": "The integration of remote sensing data into an implicit 3D geological model mainly consists of:",
       "opts": [
-        "Tie deep surfaces to contacts at the surface",
+        "Tying deep surfaces to contacts at the surface",
         "Measuring the density of deep layers (gravity, magnetism) from the color of the overlying ground",
         "Dating the units of the model (stages, eras) from the spectral response of their weathered surface",
         "Applying a realistic texture (orthophoto, shading) to the finished model to improve its appearance"
@@ -898,12 +898,12 @@ QDB_EN[17] = {
       "lvl": 0,
       "idx": 28,
       "uid": "en-17-029",
-      "q": "SAR polarimetry analysis (PolSAR) makes it possible to:",
+      "q": "SAR polarimetry analysis (PolSAR) provides information on:",
       "opts": [
         "The temperatures associated with target colors",
-        "Map surface temperature from the raw backscattered radar signal",
+        "Surface temperatures, from raw signal",
         "Scattering processes related to target properties",
-        "Fuse optical and radar images that were acquired separately over time"
+        "Atmospheric gases above the target"
       ],
       "c": 2,
       "e": "Polarimetric decomposition (Pauli, Freeman-Durden) distinguishes man-made targets (double-bounce) from forested areas (volume scattering) and smooth surfaces."
@@ -913,7 +913,7 @@ QDB_EN[17] = {
       "lvl": 0,
       "idx": 30,
       "uid": "en-17-031",
-      "q": "Deep learning (CNN) applied to remote sensing enables:",
+      "q": "Deep learning (CNN) applied to remote sensing makes it possible to:",
       "opts": [
         "Learn complex features, with performance dependent on data and validation",
         "Read rock ages, with precision dependent on image color and brightness",
@@ -943,12 +943,12 @@ QDB_EN[17] = {
       "lvl": 0,
       "idx": 33,
       "uid": "en-17-034",
-      "q": "Radiative transfer theory (RTM) is used in remote sensing to:",
+      "q": "Radiative transfer theory (RTM) describes:",
       "opts": [
         "Radiation interactions with atmosphere and surface",
-        "Precisely calculate satellite orbital parameters and viewing geometry",
-        "Define the optimal spectral bands to include a priori when designing sensors",
-        "Georeference radar images after their acquisition and initial processing"
+        "Satellite orbital parameters and viewing geometry",
+        "Wave propagation in deep rocks",
+        "Map projections and their distortions"
       ],
       "c": 0,
       "e": "RTMs (MODTRAN, 6S, PROSAIL for vegetation) simulate satellite observations and allow model inversion to retrieve surface parameters."
@@ -972,7 +972,7 @@ QDB_EN[17] = {
       "uid": "en-17-071",
       "q": "The SBAS (Small Baseline Subset) method in multi-temporal InSAR differs from the classic PSInSAR approach in that it:",
       "opts": [
-        "Using very stable point reflectors suited to urban areas with a high building density",
+        "Uses very stable point reflectors suited to urban areas with a high building density",
         "Exploits subsets of interferograms with small baselines, suited to areas of partial coherence",
         "Is limited to a single pair of SAR images acquired on two dates",
         "Uses the backscattered amplitude of the sea surface, suited to monitoring oil slicks"

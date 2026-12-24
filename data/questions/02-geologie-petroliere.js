@@ -4,10 +4,10 @@ QDB[2] = {
       "uid": "fr-02-001",
       "q": "La fenêtre à huile correspond à des températures de :",
       "opts": [
-        "< 60°C, zone immature",
-        "60-120°C, fenêtre à huile classique",
-        "150-200°C, zone à gaz condensat",
-        "> 250°C, zone de gaz sec surmature"
+        "De 20 à 50 °C",
+        "De 60 à 120 °C",
+        "De 150 à 200 °C",
+        "De 250 à 300 °C"
       ],
       "c": 1,
       "e": "La fenêtre à pétrole : T≈60-120°C, vitrinite Ro≈0,6-1,3%."
@@ -30,7 +30,7 @@ QDB[2] = {
       "opts": [
         "L’expulsion latérale des hydrocarbures vers les flancs du pli",
         "La forte cimentation de la roche réservoir au sommet du pli",
-        "Les failles y sont généralement absentes de la structure",
+        "L’absence habituelle de failles dans la structure",
         "La migration ascendante des hydrocarbures sous la couverture du pli"
       ],
       "c": 3,
@@ -64,10 +64,10 @@ QDB[2] = {
       "uid": "fr-02-006",
       "q": "La couverture d'un piège doit être :",
       "opts": [
-        "Poreuse et perméable, favorable au stockage des HC",
-        "Fracturée, laissant fuir les HC par les fractures ouvertes",
+        "Poreuse et perméable, avec une faible pression d’entrée",
+        "Fracturée sur toute son épaisseur, avec des fissures ouvertes",
         "De faible perméabilité, avec une forte pression d’entrée",
-        "Riche en matière organique (TOC > 2%), donc une roche mère"
+        "Riche en matière organique, avec une maturité avancée"
       ],
       "c": 2,
       "e": "Une couverture retient les hydrocarbures si sa capacité capillaire et son intégrité mécanique sont adaptées. La plasticité n’est pas obligatoire."
@@ -76,9 +76,9 @@ QDB[2] = {
       "uid": "fr-02-007",
       "q": "L'API gravity d'un pétrole lourd est :",
       "opts": [
-        ">40°API, pétrole très léger et fluide",
-        "30-40°API, pétrole moyen, fluidité correcte",
-        "20-30°API, pétrole moyen-lourd, production complexe",
+        "Généralement supérieure à environ 40°API",
+        "Généralement comprise entre 30 et 40°API",
+        "Généralement comprise entre 23 et 30°API",
         "Généralement inférieure à environ 20°API"
       ],
       "c": 3,
@@ -88,10 +88,10 @@ QDB[2] = {
       "uid": "fr-02-008",
       "q": "Un bon TOC (Total Organic Carbon) pour une roche mère est :",
       "opts": [
-        "0,5 à 1%, valeur limite insuffisante",
-        "Supérieur à 2%, seuil d'une bonne roche mère",
-        "Inférieur à 0,5%, roche mère très pauvre",
-        "Supérieur à 40 %, seuil de rentabilité d’une roche mère"
+        "De 0,5 à 1 % en masse",
+        "Supérieur à 2 % en masse",
+        "De 0,2 à 0,5 % en masse",
+        "Inférieur à 0,1 % en masse"
       ],
       "c": 1,
       "e": "TOC > 2% = bonne roche mère. Les très bonnes (Kimmeridgian, Mer du Nord) ont TOC = 5-15%."
@@ -342,9 +342,9 @@ QDB[2] = {
       "uid": "fr-02-029",
       "q": "Les hydrates de méthane marins se forment dans :",
       "opts": [
-        "Eau à moins de 200 m, T > 20°C : conditions tropicales",
+        "Eau peu profonde, T élevée, haute pression",
         "Eau peu profonde, T élevée, basse pression",
-        "Surface à moins de 100 m, zones hydrothermales tièdes",
+        "Eau profonde, T élevée, basse pression",
         "Eau profonde, T froide, haute pression"
       ],
       "c": 3,
@@ -427,9 +427,9 @@ QDB[2] = {
       "q": "Le facteur de récupération d'un réservoir pétrolier dépend de :",
       "opts": [
         "La viscosité, la perméabilité, l'hétérogénéité, le drive et l'EOR",
-        "L’âge du réservoir, la couleur de l’huile, le climat et la latitude",
-        "La salinité de la mer, le relief, la sismicité et l’épaisseur du sol",
-        "La teneur en soufre, le diamètre du derrick et la profondeur d’eau"
+        "L’âge du piège, la maturité de la roche mère et son type de kérogène",
+        "La salinité de la mer, le relief côtier, la sismicité et le climat",
+        "La teneur en soufre, l’acidité du brut et la profondeur d’eau"
       ],
       "c": 0,
       "e": "Les facteurs de récupération varient de 5–15% (huile lourde, faible perméabilité) à 50–70% (huile légère, aquifère actif). L'EOR (injection eau, gaz, polymères) améliore la récupération."
@@ -453,7 +453,7 @@ QDB[2] = {
         "L’eau douce injectée pendant le forage, dont la salinité dépend de la composition de la boue",
         "De l'eau de mer actuelle, récemment infiltrée dans la roche",
         "L’eau présente dans les pores, dont l’origine et la salinité dépendent de l’histoire du réservoir",
-        "L’eau libérée par la combustion du gaz, dont la composition dépend du torchage en surface"
+        "L’eau condensée dans les séparateurs de surface, dont la composition dépend du traitement du gaz"
       ],
       "c": 2,
       "e": "Une eau de formation peut avoir subi mélange, circulation et réactions eau-roche. Elle n’est pas nécessairement une saumure restée piégée depuis le dépôt."
@@ -526,7 +526,7 @@ QDB[2] = {
       "opts": [
         "Érosion des reliefs, abaissement du niveau marin, drainage des grès",
         "La baisse du niveau marin régional durant le dépôt",
-        "L'érosion de la couverture sus-jacente au réservoir cible",
+        "Un drainage latéral efficace des grès vers leurs affleurements",
         "Compaction sous-équilibrée, transformation smectite-illite, génération HC"
       ],
       "c": 3,
@@ -584,10 +584,10 @@ QDB[2] = {
       "uid": "fr-02-049",
       "q": "La CCUS dans les réservoirs nécessite d'évaluer :",
       "opts": [
-        "Le contenu fossilifère, la couleur des argiles, l’âge du bassin et son relief",
+        "Le contenu fossilifère, la paléobathymétrie, l’âge du bassin et son relief",
         "L'injectivité, l'intégrité de la couverture, la capacité et les risques géomécaniques",
         "La maturité de la roche mère, le type de kérogène et la qualité de l’huile",
-        "La vitesse de sédimentation actuelle, la bathymétrie et la teneur en or"
+        "La vitesse de sédimentation actuelle, la bathymétrie et la productivité marine"
       ],
       "c": 1,
       "e": "CCS : injectivité, couverture étanche sur 1000+ ans, capacité de stockage, monitoring, risque géomécanique."
@@ -729,7 +729,7 @@ QDB[2] = {
       "q": "Le rapport HC thermogénique vs biogénique est distingué par :",
       "opts": [
         "La densité de l’eau de formation et sa teneur en chlorures",
-        "La couleur du brut observée à l'œil nu",
+        "Le rapport pristane/phytane de l’huile associée",
         "La viscosité de l’huile associée et sa couleur en surface",
         "Les isotopes δ¹³C du méthane et les ratios C₁/(C₂+C₃)"
       ],
@@ -802,8 +802,8 @@ QDB[2] = {
       "uid": "fr-02-067",
       "q": "Le simulateur compositional est nécessaire quand :",
       "opts": [
-        "Quand le réservoir contient une huile morte dont la composition reste constante pendant la production",
-        "Quand les échanges entre composants et le comportement de phase doivent être explicitement représentés",
+        "Le réservoir contient une huile morte dont la composition reste constante pendant la production",
+        "Les échanges entre composants et le comportement de phase doivent être explicitement représentés",
         "Le réservoir présente une géométrie particulièrement simple",
         "Le GOR mesuré demeure constant dans le temps"
       ],
@@ -852,8 +852,8 @@ QDB[2] = {
       "opts": [
         "La charge, le réservoir, le piège et la couverture",
         "Le forage, le transport, le raffinage et la vente",
-        "La profondeur et la taille estimées du réservoir cible",
-        "La couleur, la dureté, l’éclat et la densité"
+        "La profondeur, la taille, la pression et la température",
+        "La porosité, la perméabilité, l’épaisseur et la saturation"
       ],
       "c": 0,
       "e": "Le COS = P(charge) × P(réservoir) × P(piège) × P(couverture). Un COS de 15% pour un prospect est typique en exploration offshore profonde."
@@ -889,7 +889,7 @@ QDB[2] = {
         "Des réservoirs superficiels, situés à moins de 200 m",
         "Des aquifères salins profonds, avec couverture imperméable",
         "Des aquifères d'eau douce, peu profonds et accessibles",
-        "Des aquifères libres peu profonds, exploités pour l’eau potable"
+        "Des argiles profondes, sans roche réservoir associée"
       ],
       "c": 1,
       "e": "À P > 7,4 MPa et T > 31°C (conditions du CO₂ supercritique), le CO₂ devient dense (environ 400 à 800 kg/m³), ce qui réduit le volume à stocker. Il reste plus léger que la saumure et tend à remonter : la couverture est indispensable. Précision : Des aquifères salins profonds (>800 m), avec couverture imperméable."
@@ -958,10 +958,10 @@ QDB[2] = {
       "uid": "fr-02-080",
       "q": "L'exploration en eaux ultra-profondes (> 2000 m) présente comme défi principal :",
       "opts": [
-        "La faible salinité de l’eau et la houle réduite au large",
+        "La faible salinité de l’eau et l’acidité des fonds marins",
         "L'absence de données géologiques en eaux très profondes",
         "Le coût des plateformes flottantes et la pression de fond",
-        "La température élevée de l’eau et la lumière en profondeur"
+        "La température élevée de l’eau au contact du fond marin"
       ],
       "c": 2,
       "e": "Les champs ultra-deepwater (ex. pré-sel brésilien, Golfe du Mexique profond) ont des coûts de développement > 10 Md$ mais contiennent des réserves géantes (Libra : >10 Gbbls)."
@@ -1058,7 +1058,7 @@ QDB[2] = {
       "opts": [
         "La datation radiométrique des carottes prélevées",
         "La modélisation géostatistique propageant les propriétés",
-        "La mesure de la houle au-dessus du gisement",
+        "La cinétique du kérogène calée sur la réflectance",
         "Les données sismiques, sans calibration pétrophysique"
       ],
       "c": 1,
@@ -1080,10 +1080,10 @@ QDB[2] = {
       "uid": "fr-02-090",
       "q": "Le CO₂-EOR (Enhanced Oil Recovery par injection de CO₂) est doublement bénéfique car :",
       "opts": [
-        "Il augmente la viscosité de l’huile et colmate les pores du réservoir",
-        "Il transforme l’huile en charbon et libère de l’eau douce",
+        "Il accroît la viscosité de l’huile et consolide les pores du réservoir",
+        "Il régénère le kérogène et recharge le réservoir en huile neuve",
         "Il peut accroître la récupération et retenir une partie du CO₂ injecté",
-        "Il est nettement moins efficace que l'injection d'eau"
+        "Il cimente les fractures et empêche l’arrivée d’eau dans les puits"
       ],
       "c": 2,
       "e": "Le CO₂-EOR miscible (pression > MMP, Minimum Miscibility Pressure) peut augmenter la récupération de 10–15% supplémentaires tout en séquestrant 0,3–0,6 tCO₂ par baril produit."
@@ -1093,8 +1093,8 @@ QDB[2] = {
       "q": "Le défi de la transition dans l'industrie pétrolière vers les énergies bas-carbone implique :",
       "opts": [
         "Reconversion des compétences sismiques vers géothermie, CO₂ et éolien",
-        "L'abandon total et immédiat de tous les métiers géosciences",
-        "La disparition immédiate et totale des hydrocarbures",
+        "Transfert des foreurs vers le raffinage et arrêt des levés sismiques",
+        "Hausse des forages pétroliers et abandon des projets de stockage",
         "Abandon des données de puits, sans usage pour le stockage ou la chaleur"
       ],
       "c": 0,

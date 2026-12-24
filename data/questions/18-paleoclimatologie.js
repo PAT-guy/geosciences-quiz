@@ -29,9 +29,9 @@ QDB[18] = {
       "q": "Les stalagmites (spéléothèmes) sont utilisées en paléoclimatologie car :",
       "opts": [
         "Elles permettent de dater précisément les éruptions volcaniques passées",
-        "Elles enregistrent les variations du champ magnétique terrestre",
+        "Leur croissance garde la même vitesse d’une grotte à l’autre",
         "Leur croissance et leur composition enregistrent l’environnement passé",
-        "Elles contiennent des grains de pollen fossilisés exploitables"
+        "Elles renferment des bulles d’air de l’atmosphère ancienne"
       ],
       "c": 2,
       "e": "Les spéléothèmes croissent en milieu continental et enregistrent les variations hydrologiques et thermiques locales."
@@ -138,10 +138,10 @@ QDB[18] = {
       "uid": "fr-18-006",
       "q": "L'Optimum Climatique de l'Holocène (HCO) s'est produit il y a environ :",
       "opts": [
-        "Il y a environ 6 000 à 9 000 ans",
-        "Il y a environ 500 à 1 000 ans",
-        "Il y a environ 15 000 à 18 000 ans",
-        "Il y a environ 50 000 ans avant aujourd'hui"
+        "6 000 à 9 000 ans",
+        "500 à 1 000 ans",
+        "15 000 à 18 000 ans",
+        "50 000 à 60 000 ans"
       ],
       "c": 0,
       "e": "L'HCO (~6–9 ka BP) correspond à des températures supérieures aux actuelles dans de nombreuses régions, lié au forçage orbital."
@@ -150,10 +150,10 @@ QDB[18] = {
       "uid": "fr-18-007",
       "q": "Le grain de pollen est identifiable par :",
       "opts": [
-        "Par sa couleur au microscope (jaune, brune, orangée), propre à chaque période climatique",
-        "Par son contenu chimique en cellulose et en sporopollénine de la paroi externe",
-        "Par sa morphologie (apertures, ornementation, symétrie), propre à chaque taxon végétal",
-        "Par sa teneur en carbone, en azote et en soufre, propre à chaque continent"
+        "Sa couleur au microscope (jaune, brune, orangée), propre à chaque période climatique",
+        "Son contenu en cellulose et en sporopollénine, propre à chaque saison",
+        "Sa morphologie (apertures, ornementation, symétrie), propre à chaque taxon végétal",
+        "Sa teneur en carbone, en azote et en soufre, propre à chaque continent"
       ],
       "c": 2,
       "e": "La morphologie pollinique est diagnostique : chaque famille ou genre a un type morphologique reconnaissable."
@@ -440,10 +440,10 @@ QDB[18] = {
       "uid": "fr-18-037",
       "q": "La circulation thermohaline (AMOC) influence les paléoclimats en :",
       "opts": [
-        "En contrôlant la concentration en méthane atmosphérique",
-        "En régulant la teneur en ozone de la stratosphère",
-        "En redistribuant la chaleur entre hémisphères via les courants océaniques profonds",
-        "En modifiant l’inclinaison de l’axe terrestre par le poids des eaux profondes"
+        "Contrôlant la concentration en méthane atmosphérique",
+        "Régulant la teneur en ozone de la stratosphère",
+        "Redistribuant la chaleur entre hémisphères via les courants océaniques profonds",
+        "Modifiant l’inclinaison de l’axe terrestre par le poids des eaux profondes"
       ],
       "c": 2,
       "e": "L'AMOC transporte ~1,3 PW de chaleur vers l'Atlantique Nord ; son ralentissement a causé des refroidissements régionaux majeurs."
@@ -488,7 +488,7 @@ QDB[18] = {
       "uid": "fr-18-041",
       "q": "Le CO₂ atmosphérique pendant le Carbonifère était particulièrement bas (~300 ppm) car :",
       "opts": [
-        "L’enfouissement accru de carbone organique",
+        "De grandes quantités de carbone organique étaient enfouies",
         "Les volcans du Carbonifère étaient globalement peu actifs",
         "L'océan absorbait alors la totalité du CO₂ d'origine volcanique",
         "Les continents étaient tous regroupés en zone polaire à cette époque"
@@ -500,10 +500,10 @@ QDB[18] = {
       "uid": "fr-18-042",
       "q": "Le cycle du silicium (Si) est couplé au paléoclimat via :",
       "opts": [
-        "La précipitation du quartz libère du CO₂ dans l’atmosphère",
-        "L’altération des silicates consomme du CO₂ sur de longues durées",
-        "Par le dégazage mantellique direct de silice sous forme gazeuse",
-        "Par la précipitation de cherts dans les bassins sédimentaires profonds"
+        "La précipitation du quartz, qui libère du CO₂ dans l’atmosphère",
+        "L’altération des silicates, qui consomme du CO₂ sur de longues durées",
+        "Le dégazage du manteau, qui libère de la silice sous forme gazeuse",
+        "La dissolution des cherts, qui acidifie les eaux des bassins profonds"
       ],
       "c": 1,
       "e": "L'altération silicatée (CaSiO₃ + CO₂ → CaCO₃ + SiO₂) est le principal thermostat géologique sur >10⁶ ans (cycle de Urey-Walker)."
@@ -598,9 +598,9 @@ QDB[18] = {
       "uid": "fr-18-050",
       "q": "Les chironomes (larves d'insectes diptères) préservés dans les sédiments lacustres servent de paléothermomètre car :",
       "opts": [
-        "Leur taille augmente régulièrement avec la profondeur du lac étudié",
+        "Leur taille augmente régulièrement avec la profondeur moyenne du lac étudié",
         "Leurs assemblages d'espèces sont calibrés statistiquement à la température de l'eau",
-        "Leur taille moyenne augmente proportionnellement avec le réchauffement climatique",
+        "Leur nombre de segments croît avec l’âge du lac étudié",
         "Leur couleur fossile varie avec la durée d’ensoleillement estival"
       ],
       "c": 1,
@@ -886,7 +886,7 @@ QDB[18] = {
     },
     {
       "uid": "fr-18-074",
-      "q": "L'hypothèse Snowball Earth (Hoffman et al. 1998) propose que :",
+      "q": "L'hypothèse Snowball Earth (Hoffman et al. 1998) propose :",
       "opts": [
         "Des glaciations crétacées limitées aux hautes latitudes",
         "Des glaciations néoprotérozoïques atteignant les basses latitudes",

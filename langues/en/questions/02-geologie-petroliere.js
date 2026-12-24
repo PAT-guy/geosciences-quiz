@@ -7,10 +7,10 @@ QDB_EN[2] = {
       "uid": "en-02-001",
       "q": "The oil window corresponds to temperatures of:",
       "opts": [
-        "< 60°C, immature zone",
-        "60-120°C, the classic oil window",
-        "150-200°C, wet gas/condensate zone",
-        "> 250°C, overmature dry gas zone"
+        "From 20 to 50 °C",
+        "From 60 to 120 °C",
+        "From 150 to 200 °C",
+        "From 250 to 300 °C"
       ],
       "c": 1,
       "e": "The oil window: T≈60-120°C, vitrinite Ro≈0.6-1.3%."
@@ -39,7 +39,7 @@ QDB_EN[2] = {
       "opts": [
         "The lateral expulsion of hydrocarbons toward the fold limbs",
         "The strong cementation of the reservoir rock at the fold crest",
-        "Faults are generally absent from this type of structure",
+        "The usual lack of faults in the structure",
         "Hydrocarbons rise and accumulate at the crest beneath a sealing layer"
       ],
       "c": 3,
@@ -82,10 +82,10 @@ QDB_EN[2] = {
       "uid": "en-02-006",
       "q": "The seal of a trap must be:",
       "opts": [
-        "Porous and permeable, favorable to hydrocarbon storage",
-        "Fractured, allowing hydrocarbons to leak through open fractures",
+        "Porous and permeable, with a low entry pressure",
+        "Fractured throughout, with open cracks",
         "Of low permeability, with a high entry pressure",
-        "Rich in organic matter (TOC > 2%), i.e. a source rock"
+        "Rich in organic matter, with advanced maturity"
       ],
       "c": 2,
       "e": "A seal retains hydrocarbons when capillary capacity and mechanical integrity are adequate. Plasticity is not mandatory."
@@ -97,9 +97,9 @@ QDB_EN[2] = {
       "uid": "en-02-007",
       "q": "The API gravity of a heavy oil is:",
       "opts": [
-        ">40°API, a very light and fluid oil",
-        "30-40°API, a medium oil, with adequate fluidity",
-        "20-30°API, a medium-heavy oil, complex to produce",
+        "Generally above about 40°API",
+        "Generally between 30 and 40°API",
+        "Generally between 23 and 30°API",
         "Generally below about 20°API"
       ],
       "c": 3,
@@ -112,10 +112,10 @@ QDB_EN[2] = {
       "uid": "en-02-008",
       "q": "A good TOC (Total Organic Carbon) value for a source rock is:",
       "opts": [
-        "0.5 to 1%, an insufficient threshold value",
-        "Above 2%, the threshold for a good source rock",
-        "Below 0.5%, a very poor source rock",
-        "Above 40%, the profitability threshold of a source rock"
+        "From 0.5 to 1 wt%",
+        "Above 2 wt%",
+        "From 0.2 to 0.5 wt%",
+        "Below 0.1 wt%"
       ],
       "c": 1,
       "e": "TOC > 2% = good source rock. The very best (Kimmeridgian, North Sea) have TOC = 5-15%."
@@ -423,9 +423,9 @@ QDB_EN[2] = {
       "uid": "en-02-029",
       "q": "Marine methane hydrates form in:",
       "opts": [
-        "Water shallower than 200 m, T > 20°C: tropical conditions",
+        "Shallow water, high T, high pressure",
         "Shallow water, high T, low pressure",
-        "Surface waters shallower than 100 m, warm hydrothermal zones",
+        "Deep water, high T, low pressure",
         "Deep water, cold T, high pressure"
       ],
       "c": 3,
@@ -529,9 +529,9 @@ QDB_EN[2] = {
       "q": "The recovery factor of a petroleum reservoir depends on:",
       "opts": [
         "Viscosity, permeability, heterogeneity, drive mechanism, and EOR",
-        "Reservoir age, oil color, climate, and latitude",
-        "Seawater salinity, relief, seismicity, and soil thickness",
-        "Sulfur content, derrick diameter, and water depth"
+        "Trap age, source-rock maturity, kerogen type and migration",
+        "Seawater salinity, coastal relief, seismicity and climate",
+        "Sulfur content, crude acidity and water depth"
       ],
       "c": 0,
       "e": "Recovery factors range from 5-15% (heavy oil, low permeability) to 50-70% (light oil, active aquifer). EOR (water, gas, or polymer injection) improves recovery."
@@ -561,7 +561,7 @@ QDB_EN[2] = {
         "Fresh water injected during drilling, whose salinity depends on the composition of the mud",
         "Present-day seawater, recently infiltrated into the rock",
         "Water in the pore space, with origin and salinity controlled by reservoir history",
-        "Water released by gas combustion, whose composition depends on surface flaring"
+        "Water condensed in surface separators, whose composition depends on gas processing"
       ],
       "c": 2,
       "e": "Formation water may have undergone mixing, circulation and water-rock reactions. It need not be brine trapped since deposition."
@@ -652,7 +652,7 @@ QDB_EN[2] = {
       "opts": [
         "Relief erosion, sea-level fall, drainage of the sandstones",
         "A regional sea-level fall during deposition",
-        "Erosion of the seal overlying the target reservoir",
+        "Efficient lateral drainage of sandstones toward their outcrops",
         "Pressure generation faster than drainage can dissipate it"
       ],
       "c": 3,
@@ -725,10 +725,10 @@ QDB_EN[2] = {
       "uid": "en-02-049",
       "q": "CCUS in reservoirs requires evaluating:",
       "opts": [
-        "Fossil content, clay color, basin age, and surface relief",
+        "Fossil content, paleobathymetry, basin age and surface relief",
         "Injectivity, seal integrity, storage capacity, and geomechanical risks",
         "Source-rock maturity, kerogen type, oil quality, and migration",
-        "Present sedimentation rate, bathymetry, waves, and gold content"
+        "Present sedimentation rate, bathymetry and marine productivity"
       ],
       "c": 1,
       "e": "CCS: injectivity, a seal that stays intact over 1000+ years, storage capacity, monitoring, geomechanical risk."
@@ -900,7 +900,7 @@ QDB_EN[2] = {
       "q": "Thermogenic versus biogenic hydrocarbons are distinguished by:",
       "opts": [
         "The density of the formation water and its chloride content",
-        "The color of the crude oil observed with the naked eye",
+        "The pristane/phytane ratio of the associated oil",
         "The viscosity of the associated oil and its surface color",
         "The δ¹³C isotopes of methane and the C₁/(C₂+C₃) ratios"
       ],
@@ -991,8 +991,8 @@ QDB_EN[2] = {
       "uid": "en-02-067",
       "q": "A compositional simulator is required when:",
       "opts": [
-        "When the reservoir contains dead oil whose composition stays constant during production",
-        "When component transfer and phase behavior must be explicitly represented",
+        "The reservoir contains dead oil whose composition stays constant during production",
+        "Component transfer and phase behavior must be explicitly represented",
         "The reservoir has a particularly simple geometry",
         "The measured GOR remains constant over time"
       ],
@@ -1053,8 +1053,8 @@ QDB_EN[2] = {
       "opts": [
         "Charge, reservoir, trap and seal",
         "Drilling, transport, refining, and sales",
-        "The estimated depth and size of the target reservoir",
-        "Color, hardness, luster, and density"
+        "Depth, size, pressure and temperature",
+        "Porosity, permeability, thickness and saturation"
       ],
       "c": 0,
       "e": "COS = P(charge) × P(reservoir) × P(trap) × P(seal). A COS of 15% for a prospect is typical in deepwater offshore exploration."
@@ -1096,10 +1096,10 @@ QDB_EN[2] = {
       "uid": "en-02-074",
       "q": "Geological CO₂ storage (CCS) preferentially uses:",
       "opts": [
-        "Shallow reservoirs, located less than 200 m deep",
+        "Shallow reservoirs, beneath a fractured seal",
         "Deep saline aquifers, with an impermeable seal",
-        "Shallow, accessible freshwater aquifers",
-        "Shallow unconfined aquifers used for drinking water"
+        "Shallow freshwater aquifers used for supply",
+        "Deep mudstones distant from reservoir rocks"
       ],
       "c": 1,
       "e": "At P > 7.4 MPa and T > 31°C (supercritical CO₂ conditions), CO₂ becomes dense (about 400 to 800 kg/m³), which reduces the volume to store. It stays lighter than brine and tends to rise, so the seal is essential. Detail: Deep saline aquifers (>800 m), with an impermeable seal."
@@ -1183,10 +1183,10 @@ QDB_EN[2] = {
       "uid": "en-02-080",
       "q": "Ultra-deepwater exploration (> 2000 m) presents as its main challenge:",
       "opts": [
-        "The low salinity of the water and the reduced swell offshore",
+        "The low salinity of the water and the acidity of the seabed",
         "The lack of geological data in very deep water",
         "High costs, deep-water operations and demanding pressure control",
-        "The high temperature of the water and the light at depth"
+        "The high temperature of the water at the seafloor"
       ],
       "c": 2,
       "e": "Ultra-deepwater fields (e.g., Brazilian pre-salt, deep Gulf of Mexico) have development costs exceeding $10 billion but contain giant reserves (Libra: > 10 Gbbl)."
@@ -1307,7 +1307,7 @@ QDB_EN[2] = {
       "opts": [
         "Radiometric dating of the recovered cores",
         "Spatial models conditioned by observations",
-        "Measurement of swell above the field",
+        "Kerogen kinetics calibrated on reflectance",
         "Seismic data, without petrophysical calibration"
       ],
       "c": 1,
@@ -1336,9 +1336,9 @@ QDB_EN[2] = {
       "q": "CO₂-EOR (Enhanced Oil Recovery via CO₂ injection) is doubly beneficial because:",
       "opts": [
         "It increases oil viscosity and plugs the reservoir pores",
-        "It turns oil into coal and releases fresh water",
+        "It regenerates kerogen and refills the reservoir with new oil",
         "It improves oil recovery while simultaneously storing CO₂",
-        "It is markedly less efficient than water injection"
+        "It cements fractures and keeps water away from the wells"
       ],
       "c": 2,
       "e": "Miscible CO₂-EOR (pressure above the Minimum Miscibility Pressure, MMP) can boost recovery by an additional 10-15% while sequestering 0.3-0.6 tCO₂ per barrel produced."
@@ -1351,9 +1351,9 @@ QDB_EN[2] = {
       "q": "The transition challenge for the petroleum industry toward low-carbon energy involves:",
       "opts": [
         "Applying subsurface expertise to lower-carbon energy and storage",
-        "The total, immediate abandonment of every geoscience profession",
-        "The immediate and total disappearance of hydrocarbons",
-        "Discarding well data as useless for storage or heat"
+        "Moving drillers to refining and stopping seismic surveys",
+        "Drilling more oil wells and dropping storage projects",
+        "Selling well data and closing research on geothermal heat"
       ],
       "c": 0,
       "e": "Subsurface skills (drilling, seismics, reservoir modeling) are directly transferable to CCS, EGS geothermal energy, and H₂ storage, fast-growing sectors."

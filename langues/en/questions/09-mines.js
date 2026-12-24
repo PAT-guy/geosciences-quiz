@@ -112,7 +112,7 @@ QDB_EN[9] = {
       "uid": "en-09-008",
       "q": "Cemented Paste Backfill (CPB) allows:",
       "opts": [
-        "The extraction of backfill already in place for resale as a construction material",
+        "Overheating the tailings and igniting the flotation reagents",
         "Filling mined-out voids with processing tailings mixed with binder",
         "The flotation yield to be improved by adjusting the pH of the mineral pulp",
         "The grade of the ore sent to the processing plant to be artificially raised"
@@ -199,9 +199,9 @@ QDB_EN[9] = {
       "uid": "en-09-014",
       "q": "Slope stability in an open-pit mine is assessed by:",
       "opts": [
-        "The average ore grade and rock color",
+        "The average ore grade and the plant recovery",
         "The nature and grade of the ore being mined, as recorded on each bench of the pit",
-        "Equipment power and tire width",
+        "Equipment capacity and haul distance to the crusher",
         "The balance between resisting and driving forces, including the effect of water"
       ],
       "c": 3,
@@ -772,7 +772,7 @@ QDB_EN[9] = {
       "q": "How can cemented paste backfill (CPB) help manage mining tailings?",
       "opts": [
         "It turns tailings sulfides into pure metal within the mine voids",
-        "CPB is markedly stronger than ordinary concrete, with a compressive strength above 40 MPa",
+        "It removes the need for cement thanks to natural hardening of tailings",
         "It uses some processing tailings to fill mine voids",
         "It raises the metal grade of tailings before they are sold"
       ],
@@ -846,10 +846,10 @@ QDB_EN[9] = {
       "uid": "en-09-057",
       "q": "Sensitivity analysis of a mining project evaluates the impact on NPV of:",
       "opts": [
-        "Changes in ore color, site altitude, deposit age and vegetation",
-        "Changes in drilling order, report format, map number and scale",
+        "Changes in deposit age, ore texture, alteration type and tectonic setting",
+        "Changes in drill-hole number, section spacing, plan scale and report format",
         "Changes in prices, operating costs, investment and resource assumptions",
-        "Changes in deposit name, discovery date, language and time zone"
+        "Changes in discovery date, number of partners, head office and permit duration"
       ],
       "c": 2,
       "e": "The tornado chart visualizes the relative sensitivity of NPV to different parameters; metal price and operating costs generally dominate (>50% of the variance)."
@@ -863,7 +863,7 @@ QDB_EN[9] = {
       "opts": [
         "Coordinated sensors, data and automation",
         "Manual digging, timbering and hoisting",
-        "Narrow veins selected by ore color",
+        "Paper maps updated each month by surveyors",
         "Stockpiles built before market studies"
       ],
       "c": 0,
@@ -877,7 +877,7 @@ QDB_EN[9] = {
       "q": "The water footprint of a copper mine in an arid zone is critical because:",
       "opts": [
         "Water is not needed to process copper ore, flotation being a dry process",
-        "Seawater is denser there and damages the mills",
+        "Evaporated water concentrates copper in the settling ponds",
         "Water consumption per tonne of ore processed is identical in humid, temperate and arid regions",
         "Water demand in a dry region creates competition among mining, communities and ecosystems"
       ],

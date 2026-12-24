@@ -8,9 +8,9 @@ QDB_EN[10] = {
       "q": "A normal fault is characterized by:",
       "opts": [
         "The hanging wall moves down relative to the footwall: extensional regime",
-        "The hanging wall moves up relative to the footwall: this is the movement of a compressive reverse fault",
+        "The footwall moves down relative to the hanging wall: compressional regime",
         "The hanging wall moves up relative to the footwall: compressional regime",
-        "The movement is purely horizontal (dextral or sinistral strike-slip): transform fault"
+        "The two blocks slide horizontally past each other: strike-slip regime"
       ],
       "c": 0,
       "e": "Normal fault: extensional movement, the hanging wall block moves down relative to the footwall."
@@ -22,10 +22,10 @@ QDB_EN[10] = {
       "uid": "en-10-002",
       "q": "An anticlinal fold is a fold in which:",
       "opts": [
-        "The youngest beds are in the core: this is the definition of a syncline, not an anticline",
+        "The limbs contain the oldest beds",
         "The core contains the oldest beds",
         "The core contains the youngest layers",
-        "The beds dip toward the center: this is a syncline, whose core contains the youngest beds"
+        "The beds dip toward the center of the structure"
       ],
       "c": 1,
       "e": "Anticline describes relative bed ages. An upward-convex geometry is an antiform; the terms can diverge in overturned successions."
@@ -52,9 +52,9 @@ QDB_EN[10] = {
       "uid": "en-10-004",
       "q": "The dip of a bed is:",
       "opts": [
-        "The horizontal orientation of the bed (strike): azimuth of the line of intersection with the horizontal",
+        "The azimuth of the intersection line between the bedding plane and the horizontal, measured from north",
         "The true stratigraphic thickness, measured perpendicular to the bounding surfaces of the bed",
-        "The strike of the bed: azimuth of the line of intersection of the plane with the horizontal",
+        "The slope of the hillside where the bed crops out, measured from the ridge crest",
         "The maximum inclination relative to the horizontal, measured perpendicular to the strike of the bed"
       ],
       "c": 3,
@@ -127,7 +127,7 @@ QDB_EN[10] = {
       "uid": "en-10-009",
       "q": "Ductile deformation occurs at:",
       "opts": [
-        "Low T (<200°C) and low P: brittle deformation with fractures, faults and cataclasites",
+        "Low T and high P, with opening of fractures",
         "Low T and P, with clean rupture along fault planes",
         "High T and P, with flow without macroscopic rupture",
         "High strain rate, with cold crushing of the grains"
@@ -241,9 +241,9 @@ QDB_EN[10] = {
       "uid": "en-10-017",
       "q": "A ductile shear zone is distinguished from a brittle fault by:",
       "opts": [
-        "A sharp, planar rupture surface, typical of shallow brittle faults",
-        "The presence of cataclasite, a crushed rock characteristic of brittle deformation",
-        "The total absence of visible deformation in the surrounding host rocks",
+        "A sharp, planar rupture surface with striations",
+        "A rock crushed into angular fragments",
+        "A set of open cracks",
         "Distributed strain in a zone of ductile deformation"
       ],
       "c": 3,
@@ -305,7 +305,7 @@ QDB_EN[10] = {
       "opts": [
         "The age of the plane and its depth with cumulative displacement",
         "The plane’s strike, inclination and dip direction",
-        "The thickness of the plane and its length with its color",
+        "The thickness of the plane and its length with its roughness",
         "The nature of the fill mineral observed in the fault plane"
       ],
       "c": 1,
@@ -363,8 +363,8 @@ QDB_EN[10] = {
       "uid": "en-10-025",
       "q": "The terminology of fold elements includes:",
       "opts": [
-        "The core, the lips, and the slip surface, terms reserved for faults",
-        "The hanging wall, the footwall, and the fault breccia, terms specific to brittle structures",
+        "The azimuth, the foliation, the lineation, the mylonite, and the vein",
+        "The block, the facing direction, the breccia, the stria, and the drag",
         "The hanging wall, the footwall, the fault plane, the throw, and the crush zone",
         "The hinge, the limbs, the fold axis, the axial plane, and the plunge of the axis"
       ],
@@ -482,10 +482,10 @@ QDB_EN[10] = {
       "uid": "en-10-033",
       "q": "In flexural-slip folding, how do beds accommodate relative displacement?",
       "opts": [
-        "The apparent bed thickness constant, but modifies the true thickness through differential stretching",
+        "By uniform stretching of each bed along the fold axis",
         "By relative slip along bedding planes",
-        "The apparent thickness of the beds, measured in the direction of maximum fold shortening",
-        "An elliptical profile shape for all competent and incompetent levels of the fold"
+        "By partial melting of beds in the hinge zone",
+        "By rigid rotation of the fold about its axial plane"
       ],
       "c": 1,
       "e": "Flexural-slip folding involves interbed displacement, primarily along bedding surfaces."
@@ -753,7 +753,7 @@ QDB_EN[10] = {
       "uid": "en-10-051",
       "q": "The theory of ductile shear zones (Ramsay & Graham 1970) predicts for simple shear:",
       "opts": [
-        "A rotation of markers away from the foliation: initially random objects converge away from the shear plane",
+        "A progressive rotation of markers toward the normal to the shear plane and a shortening of the X axis",
         "A thickening perpendicular to the shear plane compensating lateral shortening",
         "A progressive rotation of markers toward the shear plane and an unbounded extension of the X axis",
         "Coaxial deformation with the same principal axes of finite strain and strain rate"
@@ -771,7 +771,7 @@ QDB_EN[10] = {
         "Coulomb's law with zero residual cohesion: τ = σn × tan(φr), valid for overconsolidated clays",
         "Newton's law: τ = η × ε̇ (linear creep), typical of pure diffusion in the asthenosphere",
         "Weertman's law (dislocation creep): ε̇ = A × σⁿ × exp(−Q/RT), with n ≈ 3 to 4.5 for olivine",
-        "Dorn's law (low-temperature plasticity): ε̇ = A × exp[−Q/RT × (1−(σ/σp)^p)], dominant at high σ and low T"
+        "Byerlee's law: τ ≈ 0.85 × σn, valid for rock friction at low normal stress"
       ],
       "c": 2,
       "e": "Dislocation creep (Weertman): ε̇ = A×(σ/μ)^n×exp(−Q/RT). Olivine: n ≈ 3-4.5, Q = 400-530 kJ/mol."
@@ -859,8 +859,8 @@ QDB_EN[10] = {
       "q": "The calcite twinning paleopiezometer measures:",
       "opts": [
         "The fluid pressure in calcite veins at the time of their precipitation in open fractures",
-        "Constraints on paleostress using twin models and calibrations",
-        "The deformation temperature from twinning kinetics, slower at low T° below 150°C",
+        "Differential paleostresses, estimated from twin models and calibrations",
+        "The porosity of the rock at the time of deformation, from fluids trapped in twins",
         "The absolute age of deformation from thermochronological resetting linked to twin deformation"
       ],
       "c": 1,

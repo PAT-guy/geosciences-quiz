@@ -31,7 +31,7 @@ QDB[20] = {
         "Lunettes de soleil",
         "Casque de protection",
         "Gants en laine",
-        "Gilet réfléchissant"
+        "Guêtres imperméables"
       ],
       "c": 1,
       "e": "Les éclats de roche tombent sans prévenir. Le casque est non négociable sous tout front de taille."
@@ -126,7 +126,7 @@ QDB[20] = {
       "opts": [
         "Les reliefs du terrain, leur altitude, leur végétation et leurs chemins",
         "Les formations affleurantes, leur âge, leur lithologie et leurs structures",
-        "La topographie détaillée du terrain, courbes de niveau et points cotés inclus",
+        "Les sols cultivés, leur acidité, leur humidité et leur usage agricole",
         "Les séismes enregistrés, leur date, leur magnitude et leur profondeur"
       ],
       "c": 1,
@@ -185,8 +185,8 @@ QDB[20] = {
       "q": "La description macroscopique d'une roche sédimentaire détritique doit préciser :",
       "opts": [
         "Texture vitreuse, vacuoles, phénocristaux et prismation",
-        "La composition chimique précise de la roche, estimée visuellement à l'œil nu sans recourir à une analyse de laboratoire",
-        "L'âge approximatif de la formation, déduit de son aspect macroscopique sans référence biostratigraphique",
+        "Foliation, linéation, porphyroblastes et faciès",
+        "Teneur en métaux, densité, âge et radioactivité",
         "Granulométrie, tri, grains, ciment et structures"
       ],
       "c": 3,
@@ -230,9 +230,9 @@ QDB[20] = {
     },
     {
       "uid": "fr-20-020",
-      "q": "La sécurité lors de travaux en espaces confinés (galeries, puits, carrières souterraines) impose :",
+      "q": "La sécurité lors de travaux en espaces confinés (galeries, puits, carrières souterraines) impose de :",
       "opts": [
-        "L'entrée rapide dans l'espace confiné pour limiter le temps d'exposition, sans test préalable de l'atmosphère",
+        "Entrer vite pour limiter l’exposition, puis tester l’atmosphère une fois à l’intérieur",
         "Installer un éclairage puissant et prévoir boissons, vêtements chauds et carnet avant l’entrée",
         "Contrôler l’atmosphère et prévoir autorisation, surveillance et secours avant l’entrée",
         "Porter un masque à poussière et entrer rapidement en laissant ses compagnons à l’extérieur"
@@ -271,7 +271,7 @@ QDB[20] = {
       "q": "Quelle différence entre épaisseur vraie et épaisseur apparente ?",
       "opts": [
         "Vraie = mesurée le long du versant ; apparente = perpendiculaire aux surfaces",
-        "Vraie supérieure à l'épaisseur apparente",
+        "Vraie = mesurée sur la carte ; apparente = mesurée dans un forage incliné",
         "Vraie = perpendiculaire aux surfaces ; apparente dépend de l'angle de coupe",
         "Vraie = épaisseur avant compaction ; apparente = épaisseur après compaction"
       ],
@@ -297,7 +297,7 @@ QDB[20] = {
         "Pour prouver, si besoin, l'authenticité de la localisation géographique de l'échantillon",
         "Pour conserver le contexte structural visible en place",
         "Pour satisfaire une exigence purement formelle attendue dans le rapport de terrain",
-        "Pour mesurer a posteriori l'orientation exacte de l'échantillon en laboratoire"
+        "Pour estimer la teneur en minéraux lourds de l’échantillon"
       ],
       "c": 1,
       "e": "Une fois extrait, on perd le contexte structural et les relations avec les couches voisines, informations irremplaçables."
@@ -405,14 +405,14 @@ QDB[20] = {
         "La dureté au marteau, la porosité, le contenu fossilifère et le classement des grains",
         "La texture, les minéraux visibles, l’indice de coloration et les structures de la roche",
         "La couleur du sol, la végétation, la pente du terrain et la réaction à l’acide dilué",
-        "La présence éventuelle de fossiles inclus dans la matrice, critère pertinent pour les roches sédimentaires mais inadapté aux roches ignées"
+        "Les fossiles visibles, les rides de courant, les terriers et la stratification"
       ],
       "c": 1,
       "e": "L'identification macroscopique des roches ignées suit l'ordre : texture → minéraux ferromagnésiens → feldspaths → quartz/feldspathoïdes → classification QAPF ou TAS."
     },
     {
       "uid": "fr-20-035",
-      "q": "Les règles de sécurité lors d'une traversée en rivière sur le terrain exigent :",
+      "q": "Les règles de sécurité lors d'une traversée en rivière sur le terrain exigent de :",
       "opts": [
         "Traverser le plus rapidement possible en ligne directe, sans évaluer au préalable la profondeur ni la vitesse du courant",
         "Évaluer courant et profondeur, choisir un passage sûr et renoncer si les conditions sont dangereuses",
@@ -452,7 +452,7 @@ QDB[20] = {
       "opts": [
         "La totalité des minéraux d'une roche, d'après la couleur des bulles formées",
         "Les carbonates, par une effervescence généralement plus nette pour la calcite que pour la dolomite à froid",
-        "Les sulfures, reconnaissables à un dégagement caractéristique et malodorant de gaz sulfuré (H₂S) au contact",
+        "Les feldspaths, par un blanchiment généralement plus net pour l’orthose que pour l’albite",
         "Les silicates, par une réaction de dissolution partielle rapide et effervescente au contact de l'acide"
       ],
       "c": 1,
@@ -462,19 +462,19 @@ QDB[20] = {
       "uid": "fr-20-039",
       "q": "La cartographie géologique en terrain végétalisé (jungle, forêt dense) utilise :",
       "opts": [
-        "Interpréter les photographies en couleurs naturelles prises au-dessus de la canopée",
-        "Combiner les transects et les affleurements disponibles avec le LiDAR et le radar",
-        "Des forages systématiques réalisés tous les 100 mètres le long des transects, en l'absence d'affleurements naturels",
-        "Extrapoler la géologie d’une région désertique voisine sans contrôle au sol"
+        "L’interprétation des photographies en couleurs naturelles prises au-dessus de la canopée",
+        "La combinaison des transects et des affleurements disponibles avec le LiDAR et le radar",
+        "Des forages réalisés tous les 100 mètres le long des transects",
+        "L’extrapolation de la géologie d’une région désertique voisine sans contrôle au sol"
       ],
       "c": 1,
       "e": "En terrain couvert, le LiDAR aéroporté révèle la topographie sous le couvert végétal (ex. découverte de Maya au Guatemala) ; il est devenu indispensable pour la cartographie régionale en zones tropicales."
     },
     {
       "uid": "fr-20-040",
-      "q": "La réalité augmentée (AR) et la réalité virtuelle (VR) appliquées à la géologie de terrain permettent :",
+      "q": "La réalité augmentée (AR) et la réalité virtuelle (VR) appliquées à la géologie de terrain permettent de :",
       "opts": [
-        "Le remplacement complet et définitif des sorties de terrain traditionnelles, la formation pratique n'étant plus jugée nécessaire",
+        "Remplacer les sorties de terrain pour l’apprentissage des gestes techniques",
         "Mesurer la composition chimique des roches à partir de leur image à l’écran",
         "Enrichir l’affleurement réel par des données ou explorer un modèle virtuel",
         "Dater les surfaces de l’affleurement réel à partir de leur couleur filmée"
@@ -488,10 +488,10 @@ QDB[20] = {
       "uid": "fr-20-041",
       "q": "Une ligne recoupe deux limites de couche parallèles sur une distance L. Elle fait un angle α avec le plan de stratification. Quelle est l’épaisseur vraie t ?",
       "opts": [
-        "e_vraie = e_app / cos(pendage), avec pendage l'angle réel de la couche",
+        "t = L / sin(α)",
         "t = L × sin(α)",
-        "e_vraie = e_app × cos(α), α = angle entre la ligne de coupe et le pendage réel",
-        "e_vraie = e_app × tan(pendage), pendage étant l'angle réel de la couche"
+        "t = L × cos(α)",
+        "t = L × tan(α)"
       ],
       "c": 1,
       "e": "L est la distance entre deux limites parallèles mesurée le long de la ligne. Sa composante normale aux couches donne l’épaisseur vraie."
@@ -502,7 +502,7 @@ QDB[20] = {
       "opts": [
         "Trait irrégulier et dentelé (contact festonné, en dents de scie)",
         "Trait plein horizontal continu (contact net et conforme)",
-        "Trait ondulé continu (contact progressif, graduel)",
+        "Trait double épais (contact intrusif, magmatique)",
         "Ligne pointillée fine (contact incertain ou supposé)"
       ],
       "c": 0,
@@ -525,9 +525,9 @@ QDB[20] = {
       "q": "Pour décrire une veine hydrothermale, quels éléments noter ?",
       "opts": [
         "Orientation, épaisseur, minéralogie, relations avec l'encaissant, stries",
-        "Couleur du sol, végétation, altitude, distance à la route, météo",
+        "Tri, arrondi des grains, litage, bioturbation, figures de courant",
         "La profondeur exacte et l'âge absolu de mise en place, mesurés sur le terrain",
-        "Nom de la carte, échelle, projection, date d’édition, éditeur"
+        "Plasticité, teneur en eau, compacité, cohésion, limites d’Atterberg"
       ],
       "c": 0,
       "e": "Les veines sont des guides de fluides et minéralisation. Orientation, épaisseur et relations reconstruisent l'histoire des fluides."
@@ -560,7 +560,7 @@ QDB[20] = {
       "uid": "fr-20-047",
       "q": "Qu’est-ce qui détermine la masse à prélever pour extraire des zircons destinés à une datation U–Pb ?",
       "opts": [
-        "100 g suffiraient amplement pour extraire un nombre de zircons analysables",
+        "Une masse fixe de 100 g, identique d’une roche et d’un protocole à l’autre",
         "La couleur et la dureté de la roche, ainsi que la profondeur de l’affleurement",
         "La teneur en silice et la densité, ainsi que la distance au laboratoire",
         "L’abondance et la taille des zircons, ainsi que les besoins du protocole analytique"
@@ -586,8 +586,8 @@ QDB[20] = {
       "opts": [
         "La loi interdit toute extraction sans autorisation spécifique",
         "La loi réserve les roches aux propriétaires des terrains voisins",
-        "Des roches jugées trop altérées pour présenter un intérêt scientifique",
-        "Une simple recommandation de bonne pratique, sans caractère obligatoire"
+        "Les roches y sont trop altérées pour présenter un intérêt scientifique",
+        "Les gestionnaires le déconseillent, sans pouvoir l’interdire"
       ],
       "c": 0,
       "e": "Réserves Naturelles Nationales = protection légale intégrale. Dérogation préfectorale requise (Code de l'environnement)."
@@ -608,22 +608,22 @@ QDB[20] = {
       "uid": "fr-20-051",
       "q": "L'analyse structurale multi-échelle en géologie de terrain intègre les données de :",
       "opts": [
-        "Le cours des métaux, la demande mondiale, la fiscalité et les réserves déclarées",
+        "La teneur en métaux, le tonnage, la densité du minerai et sa récupération",
         "La lame mince, l’affleurement, la carte géologique et les levés géophysiques régionaux",
-        "La station météo, le pluviomètre, la carte des sols et les relevés de végétation",
-        "L’herbier, la collection de fossiles, le catalogue de musée et la bibliographie"
+        "La pluviométrie, le débit des rivières, le niveau des nappes et leur salinité",
+        "Les pollens, les foraminifères, les terriers fossiles et les isotopes du carbone"
       ],
       "c": 1,
       "e": "La cohérence multi-échelle est le critère de qualité d'une interprétation structurale : les structures d'affleurement doivent être compatibles avec la géométrie cartographique et la cinématique régionale."
     },
     {
       "uid": "fr-20-052",
-      "q": "Le protocole d'urgence lors d'un orage en altitude sur le terrain impose :",
+      "q": "Le protocole d'urgence lors d'un orage en altitude sur le terrain impose de :",
       "opts": [
         "Rejoindre un abri sûr, quitter les crêtes et éviter les points hauts et arbres isolés",
-        "De continuer le levé de terrain, la foudre étant jugée statistiquement rare en montagne",
-        "De se réfugier sous un surplomb rocheux ou à l'entrée d'une grotte jusqu'à la fin de l'orage",
-        "De s'allonger complètement au sol, pieds joints, pour réduire au maximum la surface de contact exposée à un éventuel impact direct"
+        "Continuer le levé de terrain, la foudre étant jugée statistiquement rare en montagne",
+        "Se réfugier sous un surplomb rocheux ou à l'entrée d'une grotte jusqu'à la fin de l'orage",
+        "S'allonger au sol, pieds joints, pour réduire la hauteur du corps exposée à la foudre"
       ],
       "c": 0,
       "e": "Anticiper l’orage et rejoindre un bâtiment fermé ou un véhicule à toit rigide avant son arrivée. Les crêtes et arbres isolés exposent à la foudre. À découvert, aucune posture ne garantit la sécurité."
@@ -714,7 +714,7 @@ QDB[20] = {
     },
     {
       "uid": "fr-20-060",
-      "q": "La virtualisation des sorties terrain (sorties virtuelles, virtual fieldwork) suite aux contraintes COVID a montré :",
+      "q": "La virtualisation des sorties terrain (sorties virtuelles, virtual fieldwork) suite aux contraintes COVID a montré que :",
       "opts": [
         "Les modèles virtuels soutiennent certains apprentissages, avec des limites",
         "Les modèles virtuels développent mieux les gestes techniques que la pratique sur site",
@@ -731,7 +731,7 @@ QDB[20] = {
       "q": "Comment corriger la déclinaison magnétique lors de l'utilisation d'une boussole ?",
       "opts": [
         "Tourner la boussole de 180° puis relire l’azimut magnétique",
-        "Ajouter la déclinaison locale ou soustraire à l'azimut magnétique",
+        "Ajouter ou retrancher la déclinaison locale, selon son signe",
         "Multiplier la valeur lue à la boussole par le cosinus de la déclinaison",
         "Ajouter l’altitude du point de mesure à l’azimut magnétique"
       ],
@@ -744,8 +744,8 @@ QDB[20] = {
       "opts": [
         "Angle entre le grand cercle et le bord du canevas, lu sur la droite E-W après rotation",
         "Angle entre le grand cercle et le centre du canevas, lu sur la droite N-S avant rotation",
-        "L'angle entre le grand cercle du plan et son pôle projeté sur le canevas",
-        "La position du pôle du plan le long du diamètre E-W du canevas"
+        "Angle entre deux pôles voisins, lu sur un petit cercle après rotation",
+        "Angle entre le pôle et le nord, lu sur le bord du canevas sans rotation"
       ],
       "c": 0,
       "e": "Méthode : tourner le calque pour aligner la direction du plan sur l'axe N-S, puis lire l'angle depuis le bord le long de l'axe E-W. Précision ±2-3°."
@@ -814,10 +814,10 @@ QDB[20] = {
       "uid": "fr-20-068",
       "q": "Quels logiciels peuvent servir à représenter des logs stratigraphiques ?",
       "opts": [
-        "Adobe Illustrator équipé de plugins géologiques développés en interne",
-        "QGIS avec une extension dédiée nommée StratLog pour les logs de puits",
+        "Stereonet ou OpenStereo, à partir de pendages",
+        "PHREEQC ou Visual MINTEQ, à partir d’analyses d’eau",
         "Strater ou LogPlot, aux formats LAS standards",
-        "Excel avec des macros personnalisées pour générer les colonnes lithologiques"
+        "MODFLOW ou FEFLOW, à partir de niveaux de nappe"
       ],
       "c": 2,
       "e": "Strater et LogPlot génèrent des logs aux formats professionnels (LAS, DLIS) compatibles avec les logiciels de puits. Précision : Strater (Golden Software) ou LogPlot (RockWare), formats LAS standards."
@@ -836,12 +836,12 @@ QDB[20] = {
     },
     {
       "uid": "fr-20-070",
-      "q": "L'intégration des données LiDAR terrestres (TLS, Terrestrial Laser Scanning) dans la cartographie géologique permet :",
+      "q": "L'intégration des données LiDAR terrestres (TLS, Terrestrial Laser Scanning) dans la cartographie géologique permet de :",
       "opts": [
         "Dater les surfaces rocheuses et mesurer leur durée d’exposition au soleil",
         "Analyser les roches en profondeur et mesurer leur composition isotopique",
         "Reconstruire les affleurements en 3D et mesurer discontinuités et volumes instables",
-        "La détection directe des aquifères situés sous les affleurements scannés, sans recours à la géophysique électrique classique ni sondage"
+        "Détecter les nappes d'eau situées sous les affleurements scannés"
       ],
       "c": 2,
       "e": "Le TLS (Riegl, Faro, Leica) produit des nuages de points denses (>100 points/cm²) sur lesquels des algorithmes automatiques extraient les familles de fractures (FACETS, ScanLine), révolution pour la géologie structurale de terrain."
@@ -972,9 +972,9 @@ QDB[20] = {
       "uid": "fr-20-081",
       "q": "Qu'est-ce que le variogramme expérimental et comment l'interpréter ?",
       "opts": [
-        "Une simple représentation de la distribution granulométrique d'un échantillon",
-        "Une mesure où la portée correspondrait à la profondeur maximale d'investigation",
-        "La valeur moyenne de la variable en fonction de la profondeur de mesure",
+        "La répartition des tailles de grains en fonction de la maille du tamis",
+        "La profondeur d’investigation en fonction de l’espacement des électrodes",
+        "La valeur moyenne de la variable mesurée en fonction de la profondeur de prélèvement",
         "La variation moyenne entre paires de mesures en fonction de leur séparation spatiale"
       ],
       "c": 3,
@@ -1032,10 +1032,10 @@ QDB[20] = {
       "uid": "fr-20-086",
       "q": "Quels paramètres favorisent la qualité d’un modèle 3D photogrammétrique par drone ?",
       "opts": [
-        "Un vol automatique à altitude fixe avec la résolution photo par défaut de l'appareil",
+        "Recouvrement irrégulier, vol stationnaire, zoom numérique, traitement photo par photo",
         "Recouvrement ≤20%, vol en ligne unique, GPS du drone, traitement sans points de contrôle",
         "Recouvrement ≥80%, vol multi-directionnel, GCP RTK, traitement SfM avec masquage végétation",
-        "Dix points de contrôle au sol suffiraient dès lors que le drone dispose d'un GPS RTK"
+        "Recouvrement de 50%, vol à contre-jour, photos compressées, traitement sans masquage"
       ],
       "c": 2,
       "e": "La qualité dépend aussi de l’altitude, de la caméra, du terrain et de la validation par points de contrôle indépendants. Taille du pixel au sol et précision géométrique ne sont pas identiques. Précision : Recouvrement ≥80%, vol multi-directionnel, GCP RTK (<5 cm), traitement SfM avec masquage végétation."
@@ -1082,7 +1082,7 @@ QDB[20] = {
       "opts": [
         "L’identification des lithologies, des fractures et de leur pendage sur les images de carottes",
         "La mesure de la perméabilité, de la porosité et de la teneur en eau sur les images de carottes",
-        "Remplacer l'examen d'un géologue pour les lithologies rares, sans données d'apprentissage",
+        "Le remplacement de l’examen géologique pour les lithologies rares, sans données d’apprentissage",
         "La datation des lithologies, des fractures et de leur remplissage sur les images de carottes"
       ],
       "c": 0,
@@ -1119,7 +1119,7 @@ QDB[20] = {
         "Des simulations numériques du séisme et des datations au carbone 14",
         "Des forages profonds du massif et des essais triaxiaux en laboratoire",
         "Des classifications visuelles du massif et des mesures au marteau de Schmidt",
-        "Des relevés sismiques lourds, en pratique impossibles à déployer aussi rapidement que des mesures visuelles simples sur le terrain"
+        "Des relevés sismiques lourds et des mesures de flux de chaleur"
       ],
       "c": 2,
       "e": "Après un événement, les premières 24–72h nécessitent une évaluation rapide pour décider des zones à évacuer. Le marteau de Schmidt et les classifications visuelles sont les plus simples ; drones et radar au sol complètent quand ils sont disponibles."
@@ -1164,9 +1164,9 @@ QDB[20] = {
       "uid": "fr-20-097",
       "q": "L'intégration de la géologie dans l'aménagement du territoire (géologie de l'environnement) impose que :",
       "opts": [
-        "La géologie n'interviendrait qu'après la construction, en cas de problème avéré nécessitant une expertise corrective coûteuse et tardive, sans étude préalable",
+        "La géologie intervienne après la construction, en cas de désordre constaté sur l’ouvrage",
         "Les données sur les risques, les eaux souterraines et les terrains guident la planification",
-        "Les données géologiques soient recueillies une fois les constructions achevées",
+        "Les cartes géologiques soient réservées aux projets miniers et pétroliers",
         "Les données sur le béton et les coûts de chantier remplacent l’étude des terrains"
       ],
       "c": 1,

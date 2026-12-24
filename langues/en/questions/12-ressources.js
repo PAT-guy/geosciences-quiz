@@ -37,7 +37,7 @@ QDB_EN[12] = {
         "Pyrite (FeS₂) and marcasite (FeS₂), concentrated in Cenozoic hydrothermal veins",
         "Hematite (Fe₂O₃) and magnetite (Fe₃O₄), concentrated in Precambrian banded iron formations (BIFs)",
         "Olivine (Fe₂SiO₄) and garnet (Fe₃Al₂Si₃O₁₂), concentrated in upper-mantle peridotites",
-        "Pyrite (FeS₂), although it is mostly mined as a source of sulfur rather than iron"
+        "Chalcopyrite (CuFeS₂) and pyrrhotite (FeS), concentrated in recent copper porphyries"
       ],
       "c": 1,
       "e": "Hematite (~70% Fe) and magnetite (~72% Fe) constitute the majority of the world's iron resources (Brazil, Australia, China, Ukraine)."
@@ -216,7 +216,7 @@ QDB_EN[12] = {
         "H, He, C, N, O, Ne, Cl, Ar",
         "Hg, As, Tl, Cd, Ra, Po, Rn, At",
         "Li, Co, Ni, Mn, Te, Se, Nd, Dy",
-        "Gold and silver, used mainly for their conductive properties in high-end electronics"
+        "Au, Ag, Pb, Hg, Fe, S, K, Na"
       ],
       "c": 2,
       "e": "The IEA estimates that demand for Li, Co, Ni, Cu, and REE will quadruple by 2040 for low-carbon technologies. Detail: Li, Co, Ni, Mn (batteries), Te, Se (photovoltaics), Nd, Dy (permanent magnets)."
@@ -260,7 +260,7 @@ QDB_EN[12] = {
       "opts": [
         "Its production dominated by Iceland and cement-driven demand",
         "Its extraction limited to Chile and fertilizer-driven demand",
-        "Its currently very low recyclability, as most spent batteries are not yet collected or processed through dedicated recycling channels",
+        "Its production concentrated in Australia and steel-driven demand",
         "Its production concentrated in the DRC and battery-driven demand"
       ],
       "c": 3,
@@ -282,9 +282,9 @@ QDB_EN[12] = {
       "uid": "en-12-045",
       "q": "The choice between open-pit mining and underground mining mainly depends on:",
       "opts": [
-        "The color of the ore at the surface, a visual criterion historically used by miners",
+        "The hardness of the gangue and the density of the ore",
         "The depth of the deposit and the stripping ratio",
-        "Ore color and the age of the host rock",
+        "The age of mineralization and the origin of the fluids",
         "The site's average annual temperature, which determines the type of machinery that can be used"
       ],
       "c": 1,
@@ -516,9 +516,9 @@ QDB_EN[12] = {
       "q": "Lindgren's genetic classification of hydrothermal deposits notably distinguishes:",
       "opts": [
         "Epithermal, mesothermal, and hypothermal deposits",
-        "Alluvial, eluvial, and lateritic",
-        "Continental and oceanic deposits, depending on the type of crust through which the mineralizing fluids circulate",
-        "Orthomagmatic, evaporitic, and coal-bearing"
+        "Alluvial, eluvial, and lateritic deposits",
+        "Placer, karst and glacial deposits",
+        "Orthomagmatic, evaporitic, and coal-bearing deposits"
       ],
       "c": 0,
       "e": "Lindgren classified hydrothermal deposits according to their depth and temperature of formation: epithermal (near-surface, <200°C), mesothermal, and hypothermal (deep, >300-500°C). Detail: Epithermal (shallow, low T), mesothermal (intermediate depth/T), and hypothermal (deep, high T) deposits."
@@ -642,8 +642,8 @@ QDB_EN[12] = {
       "opts": [
         "Cu in the enrichment zone beneath the iron cap",
         "K and Na in the leached zone above the water table",
-        "Gold and silver at depth, concentrated by independent late-stage magmatic fluids",
-        "Molybdenum in the surface oxidation zone, as pale-yellow molybdite"
+        "Au and Ag at depth, concentrated by late magmatic fluids",
+        "Mo in the surface oxidation zone, as molybdite"
       ],
       "c": 0,
       "e": "Meteoric water leaches copper from the oxidation zone and precipitates it below the water table in the secondary enrichment zone. Detail: Cu (chalcocite, covellite) in the enrichment zone beneath the iron cap (gossan)."
@@ -814,7 +814,7 @@ QDB_EN[12] = {
       "uid": "en-12-062",
       "q": "Low-sulfidation and high-sulfidation epithermal deposits are mainly distinguished by:",
       "opts": [
-        "Their depth of formation, with high-sulfidation deposits forming several kilometers deeper than low-sulfidation ones",
+        "Fluid temperature and salinity: below 50 °C and brackish for LS versus above 600 °C and fresh for HS",
         "The acidity and oxidation state of the fluids: adularia-sericite for LS versus alunite-kaolinite for HS",
         "The age and depth of the intrusions: Precambrian for LS versus Cenozoic for HS",
         "The metal and host rock: gold in limestone for LS versus silver in sandstone for HS"
@@ -943,9 +943,9 @@ QDB_EN[12] = {
       "q": "The debate over the origin of orogenic gold concerns:",
       "opts": [
         "The source of the fluid and the gold (metamorphic vs. magmatic) and the precipitation mechanisms",
-        "The age of the planet (3.5 Ga vs 4.5 Ga) and the time taken to form its metallic core",
+        "The role of bacteria (sulfur vs. methanogenic) and the depth of the oceans at the time of deposit",
         "The systematic link with banded iron formations (BIF) as the sole source of gold",
-        "The crystal structure of gold (cubic vs hexagonal) and its hardness in veins"
+        "The sorting of flakes (wind vs. river) and the distance travelled from the vein"
       ],
       "c": 0,
       "e": "The debate between magmatic and metamorphic fluids for orogenic (Archean) gold deposits persists despite decades of isotopic research."
@@ -995,7 +995,7 @@ QDB_EN[12] = {
       "opts": [
         "It measures the depositional age of the host rocks",
         "It constrains molybdenite crystallization age",
-        "It requires a calibration standard common to the K-Ar method, making the two methods redundant",
+        "It measures the depositional temperature of the sulfides",
         "It indicates the erosion depth of the deposit"
       ],
       "c": 1,

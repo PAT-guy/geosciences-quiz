@@ -16,9 +16,9 @@ QDB[14] = {
       "uid": "fr-14-002",
       "q": "La plateforme continentale (shelf) se caractérise par :",
       "opts": [
-        "Une profondeur de 200–2000 m, correspondant à la zone bathyale supérieure",
-        "L'absence de sédiments terrigènes, contrairement aux bassins océaniques profonds",
-        "Une pente > 5°, comparable à celle du talus continental",
+        "Une profondeur de 200 à 2000 m, une largeur constante et une pente de 4 à 6°",
+        "Une profondeur > 4000 m, une largeur immense et une pente presque nulle",
+        "Une profondeur < 50 m, une largeur réduite et une pente > 5°",
         "Une profondeur < 200 m, une largeur variable et une pente < 0,5°"
       ],
       "c": 3,
@@ -40,10 +40,10 @@ QDB[14] = {
       "uid": "fr-14-004",
       "q": "La salinité moyenne des océans est d'environ :",
       "opts": [
-        "Environ 10 g/kg, comme l'eau saumâtre d'un estuaire",
-        "Environ 35 g/kg, la valeur moyenne océanique mondiale",
-        "Environ 70 g/kg, comme une lagune hypersaline évaporitique",
-        "Environ 3,5 g/kg, comme une eau douce légèrement minéralisée"
+        "Environ 10 g/kg",
+        "Environ 35 g/kg",
+        "Environ 70 g/kg",
+        "Environ 3,5 g/kg"
       ],
       "c": 1,
       "e": "La salinité océanique est quasi-constante à 35 g/kg (variations 33–37 PSU selon les régions) : un équilibre entre apports fluviaux, précipitations et évaporation. Précision : Environ 35 g/kg (35 PSU), la valeur moyenne océanique mondiale."
@@ -162,17 +162,17 @@ QDB[14] = {
       "uid": "fr-14-008",
       "q": "Les nodules polymétalliques des grands fonds (Mn, Fe, Co, Ni, Cu) se trouvent principalement dans :",
       "opts": [
-        "Les dorsales médio-océaniques, où le volcanisme actif empêche leur accumulation",
+        "Les dorsales médio-océaniques, au contact des basaltes récents vers 2500 m",
         "Les plaines abyssales des océans Pacifique et Indien à >4000 m de profondeur",
-        "Le talus continental, où les apports terrigènes diluent les précipités métalliques",
-        "Les mers épicontinentales, trop peu profondes pour leur formation"
+        "Le talus continental, au débouché des canyons sous-marins vers 1500 m",
+        "Les mers épicontinentales, sur les fonds sableux à <100 m de profondeur"
       ],
       "c": 1,
       "e": "La zone de Clarion-Clipperton (Pacifique) concentre les plus grandes ressources de nodules : leur exploitation soulève des enjeux environnementaux majeurs."
     },
     {
       "uid": "fr-14-009",
-      "q": "La thermocline saisonnière dans les océans tempérés se forme en raison de :",
+      "q": "La thermocline saisonnière dans les océans tempérés se forme en raison :",
       "opts": [
         "Des vents violents en hiver, qui homogénéisent la colonne d'eau sur toute sa profondeur",
         "De la fonte des glaces polaires, qui dessale la couche superficielle de l'océan",
@@ -213,7 +213,7 @@ QDB[14] = {
         "Un courant marin de surface entraîné par les vents dominants",
         "Un écoulement gravitaire dense, chargé en sédiments, qui dévale une pente sous-marine",
         "Un courant de marée qui remonte périodiquement les estuaires",
-        "Un courant de surface permanent, dû au vent, qui longe la bordure du plateau"
+        "Un flux d’eau chaude chargé en métaux, qui s’élève au-dessus d’une source hydrothermale"
       ],
       "c": 1,
       "e": "Un courant de turbidité est un mélange eau-sédiments plus dense que l'eau environnante, qui s'écoule sous l'effet de la gravité le long des pentes, talus et canyons sous-marins."
@@ -306,10 +306,10 @@ QDB[14] = {
       "uid": "fr-14-028",
       "q": "Le niveau marin relatif résulte de la combinaison de :",
       "opts": [
-        "La variation du niveau de l’eau par rapport au terrain",
-        "La variation de la salinité de l’eau par rapport à celle des fleuves",
-        "La hauteur des vagues de tempête par rapport à la houle moyenne",
-        "La vitesse des courants de surface par rapport à ceux du fond"
+        "La variation du niveau de la mer et des mouvements verticaux du terrain",
+        "La variation de la salinité et des apports en eau douce des fleuves",
+        "La hauteur des vagues de tempête et de la direction de la houle moyenne",
+        "La vitesse des courants de surface et de la température des eaux de fond"
       ],
       "c": 0,
       "e": "Le niveau relatif peut monter même si le niveau eustasique global baisse (si la subsidence locale est forte), ce qui est crucial pour la gestion du risque côtier."
@@ -344,10 +344,10 @@ QDB[14] = {
       "uid": "fr-14-014",
       "q": "La vitesse d'expansion des dorsales médio-océaniques varie de :",
       "opts": [
-        "2–4 cm/an pour toutes les dorsales",
-        "De quelques dixièmes de millimètre à un millimètre par an",
-        "< 1 cm/an pour toutes les dorsales, un taux jugé négligeable à l'échelle géologique",
-        "De quelques centimètres à plus de dix centimètres par an"
+        "Quelques mètres à plusieurs dizaines de mètres par an",
+        "Quelques dixièmes de millimètre à un millimètre par an",
+        "Cinquante centimètres à plus de deux mètres par an",
+        "Quelques centimètres à plus de dix centimètres par an"
       ],
       "c": 3,
       "e": "Les dorsales lentes ont une vallée axiale profonde (rift) ; les dorsales rapides ont un axe bombé sans rift : contrôle fondamental sur la morphologie et l'hydrothermalisme."
@@ -381,7 +381,7 @@ QDB[14] = {
       "q": "Lors de la formation d'une marge passive par rifting, la subsidence initiale rapide (phase syn-rift) est suivie par :",
       "opts": [
         "Une subsidence liée au refroidissement",
-        "Un soulèvement généralisé, dû au réchauffement continu du manteau sous-jacent",
+        "Une émersion liée à l’érosion",
         "Un soulèvement lié au réchauffement",
         "Une compression liée à une collision"
       ],
@@ -404,10 +404,10 @@ QDB[14] = {
       "uid": "fr-14-034",
       "q": "La diagenèse précoce des sédiments marins correspond :",
       "opts": [
-        "Les transformations dans les sédiments superficiels et lors des premiers stades d’enfouissement",
+        "Aux transformations des sédiments superficiels et des premiers stades d’enfouissement",
         "À la fusion partielle du sédiment sous l'effet du gradient géothermique profond",
         "Au transport initial des particules par les courants, avant leur dépôt final",
-        "Les transformations liées à la fusion partielle des sédiments entraînés en subduction"
+        "Aux transformations liées à la fusion partielle des sédiments en subduction"
       ],
       "c": 0,
       "e": "La diagenèse précoce est une partie de la diagenèse, et non l’ensemble des transformations entre dépôt et métamorphisme."
@@ -500,10 +500,10 @@ QDB[14] = {
       "uid": "fr-14-042",
       "q": "La structure de la croûte océanique (ophiolite complète) se subdivise de haut en bas en :",
       "opts": [
-        "Péridotites → gabbros → basaltes → sédiments, séquence inversée par rapport à l'ordre réel de mise en place",
-        "Sédiments → gabbros → dykes → basaltes, en intervertissant la position des gabbros et des basaltes en coussins",
-        "Basaltes → péridotites → sédiments, en omettant les gabbros et les dykes nourriciers intermédiaires",
-        "Sédiments → basaltes en coussins → dykes en feeder → gabbros → péridotites harzburgitiques tectonisées"
+        "Péridotites → gabbros → complexe filonien → basaltes en coussins → sédiments",
+        "Sédiments → gabbros → complexe filonien → basaltes en coussins → péridotites",
+        "Basaltes en coussins → sédiments → péridotites → complexe filonien → gabbros",
+        "Sédiments → basaltes en coussins → complexe filonien → gabbros → péridotites"
       ],
       "c": 3,
       "e": "La séquence ophiolitique (Penrose 1972) : couche 1 (sédiments), 2A (basaltes), 2B (dykes), 3 (gabbros), manteau (harzburgites)."
@@ -525,7 +525,7 @@ QDB[14] = {
       "q": "La tectonique en transtension crée des bassins pull-apart caractérisés par :",
       "opts": [
         "Une subsidence rapide en traction entre deux failles décrochantes, produisant des bassins rhomboïques",
-        "Une compression compressive, à l'origine d'un raccourcissement crustal marqué le long de failles inverses",
+        "Un raccourcissement rapide entre deux failles inverses, produisant des bassins en croissant",
         "Un soulèvement lent en compression entre deux chevauchements, produisant des reliefs allongés",
         "Une remontée du Moho, liée à un amincissement crustal généralisé sur l'ensemble de la marge"
       ],
@@ -560,9 +560,9 @@ QDB[14] = {
       "uid": "fr-14-047",
       "q": "La biosphère profonde dans les sédiments et roches du fond océanique représente :",
       "opts": [
-        "< 0,01% de la biomasse, un rôle jugé négligeable dans les cycles biogéochimiques",
+        "Un milieu stérile en dehors des sources hydrothermales des dorsales océaniques",
         "Un réservoir microbien important dont la biomasse et les activités restent difficiles à estimer",
-        "La majorité de la biomasse marine, dépassant largement celle du phytoplancton",
+        "Un dépôt de matière organique fossile, dépourvu de cellules et de réactions",
         "Un ensemble d’animaux fouisseurs dont la photosynthèse alimente la surface en oxygène"
       ],
       "c": 1,
@@ -685,7 +685,7 @@ QDB[14] = {
         "Une chronologie fondée sur plusieurs repères indépendants",
         "Une mesure de la vitesse des anciens courants",
         "Une estimation de la salinité des eaux de fond",
-        "La vitesse des courants de fond ayant façonné le sédiment étudié"
+        "Une carte détaillée des anciens reliefs sous-marins"
       ],
       "c": 0,
       "e": "En croisant les inversions du champ magnétique enregistrées dans le sédiment (magnétostratigraphie) avec les successions de faunes et flores fossiles (biostratigraphie), on construit une échelle des temps géologiques précise et corrélable globalement."
@@ -694,7 +694,7 @@ QDB[14] = {
       "uid": "fr-14-058",
       "q": "La géochimie des basaltes de rides médio-océaniques (MORB) montre des rapports ⁸⁷Sr/⁸⁶Sr faibles (~0,703) indiquant :",
       "opts": [
-        "Une contamination crustale, qui enrichirait le magma en éléments radiogéniques",
+        "Une contamination par la croûte continentale, riche en strontium radiogénique",
         "Une source mantellique relativement appauvrie en éléments incompatibles",
         "Une origine de point chaud, liée à la remontée d'un panache mantellique profond",
         "Un manteau enrichi, ayant accumulé des éléments incompatibles au cours du temps"
@@ -719,9 +719,9 @@ QDB[14] = {
       "q": "L'anomalie de Bouger en milieu marin mesure les variations de gravité corrigées de :",
       "opts": [
         "L’aimantation des basaltes et les effets de l’âge de la croûte",
-        "La température de l'eau, qui n'affecte pas le champ de gravité mesuré",
+        "La température de l’eau et les effets de la salinité de surface",
         "L’attraction des masses d’eau et les effets du relief et de l’altitude",
-        "La pression hydrostatique, sans lien avec la topographie ni la densité de l'eau"
+        "La pression hydrostatique et les effets de la compaction des sédiments"
       ],
       "c": 2,
       "e": "L'anomalie de Bouger marine révèle les contrastes de densité de la croûte : bassins sédimentaires (anomalie négative), croûte mafique ou ophiolites (anomalie positive)."
@@ -756,7 +756,7 @@ QDB[14] = {
       "opts": [
         "Les coulées de lave peuvent bloquer la migration des poissons",
         "Les LIP réduisent le niveau marin en accroissant le volume des bassins océaniques",
-        "Les LIP refroidissent le climat par injection de soufre stratosphérique prolongée",
+        "Les coulées de lave peuvent combler les fosses et arrêter la subduction",
         "Les émissions de gaz peuvent perturber le climat et l’oxygénation de l’océan"
       ],
       "c": 3,
@@ -769,7 +769,7 @@ QDB[14] = {
         "La densité, la couleur et la taille des cristaux, qui reflètent des vitesses de refroidissement distinctes",
         "Les rapports Nb/Y, Zr/Nb, La/Sm et les isotopes Sr-Nd-Pb, qui reflètent des sources mantelliques distinctes",
         "La profondeur de cristallisation du magma, estimée à partir de la taille des phénocristaux observés",
-        "La taille des cristaux dans la roche, révélatrice de la vitesse de refroidissement du magma associé"
+        "La teneur en eau, la vésicularité et l’âge des coulées, qui reflètent des profondeurs d’éruption distinctes"
       ],
       "c": 1,
       "e": "Les OIB (ex. Hawaï, Réunion, Islande) ont des signatures isotopiques et géochimiques distinctes des MORB ; ils échantillonnent un manteau enrichi plus profond (plume), non appauvri par l'extraction de la croûte océanique."
@@ -961,7 +961,7 @@ QDB[14] = {
       "q": "La déstabilisation des hydrates de gaz sous-marins par le réchauffement climatique pourrait :",
       "opts": [
         "Libérer du méthane, avec une ampleur et un devenir dépendant du contexte",
-        "Refroidir localement les fonds marins, en absorbant la chaleur nécessaire à la dissociation du clathrate",
+        "Épaissir la banquise, en dessalant les eaux profondes autour des pôles",
         "Refroidir le climat, le méthane libéré réfléchissant le rayonnement solaire",
         "Accroître la salinité des océans, avec la formation de dépôts de sel au large"
       ],

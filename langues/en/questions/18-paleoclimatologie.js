@@ -38,9 +38,9 @@ QDB_EN[18] = {
       "q": "Stalagmites (speleothems) are used in paleoclimatology because:",
       "opts": [
         "They allow precise dating of past volcanic eruptions",
-        "They record variations in Earth's magnetic field",
+        "Their growth rate is the same from cave to cave",
         "Their growth and composition record past environments",
-        "They contain fossilized pollen grains that can be exploited"
+        "They hold air bubbles from the ancient atmosphere"
       ],
       "c": 2,
       "e": "Speleothems grow in continental settings and record local hydrological and thermal variations."
@@ -171,10 +171,10 @@ QDB_EN[18] = {
       "uid": "en-18-008",
       "q": "The Holocene Climatic Optimum (HCO) occurred approximately:",
       "opts": [
-        "About 6,000 to 9,000 years ago",
-        "About 500 to 1,000 years ago",
-        "About 15,000 to 18,000 years ago",
-        "About 50,000 years ago"
+        "6,000 to 9,000 years ago",
+        "500 to 1,000 years ago",
+        "15,000 to 18,000 years ago",
+        "50,000 to 60,000 years ago"
       ],
       "c": 0,
       "e": "The HCO (~6–9 ka BP) corresponds to temperatures higher than today in many regions, linked to orbital forcing."
@@ -186,10 +186,10 @@ QDB_EN[18] = {
       "uid": "en-18-010",
       "q": "A pollen grain is identified by:",
       "opts": [
-        "By its color under the microscope (yellow, brown, orange), specific to each climatic period",
-        "Its chemical content of cellulose and sporopollenin in the outer wall",
-        "By its morphology (apertures, ornamentation, symmetry), specific to each plant taxon",
-        "By its carbon, nitrogen, and sulfur content, specific to each continent"
+        "Its color under the microscope (yellow, brown, orange), specific to each climatic period",
+        "Its cellulose and sporopollenin content in the outer wall, specific to each season",
+        "Its morphology (apertures, ornamentation, symmetry), specific to each plant taxon",
+        "Its carbon, nitrogen, and sulfur content, specific to each continent"
       ],
       "c": 2,
       "e": "Pollen morphology is diagnostic: each family or genus has a recognizable morphological type."
@@ -344,7 +344,7 @@ QDB_EN[18] = {
         "Controlling atmospheric methane concentration",
         "Regulating stratospheric ozone content",
         "Redistributing heat between hemispheres via deep ocean currents",
-        "By changing the tilt of Earth's axis through the weight of deep water"
+        "Changing the tilt of Earth's axis through the weight of deep water"
       ],
       "c": 2,
       "e": "AMOC transports ~1.3 PW of heat to the North Atlantic; its slowdown has caused major regional coolings."
@@ -417,9 +417,9 @@ QDB_EN[18] = {
       "q": "Atmospheric CO₂ during the Carboniferous was particularly low (~300 ppm) because:",
       "opts": [
         "Land colonization by vast forests massively buried organic carbon",
-        "Carboniferous volcanoes were generally not very active",
-        "The ocean absorbed all of the CO₂ of volcanic origin at that time",
-        "All continents were grouped in a polar region during that period"
+        "Volcanoes released sulfur that reacted with atmospheric carbon",
+        "Warm oceans dissolved more of the CO₂ released by volcanoes",
+        "Continents grouped at the equator halted the weathering of rocks"
       ],
       "c": 0,
       "e": "Massive carbon burial by Carboniferous forests drew down atmospheric CO₂ and favored Gondwanan glaciations."
@@ -446,10 +446,10 @@ QDB_EN[18] = {
       "uid": "en-18-034",
       "q": "The silicon (Si) cycle is coupled to paleoclimate via:",
       "opts": [
-        "Quartz precipitation releases CO₂ to the atmosphere",
-        "Silicate weathering consumes CO₂ over long timescales",
-        "Direct mantle degassing of silica in gaseous form",
-        "The precipitation of cherts in deep sedimentary basins"
+        "Quartz precipitation, which releases CO₂ to the atmosphere",
+        "Silicate weathering, which consumes CO₂ over long timescales",
+        "Mantle degassing, which releases silica in gaseous form",
+        "Chert dissolution, which acidifies the waters of deep basins"
       ],
       "c": 1,
       "e": "Silicate weathering (CaSiO₃ + CO₂ → CaCO₃ + SiO₂) is the main geological thermostat over >10⁶ years (the Urey-Walker cycle)."
@@ -516,12 +516,12 @@ QDB_EN[18] = {
     },
     {
       "uid": "en-18-055",
-      "q": "A \"transfer function\" based on foraminifera or diatom assemblages allows:",
+      "q": "A \"transfer function\" based on foraminifera or diatom assemblages is used to:",
       "opts": [
-        "Direct dating of the sedimentary sample analyzed by isotopic counting",
-        "Measurement of the salinity of interstitial water trapped in the sediment",
+        "Date a sediment sample",
+        "Measure the salinity of pore water",
         "Estimate a past surface temperature",
-        "Determination of the exact depth of the ocean coring site"
+        "Locate an ocean coring site"
       ],
       "c": 2,
       "e": "By statistically calibrating the composition of modern assemblages against known surface temperatures, past SST can be estimated from fossil assemblages."
@@ -828,7 +828,7 @@ QDB_EN[18] = {
       "opts": [
         "Their size increases steadily with the depth of the lake",
         "Their species assemblages are calibrated to water temperature",
-        "Their average size increases proportionally with climate warming",
+        "Their segment number increases with the age of the lake",
         "Their fossil color varies with summer sunshine duration"
       ],
       "c": 1,
@@ -910,11 +910,11 @@ QDB_EN[18] = {
       "lvl": 0,
       "idx": 32,
       "uid": "en-18-033",
-      "q": "Paleoclimate modeling of the Cretaceous (~100 Ma) is difficult because:",
+      "q": "A major challenge in modeling the Cretaceous climate (~100 Ma) is:",
       "opts": [
-        "Sedimentary data available for the Cretaceous are too scarce",
-        "The Cretaceous magnetic field, permanently reversed, disturbs the simulations",
-        "Cretaceous continental paleogeography remains largely unknown",
+        "Finding Cretaceous marine sediments on the continents",
+        "Including the reversed magnetic field",
+        "Locating the continents of the period",
         "Reproducing warm poles and small thermal gradients"
       ],
       "c": 3,
@@ -967,12 +967,12 @@ QDB_EN[18] = {
     },
     {
       "uid": "en-18-071",
-      "q": "The major advantage of clumped isotope thermometry (Δ47) over conventional carbonate δ¹⁸O is that it:",
+      "q": "The major advantage of clumped isotope thermometry (Δ47) over conventional carbonate δ¹⁸O is that it provides:",
       "opts": [
         "A temperature independent of the δ¹⁸O of the water",
-        "Provide a numerical age independent of reservoir correction",
-        "Gives the water salinity from a tiny amount of carbonate",
-        "Measures the atmospheric pressure at the time of precipitation"
+        "A numerical age independent of the reservoir correction",
+        "The water salinity from a tiny amount of carbonate",
+        "The atmospheric pressure at the time of precipitation"
       ],
       "c": 0,
       "e": "Δ47 measures the abundance of bonds between heavy isotopes (¹³C-¹⁸O) in the crystal lattice, a phenomenon that depends solely on temperature, without needing to know the δ¹⁸O of the source water."

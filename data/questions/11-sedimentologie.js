@@ -4,9 +4,9 @@ QDB[11] = {
       "uid": "fr-11-001",
       "q": "La granulométrie des sédiments clastiques est classée selon :",
       "opts": [
-        "L'échelle de Mohs, qui classe en réalité la dureté relative des minéraux, non leur taille",
-        "La classification de Folk, fondée sur la composition en quartz, feldspaths et lithoclastes",
-        "La classification de Dunham, qui décrit la texture des roches carbonatées et non détritiques",
+        "L’échelle de Mohs : talc, gypse, calcite, puis minéraux plus durs",
+        "La classification de Folk : quartz, feldspath, puis lithoclastes",
+        "La classification de Dunham : mudstone, wackestone, puis grainstone",
         "L’échelle de Wentworth : argile, limon, sable, puis graviers au sens large"
       ],
       "c": 3,
@@ -42,8 +42,8 @@ QDB[11] = {
       "opts": [
         "La plaine deltaïque, le front deltaïque et le prodelta",
         "L’avant-plage, la plage et la dune littorale",
-        "Talus continental, pied de talus et plaine abyssale",
-        "Tidal flat, lagune et récif, environnements caractéristiques d'une plateforme carbonatée à marée"
+        "Le talus continental, le glacis et la plaine abyssale",
+        "L’estran, la lagune et le récif barrière"
       ],
       "c": 0,
       "e": "Le prodelta (zone la plus distale) reçoit les sédiments les plus fins ; le delta front est actif ; la plaine deltaïque est subaérienne. Précision : La plaine deltaïque (delta plain), le front deltaïque (delta front) et le prodelta."
@@ -138,10 +138,10 @@ QDB[11] = {
       "uid": "fr-11-006",
       "q": "Les turbidites (séquences de Bouma) se déposent dans :",
       "opts": [
-        "Les deltas fluviaux en eau peu profonde, où domine le charriage plutôt que la turbidité",
+        "Les deltas en eau peu profonde par des courants de marée alternatifs",
         "Les bassins profonds par des courants turbides depuis le talus continental",
-        "Les récifs coralliens, bâtis par des organismes constructeurs en eau chaude et peu profonde",
-        "Les plaines alluviales continentales, façonnées par la migration latérale des chenaux fluviatiles"
+        "Les récifs coralliens par la croissance d'organismes constructeurs",
+        "Les plaines alluviales par la migration latérale des chenaux fluviatiles"
       ],
       "c": 1,
       "e": "La séquence de Bouma (Ta–Te) décrit le dépôt granoclassé d'un courant turbide décélérant dans les bassins profonds."
@@ -177,7 +177,7 @@ QDB[11] = {
         "La précipitation directe de silice d'origine volcanique dissoute dans les eaux de bassin",
         "La compaction progressive d'argiles déjà riches en silice détritique fine",
         "La dissolution puis reprécipitation de la silice de tests siliceux",
-        "La transformation diagénétique de carbonates préexistants par substitution silice-calcite"
+        "La recristallisation métamorphique de grès quartzeux à haute pression"
       ],
       "c": 2,
       "e": "La silice amorphe (opale-A) des radiolaires se transforme en opale-CT puis en quartz microcristallin lors de l'enfouissement. Précision : La dissolution puis reprécipitation de la silice de tests siliceux (radiolaires, diatomées)."
@@ -213,7 +213,7 @@ QDB[11] = {
         "Une pente douce au vent et une pente raide sous le vent",
         "Une pente raide au vent et une pente douce sous le vent",
         "Deux pentes identiques, symétriques de part et d'autre de la crête",
-        "Deux pentes douces de même inclinaison"
+        "Une pente nulle au vent et une pente douce sous le vent"
       ],
       "c": 0,
       "e": "Le vent érode et transporte le sable sur la pente douce au vent ; le sédiment s'accumule puis avalanche sur la pente raide sous le vent (angle de repos ~30-34°), ce qui fait migrer progressivement la dune."
@@ -294,10 +294,10 @@ QDB[11] = {
       "uid": "fr-11-027",
       "q": "La perméabilité d'un grès à matrice argileuse est fortement réduite car :",
       "opts": [
-        "La cimentation siliceuse tardive, qui au contraire augmente généralement la porosité totale du grès",
-        "La compaction mécanique progressive, qui accroît en réalité la perméabilité en resserrant les grains",
+        "Des grains de quartz bien triés écartent les pores-gorges et ralentissent les fluides",
+        "Des fractures ouvertes court-circuitent les pores et dispersent les fluides dans la roche",
         "Des argiles intergranulaires obstruent les pores-gorges malgré une porosité apparente correcte",
-        "La chute de la pression de fluide interstitiel, qui réduit la porosité sans affecter les chemins d'écoulement"
+        "Des feldspaths dissous élargissent les pores-gorges et font chuter la pression des fluides"
       ],
       "c": 2,
       "e": "L'illite en fibres peut réduire la perméabilité de plusieurs ordres de grandeur même avec 15–20% de porosité totale. Précision : Des argiles intergranulaires (illite fibreuse) obstruent les pores-gorges malgré une porosité apparente correcte."
@@ -344,8 +344,8 @@ QDB[11] = {
       "uid": "fr-11-011",
       "q": "Quelle morphologie est typique d’un delta dominé par les vagues ?",
       "opts": [
-        "Des distributaires multiples en éventail, typiques des deltas dominés par les apports fluviatiles",
-        "Des dépôts de marée organisés en prismes tidaux, caractéristiques des deltas dominés par la marée",
+        "Des distributaires multiples en éventail, bordés de levées avançant loin vers le large",
+        "Des barres allongées perpendiculaires au rivage, séparées par des chenaux évasés",
         "Des morphologies progradantes avec barres littorales et dépôts parallèles au rivage",
         "Des lobes turbiditiques en eau profonde, alimentés par des chenaux au-delà du talus continental"
       ],
@@ -488,9 +488,9 @@ QDB[11] = {
       "uid": "fr-11-041",
       "q": "La loi de Stokes décrit la vitesse de chute d'une particule sphérique par :",
       "opts": [
-        "V = g × r × ρs, une relation linéaire simplifiée ignorant la viscosité du fluide",
-        "V = r × µ / ρf, une expression incorrecte mêlant rayon et viscosité sans le terme de gravité",
-        "V = g × (ρs−ρf) / µ, une relation qui omet la dépendance au carré du rayon de la particule",
+        "V = 2r(ρs−ρf) / 9gµ, soit une vitesse proportionnelle au rayon de la particule",
+        "V = 2r²µ / 9g(ρs−ρf), soit une vitesse proportionnelle à la viscosité du fluide",
+        "V = 2g(ρs−ρf) / 9r²µ, soit une vitesse inverse du carré du rayon de la particule",
         "V = 2r²g(ρs−ρf) / 9µ, soit une vitesse proportionnelle au carré du rayon de la particule"
       ],
       "c": 3,
@@ -501,9 +501,9 @@ QDB[11] = {
       "q": "La diagenèse éogénétique se distingue de la mésogénèse par :",
       "opts": [
         "Une diagenèse superficielle précoce, distincte de celle d’enfouissement",
-        "La mésogénèse est plus récente dans le temps géologique que l'éogénèse",
+        "Une diagenèse tardive, après remontée vers la surface",
         "Une diagenèse profonde et chaude, antérieure à celle de surface",
-        "La mésogénèse opère précisément à l'interface eau-sédiment, dès les tout premiers centimètres"
+        "Une diagenèse à fusion partielle, au-delà de 600 °C"
       ],
       "c": 0,
       "e": "Éogénèse : 0–2 km, eaux météoriques, dissolution aragonite → calcite. Mésogénèse : >2 km, compaction avancée, silice/carbonates."
@@ -588,7 +588,7 @@ QDB[11] = {
       "opts": [
         "En un granoclassement croissant vers le sommet (coarsening-upward), des argiles basales au gravier sommital",
         "En un granoclassement décroissant vers le sommet (fining-upward), du gravier basal aux argiles sommitales",
-        "En un granoclassement croissant vers le sommet (coarsening-upward), des argiles basales au sable grossier sommital",
+        "En une granulométrie uniforme de la base au sommet, des sables fins sans litage ni variation de taille",
         "En une alternance régulière de sables et de graviers (rythmique), sans tendance de la base au sommet"
       ],
       "c": 1,
@@ -601,7 +601,7 @@ QDB[11] = {
         "Le taux de création d'accommodation excède l'apport sédimentaire, chaque paraséquence reculant vers le continent",
         "Le taux d’apport sédimentaire excède la création d’accommodation, chaque paraséquence avançant vers le bassin",
         "L'accommodation et l'apport sédimentaire restent rigoureusement égaux et constants tout au long du temps",
-        "L’apport sédimentaire excède la création d’accommodation, chaque paraséquence avançant vers le bassin"
+        "L’apport sédimentaire cesse et le niveau marin chute, chaque paraséquence descendant la pente"
       ],
       "c": 0,
       "e": "Un empilement rétrogradant traduit un rapport accommodation/apport supérieur à 1 (typique du TST) : la ligne de rivage recule vers le continent et chaque paraséquence se dépose en position plus interne que la précédente."
@@ -624,7 +624,7 @@ QDB[11] = {
       "opts": [
         "Des couches parallèles de part et d’autre d’une surface d’érosion",
         "Des orientations différentes des couches de part et d’autre de la surface",
-        "Une paraconformité implique un épisode de magmatisme associé, contrairement à la discordance angulaire",
+        "Une intrusion magmatique mise en place le long de la surface",
         "Des fossiles identiques de part et d’autre de la surface"
       ],
       "c": 1,
@@ -707,7 +707,7 @@ QDB[11] = {
       "q": "La subsidence thermique d'un bassin passif post-rift suit :",
       "opts": [
         "Une loi linéaire du temps, la subsidence progressant à taux constant sur toute la durée du bassin",
-        "Une loi exponentielle décroissante, dominée par la relaxation rapide des contraintes tectoniques",
+        "Une loi périodique, la subsidence s'inversant à chaque cycle du niveau marin mondial",
         "Une loi logarithmique, reflétant un ralentissement progressif indépendant du refroidissement crustal",
         "Une relaxation thermique vers une subsidence limite, souvent décrite par des termes exponentiels"
       ],
@@ -924,10 +924,10 @@ QDB[11] = {
       "uid": "fr-11-077",
       "q": "Le paradoxe Faint Young Sun en sédimentologie du Précambrien pose que :",
       "opts": [
-        "Le Soleil primitif était en réalité plus chaud qu'aujourd'hui, expliquant la présence d'eau liquide",
-        "Les archives sédimentaires précambriennes n'existent tout simplement pas avant 2,5 milliards d'années",
-        "De la glace épaisse sous un Soleil plus lumineux",
-        "De l’eau liquide sous un Soleil moins lumineux"
+        "Le Soleil primitif était plus chaud, d'où la présence d'eau liquide",
+        "Les archives sédimentaires manquent avant 2,5 milliards d'années",
+        "Il existait une glace épaisse malgré un Soleil plus lumineux",
+        "Il existait de l’eau liquide malgré un Soleil moins lumineux"
       ],
       "c": 3,
       "e": "Des teneurs élevées en gaz à effet de serre (CO₂, CH₄) sont l'explication la plus courante. La pression de l'atmosphère archéenne reste mal connue."

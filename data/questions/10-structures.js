@@ -5,9 +5,9 @@ QDB[10] = {
       "q": "Une faille normale est caractérisée par :",
       "opts": [
         "Le toit (hanging wall) descend par rapport au mur (footwall) : régime extensif",
-        "Le toit monte par rapport au mur (footwall) : c'est le mouvement d'une faille inverse compressive",
+        "Le mur (footwall) descend par rapport au toit (hanging wall) : régime compressif",
         "Le toit (hanging wall) monte par rapport au mur (footwall) : régime compressif",
-        "Le mouvement est purement horizontal (décrochement dextre ou senestre) : faille transformante"
+        "Les deux compartiments coulissent horizontalement l'un contre l'autre : régime décrochant"
       ],
       "c": 0,
       "e": "Faille normale : mouvement extensif, le compartiment sus-jacent (hanging wall) descend par rapport au footwall."
@@ -16,10 +16,10 @@ QDB[10] = {
       "uid": "fr-10-002",
       "q": "Un pli anticlinal est un pli dans lequel :",
       "opts": [
-        "Les couches les plus jeunes sont au cœur : c'est la définition d'un synclinal, non d'un anticlinal",
+        "Les flancs contiennent les couches les plus anciennes",
         "Le cœur contient les couches les plus anciennes",
         "Le cœur contient les couches les plus récentes",
-        "Les couches plongent vers le centre : c'est un synclinal, dont le cœur contient les couches récentes"
+        "Les couches plongent vers le centre de la structure"
       ],
       "c": 1,
       "e": "Anticlinal décrit l’âge relatif des couches. Une géométrie convexe vers le haut est un antiforme ; les deux notions peuvent diverger en série renversée."
@@ -40,9 +40,9 @@ QDB[10] = {
       "uid": "fr-10-004",
       "q": "Le pendage d'une couche est :",
       "opts": [
-        "L'orientation horizontale de la couche (direction ou strike) : azimut de la ligne d'intersection avec l'horizontale",
+        "L'azimut de la ligne d'intersection entre le plan de la couche et l'horizontale, mesuré depuis le nord",
         "L'épaisseur stratigraphique vraie, mesurée perpendiculairement aux surfaces limites de la couche",
-        "La direction (strike) de la couche : azimut de la ligne d'intersection du plan avec l'horizontale",
+        "L'inclinaison du versant sur lequel affleure la couche, mesurée depuis la crête du relief",
         "L'inclinaison maximale par rapport à l'horizontale, mesurée perpendiculairement à la direction de couche"
       ],
       "c": 3,
@@ -100,7 +100,7 @@ QDB[10] = {
       "uid": "fr-10-009",
       "q": "La déformation ductile se produit à :",
       "opts": [
-        "Faible T (< 200°C) et P faible : déformation fragile avec fractures, failles et cataclasites",
+        "Faible T et P élevée, avec ouverture de fractures",
         "Basse T et P, avec rupture nette le long de plans de faille",
         "Haute T et P, avec écoulement sans rupture macroscopique",
         "Haute vitesse de déformation, avec broyage des grains à froid"
@@ -136,7 +136,7 @@ QDB[10] = {
       "uid": "fr-10-012",
       "q": "Un pli anticlinal est défini par :",
       "opts": [
-        "Une courbure convexe vers le bas des couches, avec les plus jeunes au cœur (synclinal)",
+        "Une courbure convexe vers le bas des couches, les plus jeunes se trouvant au cœur",
         "Des couches horizontales, non affectées par la déformation tectonique",
         "Des couches redressées à la verticale, sans courbure ni fermeture périclinale",
         "Une courbure convexe vers le haut des couches, les plus anciennes se trouvant au cœur"
@@ -196,9 +196,9 @@ QDB[10] = {
       "uid": "fr-10-017",
       "q": "Une zone de cisaillement ductile se distingue d'une faille fragile par :",
       "opts": [
-        "Une surface de rupture nette et plane, typique des failles fragiles superficielles",
-        "La présence de cataclasite, une roche broyée caractéristique de la déformation fragile",
-        "L'absence totale de déformation visible dans les roches encaissantes environnantes",
+        "Une surface de rupture nette et plane",
+        "Une roche broyée en éclats anguleux",
+        "Une série de fentes ouvertes",
         "Une déformation répartie dans une bande"
       ],
       "c": 3,
@@ -248,7 +248,7 @@ QDB[10] = {
       "opts": [
         "L’âge du plan et sa profondeur avec le rejet cumulé",
         "La direction du plan et son inclinaison avec le sens de pendage",
-        "L’épaisseur du plan et sa longueur avec sa couleur",
+        "L’épaisseur du plan et sa longueur avec sa rugosité",
         "La nature du minéral de remplissage observé dans le plan de faille"
       ],
       "c": 1,
@@ -294,8 +294,8 @@ QDB[10] = {
       "uid": "fr-10-025",
       "q": "La terminologie des éléments d'un pli comprend :",
       "opts": [
-        "Le cœur, les lèvres et la surface de glissement, termes réservés aux failles",
-        "Le toit, le mur et la brèche de faille, termes propres aux structures cassantes",
+        "L’azimut du plan, la foliation, la linéation, la mylonite et la veine",
+        "Le compartiment, le regard, la brèche, la strie et le crochon",
         "Le toit, le mur, le miroir de faille, le rejet et la zone broyée",
         "La charnière, les flancs, l'axe du pli, le plan axial et le plongement de l'axe"
       ],
@@ -392,10 +392,10 @@ QDB[10] = {
       "uid": "fr-10-033",
       "q": "Dans le plissement par flexural slip, comment les bancs accommodent-ils leur déplacement relatif ?",
       "opts": [
-        "La puissance apparente des couches constante mais modifie leur puissance vraie par étirement différentiel",
+        "Par étirement homogène de chaque banc dans l'axe du pli",
         "Par glissement relatif le long des plans de stratification",
-        "L'épaisseur apparente des couches, mesurée dans la direction de raccourcissement maximum du pli",
-        "La forme en profil elliptique parfait de tous les niveaux compétents et incompétents du pli"
+        "Par fusion partielle des bancs dans la zone de charnière",
+        "Par rotation rigide du pli autour de son plan axial"
       ],
       "c": 1,
       "e": "Le plissement par flexural slip implique des déplacements entre bancs, principalement le long des surfaces de stratification."
@@ -612,7 +612,7 @@ QDB[10] = {
       "uid": "fr-10-051",
       "q": "La théorie des zones de cisaillement ductile (Ramsay & Graham 1970) prédit pour un cisaillement simple :",
       "opts": [
-        "Une rotation des marqueurs en dehors de la foliation : les objets initialement quelconques convergent vers le plan de cisaillement",
+        "Une rotation progressive des marqueurs vers la normale au plan de cisaillement",
         "Un épaississement perpendiculaire au plan de cisaillement compensant le raccourcissement latéral",
         "Une rotation progressive des marqueurs vers le plan de cisaillement et une extension de l'axe X sans limite",
         "Une déformation coaxiale avec les mêmes axes principaux de déformation finie et de déformation vitesse"
@@ -627,7 +627,7 @@ QDB[10] = {
         "La loi de Coulomb avec cohésion résiduelle nulle : τ = σn × tan(φr), valable pour les argiles surconsolidées",
         "La loi newtonienne : τ = η × ε̇ (fluage linéaire), typique de la diffusion pure dans l'asthénosphère",
         "La loi de Weertman (fluage par dislocations) : ε̇ = A × σⁿ × exp(-Q/RT), avec n ≈ 3 à 4,5 pour l'olivine",
-        "La loi de Dorn (plasticité à basse température) : ε̇ = A × exp[-Q/RT × (1-(σ/σp)^p)], dominante à fort σ et T faible"
+        "La loi de Byerlee : τ ≈ 0,85 × σn, valable pour le frottement des roches à faible contrainte normale"
       ],
       "c": 2,
       "e": "Fluage par dislocations (Weertman) : ε̇ = A×(σ/μ)^n×exp(-Q/RT). Olivine : n ≈ 3-4.5, Q = 400-530 kJ/mol."
@@ -697,7 +697,7 @@ QDB[10] = {
       "q": "L'indicateur de paléocontraintes par macles de la calcite (twinning calcite paléopiezometry) mesure :",
       "opts": [
         "La pression de fluide dans les veines de calcite lors de leur précipitation dans les fractures ouvertes",
-        "Des contraintes sur les paléocontraintes, à partir de modèles et calibrations des macles",
+        "Les paléocontraintes différentielles, estimées à partir de modèles et de calibrations des macles",
         "La température de déformation par la cinétique de maclage, plus lente à basse T° en dessous de 150°C",
         "L'âge absolu de la déformation par la réinitialisation thermochronologique liée à la déformation par maclage"
       ],

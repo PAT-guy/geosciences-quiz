@@ -52,4 +52,10 @@ La bonne réponse et l'explication de toutes les questions à choix multiples de
 
 Cinquante-huit questions qui en répétaient une autre (30 en français, 28 en anglais) ont été remplacées, avec un nouvel identifiant. Les énoncés qui parlaient de « paradoxe » sans en décrire un ont été reformulés. Quelques questions où la bonne réponse se reconnaissait à sa tournure grammaticale ont été réécrites.
 
-Dix corrections ont été confrontées à une source, citée sous l'explication (dix-neuf explications, les deux langues comprises), le plus souvent par des extraits de recherche. Les autres reposent sur une relecture sans source et n'ont pas été validées par un géologue. Les distracteurs de ces quinze thèmes n'ont pas été relus un par un.
+Dix corrections ont été confrontées à une source, citée sous l'explication (dix-neuf explications, les deux langues comprises), le plus souvent par des extraits de recherche. Les autres reposent sur une relecture sans source et n'ont pas été validées par un géologue. Les distracteurs, laissés de côté à ce stade, ont été relus ensuite (section suivante).
+
+## Relecture des distracteurs des quinze thèmes (décembre 2026)
+
+Tous les choix faux des mêmes quinze thèmes ont été lus dans les deux langues. Ont été réécrits ceux qui étaient justes ou défendables, ceux qui répétaient un autre choix, ceux qui n'avaient pas de rapport avec la question et ceux dont la tournure ou le format isolait la bonne réponse. Exemples de choix comptés faux alors qu'ils étaient défendables : le refroidissement climatique dû aux grandes provinces magmatiques, l'impact géant comme origine de Phobos et Deimos, la silicification des carbonates comme origine de cherts, les logiciels généralistes capables de tracer un log stratigraphique et les forages océaniques qui montrent l'âge croissant du plancher.
+
+Les identifiants des questions n'ont pas changé. Ces réécritures ne s'appuient sur aucune source citée et n'ont pas été validées par un géologue.

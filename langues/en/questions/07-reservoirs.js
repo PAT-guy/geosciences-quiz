@@ -22,10 +22,10 @@ QDB_EN[7] = {
       "uid": "en-07-002",
       "q": "Permeability is measured in:",
       "opts": [
-        "Percent: a dimensionless unit used for porosity φ, not for permeability",
+        "Percent, or fraction: 1% ≈ 10⁻² of total rock volume",
         "Square metres in SI, or darcys: 1 D ≈ 9.869 × 10⁻¹³ m²",
-        "Meters: a length unit, used for permeability in SI, far too large",
-        "Pascals: a pressure unit, not a permeability unit"
+        "Meters in SI, or feet: 1 ft ≈ 0.305 m of rock crossed",
+        "Pascals in SI, or bars: 1 bar = 10⁵ Pa of fluid pressure"
       ],
       "c": 1,
       "e": "1 darcy = the flow rate of 1 cm³/s of a 1 cP fluid under a gradient of 1 atm/cm through 1 cm². In SI units: 1 D ≈ 9.87×10⁻¹³ m²."
@@ -52,9 +52,9 @@ QDB_EN[7] = {
       "uid": "en-07-004",
       "q": "A conventional reservoir generally has a permeability:",
       "opts": [
-        "Below 0.001 md, a value typical of shale-type reservoirs",
-        "Between 0.001 and 0.1 md, the range typical of so-called tight reservoirs",
-        "Above 10,000 md, an extreme value rarely observed in reservoirs",
+        "Often on the order of nanodarcys, before hydraulic stimulation",
+        "Often on the order of microdarcys, before hydraulic stimulation",
+        "Often above 10,000 millidarcys, including at great burial depth",
         "Often on the order of millidarcys or higher, without a universal cutoff"
       ],
       "c": 3,
@@ -98,9 +98,9 @@ QDB_EN[7] = {
       "q": "The Dunham classification for carbonates is based on:",
       "opts": [
         "The content of authigenic silica precipitated within the carbonate matrix",
-        "The mineralogy (aragonite, high-Mg or low-Mg calcite), a criterion used in the Folk classification",
+        "The mineralogy: aragonite, high-magnesium calcite or low-magnesium calcite",
         "The texture: grain-supported or mud-supported, and the presence or absence of mud",
-        "The color of the rock (white, gray, brown), a qualitative indicator unrelated to texture"
+        "The color of the rock: white, gray or brown, depending on organic matter"
       ],
       "c": 2,
       "e": "Dunham (1962): mudstone, wackestone, packstone, grainstone, boundstone, based on texture and grain support."
@@ -172,10 +172,10 @@ QDB_EN[7] = {
       "uid": "en-07-012",
       "q": "The permeability of a sandstone reservoir is measured in:",
       "opts": [
-        "Pascal (Pa), a pressure unit mistakenly used for permeability",
-        "m/s, as used for hydraulic conductivity in classical hydrogeology",
+        "In pascals or bars",
+        "In meters per second",
         "In darcies or millidarcies",
-        "%, as for porosity, conflating the two distinct physical quantities"
+        "In percent of the volume"
       ],
       "c": 2,
       "e": "Petroleum reservoirs typically have k > 100 mD (good), 1-100 mD (moderate), or < 1 mD (tight). Shales have k < 0.001 mD."
@@ -326,8 +326,8 @@ QDB_EN[7] = {
       "opts": [
         "Eodiagenesis operates deeper than 5 km",
         "Eodiagenesis follows mesodiagenesis",
-        "The absence of cementation during eodiagenesis",
-        "Eodiagenesis operating close to the surface"
+        "Eodiagenesis operates without cementation",
+        "Eodiagenesis operates close to the surface"
       ],
       "c": 3,
       "e": "Eodiagenesis is early and occurs close to the surface (<2 km, <70°C): early cementation, dissolution, kaolinite formation. Mesodiagenesis is deeper and later (>70°C): chemical compaction, illite, dolomite."
@@ -341,8 +341,8 @@ QDB_EN[7] = {
       "opts": [
         "F = Rw/R₀ = φᵐ/a, ratio of water resistivity to water-saturated formation resistivity",
         "F = R0/Rw = a/φ^m, the ratio of the water-saturated formation resistivity to water resistivity",
-        "F = Rw/Rt: the inverse ratio, used to estimate fluid mobility",
-        "F = φ/k: a dimensionless porosity-permeability ratio (flow index)"
+        "F = Rt/R₀ = 1/Swⁿ, ratio of true resistivity to water-saturated resistivity",
+        "F = k/φ, ratio of permeability to effective porosity of the formation"
       ],
       "c": 1,
       "e": "Formation factor F = R0/Rw = a/φ^m. It measures the increase in resistivity caused by the geometry of the porous medium."
@@ -417,7 +417,7 @@ QDB_EN[7] = {
         "They increase porosity",
         "They reduce permeability",
         "They are impermeable to hydrocarbons",
-        "They increase water saturation"
+        "They dissolve quartz"
       ],
       "c": 1,
       "e": "Kaolinite clogs pores and fibrous illite lines pore walls, reducing their effective radius: illite can reduce permeability by a factor of 10 to 100. Chlorite coatings sometimes help preserve porosity."
@@ -429,10 +429,10 @@ QDB_EN[7] = {
       "uid": "en-07-029",
       "q": "Chlorite grain coating can:",
       "opts": [
-        "Progressively clog the pores and strongly reduce the permeability of the rock",
+        "Speed up silica cementation by promoting authigenic quartz growth at depth",
         "Increase secondary porosity by dissolving detrital quartz grains at the surface",
         "Preserve primary porosity by inhibiting authigenic quartz growth at depth",
-        "Substantially increase the irreducible water saturation held within the pores"
+        "Convert feldspars to smectite and make the rock swell on contact with oil"
       ],
       "c": 2,
       "e": "Chlorite grain coating: the coatings prevent authigenic quartz nucleation → preservation of primary porosity at great depth (>4 km)."
@@ -519,9 +519,9 @@ QDB_EN[7] = {
       "uid": "en-07-035",
       "q": "High-resolution 3D seismic for reservoir characterization is limited by:",
       "opts": [
-        "The bulky size of the seismic equipment deployed at the surface",
-        "The high cost of access and acquisition permits for the survey area",
-        "The maximum investigation depth attainable by the seismic method",
+        "The natural radioactivity of clays, which weakens the reflected signal",
+        "The Earth's magnetic field, which deflects waves at depth",
+        "The investigation depth, limited to a few tens of meters",
         "The limited vertical resolution, too coarse for thin bodies"
       ],
       "c": 3,
@@ -613,8 +613,8 @@ QDB_EN[7] = {
       "opts": [
         "Hysteresis caused by grain compaction and thermal expansion of the reservoir fluids",
         "The hysteresis caused by rock wettability and the complex geometry of the pore network",
-        "The viscosity of the in-place fluids, which controls mobility but not the shape of the Pc curves",
-        "The compressibility of the dry rock (cm = 1/M_dry)"
+        "Hysteresis caused by fluid temperature and injection rate during the test",
+        "Hysteresis caused by grain dissolution and formation-water salinity"
       ],
       "c": 1,
       "e": "Pc hysteresis: drainage → Swi (irreducible water), imbibition → Sor (residual oil). The gap between the curves reflects fluid trapping."
@@ -715,7 +715,7 @@ QDB_EN[7] = {
       "opts": [
         "Authigenic kaolinite, formed from illite + quartz at less than 40°C",
         "Early calcite, a cement that preserves porosity by blocking mechanical compaction",
-        "Pore-lining chlorite, which preserves porosity by inhibiting quartz growth",
+        "Swelling smectite, formed by weathering of feldspars at shallow depth",
         "Fibrous illite, formed from kaolinite + potassium feldspar above 130°C"
       ],
       "c": 3,
@@ -848,10 +848,10 @@ QDB_EN[7] = {
       "uid": "en-07-057",
       "q": "Characterization of naturally fractured reservoirs (NFR) uses:",
       "opts": [
-        "Measurements of water pH, salinity, and temperature to describe fractures",
+        "Fluid chemistry, oil density and bubble point to describe fractures",
         "Borehole imaging, seismic data and hydraulic tests to characterize fractures",
         "Grain size, color, and grain age to describe fractures",
-        "Low-resolution 2D seismic, incapable of resolving individual fractures at the reservoir scale"
+        "Regional 2D seismic data and gravity surveys to describe fractures"
       ],
       "c": 1,
       "e": "Naturally fractured reservoirs (NFR) hold a large share of Middle Eastern reserves; their characterization and modeling (dual media) is a major technical challenge."
@@ -925,7 +925,7 @@ QDB_EN[7] = {
       "uid": "en-07-062",
       "q": "The value of Sor (residual oil saturation) after waterflooding is controlled by:",
       "opts": [
-        "Magnetic forces drawing oil toward iron-rich clays after passage of the water front",
+        "Gravity forces drawing oil beneath the lighter water after passage of the water front",
         "Capillary forces (Pc = 2σcosθ/r) trapping oil in the fine pores after passage of the water front",
         "Heat from the injected water, which vaporizes light oil and redeposits it in large pores",
         "Dissolution of oil in the injected water, in proportion to the salinity of the front"
@@ -991,7 +991,7 @@ QDB_EN[7] = {
       "uid": "en-07-084",
       "q": "Two sandstones have the same porosity, but one is a hundred times less permeable. Which difference best explains this?",
       "opts": [
-        "A darker color at outcrop",
+        "A shallower depositional water depth",
         "Much narrower pore throats",
         "An older geological age",
         "A higher grain density"
@@ -1051,7 +1051,7 @@ QDB_EN[7] = {
         "The oil relative permeability endpoint at irreducible water saturation",
         "kro(Swi) = 0: the oil phase does not flow once water saturation exceeds Swi",
         "kro(Swi) = kro_max × (1-Swi): water saturation proportionally reduces the oil phase",
-        "kro(Swi) = exactly 1: relative permeability is normalized to 1 at that end-point by definition"
+        "kro(Swi) = Swi: oil relative permeability equals irreducible water saturation"
       ],
       "c": 0,
       "e": "End-point kro° = kro(Swi) = the maximum value of kro (generally 0.6-0.9, below 1). End-point krw° = krw(1-Sor)."

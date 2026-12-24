@@ -16,10 +16,10 @@ QDB[7] = {
       "uid": "fr-07-002",
       "q": "La perméabilité se mesure en :",
       "opts": [
-        "Le pourcentage : unité sans dimension utilisée pour la porosité φ, non pour la perméabilité",
+        "Le pourcentage, ou la fraction : 1 % ≈ 10⁻² du volume total de roche",
         "Le mètre carré en SI, ou le darcy : 1 D ≈ 9,869 × 10⁻¹³ m²",
-        "Les mètres : unité de longueur, utilisée pour la perméabilité en SI, trop grande",
-        "Les Pascals : unité de pression, non de perméabilité"
+        "Le mètre en SI, ou le pied : 1 pied ≈ 0,305 m de roche traversée",
+        "Le pascal en SI, ou le bar : 1 bar = 10⁵ Pa de pression de fluide"
       ],
       "c": 1,
       "e": "1 Darcy = débit de 1 cm³/s d'un fluide de 1 cP sous gradient de 1 atm/cm dans 1 cm². En SI : 1 D ≈ 9,87×10⁻¹³ m²."
@@ -40,9 +40,9 @@ QDB[7] = {
       "uid": "fr-07-004",
       "q": "Un réservoir conventionnel a généralement une perméabilité :",
       "opts": [
-        "Moins de 0,001 md, valeur typique des réservoirs de type shale",
-        "Entre 0,001 et 0,1 md, gamme des réservoirs dits tight",
-        "Plus de 10 000 md, valeur extrême rarement observée en réservoir",
+        "Souvent de l’ordre du nanodarcy, sans stimulation nécessaire",
+        "Souvent de l’ordre du microdarcy, sans stimulation nécessaire",
+        "Souvent supérieure à 10 000 millidarcys, même en profondeur",
         "Souvent de l’ordre du millidarcy ou davantage, sans seuil universel"
       ],
       "c": 3,
@@ -77,9 +77,9 @@ QDB[7] = {
       "q": "La classification de Dunham pour les carbonates est basée sur :",
       "opts": [
         "La teneur en silice authigène précipitée au sein de la matrice carbonatée",
-        "La minéralogie (aragonite, calcite haute-Mg ou basse-Mg), critère de la classification de Folk",
+        "La minéralogie : aragonite, calcite magnésienne ou calcite pauvre en magnésium",
         "La texture : support par les grains ou par la boue, présence ou absence de boue",
-        "La couleur de la roche (blanc, gris, brun), indicateur qualitatif sans lien avec la texture"
+        "La couleur de la roche : blanc, gris ou brun, selon la matière organique"
       ],
       "c": 2,
       "e": "Dunham (1962) : mudstone, wackestone, packstone, grainstone, boundstone selon la texture et le support."
@@ -136,10 +136,10 @@ QDB[7] = {
       "uid": "fr-07-012",
       "q": "La perméabilité d'un réservoir gréseux est mesurée en :",
       "opts": [
-        "Pascal (Pa), unité de pression utilisée à tort pour la perméabilité",
-        "m/s, comme pour la conductivité hydraulique en hydrogéologie classique",
+        "En pascals ou en bars",
+        "En mètres par seconde",
         "En darcys ou millidarcys",
-        "%, comme pour la porosité, en confondant les deux grandeurs physiques"
+        "En pourcentage du volume"
       ],
       "c": 2,
       "e": "Les réservoirs pétroliers ont typiquement k > 100 mD (bon), 1–100 mD (moyen) ou < 1 mD (tight). Les shales ont k < 0,001 mD."
@@ -260,8 +260,8 @@ QDB[7] = {
       "opts": [
         "L’éodiagenèse opère à plus de 5 km",
         "L’éodiagenèse suit la mésodiagenèse",
-        "L'absence de cimentation en éodiagénèse",
-        "L'éodiagénèse opère proches de la surface"
+        "L’éodiagenèse opère sans cimentation",
+        "L’éodiagenèse opère près de la surface"
       ],
       "c": 3,
       "e": "L'éodiagénèse est précoce et proche de la surface (<2 km, <70°C) : cimentation précoce, dissolution, formation de kaolinite. La mésodiagénèse est plus profonde et tardive (>70°C) : compaction chimique, illite, dolomite."
@@ -272,7 +272,7 @@ QDB[7] = {
       "opts": [
         "F = Rw/R₀ = φᵐ/a, rapport résistivité eau sur résistivité formation eau-saturée",
         "F = R₀/Rw = a/φᵐ, rapport résistivité formation eau-saturée sur résistivité eau",
-        "F = Rw/Rt : inverse, utilisé pour estimer la mobilité des fluides",
+        "F = Rt/R₀ = 1/Sʷ, rapport résistivité vraie sur résistivité eau-saturée",
         "F = φ/k : rapport porosité-perméabilité sans dimension (index de flux)"
       ],
       "c": 1,
@@ -333,7 +333,7 @@ QDB[7] = {
         "Elles augmentent la porosité",
         "Elles réduisent la perméabilité",
         "Elles sont imperméables aux HC",
-        "Elles augmentent la saturation en eau"
+        "Elles dissolvent le quartz"
       ],
       "c": 1,
       "e": "La kaolinite bouche les pores et l'illite (fibreuse) tapisse les pores en réduisant leur rayon effectif : l'illite peut réduire la perméabilité de 10 à 100×. La chlorite en revêtement est parfois préservatrice de la porosité."
@@ -342,10 +342,10 @@ QDB[7] = {
       "uid": "fr-07-029",
       "q": "Le grain coating de chlorite peut :",
       "opts": [
-        "Boucher progressivement les pores et réduire fortement la perméabilité de la roche",
+        "Accélérer la cimentation siliceuse en favorisant la croissance du quartz en profondeur",
         "Accroître la porosité secondaire en dissolvant les grains de quartz détritique en surface",
         "Préserver la porosité primaire en inhibant la croissance du quartz authigène en profondeur",
-        "Augmenter sensiblement la saturation en eau irréductible retenue dans les pores"
+        "Transformer les feldspaths en smectite et faire gonfler la roche au contact de l’huile"
       ],
       "c": 2,
       "e": "Grain coating chlorite : les revêtements empêchent la nucléation du quartz authigène → préservation de la porosité primaire à grande profondeur (>4 km)."
@@ -414,9 +414,9 @@ QDB[7] = {
       "uid": "fr-07-035",
       "q": "La sismique 3D haute résolution pour la caractérisation de réservoir est limitée par :",
       "opts": [
-        "La taille encombrante des équipements sismiques déployés en surface du terrain",
-        "Le coût élevé des permis d'accès et d'acquisition sur le terrain d'étude",
-        "La profondeur maximale d'investigation atteignable par la méthode sismique",
+        "La radioactivité des argiles, qui atténue le signal réfléchi",
+        "Le champ magnétique terrestre, qui dévie les ondes en profondeur",
+        "La profondeur d'investigation, restreinte à quelques dizaines de mètres",
         "La résolution verticale limitée, trop grossière pour les corps fins"
       ],
       "c": 3,
@@ -490,8 +490,8 @@ QDB[7] = {
       "opts": [
         "L’hystérésis due à la compaction des grains et à la dilatation thermique des fluides du réservoir",
         "L'hystérésis due à la mouillabilité de la roche et à la géométrie complexe du réseau de pores",
-        "La viscosité des fluides en place, qui contrôle la mobilité mais pas la forme des courbes Pc",
-        "La compressibilité de la roche sèche (cₘ = 1/M_dry)"
+        "L’hystérésis due à la température des fluides et à la vitesse d’injection pendant l’essai",
+        "L’hystérésis due à la dissolution des grains et à la salinité de l’eau de formation"
       ],
       "c": 1,
       "e": "Hystérésis Pc : drainage → Swi (eau irréductible), imbibition → Sor (huile résiduelle). L'écart reflète le piégeage des fluides."
@@ -658,7 +658,7 @@ QDB[7] = {
       "opts": [
         "L'augmentation de la pression du réservoir, qui repousse mécaniquement les hydrocarbures restants",
         "La réduction directe de la saturation en huile résiduelle par dissolution chimique du pétrole",
-        "Épaississant l’eau injectée pour réduire sa mobilité et améliorer le balayage",
+        "L’épaississement de l’eau injectée, qui réduit sa mobilité et améliore le balayage",
         "La dissolution des paraffines et asphaltènes par un solvant injecté avec l'eau de récupération"
       ],
       "c": 2,
@@ -683,7 +683,7 @@ QDB[7] = {
         "La mesure du pH, la salinité et la température de l’eau pour décrire les fractures",
         "L’imagerie de puits, la sismique et les essais hydrauliques pour décrire les fractures",
         "La granulométrie, la couleur et l’âge des grains pour décrire les fractures",
-        "La sismique 2D basse résolution, incapable de résoudre les fractures individuelles à l'échelle du réservoir"
+        "La sismique 2D régionale et la gravimétrie pour décrire les fractures"
       ],
       "c": 1,
       "e": "Les réservoirs naturellement fracturés (NFR) portent une part importante des réserves du Moyen-Orient ; leur caractérisation et modélisation (dual media) est un défi technique majeur."
@@ -767,7 +767,7 @@ QDB[7] = {
       "q": "Un réservoir à double porosité (Warren-Root) présente sur un graphe pression-log(temps) :",
       "opts": [
         "Une droite de pente unitaire suivie d’une remontée brutale liée à la fermeture du puits",
-        "Un déflection vers le bas dès t=0 indiquant une barrière de pression adjacente au puits",
+        "Une déflexion vers le bas dès t=0 indiquant une barrière de pression adjacente au puits",
         "Deux droites horizontales séparées par un pic lié à l’arrivée d’eau dans la matrice",
         "Deux droites de pente m séparées par une dépression liée au transfert matrice→fracture"
       ],
@@ -781,7 +781,7 @@ QDB[7] = {
         "kro(Swi) = kro_max = kro(Sw=Swi) : valeur maximale de la perméabilité relative huile au point end-point",
         "kro(Swi) = 0 : la phase huile ne s'écoule pas quand la saturation en eau dépasse Swi",
         "kro(Swi) = kro_max × (1-Swi) : la saturation en eau réduit proportionnellement la phase huile",
-        "kro(Swi) = 1 exactement : la perméabilité relative est définie normalisée à 1 au point de sortie"
+        "kro(Swi) = Swi : la perméabilité relative huile égale la saturation en eau résiduelle"
       ],
       "c": 0,
       "e": "End-point kro° = kro(Swi) = valeur max de kro (généralement 0,6-0,9 < 1). End-point krw° = krw(1-Sor)."
@@ -814,7 +814,7 @@ QDB[7] = {
       "uid": "fr-07-068",
       "q": "La valeur de Sor (saturation résiduelle en huile) après waterflooding est contrôlée par :",
       "opts": [
-        "Les forces magnétiques orientant l’huile vers les argiles riches en fer après le passage du front d’eau",
+        "Les forces de gravité entraînant l’huile sous l’eau plus légère après le passage du front d’eau",
         "Les forces capillaires (Pc = 2σcosθ/r) piégeant l'huile dans les pores fins après le passage du front d'eau",
         "La chaleur de l’eau injectée, qui vaporise l’huile légère et la redépose dans les gros pores",
         "La dissolution de l’huile dans l’eau injectée, proportionnelle à la salinité du front"
@@ -937,7 +937,7 @@ QDB[7] = {
       "q": "Le skin de stimulation négatif (S < 0) après fracturation hydraulique correspond à :",
       "opts": [
         "Un dommage résiduel de la zone proche du puits après l'opération de nettoyage (flowback)",
-        "Une colmatage du proppant dans la fracture créant une zone de perméabilité réduite près du puits",
+        "Un colmatage du proppant dans la fracture créant une zone de perméabilité réduite près du puits",
         "Un skin positif résiduel partiellement compensé par la stimulation : S net = S_dommage - S_frac",
         "Une amélioration de la connectivité puits-réservoir : la fracture crée un rayon apparent r_w' >> r_w"
       ],

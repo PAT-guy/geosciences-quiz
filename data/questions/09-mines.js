@@ -88,8 +88,8 @@ QDB[9] = {
       "uid": "fr-09-008",
       "q": "Les résidus miniers (tailings) stockés en parc à résidus présentent des risques de :",
       "opts": [
-        "La hausse de la teneur du minerai et l’épuisement du gisement",
-        "La baisse de la pression atmosphérique et la formation de brouillards",
+        "La surchauffe des résidus et l’explosion des réactifs de flottation",
+        "L’effondrement des galeries et l’inflammation du grisou",
         "La rupture des ouvrages de stockage et la dispersion de contaminants",
         "Des vibrations sismiques induites, comparables à celles des tirs de mine à ciel ouvert"
       ],
@@ -162,7 +162,7 @@ QDB[9] = {
       "uid": "fr-09-014",
       "q": "La conception d'un puits d'extraction souterrain (shaft sinking) doit prendre en compte :",
       "opts": [
-        "La couleur du minerai, l’âge du gisement, le climat et la végétation",
+        "La granulométrie, les collecteurs, le pH et le temps de flottation",
         "La profondeur, le débit d’extraction, les terrains, l’eau et la ventilation",
         "Le prix de vente du métal, la fiscalité, les droits de douane et le fret",
         "L’angle des talus, la largeur des banquettes et la pente des rampes"
@@ -464,9 +464,9 @@ QDB[9] = {
       "uid": "fr-09-039",
       "q": "La stabilité des talus dans une mine à ciel ouvert est évaluée par :",
       "opts": [
-        "La teneur moyenne du minerai et la couleur des roches",
+        "La teneur moyenne du minerai et sa récupération en usine",
         "La nature du minerai exploité et sa teneur, relevées sur chaque gradin de la fosse",
-        "La puissance des engins et la largeur des pneus",
+        "La capacité des engins et la distance au concasseur",
         "La stabilité sous l’effet des forces résistantes, motrices et de l’eau"
       ],
       "c": 3,
@@ -661,9 +661,9 @@ QDB[9] = {
       "q": "Quel intérêt présente le remblai cimenté en pâte (CPB) pour la gestion des résidus miniers ?",
       "opts": [
         "Il transforme les sulfures des résidus en métal pur dans les vides miniers",
-        "Le CPB est nettement plus solide que le béton ordinaire, avec une résistance à la compression supérieure à 40 MPa",
+        "Il augmente la teneur du minerai laissé dans les piliers voisins",
         "Il valorise une partie des résidus de traitement pour remplir les vides miniers",
-        "Le CPB ne nécessite pas de ciment Portland (coûteux) car la réaction pouzzolanique des tailings suffit"
+        "Il évite le recours au ciment grâce au durcissement naturel des résidus"
       ],
       "c": 2,
       "e": "Le remblai cimenté en pâte peut contribuer au soutènement et réduire les besoins de stockage en surface. Il ne supprime pas nécessairement les haldes de stériles ni tous les résidus."
@@ -720,10 +720,10 @@ QDB[9] = {
       "uid": "fr-09-060",
       "q": "L'analyse de sensibilité d'un projet minier évalue l'impact sur la VAN de :",
       "opts": [
-        "Couleur du minerai, altitude du site, âge du gisement et type de végétation",
-        "Ordre des forages, format des rapports, nombre de cartes et échelle des plans",
+        "Âge du gisement, texture du minerai, type d’altération et contexte tectonique",
+        "Nombre de sondages, espacement des coupes, échelle des plans et format des rapports",
         "Hypothèses de prix du métal, coûts d’exploitation, investissements et teneur de coupure",
-        "Nom du gisement, date de découverte, langue du pays et fuseau horaire"
+        "Date de découverte, nombre d’associés, siège social et durée du permis de recherche"
       ],
       "c": 2,
       "e": "La tornado chart (diagramme en tornade) visualise la sensibilité relative de la VAN aux différents paramètres : le prix du métal et les coûts d'exploitation dominent généralement (>50% de la variance)."
@@ -734,7 +734,7 @@ QDB[9] = {
       "opts": [
         "Des capteurs, données et automatismes coordonnés",
         "Des galeries étroites creusées et boisées manuellement",
-        "Des filons sélectionnés selon la couleur du minerai",
+        "Des plans papier mis à jour chaque mois par les géomètres",
         "Des stocks de minerai constitués avant l’étude du marché"
       ],
       "c": 0,
@@ -745,7 +745,7 @@ QDB[9] = {
       "q": "L'empreinte hydrique d'une mine de cuivre en zone aride est critique car :",
       "opts": [
         "L'eau n'est pas nécessaire au traitement des minerais de cuivre, la flottation étant un procédé sec",
-        "L’eau de mer y est plus dense et endommage les broyeurs",
+        "L’eau évaporée concentre le cuivre dans les bassins de décantation",
         "La consommation d'eau par tonne de minerai traité est identique dans toutes les zones climatiques",
         "La demande en eau concurrence d’autres usages dans une région peu arrosée"
       ],
