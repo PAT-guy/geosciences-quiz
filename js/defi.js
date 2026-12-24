@@ -21,7 +21,9 @@ function buildDaily() {
     THEMES[tidToday].name,
   );
   document.getElementById("d-sub").textContent =
-    en ? "10 questions on this theme · Good luck!" : "10 questions sur ce thème · Bonne chance !";
+    en
+      ? "10 questions on the theme of the day. To review what you have studied, use today's session on the home page."
+      : "10 questions sur le thème du jour. Pour revoir ce que tu as étudié, prends la séance du jour sur l'accueil.";
   const streak = state.daily.streak || 0;
   document.getElementById("d-streak").innerHTML =
     svgIcon("flame") +
