@@ -1005,16 +1005,16 @@ QDB[16] = {
       "e": "Les isochrones Sm-Nd peuvent être perturbées par l'altération, le métamorphisme et les biais d'échantillonnage, à interpréter avec précaution en contexte fortement métamorphisé."
     },
     {
-      "uid": "fr-16-080",
-      "q": "Le paradoxe de la composition des MORB versus la composition du manteau primitif indique :",
+      "uid": "fr-16-101",
+      "q": "Deux roches ont le même rapport ¹⁴³Nd/¹⁴⁴Nd actuel mais des âges très différents. Que faut-il faire avant de comparer leurs sources ?",
       "opts": [
-        "Une homogénéité chimique du manteau depuis l’Archéen",
-        "Une hétérogénéité chimique et des réservoirs mantelliques distincts",
-        "Que les MORB sont contaminés par assimilation de la croûte continentale qu'ils traversent",
-        "Une même source pour les MORB et les basaltes d’îles"
+        "Comparer les deux rapports mesurés",
+        "Diviser chaque rapport par la teneur en strontium",
+        "Recalculer le rapport initial de chacune à son âge",
+        "Retenir l'échantillon le plus riche en néodyme"
       ],
-      "c": 1,
-      "e": "L'hétérogénéité du manteau (réservoirs HIMU, EM1, EM2, DMM, FOZO) est cartographiée via les isotopes Sr-Nd-Pb-Hf des basaltes, mémoire du recyclage de la croûte sur des milliards d'années."
+      "c": 2,
+      "e": "Le ¹⁴⁷Sm produit du ¹⁴³Nd au cours du temps. On retire cette part selon l'âge et le rapport Sm/Nd, puis on exprime le résultat en εNd par rapport au réservoir chondritique du même âge."
     }
   ]
 };

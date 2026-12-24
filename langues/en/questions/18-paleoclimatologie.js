@@ -214,7 +214,7 @@ QDB_EN[18] = {
       "lvl": 0,
       "idx": 14,
       "uid": "en-18-015",
-      "q": "The warm Eocene (55–34 Ma) is characterized by:",
+      "q": "The warm Eocene (56–34 Ma) is characterized by:",
       "opts": [
         "A major, sustained glaciation covering all of Antarctica",
         "Low atmospheric CO₂ concentration, below 300 ppm",
@@ -377,7 +377,7 @@ QDB_EN[18] = {
         "Ground freezing releases gases that cool the climate"
       ],
       "c": 2,
-      "e": "CH₄ has a radiative forcing ~80× that of CO₂ over 20 years; its release can trigger an uncontrolled positive feedback."
+      "e": "CH₄ has a radiative forcing ~80× that of CO₂ over 20 years; its release strengthens warming, but studies favor gradual emission over decades."
     },
     {
       "tid": 18,
@@ -407,7 +407,7 @@ QDB_EN[18] = {
         "Jurassic warming that melted Antarctica"
       ],
       "c": 1,
-      "e": "Two major episodes (Sturtian ~710 Ma, Marinoan ~635 Ma) are thought to have seen the ocean completely frozen over."
+      "e": "Two major episodes (Sturtian, about 717 to 660 Ma, then Marinoan, ending about 635 Ma) are thought to have seen the ocean completely frozen over. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10456883"
     },
     {
       "tid": 18,
@@ -455,19 +455,16 @@ QDB_EN[18] = {
       "e": "Silicate weathering (CaSiO₃ + CO₂ → CaCO₃ + SiO₂) is the main geological thermostat over >10⁶ years (the Urey-Walker cycle)."
     },
     {
-      "tid": 18,
-      "lvl": 0,
-      "idx": 39,
-      "uid": "en-18-040",
-      "q": "The Faint Young Sun paradox in paleoclimatology states that:",
+      "uid": "en-18-081",
+      "q": "Why is the air trapped in an ice core younger than the ice around it?",
       "opts": [
-        "Despite a Sun ~30% dimmer 4 Ga ago, liquid water is attested, implying a strong greenhouse effect",
-        "Despite a Sun ~30% brighter 4 Ga ago, permanent ice is attested, implying a weak greenhouse effect",
-        "Despite a Sun hotter than today, cold oceans are attested, implying a reflective atmosphere",
-        "Despite a Sun of present-day brightness, Precambrian sediments are missing from the record"
+        "Air keeps entering the ice until drilling is finished",
+        "Ice ages faster than air under pressure",
+        "Bubbles rise slowly toward the surface of the ice sheet",
+        "Bubbles close only at depth, long after the snow fell"
       ],
-      "c": 0,
-      "e": "High levels of CO₂, CH₄, and N₂ (atmospheric pressure twice today's) would have kept temperatures above 0°C despite the weaker sunlight. Detail: Despite a Sun ~30% dimmer 4 Ga ago, liquid water is attested, implying a strong greenhouse effect (CO₂, CH₄, N₂)."
+      "c": 3,
+      "e": "Air circulates in the firn until the pores close, at about 50 to 120 m. The age gap ranges from a few decades to several thousand years, depending on snow accumulation."
     },
     {
       "uid": "en-18-051",
@@ -793,13 +790,13 @@ QDB_EN[18] = {
       "uid": "en-18-065",
       "q": "The fossil coral terraces of Barbados notably allowed Fairbanks (1989) to reconstruct:",
       "opts": [
-        "The sea-level rise curve since the Last Glacial Maximum, dated by U-Th",
+        "The sea-level rise curve since the Last Glacial Maximum",
         "The chemical composition of the atmosphere during the Cretaceous",
         "The temperature of present-day deep ocean waters",
         "The age of the first coral reefs to appear on Earth"
       ],
       "c": 0,
-      "e": "By U-Th dating successions of corals (Acropora palmata) at different elevations, Fairbanks reconstructed post-LGM deglaciation, including rapid meltwater pulses."
+      "e": "By dating successions of corals (Acropora palmata) at different elevations, Fairbanks reconstructed post-LGM deglaciation, including rapid meltwater pulses. His ¹⁴C ages were later calibrated with U-Th."
     },
     {
       "uid": "en-18-066",
@@ -921,7 +918,7 @@ QDB_EN[18] = {
         "Reproducing warm poles and small thermal gradients"
       ],
       "c": 3,
-      "e": "The Cretaceous pole-equator gradient (~15°C versus ~45°C today) requires additional feedbacks not captured by current models."
+      "e": "The pole-equator temperature gradient was much weaker than today. Better cloud representation narrows the gap between models and proxies without closing it."
     },
     {
       "tid": 18,

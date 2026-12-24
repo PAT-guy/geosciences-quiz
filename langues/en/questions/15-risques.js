@@ -757,16 +757,16 @@ QDB_EN[15] = {
       "e": "Courts increasingly recognize operator liability for induced seismicity; traffic-light protocols attempt to cap maximum magnitudes."
     },
     {
-      "uid": "en-15-060",
-      "q": "The assessment of liquefaction potential using the Seed & Idriss simplified method compares:",
+      "uid": "en-15-080",
+      "q": "Two districts at the same distance from an earthquake suffer very different damage. Which geological factor often explains this?",
       "opts": [
-        "The earthquake-induced cyclic stress ratio to the soil's cyclic resistance ratio from SPT or CPT tests",
-        "Soil grain size to the distance from the epicenter",
-        "The Atterberg liquid limit to the natural water content, both measured in a standard geotechnical laboratory",
-        "The depth of the water table to the height of the building"
+        "The color of the rocks exposed at the surface",
+        "The average elevation of buildings in each district",
+        "Amplification of shaking by soft soils",
+        "The local magnetic polarity of the rocks"
       ],
-      "c": 0,
-      "e": "The simplified method (Seed & Idriss 1971, updated by Youd et al. 2001) compares the induced cyclic stress ratio (CSR) to the soil's cyclic resistance ratio (CRR) estimated from SPT or CPT, to compute a factor of safety against liquefaction."
+      "c": 2,
+      "e": "Loose sediments slow the waves, raise their amplitude and can resonate. In Mexico City in 1985, this effect worsened damage more than 350 km from the epicenter."
     },
     {
       "uid": "en-15-061",
@@ -898,11 +898,11 @@ QDB_EN[15] = {
       "lvl": 0,
       "idx": 29,
       "uid": "en-15-030",
-      "q": "The paradox of the seismic gap in earthquake forecasting lies in:",
+      "q": "The limit of the seismic gap method in earthquake forecasting is that:",
       "opts": [
-        "Seismic silence proves partial melting of the fault",
-        "Seismic silence results from a failure of local networks",
-        "The very definition of a seismic gap enjoys universal scientific consensus among all seismologists",
+        "Seismic silence shows that the fault has become inactive",
+        "Seismic silence signals that a large earthquake is imminent",
+        "Seismic silence gives the date of the next earthquake",
         "Some gaps slip aseismically and will not produce a large earthquake"
       ],
       "c": 3,

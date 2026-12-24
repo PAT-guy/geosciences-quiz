@@ -258,15 +258,15 @@ QDB[19] = {
   "2": [
     {
       "uid": "fr-19-005",
-      "q": "L'eau sur Mars est aujourd'hui présente sous forme de :",
+      "q": "Comment interprète-t-on aujourd'hui les traînées sombres saisonnières (RSL) des pentes martiennes ?",
       "opts": [
-        "Des écoulements granulaires secs sont une explication importante ; une origine par saumures reste débattue",
-        "Un vaste océan liquide permanent recouvrant l'essentiel de l'hémisphère nord de la planète, observé par MRO",
-        "Une vapeur d'eau abondante formant des nuages denses et des précipitations régulières en toute saison sur tout le globe",
-        "Des rivières actives à débit permanent creusant encore aujourd'hui les vallées visibles à la surface martienne actuelle"
+        "Surtout comme des écoulements granulaires secs, une origine par saumures restant débattue",
+        "Comme des coulées de lave basaltique récentes, émises chaque été par de petites fissures",
+        "Comme les traces de pluies saisonnières, observées par la sonde MRO",
+        "Comme des rivières permanentes alimentées par la fonte des calottes polaires"
       ],
       "c": 0,
-      "e": "Les recurring slope lineae ne constituent pas une preuve d’eau liquide actuelle. Des mécanismes secs sont favorisés pour de nombreuses observations."
+      "e": "Ces traînées (recurring slope lineae) ne constituent pas une preuve d’eau liquide actuelle. Des mécanismes secs sont favorisés pour de nombreuses observations. Source : https://www.usgs.gov/publications/granular-flows-recurring-slope-lineae-mars-indicate-a-limited-role-liquid-water"
     },
     {
       "uid": "fr-19-010",
@@ -290,7 +290,7 @@ QDB[19] = {
         "L'érosion éolienne ayant creusé de vastes dépressions circulaires dans la croûte"
       ],
       "c": 2,
-      "e": "Après la formation des grands bassins d'impact, un volcanisme basaltique tardif (~3-3,5 Ga) a rempli ces dépressions, créant les mers lunaires sombres visibles aujourd'hui."
+      "e": "Après la formation des grands bassins d'impact, un volcanisme basaltique tardif (surtout entre 3,9 et 3,1 Ga) a rempli ces dépressions, créant les mers lunaires sombres visibles aujourd'hui."
     },
     {
       "uid": "fr-19-025",
@@ -338,7 +338,7 @@ QDB[19] = {
         "Une coloration plus sombre que les cratères simples"
       ],
       "c": 0,
-      "e": "Passé un diamètre seuil (variable selon la gravité et la roche), le fond du cratère rebondit élastiquement après l'excavation, formant un pic central, et les parois s'effondrent en terrasses : c'est un cratère complexe."
+      "e": "Passé un diamètre seuil (variable selon la gravité et la roche), le fond du cratère se soulève après l'excavation, formant un pic central, et les parois s'effondrent en terrasses : c'est un cratère complexe."
     },
     {
       "uid": "fr-19-029",
@@ -422,7 +422,7 @@ QDB[19] = {
         "Une croûte glacée visible et une croûte rocheuse cachée"
       ],
       "c": 0,
-      "e": "L'asymétrie lunaire est expliquée par une inclinaison de l'orbite ou un impact formateur asymétrique : la croûte est ~70 km côté face cachée vs ~40 km côté visible."
+      "e": "Plusieurs causes sont proposées : refroidissement inégal face à la Terre encore chaude, impact géant ou accrétion d'un petit compagnon. La cause reste débattue."
     },
     {
       "uid": "fr-19-036",
@@ -458,7 +458,7 @@ QDB[19] = {
         "Des sels de surface témoignent de la circulation de saumures et d’une activité géologique récente"
       ],
       "c": 3,
-      "e": "Occator crater (bright spots) montre des sels de sodium/ammonium déposés récemment (<2 Ma) par des fluides brins : Cérès a été géologiquement actif beaucoup plus récemment que prévu."
+      "e": "Les taches claires du cratère Occator montrent des sels de sodium et d'ammonium déposés récemment par des saumures : Cérès a été géologiquement actif beaucoup plus récemment que prévu."
     },
     {
       "uid": "fr-19-039",
@@ -470,7 +470,7 @@ QDB[19] = {
         "Elle capte le champ magnétique de Saturne"
       ],
       "c": 1,
-      "e": "Le dynamomagnétisme de Ganymède, détecté par Galileo dès 1996, implique un noyau de fer partiellement liquide, étonnant pour un corps de cette taille. La mission JUICE (en route, arrivée à Jupiter prévue en 2031) l'étudiera plus en détail."
+      "e": "La dynamo de Ganymède, détecté par Galileo dès 1996, implique un noyau de fer partiellement liquide, étonnant pour un corps de cette taille. La mission JUICE (en route, arrivée à Jupiter prévue en 2031) l'étudiera plus en détail."
     },
     {
       "uid": "fr-19-040",
@@ -486,7 +486,7 @@ QDB[19] = {
     },
     {
       "uid": "fr-19-041",
-      "q": "La présence d'hématite à graisse grise (grey hematite) dans la région de Meridiani Planum sur Mars indique :",
+      "q": "La présence d'hématite grise cristalline (grey hematite) dans la région de Meridiani Planum sur Mars indique :",
       "opts": [
         "Une histoire de fusion par impact à très haute température",
         "Une histoire d’interaction entre l’eau et les roches",
@@ -668,10 +668,10 @@ QDB[19] = {
     },
     {
       "uid": "fr-19-056",
-      "q": "Les abondances solaires correspondent à :",
+      "q": "Quel lien existe-t-il entre les abondances solaires et les météorites ?",
       "opts": [
         "Les météorites de fer reproduisent les abondances solaires de la plupart des éléments légers",
-        "La composition moyenne de la croûte terrestre, considérée comme un proxy fiable de la nébuleuse initiale",
+        "Les eucrites reproduisent les abondances solaires de nombreux éléments sidérophiles",
         "Les chondrites CI reproduisent les abondances solaires de nombreux éléments non volatils",
         "Les basaltes lunaires reproduisent les abondances solaires de nombreux éléments volatils"
       ],
@@ -774,7 +774,7 @@ QDB[19] = {
         "La protection planétaire et la maîtrise des contaminations"
       ],
       "c": 3,
-      "e": "Le retour d'échantillons martiens pose un enjeu de protection planétaire majeur (confinement, procédures de quarantaine) afin d'éviter une contamination biologique croisée entre Mars et la Terre : un défi scientifique et réglementaire central du programme."
+      "e": "Le retour d'échantillons martiens pose un enjeu de protection planétaire majeur (confinement, procédures de quarantaine) afin d'éviter une contamination biologique croisée entre Mars et la Terre : un défi scientifique et réglementaire central. Le financement et le calendrier du programme sont incertains."
     },
     {
       "uid": "fr-19-065",
@@ -894,7 +894,7 @@ QDB[19] = {
         "Les sondes en orbite ont photographié des colonies microbiennes dans les nuages"
       ],
       "c": 0,
-      "e": "L'annonce (Greaves et al. 2020) a déclenché un débat intense : les données ALMA ont été révisées à la baisse et la chimie abiotique à haute altitude est maintenant la principale hypothèse."
+      "e": "L'annonce (Greaves et al. 2020) a déclenché un débat intense : les quantités annoncées ont été révisées à la baisse et le signal pourrait venir en partie du dioxyde de soufre. Même confirmée, la phosphine ne prouverait pas une activité biologique."
     },
     {
       "uid": "fr-19-075",
@@ -918,7 +918,7 @@ QDB[19] = {
         "Des morceaux du noyau métallique de Vesta, mis à nu par un impact catastrophique documenté par la sonde Dawn"
       ],
       "c": 2,
-      "e": "Les enstatites et les aubrites ont une composition isotopique proche de la Terre, suggérant que la Terre a accrété principalement des matériaux de type enstatitique."
+      "e": "Les chondrites à enstatite et les aubrites ont une composition isotopique proche de la Terre, suggérant que la Terre a accrété principalement des matériaux de type enstatitique."
     },
     {
       "uid": "fr-19-077",
@@ -930,7 +930,7 @@ QDB[19] = {
         "La cohérence entre mesures et entre processus de production et de destruction reste incertaine"
       ],
       "c": 3,
-      "e": "Webster et al. (2018) rapportent 0,7 ppb de CH₄ avec variation saisonnière ; Korablev et al. (2019) ne détectent rien avec TGO/ACS. Le débat reste ouvert."
+      "e": "Webster et al. (2018) rapportent environ 0,24 à 0,65 ppb de CH₄ selon la saison ; Korablev et al. (2019) ne détectent rien avec TGO/ACS. Le débat reste ouvert. Source : https://hal-insu.archives-ouvertes.fr/insu-01887409"
     },
     {
       "uid": "fr-19-078",

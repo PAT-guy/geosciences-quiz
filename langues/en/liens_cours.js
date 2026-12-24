@@ -20,7 +20,7 @@ window.COURSE_LINKS_EN = {
   "1": {
     "Three major rock families": ["en-01-009", "en-01-004"],
     "Igneous rocks: volcanic or plutonic?": ["en-01-001", "en-01-016", "en-01-036", "en-01-013"],
-    "Chemical classification of igneous rocks": ["en-01-005", "en-01-040"],
+    "Chemical classification of igneous rocks": ["en-01-005", "en-01-088"],
     "Texture of detrital sedimentary rocks": ["en-01-010"],
     "Metamorphic facies: overview": ["en-01-018", "en-01-020", "en-01-053", "en-01-080", "en-01-042"],
     "Metamorphic texture: foliation": ["en-01-023"],
@@ -81,7 +81,6 @@ window.COURSE_LINKS_EN = {
     "The ideal index fossil": ["en-06-033", "en-06-036"],
     "The 5 major extinctions": ["en-06-045", "en-06-058"],
     "Lagerstätten": ["en-06-019", "en-06-021", "en-06-066", "en-06-070"],
-    "Lazarus taxa": ["en-06-052"],
     "Paleoclimate reconstruction from shells": ["en-06-043", "en-06-054", "en-06-080", "en-06-025"],
     "Bayesian molecular calibration": ["en-06-061"],
     "Biomarkers and anoxic environments": ["en-06-042"],
@@ -113,7 +112,7 @@ window.COURSE_LINKS_EN = {
   "9": {
     "How is an ore deposit mined?": ["en-09-003"],
     "RQD: measuring rock quality": ["en-09-031"],
-    "Acid mine drainage (AMD)": ["en-09-035"],
+    "Acid mine drainage (AMD)": ["en-09-062"],
     "Pillar design": ["en-09-034"],
     "Optimized heap leaching": ["en-09-030"],
     "Economic optimization under multiple constraints": ["en-09-057"],

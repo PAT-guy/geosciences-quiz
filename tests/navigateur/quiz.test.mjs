@@ -980,3 +980,42 @@ test('en anglais, chaque notion du glossaire est unique et les messages sont tra
   const left = await page.evaluate(() => ['strat', 'dashboard', 'errors', 'daily'].map((s) => { go(s); return document.getElementById('s-' + s).textContent; }).join(' '));
   assert.doesNotMatch(left, /Hadéen|Cliquez|Pas encore|Aucune erreur|Défi du jour/);
 });
+
+test("L'examen se limite à la matière choisie et annonce le nombre de questions", async (t) => {
+  const { page } = await open(t);
+  await page.evaluate(() => go('exam'));
+  await page.selectOption('#exam-m', '5');
+  await page.selectOption('#exam-l', '3');
+  await page.selectOption('#exam-n', '30');
+  const expected = await page.evaluate(() => Math.min(30, QDB[5][3].length));
+  assert.match(await page.textContent('#exam-count'), new RegExp(String(expected)));
+  await page.click('#s-exam .btn-p');
+  const cur = await page.evaluate(() => state.cur.qs.map((q) => [q.tid, q.lvl]));
+  assert.equal(cur.length, expected);
+  assert.ok(cur.every(([tid, lvl]) => tid === 5 && lvl === 3));
+});
+
+test("Le niveau d'études choisi ouvre les quiz, est enregistré et préremplit les listes", async (t) => {
+  const { page } = await open(t);
+  await page.evaluate(() => go('themes'));
+  await page.selectOption('#study-level', '3');
+  await page.reload();
+  await page.evaluate(() => startTheme(4));
+  assert.equal(await page.evaluate(() => state.cur.lvl), 3);
+  await page.evaluate(() => go('exam'));
+  assert.equal(await page.inputValue('#exam-l'), '3');
+});
+
+test('Le tableau de bord regroupe les erreurs par notion et propose un quiz ciblé', async (t) => {
+  const { page } = await open(t);
+  await page.evaluate(() => {
+    const q = questionList(QDB).find((x) => x.uid === 'fr-01-088');
+    addError(q, (q.c + 1) % 4, q.tid, q.lvl);
+    go('dashboard');
+  });
+  await page.waitForSelector('#dash-notions .notion');
+  assert.match(await page.textContent('#dash-notions .notion strong'), /Classification chimique/);
+  await page.click('#dash-notions .notion .btn-s');
+  assert.equal(await page.evaluate(() => state.cur.qs[0].uid), 'fr-01-088');
+  assert.ok(await page.evaluate(() => state.cur.qs.length > 1));
+});

@@ -133,7 +133,7 @@ QDB_EN[14] = {
         "Tow nets to study surface plankton"
       ],
       "c": 1,
-      "e": "Scientific drilling vessels such as the JOIDES Resolution extract continuous cores of sediment and rock, invaluable archives of Earth's history."
+      "e": "Scientific drilling vessels such as the JOIDES Resolution extract continuous cores of sediment and rock, invaluable archives of Earth's history. The JOIDES Resolution ended its expeditions in 2024. Source: https://www.nsf.gov/geo/updates/announcement-non-renewal-joides-resolution-operations"
     }
   ],
   "1": [
@@ -297,16 +297,16 @@ QDB_EN[14] = {
       "e": "Unlike pelagic sediments (far from coasts, essentially biogenic), hemipelagic sediments combine fine terrigenous input with biogenic particles near continental margins."
     },
     {
-      "uid": "en-14-047",
-      "q": "Cobalt-rich ferromanganese crusts form mainly:",
+      "uid": "en-14-081",
+      "q": "Why is the seafloor deeper as one moves away from a mid-ocean ridge?",
       "opts": [
-        "On rocks exposed to slow precipitation",
-        "In submarine canyons, by rapid deposition from turbidity currents",
-        "On the continental shelf, mixed with coarse terrigenous sediments",
-        "Along transform faults, through direct hydrothermal alteration of magma"
+        "Ocean currents erode the older seafloor",
+        "The weight of the water increases with age",
+        "The lithosphere cools, becomes denser and sinks",
+        "Sediments are removed faster than they arrive"
       ],
-      "c": 0,
-      "e": "These crusts are deposited very slowly (a few millimeters per million years) on the exposed rocky substrates of submarine volcano flanks, enriched in cobalt, nickel, and manganese."
+      "c": 2,
+      "e": "Young lithosphere is hot and stands high. As it cools and thickens, it subsides: depth increases roughly with the square root of age for tens of millions of years."
     },
     {
       "uid": "en-14-048",
@@ -437,7 +437,7 @@ QDB_EN[14] = {
         "Lithospheric rebound following removal of the ice load"
       ],
       "c": 3,
-      "e": "The melting of the ice sheets (~10 km thick) relieved the asthenospheric mantle, which is slowly rising: Scandinavia is still rising at 8 mm/yr."
+      "e": "The melting of the ice sheet (about 3 km thick) relieved the asthenospheric mantle, which is slowly rising: Scandinavia is still rising at 8 mm/yr."
     },
     {
       "tid": 14,
@@ -679,7 +679,7 @@ QDB_EN[14] = {
         "Rise of the Moho, linked to generalized crustal thinning across the entire margin"
       ],
       "c": 0,
-      "e": "Pull-apart basins (e.g., the Dead Sea, the Gulf of Corinth) develop at extensional releasing bends of strike-slip faults, with subsidence rates >1 mm/yr."
+      "e": "Pull-apart basins (e.g., the Dead Sea, the Sea of Marmara) develop at extensional releasing bends of strike-slip faults, with subsidence rates >1 mm/yr."
     },
     {
       "tid": 14,
@@ -883,7 +883,7 @@ QDB_EN[14] = {
       "lvl": 0,
       "idx": 31,
       "uid": "en-14-032",
-      "q": "The paradox of MORB composition versus the primitive mantle indicates:",
+      "q": "Compared with the primitive mantle, the composition of MORB indicates:",
       "opts": [
         "That the mantle is chemically uniform, with the same trace-element content from crust to core",
         "That the mantle is chemically heterogeneous, with depleted and enriched domains and remnants of recycled crust",
@@ -921,7 +921,7 @@ QDB_EN[14] = {
         "Large eruptions can release gases that disrupt climate and ocean oxygenation"
       ],
       "c": 3,
-      "e": "LIPs (>10⁶ km³ of basalt in <1 Myr) are correlated with several oceanic anoxic events (OAE) and biological extinctions (e.g., Kerguelen, Deccan, CAMP)."
+      "e": "LIPs (>10⁶ km³ of basalt in <1 Myr) are correlated with several oceanic anoxic events (OAE) and biological extinctions (e.g., Ontong Java and OAE 1a for submarine provinces; CAMP and the Siberian Traps for continental ones)."
     },
     {
       "tid": 14,

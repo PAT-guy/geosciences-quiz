@@ -246,7 +246,7 @@ QDB_EN[17] = {
         "Blue-Green-Thermal, which shows healthy vegetation in black"
       ],
       "c": 0,
-      "e": "The 4-3-2 composite (NIR-Red-Green) is standard for vegetation analysis, where healthy plants appear bright red. Detail: NIR-Red-Green (false color), which highlights healthy vegetation in bright red."
+      "e": "The NIR-Red-Green composite (bands 4-3-2 on Landsat 5 and 7, 5-4-3 on Landsat 8 and 9) is standard for vegetation analysis, where healthy plants appear bright red. Detail: NIR-Red-Green (false color), which highlights healthy vegetation in bright red."
     },
     {
       "tid": 17,

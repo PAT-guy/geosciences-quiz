@@ -484,7 +484,7 @@ QDB_EN[0] = {
         "Displacive"
       ],
       "c": 3,
-      "e": "Displacive transition: from P3₁31 (α) to P6₂22 (β) by simple rotation of the tetrahedra, without breaking Si-O bonds."
+      "e": "Displacive transition: from P3₁21 (α) to P6₂22 (β) by simple rotation of the tetrahedra, without breaking Si-O bonds."
     },
     {
       "tid": 0,
@@ -514,7 +514,7 @@ QDB_EN[0] = {
         "Density and the refractive indices remain constant"
       ],
       "c": 1,
-      "e": "Fo→Fa: Fe²⁺ replaces Mg²⁺, heavier and more polarizable → density (3.27→4.39) and indices increase. 2V is not monotonic: it drops to a near-isotropic minimum close to Fo10 before rising again toward Fa100."
+      "e": "Fo→Fa: Fe²⁺ replaces Mg²⁺, heavier and more polarizable → density (3.27→4.39) and indices increase. The optic sign also changes: positive for pure forsterite, it turns negative once iron exceeds about 10-15%. Source: https://www.science.smith.edu/geosciences/petrology/petrography/olivine/olivine.html"
     },
     {
       "tid": 0,
@@ -621,7 +621,7 @@ QDB_EN[0] = {
         "The radioactive decay of calcium shared by the two minerals"
       ],
       "c": 2,
-      "e": "Grt-Cpx: thermometer = Kd(Fe-Mg)Grt/Cpx calibrated against T; barometer = jadeite content in Cpx, sensitive to P → P-T conditions."
+      "e": "Grt-Cpx: thermometer = Kd(Fe-Mg)Grt/Cpx calibrated against T; barometer = reactions involving Ca and Al, such as garnet-clinopyroxene-plagioclase-quartz → P-T conditions."
     },
     {
       "tid": 0,

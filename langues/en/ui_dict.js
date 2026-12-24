@@ -241,5 +241,17 @@ window.UI_DICT = {
   "Un montant s'affiche seulement s'il vient d'une fiche publique, relevée en décembre 2026 et citée dans le métier. La plupart concernent un débutant en France. Pour les autres métiers, compare avec ces organismes :": "An amount is shown only if it comes from a public career sheet, checked in December 2026 and cited in the career. Most are entry-level pay in France. For the other careers, compare with these organizations:",
   "questions, puis six métiers à explorer et la raison de chaque proposition.": "questions, then six careers to explore and the reason for each suggestion.",
   "À savoir": "Good to know",
-  "Ce quiz aide à réfléchir, ce n'est pas un test psychométrique validé. Les profils des métiers sont des estimations. Pour décider, parles-en à un conseiller ou à l'équipe pédagogique d'UniLaSalle.": "This quiz helps you think; it is not a validated psychometric test. Career profiles are estimates. Before deciding, talk to a careers adviser or the UniLaSalle teaching team."
+  "Ce quiz aide à réfléchir, ce n'est pas un test psychométrique validé. Les profils des métiers sont des estimations. Pour décider, parles-en à un conseiller ou à l'équipe pédagogique d'UniLaSalle.": "This quiz helps you think; it is not a validated psychometric test. Career profiles are estimates. Before deciding, talk to a careers adviser or the UniLaSalle teaching team.",
+  "Mon niveau d'études": "My study level",
+  "Les quiz s'ouvrent à ce niveau. Les autres restent accessibles.": "Quizzes open at this level. The others remain available.",
+  "Matière": "Subject",
+  "Notions à revoir": "Concepts to review",
+  "Révision des erreurs": "Mistake review",
+  "Révision erreurs": "Mistake review",
+  "3 questions éclair": "3 quick questions",
+  "Quiz thématique": "Topic quiz",
+  "Points faibles": "Weak points",
+  "Micro-quiz": "Mini quiz",
+  "Répétition Espacée": "Spaced repetition",
+  "Examen blanc": "Mock exam"
 };

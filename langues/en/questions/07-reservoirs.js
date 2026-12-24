@@ -719,7 +719,7 @@ QDB_EN[7] = {
         "Fibrous illite, formed from kaolinite + potassium feldspar above 130°C"
       ],
       "c": 3,
-      "e": "Deep diagenesis (>130-150°C): the reaction kaolinite + potassium feldspar → illite + quartz (Reesman reaction) produces fibrous illite that obstructs pore throats and strongly reduces permeability."
+      "e": "Deep diagenesis (>130-150°C): the reaction kaolinite + potassium feldspar → illite + quartz produces fibrous illite that obstructs pore throats and strongly reduces permeability."
     },
     {
       "tid": 7,
@@ -749,7 +749,7 @@ QDB_EN[7] = {
         "Reproduces patterns from a training image using multipoint statistics"
       ],
       "c": 1,
-      "e": "Object-based modeling (SNESIM, FLUVSIM) places sedimentary bodies of parameterized geometry (channels, lobes) according to probability distributions calibrated against outcrop analogues."
+      "e": "Object-based modeling (e.g., FLUVSIM) places sedimentary bodies of parameterized geometry (channels, lobes) according to probability distributions calibrated against outcrop analogues."
     },
     {
       "tid": 7,
@@ -854,7 +854,7 @@ QDB_EN[7] = {
         "Low-resolution 2D seismic, incapable of resolving individual fractures at the reservoir scale"
       ],
       "c": 1,
-      "e": "Naturally fractured reservoirs (NFR) in the Middle East and Asia hold more than 40% of global reserves; their characterization and modeling (dual media) is a major technical challenge."
+      "e": "Naturally fractured reservoirs (NFR) hold a large share of Middle Eastern reserves; their characterization and modeling (dual media) is a major technical challenge."
     },
     {
       "tid": 7,
@@ -869,7 +869,7 @@ QDB_EN[7] = {
         "Calculate the chemical composition of the reservoir gas by surface chromatography"
       ],
       "c": 2,
-      "e": "The interference test is the only method that directly measures interwell connectivity at the field scale; it reveals permeability barriers not identified by individual well logs."
+      "e": "The interference test, like tracers, directly measures interwell connectivity at the field scale; it reveals permeability barriers not identified by individual well logs."
     },
     {
       "tid": 7,
@@ -949,19 +949,16 @@ QDB_EN[7] = {
       "e": "FMI (Schlumberger): 192 electrodes mounted on pads, a 360° resistivity image, 5 mm resolution. Reveals fractures, bedding, and bioturbation."
     },
     {
-      "tid": 7,
-      "lvl": 3,
-      "idx": 9,
-      "uid": "en-07-064",
-      "q": "The SAGD (Steam Assisted Gravity Drainage) technique is used to:",
+      "uid": "en-07-085",
+      "q": "A horizontal well is drilled in a thin layer with strong bottom water. What advantage does it bring?",
       "opts": [
-        "Extract shale gas by multi-stage hydraulic fracturing in a horizontal well",
-        "Extract extra-heavy oils by injecting steam to create a gravity drainage chamber",
-        "Increase the permeability of tight sandstones through acidizing or massive hydraulic fracturing",
-        "Recover residual oil in depleted conventional reservoirs by polymer injection"
+        "It raises the initial oil saturation of the layer",
+        "It removes all contact between oil and aquifer",
+        "It lowers the drawdown and delays water arrival",
+        "It makes the rock more permeable far from the well"
       ],
-      "c": 1,
-      "e": "SAGD (Butler 1994) injects steam into an upper horizontal well: the heat lowers the viscosity of the heavy oil (<1° API), which then flows by gravity toward a lower producing well. Detail: Extract extra-heavy oils (oil sands, Athabasca) by injecting steam to create a gravity drainage chamber."
+      "c": 2,
+      "e": "Its long contact with the reservoir gives the same rate with a smaller drawdown. The water cone therefore forms more slowly."
     },
     {
       "tid": 7,
@@ -979,49 +976,40 @@ QDB_EN[7] = {
       "e": "RF depends on the drive mechanism, fluid viscosity, reservoir quality, and recovery techniques; EOR aims to increase RF beyond what primary and secondary recovery achieve."
     },
     {
-      "tid": 7,
-      "lvl": 3,
-      "idx": 11,
-      "uid": "en-07-066",
-      "q": "4D (time-lapse) seismic reservoir monitoring detects changes by:",
+      "uid": "en-07-086",
+      "q": "In two neighboring wells, the measured pressures plot on two parallel but offset lines. What should be considered?",
       "opts": [
-        "Recording pressure continuously with permanent downhole gauges",
-        "Comparing repeated surveys sensitive to pressure and saturation",
-        "Analyzing cores taken at different dates to follow porosity",
-        "Tracking surface deformation with satellite radar images"
-      ],
-      "c": 1,
-      "e": "4D seismic has revolutionized reservoir management in the North Sea (Ekofisk, Sleipner, Schiehallion); it allows the imaging of water displacement fronts and the identification of undrained zones."
-    },
-    {
-      "tid": 7,
-      "lvl": 3,
-      "idx": 0,
-      "uid": "en-07-067",
-      "q": "The MICP (Mercury Injection Capillary Pressure) method on core samples measures:",
-      "opts": [
-        "The size distribution of pore throats accessible to mercury",
-        "The absolute permeability k from mercury flow under an imposed pressure gradient",
-        "The electrical resistivity ρ of the pore network at different mercury saturations",
-        "The uniaxial compressibility cm of the pore network under increasing mechanical load"
+        "Two compartments separated by a barrier",
+        "Two oils of very different densities",
+        "A single oil accumulation in equilibrium",
+        "A reservoir mostly filled with gas"
       ],
       "c": 0,
-      "e": "Intrusion pressure is controlled by entry restrictions. The method does not directly measure an independent pore-body size distribution."
+      "e": "The slope gives the fluid density, the same here. The offset shows that the two zones are not in pressure equilibrium: a fault or a shale may isolate them."
     },
     {
-      "tid": 7,
-      "lvl": 3,
-      "idx": 1,
-      "uid": "en-07-068",
-      "q": "The NMR (Nuclear Magnetic Resonance) well log measures:",
+      "uid": "en-07-084",
+      "q": "Two sandstones have the same porosity, but one is a hundred times less permeable. Which difference best explains this?",
       "opts": [
-        "The electrical resistivity of the formation by electromagnetic induction at different frequencies",
-        "The T2 distribution of the spin-spin relaxation time of the fluids within the pores → porosity and permeability",
-        "The P-wave (Vp) and S-wave (Vs) velocities from acoustic pulses, used to calculate the elastic moduli",
-        "The elemental composition of the formation by gamma-ray spectrometry (GST, neutron activation)"
+        "A darker color at outcrop",
+        "Much narrower pore throats",
+        "An older geological age",
+        "A higher grain density"
       ],
       "c": 1,
-      "e": "NMR: short T2 values = small pores (clays), long T2 values = large pores. k = C×φ⁴×T2lm² (Timur-Coates)."
+      "e": "Permeability depends mostly on the width of the passages between pores, whereas porosity measures void volume. Fine grains or illite narrow these passages."
+    },
+    {
+      "uid": "en-07-089",
+      "q": "On a log, density porosity clearly exceeds neutron porosity in a clean sandstone. Which fluid should be suspected?",
+      "opts": [
+        "Fresh water",
+        "Gas",
+        "Very saline water",
+        "Heavy oil"
+      ],
+      "c": 1,
+      "e": "Gas lowers the bulk density and holds little hydrogen per unit volume. The two curves then cross, an effect known as gas crossover."
     },
     {
       "tid": 7,
@@ -1051,7 +1039,7 @@ QDB_EN[7] = {
         "Two semilog flow regimes separated by a transition due to matrix–fracture exchange"
       ],
       "c": 3,
-      "e": "Warren-Root: slope m (fractures) → plateau (matrix-to-fracture transfer, λ) → slope m again (total system, ω)."
+      "e": "Warren-Root: slope m (fractures) → transition → slope m again (total system). λ sets when the transition occurs, ω the offset between the two lines."
     },
     {
       "tid": 7,
@@ -1113,7 +1101,7 @@ QDB_EN[7] = {
         "The pressure-volume-temperature behavior of HC mixtures, using a cubic equation of state with parameters aᵢⱼ"
       ],
       "c": 3,
-      "e": "PR-EOS: [P+a(T)/V²][V-b]=RT. The binary interaction parameters kᵢⱼ (BIC) are tuned against PVT data. It underlies compositional reservoir simulators."
+      "e": "PR-EOS: P = RT/(V−b) − a(T)/[V(V+b)+b(V−b)]. The binary interaction parameters kᵢⱼ (BIC) are tuned against PVT data. It underlies compositional reservoir simulators."
     },
     {
       "tid": 7,
@@ -1131,34 +1119,28 @@ QDB_EN[7] = {
       "e": "IMPES: pressure P is solved implicitly (globally coupled) → saturations S are then updated explicitly (cell by cell). CFL condition: Δt < Δx/(v_Darcy)."
     },
     {
-      "tid": 7,
-      "lvl": 4,
-      "idx": 3,
-      "uid": "en-07-076",
-      "q": "SGS (Sequential Gaussian Simulation) in reservoir geostatistics generates:",
+      "uid": "en-07-087",
+      "q": "When upscaling from cores to a reservoir model, why can permeabilities not simply be averaged?",
       "opts": [
-        "A single deterministic model that exactly honors the well data through simple kriging",
-        "N equiprobable realizations that reproduce the variogram and honor the well data",
-        "A smooth kriged map minimizing the estimation variance at each grid point",
-        "A series of economic scenarios ranked by oil price and well cost"
-      ],
-      "c": 1,
-      "e": "SGS: sequential simulation → N equiprobable realizations reproducing γ(h) and the hard data. The ensemble is used to quantify P10-P50-P90 uncertainty."
-    },
-    {
-      "tid": 7,
-      "lvl": 4,
-      "idx": 4,
-      "uid": "en-07-077",
-      "q": "The Dykstra-Parsons coefficient VDP quantifies:",
-      "opts": [
-        "Horizontal porosity heterogeneity: VDP = (φ₅₀-φ₁₀)/φ₉₀ on a normal histogram",
-        "The vertical connectivity between layers, computed by 3D streamline simulation",
-        "The vertical permeability heterogeneity: VDP = (k50-k84.1)/k50, read off a cumulative log-normal plot",
-        "The mobility ratio M = (krw/µw)/(kro/µo), which determines the stability of the imbibition front"
+        "Core permeability changes as soon as it reaches the surface",
+        "Permeability varies too little to affect flow",
+        "The relevant average depends on the flow direction",
+        "Porosity replaces permeability in a grid cell"
       ],
       "c": 2,
-      "e": "VDP (Dykstra & Parsons 1945): 0 = homogeneous, >0.7 = highly heterogeneous. It predicts waterflood efficiency."
+      "e": "For stacked layers, parallel flow follows the arithmetic mean and perpendicular flow the harmonic mean. One tight layer can thus block vertical flow."
+    },
+    {
+      "uid": "en-07-088",
+      "q": "In a reservoir made of strongly contrasting layers, what happens during water injection?",
+      "opts": [
+        "Water breaks through early in the permeable layers",
+        "Water advances at the same speed in all the layers",
+        "Oil in the tight layers is produced first",
+        "Injected water stays trapped around the injector"
+      ],
+      "c": 0,
+      "e": "Water takes the easiest paths and leaves behind the oil in tight layers. Polymers or isolating some levels improve the sweep."
     },
     {
       "tid": 7,
@@ -1173,7 +1155,7 @@ QDB_EN[7] = {
         "An improvement in well-reservoir connectivity: the fracture creates an apparent wellbore radius r_w' >> r_w"
       ],
       "c": 3,
-      "e": "S = -ln(r_w'/r_w) < 0. For a fracture: r_w' = Lf/2 (half-length). S = -ln(xf/rw) ≈ -7 for xf = 100 m, rw = 0.1 m."
+      "e": "S = -ln(r_w'/r_w) < 0. For a fracture: of infinite conductivity, r_w' = xf/2, where xf is the half-length. S = −ln(xf/(2 r_w)) ≈ −6.2 for xf = 100 m and r_w = 0.1 m."
     },
     {
       "tid": 7,
@@ -1230,10 +1212,10 @@ QDB_EN[7] = {
         "F = N(Eo+Eg+Ef,w), where F = cumulative production, N = STOIIP, and the E terms represent the respective expansions",
         "F×(Eo+Eg) = N: hyperbola whose asymptote gives the abandonment pressure of the reservoir",
         "F = STOIIP × RF: cumulative production = STOIIP × a recovery factor updated monthly",
-        "F/(Eo+Eg) = N: the Havlena-Odeh straight line passes through the origin if the drive model is correct"
+        "F = N(Eo+Ef,w): a straight line through the origin if the assumed drive mechanism is correct"
       ],
       "c": 3,
-      "e": "MBE (Havlena-Odeh): F/(Eo+mEg+Ef,w) = N. The plot is linear if the drive mechanism is correctly identified → yields N and m."
+      "e": "General form (Havlena-Odeh): F = N(Eo + mEg + Ef,w) + We. Undersaturated oil has no gas cap (m = 0). The slope of the line gives N, the oil in place."
     }
   ]
 };

@@ -19,8 +19,8 @@ window.COURSE_LINKS_FR = {
   },
   "1": {
     "Trois grandes familles de roches": ["fr-01-009", "fr-01-004"],
-    "Roches ignées : volcanique ou plutonique ?": ["fr-01-001", "fr-01-016", "fr-01-036", "fr-01-013"],
-    "Classification chimique des roches ignées": ["fr-01-005", "fr-01-040"],
+    "Roches ignées : volcanique ou plutonique ?": ["fr-01-001", "fr-01-089", "fr-01-036", "fr-01-013"],
+    "Classification chimique des roches ignées": ["fr-01-005", "fr-01-088"],
     "Texture des roches sédimentaires détritiques": ["fr-01-010"],
     "Faciès métamorphiques : vue d'ensemble": ["fr-01-018", "fr-01-020", "fr-01-053", "fr-01-080", "fr-01-042"],
     "Texture métamorphique : foliation": ["fr-01-023"],
@@ -82,7 +82,6 @@ window.COURSE_LINKS_FR = {
     "Le fossile guide idéal": ["fr-06-011", "fr-06-033", "fr-06-036"],
     "Les 5 grandes extinctions": ["fr-06-045", "fr-06-058"],
     "Les Lagerstätten": ["fr-06-019", "fr-06-021", "fr-06-066", "fr-06-070"],
-    "Les Lazarus taxa": ["fr-06-052"],
     "Reconstitution paléoclimatique par les coquilles": ["fr-06-043", "fr-06-054", "fr-06-080", "fr-06-025"],
     "Calibration moléculaire bayésienne": ["fr-06-061"],
     "Biomarqueurs et environnements anoxiques": ["fr-06-042"],

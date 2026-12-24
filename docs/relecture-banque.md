@@ -45,3 +45,11 @@ La géochimie et la géophysique ont suivi : 153 questions françaises relues, 2
 Les distracteurs catégoriques ont été réécrits : 189 en français et 168 en anglais, puis quelques derniers cas. `scripts/check.mjs` refuse désormais ces tournures. « Identique » n'est pas surveillé, car il énonce souvent une affirmation scientifique précise. Cinquante-neuf questions presque identiques à une autre (28 en français, 31 en anglais) ont été remplacées par de nouvelles, avec un nouvel identifiant.
 
 Les fichiers `liens_cours.js` relient à la main 374 questions françaises et 354 anglaises à une section du cours, ou indiquent qu'aucune section ne convient. Avec la recherche automatique, 43 % des questions françaises à choix multiples et 38 % des anglaises ouvrent une section précise. Les autres ouvrent la fiche entière, parce que le cours, court, ne traite pas leur sujet : seul un cours plus complet améliorerait ce chiffre.
+
+## Relecture de fond des quinze thèmes restants (décembre 2026)
+
+La bonne réponse et l'explication de toutes les questions à choix multiples des thèmes 00, 02, 03, 06, 07, 09, 10, 11, 12, 14, 17, 18, 19, 20 et 21 ont été relues. Plus de cent passages ont été corrigés, puis reportés en anglais quand la même erreur y figurait. Erreurs nettes : la direction d'une couche définie par la ligne de plus grande pente, le signe optique de l'olivine, l'illitisation dite productrice de potassium, l'équation de Peng-Robinson, le rayon équivalent d'une fracture, l'épaisseur des inlandsis donnée à 10 km, les traînées martiennes présentées comme la forme actuelle de l'eau et l'âge de 4 Ga attribué à Holmes en 1911.
+
+Cinquante-huit questions qui en répétaient une autre (30 en français, 28 en anglais) ont été remplacées, avec un nouvel identifiant. Les énoncés qui parlaient de « paradoxe » sans en décrire un ont été reformulés. Quelques questions où la bonne réponse se reconnaissait à sa tournure grammaticale ont été réécrites.
+
+Dix corrections ont été confrontées à une source, citée sous l'explication (dix-neuf explications, les deux langues comprises), le plus souvent par des extraits de recherche. Les autres reposent sur une relecture sans source et n'ont pas été validées par un géologue. Les distracteurs de ces quinze thèmes n'ont pas été relus un par un.

@@ -143,12 +143,12 @@ QDB_EN[21] = {
       "q": "Who discovered the existence of the Earth's core from seismic waves (1906)?",
       "opts": [
         "Andrija Mohorovičić, by identifying the discontinuity between the crust and the mantle",
-        "Richard Oldham, by identifying P and S waves and the shadow zone they produce",
+        "Richard Oldham, from the delay of seismic waves crossing the center of the Earth",
         "Beno Gutenberg, by precisely locating the core-mantle boundary at 2,900 km",
         "Charles Richter, by developing the earthquake magnitude scale"
       ],
       "c": 1,
-      "e": "Oldham (1906) identified P and S waves in seismograms and inferred the existence of a liquid core (the S-wave shadow zone)."
+      "e": "Oldham had told P and S waves apart by the late 1890s. In 1906 he inferred the existence of a core. Jeffreys established that it is liquid in 1926. Source: https://ui.adsabs.harvard.edu/abs/1980AmJPh..48..705B/abstract"
     },
     {
       "tid": 21,
@@ -163,7 +163,7 @@ QDB_EN[21] = {
         "The discovery of the natural radioactivity of rocks and its use in dating, formalized two centuries later"
       ],
       "c": 2,
-      "e": "Nicolas Sténon (Niels Stensen) laid the foundations of stratigraphy two centuries before Hutton and Lyell; his three principles are still taught today."
+      "e": "Nicolas Sténon (Niels Stensen) laid the foundations of stratigraphy more than a century before Hutton and Lyell; his three principles are still taught today."
     },
     {
       "tid": 21,
@@ -260,7 +260,7 @@ QDB_EN[21] = {
       "lvl": 0,
       "idx": 17,
       "uid": "en-21-018",
-      "q": "What did the discovery of the flat ocean floor and mid-ocean ridges during the HMS Challenger expedition (1872–1876) reveal?",
+      "q": "What did the HMS Challenger expedition (1872–1876) reveal?",
       "opts": [
         "The near-total absence of sedimentation observed in the deep ocean, contradicting the expectations of naturalists of the time",
         "The uniformity of the ocean floor and the presence of granite offshore",
@@ -330,7 +330,7 @@ QDB_EN[21] = {
         "Radiometric geochronology, based on the decay of radioactive isotopes"
       ],
       "c": 0,
-      "e": "De Re Metallica (1556) is the first systematic treatise on mineralogy and metallurgy, with a classification based on physical properties."
+      "e": "De Re Metallica (1556) describes mining and metallurgy. The classification of minerals by physical properties appears in De Natura Fossilium (1546)."
     },
     {
       "tid": 21,
@@ -477,7 +477,7 @@ QDB_EN[21] = {
         "Werner, who proposed an oceanic origin for rocks, and Hutton, who emphasized internal heat"
       ],
       "c": 3,
-      "e": "The Neptunism/Plutonism controversy shaped late-18th-century geology: Hutton proved the igneous origin of granites (through their contact with limestones at Salisbury Crags) and established a theory of the Earth based on the rock cycle."
+      "e": "The Neptunism/Plutonism controversy shaped late-18th-century geology: Hutton showed that granite had been emplaced molten (veins at Glen Tilt) and established a theory of the Earth based on the rock cycle."
     },
     {
       "tid": 21,
@@ -988,7 +988,7 @@ QDB_EN[21] = {
         "A dense crust without fractures and few ancient impacts"
       ],
       "c": 2,
-      "e": "GRAIL's fine gravitational mapping reveals that the lunar crust is an extremely fractured, porous medium: a legacy of the intense late heavy bombardment (~3.9 Ga). Detail: A highly porous crust (~12% porosity) and a history of intense impacts; a direct constraint on lunar formation models."
+      "e": "GRAIL's fine gravitational mapping reveals that the lunar crust is an extremely fractured, porous medium: a legacy of intense early bombardment. Detail: A highly porous crust (~12% porosity) and a history of intense impacts; a direct constraint on lunar formation models."
     },
     {
       "tid": 21,
@@ -1010,7 +1010,7 @@ QDB_EN[21] = {
       "lvl": 3,
       "idx": 7,
       "uid": "en-21-068",
-      "q": "How do Sedgwick & Murchison (1836) found Paleozoic biostratigraphy?",
+      "q": "How did Sedgwick and Murchison (1835) found Paleozoic biostratigraphy?",
       "opts": [
         "They map the Paleozoic of the whole European continent",
         "They discover the first known faunas of the Scottish Precambrian",
@@ -1252,7 +1252,7 @@ QDB_EN[21] = {
       "lvl": 4,
       "idx": 5,
       "uid": "en-21-084",
-      "q": "Why is the confirmation of the Chicxulub crater (1991) by offshore drilling a decisive step beyond Alvarez's iridium layer?",
+      "q": "Why was the identification of the Chicxulub crater (1991), from geophysics and drill cores, a decisive step beyond Alvarez's iridium layer?",
       "opts": [
         "It identifies the physical source of the impact and makes the hypothesis testable",
         "It shows that the impact occurred in the open ocean, far from continental shelves",
@@ -1395,7 +1395,7 @@ QDB_EN[21] = {
         "Adapt expertise to resources and storage needed for the energy transition"
       ],
       "c": 3,
-      "e": "The IEA estimates that the need for specialized geologists (geothermal, CCS, critical minerals) will double or triple by 2040, but the profession must actively reposition itself in the narrative of the energy transition."
+      "e": "Geothermal energy, CO₂ storage and critical minerals call for the same skills as petroleum: mapping, drilling and modeling the underground."
     },
     {
       "tid": 21,

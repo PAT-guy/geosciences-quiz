@@ -934,27 +934,27 @@ QDB[13] = {
     },
     {
       "uid": "fr-13-078",
-      "q": "L'approche numérique Material Point Method (MPM) est utilisée en géotechnique pour :",
+      "q": "L'approche numérique Material Point Method (MPM) sert surtout en géotechnique à étudier :",
       "opts": [
         "Les grandes déformations et déplacements des matériaux",
         "Les écoulements lents dans des nappes captives",
-        "Remplacer les essais de laboratoire par une simulation purement numérique du comportement",
-        "Modéliser la perméabilité des roches fracturées à partir de leur réseau de fissures"
+        "La composition minéralogique des argiles gonflantes",
+        "La perméabilité des roches à partir de leurs fissures"
       ],
       "c": 0,
       "e": "MPM combine les avantages des méthodes lagrangiennes (suivi des particules) et eulériennes (maillage fixe), idéal pour les problèmes de grandes déformations."
     },
     {
-      "uid": "fr-13-079",
-      "q": "Le critère de Hoek-Brown pour la résistance des masses rocheuses est :",
+      "uid": "fr-13-081",
+      "q": "Un essai triaxial sur argile saturée est mené rapidement, sans drainage. Pourquoi la résistance trouvée ne dépend-elle presque pas de la pression de confinement ?",
       "opts": [
-        "σ’₁ = σ’₃ − σci × (mb × σ’₃/σci − s)^a, où mb, s, a dépendent de la température du massif rocheux",
-        "σ'₁ = σ'₃ + σci × (mb × σ'₃/σci + s)^a, où mb, s, a dépendent de la qualité de la masse rocheuse (GSI)",
-        "La contrainte de compression simple des roches intactes, mesurée en laboratoire sur éprouvette",
-        "Une fonction linéaire de la pression de confinement, comme dans le critère de Mohr-Coulomb"
+        "La pression d'eau reprend l'augmentation du confinement",
+        "L'argile perd toute cohésion dès que l'essai commence",
+        "Le confinement chasse l'eau et durcit l'échantillon",
+        "Le frottement des grains disparaît sous forte pression"
       ],
-      "c": 1,
-      "e": "Hoek-Brown est non-linéaire et adapté aux masses rocheuses fracturées ; il est traduit en paramètres Mohr-Coulomb équivalents (c', φ') pour les calculs pratiques."
+      "c": 0,
+      "e": "Sans drainage, l'eau quasi incompressible reprend la hausse de contrainte. La contrainte effective reste la même, donc la résistance non drainée cᵤ aussi. On note ce comportement φᵤ = 0."
     },
     {
       "uid": "fr-13-080",

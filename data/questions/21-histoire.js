@@ -113,12 +113,12 @@ QDB[21] = {
       "q": "Qui a découvert l'existence d'un noyau terrestre à partir des ondes sismiques (1906) ?",
       "opts": [
         "Andrija Mohorovičić, en identifiant la discontinuité entre la croûte et le manteau",
-        "Richard Oldham, en identifiant les ondes P et S et la zone d'ombre qu'elles dessinent",
+        "Richard Oldham, à partir du retard des ondes sismiques qui traversent le centre de la Terre",
         "Beno Gutenberg, en localisant précisément la limite noyau-manteau à 2900 km",
         "Charles Richter, en développant l'échelle de mesure de la magnitude des séismes"
       ],
       "c": 1,
-      "e": "Oldham (1906) identifie les ondes P et S dans les sismogrammes et déduit l'existence d'un noyau liquide (zone d'ombre des ondes S)."
+      "e": "Oldham avait distingué les ondes P et S dès la fin des années 1890. En 1906, il déduit l'existence d'un noyau. Son état liquide est établi par Jeffreys en 1926. Source : https://ui.adsabs.harvard.edu/abs/1980AmJPh..48..705B/abstract"
     },
     {
       "uid": "fr-21-011",
@@ -130,7 +130,7 @@ QDB[21] = {
         "La découverte de la radioactivité naturelle des roches et son usage en datation, formalisée deux siècles plus tard"
       ],
       "c": 2,
-      "e": "Nicolas Sténon (Niels Stensen) posa les bases de la stratigraphie deux siècles avant Hutton et Lyell ; ses trois principes sont encore enseignés aujourd'hui."
+      "e": "Nicolas Sténon (Niels Stensen) posa les bases de la stratigraphie plus d'un siècle avant Hutton et Lyell ; ses trois principes sont encore enseignés aujourd'hui."
     },
     {
       "uid": "fr-21-012",
@@ -166,7 +166,7 @@ QDB[21] = {
         "La découverte de la croûte océanique par sondage acoustique systématique des fonds marins lors de campagnes hydrographiques"
       ],
       "c": 0,
-      "e": "Wegener n'avait pas de mécanisme plausible (la tectonique des plaques viendra 40 ans après) : sa théorie fut confirmée dans les années 1960 par les données de paléomagnétisme et d'expansion des fonds océaniques."
+      "e": "Wegener n'avait pas de mécanisme plausible (la tectonique des plaques viendra 50 ans après) : sa théorie fut confirmée dans les années 1960 par les données de paléomagnétisme et d'expansion des fonds océaniques."
     },
     {
       "uid": "fr-21-015",
@@ -178,7 +178,7 @@ QDB[21] = {
         "Elle classa les minéraux selon leur structure cristallographique, prolongeant les travaux de Haüy"
       ],
       "c": 1,
-      "e": "Ernest Rutherford proposa dès 1905 d'utiliser la désintégration radioactive pour dater les roches : Arthur Holmes réalisa les premières datations Pb en 1911, établissant l'âge de la Terre à environ 4 Ga."
+      "e": "Ernest Rutherford proposa dès 1905 d'utiliser la désintégration radioactive pour dater les roches : Arthur Holmes publia dès 1911 des âges de minéraux allant jusqu'à environ 1,6 Ga. L'âge de 4,55 Ga vint avec Patterson en 1956."
     },
     {
       "uid": "fr-21-016",
@@ -206,7 +206,7 @@ QDB[21] = {
     },
     {
       "uid": "fr-21-018",
-      "q": "La découverte du fond plat des océans et des dorsales par la campagne HMS Challenger (1872–1876) révéla :",
+      "q": "L'expédition du HMS Challenger (1872–1876) révéla :",
       "opts": [
         "L'absence quasi totale de sédimentation observée dans les grands fonds océaniques, contredisant les attentes des naturalistes de l'époque",
         "L’uniformité des fonds océaniques et la présence de granites au large",
@@ -264,7 +264,7 @@ QDB[21] = {
         "La géochronologie radiométrique, fondée sur la désintégration des isotopes radioactifs"
       ],
       "c": 0,
-      "e": "De Re Metallica (1556) est le premier traité systématique de minéralogie et métallurgie, avec classification par propriétés physiques."
+      "e": "De Re Metallica (1556) décrit les mines et la métallurgie. La classification des minéraux par propriétés physiques figure dans De Natura Fossilium (1546)."
     },
     {
       "uid": "fr-21-023",
@@ -328,7 +328,7 @@ QDB[21] = {
     },
     {
       "uid": "fr-21-028",
-      "q": "Que mesurent Morgan, McKenzie & Parker en 1967-68 ?",
+      "q": "Qu'apportent Morgan, McKenzie et Parker en 1967-68 ?",
       "opts": [
         "Ils mesurent les déplacements des plaques grâce à un réseau mondial de GPS",
         "Ils datent précisément les anomalies magnétiques des dorsales par radiochronologie",
@@ -376,15 +376,15 @@ QDB[21] = {
     },
     {
       "uid": "fr-21-032",
-      "q": "La controverse du Neptune vs Pluton (fin XVIIIe) opposait :",
+      "q": "Qui la controverse entre neptunisme et plutonisme (fin du XVIIIe siècle) opposait-elle ?",
       "opts": [
-        "Deux théories concurrentes sur l'origine chimique de la vie primitive, opposant un milieu réducteur à un milieu hydrothermal profond",
-        "Le créationnisme biblique, défendant une création fixe des espèces, à l'évolutionnisme naissant défendu par Lamarck à la même époque",
-        "La dérive des continents à peine esquissée à la théorie fixiste alors largement dominante dans la géologie académique du continent",
+        "Buffon, partisan d'une Terre très ancienne, et Cuvier, qui expliquait les faunes disparues par des catastrophes",
+        "Lamarck, partisan de la transformation des espèces, et Linné, qui les considérait comme fixes",
+        "Lyell, partisan de causes lentes et actuelles, et Agassiz, qui défendait une grande glaciation passée",
         "Werner, partisan d’une origine océanique des roches, et Hutton, qui soulignait le rôle de la chaleur interne"
       ],
       "c": 3,
-      "e": "La controverse Neptunisme/Plutonisme a structuré la géologie de la fin du XVIIIe : Hutton prouva l'origine ignée des granites (contact avec des calcaires à Salisbury Crags) et établit la théorie de la Terre basée sur le cycle des roches."
+      "e": "La controverse Neptunisme/Plutonisme a structuré la géologie de la fin du XVIIIe : Hutton montra que le granite s'était mis en place à l'état fondu (filons de Glen Tilt) et établit la théorie de la Terre basée sur le cycle des roches."
     },
     {
       "uid": "fr-21-033",
@@ -590,7 +590,7 @@ QDB[21] = {
         "~2900 km, à partir des ondes P difractées"
       ],
       "c": 3,
-      "e": "La discontinuité Noyau-Manteau (CMB) à ~2900 km est identifiée par Gutenberg à partir de la déphasage des ondes P : une des limites majeures de la structure interne."
+      "e": "La discontinuité Noyau-Manteau (CMB) à ~2900 km est identifiée par Gutenberg à partir du retard des ondes P : une des limites majeures de la structure interne."
     },
     {
       "uid": "fr-21-050",
@@ -796,7 +796,7 @@ QDB[21] = {
         "Une croûte dense, sans fractures, et peu d’impacts anciens"
       ],
       "c": 2,
-      "e": "La cartographie gravitationnelle fine de GRAIL révèle que la croûte lunaire est un milieu extrêmement fracturé et poreux : héritage du bombardement tardif intense (~3,9 Ga). Précision : Une croûte très poreuse (~12% de porosité) et une histoire d'impacts intenses, contrainte directe sur les modèles de formation lunaire."
+      "e": "La cartographie gravitationnelle fine de GRAIL révèle que la croûte lunaire est un milieu extrêmement fracturé et poreux : héritage d'un bombardement ancien et intense. Précision : Une croûte très poreuse (~12% de porosité) et une histoire d'impacts intenses, contrainte directe sur les modèles de formation lunaire."
     },
     {
       "uid": "fr-21-067",
@@ -812,7 +812,7 @@ QDB[21] = {
     },
     {
       "uid": "fr-21-068",
-      "q": "Comment Sedgwick & Murchison (1836) fondent-ils la biostratigraphie paléozoïque ?",
+      "q": "Comment Sedgwick et Murchison (1835) fondent-ils la biostratigraphie paléozoïque ?",
       "opts": [
         "Ils cartographient le Paléozoïque de l’ensemble du continent européen",
         "Ils découvrent les premières faunes connues du Précambrien d’Écosse",
@@ -1006,7 +1006,7 @@ QDB[21] = {
     },
     {
       "uid": "fr-21-084",
-      "q": "Pourquoi la confirmation du cratère de Chicxulub (1991) par forage offshore est-elle une étape décisive au-delà de la couche d'iridium d'Alvarez ?",
+      "q": "Pourquoi l'identification du cratère de Chicxulub (1991), par la géophysique et des carottes de forage, est-elle une étape décisive au-delà de la couche d'iridium d'Alvarez ?",
       "opts": [
         "Elle identifie la source physique de l’impact et rend l’hypothèse vérifiable",
         "Elle montre que l’impact a eu lieu en plein océan, loin des plateaux continentaux",
@@ -1122,7 +1122,7 @@ QDB[21] = {
         "Adapter les compétences aux ressources et aux stockages nécessaires à la transition"
       ],
       "c": 3,
-      "e": "L'AIE estime que les besoins en géologues spécialisés (géothermie, CCS, minerais critiques) vont doubler ou tripler d'ici 2040, mais la profession doit se repositionner activement dans la narration de la transition énergétique."
+      "e": "Géothermie, stockage de CO₂ et minerais critiques demandent les mêmes savoir-faire que le pétrole : cartographier, forer, modéliser le sous-sol."
     },
     {
       "uid": "fr-21-094",

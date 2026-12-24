@@ -399,7 +399,7 @@ QDB_EN[11] = {
       "lvl": 0,
       "idx": 22,
       "uid": "en-11-023",
-      "q": "The Folk (1954) classification for sandstones uses:",
+      "q": "Folk's compositional classification of sandstones uses:",
       "opts": [
         "A binary Na-K diagram to name sandstones by their alkalinity",
         "A color scale to name sandstones by their oxidation",
@@ -407,7 +407,7 @@ QDB_EN[11] = {
         "Carbonate content as the main criterion, in the manner of the Dunham classification"
       ],
       "c": 2,
-      "e": "Folk defines arkose (>25% feldspar), litharenite, greywacke, and quartzarenite based on the Q-F-L triangle. Detail: A Q-F-L (Quartz-Feldspar-Lithics) ternary diagram to name sandstones according to their composition."
+      "e": "Folk defines quartzarenite (> 95% quartz), subarkose, arkose, sublitharenite and litharenite on the Q-F-L triangle. His 1954 diagram (gravel-sand-mud) deals with grain size instead. Detail: A Q-F-L (Quartz-Feldspar-Lithics) ternary diagram to name sandstones according to their composition."
     },
     {
       "tid": 11,
@@ -569,7 +569,7 @@ QDB_EN[11] = {
       "uid": "en-11-059",
       "q": "In a complete Bouma sequence, the basal Ta interval corresponds to:",
       "opts": [
-        "A massive or coarse graded interval, corresponding to the initial bedload",
+        "A massive or coarse graded interval, deposited rapidly from the concentrated suspension",
         "An upper interval of plane-parallel laminations, deposited under upper flow regime",
         "A terminal pelagic clay interval, deposited after the complete cessation of the turbidity flow",
         "An interval of oblique laminations or climbing ripples, under lower flow regime"
@@ -634,7 +634,7 @@ QDB_EN[11] = {
         "Smectite into illite, releasing water and silica with increased compaction"
       ],
       "c": 3,
-      "e": "Illitization (smectite → illite, T > 70–120°C) is irreversible and releases water, K⁺, and SiO₂, controlling the diagenesis of the host sandstones."
+      "e": "Illitization (smectite → illite, T > 70–120°C) is irreversible, consumes potassium and releases water and silica, controlling the diagenesis of the host sandstones. Source: https://link.springer.com/article/10.1346/CCMN.2008.0560106"
     },
     {
       "tid": 11,
@@ -757,7 +757,7 @@ QDB_EN[11] = {
         "Identical fossils on either side of the surface"
       ],
       "c": 1,
-      "e": "An angular unconformity records deformation (folding/tilting) followed by erosion before overlying deposition; a disconformity is simply a gap in sedimentation between layers that remain parallel, often difficult to detect without biostratigraphy."
+      "e": "An angular unconformity records deformation (folding/tilting) followed by erosion before overlying deposition; a disconformity is an erosion surface between layers that remain parallel. Without visible erosion it is called a paraconformity, often revealed only by biostratigraphy."
     },
     {
       "uid": "en-11-065",
@@ -876,7 +876,7 @@ QDB_EN[11] = {
         "Evidence of liquid water under a fainter Sun"
       ],
       "c": 3,
-      "e": "High levels of CO₂, CH₄, and N₂ (pressure ~2× the present value) would have kept temperatures above 0°C despite the weaker solar output."
+      "e": "High levels of greenhouse gases (CO₂, CH₄) are the most common explanation. The pressure of the Archean atmosphere remains poorly known."
     },
     {
       "tid": 11,
@@ -954,19 +954,16 @@ QDB_EN[11] = {
       "e": "MTCs (e.g., the Storegga Slide, 3,500 km³) pose major hazards to submarine cables and can generate tsunamis."
     },
     {
-      "tid": 11,
-      "lvl": 0,
-      "idx": 37,
-      "uid": "en-11-038",
-      "q": "Third-order sequence stratigraphy (0.5–3 Myr) mainly reflects:",
+      "uid": "en-11-081",
+      "q": "Two river sandstones have the same grain size, but one contains abundant fresh feldspar. What does the feldspar suggest?",
       "opts": [
-        "Daily tide and coastal-swell variations",
-        "Magnetic-field and mantle-temperature reversals",
-        "Relative sea-level and sediment-supply variations",
-        "Seasonal flood and dry-period alternations"
+        "Very long transport followed by repeated beach reworking",
+        "Deposition far from land in a deep ocean basin",
+        "Rapid erosion or a climate with little chemical weathering",
+        "Precipitation of the grains from river water"
       ],
       "c": 2,
-      "e": "Eustasy is global; tectonics and subsidence modify regional relative sea level. Sequence durations and causes vary."
+      "e": "Feldspar weathers more easily than quartz. It survives when relief is steep, transport is short, or the climate is cold or dry."
     },
     {
       "uid": "en-11-071",

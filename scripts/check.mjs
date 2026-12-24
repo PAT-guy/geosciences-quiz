@@ -18,8 +18,8 @@ const categorical = {
 // Indices de forme encore présents dans la banque. Ces plafonds ne doivent que
 // baisser : les réduire après chaque lot de réécriture.
 export const CUE_LIMITS = {
-  fr: { absolus: 0, catégoriques: 0, parenthèses: 21, longueur: 0 },
-  en: { absolus: 0, catégoriques: 0, parenthèses: 26, longueur: 0 },
+  fr: { absolus: 0, catégoriques: 0, parenthèses: 20, longueur: 0 },
+  en: { absolus: 0, catégoriques: 0, parenthèses: 24, longueur: 0 },
 };
 
 // En dessous de dix questions, un quiz de niveau serait plus court ou répétitif.

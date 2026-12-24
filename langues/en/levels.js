@@ -1,19 +1,19 @@
 window.LEVELS_EN = [
   {
     "name": "Discovery",
-    "color": "#7dc951",
+    "color": "#3b7d1c",
     "badge": "N0",
     "desc": "No prerequisites"
   },
   {
     "name": "High School / Prep",
-    "color": "#34b2c9",
+    "color": "#1b7488",
     "badge": "N1",
     "desc": "Fundamental concepts"
   },
   {
     "name": "Bachelor's",
-    "color": "#fd9a52",
+    "color": "#a5521a",
     "badge": "N2",
     "desc": "Intermediate concepts"
   },

@@ -630,10 +630,10 @@ QDB[4] = {
     },
     {
       "uid": "fr-04-053",
-      "q": "La stratigraphie isotopique du strontium (⁸⁷Sr/⁸⁶Sr) permet :",
+      "q": "La stratigraphie isotopique du strontium (⁸⁷Sr/⁸⁶Sr) permet de :",
       "opts": [
-        "De mesurer la paléotempérature de l'eau de mer au moment du dépôt",
-        "De corréler les roches plutoniques entre elles à l'échelle d'un même batholite",
+        "Mesurer la paléotempérature de l'eau de mer au moment du dépôt",
+        "Corréler les roches plutoniques entre elles à l'échelle d'un même batholite",
         "Mesurer la profondeur de dépôt des sédiments lacustres à partir de leur rapport isotopique",
         "Comparer le rapport isotopique des carbonates à la courbe de référence de l’eau de mer"
       ],
@@ -848,12 +848,12 @@ QDB[4] = {
     },
     {
       "uid": "fr-04-071",
-      "q": "La controverse sur la définition du Quaternaire a abouti à :",
+      "q": "La controverse sur la définition du Quaternaire a conduit à :",
       "opts": [
-        "La suppression pure et simple du Quaternaire en tant que période géologique formellement reconnue",
+        "Supprimer le Quaternaire des périodes géologiques officielles",
         "Fixer sa base à celle du Gélasien, vers 2,58 Ma",
         "Fixer sa base à celle du Miocène, vers 23 Ma",
-        "Son extension rétroactive jusqu'à 3,6 Ma, englobant l'ensemble du Pliocène supérieur et moyen"
+        "Fixer sa base à celle du Plaisancien, vers 3,6 Ma"
       ],
       "c": 1,
       "e": "En juin 2009, l'IUGS a ratifié l'abaissement de la base du Quaternaire et du Pléistocène à celle du Gélasien (2,58 Ma), près de l'inversion Gauss-Matuyama. Le Gélasien est ainsi passé du Pliocène au Pléistocène, dont la base était auparavant fixée vers 1,8 Ma. Source : https://quaternary.stratigraphy.org/definitions"
@@ -1114,7 +1114,7 @@ QDB[4] = {
     },
     {
       "uid": "fr-04-093",
-      "q": "Le paradoxe de la diversification silurienne post-extinction ordovicienne illustre :",
+      "q": "La diversification silurienne qui suit l'extinction de la fin de l'Ordovicien illustre :",
       "opts": [
         "La diversification des survivants dans les niches libérées après une extinction",
         "L’arrêt durable de la diversification après la disparition des prédateurs",

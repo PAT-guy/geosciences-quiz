@@ -181,16 +181,16 @@ QDB[1] = {
       "e": "M est le pourcentage en volume de minéraux mafiques et apparentés. L'IUGS place les roches ultramafiques à M ≥ 90."
     },
     {
-      "uid": "fr-01-016",
-      "q": "La texture porphyrique d'une roche volcanique indique :",
+      "uid": "fr-01-089",
+      "q": "Pourquoi une pierre ponce flotte-t-elle souvent sur l'eau ?",
       "opts": [
-        "Une différence de taille liée à l’histoire de cristallisation",
-        "Un refroidissement rapide de la lave au contact de l’eau",
-        "Un refroidissement très lent et homogène en chambre magmatique profonde",
-        "Un métamorphisme régional de haute température affectant la roche"
+        "Ses minéraux sont plus légers que l'eau liquide",
+        "Sa surface vitreuse repousse les molécules d'eau",
+        "Son magma était trop pauvre en silice et en gaz",
+        "Ses nombreuses bulles de gaz abaissent sa densité"
       ],
-      "c": 0,
-      "e": "Les phénocristaux (olivine, plagioclase, pyroxène) cristallisent dans la chambre ; la mésostase se forme lors du refroidissement rapide en surface."
+      "c": 3,
+      "e": "La ponce est un verre volcanique très vacuolaire. Son verre est plus dense que l'eau, mais les bulles isolées font flotter l'ensemble, jusqu'à ce que l'eau les remplisse."
     },
     {
       "uid": "fr-01-017",
@@ -220,7 +220,7 @@ QDB[1] = {
       "uid": "fr-01-019",
       "q": "La série calco-alcaline se distingue de la série tholéiitique par :",
       "opts": [
-        "Un enrichissement en fer lors de la différenciation (trend tholéiitique)",
+        "Un enrichissement en fer plus marqué au début de la différenciation",
         "Un enrichissement en fer moins prononcé pendant la différenciation",
         "Une absence totale de pyroxène dans les laves différenciées",
         "Une teneur plus élevée en MgO dans les termes basiques initiaux"
@@ -471,16 +471,16 @@ QDB[1] = {
       "e": "La coésite (P > 2,5 GPa) et le diamant dans des gneiss métapélitiques (ex. Dabie Shan, Dora Maira) prouvent une subduction continentale à > 90 km."
     },
     {
-      "uid": "fr-01-040",
-      "q": "Le diagramme TAS (Total Alkali vs Silica) classe les roches volcaniques selon :",
+      "uid": "fr-01-088",
+      "q": "Une roche volcanique contient du quartz et du feldspath potassique, avec environ 72 % de silice. De quelle roche s'agit-il ?",
       "opts": [
-        "Magnésium et fer totaux",
-        "Quartz et feldspaths modaux",
-        "Silice et alumine totales",
-        "Silice et alcalins totaux"
+        "Une andésite",
+        "Un basalte",
+        "Une rhyolite",
+        "Une phonolite"
       ],
-      "c": 3,
-      "e": "Le TAS (Le Bas et al. 1986) est le standard IUGS pour nommer les laves sur la base des analyses géochimiques des éléments majeurs."
+      "c": 2,
+      "e": "La rhyolite est l'équivalent volcanique du granite. L'andésite et le basalte contiennent moins de silice ; la phonolite porte des feldspathoïdes, incompatibles avec le quartz."
     }
   ],
   "2": [
@@ -704,7 +704,7 @@ QDB[1] = {
     },
     {
       "uid": "fr-01-059",
-      "q": "Le paradoxe Nb-Ta dans les arcs s'explique par :",
+      "q": "L'anomalie négative en Nb-Ta des magmas d'arc s'explique surtout par :",
       "opts": [
         "La rétention de Nb-Ta dans le rutile de la plaque plongeante",
         "Un fractionnement précoce et marqué de la hornblende du magma",
@@ -740,7 +740,7 @@ QDB[1] = {
     },
     {
       "uid": "fr-01-062",
-      "q": "Le paradoxe des éclogites UHP exhumées est que :",
+      "q": "Ce qui rend remarquables les éclogites d'ultra-haute pression (UHP) exhumées, c'est que :",
       "opts": [
         "Elles conservent des indices de pressions très élevées après remontée",
         "Elles contiennent des minéraux de basse pression formés en profondeur",
@@ -910,7 +910,7 @@ QDB[1] = {
     },
     {
       "uid": "fr-01-076",
-      "q": "La densité de probabilité de détection d'une discontinuité par l'imagerie sismique est limitée par :",
+      "q": "Au sein d'un massif rocheux, la détection d'une discontinuité par imagerie sismique est limitée par :",
       "opts": [
         "Le contraste d’impédance, la résolution et la géométrie d’acquisition",
         "La teneur en eau des roches, leur âge et leur couleur d’altération",
@@ -942,7 +942,7 @@ QDB[1] = {
         "Une brecciation hydraulique liée à la surpression de fluides"
       ],
       "c": 1,
-      "e": "La foliation C-S, les bandes σ et δ autour des porphyroclastes, et le sens de cisaillement (toit vers le nord, etc.) sont les critères de sens de déplacement dans les mylonites."
+      "e": "Dans une ultramylonite, la matrice recristallisée à grain très fin dépasse 90 % de la roche. Les plans C-S et les porphyroclastes asymétriques (σ, δ) indiquent le sens du cisaillement."
     },
     {
       "uid": "fr-01-079",

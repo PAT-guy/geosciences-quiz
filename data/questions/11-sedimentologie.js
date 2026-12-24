@@ -129,7 +129,7 @@ QDB[11] = {
         "À grande profondeur (>5 km), lorsque la compaction chimique par pression-dissolution prend le relais",
         "Avant même le dépôt du sédiment, dès sa mise en suspension dans la colonne d'eau",
         "Lors des épisodes d'émersion, quand le sédiment est exposé à l'altération météorique",
-        "Dans les premiers centaines de mètres d'enfouissement où la porosité chute de ~70% à ~30%"
+        "Dans les premières centaines de mètres d'enfouissement où la porosité chute de ~70% à ~30%"
       ],
       "c": 3,
       "e": "L'argile fraîche a une porosité de 70–80% ; la compaction mécanique la réduit à 30–40% dans les premiers kilomètres."
@@ -252,7 +252,7 @@ QDB[11] = {
         "Un dépôt chaotique de blocs glissés gravitairement dans un bassin"
       ],
       "c": 3,
-      "e": "Les olistromes résultent de glissements gravitaires sous-marins massifs, produisant un mélange chaotique de blocs dans une matrice fine. Précision : Un dépôt chaotique de blocs glissés gravitairement dans un bassin (mélange blocs et matrice)."
+      "e": "Les olistostromes résultent de glissements gravitaires sous-marins massifs, produisant un mélange chaotique de blocs dans une matrice fine. Précision : Un dépôt chaotique de blocs glissés gravitairement dans un bassin (mélange blocs et matrice)."
     },
     {
       "uid": "fr-11-024",
@@ -264,7 +264,7 @@ QDB[11] = {
         "Une remontée du niveau marin relatif, déplaçant la ligne de rivage vers l'intérieur"
       ],
       "c": 3,
-      "e": "Le Transgressive Systems Tract (TST) est borné à sa base par la SIM et au sommet par la surface d'inondation maximale."
+      "e": "Le Transgressive Systems Tract (TST) est limité à sa base par la surface de transgression et au sommet par la surface d'inondation maximale."
     },
     {
       "uid": "fr-11-025",
@@ -404,7 +404,7 @@ QDB[11] = {
       "uid": "fr-11-034",
       "q": "Par rapport à un delta, un estuaire se caractérise par :",
       "opts": [
-        "Un embouchure envahie par la mer où se mêlent influences fluviales et marines",
+        "Une embouchure envahie par la mer où se mêlent influences fluviales et marines",
         "Un apport fluvial dominant qui construit des lobes vers le large",
         "Une avancée du littoral vers le large sous l’effet d’apports fluviaux abondants",
         "Une étendue d’eau douce fermée, alimentée par la fonte d’un glacier"
@@ -464,7 +464,7 @@ QDB[11] = {
       "uid": "fr-11-039",
       "q": "Dans une séquence de Bouma complète, l'intervalle Ta (base) correspond à :",
       "opts": [
-        "Un intervalle massif ou granoclassé grossier, correspondant à la charge de fond initiale",
+        "Un intervalle massif ou granoclassé grossier, déposé rapidement par la suspension concentrée",
         "Un intervalle supérieur de laminations planes et parallèles, déposé en régime d'écoulement supérieur",
         "Un intervalle argileux pélagique terminal, déposé après l'arrêt complet de l'écoulement turbide",
         "Un intervalle de laminations obliques ou rides ascendantes (climbing ripples), en régime inférieur"
@@ -522,7 +522,7 @@ QDB[11] = {
     },
     {
       "uid": "fr-11-044",
-      "q": "La classification de Folk (1954) pour les grès utilise :",
+      "q": "La classification compositionnelle de Folk pour les grès utilise :",
       "opts": [
         "Un diagramme binaire Na-K pour nommer les grès selon leur alcalinité",
         "Une échelle de couleurs pour nommer les grès selon leur oxydation",
@@ -530,7 +530,7 @@ QDB[11] = {
         "La teneur en carbonate comme critère principal, à la manière de la classification de Dunham"
       ],
       "c": 2,
-      "e": "Folk définit arkose (>25% feldspar), litharenite, greywacke, quartzarenite selon le triangle Q-F-L. Précision : Un diagramme ternaire Q-F-L (Quartz-Feldspath-Lithoclastes) pour nommer les grès selon leur composition."
+      "e": "Folk définit quartzarénite (> 95 % de quartz), subarkose, arkose, sublitharénite et litharénite selon le triangle Q-F-L. Son diagramme de 1954 (gravier-sable-boue) porte, lui, sur la granulométrie. Précision : Un diagramme ternaire Q-F-L (Quartz-Feldspath-Lithoclastes) pour nommer les grès selon leur composition."
     },
     {
       "uid": "fr-11-045",
@@ -542,7 +542,7 @@ QDB[11] = {
         "La smectite en illite, libérant de l'eau et de la silice avec augmentation de la compaction"
       ],
       "c": 3,
-      "e": "L'illitisation (smectite → illite, T > 70–120°C) est irréversible et libère eau, K⁺ et SiO₂, contrôlant la diagenèse des grès encaissants."
+      "e": "L'illitisation (smectite → illite, T > 70–120°C) est irréversible, consomme du potassium et libère de l'eau et de la silice, contrôlant la diagenèse des grès encaissants. Source : https://link.springer.com/article/10.1346/CCMN.2008.0560106"
     },
     {
       "uid": "fr-11-046",
@@ -570,7 +570,7 @@ QDB[11] = {
     },
     {
       "uid": "fr-11-048",
-      "q": "Le paradoxe de la dolomie (dolomite problem) réside dans le fait que :",
+      "q": "Le « problème de la dolomie » tient au fait que :",
       "opts": [
         "La dolomite est rare dans les roches anciennes mais précipite en abondance dans les mers actuelles",
         "La dolomite est plus soluble que la calcite, ce qui empêcherait sa préservation à long terme",
@@ -620,7 +620,7 @@ QDB[11] = {
     },
     {
       "uid": "fr-11-052",
-      "q": "Une discordance angulaire (angular unconformity) se distingue d'une paraconformité (disconformity) par :",
+      "q": "Une discordance angulaire (angular unconformity) se distingue d'une disconformité par :",
       "opts": [
         "Des couches parallèles de part et d’autre d’une surface d’érosion",
         "Des orientations différentes des couches de part et d’autre de la surface",
@@ -628,7 +628,7 @@ QDB[11] = {
         "Des fossiles identiques de part et d’autre de la surface"
       ],
       "c": 1,
-      "e": "La discordance angulaire enregistre une déformation (plissement/basculement) puis érosion avant le dépôt sus-jacent ; la paraconformité est une simple lacune de sédimentation entre couches restées parallèles, souvent difficile à détecter sans biostratigraphie."
+      "e": "La discordance angulaire enregistre une déformation (plissement/basculement) puis érosion avant le dépôt sus-jacent ; la disconformité est une surface d'érosion entre couches restées parallèles. Sans trace d'érosion visible, on parle de paraconformité, que seule la biostratigraphie révèle souvent."
     },
     {
       "uid": "fr-11-053",
@@ -930,7 +930,7 @@ QDB[11] = {
         "De l’eau liquide sous un Soleil moins lumineux"
       ],
       "c": 3,
-      "e": "Des teneurs élevées de CO₂, CH₄ et N₂ (pression ~2× actuelle) auraient maintenu les températures au-dessus de 0°C malgré le faible ensoleillement."
+      "e": "Des teneurs élevées en gaz à effet de serre (CO₂, CH₄) sont l'explication la plus courante. La pression de l'atmosphère archéenne reste mal connue."
     },
     {
       "uid": "fr-11-078",

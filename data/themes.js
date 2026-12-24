@@ -159,19 +159,19 @@ var THEMES = [
 var LEVELS = [
   {
     "name": "Découverte",
-    "color": "#7dc951",
+    "color": "#3b7d1c",
     "badge": "N0",
     "desc": "Aucun prérequis"
   },
   {
     "name": "Lycée / Prépa",
-    "color": "#34b2c9",
+    "color": "#1b7488",
     "badge": "N1",
     "desc": "Notions fondamentales"
   },
   {
     "name": "Licence",
-    "color": "#fd9a52",
+    "color": "#a5521a",
     "badge": "N2",
     "desc": "Concepts intermédiaires"
   },

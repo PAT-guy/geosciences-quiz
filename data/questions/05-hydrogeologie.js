@@ -763,16 +763,16 @@ QDB[5] = {
       "e": "Aquifère captif : S = b(α+nβ)ρ_eau×g ≈ 10⁻⁵-10⁻³ (compressibilité élastique). Aquifère libre : Sy ≈ 0,05-0,30."
     },
     {
-      "uid": "fr-05-064",
-      "q": "L'équation de Richards pour l'écoulement en zone non saturée est :",
+      "uid": "fr-05-088",
+      "q": "Après une pluie sur un sol sec, pourquoi l'infiltration ralentit-elle avec le temps ?",
       "opts": [
-        "∂C/∂t = D∂²C/∂x² - v∂C/∂x : équation d'advection-dispersion pour les solutés",
-        "∂θ/∂t = −K∇h : équation linéaire du premier ordre (K et ψ indépendants de θ)",
-        "∂²h/∂x² = S/T × ∂h/∂t : équation de diffusivité hydraulique (Boussinesq) en zone saturée",
-        "∂θ/∂t = ∇·[K(θ)∇(ψ+z)] : équation non linéaire de Richards (K et ψ dépendent de θ)"
+        "Le gradient de succion diminue à mesure que le sol s'humidifie",
+        "La viscosité de l'eau augmente au contact des grains du sol",
+        "La gravité diminue avec la profondeur du front d'humectation",
+        "La porosité totale du sol augmente pendant l'épisode de pluie"
       ],
-      "c": 3,
-      "e": "Richards : non-linéaire car K(θ) et ψ(θ) varient fortement avec la teneur en eau θ."
+      "c": 0,
+      "e": "Au début, le sol sec aspire fortement l'eau. Quand le front d'humectation descend, ce gradient s'affaiblit et la vitesse d'infiltration tend vers la conductivité hydraulique à saturation."
     },
     {
       "uid": "fr-05-065",

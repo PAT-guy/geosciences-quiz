@@ -82,7 +82,7 @@ QDB[10] = {
         "Calculer les réserves d'hydrocarbures (STOIIP = A×h×φ×(1-Sw)/Bo) à partir des diagraphies de puits"
       ],
       "c": 2,
-      "e": "Stéréogramme : projection de l'orientation des éléments structuraux (plans → grands cercles, lignes → pôles)."
+      "e": "Stéréogramme : projection de l'orientation des éléments structuraux (plans → grands cercles ou pôles, lignes → points)."
     },
     {
       "uid": "fr-10-008",
@@ -202,7 +202,7 @@ QDB[10] = {
         "Une déformation répartie dans une bande"
       ],
       "c": 3,
-      "e": "Les zones de cisaillement ductile (ex. zones de cisaillement de Rennes, de la Cévennes) accommodent des kilomètres de déplacement horizontal ou oblique dans la croûte inférieure."
+      "e": "Les zones de cisaillement ductile (ex. cisaillement sud-armoricain) accommodent des kilomètres de déplacement horizontal ou oblique dans la croûte inférieure."
     },
     {
       "uid": "fr-10-018",
@@ -276,7 +276,7 @@ QDB[10] = {
         "La déposition de sédiments continentaux en contexte de rift intracontinental"
       ],
       "c": 2,
-      "e": "Les prismes d'accrétion (ex. prisme de Barbade, de Nankai) sont des archives tectoniques majeurs : leur analyse en sismique et par forage (IODP) révèle les mécanismes de couplage sismique aux zones de subduction."
+      "e": "Les prismes d'accrétion (ex. prisme de Barbade, de Nankai) sont des archives tectoniques majeures : leur analyse en sismique et par forage (IODP) révèle les mécanismes de couplage sismique aux zones de subduction."
     },
     {
       "uid": "fr-10-024",
@@ -324,7 +324,7 @@ QDB[10] = {
         "La réactivation en compression d’anciennes structures extensives"
       ],
       "c": 3,
-      "e": "L'inversion tectonique (ex. Bassin de Paris aux Pyrénées, mer du Nord en compression) réactive les failles normales en failles inverses : les axes d'anticlinal d'inversion contiennent de nombreux pièges pétroliers."
+      "e": "L'inversion tectonique (ex. bassins inversés des Pyrénées, du sud de la mer du Nord) réactive les failles normales en failles inverses : les axes d'anticlinal d'inversion contiennent de nombreux pièges pétroliers."
     },
     {
       "uid": "fr-10-061",
@@ -374,7 +374,7 @@ QDB[10] = {
         "Le sens et l'angle de pendage d'une couche à partir de la forme en V que trace son contact avec le relief"
       ],
       "c": 3,
-      "e": "Règle des V : V ouvert vers le bas (pendage même sens que la pente) ; V ouvert vers le haut (pendage > pente) ; vertical (pas de V)."
+      "e": "Dans une vallée, le V pointe vers l'amont si la couche plonge vers l'amont, ou vers l'aval moins fortement que le thalweg. Il pointe vers l'aval si elle plonge vers l'aval plus fortement que lui. Une couche verticale recoupe le relief en ligne droite."
     },
     {
       "uid": "fr-10-032",
@@ -386,7 +386,7 @@ QDB[10] = {
         "Les quartz rubanés dont la forme allongée indique l'axe de raccourcissement du cisaillement"
       ],
       "c": 2,
-      "e": "Indicateurs cinématiques : σ-clasts (queues de recristallisation), S-C, C', δ-clasts, bookshelf (micas), boudins asymétriques."
+      "e": "Indicateurs cinématiques : σ-clasts (queues de recristallisation), S-C, C', δ-clasts, structures en dominos (feldspaths), boudins asymétriques."
     },
     {
       "uid": "fr-10-033",
@@ -532,7 +532,7 @@ QDB[10] = {
         "Des failles décrochantes avec composante inverse et linéations obliques"
       ],
       "c": 3,
-      "e": "Transpression : D = D_pure shear + D_simple shear → failles obliques, fleur positive, fabrics subhorizontaux (Sanderson & Marchini). Précision : Des failles décrochantes avec composante inverse (positive flower structures) et linéations obliques."
+      "e": "Transpression : D = D_pure shear + D_simple shear → failles obliques, structures en fleur positives (Sanderson & Marchini). Précision : Des failles décrochantes avec composante inverse (positive flower structures) et linéations obliques."
     },
     {
       "uid": "fr-10-045",
@@ -568,7 +568,7 @@ QDB[10] = {
         "Une subsidence thermique est associée à un refroidissement du manteau"
       ],
       "c": 1,
-      "e": "Les structures en fleur positive (transpression, ex. faille de Palmyre) révèlent une composante inverse ; les fleurs négatives (transtension) montrent une composante normale, visibles en sismique réflexion."
+      "e": "Les structures en fleur positive (transpression, ex. certains segments de la faille de San Andreas) révèlent une composante inverse ; les fleurs négatives (transtension) montrent une composante normale, visibles en sismique réflexion."
     },
     {
       "uid": "fr-10-048",
@@ -604,7 +604,7 @@ QDB[10] = {
         "La pression de fluide reste inférieure à la pression hydrostatique, fermant les veines parallèles à σ₁"
       ],
       "c": 2,
-      "e": "Les veines d'extension hydraulique (Mode I) sont perpendiculaires à σ₃ ; leur orientation donne le paléo-σ₁ et leur espacement reflète la ténacité de la roche et le gradient de pression de fluide."
+      "e": "Les veines d'extension hydraulique (Mode I) sont perpendiculaires à σ₃ ; leur orientation donne la direction du paléo-σ₃ et leur espacement reflète la ténacité de la roche et le gradient de pression de fluide."
     }
   ],
   "4": [
@@ -618,7 +618,7 @@ QDB[10] = {
         "Une déformation coaxiale avec les mêmes axes principaux de déformation finie et de déformation vitesse"
       ],
       "c": 2,
-      "e": "Cisaillement simple : γ augmente → marqueurs → plan C. Aucune épaisseur perpendiculaire. X augmente, Z ↓, Y = constant. Précision : Une rotation progressive des marqueurs vers le plan de cisaillement (attractor) et une extension de l'axe X sans limite."
+      "e": "Cisaillement simple : γ augmente → marqueurs → plan C. L'épaisseur de la zone ne change pas. X augmente, Z ↓, Y = constant. Précision : Une rotation progressive des marqueurs vers le plan de cisaillement (attractor) et une extension de l'axe X sans limite."
     },
     {
       "uid": "fr-10-052",
@@ -666,7 +666,7 @@ QDB[10] = {
         "Un durcissement de travail (work hardening) progressif sans restauration ni recristallisation dynamique"
       ],
       "c": 2,
-      "e": "Mylonites : réduction granulométrique par DRX (BLG, SGR, GBM selon T°). Foliation S-C, linéation d'étirement. Quartz : riban."
+      "e": "Mylonites : réduction granulométrique par DRX (BLG, SGR, GBM selon T°). Foliation S-C, linéation d'étirement. Quartz en rubans."
     },
     {
       "uid": "fr-10-056",
@@ -714,7 +714,7 @@ QDB[10] = {
         "La longueur de rupture dépend des segments mobilisés, qui peuvent rompre ensemble lors d’un séisme"
       ],
       "c": 3,
-      "e": "La rupture multi-segment (ex. Turquie 2023, séquence de Karamanlı, M7.8+7.5) est l'un des phénomènes les plus difficiles à anticiper en sismologie ; elle peut dépasser les magnitudes de référence des études d'aléa."
+      "e": "La rupture multi-segment (ex. Turquie 2023, séquence de Kahramanmaraş, M 7,8 et 7,5) est l'un des phénomènes les plus difficiles à anticiper en sismologie ; elle peut dépasser les magnitudes de référence des études d'aléa."
     },
     {
       "uid": "fr-10-060",

@@ -1,27 +1,52 @@
 let examTimerInterval = null;
+// Matière : tout le programme, une famille de thèmes (« cat:… ») ou un seul thème.
+function buildExamSubjects() {
+  const en = state.lang === "en";
+  const select = document.getElementById("exam-m");
+  const kept = THEMES.findIndex((t) => String(t.id) === select.value) >= 0 ? select.value : "";
+  const group = (label, options) => {
+    const el = document.createElement("optgroup");
+    el.label = label;
+    el.append(...options);
+    return el;
+  };
+  select.replaceChildren(
+    new Option(en ? "All subjects" : "Toutes les matières", ""),
+    group(en ? "Families" : "Familles", [...new Set(THEMES.map((t) => t.cat))].map((cat) => new Option(cat, `cat:${cat}`))),
+    group(en ? "Topics" : "Thèmes", THEMES.map((t) => new Option(t.name, t.id))),
+  );
+  select.value = kept;
+  updateExamCount();
+}
+function examPool() {
+  const subject = document.getElementById("exam-m").value;
+  const lvl = +document.getElementById("exam-l").value;
+  const wanted = THEMES.filter((t) => !subject || subject === `cat:${t.cat}` || subject === String(t.id));
+  return questionList(Object.fromEntries(wanted.map((t) => [t.id, QDB[t.id] || {}])))
+    .filter((q) => lvl === -1 || q.lvl === lvl);
+}
+// Un thème à un seul niveau compte parfois moins de questions que demandé : le dire avant.
+function updateExamCount() {
+  const en = state.lang === "en";
+  const total = examPool().length;
+  const asked = +document.getElementById("exam-n").value;
+  document.getElementById("exam-count").textContent =
+    total < asked
+      ? en
+        ? `Only ${total} questions match this choice: the exam will have ${total}.`
+        : `Seulement ${total} questions correspondent à ce choix : l'examen en comptera ${total}.`
+      : en
+        ? `${asked} questions drawn from ${total}.`
+        : `${asked} questions tirées parmi ${total}.`;
+}
 function startExam() {
   const n = +document.getElementById("exam-n").value;
   const tMin = +document.getElementById("exam-t").value;
-  const lvl = +document.getElementById("exam-l").value;
-  let pool = [];
-  THEMES.forEach((t) => {
-    if (lvl === -1) {
-      for (let l = 0; l < 5; l++)
-        pool.push(
-          ...(QDB[t.id]?.[l] || []).map((q) => ({ ...q, _tid: t.id, _lvl: l })),
-        );
-    } else
-      pool.push(
-        ...(QDB[t.id]?.[lvl] || []).map((q) => ({
-          ...q,
-          _tid: t.id,
-          _lvl: lvl,
-        })),
-      );
-  });
-  const qs = shuf(pool)
-    .slice(0, n)
-    .map((q) => ({ ...q, tid: q._tid, lvl: q._lvl }));
+  const en = state.lang === "en";
+  const subject = document.getElementById("exam-m");
+  const subjectName = subject.value ? subject.selectedOptions[0].textContent : "";
+  const pool = examPool();
+  const qs = shuf(pool).slice(0, n);
   state.cur = {
     tid: -1,
     lvl: -1,
@@ -35,10 +60,11 @@ function startExam() {
     done: false,
   };
   go("quiz");
-  setLabel(document.getElementById("q-title"), "exam", "Examen Blanc");
+  setLabel(document.getElementById("q-title"), "exam", `${en ? "Mock exam" : "Examen blanc"}${subjectName ? ` · ${subjectName}` : ""}`);
   document.getElementById("qlvl-area").style.display = "none";
+  document.getElementById("q-badge").textContent = "";
   document.getElementById("qmode-badge").innerHTML =
-    '<div class="mode-badge">Examen blanc</div>';
+    `<div class="mode-badge">${en ? "Mock exam" : "Examen blanc"}</div>`;
   document.getElementById("quiz-back-btn").onclick = () => {
     if (state.cur.done || confirm("Abandonner l'examen ?")) go("exam");
   };

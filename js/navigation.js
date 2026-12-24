@@ -11,6 +11,8 @@ let state = {
   stats: { total: 0, correct: 0, streak: 0, bestStreak: 0 },
   daily: { date: "", tid: 0, done: false, streak: 0 },
   goal: "",
+  // Niveau d'études choisi (indice de LEVELS), ou null.
+  study: null,
   // Dernier niveau ({tid, lvl}) ou dernière étape de cours ({course, module, section}).
   last: null,
   // Jour de la dernière séance terminée.
@@ -29,6 +31,7 @@ function save() {
         stats: state.stats,
         daily: state.daily,
         goal: state.goal,
+        study: state.study,
         last: state.last,
         session: state.session,
       }),
@@ -74,6 +77,7 @@ function applySavedData(data) {
     state.waitingErrors = [];
   }
   if (typeof data.goal === "string") state.goal = data.goal;
+  if (data.study === null || LEVELS[data.study]) state.study = data.study;
   if (typeof data.session === "string") state.session = data.session;
   if (isRecord(data.last)) state.last = data.last;
   restoreQuestionHistory();
@@ -156,6 +160,9 @@ function go(sec) {
     if (_ql) _ql.style.display = "";
     if (_qh) _qh.style.display = "";
   }
+  if (sec === "themes") buildStudySelect();
+  if (["exam", "express", "flash"].includes(sec)) fillLevelSelects();
+  if (sec === "exam") buildExamSubjects();
   if (sec === "errors") buildErrors();
   if (sec === "sm2") buildSM2();
   if (sec === "fiches") {
@@ -211,6 +218,8 @@ function go(sec) {
     window.showResults = window._origShowResults;
     window._origShowResults = null;
   }
+  // L'accueil a son propre titre principal. Ailleurs, le nom du site en tient lieu.
+  document.getElementById("site-title").hidden = sec === "home";
   if (el && window._navFocusEnabled) {
     const heading = el.querySelector("h1,h2,.sec-hdr,.qhdr h2");
     if (heading) {
@@ -324,7 +333,7 @@ ${hasCourse ? `<div class="tc-course">${svgIcon("themes")} ${state.lang === "en"
 </div>`;
   }).join("");
 }
-function startTheme(tid, level = 0) {
+function startTheme(tid, level = state.study ?? 0) {
   state.cur = {
     tid,
     lvl: 0,
@@ -344,6 +353,7 @@ function startTheme(tid, level = 0) {
   document.getElementById("exam-top").style.display = "none";
   document.getElementById("qmode-badge").innerHTML =
     '<div class="mode-badge">Quiz thématique</div>';
+  translateNode(document.getElementById("qmode-badge"));
   document.getElementById("quiz-back-btn").onclick = () => go("themes");
   buildLvlTabs(tid);
   startLevel(tid, level);

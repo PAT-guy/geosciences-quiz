@@ -160,7 +160,7 @@ QDB[18] = {
     },
     {
       "uid": "fr-18-009",
-      "q": "L'Éocène chaud (55–34 Ma) se caractérise par :",
+      "q": "L'Éocène chaud (56–34 Ma) se caractérise par :",
       "opts": [
         "Une glaciation majeure et durable de l'ensemble de l'Antarctique",
         "Une concentration atmosphérique de CO₂ faible, inférieure à 300 ppm",
@@ -267,16 +267,16 @@ QDB[18] = {
       "e": "Les coraux tropicaux enregistrent la SST et la salinité, permettant de reconstituer la variabilité ENSO sur des milliers d'années."
     },
     {
-      "uid": "fr-18-024",
-      "q": "Le paradoxe de Faint Young Sun en paléoclimatologie pose que :",
+      "uid": "fr-18-081",
+      "q": "Pourquoi l'air piégé dans une carotte de glace est-il plus jeune que la glace qui l'entoure ?",
       "opts": [
-        "Des traces d’eau liquide malgré un rayonnement solaire plus faible",
-        "Des traces de glace permanente sous un Soleil plus lumineux",
-        "Des traces de forte évaporation sous un Soleil plus chaud",
-        "L’absence de sédiments datant de la période précambrienne"
+        "Les bulles ne se ferment qu'en profondeur, bien après la chute de neige",
+        "L'air continue d'entrer dans la glace jusqu'à la fin du forage",
+        "La glace vieillit plus vite que l'air sous l'effet de la pression",
+        "Les bulles remontent lentement vers la surface de la calotte"
       ],
       "c": 0,
-      "e": "Des teneurs élevées de CO₂, CH₄ et N₂ (pression atmosphérique 2× actuelle) auraient maintenu les températures au-dessus de 0°C malgré le faible ensoleillement."
+      "e": "L'air circule dans le névé jusqu'à ce que les pores se ferment, vers 50 à 120 m. L'écart d'âge va de quelques décennies à plusieurs milliers d'années selon l'accumulation de neige."
     }
   ],
   "2": [
@@ -450,9 +450,9 @@ QDB[18] = {
     },
     {
       "uid": "fr-18-038",
-      "q": "La compensation de lysocline CaCO₃ dans l'océan signifie que :",
+      "q": "Dans l'océan, la lysocline du CaCO₃ marque la profondeur à partir de laquelle :",
       "opts": [
-        "La dissolution du carbonate s’intensifie sous une certaine profondeur",
+        "La dissolution du carbonate s’intensifie nettement",
         "La salinité de l'eau de mer augmente continûment avec la profondeur",
         "Le CO₂ dissous est produit en continu au niveau des dorsales océaniques",
         "La précipitation du carbonate s’accélère dans les eaux profondes froides"
@@ -568,7 +568,7 @@ QDB[18] = {
         "L'âge des premiers récifs coralliens apparus sur Terre"
       ],
       "c": 0,
-      "e": "En datant par U-Th des successions de coraux (Acropora palmata) à différentes altitudes, Fairbanks a reconstitué la déglaciation post-DMG, incluant des impulsions rapides de fonte (meltwater pulses)."
+      "e": "En datant des successions de coraux (Acropora palmata) à différentes altitudes, Fairbanks a reconstitué la déglaciation post-DMG, incluant des impulsions rapides de fonte (meltwater pulses). Ses âges ¹⁴C ont ensuite été calibrés par la méthode U-Th."
     },
     {
       "uid": "fr-18-048",
@@ -704,15 +704,15 @@ QDB[18] = {
     },
     {
       "uid": "fr-18-059",
-      "q": "La modélisation paléoclimatique du Crétacé (~100 Ma) est difficile car :",
+      "q": "La principale difficulté des modèles climatiques du Crétacé (~100 Ma) est :",
       "opts": [
-        "Les données sédimentaires disponibles pour le Crétacé sont trop rares",
-        "Le champ magnétique du Crétacé, inversé en permanence, perturbe les simulations",
-        "La paléogéographie continentale du Crétacé reste largement inconnue",
-        "Reproduire des températures polaires élevées et de faibles gradients thermiques"
+        "Le manque presque total de sédiments de cet âge",
+        "L'effet du champ magnétique sur la circulation des vents",
+        "L'ignorance de la position des continents à cette période",
+        "La reproduction de pôles chauds et d'un faible gradient"
       ],
       "c": 3,
-      "e": "Le gradient pôle-équateur du Crétacé (~15°C vs ~45°C aujourd'hui) nécessite des rétroactions supplémentaires non comprises dans les modèles actuels."
+      "e": "Le gradient thermique entre pôles et équateur était nettement plus faible qu'aujourd'hui. Une meilleure représentation des nuages réduit l'écart entre modèles et proxies sans l'annuler."
     },
     {
       "uid": "fr-18-060",
@@ -870,7 +870,7 @@ QDB[18] = {
         "Le gel des sols libère des gaz qui refroidissent le climat"
       ],
       "c": 2,
-      "e": "Le CH₄ a un forçage radiatif ~80× celui du CO₂ sur 20 ans ; sa libération peut déclencher une rétroaction positive incontrôlée."
+      "e": "Le CH₄ a un forçage radiatif ~80× celui du CO₂ sur 20 ans ; sa libération renforce le réchauffement, mais les études penchent pour une émission graduelle sur des décennies."
     },
     {
       "uid": "fr-18-073",
@@ -882,7 +882,7 @@ QDB[18] = {
         "L'amplification thermique observée aux hautes latitudes polaires"
       ],
       "c": 1,
-      "e": "Le distillation de Rayleigh (f = fraction restante, α = facteur de fractionnement) explique l'appauvrissement en ¹⁸O des précipitations polaires."
+      "e": "La distillation de Rayleigh (f = fraction restante, α = facteur de fractionnement) explique l'appauvrissement en ¹⁸O des précipitations polaires."
     },
     {
       "uid": "fr-18-074",
@@ -894,7 +894,7 @@ QDB[18] = {
         "Des réchauffements jurassiques faisant fondre l’Antarctique"
       ],
       "c": 1,
-      "e": "Deux épisodes majeurs (Sturtien ~710 Ma, Marinoïen ~635 Ma) auraient vu l'océan entièrement gelé."
+      "e": "Deux épisodes majeurs (Sturtien, vers 717 à 660 Ma, puis Marinoen, terminé vers 635 Ma) auraient vu l'océan entièrement gelé. Source : https://pmc.ncbi.nlm.nih.gov/articles/PMC10456883"
     },
     {
       "uid": "fr-18-075",

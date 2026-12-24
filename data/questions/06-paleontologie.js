@@ -181,16 +181,16 @@ QDB[6] = {
       "e": "La perminéralisation remplit les espaces poreux. Le remplacement minéral substitue un minéral au matériau initial : ce sont des processus distincts."
     },
     {
-      "uid": "fr-06-016",
-      "q": "La règle de Cope stipule que :",
+      "uid": "fr-06-081",
+      "q": "Vous trouvez dans une même couche des coraux récifaux, des oursins et des brachiopodes. Quel milieu cela suggère-t-il ?",
       "opts": [
-        "Les espèces de plus petite taille survivent généralement mieux aux crises d'extinction",
-        "La taille corporelle détermine la position dans la chaîne alimentaire",
-        "Les lignées évolutives tendent à perdre des segments osseux au cours du temps",
-        "Les lignées évolutives tendent à produire des individus de plus grande taille au cours du temps"
+        "Un lac d'eau douce en climat froid",
+        "Une mer peu profonde et bien oxygénée",
+        "Une plaine alluviale souvent asséchée",
+        "Une fosse océanique très profonde"
       ],
-      "c": 3,
-      "e": "La règle de Cope (1887) est observée dans de nombreuses lignées (équidés, cétacés, proboscidiens) mais n'est pas universelle : les extinctions favorisent souvent les formes plus petites."
+      "c": 1,
+      "e": "Les oursins et les brachiopodes sont exclusivement marins. Les coraux bâtisseurs de récifs vivent surtout dans des eaux chaudes, claires et peu profondes."
     },
     {
       "uid": "fr-06-017",
@@ -231,16 +231,16 @@ QDB[6] = {
   ],
   "1": [
     {
-      "uid": "fr-06-020",
-      "q": "La loi de Cope est :",
+      "uid": "fr-06-082",
+      "q": "Un fossile du Jurassique est trouvé dans une couche du Miocène. Quelle explication est la plus courante ?",
       "opts": [
-        "Une loi universelle s'appliquant sans exception à tous les organismes vivants",
-        "Une loi de distribution géographique des espèces en fonction du climat",
-        "Une loi physique régissant la fossilisation des organismes après leur mort",
-        "Une tendance observée chez de nombreux vertébrés, mais contestée comme loi universelle"
+        "L'espèce a survécu du Jurassique jusqu'au Miocène sans changer",
+        "Le fossile s'est enfoncé dans la couche après son dépôt",
+        "La couche du Miocène est en réalité d'âge jurassique",
+        "Il a été érodé puis redéposé avec des sédiments plus jeunes"
       ],
       "c": 3,
-      "e": "La 'règle de Cope' : tendance à l'augmentation de taille dans les lignages de vertébrés. Avantages : protection, compétition, thermorégulation."
+      "e": "C'est un fossile remanié. Une usure, une gangue différente ou un mélange d'âges aident à le reconnaître avant de dater la couche."
     },
     {
       "uid": "fr-06-021",
@@ -581,16 +581,16 @@ QDB[6] = {
       "e": "Otolithes (CaCO₃, aragonite) : stries journalières et annuelles → âge individuel. δ¹⁸O des couches → T° saisonnière de l'eau."
     },
     {
-      "uid": "fr-06-049",
-      "q": "La méthode de sondage électromagnétique (TEM/FDEM) en hydrogéologie :",
+      "uid": "fr-06-083",
+      "q": "Une piste fossile montre des empreintes de plus en plus espacées, laissées par le même animal. Que peut-on en déduire ?",
       "opts": [
-        "Mesure la profondeur atteinte par chaque puits de forage",
-        "Mesure la perméabilité intrinsèque des formations traversées",
-        "Cartographie les variations de conductivité électrique du sous-sol en continu",
-        "Date précisément les formations géologiques traversées par la mesure"
+        "L'animal a probablement accéléré",
+        "L'animal a probablement grandi",
+        "Le sédiment a durci pendant son passage",
+        "Deux espèces ont marché côte à côte"
       ],
-      "c": 2,
-      "e": "TEM : mesure la réponse transitoire du sous-sol à des courants induits, donnant un profil de conductivité électrique (lié à la salinité, à la lithologie ou à une pollution) sans contact direct avec le sol. Méthode rapide pour cartographier l'intrusion saline et les nappes."
+      "c": 0,
+      "e": "À taille de pied égale, une foulée plus longue traduit une allure plus rapide. La formule d'Alexander estime la vitesse à partir de la longueur de foulée et de la hauteur de hanche."
     },
     {
       "uid": "fr-06-050",
@@ -617,16 +617,16 @@ QDB[6] = {
       "e": "L'approche bayésienne donne des probabilités postérieures sur les clades et les âges de divergence, essentielle pour les analyses Total Evidence Dating combinant morphologie et génétique."
     },
     {
-      "uid": "fr-06-052",
-      "q": "L'effet Lazare en paléontologie désigne :",
+      "uid": "fr-06-084",
+      "q": "Pourquoi les ichtyosaures et les dauphins ont-ils une silhouette si semblable ?",
       "opts": [
-        "La réapparition apparente d'un taxon dans le registre fossile après une lacune de préservation",
-        "La résurrection effective d'une espèce éteinte par les techniques de biologie de la conservation",
-        "L'extinction progressive et continue d'un taxon sur plusieurs millions d'années successives",
-        "La ressemblance acquise par deux lignées éloignées vivant dans un même milieu"
+        "Par convergence, sous des contraintes de nage comparables",
+        "Par héritage direct d'un ancêtre commun déjà marin",
+        "Par échange de gènes entre reptiles et mammifères marins",
+        "Par déformation des fossiles pendant leur enfouissement"
       ],
       "c": 0,
-      "e": "L'effet Lazare (Jablonski, 1986) explique des distributions stratigraphiques discontinues : il souligne les biais de préservation et l'incomplétude du registre fossile."
+      "e": "Les ichtyosaures sont des reptiles, les dauphins des mammifères. Leurs lignées sont revenues à la mer séparément ; la forme hydrodynamique a évolué deux fois."
     },
     {
       "uid": "fr-06-053",
@@ -740,7 +740,7 @@ QDB[6] = {
     },
     {
       "uid": "fr-06-062",
-      "q": "Le paradoxe de l'évolution des angiospermes (Darwin's abominable mystery) porte sur :",
+      "q": "L'« abominable mystère » dont parlait Darwin à propos des angiospermes porte sur :",
       "opts": [
         "Leur disparition complète et rapide lors de l'extinction K-Pg, il y a 66 Ma",
         "Leur absence totale et inexpliquée dans les archives fossiles précambriennes",
@@ -808,7 +808,7 @@ QDB[6] = {
         "La radiation adaptative des mammifères après la crise K-Pg"
       ],
       "c": 3,
-      "e": "La grande diversification des mammifères (Cénozoïque) est l'exemple paradigmatique de radiation adaptative post-extinction ; elle a produit en 65 Ma autant de diversité morphologique que les 200 Ma précédents de l'ère des dinosaures."
+      "e": "La grande diversification des mammifères (Cénozoïque) est l'exemple paradigmatique de radiation adaptative post-extinction ; en quelques millions d'années, la taille et les régimes alimentaires se diversifient fortement dans les niches libérées."
     },
     {
       "uid": "fr-06-068",
@@ -829,10 +829,10 @@ QDB[6] = {
         "L'ADN de tous les fossiles du Paléozoïque, malgré leur très grande ancienneté",
         "Séquences d’ADN complètes, préservées jusqu’à ~200 Ma d’ancienneté",
         "Les lipides biomarqueurs des organismes marins déposés durant le Jurassique",
-        "Protéines fossilisées, préservées jusqu'à ~2 Ma d'ancienneté"
+        "Protéines fossilisées, plus résistantes au temps que l'ADN"
       ],
       "c": 3,
-      "e": "La paléoprotéomique (Welker et al.) a analysé le collagène de Homo antecessor (800 ka) et l'émail de Gigantopithecus (~2 Ma) ; révolution pour la phylogénétique des hominines au-delà de la limite de l'aDNA. Précision : Protéines fossilisées (collagène, émail dentaire), préservées jusqu'à ~2 Ma d'ancienneté."
+      "e": "La paléoprotéomique (Welker et al.) a analysé le collagène de Homo antecessor (800 ka) et l'émail de Gigantopithecus (~2 Ma) ; elle prolonge la phylogénie au-delà de la limite de l'ADN ancien. Des séquences tirées d'émail dentaire vieux d'une vingtaine de millions d'années ont été publiées en 2025. Précision : Protéines fossilisées (collagène, émail dentaire), préservées jusqu'à ~2 Ma d'ancienneté. Source : https://eprints.whiterose.ac.uk/id/eprint/229489"
     },
     {
       "uid": "fr-06-070",
@@ -844,7 +844,7 @@ QDB[6] = {
         "La taille des musées et le nombre de paléontologues actifs dans chaque pays"
       ],
       "c": 0,
-      "e": "Sans les Lagerstätten (Burgess Shale, Chengjiang, Mazon Creek, Messel, Monte San Giorgio), notre connaissance de la biodiversité cambrienne, dévonienne et éocène serait radicalement appauvrie."
+      "e": "Sans les Lagerstätten (Burgess Shale, Chengjiang, Mazon Creek, Messel, Monte San Giorgio), notre connaissance de la biodiversité cambrienne, carbonifère et éocène serait radicalement appauvrie."
     }
   ],
   "4": [
@@ -858,19 +858,19 @@ QDB[6] = {
         "Une accélération de l'évolution morphologique dans les lignées à longue durée de vie"
       ],
       "c": 2,
-      "e": "Red Queen : extinctions biotic (prédateurs, parasites, compétiteurs évoluent simultanément) → taux d'extinction constant."
+      "e": "Red Queen : extinctions d'origine biotique (prédateurs, parasites et compétiteurs évoluent simultanément) → taux d'extinction constant."
     },
     {
-      "uid": "fr-06-072",
-      "q": "La méthode de parsimonie (PAUP*, TNT) en phylogénétique paléontologique minimise :",
+      "uid": "fr-06-085",
+      "q": "Dans une analyse phylogénétique, deux lignées éloignées qui évoluent très vite sont regroupées à tort. Comment nomme-t-on cet artefact ?",
       "opts": [
-        "Le nombre total de taxons inclus dans l'analyse, pour réduire le temps de calcul de l'arbre",
-        "L'écart entre la matrice de caractères et le modèle d'évolution de Mk (Lewis 2001)",
-        "La longueur totale des branches en Ma, calculée par calibration moléculaire bayésienne (BEAST2)",
-        "Le nombre de changements d'états de caractères (homoplasies = convergences + réversions) sur l'arbre"
+        "L'attraction des longues branches",
+        "L'effet Signor-Lipps",
+        "L'attraction du Récent sur la diversité",
+        "La dérive génétique des populations"
       ],
-      "c": 3,
-      "e": "Parcimonie : arbre le plus court (fewer steps) = moins d'homoplasies inférées. CI = consistency index."
+      "c": 0,
+      "e": "De nombreux changements indépendants produisent des ressemblances fortuites, que la parcimonie interprète comme une parenté. Ajouter des taxons intermédiaires ou utiliser un modèle probabiliste réduit le problème."
     },
     {
       "uid": "fr-06-073",
@@ -885,16 +885,16 @@ QDB[6] = {
       "e": "Une excursion négative peut refléter un apport de carbone léger ou une modification du cycle du carbone. L’enfouissement accru de carbone organique favorise au contraire une excursion positive. Une altération diagénétique doit aussi être envisagée."
     },
     {
-      "uid": "fr-06-074",
-      "q": "L'effet 'Signor-Lipps' (1982) en paléontologie de l'extinction biais :",
+      "uid": "fr-06-086",
+      "q": "Un groupe compte plus d'espèces fossiles dans les étages où affleurent le plus de roches. Quel biais faut-il corriger avant d'y lire un pic de diversité ?",
       "opts": [
-        "Les extinctions vers des âges plus jeunes : les dernières occurrences fossiles sont post-mortem",
-        "Les extinctions vers des âges plus anciens : les dernières occurrences fossiles précèdent la date réelle d'extinction",
-        "Les 1ères occurrences vers des âges plus récents : les fossiles apparaissent après la réelle évolution",
-        "Les extinctions vers des dates de radiation (biais de Walcott) liées au nombre de Lagerstätten"
+        "L'effort d'échantillonnage, lié au volume de roche disponible",
+        "La taille des organismes, qui grandit avec le niveau marin",
+        "La vitesse d'évolution, constante d'un étage à l'autre",
+        "La latitude actuelle des musées qui conservent les fossiles"
       ],
-      "c": 1,
-      "e": "Signor-Lipps : biais de collecte → dernières occurrences antérieures à l'extinction réelle → extinction semblent graduelles."
+      "c": 0,
+      "e": "Plus il y a de roche accessible, plus on trouve d'espèces. La raréfaction ou un échantillonnage à couverture égale permettent de comparer les étages plus justement."
     },
     {
       "uid": "fr-06-075",
@@ -902,7 +902,7 @@ QDB[6] = {
       "opts": [
         "L'âge absolu du traceur en Ma, calibré par les GSSP de la Commission Internationale de Stratigraphie",
         "La composition chimique de la trace (chitine, calcite, SiO₂) déterminant sa durabilité diagénétique",
-        "Le comportement éthologique de l'organismes (alimentation, locomotion, repos, habitat) et la bathymétrie",
+        "Le comportement éthologique de l'organisme (alimentation, locomotion, repos, habitat) et la bathymétrie",
         "L’âge absolu de la couche (Paléozoïque, Mésozoïque, Cénozoïque) et la composition chimique du remplissage"
       ],
       "c": 2,
@@ -918,7 +918,7 @@ QDB[6] = {
         "Des contraintes temporelles ET un modèle d'horloge moléculaire"
       ],
       "c": 3,
-      "e": "Bayesian clock (BEAST, MrBayes) : séquences + fossiles calibrateurs + modèle d'horloge (strict/relâchée) → chronogramme. Précision : Des contraintes temporelles (fossilés calibrateurs sur les nœuds) ET un modèle d'horloge moléculaire."
+      "e": "Bayesian clock (BEAST, MrBayes) : séquences + fossiles calibrateurs + modèle d'horloge (strict/relâchée) → chronogramme. Précision : Des contraintes temporelles (fossiles calibrateurs sur les nœuds) ET un modèle d'horloge moléculaire."
     },
     {
       "uid": "fr-06-077",
@@ -942,7 +942,7 @@ QDB[6] = {
         "Le rapport ⁸⁷Sr/⁸⁶Sr des carbonates de Téthys corrélant la paléolatitude à la salinité ancienne"
       ],
       "c": 1,
-      "e": "Téthys fauna (Triassique-Crétacé) : coraux hexacoralliaires, rudistes, ammonites + reconstructions GPlates → paleolatitude."
+      "e": "Téthys fauna (Trias-Crétacé) : coraux hexacoralliaires, rudistes, ammonites + reconstructions GPlates → paleolatitude."
     },
     {
       "uid": "fr-06-079",
@@ -966,7 +966,7 @@ QDB[6] = {
         "La paléotempérature des eaux de fond (BWT) selon ln(Mg/Ca) = aT + b (Lear et al. 2002), indépendamment du δ¹⁸O"
       ],
       "c": 3,
-      "e": "Mg/Ca benthique (Cibicidoides) = thermomètre BWT (fond). Lear 2002 : BWT=(ln(Mg/Ca)-0,09)/0,11. Indépendant δ¹⁸O."
+      "e": "Mg/Ca benthique (Cibicidoides) = thermomètre BWT (fond). Lear 2002 : Mg/Ca = 0,867 × exp(0,109 × BWT), d'où BWT = ln(Mg/Ca / 0,867) / 0,109. Indépendant δ¹⁸O. Source : https://orca.cardiff.ac.uk/1288"
     }
   ]
 };

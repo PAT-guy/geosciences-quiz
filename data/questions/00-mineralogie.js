@@ -412,7 +412,7 @@ QDB[0] = {
         "La densité et les indices optiques restent constants"
       ],
       "c": 1,
-      "e": "Fo→Fa : Fe²⁺ remplace Mg²⁺, plus lourd et plus polarisable → densité (3,27→4,39) et indices augmentent. Le 2V n'est pas monotone : il chute vers un minimum quasi isotrope proche de Fo10 avant de remonter vers Fa100."
+      "e": "Fo→Fa : Fe²⁺ remplace Mg²⁺, plus lourd et plus polarisable → densité (3,27→4,39) et indices augmentent. Le signe optique change aussi : positif pour la forstérite pure, il devient négatif dès que la teneur en fer dépasse environ 10 à 15 %. Source : https://www.science.smith.edu/geosciences/petrology/petrography/olivine/olivine.html"
     },
     {
       "uid": "fr-00-035",
@@ -498,7 +498,7 @@ QDB[0] = {
         "La décroissance radioactive du calcium partagé entre les deux minéraux"
       ],
       "c": 2,
-      "e": "Grt-Cpx : thermomètre = Kd(Fe-Mg)Grt/Cpx calibré en T ; baromètre = jadéite en Cpx sensible à P → conditions P-T."
+      "e": "Grt-Cpx : thermomètre = Kd(Fe-Mg)Grt/Cpx calibré en T ; baromètre = réactions mettant en jeu Ca et Al, par exemple grenat-clinopyroxène-plagioclase-quartz → conditions P-T."
     },
     {
       "uid": "fr-00-042",
