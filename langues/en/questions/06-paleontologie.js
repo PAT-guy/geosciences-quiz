@@ -24,7 +24,7 @@ QDB_EN[6] = {
       "opts": [
         "The Mesozoic (252-66 Ma), the era of dinosaurs and ammonites",
         "The Cenozoic (66 Ma to present), the era of modern mammals",
-        "The Paleozoic (541-252 Ma), with a diversity peak in the Cambrian-Ordovician",
+        "The Paleozoic (539-252 Ma), with a diversity peak in the Cambrian-Ordovician",
         "The Cenozoic (66-0 Ma), with a diversity peak in the Eocene-Oligocene"
       ],
       "c": 2,

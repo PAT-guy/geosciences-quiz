@@ -66,7 +66,7 @@ var GLOSSARY = [
   },
   {
     "t": "TOC",
-    "d": "Total Organic Carbon : teneur en carbone organique total d'une roche, exprimée en % de poids sec.",
+    "d": "Total Organic Carbon : teneur en carbone organique total d'une roche, exprimée en % de poids sec. Un TOC supérieur à 2 % indique une roche mère potentielle. Mesuré par pyrolyse Rock-Eval.",
     "c": "Géologie pétrolière"
   },
   {
@@ -207,11 +207,6 @@ var GLOSSARY = [
   {
     "t": "Diagenèse",
     "d": "Processus physiques, chimiques et biologiques transformant un sédiment en roche consolidée (compaction, cimentation, recristallisation).",
-    "c": "Sédimentologie"
-  },
-  {
-    "t": "Faciès sédimentaire",
-    "d": "Ensemble des caractères lithologiques et paléontologiques d'un dépôt reflétant les conditions de dépôt (environnement, énergie, chimie).",
     "c": "Sédimentologie"
   },
   {
@@ -371,7 +366,7 @@ var GLOSSARY = [
   },
   {
     "t": "Drainage minier acide",
-    "d": "DMA : oxydation des sulfures (pyrite) au contact de l'eau et O₂ produisant H₂SO₄ et libérant des métaux lourds. Principal risque environnemental des mines de sulfures.",
+    "d": "DMA : oxydation des sulfures (pyrite) au contact de l'eau et O₂ produisant H₂SO₄ et libérant des métaux lourds. Principal risque environnemental des mines de sulfures. Les eaux deviennent acides (pH < 4) ; la bactérie Acidithiobacillus accélère la réaction.",
     "c": "Ressources minérales"
   },
   {
@@ -431,7 +426,7 @@ var GLOSSARY = [
   },
   {
     "t": "Zone vadose",
-    "d": "Zone non saturée du sous-sol, entre la surface et la surface piézométrique, où les pores contiennent à la fois de l'air et de l'eau d'infiltration.",
+    "d": "Zone non saturée du sous-sol, entre la surface et la surface piézométrique, où les pores contiennent à la fois de l'air et de l'eau d'infiltration. C'est le siège de l'infiltration et de la recharge des aquifères.",
     "c": "Hydrogéologie"
   },
   {
@@ -1180,11 +1175,6 @@ var GLOSSARY = [
     "c": "Géomorphologie"
   },
   {
-    "t": "Rivière à chenaux tressés (braided river)",
-    "d": "Cours d'eau formé d'un réseau de chenaux instables séparés par des barres sédimentaires, caractéristique d'une forte pente et d'une charge de fond grossière abondante ; s'oppose à la rivière méandriforme, à chenal unique sinueux et charge plus fine.",
-    "c": "Géomorphologie"
-  },
-  {
     "t": "Méandre",
     "d": "Courbe sinueuse d'un cours d'eau à chenal unique, résultant de l'érosion différentielle des rives (érosion en rive concave, dépôt en rive convexe) ; son développement progressif peut aboutir à une capture par recoupement (méandre abandonné).",
     "c": "Géomorphologie"
@@ -1247,11 +1237,6 @@ var GLOSSARY = [
   {
     "t": "Intensité macrosismique",
     "d": "Mesure des effets ressentis et des dégâts observés en un lieu donné lors d'un séisme (échelles de Mercalli ou EMS-98), variable avec la distance à l'épicentre, la profondeur du foyer et la nature du sol ; contrairement à la magnitude, elle n'a pas de valeur unique pour un même séisme.",
-    "c": "Risques géologiques"
-  },
-  {
-    "t": "VEI (indice d'explosivité volcanique)",
-    "d": "Échelle logarithmique de 0 à 8 classant les éruptions volcaniques principalement selon le volume de téphras émis et la hauteur du panache éruptif.",
     "c": "Risques géologiques"
   },
   {
@@ -1505,11 +1490,6 @@ var GLOSSARY = [
     "c": "Réservoirs"
   },
   {
-    "t": "Dykstra-Parsons (coefficient VDP)",
-    "d": "Coefficient quantifiant l'hétérogénéité verticale de la perméabilité d'un réservoir stratifié, calculé par VDP = (k50 − k84,1)/k50 à partir de la distribution log-normale des perméabilités ; il varie de 0 (réservoir homogène) à 1 (très hétérogène) et prédit l'efficacité d'un balayage par injection d'eau.",
-    "c": "Réservoirs"
-  },
-  {
     "t": "Efficacité de balayage (sweep efficiency)",
     "d": "Fraction du volume poreux effectivement atteinte par un fluide injecté (eau, gaz, polymère) lors d'une récupération secondaire ou assistée, décomposée en efficacité aréale et efficacité verticale (EV = EA × EI) ; les zones de faible perméabilité, contournées par le fluide, la réduisent.",
     "c": "Réservoirs"
@@ -1685,11 +1665,6 @@ var GLOSSARY = [
     "c": "Géophysique"
   },
   {
-    "t": "Diagraphie gamma-ray",
-    "d": "Enregistrement en continu, le long d'un forage, du rayonnement gamma naturel émis par les formations traversées ; les argiles radioactives se distinguent ainsi des sables et carbonates propres, peu radioactifs.",
-    "c": "Géophysique"
-  },
-  {
     "t": "Méthode magnétotellurique (MT)",
     "d": "Méthode géophysique passive exploitant les variations naturelles du champ électromagnétique terrestre pour imager la résistivité de la croûte et du manteau supérieur jusqu'à plusieurs dizaines de kilomètres de profondeur.",
     "c": "Géophysique"
@@ -1836,8 +1811,8 @@ var GLOSSARY = [
   },
   {
     "t": "Coefficient de Dykstra-Parsons",
-    "d": "Indice statistique quantifiant l'hétérogénéité verticale de perméabilité d'un réservoir stratifié à partir de la distribution log-normale des valeurs de perméabilité, de 0 (homogène) à 1 (très hétérogène).",
-    "c": "Géostatistique"
+    "d": "Coefficient quantifiant l'hétérogénéité verticale de la perméabilité d'un réservoir stratifié, calculé par VDP = (k50 − k84,1)/k50 à partir de la distribution log-normale des perméabilités ; il varie de 0 (réservoir homogène) à 1 (très hétérogène) et prédit l'efficacité d'un balayage par injection d'eau.",
+    "c": "Réservoirs"
   },
   {
     "t": "Courbe teneur-tonnage",
@@ -2246,7 +2221,7 @@ var GLOSSARY = [
   },
   {
     "t": "Pression-dissolution",
-    "d": "Processus diagénétique de dissolution chimique concentrée aux points de contact intergranulaire sous forte contrainte lithostatique, à l'origine de surfaces irrégulières telles que les stylolites.",
+    "d": "Processus diagénétique de dissolution chimique concentrée aux points de contact intergranulaire sous forte contrainte lithostatique, à l'origine de surfaces irrégulières telles que les stylolites. La matière dissoute reprécipite dans les zones de moindre contrainte.",
     "c": "Diagenèse"
   },
   {
@@ -2895,11 +2870,6 @@ var GLOSSARY = [
     "c": "Ressources minérales"
   },
   {
-    "t": "Simulation géostatistique séquentielle (SGS)",
-    "d": "Méthode géostatistique qui génère plusieurs réalisations équiprobables de la distribution 3D des teneurs d'un gisement, reproduisant la variabilité locale réelle contrairement au krigeage qui lisse les estimations.",
-    "c": "Ressources minérales"
-  },
-  {
     "t": "pXRF",
     "d": "Spectromètre de fluorescence X portable permettant une analyse multi-élémentaire rapide et in situ des échantillons de forage ou de terrain, utilisé pour le contrôle de teneur (grade control) en temps réel.",
     "c": "Ressources minérales"
@@ -3275,24 +3245,9 @@ var GLOSSARY = [
     "c": "Ingénierie minière"
   },
   {
-    "t": "Drainage minier acide (DMA)",
-    "d": "Production d'eaux acides (pH<4) par oxydation de la pyrite exposée à l'air et à l'eau : FeS₂ + O₂ + H₂O → H₂SO₄ ; accélérée par Acidithiobacillus ; risque environnemental majeur des mines.",
-    "c": "Ingénierie minière"
-  },
-  {
-    "t": "RQD (Rock Quality Designation)",
-    "d": "Pourcentage de carottes fraîches >10 cm sur la longueur forée totale ; mesure la fracturation du massif : RQD>90% excellent, <25% très mauvais.",
-    "c": "Géotechnique"
-  },
-  {
     "t": "Lixiviation en tas",
     "d": "Technique d'extraction de métaux (Au, Cu) par percolation d'une solution lixiviante (cyanure, acide) à travers un tas de minerai aggloméré ; économique pour les faibles teneurs.",
     "c": "Ingénierie minière"
-  },
-  {
-    "t": "Chemostratigraphie",
-    "d": "Corrélation de séquences sédimentaires à partir de variations isotopiques (δ¹³C, δ¹⁸O, ⁸⁷Sr/⁸⁶Sr) ou géochimiques ; complémentaire à la biostratigraphie et la magnétostratigraphie.",
-    "c": "Stratigraphie"
   },
   {
     "t": "Cyclostratigraphie",
@@ -3340,11 +3295,6 @@ var GLOSSARY = [
     "c": "Hydrogéologie"
   },
   {
-    "t": "Transmissivité (T)",
-    "d": "Produit de la conductivité hydraulique K par l'épaisseur saturée b de l'aquifère (T = K×b, en m²/s) ; paramètre clé des pompages d'essai pour dimensionner un captage.",
-    "c": "Hydrogéologie"
-  },
-  {
     "t": "Coefficient d'emmagasinement (S)",
     "d": "Volume d'eau libéré par unité de surface d'aquifère sous une baisse unitaire de charge ; S≈10⁻⁵-10⁻³ (captif, élastique) vs Sy≈0,1-0,3 (libre, porosité de drainage).",
     "c": "Hydrogéologie"
@@ -3357,11 +3307,6 @@ var GLOSSARY = [
   {
     "t": "Piézomètre",
     "d": "Tube foré permettant de mesurer la pression de l'eau souterraine (charge hydraulique ou hauteur piézométrique) sans pompage ; instrument de base du suivi des aquifères.",
-    "c": "Hydrogéologie"
-  },
-  {
-    "t": "Zone non saturée (vadose)",
-    "d": "Zone entre la surface du sol et le toit de la nappe, où les pores contiennent à la fois de l'eau et de l'air ; siège de l'infiltration et de la recharge des aquifères.",
     "c": "Hydrogéologie"
   },
   {
@@ -3385,18 +3330,13 @@ var GLOSSARY = [
     "c": "Paléontologie"
   },
   {
-    "t": "Ichnofossile",
-    "d": "Trace fossile d'activité biologique (terrier, piste, empreinte) sans reste corporel ; classifié en ichnofaciès selon la bathymétrie (Skolithos → Nereites du littoral aux grands fonds).",
+    "t": "Trace fossile (ichnofossile)",
+    "d": "Trace fossile d'activité biologique (terrier, piste, empreinte) sans reste corporel ; classifié en ichnofaciès selon la bathymétrie (Skolithos → Nereites du littoral aux grands fonds). Son étude est l'ichnologie.",
     "c": "Paléontologie"
   },
   {
     "t": "Lagerstätten",
     "d": "Gisement fossile à préservation exceptionnelle des parties molles (Burgess Shale, Solnhofen, Messel) ; révèle une biodiversité bien plus riche que les fossiles classiques.",
-    "c": "Paléontologie"
-  },
-  {
-    "t": "Biomarqueur (archéen)",
-    "d": "Molécule organique fossile (hopanoïde, stérane) préservée dans les roches, permettant de retracer la présence d'organismes spécifiques (bactéries, eucaryotes) sur des milliards d'années.",
     "c": "Paléontologie"
   },
   {
@@ -3595,18 +3535,8 @@ var GLOSSARY = [
     "c": "Géotechnique"
   },
   {
-    "t": "Fractionation isotopique",
-    "d": "Séparation des isotopes stables d'un élément lors d'un processus physique ou chimique en raison de leurs différences de masse. Base de tous les systèmes de paléothermométrie isotopique.",
-    "c": "Géochimie"
-  },
-  {
     "t": "Altération hydrothermale",
     "d": "Transformation minéralogique d'une roche au contact de fluides chauds (>50°C). Produit des zones d'altération caractéristiques (argilique, propylitique, potassique) exploitées en exploration minière.",
-    "c": "Géochimie"
-  },
-  {
-    "t": "Matière organique (TOC)",
-    "d": "Total Organic Carbon : teneur en carbone organique d'une roche sédimentaire. TOC>2% indique une roche mère potentielle pour les hydrocarbures. Mesuré par pyrolyse Rock-Eval.",
     "c": "Géochimie"
   },
   {
@@ -4220,11 +4150,6 @@ var GLOSSARY = [
     "c": "Diagenèse"
   },
   {
-    "t": "Pression-solution",
-    "d": "Dissolution préférentielle d'un minéral aux points de contact intergranulaires sous l'effet de la contrainte, avec reprécipitation dans les zones de moindre contrainte.",
-    "c": "Diagenèse"
-  },
-  {
     "t": "Compaction mécanique",
     "d": "Réduction de la porosité d'un sédiment sous le poids de la charge sus-jacente, par réarrangement et fracturation des grains, sans dissolution chimique.",
     "c": "Diagenèse"
@@ -4352,11 +4277,6 @@ var GLOSSARY = [
   {
     "t": "Bioturbation index (ichnofabric index)",
     "d": "Échelle qualitative évaluant l'intensité de remaniement biogénique d'un sédiment, de 1 (aucune bioturbation) à 6 (homogénéisation totale).",
-    "c": "Paléontologie"
-  },
-  {
-    "t": "Trace fossile",
-    "d": "Enregistrement de l'activité d'un organisme (déplacement, alimentation, terrier) préservé dans le sédiment, étudié par l'ichnologie.",
     "c": "Paléontologie"
   },
   {
@@ -4710,11 +4630,6 @@ var GLOSSARY = [
     "c": "Géologie pétrolière"
   },
   {
-    "t": "Récupération tertiaire (EOR)",
-    "d": "Ensemble de techniques avancées (injection de CO₂, polymères, vapeur) visant à extraire l'huile résiduelle non mobilisée par les récupérations primaire et secondaire.",
-    "c": "Géologie pétrolière"
-  },
-  {
     "t": "Puits d'injection",
     "d": "Puits utilisé pour injecter de l'eau, du gaz ou un autre fluide dans un réservoir afin de maintenir la pression ou déplacer les hydrocarbures vers les puits producteurs.",
     "c": "Géologie pétrolière"
@@ -4832,16 +4747,6 @@ var GLOSSARY = [
   {
     "t": "Forage de définition (infill drilling)",
     "d": "Forage rapproché réalisé pour densifier la maille d'exploration ou d'exploitation et affiner l'estimation des ressources d'un gisement.",
-    "c": "Ingénierie minière"
-  },
-  {
-    "t": "Ratio de découverture (stripping ratio)",
-    "d": "Rapport entre le volume de stérile à extraire et le volume de minerai récupéré dans une exploitation à ciel ouvert.",
-    "c": "Ingénierie minière"
-  },
-  {
-    "t": "Foudroyage par blocs (block caving)",
-    "d": "Méthode d'exploitation souterraine par gravité où le minerai s'effondre progressivement sous son propre poids après sapement de sa base.",
     "c": "Ingénierie minière"
   },
   {

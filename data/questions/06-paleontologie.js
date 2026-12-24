@@ -18,7 +18,7 @@ QDB[6] = {
       "opts": [
         "Le Mésozoïque (252-66 Ma), l'ère des dinosaures et des ammonites",
         "Le Cénozoïque (66 Ma à l'actuel), l'ère des mammifères modernes",
-        "Le Paléozoïque (541-252 Ma), avec un pic de diversité au Cambrien-Ordovicien",
+        "Le Paléozoïque (539-252 Ma), avec un pic de diversité au Cambrien-Ordovicien",
         "Le Cénozoïque (66-0 Ma), avec un pic de diversité à l’Éocène-Oligocène"
       ],
       "c": 2,

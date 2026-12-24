@@ -221,12 +221,6 @@ window.GLOSSARY_EN = [
     "c": "Sedimentology"
   },
   {
-    "t": "Sedimentary facies",
-    "fr": "Faciès sédimentaire",
-    "d": "Set of lithological and paleontological characteristics of a deposit reflecting depositional conditions (environment, energy, chemistry).",
-    "c": "Sedimentology"
-  },
-  {
     "t": "Turbidite",
     "d": "Deposit produced by a turbidity current. Characterized by the Bouma sequence (Ta to Te divisions): grading at the base, laminations at the top.",
     "c": "Sedimentology"
@@ -638,27 +632,10 @@ window.GLOSSARY_EN = [
     "c": "Mining Engineering"
   },
   {
-    "t": "Acid mine drainage (AMD)",
-    "fr": "Drainage minier acide (DMA)",
-    "d": "Production of acidic waters (pH<4) through oxidation of pyrite exposed to air and water: FeS₂ + O₂ + H₂O → H₂SO₄; accelerated by Acidithiobacillus; a major environmental risk from mining.",
-    "c": "Mining Engineering"
-  },
-  {
-    "t": "RQD (Rock Quality Designation)",
-    "d": "Percentage of intact core pieces >10 cm long relative to the total length drilled; measures rock mass fracturing: RQD>90% excellent, <25% very poor.",
-    "c": "Geotechnical Engineering"
-  },
-  {
     "t": "Heap leaching",
     "fr": "Lixiviation en tas",
     "d": "Metal-extraction technique (Au, Cu) using percolation of a leaching solution (cyanide, acid) through a heap of agglomerated ore; economical for low-grade ores.",
     "c": "Mining Engineering"
-  },
-  {
-    "t": "Chemostratigraphy",
-    "fr": "Chemostratigraphie",
-    "d": "Correlation of sedimentary sequences based on isotopic (δ¹³C, δ¹⁸O, ⁸⁷Sr/⁸⁶Sr) or geochemical variations; complementary to biostratigraphy and magnetostratigraphy.",
-    "c": "Stratigraphy"
   },
   {
     "t": "Cyclostratigraphy",
@@ -714,12 +691,6 @@ window.GLOSSARY_EN = [
     "c": "Hydrogeology"
   },
   {
-    "t": "Transmissivity (T)",
-    "fr": "Transmissivité (T)",
-    "d": "Product of the hydraulic conductivity K and the saturated thickness b of the aquifer (T = K×b, in m²/s); a key parameter of pumping tests for designing a well.",
-    "c": "Hydrogeology"
-  },
-  {
     "t": "Storage coefficient (S)",
     "fr": "Coefficient d'emmagasinement (S)",
     "d": "Volume of water released per unit surface area of aquifer per unit decline in head; S≈10⁻⁵-10⁻³ (confined, elastic) vs Sy≈0.1-0.3 (unconfined, specific yield/drainage porosity).",
@@ -735,12 +706,6 @@ window.GLOSSARY_EN = [
     "t": "Piezometer",
     "fr": "Piézomètre",
     "d": "Borehole tube used to measure groundwater pressure (hydraulic head or piezometric level) without pumping; a basic instrument for aquifer monitoring.",
-    "c": "Hydrogeology"
-  },
-  {
-    "t": "Unsaturated (vadose) zone",
-    "fr": "Zone non saturée (vadose)",
-    "d": "Zone between the ground surface and the top of the water table, where pores contain both water and air; the site of infiltration and aquifer recharge.",
     "c": "Hydrogeology"
   },
   {
@@ -768,20 +733,14 @@ window.GLOSSARY_EN = [
   },
   {
     "t": "Trace fossil (ichnofossil)",
-    "fr": "Ichnofossile",
-    "d": "Fossil evidence of biological activity (burrow, trail, footprint) without body remains; classified into ichnofacies according to bathymetry (Skolithos → Nereites, from nearshore to deep-sea settings).",
+    "fr": "Trace fossile (ichnofossile)",
+    "d": "Fossil evidence of biological activity (burrow, trail, footprint) without body remains; classified into ichnofacies according to bathymetry (Skolithos → Nereites, from nearshore to deep-sea settings). Its study is called ichnology.",
     "c": "Paleontology"
   },
   {
     "t": "Lagerstätte",
     "fr": "Lagerstätten",
     "d": "Fossil deposit with exceptional preservation of soft parts (Burgess Shale, Solnhofen, Messel); reveals a much richer biodiversity than typical fossil assemblages.",
-    "c": "Paleontology"
-  },
-  {
-    "t": "Biomarker (Archean)",
-    "fr": "Biomarqueur (archéen)",
-    "d": "Fossil organic molecule (hopanoid, sterane) preserved in rocks, allowing the presence of specific organisms (bacteria, eukaryotes) to be traced back billions of years.",
     "c": "Paleontology"
   },
   {
@@ -1004,21 +963,9 @@ window.GLOSSARY_EN = [
     "c": "Geotechnical Engineering"
   },
   {
-    "t": "Isotopic fractionation",
-    "fr": "Fractionation isotopique",
-    "d": "Separation of the stable isotopes of an element during a physical or chemical process due to their mass differences. The basis of all isotopic paleothermometry systems.",
-    "c": "Geochemistry"
-  },
-  {
     "t": "Hydrothermal alteration",
     "fr": "Altération hydrothermale",
     "d": "Mineralogical transformation of a rock in contact with hot fluids (>50°C). Produces characteristic alteration zones (argillic, propylitic, potassic) exploited in mineral exploration.",
-    "c": "Geochemistry"
-  },
-  {
-    "t": "Organic matter (TOC)",
-    "fr": "Matière organique (TOC)",
-    "d": "Total Organic Carbon: the organic carbon content of a sedimentary rock. TOC>2% indicates a potential source rock for hydrocarbons. Measured by Rock-Eval pyrolysis.",
     "c": "Geochemistry"
   },
   {
@@ -1214,12 +1161,6 @@ window.GLOSSARY_EN = [
   {
     "t": "Polymer flooding",
     "d": "Enhanced recovery technique that injects water thickened with polymers (HPAM, xanthan) to raise its viscosity, reduce the mobility ratio and improve sweep in heterogeneous reservoirs containing viscous oil.",
-    "c": "Reservoirs"
-  },
-  {
-    "t": "Dykstra-Parsons (VDP coefficient)",
-    "fr": "Dykstra-Parsons (coefficient VDP)",
-    "d": "Coefficient quantifying the vertical permeability heterogeneity of a layered reservoir, calculated as VDP = (k50 − k84.1)/k50 from the log-normal permeability distribution. It ranges from 0 (homogeneous) to 1 (very heterogeneous) and helps predict waterflood sweep efficiency.",
     "c": "Reservoirs"
   },
   {
@@ -1843,7 +1784,7 @@ window.GLOSSARY_EN = [
   },
   {
     "t": "TOC",
-    "d": "Total Organic Carbon: the total organic carbon content of a rock, expressed as % of dry weight.",
+    "d": "Total Organic Carbon: the total organic carbon content of a rock, expressed as % of dry weight. A TOC above 2% indicates a potential source rock. Measured by Rock-Eval pyrolysis.",
     "c": "Petroleum Geology"
   },
   {
@@ -1866,7 +1807,7 @@ window.GLOSSARY_EN = [
   {
     "t": "Acid mine drainage",
     "fr": "Drainage minier acide",
-    "d": "AMD: oxidation of sulfides (pyrite) in contact with water and O₂, producing H₂SO₄ and releasing heavy metals. Main environmental risk of sulfide mines.",
+    "d": "AMD: oxidation of sulfides (pyrite) in contact with water and O₂, producing H₂SO₄ and releasing heavy metals. Main environmental risk of sulfide mines. Waters become acidic (pH < 4); Acidithiobacillus bacteria speed up the reaction.",
     "c": "Mineral Resources"
   },
   {
@@ -1931,7 +1872,7 @@ window.GLOSSARY_EN = [
   {
     "t": "Vadose zone",
     "fr": "Zone vadose",
-    "d": "Unsaturated zone between the ground surface and the water table, where the pores contain both air and infiltrating water.",
+    "d": "Unsaturated zone between the ground surface and the water table, where the pores contain both air and infiltrating water. It is where infiltration and aquifer recharge take place.",
     "c": "Hydrogeology"
   },
   {
@@ -2694,12 +2635,6 @@ window.GLOSSARY_EN = [
     "c": "Geomorphology"
   },
   {
-    "t": "Braided river",
-    "fr": "Rivière à chenaux tressés (braided river)",
-    "d": "River made up of a network of unstable channels separated by sediment bars, characteristic of steep slopes and abundant coarse bedload; contrasts with the meandering river, which has a single sinuous channel and a finer load.",
-    "c": "Geomorphology"
-  },
-  {
     "t": "Meander",
     "fr": "Méandre",
     "d": "Sinuous bend of a single-channel river, resulting from differential bank erosion (erosion on the concave bank, deposition on the convex bank); as it develops, it can be cut off (abandoned meander).",
@@ -2763,12 +2698,6 @@ window.GLOSSARY_EN = [
     "t": "Macroseismic intensity",
     "fr": "Intensité macrosismique",
     "d": "Measure of the effects felt and damage observed at a given place during an earthquake (Mercalli or EMS-98 scales), varying with distance from the epicenter, focal depth and ground type; unlike magnitude, it has no single value for a given earthquake.",
-    "c": "Geological Hazards"
-  },
-  {
-    "t": "VEI (Volcanic Explosivity Index)",
-    "fr": "VEI (indice d'explosivité volcanique)",
-    "d": "Logarithmic scale from 0 to 8 that classifies volcanic eruptions mainly by the volume of tephra emitted and the height of the eruption column.",
     "c": "Geological Hazards"
   },
   {
@@ -3134,12 +3063,6 @@ window.GLOSSARY_EN = [
     "c": "Geophysics"
   },
   {
-    "t": "Gamma-ray logging",
-    "fr": "Diagraphie gamma-ray",
-    "d": "Continuous recording along a borehole of the natural gamma radiation emitted by the formations crossed; radioactive clays thus stand out from clean sands and carbonates, which are only weakly radioactive.",
-    "c": "Geophysics"
-  },
-  {
     "t": "Magnetotelluric method (MT)",
     "fr": "Méthode magnétotellurique (MT)",
     "d": "Passive geophysical method that uses natural variations in the Earth's electromagnetic field to image the resistivity of the crust and upper mantle down to several tens of kilometers.",
@@ -3292,8 +3215,8 @@ window.GLOSSARY_EN = [
   {
     "t": "Dykstra-Parsons coefficient",
     "fr": "Coefficient de Dykstra-Parsons",
-    "d": "Statistical index quantifying the vertical permeability heterogeneity of a layered reservoir from the log-normal distribution of permeability values, from 0 (homogeneous) to 1 (very heterogeneous).",
-    "c": "Geostatistics"
+    "d": "Coefficient quantifying the vertical permeability heterogeneity of a layered reservoir, calculated as VDP = (k50 − k84.1)/k50 from the log-normal permeability distribution. It ranges from 0 (homogeneous) to 1 (very heterogeneous) and helps predict waterflood sweep efficiency.",
+    "c": "Reservoirs"
   },
   {
     "t": "Grade-tonnage curve",
@@ -3610,7 +3533,7 @@ window.GLOSSARY_EN = [
   {
     "t": "Pressure solution",
     "fr": "Pression-dissolution",
-    "d": "Diagenetic process of chemical dissolution concentrated at grain contacts under high lithostatic stress, producing irregular surfaces such as stylolites.",
+    "d": "Diagenetic process of chemical dissolution concentrated at grain contacts under high lithostatic stress, producing irregular surfaces such as stylolites. The dissolved material reprecipitates in areas of lower stress.",
     "c": "Diagenesis"
   },
   {
@@ -4246,12 +4169,6 @@ window.GLOSSARY_EN = [
     "t": "Magmatic fertility",
     "fr": "Fertilité magmatique",
     "d": "Ability of a porphyry magma to generate a copper- and gold-rich deposit, favored by a high oxidation state (high fO₂) that delays early sulfide precipitation and preserves chalcophile metals for exsolution into the fluid phase.",
-    "c": "Mineral Resources"
-  },
-  {
-    "t": "Sequential geostatistical simulation (SGS)",
-    "fr": "Simulation géostatistique séquentielle (SGS)",
-    "d": "Geostatistical method that generates several equiprobable realizations of the 3D grade distribution of a deposit, reproducing true local variability, unlike kriging, which smooths the estimates.",
     "c": "Mineral Resources"
   },
   {
@@ -4924,12 +4841,6 @@ window.GLOSSARY_EN = [
     "c": "Diagenesis"
   },
   {
-    "t": "Pressure solution (pressolution)",
-    "fr": "Pression-solution",
-    "d": "Preferential dissolution of a mineral at grain contacts under stress, with reprecipitation in areas of lower stress.",
-    "c": "Diagenesis"
-  },
-  {
     "t": "Mechanical compaction",
     "fr": "Compaction mécanique",
     "d": "Porosity loss in a sediment under the weight of the overburden, through grain rearrangement and fracturing, without chemical dissolution.",
@@ -5063,12 +4974,6 @@ window.GLOSSARY_EN = [
     "t": "Stromatolite",
     "fr": "Stromatolithe",
     "d": "Laminated sedimentary structure built by the trapping and precipitation of carbonate by microbial mats, mainly of cyanobacteria.",
-    "c": "Paleontology"
-  },
-  {
-    "t": "Trace fossil",
-    "fr": "Trace fossile",
-    "d": "Record of an organism's activity (movement, feeding, burrowing) preserved in sediment and studied by ichnology.",
     "c": "Paleontology"
   },
   {
@@ -5480,12 +5385,6 @@ window.GLOSSARY_EN = [
     "c": "Petroleum Geology"
   },
   {
-    "t": "Tertiary recovery (EOR)",
-    "fr": "Récupération tertiaire (EOR)",
-    "d": "Advanced techniques (CO₂, polymer or steam injection) used to extract residual oil not mobilized by primary and secondary recovery.",
-    "c": "Petroleum Geology"
-  },
-  {
     "t": "Injection well",
     "fr": "Puits d'injection",
     "d": "Well used to inject water, gas or another fluid into a reservoir to maintain pressure or push hydrocarbons toward the producing wells.",
@@ -5627,18 +5526,6 @@ window.GLOSSARY_EN = [
     "t": "Infill drilling",
     "fr": "Forage de définition (infill drilling)",
     "d": "Closely spaced drilling carried out to tighten the exploration or production grid and refine the resource estimate of a deposit.",
-    "c": "Mining Engineering"
-  },
-  {
-    "t": "Strip ratio (open pit)",
-    "fr": "Ratio de découverture (stripping ratio)",
-    "d": "Ratio of the volume of waste to be removed to the volume of ore recovered in an open-pit mine.",
-    "c": "Mining Engineering"
-  },
-  {
-    "t": "Block caving method",
-    "fr": "Foudroyage par blocs (block caving)",
-    "d": "Underground gravity mining method in which the ore gradually collapses under its own weight after its base has been undercut.",
     "c": "Mining Engineering"
   },
   {
@@ -6000,7 +5887,7 @@ window.GLOSSARY_EN = [
     "c": "General Geology"
   },
   {
-    "t": "Chemostratigraphy (chemical stratigraphy)",
+    "t": "Chemostratigraphy",
     "fr": "Chimiostratigraphie",
     "d": "Correlation of sedimentary sequences using isotopic (δ¹³C, δ¹⁸O, ⁸⁷Sr/⁸⁶Sr) or geochemical variations; complements biostratigraphy and magnetostratigraphy.",
     "c": "Stratigraphy"

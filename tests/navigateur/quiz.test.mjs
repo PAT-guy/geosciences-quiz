@@ -964,7 +964,7 @@ test('la page À propos compte les vraies données, dans les deux langues', asyn
     assert.equal(Object.keys(rows).length, 10);
     assert.ok(Object.values(rows).every((n) => n > 0));
     assert.equal(rows.questions, questions);
-    assert.equal(rows.glossary, 1037);
+    assert.equal(rows.glossary, 1018);
     if (lang === 'en') assert.doesNotMatch(text, /À propos|Contenu|Thèmes|Conçu|Disponibilité|Tu as/);
   }
 });

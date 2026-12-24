@@ -12,13 +12,13 @@ window.TIMELINE_EN = [
     "col": "#5c3d1e"
   },
   {
-    "age": "2,500–541 Ma",
+    "age": "2,500–539 Ma",
     "name": "Proterozoic",
     "desc": "Great Oxidation Event (2.4 Ga). Snowball Earth (720–635 Ma). Ediacaran fauna. Modern cratons.",
     "col": "#6b5c45"
   },
   {
-    "age": "541–485 Ma",
+    "age": "539–485 Ma",
     "name": "Cambrian",
     "desc": "Cambrian explosion: appearance of the major animal phyla. Trilobites, echinoderms, brachiopods.",
     "col": "#4a7c59"

@@ -227,7 +227,7 @@ var FOSSILS = [
     "n": "Dickinsonia",
     "traits": ["segments"],
     "cat": "precambrien",
-    "peri": "Édiacarien (571–541 Ma)",
+    "peri": "Édiacarien (571–539 Ma)",
     "zone": "Faune d'Édiacara",
     "desc": "Un des premiers organismes multicellulaires complexes. Corps aplati segmenté bilatéral sans analogues vivants. Matière organique préservée analysée en 2018 (stérols)."
   },
@@ -235,7 +235,7 @@ var FOSSILS = [
     "n": "Charnia",
     "traits": ["plant"],
     "cat": "precambrien",
-    "peri": "Édiacarien (571–541 Ma)",
+    "peri": "Édiacarien (571–539 Ma)",
     "zone": "Faune d'Édiacara",
     "desc": "Organisme frondiforme fixé au fond marin, sans organes ni bouche reconnaissables. Un des premiers fossiles précambriens indiscutables ; empreinte découverte en 1957 par Roger Mason (Charnwood Forest, Leicestershire) et décrite scientifiquement par Trevor Ford en 1958."
   },

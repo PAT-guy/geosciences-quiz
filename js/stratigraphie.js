@@ -43,7 +43,7 @@ function renderStrat() {
     if (view === "ceno" && d.s > 67) return false;
     return true;
   });
-  let maxMa = view === "ceno" ? 67 : view === "phan" ? 542 : 4567;
+  let maxMa = view === "ceno" ? 67 : view === "phan" ? 539 : 4567;
   let minMa = 0;
   const COLS = [
     { key: "eon", label: "Éon", w: 58 },
@@ -68,13 +68,13 @@ function renderStrat() {
     const top = HEADER_H + SCALE_PAD;
     const usableH = CHART_H - 2 * SCALE_PAD;
     if (view === "full") {
-      if (ma <= 542) {
+      if (ma <= 539) {
         const phanH = usableH * 0.6;
-        return top + phanH * (ma / 542);
+        return top + phanH * (ma / 539);
       } else {
         const phanH = usableH * 0.6;
         const precH = usableH * 0.4;
-        return top + phanH + precH * ((ma - 542) / (4567 - 542));
+        return top + phanH + precH * ((ma - 539) / (4567 - 539));
       }
     }
     return top + usableH * (ma / maxMa);
@@ -92,9 +92,9 @@ function renderStrat() {
   if (view === "ceno") ticks = [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 66];
   else if (view === "phan")
     ticks = [
-      0, 10, 20, 30, 50, 66, 100, 145, 200, 252, 300, 360, 420, 485, 541,
+      0, 10, 20, 30, 50, 66, 100, 145, 200, 252, 300, 360, 420, 485, 539,
     ];
-  else ticks = [0, 66, 252, 541, 1000, 2500, 4000, 4567];
+  else ticks = [0, 66, 252, 539, 1000, 2500, 4000, 4567];
   ticks.forEach((ma) => {
     const y = yOf(ma);
     tickLines += `<line x1="0" y1="${y.toFixed(1)}" x2="${SVG_W}" y2="${y.toFixed(1)}" stroke="rgba(0,0,0,0.12)" stroke-width="0.6"/>`;
