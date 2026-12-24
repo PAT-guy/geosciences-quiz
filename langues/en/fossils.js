@@ -227,7 +227,7 @@ window.FOSSILS_EN = [
     "n": "Dickinsonia",
     "traits": ["segments"],
     "cat": "precambrian",
-    "peri": "Ediacaran (571–541 Ma)",
+    "peri": "Ediacaran (571–539 Ma)",
     "zone": "Ediacara fauna",
     "desc": "One of the first complex multicellular organisms. Flattened, bilaterally segmented body with no living analogues. Preserved organic matter analyzed in 2018 (sterols)."
   },
@@ -235,7 +235,7 @@ window.FOSSILS_EN = [
     "n": "Charnia",
     "traits": ["plant"],
     "cat": "precambrian",
-    "peri": "Ediacaran (571–541 Ma)",
+    "peri": "Ediacaran (571–539 Ma)",
     "zone": "Ediacara fauna",
     "desc": "Frond-shaped organism attached to the seafloor, with no recognizable organs or mouth. One of the first undisputed Precambrian fossils; imprint discovered in 1957 by Roger Mason (Charnwood Forest, Leicestershire) and scientifically described by Trevor Ford in 1958."
   },
