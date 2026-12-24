@@ -709,7 +709,7 @@ QDB_EN[12] = {
         "Continental rifting settings with Fe-rich magmatism and oxidizing hydrothermal fluids"
       ],
       "c": 3,
-      "e": "IOCG deposits (Cu-Au-U-REE) are associated with episodes of rifting and alkaline magmatism; Olympic Dam (South Australia) holds the world's largest U and Cu reserves."
+      "e": "IOCG deposits (Cu-Au-U-REE) are associated with episodes of rifting and alkaline magmatism; Olympic Dam (South Australia) is the largest known uranium deposit and a very large copper deposit."
     },
     {
       "tid": 12,

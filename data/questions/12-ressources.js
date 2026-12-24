@@ -930,7 +930,7 @@ QDB[12] = {
         "Des contextes de rifting continental avec magmatisme riche en Fe et fluides hydrothermaux oxydants"
       ],
       "c": 3,
-      "e": "Les IOCG (Cu-Au-U-REE) sont associés à des épisodes de rifting et de magmatisme alcalin ; Olympic Dam (S. Australie) contient les plus grandes réserves mondiales d'U et Cu."
+      "e": "Les IOCG (Cu-Au-U-REE) sont associés à des épisodes de rifting et de magmatisme alcalin ; Olympic Dam (S. Australie) est le plus grand gisement d'uranium connu et un très grand gisement de cuivre."
     },
     {
       "uid": "fr-12-078",
