@@ -97,7 +97,7 @@ var STRAT = [
   },
   {
     "n": "Néogène",
-    "s": 23.03,
+    "s": 23.04,
     "e": 2.58,
     "col": "#FFE619",
     "rank": "period",
@@ -133,11 +133,11 @@ var STRAT = [
   },
   {
     "n": "Miocène",
-    "s": 23.03,
+    "s": 23.04,
     "e": 5.333,
     "col": "#FFFF00",
     "rank": "epoch",
-    "ev": "23–5,33 Ma · Surrection Himalaya · Expansion C4 graminées · Diversification cétacés · Hominidés d'Afrique"
+    "ev": "23,04–5,33 Ma · Surrection Himalaya · Expansion C4 graminées · Diversification cétacés · Hominidés d'Afrique"
   },
   {
     "n": "Messinien",
@@ -173,24 +173,24 @@ var STRAT = [
   },
   {
     "n": "Burdigalien",
-    "s": 20.44,
+    "s": 20.45,
     "e": 15.98,
     "col": "#FFFFEE",
     "rank": "age",
-    "ev": "20,44–15,98 Ma · Diversification mysticètes (baleines à fanons) · Téthys presque fermée"
+    "ev": "20,45–15,98 Ma · Diversification mysticètes (baleines à fanons) · Téthys presque fermée"
   },
   {
     "n": "Aquitanien",
-    "s": 23.03,
-    "e": 20.44,
+    "s": 23.04,
+    "e": 20.45,
     "col": "#FFFFF5",
     "rank": "age",
-    "ev": "23,03–20,44 Ma · Base du Néogène · Diversification rongeurs et ruminants · Début régression téthysienne"
+    "ev": "23,04–20,45 Ma · Base du Néogène · Diversification rongeurs et ruminants · Début régression téthysienne"
   },
   {
     "n": "Paléogène",
     "s": 66,
-    "e": 23.03,
+    "e": 23.04,
     "col": "#FD9A52",
     "rank": "period",
     "ev": "66–23 Ma · Diversification explosive mammifères · PETM (55,9 Ma, +5-8°C) · Premières baleines, primates, chevaux",
@@ -202,26 +202,26 @@ var STRAT = [
   {
     "n": "Oligocène",
     "s": 33.9,
-    "e": 23.03,
+    "e": 23.04,
     "col": "#FEB46E",
     "rank": "epoch",
-    "ev": "33,9–23 Ma · Refroidissement global · Grande Coupure (renouvellement faunes) · Inlandsis antarctique permanent"
+    "ev": "33,9–23,04 Ma · Refroidissement global · Grande Coupure (renouvellement faunes) · Inlandsis antarctique permanent"
   },
   {
     "n": "Chattien",
-    "s": 27.82,
-    "e": 23.03,
+    "s": 27.3,
+    "e": 23.04,
     "col": "#FFC070",
     "rank": "age",
-    "ev": "27,82–23,03 Ma · Inlandsis antarctique permanent · Régression marine · Diversification Mysticètes"
+    "ev": "27,3–23,04 Ma · Inlandsis antarctique permanent · Régression marine · Diversification Mysticètes"
   },
   {
     "n": "Rupélien",
     "s": 33.9,
-    "e": 27.82,
+    "e": 27.3,
     "col": "#FFC878",
     "rank": "age",
-    "ev": "33,9–27,82 Ma · Transition Éocène-Oligocène (Oi-1 glaciation) · Grande Coupure · Début inlandsis Antarctique"
+    "ev": "33,9–27,3 Ma · Transition Éocène-Oligocène (Oi-1 glaciation) · Grande Coupure · Début inlandsis Antarctique"
   },
   {
     "n": "Éocène",
@@ -241,27 +241,27 @@ var STRAT = [
   },
   {
     "n": "Bartonien",
-    "s": 41.2,
+    "s": 41.03,
     "e": 37.71,
     "col": "#FDC080",
     "rank": "age",
-    "ev": "41,2–37,71 Ma · Éocène moyen · Basilosaurus (baleine) · Première radiation chiroptères · MECO (40,1 Ma)"
+    "ev": "41,03–37,71 Ma · Éocène moyen · Basilosaurus (baleine) · Première radiation chiroptères · MECO (40,1 Ma)"
   },
   {
     "n": "Lutétien",
-    "s": 47.8,
-    "e": 41.2,
+    "s": 48.07,
+    "e": 41.03,
     "col": "#FDC888",
     "rank": "age",
-    "ev": "47,8–41,2 Ma · Nummulites abondantes · Paris sous les eaux (Mer lutétienne) · Premiers proboscidiens"
+    "ev": "48,07–41,03 Ma · Nummulites abondantes · Paris sous les eaux (Mer lutétienne) · Premiers proboscidiens"
   },
   {
     "n": "Ypresien",
     "s": 56,
-    "e": 47.8,
+    "e": 48.07,
     "col": "#FDD090",
     "rank": "age",
-    "ev": "56,0–47,8 Ma · PETM (55,9 Ma, +5-8°C en <20 ka) · ETM2 · Premières baleines primitives (Pakicetus)"
+    "ev": "56,0–48,07 Ma · PETM (55,9 Ma, +5-8°C en <20 ka) · ETM2 · Premières baleines primitives (Pakicetus)"
   },
   {
     "n": "Paléocène",
@@ -273,31 +273,31 @@ var STRAT = [
   },
   {
     "n": "Thanétien",
-    "s": 59.2,
+    "s": 59.24,
     "e": 56,
     "col": "#FDB068",
     "rank": "age",
-    "ev": "59,2–56,0 Ma · Diversification placentaires · Mer de Téthys vaste · Juste avant PETM"
+    "ev": "59,24–56,0 Ma · Diversification placentaires · Mer de Téthys vaste · Juste avant PETM"
   },
   {
     "n": "Sélandien",
-    "s": 61.6,
-    "e": 59.2,
+    "s": 61.66,
+    "e": 59.24,
     "col": "#FDBA70",
     "rank": "age",
-    "ev": "61,6–59,2 Ma · Diversification mammifères primitifs · Archonta, Condylarthres"
+    "ev": "61,66–59,24 Ma · Diversification mammifères primitifs · Archonta, Condylarthres"
   },
   {
     "n": "Danien",
     "s": 66,
-    "e": 61.6,
+    "e": 61.66,
     "col": "#FDC278",
     "rank": "age",
-    "ev": "66,0–61,6 Ma · Juste après K-Pg · Récupération faune marine · Nannofossiles NP1 · Craie de transition"
+    "ev": "66,0–61,66 Ma · Juste après K-Pg · Récupération faune marine · Nannofossiles NP1 · Craie de transition"
   },
   {
     "n": "Mésozoïque",
-    "s": 251.9,
+    "s": 251.902,
     "e": 66,
     "col": "#67C5CA",
     "rank": "era",
@@ -309,11 +309,11 @@ var STRAT = [
   },
   {
     "n": "Crétacé",
-    "s": 145,
+    "s": 143.1,
     "e": 66,
     "col": "#7DC951",
     "rank": "period",
-    "ev": "145–66 Ma · Angiospermes · Dinosaures au pic · Transgression mondiale (chalk) · Impact Chicxulub (66 Ma)",
+    "ev": "143–66 Ma · Angiospermes · Dinosaures au pic · Transgression mondiale (chalk) · Impact Chicxulub (66 Ma)",
     "fossil": "Angiospermes, dinosaures au pic (Tyrannosaurus, Triceratops) ; rudistes ; ammonites",
     "orogen": "Orogène laramidien (Rocheuses) ; subduction active Pacifique",
     "climat": "Serre (greenhouse) : pas de calottes polaires ; CO₂ 1000-2000 ppm ; mers épicontinentales",
@@ -329,35 +329,35 @@ var STRAT = [
   },
   {
     "n": "Maastrichtien",
-    "s": 72.1,
+    "s": 72.2,
     "e": 66,
     "col": "#84D952",
     "rank": "age",
-    "ev": "72,1–66,0 Ma · Extinction K-Pg (Chicxulub 66 Ma + Deccan) · −75% espèces · Couche d'iridium mondiale"
+    "ev": "72,2–66,0 Ma · Extinction K-Pg (Chicxulub 66 Ma + Deccan) · −75% espèces · Couche d'iridium mondiale"
   },
   {
     "n": "Campanien",
     "s": 83.6,
-    "e": 72.1,
+    "e": 72.2,
     "col": "#90DB5A",
     "rank": "age",
-    "ev": "83,6–72,1 Ma · Pic diversité dinosaures · Mosasaures dominants · Chalk épais (N.-O. Europe)"
+    "ev": "83,6–72,2 Ma · Pic diversité dinosaures · Mosasaures dominants · Chalk épais (N.-O. Europe)"
   },
   {
     "n": "Santonien",
-    "s": 86.3,
+    "s": 85.7,
     "e": 83.6,
     "col": "#9ADE62",
     "rank": "age",
-    "ev": "86,3–83,6 Ma · Diversification angiospermes · Premiers serpents modernes (Madtsoïdes)"
+    "ev": "85,7–83,6 Ma · Diversification angiospermes · Premiers serpents modernes (Madtsoïdes)"
   },
   {
     "n": "Coniacien",
     "s": 89.8,
-    "e": 86.3,
+    "e": 85.7,
     "col": "#A4E06A",
     "rank": "age",
-    "ev": "89,8–86,3 Ma · OAE3 · Diversification raies et requins · Réduction des zones anoxiques océaniques"
+    "ev": "89,8–85,7 Ma · OAE3 · Diversification raies et requins · Réduction des zones anoxiques océaniques"
   },
   {
     "n": "Turonien",
@@ -377,67 +377,67 @@ var STRAT = [
   },
   {
     "n": "Crétacé inf.",
-    "s": 145,
+    "s": 143.1,
     "e": 100.5,
     "col": "#7DC951",
     "rank": "epoch",
-    "ev": "145–100,5 Ma · Premières fleurs (Aptien, 125 Ma) · Séparation Gondwana · Iguanodons, Spinosauridés"
+    "ev": "143,1–100,5 Ma · Premières fleurs (Aptien, 125 Ma) · Séparation Gondwana · Iguanodons, Spinosauridés"
   },
   {
     "n": "Albien",
-    "s": 113,
+    "s": 113.2,
     "e": 100.5,
     "col": "#88C052",
     "rank": "age",
-    "ev": "113–100,5 Ma · Explosion angiospermes · OAE1b · Premiers Hyménoptères sociaux · Ichtyosaures en déclin"
+    "ev": "113,2–100,5 Ma · Explosion angiospermes · OAE1b · Premiers Hyménoptères sociaux · Ichtyosaures en déclin"
   },
   {
     "n": "Aptien",
     "s": 121.4,
-    "e": 113,
+    "e": 113.2,
     "col": "#92C058",
     "rank": "age",
-    "ev": "121,4–113 Ma · OAE1a (Selli, Kerguelen LIP) · Premières fleurs documentées · Psittacosaurus · Base non ratifiée par GSSP (âge révisé post-2020)"
+    "ev": "121,4–113,2 Ma · OAE1a (Selli, Kerguelen LIP) · Premières fleurs documentées · Psittacosaurus · Base non ratifiée par GSSP (âge révisé post-2020)"
   },
   {
     "n": "Barremien",
-    "s": 129.4,
+    "s": 125.77,
     "e": 121.4,
     "col": "#9DC060",
     "rank": "age",
-    "ev": "129,4–121,4 Ma · Dinosaures à plumes diversifiés (Psittacosaurus, Sinornithosaurus) · Premiers mammifères placentaires? · Limite sup. non ratifiée par GSSP (âge révisé post-2020)"
+    "ev": "125,77–121,4 Ma · Dinosaures à plumes diversifiés (Psittacosaurus, Sinornithosaurus) · Premiers mammifères placentaires? · Limite sup. non ratifiée par GSSP (âge révisé post-2020)"
   },
   {
     "n": "Hauterivien",
-    "s": 132.9,
-    "e": 129.4,
+    "s": 132.6,
+    "e": 125.77,
     "col": "#A8C068",
     "rank": "age",
-    "ev": "132,9–129,4 Ma · Ammonites abondantes · Diversification crocodiles · Refroidissement relatif"
+    "ev": "132,6–125,77 Ma · Ammonites abondantes · Diversification crocodiles · Refroidissement relatif"
   },
   {
     "n": "Valanginien",
-    "s": 139.8,
-    "e": 132.9,
+    "s": 137.05,
+    "e": 132.6,
     "col": "#B2C070",
     "rank": "age",
-    "ev": "139,8–132,9 Ma · Diversification conifères et cycadales · Faunes marine diversifiées"
+    "ev": "137,05–132,6 Ma · Diversification conifères et cycadales · Faunes marine diversifiées"
   },
   {
     "n": "Berriasien",
-    "s": 145,
-    "e": 139.8,
+    "s": 143.1,
+    "e": 137.05,
     "col": "#BCE078",
     "rank": "age",
-    "ev": "145,0–139,8 Ma · Base Crétacé · Extinctions marines mineures · Renouvellement des groupes d'ammonites"
+    "ev": "143,1–137,05 Ma · Base Crétacé · Extinctions marines mineures · Renouvellement des groupes d'ammonites"
   },
   {
     "n": "Jurassique",
     "s": 201.4,
-    "e": 145,
+    "e": 143.1,
     "col": "#34B2C9",
     "rank": "period",
-    "ev": "201–145 Ma · Dinosaures dominants · Premiers oiseaux (Archaeopteryx 150 Ma) · Ouverture Atlantique central",
+    "ev": "201–143 Ma · Dinosaures dominants · Premiers oiseaux (Archaeopteryx 150 Ma) · Ouverture Atlantique central",
     "fossil": "Dinosaures géants (Brachiosaurus) ; premiers oiseaux (Archaeopteryx) ; ammonites diversifiées",
     "orogen": "Début ouverture Atlantique central ; rifting Gondwana",
     "climat": "Chaud et humide ; pas de calottes ; CO₂ élevé ; variations eustatiques",
@@ -445,59 +445,59 @@ var STRAT = [
   },
   {
     "n": "Jur. supérieur",
-    "s": 163.5,
-    "e": 145,
+    "s": 161.5,
+    "e": 143.1,
     "col": "#40C0D0",
     "rank": "epoch",
-    "ev": "163,5–145 Ma · Sauropodes géants · Archaeopteryx (150 Ma, Solnhofen) · Ammonites très diversifiées"
+    "ev": "161,5–143,1 Ma · Sauropodes géants · Archaeopteryx (150 Ma, Solnhofen) · Ammonites très diversifiées"
   },
   {
     "n": "Tithonien",
-    "s": 152.1,
-    "e": 145,
+    "s": 149.2,
+    "e": 143.1,
     "col": "#48C4D4",
     "rank": "age",
-    "ev": "152,1–145,0 Ma · Solnhofen Lagerstätten (Archaeopteryx) · Titansosaures · Première radiation oiseaux"
+    "ev": "149,2–143,1 Ma · Solnhofen Lagerstätten (Archaeopteryx) · Titansosaures · Première radiation oiseaux"
   },
   {
     "n": "Kimméridgien",
-    "s": 157.3,
-    "e": 152.1,
+    "s": 154.8,
+    "e": 149.2,
     "col": "#50C8D8",
     "rank": "age",
-    "ev": "157,3–152,1 Ma · Kimmeridge Clay (roche mère Mer du Nord, TOC 5-15%) · Diversification sauropodes"
+    "ev": "154,8–149,2 Ma · Kimmeridge Clay (roche mère Mer du Nord, TOC 5-15%) · Diversification sauropodes"
   },
   {
     "n": "Oxfordien",
-    "s": 163.5,
-    "e": 157.3,
+    "s": 161.5,
+    "e": 154.8,
     "col": "#58CCDC",
     "rank": "age",
-    "ev": "163,5–157,3 Ma · Diversification sauropodes · Transgression oxfordienne · Récifs coralliens étendus"
+    "ev": "161,5–154,8 Ma · Diversification sauropodes · Transgression oxfordienne · Récifs coralliens étendus"
   },
   {
     "n": "Jur. moyen",
     "s": 174.7,
-    "e": 163.5,
+    "e": 161.5,
     "col": "#34B2C9",
     "rank": "epoch",
-    "ev": "174,7–163,5 Ma · Diversification dinosaures · Séparation Gondwana nord/sud · Océan Téthys central"
+    "ev": "174,7–161,5 Ma · Diversification dinosaures · Séparation Gondwana nord/sud · Océan Téthys central"
   },
   {
     "n": "Callovien",
-    "s": 166.1,
-    "e": 163.5,
+    "s": 165.3,
+    "e": 161.5,
     "col": "#60D0E0",
     "rank": "age",
-    "ev": "166,1–163,5 Ma · Megalosaurus, Stegosaurus · Transgression téthysienne · Ammonites calloviennes"
+    "ev": "165,3–161,5 Ma · Megalosaurus, Stegosaurus · Transgression téthysienne · Ammonites calloviennes"
   },
   {
     "n": "Bathonien",
     "s": 168.2,
-    "e": 166.1,
+    "e": 165.3,
     "col": "#68D4E4",
     "rank": "age",
-    "ev": "168,2–166,1 Ma · Grands sauropodes · Ornithopodes primitifs · Transgression marine européenne"
+    "ev": "168,2–165,3 Ma · Grands sauropodes · Ornithopodes primitifs · Transgression marine européenne"
   },
   {
     "n": "Bajocien",
@@ -525,27 +525,27 @@ var STRAT = [
   },
   {
     "n": "Toarcien",
-    "s": 182.7,
+    "s": 184.2,
     "e": 174.7,
     "col": "#80E0F0",
     "rank": "age",
-    "ev": "182,7–174,7 Ma · OAE toarcien (183 Ma) : anoxie, −3°C, extinction bivalves · LIP Karoo-Ferrar"
+    "ev": "184,2–174,7 Ma · OAE toarcien (183 Ma) : anoxie, −3°C, extinction bivalves · LIP Karoo-Ferrar"
   },
   {
     "n": "Pliensbachien",
-    "s": 190.8,
-    "e": 182.7,
+    "s": 192.9,
+    "e": 184.2,
     "col": "#88E4F4",
     "rank": "age",
-    "ev": "190,8–182,7 Ma · Ichtyosaures · Diversification ammonites · Transgression téthysienne étendue"
+    "ev": "192,9–184,2 Ma · Ichtyosaures · Diversification ammonites · Transgression téthysienne étendue"
   },
   {
     "n": "Sinémurien",
     "s": 199.5,
-    "e": 190.8,
+    "e": 192.9,
     "col": "#90E8F8",
     "rank": "age",
-    "ev": "199,5–190,8 Ma · Après extinction T-J · Récupération écosystèmes marins · Ammonites arietitides"
+    "ev": "199,5–192,9 Ma · Après extinction T-J · Récupération écosystèmes marins · Ammonites arietitides"
   },
   {
     "n": "Hettangien",
@@ -557,7 +557,7 @@ var STRAT = [
   },
   {
     "n": "Trias",
-    "s": 251.9,
+    "s": 251.902,
     "e": 201.4,
     "col": "#812B92",
     "rank": "period",
@@ -577,80 +577,80 @@ var STRAT = [
   },
   {
     "n": "Rhétien",
-    "s": 208.5,
+    "s": 205.7,
     "e": 201.4,
     "col": "#9444A6",
     "rank": "age",
-    "ev": "208,5–201,4 Ma · Juste avant CAMP et extinction T-J · Premiers mammifères diversifiés · Plantes herbacées"
+    "ev": "205,7–201,4 Ma · Juste avant CAMP et extinction T-J · Premiers mammifères diversifiés · Plantes herbacées"
   },
   {
     "n": "Norien",
-    "s": 227,
-    "e": 208.5,
+    "s": 227.3,
+    "e": 205.7,
     "col": "#9C4EAF",
     "rank": "age",
-    "ev": "227–208,5 Ma · Premiers mammifères vrais (Adelobasileus, 225 Ma) · Dinosaures diversifiés · Mers téthysiennes"
+    "ev": "227,3–205,7 Ma · Premiers mammifères vrais (Adelobasileus, 225 Ma) · Dinosaures diversifiés · Mers téthysiennes"
   },
   {
     "n": "Carnien",
     "s": 237,
-    "e": 227,
+    "e": 227.3,
     "col": "#A458B8",
     "rank": "age",
-    "ev": "237–227 Ma · Épisode pluvieux carnien (CPE, 234 Ma) · Radiation des dinosaures · Premiers ptérosaures"
+    "ev": "237–227,3 Ma · Épisode pluvieux carnien (CPE, 234 Ma) · Radiation des dinosaures · Premiers ptérosaures"
   },
   {
     "n": "Trias moyen",
-    "s": 247.2,
+    "s": 247,
     "e": 237,
     "col": "#7B3085",
     "rank": "epoch",
-    "ev": "247,2–237 Ma · Récupération P-T · Premiers coraux scléractiniaires (240 Ma) · Nothosaures · Placodontes"
+    "ev": "247–237 Ma · Récupération P-T · Premiers coraux scléractiniaires (240 Ma) · Nothosaures · Placodontes"
   },
   {
     "n": "Ladinien",
-    "s": 242,
+    "s": 241.464,
     "e": 237,
     "col": "#AC62C2",
     "rank": "age",
-    "ev": "242–237 Ma · Récifs de coraux scléractiniaires · Ichtyosaures géants (Shonisaurus) · Nothosaures"
+    "ev": "241,464–237 Ma · Récifs de coraux scléractiniaires · Ichtyosaures géants (Shonisaurus) · Nothosaures"
   },
   {
     "n": "Anisien",
-    "s": 247.2,
-    "e": 242,
+    "s": 247,
+    "e": 241.464,
     "col": "#B46CCB",
     "rank": "age",
-    "ev": "247,2–242 Ma · Récupération marine · Premiers dinosauromorphes · Conodontes placodontiens"
+    "ev": "247–241,464 Ma · Récupération marine · Premiers dinosauromorphes · Conodontes placodontiens"
   },
   {
     "n": "Trias inférieur",
-    "s": 251.9,
-    "e": 247.2,
+    "s": 251.902,
+    "e": 247,
     "col": "#7B2060",
     "rank": "epoch",
-    "ev": "251,9–247,2 Ma · Récupération très lente post P-T · Écosystèmes très appauvris · \"Dead zone\""
+    "ev": "251,902–247 Ma · Récupération très lente post P-T · Écosystèmes très appauvris · \"Dead zone\""
   },
   {
     "n": "Olénékien",
-    "s": 251.2,
-    "e": 247.2,
+    "s": 250.8,
+    "e": 247,
     "col": "#BC76D4",
     "rank": "age",
-    "ev": "251,2–247,2 Ma · Lente récupération · Ammonites claraidées · Premiers archosaures · Lystrosaure dominant"
+    "ev": "250,8–247 Ma · Lente récupération · Ammonites claraidées · Premiers archosaures · Lystrosaure dominant"
   },
   {
     "n": "Induen",
-    "s": 251.9,
-    "e": 251.2,
+    "s": 251.902,
+    "e": 250.8,
     "col": "#C480DD",
     "rank": "age",
-    "ev": "251,9–251,2 Ma · Juste après P-T · Biota très pauvre · Lystrosaure · Conodontes Hindeodus parvus"
+    "ev": "251,902–250,8 Ma · Juste après P-T · Biota très pauvre · Lystrosaure · Conodontes Hindeodus parvus"
   },
   {
     "n": "Paléozoïque",
     "s": 538.8,
-    "e": 251.9,
+    "e": 251.902,
     "col": "#99C5A0",
     "rank": "era",
     "ev": "539–252 Ma · Explosion cambrienne · Colonisation des terres · Forêts carbonifères · Extinction P-T (−96% espèces)",
@@ -662,7 +662,7 @@ var STRAT = [
   {
     "n": "Permien",
     "s": 298.9,
-    "e": 251.9,
+    "e": 251.902,
     "col": "#F04028",
     "rank": "period",
     "ev": "299–252 Ma · Pangée complète · Grande extinction P-T (−96% espèces marines) · Trapps de Sibérie",
@@ -673,103 +673,103 @@ var STRAT = [
   },
   {
     "n": "Permien sup.",
-    "s": 259.1,
-    "e": 251.9,
+    "s": 259.857,
+    "e": 251.902,
     "col": "#F05030",
     "rank": "epoch",
-    "ev": "259,1–251,9 Ma · Pangée stable · Volcanisme Trapps de Sibérie (252 Ma) → extinction P-T catastrophique"
+    "ev": "259,857–251,902 Ma · Pangée stable · Volcanisme Trapps de Sibérie (252 Ma) → extinction P-T catastrophique"
   },
   {
     "n": "Changhsingien",
     "s": 254.14,
-    "e": 251.9,
+    "e": 251.902,
     "col": "#F26038",
     "rank": "age",
-    "ev": "254,14–251,9 Ma · Trapps de Sibérie (252 Ma) · Extinction P-T = −96% espèces marines · Couche d'argile mondiale"
+    "ev": "254,14–251,902 Ma · Trapps de Sibérie (252 Ma) · Extinction P-T = −96% espèces marines · Couche d'argile mondiale"
   },
   {
     "n": "Wuchiapingien",
-    "s": 259.1,
+    "s": 259.857,
     "e": 254.14,
     "col": "#F27040",
     "rank": "age",
-    "ev": "259,1–254,1 Ma · Réchauffement progressif · Dernières faunes permien riches · Fusulinidés diversifiés"
+    "ev": "259,857–254,1 Ma · Réchauffement progressif · Dernières faunes permien riches · Fusulinidés diversifiés"
   },
   {
     "n": "Permien moyen",
-    "s": 272.95,
-    "e": 259.1,
+    "s": 274.4,
+    "e": 259.857,
     "col": "#F04028",
     "rank": "epoch",
-    "ev": "272,95–259,1 Ma · Pangée consolidée · Faunes de Glossopteris (Gondwana) · Glaciation en retrait"
+    "ev": "274,4–259,857 Ma · Pangée consolidée · Faunes de Glossopteris (Gondwana) · Glaciation en retrait"
   },
   {
     "n": "Capitanien",
-    "s": 265.1,
-    "e": 259.1,
+    "s": 264.28,
+    "e": 259.857,
     "col": "#F27848",
     "rank": "age",
-    "ev": "265,1–259,1 Ma · Extinction capitanienne mineure · Récif de Guadalupe (Texas, USA) · Fusulinidés"
+    "ev": "264,28–259,857 Ma · Extinction capitanienne mineure · Récif de Guadalupe (Texas, USA) · Fusulinidés"
   },
   {
     "n": "Wordien",
-    "s": 268.8,
-    "e": 265.1,
+    "s": 266.9,
+    "e": 264.28,
     "col": "#F28050",
     "rank": "age",
-    "ev": "268,8–265,1 Ma · Faunes de Téthys tropicale · Fusulinidés abondants · Récifs de spongiaires"
+    "ev": "266,9–264,28 Ma · Faunes de Téthys tropicale · Fusulinidés abondants · Récifs de spongiaires"
   },
   {
     "n": "Roadien",
-    "s": 272.95,
-    "e": 268.8,
+    "s": 274.4,
+    "e": 266.9,
     "col": "#F28858",
     "rank": "age",
-    "ev": "272,95–268,8 Ma · Base Permien moyen · Post-glaciaire partiel · Diversification reptiles"
+    "ev": "274,4–266,9 Ma · Base Permien moyen · Post-glaciaire partiel · Diversification reptiles"
   },
   {
     "n": "Permien inf.",
     "s": 298.9,
-    "e": 272.95,
+    "e": 274.4,
     "col": "#F03018",
     "rank": "epoch",
-    "ev": "298,9–272,95 Ma · Glaciation gondwanienne en déclin · Amniotes diversifiés · Pelycosaures (Dimetrodon)"
+    "ev": "298,9–274,4 Ma · Glaciation gondwanienne en déclin · Amniotes diversifiés · Pelycosaures (Dimetrodon)"
   },
   {
     "n": "Kungourien",
-    "s": 283.5,
-    "e": 272.95,
+    "s": 283.3,
+    "e": 274.4,
     "col": "#F29060",
     "rank": "age",
-    "ev": "283,5–272,95 Ma · Période continentale · Reptiles pelycosaures (Dimetrodon) · Flore de Glossopteris"
+    "ev": "283,3–274,4 Ma · Période continentale · Reptiles pelycosaures (Dimetrodon) · Flore de Glossopteris"
   },
   {
     "n": "Artinskien",
     "s": 290.1,
-    "e": 283.5,
+    "e": 283.3,
     "col": "#F29868",
     "rank": "age",
-    "ev": "290,1–283,5 Ma · Refroidissement Gondwana · Flore de Glossopteris en expansion · Amniotes diversifiés"
+    "ev": "290,1–283,3 Ma · Refroidissement Gondwana · Flore de Glossopteris en expansion · Amniotes diversifiés"
   },
   {
     "n": "Sakmarien",
-    "s": 295,
+    "s": 293.52,
     "e": 290.1,
     "col": "#F2A070",
     "rank": "age",
-    "ev": "295–290,1 Ma · Post-glaciaire · Amniotes primitifs diversifiés · Récupération après glaciation"
+    "ev": "293,52–290,1 Ma · Post-glaciaire · Amniotes primitifs diversifiés · Récupération après glaciation"
   },
   {
     "n": "Assélien",
     "s": 298.9,
-    "e": 295,
+    "e": 293.52,
     "col": "#F2A878",
     "rank": "age",
-    "ev": "298,9–295,0 Ma · Base Permien · Fusulinidés · Reptiles pélycosaures · Pangée presque assemblée"
+    "ev": "298,9–293,52 Ma · Base Permien · Fusulinidés · Reptiles pélycosaures · Pangée presque assemblée"
   },
   {
     "n": "Carbonifère",
-    "s": 358.9,
+    "s": 358.86,
     "e": 298.9,
     "col": "#67A5A2",
     "rank": "period",
@@ -781,11 +781,11 @@ var STRAT = [
   },
   {
     "n": "Pennsylvanien",
-    "s": 323.2,
+    "s": 323.4,
     "e": 298.9,
     "col": "#78B0AC",
     "rank": "epoch",
-    "ev": "323,2–298,9 Ma · Forêts carbonifères géantes (Lepidodendron) · Premiers reptiles (amniotes) · Glaciation gondwanienne"
+    "ev": "323,4–298,9 Ma · Forêts carbonifères géantes (Lepidodendron) · Premiers reptiles (amniotes) · Glaciation gondwanienne"
   },
   {
     "n": "Gzhélien",
@@ -813,51 +813,51 @@ var STRAT = [
   },
   {
     "n": "Bashkirien",
-    "s": 323.2,
+    "s": 323.4,
     "e": 315.2,
     "col": "#A6CAC5",
     "rank": "age",
-    "ev": "323,2–315,2 Ma · Début glaciations gondwaniennes · Premiers arthropodes volants (Meganeura, 33 cm env.)"
+    "ev": "323,4–315,2 Ma · Début glaciations gondwaniennes · Premiers arthropodes volants (Meganeura, 33 cm env.)"
   },
   {
     "n": "Mississippien",
-    "s": 358.9,
-    "e": 323.2,
+    "s": 358.86,
+    "e": 323.4,
     "col": "#80B0AE",
     "rank": "epoch",
-    "ev": "358,9–323,2 Ma · Mers épicontinentales calcaires · Crinoïdes très abondants · Requins diversifiés"
+    "ev": "358,86–323,4 Ma · Mers épicontinentales calcaires · Crinoïdes très abondants · Requins diversifiés"
   },
   {
     "n": "Serpukhovien",
-    "s": 330.9,
-    "e": 323.2,
+    "s": 330.3,
+    "e": 323.4,
     "col": "#B0D0CE",
     "rank": "age",
-    "ev": "330,9–323,2 Ma · Début glaciation · Diversification fusulinidés · Refroidissement progressif"
+    "ev": "330,3–323,4 Ma · Début glaciation · Diversification fusulinidés · Refroidissement progressif"
   },
   {
     "n": "Viséen",
     "s": 346.7,
-    "e": 330.9,
+    "e": 330.3,
     "col": "#BAD5D3",
     "rank": "age",
-    "ev": "346,7–330,9 Ma · Mers épicontinentales · Crinoïdes · Requins cténacanthe · Anthracosuridés"
+    "ev": "346,7–330,3 Ma · Mers épicontinentales · Crinoïdes · Requins cténacanthe · Anthracosuridés"
   },
   {
     "n": "Tournaisien",
-    "s": 358.9,
+    "s": 358.86,
     "e": 346.7,
     "col": "#C4DAD8",
     "rank": "age",
-    "ev": "358,9–346,7 Ma · Après extinction Frasnien-Famennien · Premières fougères arborescentes · Récupération"
+    "ev": "358,86–346,7 Ma · Après extinction Frasnien-Famennien · Premières fougères arborescentes · Récupération"
   },
   {
     "n": "Dévonien",
-    "s": 419.2,
-    "e": 358.9,
+    "s": 419.62,
+    "e": 358.86,
     "col": "#CB8C37",
     "rank": "period",
-    "ev": "419–359 Ma · Âge des poissons · Premières forêts · Tétrapodes · Extinction Frasnien-Famennien (−75%)",
+    "ev": "420–359 Ma · Âge des poissons · Premières forêts · Tétrapodes · Extinction Frasnien-Famennien (−75%)",
     "fossil": "Poissons osseux ; premiers tétrapodes (Tiktaalik) ; forêts premières (Archaeopteris) ; ammonites",
     "orogen": "Orogène calédonien en fin d'activité ; collision Laurentia-Baltica-Avalonia",
     "climat": "Chaud ; début refroidissement tardif (extinction Dévonien −75%) ; CO₂ élevé puis bas",
@@ -865,91 +865,91 @@ var STRAT = [
   },
   {
     "n": "Dév. supérieur",
-    "s": 382.7,
-    "e": 358.9,
+    "s": 382.31,
+    "e": 358.86,
     "col": "#D5963F",
     "rank": "epoch",
-    "ev": "382,7–358,9 Ma · Tétrapodes (Tiktaalik 375 Ma, Acanthostega 365 Ma) · Extinction F-F (−75% espèces)"
+    "ev": "382,31–358,86 Ma · Tétrapodes (Tiktaalik 375 Ma, Acanthostega 365 Ma) · Extinction F-F (−75% espèces)"
   },
   {
     "n": "Famennien",
-    "s": 372.2,
-    "e": 358.9,
+    "s": 372.15,
+    "e": 358.86,
     "col": "#DFA048",
     "rank": "age",
-    "ev": "372,2–358,9 Ma · Post-extinction F-F · Premiers amniotes? · Plantes à graines (gymnospermes)"
+    "ev": "372,15–358,86 Ma · Post-extinction F-F · Premiers amniotes? · Plantes à graines (gymnospermes)"
   },
   {
     "n": "Frasnien",
-    "s": 382.7,
-    "e": 372.2,
+    "s": 382.31,
+    "e": 372.15,
     "col": "#E9A850",
     "rank": "age",
-    "ev": "382,7–372,2 Ma · Extinction F-F (2 pulses) · −75% espèces · Disparition récifs stromatoporidés"
+    "ev": "382,31–372,15 Ma · Extinction F-F (2 pulses) · −75% espèces · Disparition récifs stromatoporidés"
   },
   {
     "n": "Dév. moyen",
-    "s": 393.3,
-    "e": 382.7,
+    "s": 393.47,
+    "e": 382.31,
     "col": "#CB8C37",
     "rank": "epoch",
-    "ev": "393,3–382,7 Ma · Premières forêts (Archaeopteris, 380 Ma) · Tétrapodes primitifs · Poissons lobe-finned"
+    "ev": "393,47–382,31 Ma · Premières forêts (Archaeopteris, 380 Ma) · Tétrapodes primitifs · Poissons lobe-finned"
   },
   {
     "n": "Givétien",
-    "s": 387.7,
-    "e": 382.7,
+    "s": 387.95,
+    "e": 382.31,
     "col": "#D59040",
     "rank": "age",
-    "ev": "387,7–382,7 Ma · Premières forêts · Poissons lobe-finned (Eusthenopteron) · Récifs coralliens"
+    "ev": "387,95–382,31 Ma · Premières forêts · Poissons lobe-finned (Eusthenopteron) · Récifs coralliens"
   },
   {
     "n": "Éifélien",
-    "s": 393.3,
-    "e": 387.7,
+    "s": 393.47,
+    "e": 387.95,
     "col": "#DF9848",
     "rank": "age",
-    "ev": "393,3–387,7 Ma · Coraux rugosas · Expansion plantes terrestres · Premiers tétrapodes potentiels"
+    "ev": "393,47–387,95 Ma · Coraux rugosas · Expansion plantes terrestres · Premiers tétrapodes potentiels"
   },
   {
     "n": "Dév. inférieur",
-    "s": 419.2,
-    "e": 393.3,
+    "s": 419.62,
+    "e": 393.47,
     "col": "#C58030",
     "rank": "epoch",
-    "ev": "419,2–393,3 Ma · Premières plantes vasculaires arborescentes · Premiers insectes · Poissons placodermes"
+    "ev": "419,62–393,47 Ma · Premières plantes vasculaires arborescentes · Premiers insectes · Poissons placodermes"
   },
   {
     "n": "Emséen",
-    "s": 407.6,
-    "e": 393.3,
+    "s": 410.62,
+    "e": 393.47,
     "col": "#C98838",
     "rank": "age",
-    "ev": "407,6–393,3 Ma · Premières plantes arborescentes · Poissons crossoptérygiens · Placodermes diversifiés"
+    "ev": "410,62–393,47 Ma · Premières plantes arborescentes · Poissons crossoptérygiens · Placodermes diversifiés"
   },
   {
     "n": "Praguien",
-    "s": 410.8,
-    "e": 407.6,
+    "s": 413.02,
+    "e": 410.62,
     "col": "#CE9040",
     "rank": "age",
-    "ev": "410,8–407,6 Ma · Expansion plantes vasculaires · Poissons placodermes · Premières forêts basses"
+    "ev": "413,02–410,62 Ma · Expansion plantes vasculaires · Poissons placodermes · Premières forêts basses"
   },
   {
     "n": "Lochkovien",
-    "s": 419.2,
-    "e": 410.8,
+    "s": 419.62,
+    "e": 413.02,
     "col": "#D39848",
     "rank": "age",
-    "ev": "419,2–410,8 Ma · Base Dévonien · Premiers insectes primitifs · Expansion plantes terrestres"
+    "ev": "419,62–413,02 Ma · Base Dévonien · Premiers insectes primitifs · Expansion plantes terrestres"
   },
   {
     "n": "Silurien",
-    "s": 443.8,
-    "e": 419.2,
+    "s": 443.1,
+    "e": 419.62,
     "col": "#B3E1B6",
     "rank": "period",
-    "ev": "444–419 Ma · Récupération post O-S · Premières plantes vasculaires (Cooksonia) · Récifs de tabulates et rugosas",
+    "ev": "443–420 Ma · Récupération post O-S · Premières plantes vasculaires (Cooksonia) · Récifs de tabulates et rugosas",
     "fossil": "Graptolites abondants ; premiers poissons à mâchoires ; plantes vasculaires terrestres (Cooksonia)",
     "orogen": "Fermeture océan Iapetus ; orogène calédonien",
     "climat": "Réchauffement après glaciation ordovicienne ; stable et chaud",
@@ -957,91 +957,103 @@ var STRAT = [
   },
   {
     "n": "Pridolien",
-    "s": 423,
-    "e": 419.2,
+    "s": 422.7,
+    "e": 419.62,
     "col": "#BDE8C0",
     "rank": "epoch",
-    "ev": "423–419,2 Ma · Premières plantes terrestres vasculaires vraies (Cooksonia) · Euryptérides (scorpions de mer)"
+    "ev": "422,7–419,62 Ma · Premières plantes terrestres vasculaires vraies (Cooksonia) · Euryptérides (scorpions de mer)"
+  },
+  {
+    "n": "Ludlow",
+    "s": 426.7,
+    "e": 422.7,
+    "col": "#D5F3DC",
+    "rank": "epoch",
+    "ev": "426,7–422,7 Ma · Silurien supérieur · Étages Gorstien et Ludfordien",
+    "fossil": "",
+    "orogen": "",
+    "climat": "",
+    "geomorph": ""
   },
   {
     "n": "Ludfordien",
-    "s": 425.6,
-    "e": 423,
+    "s": 425,
+    "e": 422.7,
     "col": "#C7EFC8",
     "rank": "age",
-    "ev": "425,6–423 Ma · Euryptérides abondants · Récifs stromatoporidés étendus · Poissons agnathes"
+    "ev": "425–422,7 Ma · Euryptérides abondants · Récifs stromatoporidés étendus · Poissons agnathes"
   },
   {
     "n": "Gorstien",
-    "s": 427.4,
-    "e": 425.6,
+    "s": 426.7,
+    "e": 425,
     "col": "#D1F6D0",
     "rank": "age",
-    "ev": "427,4–425,6 Ma · Poissons agnathes diversifiés (Thélodontes) · Euryptérides géants · Récifs tabulates"
+    "ev": "426,7–425 Ma · Poissons agnathes diversifiés (Thélodontes) · Euryptérides géants · Récifs tabulates"
   },
   {
     "n": "Wenlockien",
-    "s": 433.4,
-    "e": 427.4,
+    "s": 432.9,
+    "e": 426.7,
     "col": "#D5F3DC",
     "rank": "epoch",
-    "ev": "433,4–427,4 Ma · Récifs tabulates, rugosas et stromatoporidés · Premiers poissons à mâchoires (gnathostomes)"
+    "ev": "432,9–426,7 Ma · Récifs tabulates, rugosas et stromatoporidés · Premiers poissons à mâchoires (gnathostomes)"
   },
   {
     "n": "Homerian",
-    "s": 430.5,
-    "e": 427.4,
+    "s": 430.6,
+    "e": 426.7,
     "col": "#DFF8E4",
     "rank": "age",
-    "ev": "430,5–427,4 Ma · Hunsruck Slate (Lagerstätten) · Diversification récifale · Brachiopodes pediculate"
+    "ev": "430,6–426,7 Ma · Hunsruck Slate (Lagerstätten) · Diversification récifale · Brachiopodes pediculate"
   },
   {
     "n": "Sheinwoodien",
-    "s": 433.4,
-    "e": 430.5,
+    "s": 432.9,
+    "e": 430.6,
     "col": "#CCECD8",
     "rank": "age",
-    "ev": "433,4–430,5 Ma · Premières Prasinophytes · Expansion récifale · Graptolites monogratus"
+    "ev": "432,9–430,6 Ma · Premières Prasinophytes · Expansion récifale · Graptolites monogratus"
   },
   {
     "n": "Llandovery",
-    "s": 443.8,
-    "e": 433.4,
+    "s": 443.1,
+    "e": 432.9,
     "col": "#C3E8C8",
     "rank": "epoch",
-    "ev": "443,8–433,4 Ma · Base Silurien · Récupération post O-S · Graptolites planctoniques"
+    "ev": "443,1–432,9 Ma · Base Silurien · Récupération post O-S · Graptolites planctoniques"
   },
   {
     "n": "Telychien",
-    "s": 438.5,
-    "e": 433.4,
+    "s": 438.6,
+    "e": 432.9,
     "col": "#C3E8C8",
     "rank": "age",
-    "ev": "438,5–433,4 Ma · Graptolites diversifiés · Premières plantes à spores · Diversification brachiopodes"
+    "ev": "438,6–432,9 Ma · Graptolites diversifiés · Premières plantes à spores · Diversification brachiopodes"
   },
   {
     "n": "Aéronien",
-    "s": 440.8,
-    "e": 438.5,
+    "s": 440.5,
+    "e": 438.6,
     "col": "#CDECD0",
     "rank": "age",
-    "ev": "440,8–438,5 Ma · Récupération post extinction O-S · Faunes marines reconstituées · Tabulates"
+    "ev": "440,5–438,6 Ma · Récupération post extinction O-S · Faunes marines reconstituées · Tabulates"
   },
   {
     "n": "Rhuddanien",
-    "s": 443.8,
-    "e": 440.8,
+    "s": 443.1,
+    "e": 440.5,
     "col": "#D7F0D8",
     "rank": "age",
-    "ev": "443,8–440,8 Ma · Base Silurien · Premières faunes de récupération · Graptolites akidographtus"
+    "ev": "443,1–440,5 Ma · Base Silurien · Premières faunes de récupération · Graptolites akidographtus"
   },
   {
     "n": "Ordovicien",
-    "s": 485.4,
-    "e": 443.8,
+    "s": 486.85,
+    "e": 443.1,
     "col": "#009270",
     "rank": "period",
-    "ev": "485–444 Ma · Grande diversification marine (GOBE) · Graptolites · Extinction O-S (−86% espèces, 443 Ma)",
+    "ev": "487–443 Ma · Grande diversification marine (GOBE) · Graptolites · Extinction O-S (−86% espèces, 443 Ma)",
     "fossil": "Radiation ordovicienne (GOBE) ; trilobites diversifiés ; graptolites ; échinodermes",
     "orogen": "Orogène taconique (Laurentia) ; fermeture partielle Iapetus",
     "climat": "Chaud tropical → glaciation terminale (fin Ord. : −86% espèces)",
@@ -1049,91 +1061,91 @@ var STRAT = [
   },
   {
     "n": "Ord. supérieur",
-    "s": 458.4,
-    "e": 443.8,
+    "s": 458.2,
+    "e": 443.1,
     "col": "#109878",
     "rank": "epoch",
-    "ev": "458,4–443,8 Ma · Extinction Hirnantien (−86%) · Glaciation soudaine Gondwana · Fin des faunes de Téthys"
+    "ev": "458,2–443,1 Ma · Extinction Hirnantien (−86%) · Glaciation soudaine Gondwana · Fin des faunes de Téthys"
   },
   {
     "n": "Hirnantien",
     "s": 445.2,
-    "e": 443.8,
+    "e": 443.1,
     "col": "#20A080",
     "rank": "age",
-    "ev": "445,2–443,8 Ma · Extinction O-S (2e plus grande connue) · Glaciation soudaine · Chute niveau marin -100m"
+    "ev": "445,2–443,1 Ma · Extinction O-S (2e plus grande connue) · Glaciation soudaine · Chute niveau marin -100m"
   },
   {
     "n": "Katien",
-    "s": 453,
+    "s": 452.8,
     "e": 445.2,
     "col": "#30A888",
     "rank": "age",
-    "ev": "453–445,2 Ma · Diversification maximale marines · Trilobites, brachiopodes, graptolites · Récifs de bryozoaires"
+    "ev": "452,8–445,2 Ma · Diversification maximale marines · Trilobites, brachiopodes, graptolites · Récifs de bryozoaires"
   },
   {
     "n": "Sandbian",
-    "s": 458.4,
-    "e": 453,
+    "s": 458.2,
+    "e": 452.8,
     "col": "#3AB090",
     "rank": "age",
-    "ev": "458,4–453 Ma · GOBE · Diversification faunes tropicales · Récifs calcaires étendus · Céphalopodes"
+    "ev": "458,2–452,8 Ma · GOBE · Diversification faunes tropicales · Récifs calcaires étendus · Céphalopodes"
   },
   {
     "n": "Ord. moyen",
-    "s": 470,
-    "e": 458.4,
+    "s": 471.3,
+    "e": 458.2,
     "col": "#009878",
     "rank": "epoch",
-    "ev": "470–458,4 Ma · Grande Biodiversification Ordovicienne (GOBE) · Récifs de bryozoaires · Échinodermes"
+    "ev": "471,3–458,2 Ma · Grande Biodiversification Ordovicienne (GOBE) · Récifs de bryozoaires · Échinodermes"
   },
   {
     "n": "Darriwilien",
-    "s": 467.3,
-    "e": 458.4,
+    "s": 469.4,
+    "e": 458.2,
     "col": "#30B088",
     "rank": "age",
-    "ev": "467,3–458,4 Ma · GOBE · Trilobites, échinodermes, brachiopodes, nautiles diversifiés · Graptolites planctiques"
+    "ev": "469,4–458,2 Ma · GOBE · Trilobites, échinodermes, brachiopodes, nautiles diversifiés · Graptolites planctiques"
   },
   {
     "n": "Dapingien",
-    "s": 470,
-    "e": 467.3,
+    "s": 471.3,
+    "e": 469.4,
     "col": "#40B890",
     "rank": "age",
-    "ev": "470–467,3 Ma · Début GOBE · Premières faunes de récifs de bryozoaires · Conodontes abondants"
+    "ev": "471,3–469,4 Ma · Début GOBE · Premières faunes de récifs de bryozoaires · Conodontes abondants"
   },
   {
     "n": "Ord. inférieur",
-    "s": 485.4,
-    "e": 470,
+    "s": 486.85,
+    "e": 471.3,
     "col": "#00A070",
     "rank": "epoch",
-    "ev": "485,4–470 Ma · Base Ordovicien · Conodontes · Graptolites planctoniques · Premières plantes terrestres?"
+    "ev": "486,85–471,3 Ma · Base Ordovicien · Conodontes · Graptolites planctoniques · Premières plantes terrestres?"
   },
   {
     "n": "Floien",
-    "s": 477.7,
-    "e": 470,
+    "s": 477.1,
+    "e": 471.3,
     "col": "#50C098",
     "rank": "age",
-    "ev": "477,7–470 Ma · Diversification faunes marines · Trilobites aberrants · Graptolites didymograptus"
+    "ev": "477,1–471,3 Ma · Diversification faunes marines · Trilobites aberrants · Graptolites didymograptus"
   },
   {
     "n": "Trémadocien",
-    "s": 485.4,
-    "e": 477.7,
+    "s": 486.85,
+    "e": 477.1,
     "col": "#60C8A0",
     "rank": "age",
-    "ev": "485,4–477,7 Ma · Base Ordovicien · Premiers graptolites · Conodontes · Renouvellement faune cambrienne"
+    "ev": "486,85–477,1 Ma · Base Ordovicien · Premiers graptolites · Conodontes · Renouvellement faune cambrienne"
   },
   {
     "n": "Cambrien",
     "s": 538.8,
-    "e": 485.4,
+    "e": 486.85,
     "col": "#7FC64E",
     "rank": "period",
-    "ev": "539–485 Ma · Explosion cambrienne · Trilobites, brachiopodes, échinodermes · Burgess Shale · Chengjiang",
+    "ev": "539–487 Ma · Explosion cambrienne · Trilobites, brachiopodes, échinodermes · Burgess Shale · Chengjiang",
     "fossil": "Explosion cambrienne : trilobites, brachiopodes, échinodermes, Burgess Shale",
     "orogen": "Orogène pan-africain en fin d'activité ; séparation Gondwana",
     "climat": "Chaud ; CO₂ élevé (~16× actuel) ; pas de calottes",
@@ -1142,18 +1154,30 @@ var STRAT = [
   {
     "n": "Furongien",
     "s": 497,
-    "e": 485.4,
+    "e": 486.85,
     "col": "#8DD458",
     "rank": "epoch",
-    "ev": "497–485,4 Ma · Diversification trilobites · Premiers nautiloides · Conodontes · Extinction terminale cambrienne"
+    "ev": "497–486,85 Ma · Diversification trilobites · Premiers nautiloides · Conodontes · Extinction terminale cambrienne"
+  },
+  {
+    "n": "Cambrien âge 10",
+    "s": 491,
+    "e": 486.85,
+    "col": "#9ADE60",
+    "rank": "age",
+    "ev": "491–486,85 Ma · Dernier étage du Cambrien, pas encore nommé",
+    "fossil": "",
+    "orogen": "",
+    "climat": "",
+    "geomorph": ""
   },
   {
     "n": "Jiangshanien",
     "s": 494,
-    "e": 489.5,
+    "e": 491,
     "col": "#9ADE60",
     "rank": "age",
-    "ev": "494–489,5 Ma · Diversification brachiopodes · FAD trilobite Agnostotes orientalis (GSSP Duibian, Zhejiang, Chine)"
+    "ev": "494–491 Ma · Diversification brachiopodes · FAD trilobite Agnostotes orientalis (GSSP Duibian, Zhejiang, Chine)"
   },
   {
     "n": "Paibien",
@@ -1173,11 +1197,11 @@ var STRAT = [
   },
   {
     "n": "Miaolingien",
-    "s": 509,
+    "s": 506.5,
     "e": 497,
     "col": "#88CC50",
     "rank": "epoch",
-    "ev": "509–497 Ma · Burgess Shale (508 Ma) · Anomalocaris · Chengjiang en déclin · SPICE isotopique"
+    "ev": "506,5–497 Ma · Burgess Shale (508 Ma) · Anomalocaris · Chengjiang en déclin · SPICE isotopique"
   },
   {
     "n": "Drumien",
@@ -1189,35 +1213,35 @@ var STRAT = [
   },
   {
     "n": "Wuliuien",
-    "s": 509,
+    "s": 506.5,
     "e": 504.5,
     "col": "#98D860",
     "rank": "age",
-    "ev": "509–504,5 Ma · Burgess Shale (508 Ma, Colombie-Brit.) · Opabinia, Anomalocaris, Wiwaxia"
+    "ev": "506,5–504,5 Ma · Burgess Shale (508 Ma, Colombie-Brit.) · Opabinia, Anomalocaris, Wiwaxia"
   },
   {
     "n": "Cambrien 2",
     "s": 521,
-    "e": 509,
+    "e": 506.5,
     "col": "#7EC048",
     "rank": "epoch",
-    "ev": "521–509 Ma · Chengjiang (520 Ma, Yunnan) · Premières biomineralizations calcium · Archéocyathes"
+    "ev": "521–506,5 Ma · Chengjiang (520 Ma, Yunnan) · Premières biomineralizations calcium · Archéocyathes"
   },
   {
     "n": "Cambrien âge 4",
-    "s": 514,
-    "e": 509,
+    "s": 514.5,
+    "e": 506.5,
     "col": "#86C450",
     "rank": "age",
-    "ev": "514–509 Ma · Trilobites déjà diversifiés · Premiers nautiloides primitifs · Disparition archéocyathes"
+    "ev": "514,5–506,5 Ma · Trilobites déjà diversifiés · Premiers nautiloides primitifs · Disparition archéocyathes"
   },
   {
     "n": "Cambrien âge 3",
     "s": 521,
-    "e": 514,
+    "e": 514.5,
     "col": "#8EC858",
     "rank": "age",
-    "ev": "521–514 Ma · Chengjiang (520 Ma) : faune à parties molles diverse · Vetulicolia, Myllokunmingia"
+    "ev": "521–514,5 Ma · Chengjiang (520 Ma) : faune à parties molles diverse · Vetulicolia, Myllokunmingia"
   },
   {
     "n": "Terreneuvien",
@@ -1381,11 +1405,11 @@ var STRAT = [
   },
   {
     "n": "Archéen",
-    "s": 4000,
+    "s": 4031,
     "e": 2500,
     "col": "#C17D3C",
     "rank": "eon",
-    "ev": "4000–2500 Ma · Premiers crâtons stables · Gneiss d'Acasta (4,03 Ga) · Cyanobactéries · Komatiites · BIF"
+    "ev": "4031–2500 Ma · Premiers crâtons stables · Gneiss d'Acasta (4,03 Ga) · Cyanobactéries · Komatiites · BIF"
   },
   {
     "n": "Néoarchéen",
@@ -1413,18 +1437,18 @@ var STRAT = [
   },
   {
     "n": "Éoarchéen",
-    "s": 4000,
+    "s": 4031,
     "e": 3600,
     "col": "#C8843E",
     "rank": "era",
-    "ev": "4000–3600 Ma · Premières croûtes continentales préservées · Gneiss d'Isua (3,8 Ga) · Vie possible (C biogénique)"
+    "ev": "4031–3600 Ma · Premières croûtes continentales préservées · Gneiss d'Isua (3,8 Ga) · Vie possible (C biogénique)"
   },
   {
     "n": "Hadéen",
     "s": 4567,
-    "e": 4000,
+    "e": 4031,
     "col": "#8B5A2B",
     "rank": "eon",
-    "ev": "4567–4000 Ma · Formation Terre et Lune (impact géant, 4,51 Ga) · Océan de magma · Zircon Jack Hills (4,4 Ga) = plus vieux minéral terrestre connu"
+    "ev": "4567–4031 Ma · Formation Terre et Lune (impact géant, 4,51 Ga) · Océan de magma · Zircon Jack Hills (4,4 Ga) = plus vieux minéral terrestre connu"
   }
 ];

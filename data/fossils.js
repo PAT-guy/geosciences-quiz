@@ -43,7 +43,7 @@ var FOSSILS = [
     "n": "Crinoïde",
     "traits": ["segments", "radial"],
     "cat": "echinodermes",
-    "peri": "Ordovicien–présent (485 Ma–actuel)",
+    "peri": "Ordovicien–présent (487 Ma–actuel)",
     "zone": "Mondial marin",
     "desc": "Échinoderme fixé (lis de mer). Tiges articulées abondantes dans les calcaires du Jurassique. Les articles de tige = fossiles très courants."
   },

@@ -22,7 +22,7 @@ QDB[4] = {
         "Archéen"
       ],
       "c": 1,
-      "e": "Le Mésozoïque (252-66 Ma) comprend le Trias, le Jurassique et le Crétacé (145-66 Ma)."
+      "e": "Le Mésozoïque (252-66 Ma) comprend le Trias, le Jurassique et le Crétacé (143-66 Ma)."
     },
     {
       "uid": "fr-04-003",
@@ -453,7 +453,7 @@ QDB[4] = {
         "Permien-Trias (252 Ma)",
         "Dévonien-Carbonifère (358 Ma)",
         "Ordovicien-Silurien (443 Ma)",
-        "Jurassique-Crétacé (145 Ma)"
+        "Jurassique-Crétacé (143 Ma)"
       ],
       "c": 0,
       "e": "La limite Paléozoïque-Mésozoïque = Permien-Trias (252 Ma) = plus grande extinction de masse du Phanérozoïque. Le Mésozoïque débute avec le Trias."
@@ -590,7 +590,7 @@ QDB[4] = {
         "Le GSSP de Meishan"
       ],
       "c": 1,
-      "e": "Le GSSP de la base du Cambrien est fixé à Fortune Head (Terre-Neuve, Canada), avec la trace fossile Treptichnus pedum comme marqueur. La charte ICS 2024 donne 538,8 ± 0,6 Ma, contre 541 Ma auparavant. Source : https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+      "e": "Le GSSP de la base du Cambrien est fixé à Fortune Head (Terre-Neuve, Canada), avec la trace fossile Treptichnus pedum comme marqueur. La charte ICS de juin 2026 donne 538,8 ± 0,6 Ma, contre 541 Ma auparavant. Source : https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
     },
     {
       "uid": "fr-04-050",
@@ -702,7 +702,7 @@ QDB[4] = {
     },
     {
       "uid": "fr-04-059",
-      "q": "La limite Jurassique-Crétacé (~145 Ma) est l'une des plus difficiles à définir car :",
+      "q": "La limite Jurassique-Crétacé (~143 Ma) est l'une des plus difficiles à définir car :",
       "opts": [
         "L’absence de sédiments marins de cet âge dans l’ensemble des bassins du globe",
         "La difficulté à corréler mondialement des marqueurs biologiques souvent diachrones",
@@ -1122,7 +1122,7 @@ QDB[4] = {
         "Que le Silurien est globalement très pauvre en fossiles marins conservés"
       ],
       "c": 0,
-      "e": "Après l'extinction, la reprise silurienne commence au Rhuddanien et à l'Aéronien, soit entre 443,1 et 438,6 Ma selon la charte ICS 2024. Elle montre que les survivants se diversifient dans les niches libérées. Source : https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+      "e": "Après l'extinction, la reprise silurienne commence au Rhuddanien et à l'Aéronien, soit entre 443,1 et 438,6 Ma selon la charte ICS de juin 2026. Elle montre que les survivants se diversifient dans les niches libérées. Source : https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
     },
     {
       "uid": "fr-04-094",

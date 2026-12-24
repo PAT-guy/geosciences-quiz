@@ -1,12 +1,12 @@
 window.TIMELINE_EN = [
   {
-    "age": "4,600–4,000 Ma",
+    "age": "4,600–4,031 Ma",
     "name": "Hadean",
     "desc": "Formation of the Earth and the Moon. Magma ocean. First crusts. No rock preserved.",
     "col": "#4a3020"
   },
   {
-    "age": "4,000–2,500 Ma",
+    "age": "4,031–2,500 Ma",
     "name": "Archean",
     "desc": "First stable cratons. Acasta Gneiss (4.03 Ga). Cyanobacteria. Ultramafic komatiites.",
     "col": "#5c3d1e"
@@ -18,25 +18,25 @@ window.TIMELINE_EN = [
     "col": "#6b5c45"
   },
   {
-    "age": "539–485 Ma",
+    "age": "539–487 Ma",
     "name": "Cambrian",
     "desc": "Cambrian explosion: appearance of the major animal phyla. Trilobites, echinoderms, brachiopods.",
     "col": "#4a7c59"
   },
   {
-    "age": "485–443 Ma",
+    "age": "487–443 Ma",
     "name": "Ordovician",
     "desc": "Great marine diversification. Graptolites. O-S extinction (2nd largest: −86% of species).",
     "col": "#2c6e8a"
   },
   {
-    "age": "443–419 Ma",
+    "age": "443–420 Ma",
     "name": "Silurian",
     "desc": "Post-extinction recovery. First vascular plants. Colonization of land.",
     "col": "#5c8a2c"
   },
   {
-    "age": "419–359 Ma",
+    "age": "420–359 Ma",
     "name": "Devonian",
     "desc": "Age of Fishes. First forests (Archaeopteris). Tetrapods. Frasnian-Famennian extinction.",
     "col": "#8a6e2c"
@@ -60,13 +60,13 @@ window.TIMELINE_EN = [
     "col": "#7a5c2c"
   },
   {
-    "age": "201–145 Ma",
+    "age": "201–143 Ma",
     "name": "Jurassic",
     "desc": "Dominant dinosaurs. First birds (Archaeopteryx). Ammonites. Atlantic opening.",
     "col": "#2c5c7a"
   },
   {
-    "age": "145–66 Ma",
+    "age": "143–66 Ma",
     "name": "Cretaceous",
     "desc": "Flowering plants. Dinosaurs at their peak. Worldwide transgression. K-Pg extinction (Chicxulub).",
     "col": "#5c7a2c"

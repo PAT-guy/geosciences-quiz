@@ -4,7 +4,7 @@ function buildStratChart() {
   el.innerHTML = `
 <button class="back-btn" onclick="go('home')">← Accueil</button>
 <h2 class="sec-hdr">${svgIcon("hourglass")} Échelle Stratigraphique Internationale</h2>
-<p class="sec-sub">Commission Internationale de Stratigraphie (ICS) 2024 · 168 unités · Récent en haut · Cliquez pour les détails</p>
+<p class="sec-sub">Commission Internationale de Stratigraphie (ICS), juin 2026 · 170 unités · Récent en haut · Cliquez pour les détails</p>
 <div style="display:flex;gap:9px;margin-bottom:12px;flex-wrap:wrap;align-items:flex-end">
 <div><label>Affichage</label>
 <select id="strat-view" onchange="renderStrat()">
@@ -92,7 +92,7 @@ function renderStrat() {
   if (view === "ceno") ticks = [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 66];
   else if (view === "phan")
     ticks = [
-      0, 10, 20, 30, 50, 66, 100, 145, 200, 252, 300, 360, 420, 485, 539,
+      0, 10, 20, 30, 50, 66, 100, 143, 200, 252, 300, 360, 420, 487, 539,
     ];
   else ticks = [0, 66, 252, 539, 1000, 2500, 4000, 4567];
   ticks.forEach((ma) => {
@@ -161,7 +161,7 @@ ${labels}
 ${headers}
 <text x="${SVG_W / 2}" y="${SVG_H - 4}" text-anchor="middle" fill="#9a8060"
 font-size="8" font-style="italic" font-family="var(--sans)">
-ICS 2024, données simplifiées
+ICS 2026/06, données simplifiées
 </text>
 </svg>`;
   document.getElementById("strat-chart").innerHTML = svg;
