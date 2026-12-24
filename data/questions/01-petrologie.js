@@ -5,7 +5,7 @@ QDB[1] = {
       "q": "Le basalte est l'équivalent volcanique de :",
       "opts": [
         "Granite",
-        "Le gabbro",
+        "Gabbro",
         "Diorite",
         "Rhyolite"
       ],
@@ -178,7 +178,7 @@ QDB[1] = {
         "La teneur en eau structurale contenue dans la roche"
       ],
       "c": 1,
-      "e": "M < 10% = leucocrate, M 10–35% = mésocrate, M 35–65% = mélanocrate, M > 65% = ultramafique."
+      "e": "M est le pourcentage en volume de minéraux mafiques et apparentés. L'IUGS place les roches ultramafiques à M ≥ 90."
     },
     {
       "uid": "fr-01-016",
@@ -336,7 +336,7 @@ QDB[1] = {
         "Le degré de consolidation du dépôt"
       ],
       "c": 1,
-      "e": "Ta (granoclassement), Tb (litage plan), Tc (rides), Td (litage pelitique), Te (pélite hémipélagique)."
+      "e": "Ta (granoclassement), Tb (litage plan), Tc (rides), Td (litage pélitique), Te (pélite hémipélagique)."
     },
     {
       "uid": "fr-01-029",
@@ -606,7 +606,7 @@ QDB[1] = {
     },
     {
       "uid": "fr-01-051",
-      "q": "Le geochronomètre U-Pb sur zircon donne l'âge de :",
+      "q": "Le géochronomètre U-Pb sur zircon donne l'âge de :",
       "opts": [
         "L’altération superficielle de la roche encaissante",
         "L'altération hydrothermale tardive ayant affecté localement le zircon",
@@ -626,7 +626,7 @@ QDB[1] = {
         "Les âges de cristallisation mesurés sur les zircons"
       ],
       "c": 1,
-      "e": "fO₂ est exprimée en log unités relatives aux tampons NNO ou QFM. Les magmas d'arc sont plus oxydés (NNO+2) que les MORB (NNO±0)."
+      "e": "fO₂ s'exprime en unités logarithmiques par rapport aux tampons NNO ou QFM. Les magmas d'arc (environ QFM+1 à QFM+2) sont plus oxydés que les MORB (proches de QFM)."
     },
     {
       "uid": "fr-01-053",
@@ -934,10 +934,10 @@ QDB[1] = {
     },
     {
       "uid": "fr-01-078",
-      "q": "Les mylonites ultramylonites témoignent de :",
+      "q": "Les ultramylonites témoignent de :",
       "opts": [
         "Un métamorphisme de choc d'origine météoritique violente",
-        "D’une déformation ductile intense réduisant la taille des grains",
+        "Une déformation ductile intense réduisant la taille des grains",
         "Un refroidissement rapide et brutal d'un magma intrusif",
         "Une brecciation hydraulique liée à la surpression de fluides"
       ],
@@ -954,7 +954,7 @@ QDB[1] = {
         "~2 wt% H₂O, considérée comme indépendante de la pression"
       ],
       "c": 2,
-      "e": "La solubilité de H₂O dans les rhyolites suit ~0,3 × P^0.5 (MPa). À 200 MPa : ~6%. L'exsolution à < 30 MPa déclenche la fragmentation si la décompression est rapide."
+      "e": "La solubilité de H₂O dans les rhyolites suit ~0,4 × √P (MPa). À 200 MPa : ~6%. L'exsolution à < 30 MPa déclenche la fragmentation si la décompression est rapide."
     },
     {
       "uid": "fr-01-080",
@@ -990,7 +990,7 @@ QDB[1] = {
         "L’obduction de lithosphère océanique formée au-dessus d’une zone de subduction"
       ],
       "c": 3,
-      "e": "L'ophiolite d'Oman (Sémail) représente 15 000 km² de lithosphère océanique obductée : sa composition bonitique et ses signatures SSZ indiquent une formation en contexte d'arc-avant."
+      "e": "L'ophiolite d'Oman (Sémail) représente 15 000 km² de lithosphère océanique obductée : sa composition boninitique et ses signatures SSZ indiquent une formation en contexte d'arc-avant."
     },
     {
       "uid": "fr-01-083",

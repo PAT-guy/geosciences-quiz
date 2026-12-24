@@ -500,7 +500,7 @@ QDB[6] = {
       "uid": "fr-06-042",
       "q": "Les black shales à haute teneur en Corg (TOC (Total Organic Carbon)>5%) du Crétacé sont associés à :",
       "opts": [
-        "Une glaciation globale type Snowball Earth (720-635 Ma), bien antérieure au Crétacé (145-66 Ma)",
+        "Une glaciation globale type Snowball Earth (720-635 Ma), bien antérieure au Crétacé (143-66 Ma)",
         "Un refroidissement climatique lié à une baisse du CO₂ par augmentation du weathering des silicates",
         "Des périodes glaciaires liées à une forte oxygénation et à un brassage intense des eaux de fond",
         "Des événements anoxiques océaniques (OAE) liés à une forte productivité et une stratification des eaux de fond"

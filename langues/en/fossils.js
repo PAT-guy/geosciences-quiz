@@ -43,7 +43,7 @@ window.FOSSILS_EN = [
     "n": "Crinoid",
     "traits": ["segments", "radial"],
     "cat": "echinoderms",
-    "peri": "Ordovician–present (485 Ma–today)",
+    "peri": "Ordovician–present (487 Ma–today)",
     "zone": "Worldwide marine",
     "desc": "Attached echinoderm (sea lily). Articulated stems abundant in Jurassic limestones. Stem ossicles = very common fossils."
   },
@@ -363,7 +363,7 @@ window.FOSSILS_EN = [
     "n": "Goniatite",
     "traits": ["coil", "chambers"],
     "cat": "cephalopods",
-    "peri": "Devonian-Permian 419-252 Ma",
+    "peri": "Devonian-Permian 420-252 Ma",
     "zone": "Worldwide Paleozoic",
     "desc": "Primitive ammonoid with simple sawtooth sutures. Index fossil of the Carboniferous."
   },
@@ -379,7 +379,7 @@ window.FOSSILS_EN = [
     "n": "Orthoceratite",
     "traits": ["chambers", "cone"],
     "cat": "cephalopods",
-    "peri": "Ordovician-Triassic 485-252 Ma",
+    "peri": "Ordovician-Triassic 487-252 Ma",
     "zone": "Paleozoic seas",
     "desc": "Nautiloid with a straight shell, reaching 3 m. Dominant Ordovician predator."
   },

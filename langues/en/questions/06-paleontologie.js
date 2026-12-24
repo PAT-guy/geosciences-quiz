@@ -623,7 +623,7 @@ QDB_EN[6] = {
       "uid": "en-06-042",
       "q": "Cretaceous black shales with high Corg content (TOC (Total Organic Carbon) > 5%) are associated with:",
       "opts": [
-        "A global Snowball Earth-type glaciation (720-635 Ma), well predating the Cretaceous (145-66 Ma)",
+        "A global Snowball Earth-type glaciation (720-635 Ma), well predating the Cretaceous (143-66 Ma)",
         "Climatic cooling linked to a decrease in CO₂ from increased silicate weathering",
         "Glacial periods linked to strong oxygenation and intense mixing of bottom waters",
         "Oceanic anoxic events (OAEs) linked to high productivity and stratification of bottom waters"

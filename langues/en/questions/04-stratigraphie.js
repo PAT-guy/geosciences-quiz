@@ -28,7 +28,7 @@ QDB_EN[4] = {
         "Archean"
       ],
       "c": 1,
-      "e": "The Mesozoic (252-66 Ma) comprises the Triassic, Jurassic, and Cretaceous (145-66 Ma)."
+      "e": "The Mesozoic (252-66 Ma) comprises the Triassic, Jurassic, and Cretaceous (143-66 Ma)."
     },
     {
       "tid": 4,
@@ -555,7 +555,7 @@ QDB_EN[4] = {
         "Permian-Triassic boundary (252 Ma)",
         "Devonian-Carboniferous boundary (358 Ma)",
         "Ordovician-Silurian boundary (443 Ma)",
-        "Jurassic-Cretaceous boundary (145 Ma)"
+        "Jurassic-Cretaceous boundary (143 Ma)"
       ],
       "c": 0,
       "e": "The Paleozoic-Mesozoic boundary = the Permian-Triassic boundary (252 Ma) = the largest mass extinction of the Phanerozoic. The Mesozoic begins with the Triassic."
@@ -725,7 +725,7 @@ QDB_EN[4] = {
         "The Meishan GSSP"
       ],
       "c": 1,
-      "e": "The GSSP for the base of the Cambrian is fixed at Fortune Head (Newfoundland, Canada), with the trace fossil Treptichnus pedum as its marker. The ICS 2024 chart gives 538.8 ± 0.6 Ma, revised from 541 Ma. Source: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+      "e": "The GSSP for the base of the Cambrian is fixed at Fortune Head (Newfoundland, Canada), with the trace fossil Treptichnus pedum as its marker. The June 2026 ICS chart gives 538.8 ± 0.6 Ma, revised from 541 Ma. Source: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
     },
     {
       "tid": 4,
@@ -867,7 +867,7 @@ QDB_EN[4] = {
       "lvl": 2,
       "idx": 19,
       "uid": "en-04-059",
-      "q": "The Jurassic-Cretaceous boundary (~145 Ma) is one of the hardest to define because:",
+      "q": "The Jurassic-Cretaceous boundary (~143 Ma) is one of the hardest to define because:",
       "opts": [
         "The absence of marine sediments of this age in basins worldwide",
         "Difficulty correlating often-diachronous biological markers between regions",
@@ -1386,7 +1386,7 @@ QDB_EN[4] = {
         "That the Silurian is generally very poor in preserved marine fossils"
       ],
       "c": 0,
-      "e": "After the extinction, the Silurian recovery began in the Rhuddanian and Aeronian, between 443.1 and 438.6 Ma on the ICS 2024 chart. It shows survivors diversifying into vacated niches. Source: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+      "e": "After the extinction, the Silurian recovery began in the Rhuddanian and Aeronian, between 443.1 and 438.6 Ma on the June 2026 ICS chart. It shows survivors diversifying into vacated niches. Source: https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
     },
     {
       "tid": 4,

@@ -619,7 +619,7 @@ QDB_EN[19] = {
         "The gradual extinction of the last lunar volcanoes, leaving scars mistakenly interpreted as impact craters"
       ],
       "c": 1,
-      "e": "The Nice model (Gomes et al. 2005) predicts that the migration of Jupiter and Saturn through a 2:1 resonance destabilized the asteroid belt about 3.9 Ga ago."
+      "e": "The Nice model (Gomes et al. 2005) predicts that the migration of Jupiter and Saturn through a 2:1 resonance destabilized the asteroid belt about 3.9 Ga ago. Whether there was a late spike at all is now debated: the lunar ages may reflect a smoothly declining bombardment."
     },
     {
       "tid": 19,

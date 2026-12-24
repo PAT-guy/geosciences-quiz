@@ -652,7 +652,7 @@ QDB[19] = {
         "L’extinction des derniers volcans lunaires"
       ],
       "c": 1,
-      "e": "Le modèle de Nice (Gomes et al. 2005) prédit que la migration de Jupiter et Saturne en résonance 2:1 a déstabilisé la ceinture d'astéroïdes il y a ~3,9 Ga."
+      "e": "Le modèle de Nice (Gomes et al. 2005) prédit que la migration de Jupiter et Saturne en résonance 2:1 a déstabilisé la ceinture d'astéroïdes il y a ~3,9 Ga. L'existence même d'un pic tardif est aujourd'hui débattue : les âges lunaires pourraient refléter un bombardement qui décroît sans à-coup."
     },
     {
       "uid": "fr-19-055",

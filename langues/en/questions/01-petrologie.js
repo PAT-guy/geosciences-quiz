@@ -223,7 +223,7 @@ QDB_EN[1] = {
         "The structural water content contained in the rock"
       ],
       "c": 1,
-      "e": "M < 10% = leucocratic, M 10–35% = mesocratic, M 35–65% = melanocratic, M > 65% = ultramafic."
+      "e": "M is the volume percentage of mafic and related minerals. The IUGS sets ultramafic rocks at M ≥ 90."
     },
     {
       "tid": 1,
@@ -779,7 +779,7 @@ QDB_EN[1] = {
         "The crystallization ages of zircons"
       ],
       "c": 1,
-      "e": "fO₂ is expressed in log units relative to the NNO or QFM buffers. Arc magmas are more oxidized (NNO+2) than MORB (NNO±0)."
+      "e": "fO₂ is expressed in log units relative to the NNO or QFM buffers. Arc magmas (about QFM+1 to QFM+2) are more oxidised than MORB (close to QFM)."
     },
     {
       "tid": 1,
@@ -1188,7 +1188,7 @@ QDB_EN[1] = {
         "~2 wt% H₂O, the same value as at atmospheric pressure"
       ],
       "c": 2,
-      "e": "The solubility of H₂O in rhyolites follows ~0.3 × P^0.5 (MPa). At 200 MPa: ~6%. Exsolution below ~30 MPa triggers fragmentation if decompression is rapid."
+      "e": "The solubility of H₂O in rhyolites follows ~0.4 × √P (MPa). At 200 MPa: ~6%. Exsolution below ~30 MPa triggers fragmentation if decompression is rapid."
     },
     {
       "tid": 1,
