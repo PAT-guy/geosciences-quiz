@@ -115,7 +115,7 @@ QDB_EN[3] = {
         "Below pore pressure, so that formation fluid enters the well",
         "Slightly above the pore pressure, in order to maintain well control",
         "Equal to atmospheric pressure at surface",
-        "Above the fracture pressure, which would cause mud losses into the formation"
+        "Above the fracture pressure, in order to strengthen the borehole wall"
       ],
       "c": 1,
       "e": "Overbalanced: mud hydrostatic pressure slightly above pore pressure. This prevents formation influxes (kicks)."
@@ -142,9 +142,9 @@ QDB_EN[3] = {
       "uid": "en-03-010",
       "q": "The tubing is:",
       "opts": [
-        "The outer protective pipe cemented against the formation, also called casing",
-        "The largest-diameter pipe, cemented first in the well, called the conductor",
-        "The drilling mud that lifts cuttings and controls well pressure",
+        "The outer protective pipe, cemented against the formation to hold the walls",
+        "The largest-diameter pipe, cemented first in the well",
+        "The perforated sleeve placed around the bit to guide the mud",
         "The inner pipe through which fluids flow from the reservoir up to the surface"
       ],
       "c": 3,
@@ -204,7 +204,7 @@ QDB_EN[3] = {
       "uid": "en-03-014",
       "q": "Open hole gravel pack completion is used for:",
       "opts": [
-        "Wells in hard, consolidated rock, where the risk of sand production is negligible",
+        "Very hard, consolidated reservoirs to increase the drilling rate in the well",
         "Very tight reservoirs in order to increase hydraulic fracture length",
         "Sour-gas reservoirs in order to protect the casing against corrosion",
         "Unconsolidated reservoirs to prevent sand production in the well"
@@ -249,10 +249,10 @@ QDB_EN[3] = {
       "uid": "en-03-017",
       "q": "Archie's equation (1942) for water saturation is:",
       "opts": [
-        "k = C×φ³/S² (Kozeny-Carman): relating permeability (k) to porosity (φ)",
-        "Vp = √((K+4G/3)/ρ): P-wave velocity (Vp) as a function of density (ρ)",
+        "Swⁿ = (φᵐ×Rt)/(a×Rw): water saturation (Sw), resistivities, and porosity (φ)",
+        "Swⁿ = (a×Rt)/(φᵐ×Rw): water saturation (Sw), resistivities, and porosity (φ)",
         "Swⁿ = (a×Rw)/(φᵐ×Rt): water saturation (Sw), resistivities, and porosity (φ)",
-        "Rsh = f(Vsh, Vcl): shale resistivity as a function of the measured clay volume"
+        "Swⁿ = (a×φᵐ)/(Rw×Rt): water saturation (Sw), resistivities, and porosity (φ)"
       ],
       "c": 2,
       "e": "Archie (1942): Sw^n = (a×Rw)/(φ^m×Rt). Fundamental for evaluating hydrocarbon vs. water saturation."
@@ -282,7 +282,7 @@ QDB_EN[3] = {
         "The ratio of free gas volume to water volume, both measured at reservoir conditions",
         "The ratio of oil density to water density at surface conditions",
         "The ratio of oil volume at reservoir conditions to oil volume at reference conditions",
-        "Variable but generally < 0.9: this is the FVF of formation water"
+        "The ratio of pore volume to total rock volume in the reservoir"
       ],
       "c": 2,
       "e": "Bo depends on pressure, temperature and dissolved gas. Values above 1 are common, but do not define the factor."
@@ -311,10 +311,10 @@ QDB_EN[3] = {
       "uid": "en-03-021",
       "q": "Darcy's radial equation in steady-state flow is:",
       "opts": [
-        "Q = π×r²×φ×ΔP: an incorrect geometric formula, lacking viscosity and radial pressure gradient",
-        "Q = k×A×dP/dL/μ: linear 1D Darcy's law (laboratory), not the radial formula for a well",
+        "Q = (2πkh×ln(re/rw))/(μ×ΔP): radial Darcy's law, rate inversely proportional to ΔP",
+        "Q = (k×A×ΔP)/(μ×L): linear Darcy's law, laboratory core sample",
         "Q = (2πkh×ΔP)/(μ×ln(re/rw)): radial Darcy's law, steady-state flow, vertical well",
-        "Q = k×h×ΔP: a dimensionally incorrect formula (missing viscosity μ and flow length L)"
+        "Q = (2πμh×ΔP)/(k×ln(re/rw)): radial Darcy's law, rate inverse to k"
       ],
       "c": 2,
       "e": "Radial Darcy's law: Q = (2πkh×(Pe-Pw))/(μ×[ln(re/rw)+S]). Skin S>0 = damage, S<0 = improvement."
@@ -341,9 +341,9 @@ QDB_EN[3] = {
       "uid": "en-03-023",
       "q": "In Arps' method for production decline, b=0 gives:",
       "opts": [
-        "Hyperbolic decline (0 < b < 1), with variable curvature between exponential and harmonic",
-        "Harmonic decline (b=1), the slowest of the three Arps decline regimes",
-        "Linear decline, not predicted by the Arps model, which assumes a power-law decrease",
+        "Hyperbolic decline (q=qi/(1+bDt)^(1/b)), the intermediate of the three cases",
+        "Harmonic decline (q=qi/(1+Dt)), the slowest of the three Arps cases",
+        "Linear decline (q=qi×(1-Dt)), with the rate reaching zero at time 1/D",
         "Exponential decline (q=qi×exp(-Dt)), the fastest of the three Arps cases"
       ],
       "c": 3,
@@ -358,8 +358,8 @@ QDB_EN[3] = {
       "opts": [
         "Porosity analysis and the application of Archie's law",
         "Analysis of in situ stresses and application of failure criteria",
-        "Mud viscosity, which governs cuttings transport but not mechanical stability",
-        "The mud circulation flow rate at surface, measured at the pumps"
+        "Analysis of cuttings and measurement of their lifting speed",
+        "Measurement of mud flow rate and application of Darcy's law"
       ],
       "c": 1,
       "e": "The analysis of in situ stresses and failure criteria (Mohr-Coulomb) defines the 'mud weight window': the range of mud density between P_min (risk of collapse or influx) and P_max (risk of induced fracturing)."
@@ -371,10 +371,10 @@ QDB_EN[3] = {
       "uid": "en-03-025",
       "q": "SAGD (Steam Assisted Gravity Drainage) produces:",
       "opts": [
-        "Conventional gas trapped in a structural trap, without the need for thermal injection",
+        "Conventional gas in structural traps, by injecting cold water through a lower well",
         "Deep dry gas, by nitrogen injection into a central vertical well",
         "Heavy oils and bitumen, by injecting steam through an upper horizontal well",
-        "Shale gas trapped in an ultra-tight source rock, extracted by hydraulic fracturing"
+        "Shale gas in tight source rocks, by multistage hydraulic fracturing of the drain"
       ],
       "c": 2,
       "e": "SAGD (Butler 1985): upper horizontal well (steam) + lower well (production). Bitumen viscosity drops from 10^6 to 10 cP."
@@ -386,9 +386,9 @@ QDB_EN[3] = {
       "uid": "en-03-026",
       "q": "Proven reserves (1P) correspond to:",
       "opts": [
-        "P50, the median value used for probable reserves (2P)",
-        "All resources in place, including the fraction deemed not economically recoverable",
-        "P10, the optimistic value used for possible reserves (3P)",
+        "P50: 50% probability that reserves are at least equal to this value",
+        "P90: 90% probability that reserves are lower than this value",
+        "P10: 10% probability that reserves are at least equal to this value",
         "P90: 90% probability that reserves are at least equal to this value"
       ],
       "c": 3,
@@ -446,10 +446,10 @@ QDB_EN[3] = {
       "uid": "en-03-030",
       "q": "Primary recovery by solution gas drive typically gives:",
       "opts": [
-        "60-80%: typical of a gas field under pure elastic expansion with a strong aquifer",
-        "40-60%: typical of highly efficient waterflooding in a well-swept homogeneous reservoir",
-        "1-3%: typical of very heavy oils (bitumens, 8-14°API) without thermal stimulation",
-        "5-15%: typical primary recovery by depressurization and solution gas drive"
+        "From 60 to 80% of the oil in place",
+        "From 40 to 60% of the oil in place",
+        "Less than 1% of the oil in place",
+        "From 5 to 15% of the oil in place"
       ],
       "c": 3,
       "e": "Solution gas drive alone: RF = 5-15% for moderately viscous oils. Hence the importance of pressure maintenance."
@@ -624,7 +624,7 @@ QDB_EN[3] = {
       "uid": "en-03-042",
       "q": "The CBM (Coalbed Methane) process differs from conventional reservoirs because:",
       "opts": [
-        "The gas is present in free form in the matrix pores, as in a conventional reservoir",
+        "Methane stays free in the large pores of the coal, trapped beneath a sealing clay cover",
         "The methane remains adsorbed on the internal surface of the coal, rather than free in the pores",
         "Methane is dissolved in a heavy oil rather than present in the pores",
         "Methane forms solid hydrates that are stable at reservoir temperature"

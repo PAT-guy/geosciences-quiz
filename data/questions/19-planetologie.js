@@ -4,8 +4,8 @@ QDB[19] = {
       "uid": "fr-19-002",
       "q": "L'Olympus Mons sur Mars est :",
       "opts": [
-        "Un cratère d'impact géant formé par la chute d'un astéroïde il y a environ quatre milliards d'années, comme Hellas Planitia",
-        "Une caldeira volcanique effondrée résultant du retrait rapide d'une chambre magmatique peu profonde sous la croûte",
+        "Un vaste plateau d’origine tectonique",
+        "Un dôme de sel soulevé par le dégel",
         "Un ancien bassin d’impact",
         "Un immense volcan bouclier martien"
       ],
@@ -17,9 +17,9 @@ QDB[19] = {
       "q": "Les anneaux de Saturne sont composés principalement de :",
       "opts": [
         "De glace d’eau",
-        "De roches silicatées denses similaires à celles composant les astéroïdes de la ceinture principale du Système Solaire",
-        "De gaz méthane et ammoniac condensés en fines particules cristallines suspendues en permanence dans l'anneau",
-        "De poussière carbonée sombre issue de la sublimation progressive des satellites internes de Saturne au fil du temps"
+        "De roches silicatées",
+        "De méthane gelé",
+        "De poussière carbonée"
       ],
       "c": 0,
       "e": "Les anneaux de Saturne sont composés d'environ 93 à 99% de glace d'eau : les Voyager et Cassini ont confirmé cette composition dominante par spectroscopie."
@@ -28,7 +28,7 @@ QDB[19] = {
       "uid": "fr-19-011",
       "q": "Qu'est-ce qui caractérise une planète tellurique (comme la Terre ou Mars) par rapport à une planète géante (comme Jupiter) ?",
       "opts": [
-        "Une planète tellurique est plus grande et moins dense, tandis qu'une géante est petite et rocheuse",
+        "Une planète principalement liquide et peu dense",
         "Une planète principalement gazeuse dotée d’anneaux",
         "Une planète principalement glacée sans noyau métallique",
         "Une planète principalement rocheuse avec une surface solide"
@@ -42,8 +42,8 @@ QDB[19] = {
       "opts": [
         "Un effondrement lent du sol au-dessus d’une cavité de dissolution",
         "Un choc à grande vitesse qui fracture, excave et éjecte la matière",
-        "Par dissolution chimique progressive de la roche au contact de l'eau souterraine",
-        "Par le retrait d'une chambre magmatique qui laisse un vide sous la surface"
+        "Une dissolution progressive de la roche au contact de l'eau souterraine",
+        "Un retrait de la chambre magmatique qui laisse un vide sous la surface"
       ],
       "c": 1,
       "e": "Un cratère d'impact résulte de la collision à très grande vitesse (souvent plusieurs km/s) d'un météoroïde ou astéroïde, dont l'énergie cinétique excave et éjecte la roche environnante sous forme d'une onde de choc."
@@ -112,8 +112,8 @@ QDB[19] = {
       "uid": "fr-19-020",
       "q": "Quelle affirmation distingue correctement un météoroïde, un météore et une météorite ?",
       "opts": [
-        "Ce sont trois noms du même objet, employés selon sa taille et sa composition",
-        "Un météore est un objet resté en orbite, une météorite un objet en cours de chute, un météoroïde un fragment déjà au sol",
+        "Le corps en orbite, le fragment parvenu au sol et le phénomène lumineux",
+        "Le phénomène lumineux, le fragment parvenu au sol et le corps spatial",
         "Le fragment parvenu au sol, le corps spatial et le phénomène lumineux",
         "Le corps spatial, le phénomène lumineux et le fragment parvenu au sol"
       ],
@@ -126,7 +126,7 @@ QDB[19] = {
       "uid": "fr-19-001",
       "q": "La surface de Mars est dominée par des roches de type :",
       "opts": [
-        "Granitique, comme la croûte continentale terrestre, riche en quartz et feldspath potassique",
+        "Ultrabasique, avec des dépôts de soufre issus d’un volcanisme actif",
         "Carbonatée, avec d'épaisses séquences de calcaire formées par précipitation dans d'anciens océans",
         "Granitique, avec des dépôts de poussière riche en quartz et en micas",
         "Basaltique, avec des dépôts de poussière riche en oxydes de fer"
@@ -270,10 +270,10 @@ QDB[19] = {
     },
     {
       "uid": "fr-19-010",
-      "q": "La géomorphologie comparée des volcans terrestres et martiens révèle que :",
+      "q": "La géomorphologie comparée des volcans terrestres et martiens révèle :",
       "opts": [
         "Des édifices alimentés différemment selon la mobilité de la lithosphère",
-        "Les volcans terrestres et martiens atteignent la même taille maximale, limitée par la résistance du basalte",
+        "Des édifices de même taille maximale, limitée par la résistance du basalte",
         "Des édifices martiens plus petits à cause d’une gravité plus forte",
         "Des édifices martiens alignés le long de zones de subduction"
       ],
@@ -474,7 +474,7 @@ QDB[19] = {
     },
     {
       "uid": "fr-19-040",
-      "q": "Le module InSight a mesuré des marsséismes sur Mars, révélant que :",
+      "q": "Le module InSight a mesuré des marsséismes sur Mars, révélant :",
       "opts": [
         "Une tectonique des plaques active, avec des séismes de subduction comparables à ceux de la Terre",
         "Une absence de noyau métallique et une croûte aussi mince que celle des océans terrestres",
@@ -498,7 +498,7 @@ QDB[19] = {
     },
     {
       "uid": "fr-19-042",
-      "q": "La géologie de Mercure révélée par MESSENGER montre que :",
+      "q": "La géologie de Mercure révélée par MESSENGER montre :",
       "opts": [
         "Une croûte granitique épaisse semblable à celle des continents terrestres, malgré sa petite taille",
         "Une abondance en éléments volatils supérieure à celle attendue pour une planète si proche du Soleil",
@@ -656,7 +656,7 @@ QDB[19] = {
     },
     {
       "uid": "fr-19-055",
-      "q": "L'analyse géochimique des météorites SNC montre qu'elles proviennent de Mars car :",
+      "q": "L'analyse géochimique des météorites SNC indique une origine martienne d'après :",
       "opts": [
         "Une datation radiométrique donnant un âge de 4,5 Ga, identique à celui des chondrites les plus anciennes",
         "Une composition minéralogique et isotopique identique aux météorites lunaires rapportées par les missions Apollo",
@@ -680,11 +680,11 @@ QDB[19] = {
     },
     {
       "uid": "fr-19-057",
-      "q": "La magnétostratigraphie lunaire des échantillons Apollo révèle que :",
+      "q": "La magnétostratigraphie lunaire des échantillons Apollo révèle :",
       "opts": [
         "Des indices d’un champ magnétique actuel, aussi intense que celui de la Terre à l’équateur",
         "Des indices d’un champ magnétique ancien, dont l’intensité et la chronologie restent débattues",
-        "Le champ magnétique lunaire actuel a une intensité comparable au champ terrestre, entretenu par une dynamo active",
+        "Des indices d’un champ engendré par le Soleil et aligné sur l’axe de rotation lunaire",
         "Des inversions récentes du champ magnétique, synchrones de celles enregistrées sur Terre"
       ],
       "c": 1,
@@ -730,9 +730,9 @@ QDB[19] = {
       "uid": "fr-19-061",
       "q": "Le test de l'hypothèse de la panspermie (transfert de vie entre planètes) repose sur :",
       "opts": [
-        "La présence supposée de fossiles microbiens dans les météorites martiennes comme ALH84001, interprétation aujourd'hui largement contestée",
+        "La ressemblance entre les roches martiennes et les basaltes terrestres",
         "La survie des organismes aux étapes d’éjection, de transfert et d’arrivée",
-        "La découverte préalable et confirmée de vie sur Mars elle-même, condition jugée nécessaire par certains auteurs pour valider l'hypothèse",
+        "La présence de fossiles microbiens dans les météorites lunaires",
         "La présence de molécules d’eau dans l’atmosphère des planètes"
       ],
       "c": 1,
@@ -755,7 +755,7 @@ QDB[19] = {
       "q": "L'astrobiologie des environnements hydrothermaux en profondeur comme modèle de l'origine de la vie implique :",
       "opts": [
         "Des gradients chimiques et de pH favorables à la chimiosynthèse sans lumière",
-        "L'impossibilité de toute forme de vie en l'absence de photosynthèse comme unique source d'énergie primaire connue, en contradiction avec les observations directes rapportées par les sondes",
+        "Des réactions de photosynthèse alimentées par la lueur des fumeurs noirs",
         "Un vaste océan de surface exposé en permanence à la lumière solaire",
         "Des températures supérieures à 200 °C dans tout le milieu réactionnel"
       ],
@@ -804,7 +804,7 @@ QDB[19] = {
       "uid": "fr-19-067",
       "q": "Le cratère de Chicxulub (péninsule du Yucatán), daté d'environ 66 millions d'années, est associé à :",
       "opts": [
-        "L'extinction Permien-Trias, la plus importante crise biologique du Phanérozoïque",
+        "L'extinction du Dévonien supérieur, marquant un net recul des récifs",
         "L'extinction Crétacé-Paléogène, marquant notamment la disparition des dinosaures non aviens",
         "La formation du bassin sédimentaire du Golfe du Mexique par subsidence tectonique lente",
         "L’extinction Permien-Trias, marquant la disparition des trilobites et de nombreux invertébrés marins"
@@ -842,8 +842,8 @@ QDB[19] = {
       "opts": [
         "Une capture d’astéroïdes ou une accrétion à partir de débris d’impact",
         "Une fission du noyau martien ou une condensation de son atmosphère",
-        "Une origine cométaire certaine, confirmée par la composition riche en glaces observée en 2015",
-        "Une formation par un impact géant, comme celle proposée pour la Lune"
+        "Une capture de comètes ou une éjection depuis la ceinture de Kuiper",
+        "Une éruption volcanique géante ou une rupture de la croûte martienne"
       ],
       "c": 0,
       "e": "Les deux hypothèses principales pour Phobos et Deimos restent en compétition : capture d'astéroïdes proches (type C) par Mars, ou accrétion à partir d'un disque de débris généré par un impact géant sur Mars, leur faible densité et leur composition alimentent ce débat non tranché."

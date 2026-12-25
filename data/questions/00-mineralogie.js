@@ -64,10 +64,10 @@ QDB[0] = {
       "uid": "fr-00-006",
       "q": "Quelle est la formule chimique de la calcite ?",
       "opts": [
-        "Sulfate de calcium",
+        "CaSO₄·2H₂O",
         "CaCO₃",
-        "Fluorure de calcium",
-        "Silicate de calcium"
+        "CaF₂",
+        "CaSiO₃"
       ],
       "c": 1,
       "e": "La calcite est un carbonate de calcium (CaCO₃), constituant principal des calcaires et des marbres."
@@ -138,9 +138,9 @@ QDB[0] = {
       "uid": "fr-00-012",
       "q": "L'angle de clivage caractéristique des amphiboles est :",
       "opts": [
-        "90°, angle du clivage des pyroxènes",
-        "60° et 120°, valeurs arrondies erronées",
-        "45° et 135°, angles d'un système orthorhombique",
+        "Environ 87° et 93°",
+        "Environ 30° et 150°",
+        "Environ 45° et 135°",
         "Environ 56° et 124°"
       ],
       "c": 3,
@@ -212,8 +212,8 @@ QDB[0] = {
       "opts": [
         "Un ongle humain, de dureté voisine de 2,5",
         "Un couteau d’acier suffisamment dur",
-        "Le quartz, silice pure de dureté 7",
-        "La calcite (dureté 3, plus tendre)"
+        "Le gypse, sulfate hydraté de dureté 2",
+        "La calcite, carbonate de dureté 3"
       ],
       "c": 1,
       "e": "Un couteau en acier a une dureté ~5,5, supérieure à la fluorite (4), donc il peut la rayer."
@@ -222,8 +222,8 @@ QDB[0] = {
       "uid": "fr-00-019",
       "q": "La pyrite forme des cristaux :",
       "opts": [
-        "Hexagonaux, comme dans le quartz",
-        "Rhomboédriques, comme la calcite",
+        "De symétrie rhomboédrique",
+        "De symétrie triclinique",
         "De symétrie cubique",
         "De symétrie hexagonale"
       ],
@@ -234,9 +234,9 @@ QDB[0] = {
       "uid": "fr-00-020",
       "q": "La macle de Carlsbad est typique de :",
       "opts": [
-        "Le quartz, système trigonal",
-        "La calcite, système trigonal",
-        "Le plagioclase",
+        "Le quartz hyalin",
+        "La calcite spathique",
+        "La pyrite cristallisée",
         "Les feldspaths potassiques"
       ],
       "c": 3,
@@ -275,7 +275,7 @@ QDB[0] = {
         "Des densités voisines et des couleurs semblables",
         "Des masses atomiques voisines et des charges opposées",
         "Des rayons suffisamment voisins et des charges compatibles",
-        "Une substitution impossible entre métaux et non-métaux"
+        "Des points de fusion élevés et des duretés identiques"
       ],
       "c": 2,
       "e": "Goldschmidt : ΔR < 15% et charges identiques ou proches. Base de la géochimie des éléments en trace."
@@ -310,7 +310,7 @@ QDB[0] = {
       "opts": [
         "L'âge absolu de cristallisation du minéral hôte",
         "Les conditions de piégeage et la composition des fluides",
-        "La composition élémentaire précise du fluide piégé",
+        "La structure cristalline et la dureté du minéral hôte",
         "La vitesse de cristallisation du minéral hôte"
       ],
       "c": 1,
@@ -395,9 +395,9 @@ QDB[0] = {
       "q": "L'entropie de configuration d'une solution solide idéale est :",
       "opts": [
         "−R Σᵢ xᵢ ln(xᵢ), par mole de sites",
-        "R ln(Ω) avec Ω = nombre de micro-états (Boltzmann) : entropie statistique d'un cristal désordonné",
-        "Σᵢ xᵢ ln(γᵢxᵢ) avec γᵢ coefficients d'activité : entropie de mélange non-idéal (Margules)",
-        "ΔH_mélange / T (enthalpie de mélange divisée par T) : entropie de Clausius d'une réaction chimique"
+        "+R Σᵢ xᵢ ln(xᵢ), par mole de sites",
+        "−R Σᵢ ln(xᵢ), par mole de sites",
+        "−R Σᵢ xᵢ², par mole de sites"
       ],
       "c": 0,
       "e": "Se = -R Σ_sites Σᵢ xᵢ ln xᵢ, appliquée indépendamment à chaque site cristallographique occupé."
@@ -431,8 +431,8 @@ QDB[0] = {
       "q": "Le potentiel chimique en solution solide idéale est :",
       "opts": [
         "µᵢ = µᵢ° − RT ln(xᵢ)",
-        "µᵢ = -RT ln Kéq, à l'équilibre de la réaction",
-        "µᵢ = ΔHf°, l'enthalpie standard de formation",
+        "µᵢ = µᵢ° + RT xᵢ",
+        "µᵢ = µᵢ° + ln(xᵢ)/RT",
         "μᵢ = μᵢ° + RT ln(xᵢ)"
       ],
       "c": 3,
@@ -478,9 +478,9 @@ QDB[0] = {
       "uid": "fr-00-040",
       "q": "Le tampon FMQ (Fayalite-Magnétite-Quartz) est :",
       "opts": [
-        "SiO₂ + FeO ⇌ FeSiO₃, un équilibre silicate simplifié sans O₂",
-        "2FeO + SiO₂ ⇌ Fe₂SiO₄, une réaction incomplète sans oxygène",
-        "Fe₂O₃ ⇌ 2FeO + ½O₂, une réduction simple sans phase silicatée",
+        "2 Fe₂SiO₄ + O₂ ⇌ 2 Fe₂O₃ + 2 SiO₂",
+        "2 Ni + O₂ ⇌ 2 NiO",
+        "2 Fe + O₂ ⇌ 2 FeO",
         "3 Fe₂SiO₄ + O₂ ⇌ 2 Fe₃O₄ + 3 SiO₂"
       ],
       "c": 3,
@@ -504,10 +504,10 @@ QDB[0] = {
       "uid": "fr-00-042",
       "q": "La méthode CA-ID-TIMS sur zircon atteint une précision de :",
       "opts": [
-        "±50 Ma, la précision typique du K-Ar conventionnel sur roche totale",
+        "Une précision relative d’environ dix pour cent",
         "Une précision relative de quelques centièmes à un dixième de pour cent",
-        "±5 Ma, la précision typique du ⁴⁰Ar/³⁹Ar sur plagioclase volcanique",
-        "±10 %, la précision typique du Rb-Sr en roche totale altérée"
+        "Une précision relative de deux à cinq pour cent",
+        "Une précision relative de l’ordre d’un millionième de pour cent"
       ],
       "c": 1,
       "e": "CA-ID-TIMS : précision 0,01-0,1 % sur ²⁰⁶Pb/²³⁸U. La plus précise des géochronologies actuelles."
@@ -531,7 +531,7 @@ QDB[0] = {
         "Une contamination crustale importante du magma parent",
         "Une contribution ou accumulation de feldspath",
         "La présence significative d'apatite accessoire",
-        "Un fractionnement précoce et important de la hornblende"
+        "Un fractionnement important de plagioclase"
       ],
       "c": 1,
       "expl": "Anomalie Eu positive = cumulas feldspatique ; négative = résidu feldspathique lors de fusion partielle.",
@@ -541,9 +541,9 @@ QDB[0] = {
       "uid": "fr-00-045",
       "q": "La structure fluorite (CaF₂) : coordinences :",
       "opts": [
-        "Ca en [6] et F en [3]",
-        "Ca en [12] et F en [6]",
-        "Ca en [4] et F en [8]",
+        "Ca : 6, F : 3",
+        "Ca : 12, F : 6",
+        "Ca : 4, F : 8",
         "Ca : 8, F : 4"
       ],
       "c": 3,
@@ -577,10 +577,10 @@ QDB[0] = {
       "uid": "fr-00-048",
       "q": "En batch melting, la concentration d'un élément incompatible est :",
       "opts": [
-        "C_L = C₀ × D × F, produit direct sans partage",
-        "C_L = C₀ × F, simple dilution sans coefficient de partage",
+        "C_L = C₀·[D + F(1 − D)]",
+        "C_L = C₀/[F + D(1 + F)]",
         "C_L = C₀/[D + F(1 − D)]",
-        "C_L = C₀ × e^(−DF), décroissance exponentielle simplifiée"
+        "C_L = C₀·F^(D − 1)"
       ],
       "c": 2,
       "e": "Batch melting : C_L = C₀ / [D(1-F)+F]. Pour D très faible : C_L ≈ C₀/F (enrichissement inverse de la fraction de fusion)."
@@ -589,9 +589,9 @@ QDB[0] = {
       "uid": "fr-00-049",
       "q": "La loi de Rayleigh pour la cristallisation fractionnée donne :",
       "opts": [
-        "C_L = C₀(1-F)^D",
-        "C_L = C₀ × D × F",
-        "C_L = C₀/(D+F)",
+        "C_L/C₀ = F^(1 − D)",
+        "C_L/C₀ = (1 − F)^D",
+        "C_L/C₀ = 1/(D + F)",
         "C_L/C₀ = F^(D − 1)"
       ],
       "c": 3,

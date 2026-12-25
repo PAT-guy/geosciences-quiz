@@ -7,7 +7,7 @@ QDB[6] = {
         "La classification taxonomique hiérarchique des organismes vivants et fossiles, du règne à l'espèce",
         "Les processus de préservation des organismes depuis leur mort jusqu'à leur fossilisation",
         "La datation radiochronologique absolue des fossiles par U-Pb sur zircon détritique",
-        "La paléoécologie et les réseaux trophiques fossiles, sans considération des biais de préservation"
+        "Les chaînes alimentaires et les habitats des organismes à l’époque où ils vivaient"
       ],
       "c": 1,
       "e": "Taphonomie : processus (décomposition, transport, enfouissement, diagenèse) contrôlant la préservation des organismes."
@@ -16,8 +16,8 @@ QDB[6] = {
       "uid": "fr-06-002",
       "q": "Les trilobites sont caractéristiques de :",
       "opts": [
-        "Le Mésozoïque (252-66 Ma), l'ère des dinosaures et des ammonites",
-        "Le Cénozoïque (66 Ma à l'actuel), l'ère des mammifères modernes",
+        "Le Mésozoïque (252-66 Ma), avec un pic de diversité au Jurassique-Crétacé",
+        "Le Précambrien (avant 539 Ma), avec un pic de diversité à l’Édiacarien",
         "Le Paléozoïque (539-252 Ma), avec un pic de diversité au Cambrien-Ordovicien",
         "Le Cénozoïque (66-0 Ma), avec un pic de diversité à l’Éocène-Oligocène"
       ],
@@ -161,7 +161,7 @@ QDB[6] = {
       "q": "Les extinctions de masse du Phanérozoïque sont conventionnellement au nombre de :",
       "opts": [
         "3 grandes extinctions, dont celle du Cambrien terminal et celle du Miocène moyen",
-        "7 extinctions majeures, dont deux non reconnues par la communauté paléontologique",
+        "7 grandes extinctions, dont celles de l’Éocène moyen et du Pliocène",
         "5 grandes extinctions, dont le Permien-Trias et le Crétacé-Paléogène",
         "12 grandes extinctions, réparties régulièrement tous les 45 Ma environ"
       ],
@@ -199,7 +199,7 @@ QDB[6] = {
         "Les plantes terrestres existent depuis le Cambrien (~538,8 Ma), bien avant les vasculaires",
         "Les gymnospermes sont apparues plus récemment que les angiospermes, à la fin du Crétacé",
         "Les premières plantes terrestres étaient déjà des arbres pourvus de feuilles complexes",
-        "L’apparition successive des plantes vasculaires, des forêts et des angiospermes"
+        "Les plantes vasculaires, les forêts puis les angiospermes sont apparues successivement"
       ],
       "c": 3,
       "e": "L'évolution végétale a profondément modifié l'atmosphère terrestre (photosynthèse → O₂, décomposition → CO₂) et les cycles biogéochimiques globaux."
@@ -306,10 +306,10 @@ QDB[6] = {
       "uid": "fr-06-026",
       "q": "La disparité morphologique vs la diversité taxonomique en paléontologie :",
       "opts": [
-        "Sont la même mesure : les deux comptent le nombre d'espèces différentes dans un assemblage fossile",
+        "La disparité = nombre d'individus récoltés ; la diversité = nombre de gisements connus",
         "La disparité = variété des plans d'organisation corporelle ; la diversité = nombre d'espèces taxonomiques",
-        "La diversité mesure la variété des formes corporelles (morphospace) ; la disparité compte les espèces",
-        "Deux méthodes de datation radiométrique basées sur des marqueurs biologiques distincts"
+        "La disparité = nombre d'espèces taxonomiques ; la diversité = variété des plans d'organisation",
+        "La disparité = écart d'âge entre deux faunes ; la diversité = abondance des individus récoltés"
       ],
       "c": 1,
       "e": "Disparité morphologique (espace de forme) ≠ diversité taxonomique (nombre d'espèces). Au Cambrien, disparité élevée mais diversité encore faible."
@@ -390,9 +390,9 @@ QDB[6] = {
       "uid": "fr-06-033",
       "q": "Les ammonites sont d'excellents fossiles stratigraphiques car :",
       "opts": [
-        "Elles ont au contraire une très longue extension temporelle, peu discriminante",
+        "Elles ont une très longue extension temporelle et une forme stable",
         "Elles évoluent très rapidement et ont une distribution mondiale",
-        "Elles sont rares, ce qui les rendrait paradoxalement plus faciles à identifier sur le terrain",
+        "Elles sont rares et limitées à quelques bassins bien connus",
         "Elles survivent identiquement dans tous les environnements marins et continentaux"
       ],
       "c": 1,
@@ -405,7 +405,7 @@ QDB[6] = {
         "Une combinaison de facteurs : taille corporelle, aire de distribution et spécialisation écologique",
         "Un ordre fixe d’ancienneté : les groupes apparus en premier disparaissent en premier",
         "Une usure interne des lignées : chaque groupe possède une durée de vie programmée",
-        "Une question de couleur : les organismes sombres résistent mieux au rayonnement solaire"
+        "Un effet du milieu : les organismes marins résistent mieux que les organismes terrestres"
       ],
       "c": 0,
       "e": "À la K-Pg : les oiseaux (theropodes) survivent, les pterosaures disparaissent. Les mammifères nocturnes survivent, les grands reptiles disparaissent : la sélectivité dépend de la nature de la perturbation."
@@ -548,9 +548,9 @@ QDB[6] = {
       "uid": "fr-06-046",
       "q": "La paléontologie moléculaire des biomolécules anciennes est limitée par :",
       "opts": [
-        "La disponibilité limitée de fossiles adaptés à ce type d'analyse moléculaire",
-        "La taxonomie incertaine des organismes fossiles étudiés au niveau moléculaire",
-        "Le coût élevé des analyses biomoléculaires appliquées aux échantillons fossiles",
+        "La cristallisation de l’ADN en apatite dans les os enfouis",
+        "La production de nouvelles protéines par l’os après l’enfouissement",
+        "La transformation des protéines en minéraux argileux dès la mort de l’animal",
         "La dégradation rapide des biomolécules au cours du temps géologique"
       ],
       "c": 3,
@@ -572,10 +572,10 @@ QDB[6] = {
       "uid": "fr-06-048",
       "q": "La sclérochronologie sur les otolithes de poissons fossiles permet de :",
       "opts": [
-        "Dater l'otolithe par radiochronologie ¹⁴C sur son carbonate, un usage secondaire et rare",
+        "Reconstituer l’âge absolu de la couche et son taux de compaction via le rapport K/Ar",
         "Reconstituer la croissance individuelle, l'âge à la mort et la paléotempérature saisonnière via le δ¹⁸O",
         "Mesurer la profondeur d'eau à laquelle vivait le poisson fossile",
-        "Déterminer le régime alimentaire, la couleur du poisson et la salinité annuelle via le δ¹³C"
+        "Reconstituer la profondeur d’enfouissement et la maturité thermique via la réflectance de l’os"
       ],
       "c": 1,
       "e": "Otolithes (CaCO₃, aragonite) : stries journalières et annuelles → âge individuel. δ¹⁸O des couches → T° saisonnière de l'eau."
@@ -598,7 +598,7 @@ QDB[6] = {
       "opts": [
         "Des températures de fusion précises sur des échantillons de roche totale broyés",
         "Des profondeurs d’enfouissement estimées sur la couleur des grains",
-        "L'âge de dépôt du sédiment par datation des zircons détritiques les plus jeunes (Maximum Depositional Age)",
+        "Des âges de dépôt mesurés sur les ciments argileux des sédiments",
         "Des âges U–Pb très précis sur des grains ou fragments de zircon sélectionnés"
       ],
       "c": 3,
@@ -608,7 +608,7 @@ QDB[6] = {
       "uid": "fr-06-051",
       "q": "La phylogénétique bayésienne (MrBayes, BEAST) améliore la phylogénétique cladistique par :",
       "opts": [
-        "Elle est généralement considérée comme moins précise que la méthode de parsimonie",
+        "La réduction des données à une matrice de distances et l'abandon des fossiles",
         "Le classement des espèces selon leur ressemblance globale et leur taille moyenne",
         "La suppression du modèle d’évolution des caractères et le calcul d’un arbre sans racine",
         "L'intégration de l'incertitude des arbres et la calibration temporelle par des fossiles datés"
@@ -826,9 +826,9 @@ QDB[6] = {
       "uid": "fr-06-069",
       "q": "La paléontologie moléculaire (paléoprotéomique) étend les analyses aux :",
       "opts": [
-        "L'ADN de tous les fossiles du Paléozoïque, malgré leur très grande ancienneté",
+        "Fragments d’ADN du Paléozoïque, malgré leur très grande ancienneté",
         "Séquences d’ADN complètes, préservées jusqu’à ~200 Ma d’ancienneté",
-        "Les lipides biomarqueurs des organismes marins déposés durant le Jurassique",
+        "Lipides marins du Jurassique, plus fragiles que l'ADN",
         "Protéines fossilisées, plus résistantes au temps que l'ADN"
       ],
       "c": 3,
@@ -841,7 +841,7 @@ QDB[6] = {
         "La conservation exceptionnelle d’organismes habituellement absents des archives",
         "Des milliers de gisements ordinaires uniformément répartis à travers le monde",
         "La répétition des mêmes espèces communes dans la plupart des gisements côtiers",
-        "La taille des musées et le nombre de paléontologues actifs dans chaque pays"
+        "La vitesse de croissance des récifs carbonatés dans les mers actuelles"
       ],
       "c": 0,
       "e": "Sans les Lagerstätten (Burgess Shale, Chengjiang, Mazon Creek, Messel, Monte San Giorgio), notre connaissance de la biodiversité cambrienne, carbonifère et éocène serait radicalement appauvrie."
@@ -891,7 +891,7 @@ QDB[6] = {
         "L'effort d'échantillonnage, lié au volume de roche disponible",
         "La taille des organismes, qui grandit avec le niveau marin",
         "La vitesse d'évolution, constante d'un étage à l'autre",
-        "La latitude actuelle des musées qui conservent les fossiles"
+        "La durée de vie des espèces, plus longue en eau profonde"
       ],
       "c": 0,
       "e": "Plus il y a de roche accessible, plus on trouve d'espèces. La raréfaction ou un échantillonnage à couverture égale permettent de comparer les étages plus justement."

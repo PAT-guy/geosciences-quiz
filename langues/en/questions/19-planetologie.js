@@ -7,8 +7,8 @@ QDB_EN[19] = {
       "uid": "en-19-002",
       "q": "Olympus Mons on Mars is:",
       "opts": [
-        "A giant impact crater formed by an asteroid strike about four billion years ago, like Hellas Planitia",
-        "A collapsed volcanic caldera resulting from the rapid withdrawal of a shallow magma chamber beneath the crust",
+        "A vast plateau of tectonic origin",
+        "A salt dome raised by thawing ground",
         "An ancient impact basin",
         "An enormous Martian shield volcano"
       ],
@@ -23,9 +23,9 @@ QDB_EN[19] = {
       "q": "Saturn's rings are composed mainly of:",
       "opts": [
         "Water ice",
-        "Dense silicate rocks similar to those making up asteroids in the Solar System's main belt",
-        "Condensed methane and ammonia gas in fine crystalline particles permanently suspended in the ring",
-        "Dark carbonaceous dust from the gradual sublimation of Saturn's inner moons over time"
+        "Silicate rock",
+        "Frozen methane",
+        "Carbon dust"
       ],
       "c": 0,
       "e": "Saturn's rings are composed of about 93 to 99% water ice; the Voyager and Cassini missions confirmed this dominant composition by spectroscopy."
@@ -34,7 +34,7 @@ QDB_EN[19] = {
       "uid": "en-19-041",
       "q": "What characterizes a terrestrial (telluric) planet, such as Earth or Mars, compared to a giant planet, such as Jupiter?",
       "opts": [
-        "A terrestrial planet is larger and less dense, whereas a giant planet is small and rocky",
+        "A mainly liquid planet with low density",
         "A mainly gaseous planet with rings",
         "A mainly icy planet without a metallic core",
         "A primarily rocky planet with a solid surface"
@@ -46,10 +46,10 @@ QDB_EN[19] = {
       "uid": "en-19-042",
       "q": "How does a meteoritic impact crater form on the surface of a planet or moon?",
       "opts": [
-        "A slow collapse of the ground above a dissolution cavity",
+        "A slow ground collapse opens a cavity at depth",
         "A high-speed collision excavates and ejects material",
-        "By progressive chemical dissolution of rock in contact with groundwater",
-        "By the withdrawal of a magma chamber, leaving a void beneath the surface"
+        "Groundwater gradually dissolves the rock",
+        "A magma chamber withdraws, leaving a void"
       ],
       "c": 1,
       "e": "An impact crater results from the very high-speed collision (often several km/s) of a meteoroid or asteroid, whose kinetic energy excavates and ejects the surrounding rock in the form of a shock wave."
@@ -118,8 +118,8 @@ QDB_EN[19] = {
       "uid": "en-19-050",
       "q": "Which statement correctly distinguishes a meteoroid, a meteor, and a meteorite?",
       "opts": [
-        "These are three names for the same object, used according to its size and composition",
-        "A meteor is an object still in orbit, a meteorite an object currently falling, a meteoroid a fragment already on the ground",
+        "A meteoroid is a fragment on the ground, a meteor is a solid body in space, a meteorite is the luminous streak in the atmosphere",
+        "A meteoroid is a fragment on the ground, a meteor is the luminous streak in the atmosphere, a meteorite is a solid body in space",
         "A meteoroid is the luminous streak in the atmosphere, a meteor is the fragment on the ground, a meteorite is the solid body in space",
         "A meteoroid is the solid body in space, a meteor is the luminous streak of its atmospheric entry, a meteorite is the fragment on the ground"
       ],
@@ -137,7 +137,7 @@ QDB_EN[19] = {
       "opts": [
         "Granitic, like Earth's continental crust, rich in quartz and potassium feldspar",
         "Carbonate, with thick limestone sequences formed by precipitation in ancient oceans",
-        "Granitic, with dust deposits rich in quartz and mica",
+        "Ultrabasic, with sulfur deposits from active volcanism",
         "Basaltic, with iron-oxide-rich dust deposits"
       ],
       "c": 3,
@@ -208,12 +208,12 @@ QDB_EN[19] = {
       "lvl": 0,
       "idx": 10,
       "uid": "en-19-011",
-      "q": "The geology of Titan (moon of Saturn) is unique because:",
+      "q": "The geology of Titan (moon of Saturn) is distinctive for its:",
       "opts": [
         "Lakes and seas of liquid methane and ethane in polar regions",
-        "It has surface oceans of liquid water protected by a dense atmosphere of pure, abundant oxygen",
-        "It is covered by a desert of red silicates identical to those seen on Mars and Mercury",
-        "Basaltic lava flows and sulfur lakes occupy its polar regions"
+        "Oceans of liquid water at the surface beneath an oxygen-rich atmosphere",
+        "Deserts of red silicates identical to those of Mars and Mercury",
+        "Basaltic lava flows and sulfur lakes in polar regions"
       ],
       "c": 0,
       "e": "Titan's polar lakes of methane/ethane (Ontario Lacus, Kraken Mare) make it the only other body in the Solar System with stable surface liquids."
@@ -228,7 +228,7 @@ QDB_EN[19] = {
         "Differences in proportions of rock, metal, ice and gas",
         "Differences in distance from the galactic center and in age",
         "Differences in rotation speed, axial tilt and orbital period",
-        "The initial rotation speed of the protoplanetary disk, which is thought to have sorted materials by increasing density toward the center"
+        "Differences in surface temperature, magnetic field and number of moons"
       ],
       "c": 0,
       "e": "The boundary between rocky and gaseous planets is tied to their position relative to the frost line in the solar nebula and their accretion rate before the disk dissipated."
@@ -327,9 +327,9 @@ QDB_EN[19] = {
       "q": "Classifying asteroids by spectral type (C, S, M) reflects:",
       "opts": [
         "Spectral differences related to mineralogy and surface properties",
-        "Their absolute size, with C types denoting the largest bodies and M types the smallest observed",
-        "Their orbital velocity around the Sun, classified into three categories of increasing period as measured by Kepler",
-        "Their presumed origin, with C types being former captured comets and S types being recent planetary debris"
+        "Size differences related to the number of collisions undergone",
+        "Speed differences related to the distance from the Sun",
+        "Age differences related to the order of formation of the planets"
       ],
       "c": 0,
       "e": "Asteroid composition reflects their formation location within the solar nebula: C types dominate the outer belt, S types the inner belt."
@@ -339,11 +339,11 @@ QDB_EN[19] = {
       "lvl": 0,
       "idx": 12,
       "uid": "en-19-013",
-      "q": "Geochemical analysis of SNC meteorites shows that they come from Mars because:",
+      "q": "Geochemical analysis of SNC meteorites points to a Martian origin based on:",
       "opts": [
-        "Radiometric dating gives an age of 4.5 Ga, identical to the oldest chondrites",
-        "Their mineralogical and isotopic composition is identical to lunar meteorites returned by the Apollo missions",
-        "Microbial fossil traces have been confirmed by several independent teams using high-resolution electron microscopy",
+        "An age of 4.5 Ga, identical to that of the oldest chondrites",
+        "An isotopic composition identical to that of lunar samples",
+        "Microbial fossils confirmed by electron microscopy",
         "Trapped gases with signatures matching the Martian atmosphere"
       ],
       "c": 3,
@@ -386,9 +386,9 @@ QDB_EN[19] = {
       "uid": "en-19-024",
       "q": "Ganymede's magnetosphere is unique among moons because:",
       "opts": [
-        "Its icy surface reflects and amplifies Jupiter's surrounding magnetic field without producing a field of its own",
+        "Its icy surface amplifies Jupiter's surrounding field",
         "It has an internally generated magnetic field",
-        "Its tenuous oxygen atmosphere ionizes solar particles, creating a purely induced magnetosphere",
+        "Its tenuous oxygen atmosphere ionizes solar particles",
         "It captures the magnetic field of Saturn"
       ],
       "c": 1,
@@ -399,12 +399,12 @@ QDB_EN[19] = {
       "lvl": 0,
       "idx": 26,
       "uid": "en-19-027",
-      "q": "Comparative geomorphology of terrestrial and Martian volcanoes reveals that:",
+      "q": "Comparative geomorphology of terrestrial and Martian volcanoes reveals:",
       "opts": [
-        "Plate movement over a hot spot produces island chains on Earth, whereas the lack of tectonics on Mars let a single hot spot continuously feed one giant volcano",
-        "Terrestrial and Martian volcanoes reach the same maximum size, limited by the strength of basalt, which makes edifices collapse above about ten kilometers high",
-        "Smaller Martian edifices because of stronger gravity",
-        "Martian edifices aligned along subduction zones"
+        "Terrestrial chains linked to plate motion over a hot spot, and giant Martian edifices built in one place",
+        "Edifices of the same maximum size on both planets, limited by the strength of the basalt that forms them",
+        "Smaller Martian edifices, because of stronger gravity than on Earth",
+        "Martian edifices aligned along subduction zones, as around the Pacific"
       ],
       "c": 0,
       "e": "On Earth, plate movement over hot spots produces island chains (Hawaii); on Mars, the same hot spot fed Olympus Mons for billions of years."
@@ -444,10 +444,10 @@ QDB_EN[19] = {
       "lvl": 0,
       "idx": 36,
       "uid": "en-19-037",
-      "q": "The InSight lander measured marsquakes on Mars, revealing that:",
+      "q": "The InSight lander measured marsquakes on Mars, revealing:",
       "opts": [
         "Active plate tectonics, with subduction earthquakes comparable to those on Earth",
-        "A lack of a metallic core and a crust as thin as that of Earth's oceans",
+        "A core absent beneath a crust as thin as that of Earth's oceans",
         "Seismic activity and a crust and mantle structure distinct from Earth’s",
         "A crust identical in thickness and composition to the lunar crust"
       ],
@@ -477,9 +477,9 @@ QDB_EN[19] = {
       "q": "The potential habitability of Europa (moon of Jupiter) mainly depends on:",
       "opts": [
         "A subsurface ocean, possible water–rock interaction and an energy source",
-        "The presence of sufficient sunlight to sustain photosynthesis deep beneath the ice crust",
-        "A dense, oxygen-rich atmosphere capable of sustaining full, sustained aerobic respiration at the surface",
-        "Its distance from the Sun, judged comparable to that of the habitable zones of red dwarf stars near Jupiter"
+        "Photosynthesis beneath the ice, bright sunlight and mild temperatures",
+        "A dense atmosphere, abundant free oxygen and surface rainfall",
+        "A position in the habitable zone, continents and surface rivers"
       ],
       "c": 0,
       "e": "Europa Clipper (NASA, launched 2024) will assess ocean depth, plume composition, and the nature of redox chemistry at the water-rock interface, conditions necessary (but not sufficient) for life."
@@ -613,10 +613,10 @@ QDB_EN[19] = {
       "uid": "en-19-012",
       "q": "The Late Heavy Bombardment (LHB, ~3.9–4.1 Ga) is attributed to:",
       "opts": [
-        "A gradual slowdown of solar rotation altering the gravitational balance of the inner system",
+        "Slowing of the Sun's rotation during its formation",
         "Disturbance of small-body orbits during planetary evolution",
-        "The late formation of the Moon by a giant impact, whose debris bombarded the planets",
-        "The gradual extinction of the last lunar volcanoes, leaving scars mistakenly interpreted as impact craters"
+        "Formation of the Moon by the impact of a giant body",
+        "Extinction of the last volcanoes on the lunar surface"
       ],
       "c": 1,
       "e": "The Nice model (Gomes et al. 2005) predicts that the migration of Jupiter and Saturn through a 2:1 resonance destabilized the asteroid belt about 3.9 Ga ago. Whether there was a late spike at all is now debated: the lunar ages may reflect a smoothly declining bombardment."
@@ -686,7 +686,7 @@ QDB_EN[19] = {
       "lvl": 0,
       "idx": 24,
       "uid": "en-19-025",
-      "q": "Comparative geology of Venus and Earth reveals that:",
+      "q": "Comparative geology of Venus and Earth shows that:",
       "opts": [
         "Volcanic resurfacing scenarios remain debated in interpreting its history",
         "Active ridges and subduction zones are identified on Venus",
@@ -733,9 +733,9 @@ QDB_EN[19] = {
       "uid": "en-19-031",
       "q": "Testing the panspermia hypothesis (transfer of life between planets) rests on:",
       "opts": [
-        "The supposed presence of microbial fossils in Martian meteorites such as ALH84001, an interpretation now widely disputed",
+        "The resemblance between Martian rocks and terrestrial basalts",
         "Testing survival during ejection, transit and arrival",
-        "The prior, confirmed discovery of life on Mars itself, a condition some authors consider necessary to validate the hypothesis",
+        "The presence of microbial fossils in lunar meteorites",
         "The presence of water molecules in planetary atmospheres"
       ],
       "c": 1,
@@ -765,8 +765,8 @@ QDB_EN[19] = {
       "opts": [
         "Chemical and pH gradients favorable to chemosynthesis without light",
         "Light gradients, oxygen, and ozone favorable to photosynthesis at depth",
-        "A vast surface ocean permanently exposed to sunlight",
-        "Temperatures above 200 °C throughout the reaction medium"
+        "A dry environment, periodically exposed to sunlight at low tide",
+        "Photosynthetic reactions powered by the glow of black smokers"
       ],
       "c": 0,
       "e": "Alkaline hydrothermal vents (Lost City, ~45–90°C) provide a natural proton gradient analogous to the earliest syntheses of biological molecules, supported by the Russell & Martin hypothesis."
@@ -776,7 +776,7 @@ QDB_EN[19] = {
       "lvl": 0,
       "idx": 38,
       "uid": "en-19-039",
-      "q": "The geology of Mercury revealed by MESSENGER shows that:",
+      "q": "The geology of Mercury revealed by MESSENGER shows:",
       "opts": [
         "A thick granitic crust similar to that of Earth's continents, despite its small size",
         "A greater abundance of volatile elements than expected",
@@ -913,12 +913,12 @@ QDB_EN[19] = {
       "lvl": 0,
       "idx": 19,
       "uid": "en-19-020",
-      "q": "Lunar magnetostratigraphy from Apollo samples reveals that:",
+      "q": "Lunar magnetostratigraphy from Apollo samples reveals:",
       "opts": [
         "Evidence for a present-day magnetic field as strong as Earth's at the equator",
         "Evidence of an ancient magnetic field whose strength and chronology remain debated",
-        "The current lunar magnetic field has an intensity comparable to Earth's, sustained by an active dynamo",
-        "Recent magnetic field reversals synchronous with those recorded on Earth"
+        "A present-day magnetic field sustained by the Sun and aligned with the lunar rotation axis",
+        "Recent magnetic reversals synchronous with those recorded on Earth"
       ],
       "c": 1,
       "e": "Lunar paleomagnetic interpretations must distinguish primary magnetization, impacts and measurement biases. A 100 µT field over a long interval cannot be presented as settled."
@@ -943,7 +943,7 @@ QDB_EN[19] = {
       "lvl": 0,
       "idx": 31,
       "uid": "en-19-032",
-      "q": "Planetary formation under the Nice 2 model implies that:",
+      "q": "Planetary formation under the Nice 2 model implies:",
       "opts": [
         "Formation of the giant planets at their present positions, followed by a long phase of orbital stability",
         "An initially compact configuration of giant planets, followed by instability and orbital migration",
@@ -1008,7 +1008,7 @@ QDB_EN[19] = {
       "uid": "en-19-074",
       "q": "The Chicxulub crater (Yucatán Peninsula), dated to about 66 million years ago, is associated with:",
       "opts": [
-        "The Permian-Triassic extinction, the largest biological crisis of the Phanerozoic",
+        "The Late Devonian extinction, marked by a sharp retreat of reefs",
         "The Cretaceous-Paleogene extinction, notably marking the disappearance of non-avian dinosaurs",
         "The formation of the Gulf of Mexico sedimentary basin by slow tectonic subsidence",
         "The Permian-Triassic extinction, marking the disappearance of trilobites and many marine invertebrates"
@@ -1046,8 +1046,8 @@ QDB_EN[19] = {
       "opts": [
         "Asteroid capture or accretion from impact debris",
         "Fission of the Martian core or condensation of its atmosphere",
-        "A certain cometary origin, confirmed by the ice-rich composition observed in 2015",
-        "Formation by a single giant impact, like the one proposed for the Moon"
+        "Comet capture or ejection from the Kuiper belt",
+        "A giant volcanic eruption or a rupture of the Martian crust"
       ],
       "c": 0,
       "e": "The two main hypotheses for Phobos and Deimos remain in competition: capture of nearby (C-type) asteroids by Mars, or accretion from a debris disk generated by a giant impact on Mars; their low density and composition fuel this unresolved debate."

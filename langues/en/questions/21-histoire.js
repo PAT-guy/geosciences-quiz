@@ -112,10 +112,10 @@ QDB_EN[21] = {
       "uid": "en-21-008",
       "q": "What did Louis Agassiz discover (1840)?",
       "opts": [
-        "The principles of stratigraphy, including superposition and original horizontality",
-        "The existence of the Earth's core, inferred from the analysis of seismic waves",
-        "The succession of index fossils specific to each sedimentary layer",
-        "That vast glaciers once covered Europe"
+        "The superposition of strata and their original horizontality",
+        "The existence of the Earth's liquid core",
+        "The succession of index fossils in strata",
+        "The former extent of great glaciers over Europe"
       ],
       "c": 3,
       "e": "Agassiz demonstrated that immense glaciers once covered Europe, founding glaciology and Quaternary geology. Detail: That vast glaciers once covered Europe (the ice ages)."
@@ -217,10 +217,10 @@ QDB_EN[21] = {
       "uid": "en-21-015",
       "q": "How did Marie Curie (1867–1934) and radioactivity transform geology?",
       "opts": [
-        "She discovered the remanent magnetic properties preserved in volcanic rocks, later exploited in paleomagnetism",
+        "Remanent magnetism of lavas records the ancient field",
         "Radioactive decay supplies isotope clocks for dating rocks",
-        "She invented modern seismography, used to locate earthquakes, giving rise to global seismology",
-        "She classified minerals by their crystallographic structure, extending Haüy's work"
+        "Seismographs locate the focus of distant earthquakes",
+        "Crystal symmetry serves to classify minerals"
       ],
       "c": 1,
       "e": "As early as 1905, Ernest Rutherford proposed using radioactive decay to date rocks: Arthur Holmes carried out the first Pb datings in 1911, putting the age of the Earth at about 4 Ga."
@@ -233,8 +233,8 @@ QDB_EN[21] = {
       "q": "Plate tectonic theory was consolidated in the 1960s thanks to:",
       "opts": [
         "GPS measurements that record the movement of continents in real time",
-        "The dating of the first lunar samples returned to Earth by the Apollo program in the late 1960s",
-        "Deep boreholes in ocean trenches revealing the seafloor's increasing age with distance from the ridge",
+        "Apollo lunar samples that record the separation of the Earth and the Moon",
+        "Ice cores that record the gradual widening of the Atlantic Ocean",
         "Symmetric magnetic stripes that record seafloor spreading at mid-ocean ridges"
       ],
       "c": 3,
@@ -339,9 +339,9 @@ QDB_EN[21] = {
       "uid": "en-21-023",
       "q": "What principle did Giovanni Arduino establish in 1760?",
       "opts": [
-        "The principle of superposition of layers, already stated a century earlier by Sténon",
+        "The superposition of layers, illustrated by the deposits of the Po plain",
         "The classification of strata into Primary, Secondary, Tertiary and Volcanic",
-        "Geological uniformitarianism, according to which present-day processes explain the past",
+        "The explanation of past phenomena by present-day processes",
         "Continental drift, based on the matching Italian coastlines"
       ],
       "c": 1,
@@ -354,9 +354,9 @@ QDB_EN[21] = {
       "uid": "en-21-024",
       "q": "How did Becquerel's discovery of radioactivity (1896) change geology?",
       "opts": [
-        "It confirmed continental drift, proposed a few years later by Wegener",
-        "It made it possible, for the first time, to map the relief of the ocean floor",
-        "It validated the uniformitarian principles stated by Hutton a century earlier",
+        "It explains the Earth's magnetic field and its successive reversals",
+        "It makes it possible to map the relief of the ocean floor",
+        "It shows the fossil origin of coal and its burial depth",
         "It enables radiometric dating and reveals an internal heat source"
       ],
       "c": 3,
@@ -369,10 +369,10 @@ QDB_EN[21] = {
       "uid": "en-21-025",
       "q": "What did Andrija Mohorovičić discover in 1909?",
       "opts": [
-        "The existence of the liquid outer core, inferred from the S-wave shadow zone",
+        "The liquid outer core beneath the mantle",
         "The discontinuity between the crust and the mantle",
-        "The S-wave shadow zone, revealing the liquid state of part of the core",
-        "The magnetic anomalies of mid-ocean ridges, recording reversals of the Earth's field"
+        "The solid inner core at the center of the Earth",
+        "The magnetic anomalies of ocean ridges"
       ],
       "c": 1,
       "e": "By analyzing seismograms, Mohorovičić detected an abrupt change in seismic velocity marking the base of the crust (the Moho)."
@@ -471,9 +471,9 @@ QDB_EN[21] = {
       "uid": "en-21-032",
       "q": "What did the Neptunism vs. Plutonism controversy (late 18th century) pit against each other?",
       "opts": [
-        "Two competing theories on the chemical origin of primitive life, pitting a reducing environment against a deep hydrothermal one",
-        "Biblical creationism, defending a fixed creation of species, against the nascent evolutionism championed by Lamarck at the same time",
-        "The barely sketched-out idea of continental drift against fixism, then still the dominant theory in continental academic geology",
+        "Buffon, who proposed a cometary origin for planets, and Cuvier, who emphasized catastrophes",
+        "Lamarck, who proposed the transformation of species, and Linnaeus, who emphasized their fixity",
+        "Lyell, who proposed slow and uniform causes, and Agassiz, who emphasized ice ages",
         "Werner, who proposed an oceanic origin for rocks, and Hutton, who emphasized internal heat"
       ],
       "c": 3,
@@ -503,8 +503,8 @@ QDB_EN[21] = {
       "opts": [
         "Very deep boreholes (> 100 km), which sampled the mantle",
         "Analysis of seismic-wave propagation through Earth",
-        "By the direct chemical analysis of magmas brought up during volcanic eruptions around the world",
-        "By geothermal heat-flow measurements at various points around the globe, compiled over several decades"
+        "Chemical analysis of magmas erupted by volcanoes",
+        "Heat-flow measurements made on the continents"
       ],
       "c": 1,
       "e": "Inge Lehmann discovered the solid inner core in 1936 by analyzing PKiKP waves: a discovery made purely through seismogram analysis, with no direct access to that depth of 5,100 km."
@@ -531,7 +531,7 @@ QDB_EN[21] = {
         "Marie Curie, on the natural radioactivity of rocks and dating",
         "Researchers linking apparent polar wander and magnetic seafloor stripes",
         "Arthur Holmes, on the radiometric dating of ancient rocks",
-        "Harold Jeffreys, a physicist who firmly opposed continental drift until the very end of his scientific career"
+        "Harold Jeffreys, on the travel times of earthquake waves through the Earth"
       ],
       "c": 1,
       "e": "Blackett and Runcorn measured apparent polar wander paths from Europe and North America: divergent if the continents were assumed fixed, they converged when the continents were reunited as in Wegener's Pangaea."
@@ -573,9 +573,9 @@ QDB_EN[21] = {
       "uid": "en-21-039",
       "q": "Inge Lehmann (1888–1993) is famous for discovering:",
       "opts": [
-        "The Mohorovičić discontinuity, separating the crust from the upper mantle, discovered by another seismologist a few decades earlier",
-        "The drift of the magnetic poles, measured through paleomagnetism on several continents from the 1950s onward by other teams",
-        "Variations in S-wave velocity in the lower mantle, revealed by later seismological surveys",
+        "The boundary between the crust and the mantle, inferred from Croatian earthquakes in 1909",
+        "The drift of the magnetic poles, inferred from Icelandic lavas in 1950",
+        "The low-velocity zone of the mantle, inferred from surface waves in 1926",
         "The existence of the inner core, inferred from seismic-wave paths in 1936"
       ],
       "c": 3,
@@ -590,8 +590,8 @@ QDB_EN[21] = {
       "opts": [
         "Active plate tectonics, granites and modern oceans",
         "Volcanism, sedimentation and ancient aqueous environments",
-        "Traces of present-day oceans, subducting plates, and fossil forests",
-        "Traces of granitic crust, coral reefs, and coal"
+        "Present-day oceans, subducting plates and fossil forests",
+        "Granitic crust, coral reefs and coal deposits"
       ],
       "c": 1,
       "e": "Martian geology (USGS Astrogeology Science Center) reveals three major eras: the Noachian (abundant liquid water), the Hesperian (active volcanism) and the Amazonian (the present-day cold, dry surface)."
@@ -635,10 +635,10 @@ QDB_EN[21] = {
       "uid": "en-21-043",
       "q": "Why was the Vine-Matthews-Morley formulation (1963) decisive for plate tectonics?",
       "opts": [
-        "It calculates plate velocities by satellite triangulation, a method unavailable at the time",
+        "Satellite triangulation gives the present velocity of plates on each ocean floor",
         "Magnetic stripes link seafloor spreading to reversals of Earth’s magnetic field",
-        "It dates the age of ridges using a radiochronological method applied to seafloor basalts",
-        "It proves the existence of a solid inner core at Earth's center, otherwise confirmed by Lehmann"
+        "Radiometric dating of basalts gives the age of the ocean trenches",
+        "Reflected P waves show a solid inner core at the center of the Earth"
       ],
       "c": 1,
       "e": "Symmetric magnetic stripes on either side of ridges record magnetic field reversals as the ocean floor is created, irrefutable physical proof."
@@ -682,7 +682,7 @@ QDB_EN[21] = {
       "opts": [
         "Successive fossil assemblages allow strata to be recognized and correlated",
         "Isolated fossils make it possible to measure the age of layers in years",
-        "By precisely mapping the great mass extinctions observed throughout the Phanerozoic",
+        "Mass extinctions make it possible to measure the original thickness of strata",
         "The color of successive layers makes it possible to recognize species"
       ],
       "c": 0,
@@ -830,7 +830,7 @@ QDB_EN[21] = {
       "uid": "en-21-056",
       "q": "The development of exploration geophysics (reflection seismics) was triggered by:",
       "opts": [
-        "The needs of volcano research strongly stimulated its development in the mid-19th century",
+        "Volcano-research needs strongly stimulated its development in the mid-19th century",
         "Agricultural needs strongly stimulated its development in the late 18th century",
         "Petroleum-industry needs strongly stimulated its development in the early 20th century",
         "Coal-mining needs strongly stimulated its development in the early 19th century"
@@ -846,7 +846,7 @@ QDB_EN[21] = {
       "q": "The history of the concept of isostasy (Airy, Pratt, 1855) shows that:",
       "opts": [
         "Magnetic anomalies near the Himalayas suggest a thinned crust beneath the highest relief",
-        "The immediate acceptance of isostasy by the scientific community of the time, without the slightest debate or notable controversy among geodesists",
+        "Leveling surveys near the Himalayas led geodesists to accept isostasy at once, without debate",
         "Thermal anomalies near the Himalayas suggest active volcanism beneath the Ganges plain",
         "Deflections of the vertical near the Himalayas suggest that mountain relief is compensated at depth"
       ],
@@ -875,10 +875,10 @@ QDB_EN[21] = {
       "uid": "en-21-059",
       "q": "The rise of geoinformatics (1990s-2000s) transformed geology by:",
       "opts": [
-        "The abandonment of fieldwork in favor of paper archives and plaster models",
+        "The abandonment of fieldwork in favor of paper archives",
         "The joint use of GIS, numerical models and satellite imagery",
-        "The combined use of hand drawing, film photographs, and the telegraph",
-        "The complete, unsupervised automation of geological mapping, rendering the geologist's judgment obsolete"
+        "The joint use of hand drawing and film photographs",
+        "The joint use of the telegraph and relief maps"
       ],
       "c": 1,
       "e": "The digital revolution in geosciences (GIS, Petrel, Leapfrog, COMSOL) has turned the geologist into a quantitative scientist capable of modeling processes over billions of years."
@@ -890,10 +890,10 @@ QDB_EN[21] = {
       "uid": "en-21-060",
       "q": "The convergence between molecular biology and paleontology (integrative paleobiology) has created:",
       "opts": [
-        "A permanent, irreconcilable conflict between the two disciplinary approaches, each rejecting the other's methods",
+        "An approach that classifies rocks and minerals by the genetic code of living species",
         "An approach that replaces fossils with stable isotopes",
         "An approach that tests evolutionary models against fossils and molecular phylogenies",
-        "An approach that dates fossils by their color"
+        "An approach that dates fossils by the DNA preserved in rocks"
       ],
       "c": 2,
       "e": "Total Evidence Dating, paleoproteomics, and fossil calibrations of molecular clocks illustrate the convergence of the two approaches: integrative paleobiology is now the norm in leading evolution journals."
@@ -969,8 +969,8 @@ QDB_EN[21] = {
       "opts": [
         "A fossil inventory that demonstrates the former union of continents",
         "A geometric framework that quantifies plate motion on a sphere",
-        "It discovers for the first time the very existence of mid-ocean ridges across the entire ocean floor",
-        "It allows direct measurement of plate velocities by GPS, a technology nonexistent at the time"
+        "A sonar survey that reveals the existence of ocean ridges",
+        "A network of GPS stations that tracks present plate velocities"
       ],
       "c": 1,
       "e": "Spherical kinematics (Euler's theorem) allows prediction of slip rates on transform faults, spreading rates, and convergence zones with verifiable precision."
@@ -1014,7 +1014,7 @@ QDB_EN[21] = {
       "opts": [
         "They map the Paleozoic of the whole European continent",
         "They discover the first known faunas of the Scottish Precambrian",
-        "They precisely define the stratigraphic boundaries of the Welsh Ordovician, a system named after them decades later",
+        "They define the Ordovician from Welsh volcanic rocks",
         "They define the Cambrian and Silurian from Welsh fossil faunas"
       ],
       "c": 3,
@@ -1059,8 +1059,8 @@ QDB_EN[21] = {
       "opts": [
         "Hotspots, transform faults and the cycle of ocean opening and closure",
         "Index fossils, unconformities, and the erosion cycle of continental relief",
-        "The initial discovery of the symmetric magnetic anomalies around ridges, actually attributed to Vine and Matthews",
-        "The systematic radiometric dating of seafloor basalts, carried out mainly in later drilling programs"
+        "Seafloor magnetic anomalies, magnetite and the dating of field reversals",
+        "Basalt dating, mantle composition and the deep carbon cycle"
       ],
       "c": 0,
       "e": "Wilson (a Canadian) was one of the architects of plate tectonics; his transform faults explained why ridges appear offset and confirmed that plates are rigid."
@@ -1181,7 +1181,7 @@ QDB_EN[21] = {
       "opts": [
         "Rotation about an Euler pole gives the direction and speed of motion at each point",
         "The rotation gives all plates the same angular velocity about a common pole",
-        "Translation along a straight line gives the plate an identical velocity at each point",
+        "The Euler pole marks the point on the plate where velocity is greatest",
         "The spherical shape gives the plate an identical velocity at every point"
       ],
       "c": 0,
@@ -1285,9 +1285,9 @@ QDB_EN[21] = {
       "q": "The question of anthropogeology (Anthropocene geology) raises the philosophical problem of:",
       "opts": [
         "Whether geology should study short periods whose effects are recorded in the geological archive",
-        "Simply whether the human species is really capable of durably and globally modifying the geology of the entire planet and its cycles",
+        "How to measure a future period whose deposits have not yet formed",
         "How to date a very ancient period whose geological records have been lost to erosion",
-        "Whether the geosciences themselves bear direct responsibility for current environmental damage observed on a global scale"
+        "How to link a glacial period to dated historical documents"
       ],
       "c": 0,
       "e": "Anthropogeology raises fundamental epistemological questions: can geological methods be applied to a 70-year period? How can rapid anthropogenic processes be compared to slow geological processes?"
@@ -1375,9 +1375,9 @@ QDB_EN[21] = {
       "q": "The question of open access to global geoscience data raises the problem of:",
       "opts": [
         "Balancing knowledge sharing with legitimate restrictions on data",
-        "The persistent technical impossibility, even today, of effectively sharing very large volumes of digital geological data",
+        "Sharing large volumes of digital data by technical means",
         "The storage of rock samples and the cost of transport to public laboratories",
-        "The systematic and supposedly indisputable superiority of industrial data over data produced in an open, collaborative academic setting"
+        "Ranking industrial data above open academic data"
       ],
       "c": 0,
       "e": "National mapping agencies (BRGM, BGS, USGS) make their data freely accessible, but the majority of high-resolution subsurface data remains proprietary, held in oil and mining company databases."
@@ -1387,7 +1387,7 @@ QDB_EN[21] = {
       "lvl": 4,
       "idx": 14,
       "uid": "en-21-093",
-      "q": "The future of geology in the context of the energy transition implies that:",
+      "q": "The future of geology in the context of the energy transition requires geologists to:",
       "opts": [
         "Reduce mining skills, because new energy sources do without metals",
         "Keep geologists for oil and entrust storage to meteorologists",

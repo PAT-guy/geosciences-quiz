@@ -22,9 +22,9 @@ QDB_EN[14] = {
       "uid": "en-14-002",
       "q": "The continental shelf is characterized by:",
       "opts": [
-        "A depth of 200–2,000 m, corresponding to the upper bathyal zone",
-        "The absence of terrigenous sediments, unlike deep ocean basins",
-        "A slope > 5°, comparable to that of the continental slope",
+        "A depth of 200 to 2,000 m, a constant width, and a slope of 4 to 6°",
+        "A depth > 4,000 m, an immense width, and a slope close to zero",
+        "A depth < 50 m, a reduced width, and a slope > 5°",
         "A depth < 200 m, a variable width, and a slope < 0.5°"
       ],
       "c": 3,
@@ -52,10 +52,10 @@ QDB_EN[14] = {
       "uid": "en-14-004",
       "q": "The average salinity of the oceans is approximately:",
       "opts": [
-        "About 10 g/kg, like the brackish water of an estuary",
-        "About 35 g/kg, the global average ocean value",
-        "About 70 g/kg, like a hypersaline evaporitic lagoon",
-        "About 3.5 g/kg, like slightly mineralized freshwater"
+        "About 10 g/kg",
+        "About 35 g/kg",
+        "About 70 g/kg",
+        "About 3.5 g/kg"
       ],
       "c": 1,
       "e": "Ocean salinity is nearly constant at 35 g/kg (variations of 33–37 PSU by region): a balance between river input, precipitation, and evaporation. Detail: About 35 g/kg (35 PSU), the global average ocean value."
@@ -189,10 +189,10 @@ QDB_EN[14] = {
       "uid": "en-14-008",
       "q": "Deep-sea polymetallic nodules (Mn, Fe, Co, Ni, Cu) are found mainly in:",
       "opts": [
-        "Mid-ocean ridges, where active volcanism prevents their accumulation",
+        "Mid-ocean ridges, in contact with recent basalts at about 2,500 m",
         "The abyssal plains of the Pacific and Indian Oceans at depths >4,000 m",
-        "The continental slope, where terrigenous input dilutes the metallic precipitates",
-        "Epicontinental seas, too shallow for their formation"
+        "The continental slope, at the mouth of submarine canyons at about 1,500 m",
+        "Epicontinental seas, on sandy bottoms at depths <100 m"
       ],
       "c": 1,
       "e": "The Clarion-Clipperton Zone (Pacific) holds the largest nodule resources; their exploitation raises major environmental concerns."
@@ -279,7 +279,7 @@ QDB_EN[14] = {
         "A surface marine current driven by prevailing winds",
         "A dense, sediment-laden gravity flow that sweeps down a submarine slope",
         "A tidal current that periodically moves up estuaries",
-        "A permanent surface current driven by wind along the shelf edge"
+        "A plume of hot, metal-laden water rising above a hydrothermal vent"
       ],
       "c": 1,
       "e": "A turbidity current is a water-sediment mixture denser than the surrounding water, which flows under the effect of gravity along submarine slopes, continental margins, and canyons."
@@ -416,9 +416,9 @@ QDB_EN[14] = {
       "uid": "en-14-019",
       "q": "The spreading rate of mid-ocean ridges ranges from:",
       "opts": [
-        "2–4 cm/yr for all ridges",
-        "From a few tenths of a millimeter to one millimeter per year",
-        "<1 cm/yr for all ridges, a rate considered negligible on a geological time scale",
+        "Constant, with the same morphology in every ocean",
+        "Increasing, with a doubling every million years",
+        "Zero, with crust added by volcanic plumes",
         "Slow to fast, with distinct morphologies"
       ],
       "c": 3,
@@ -484,7 +484,7 @@ QDB_EN[14] = {
       "opts": [
         "Slower thermal subsidence as the thinned lithosphere cools",
         "Widespread uplift, due to continuous warming of the underlying mantle",
-        "Uplift linked to heating",
+        "Sea-level fall linked to erosion",
         "Compression linked to a collision"
       ],
       "c": 0,
@@ -598,9 +598,9 @@ QDB_EN[14] = {
       "uid": "en-14-021",
       "q": "The structure of oceanic crust (complete ophiolite sequence) is subdivided from top to bottom into:",
       "opts": [
-        "Peridotites → gabbros → basalts → sediments, a sequence inverted relative to the actual order of emplacement",
-        "Sediments → gabbros → dikes → basalts, with the positions of the gabbros and pillow basalts swapped",
-        "Basalts → peridotites → sediments, omitting the gabbros and intermediate feeder dikes",
+        "Peridotites → gabbros → feeder dikes → pillow basalts → sediments",
+        "Sediments → gabbros → feeder dikes → pillow basalts → tectonized harzburgitic peridotites",
+        "Pillow basalts → sediments → peridotites → feeder dikes → gabbros",
         "Sediments → pillow basalts → feeder dikes → gabbros → tectonized harzburgitic peridotites"
       ],
       "c": 3,
@@ -613,7 +613,7 @@ QDB_EN[14] = {
       "uid": "en-14-022",
       "q": "The geochemistry of mid-ocean ridge basalts (MORB) shows low ⁸⁷Sr/⁸⁶Sr ratios (~0.703), indicating:",
       "opts": [
-        "Crustal contamination, which would enrich the magma in radiogenic elements",
+        "Contamination by continental crust, rich in radiogenic strontium",
         "A mantle source relatively depleted in incompatible elements",
         "A hot-spot origin, linked to the rise of a deep mantle plume",
         "An enriched mantle, having accumulated incompatible elements over time"
@@ -629,9 +629,9 @@ QDB_EN[14] = {
       "q": "The Bouguer anomaly at sea measures gravity variations corrected for:",
       "opts": [
         "The magnetization of basalts and the effects of crustal age",
-        "Water temperature, which does not affect the measured gravity field",
+        "Water temperature and the effects of surface salinity",
         "Water masses, relief and elevation effects",
-        "Hydrostatic pressure, unrelated to topography or water density"
+        "Hydrostatic pressure and the effects of sediment compaction"
       ],
       "c": 2,
       "e": "The marine Bouguer anomaly reveals density contrasts in the crust: sedimentary basins (negative anomaly), mafic crust or ophiolites (positive anomaly)."
@@ -674,9 +674,9 @@ QDB_EN[14] = {
       "q": "Transtensional tectonics creates pull-apart basins characterized by:",
       "opts": [
         "Rapid subsidence under tension between two strike-slip faults, producing rhomboidal basins",
-        "Compressive shortening, resulting in marked crustal shortening along reverse faults",
+        "Rapid shortening under compression between two reverse faults, producing crescent-shaped basins",
         "Slow uplift in compression between two thrusts, producing elongated relief",
-        "Rise of the Moho, linked to generalized crustal thinning across the entire margin"
+        "Slow stretching in the center of a stable plate, producing broad circular basins"
       ],
       "c": 0,
       "e": "Pull-apart basins (e.g., the Dead Sea, the Sea of Marmara) develop at extensional releasing bends of strike-slip faults, with subsidence rates >1 mm/yr."
@@ -704,7 +704,7 @@ QDB_EN[14] = {
       "q": "The destabilization of submarine gas hydrates by climate warming could:",
       "opts": [
         "Release methane, with effects depending on context and transport",
-        "Locally cool the seafloor, by absorbing the heat needed for clathrate dissociation",
+        "Thicken sea ice, by freshening deep waters around the poles",
         "Cool the climate, with the released methane reflecting solar radiation",
         "Increase ocean salinity, with the formation of offshore salt deposits"
       ],
@@ -718,7 +718,7 @@ QDB_EN[14] = {
       "uid": "en-14-040",
       "q": "Discrimination between hot-spot (OIB) and MORB volcanism by geochemistry is based on:",
       "opts": [
-        "Density, color, and crystal size, which reflect distinct cooling rates",
+        "Water content, vesicularity, and age of flows, which reflect distinct eruption depths",
         "Nb/Y, Zr/Nb, La/Sm ratios and Sr-Nd-Pb isotopes, which reflect distinct mantle sources",
         "The crystallization depth of the magma, estimated from the size of observed phenocrysts",
         "Crystal size in the rock, indicative of the cooling rate of the associated magma"
@@ -871,7 +871,7 @@ QDB_EN[14] = {
       "q": "Large-scale mantle convection controls marine geology by dictating:",
       "opts": [
         "Water salinity and the distribution of coral reefs",
-        "Tidal range and the speed of surface currents",
+        "Wave height and the speed of surface currents",
         "Ridge dynamics and ocean-basin topography",
         "Tidal range and coastal-current direction"
       ],
@@ -900,9 +900,9 @@ QDB_EN[14] = {
       "uid": "en-14-034",
       "q": "The deep biosphere in seafloor sediments and rocks represents:",
       "opts": [
-        "<0.01% of biomass, a role considered negligible in biogeochemical cycles",
+        "A sterile environment outside the hydrothermal vents of mid-ocean ridges",
         "An important microbial reservoir whose biomass and activity remain difficult to estimate",
-        "The majority of marine biomass, far exceeding that of phytoplankton",
+        "A deposit of fossil organic matter, devoid of cells and reactions",
         "A set of burrowing animals whose photosynthesis supplies oxygen to the surface"
       ],
       "c": 1,
@@ -915,9 +915,9 @@ QDB_EN[14] = {
       "uid": "en-14-035",
       "q": "Submarine Large Igneous Provinces (LIP) are important for extinction events because:",
       "opts": [
-        "Lava flows can block fish migration",
+        "Lava flows can raise the seafloor and block fish migration between oceans",
         "LIPs lower sea level by increasing the volume of ocean basins",
-        "LIPs cool the climate through prolonged stratospheric sulfur injection",
+        "Lava flows can fill trenches and stop subduction for several million years",
         "Large eruptions can release gases that disrupt climate and ocean oxygenation"
       ],
       "c": 3,
@@ -972,10 +972,10 @@ QDB_EN[14] = {
       "uid": "en-14-071",
       "q": "Tectonic erosion at sediment-starved convergent margins (e.g., the Peruvian margin), compared with sedimentary accretion at well-fed margins (e.g., Nankai), illustrates that:",
       "opts": [
-        "Convergent margins accrete the entirety of incoming sediment, even where the trench is empty",
+        "Convergent margins accrete all incoming sediment, even where the trench is empty",
         "The forearc tectonic regime depends strongly on the sediment flux available at the trench",
-        "That erosion of the upper plate increases with sediment thickness in the trench",
-        "Arc volcanism is the sole factor controlling the regime of the accretionary wedge"
+        "Erosion of the upper plate increases with sediment thickness in the trench",
+        "Arc volcanism controls the regime of the accretionary wedge, whatever the trench fill"
       ],
       "c": 1,
       "e": "Comparing contrasting convergent margins shows that the forearc regime (accretion or tectonic erosion) depends largely on the volume of sediment available at the trench, modulating the margin's long-term mass balance. Detail: The forearc tectonic regime (accretion vs. erosion) depends strongly on the sediment flux available at the trench."
@@ -1070,7 +1070,7 @@ QDB_EN[14] = {
       "opts": [
         "A carbonate dissolution horizon marking a transient shoaling of the CCD",
         "A carbonate-rich horizon marking a lasting deepening of the CCD",
-        "A carbonate-rich level marking a lasting deepening of the CCD",
+        "An evaporite level marking the drying of ocean basins",
         "An ash level marking a glacial phase in Antarctica"
       ],
       "c": 0,

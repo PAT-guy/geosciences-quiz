@@ -91,7 +91,7 @@ QDB[21] = {
         "Les principes de la stratigraphie, dont la superposition et l'horizontalité originelle",
         "L'existence du noyau terrestre, déduite de l'analyse des ondes sismiques",
         "La succession des fossiles guides propres à chaque couche sédimentaire",
-        "Que de grands glaciers ont recouvert l'Europe"
+        "L’extension passée de grands glaciers sur l'Europe"
       ],
       "c": 3,
       "e": "Agassiz démontre que d'immenses glaciers ont recouvert l'Europe, fondation de la glaciologie et de la géologie quaternaire. Précision : Que de grands glaciers ont recouvert l'Europe (les âges glaciaires)."
@@ -186,7 +186,7 @@ QDB[21] = {
       "opts": [
         "Les mesures GPS qui enregistrent en temps réel le déplacement des continents",
         "La datation des premiers échantillons lunaires rapportés sur Terre par le programme Apollo à la fin des années 1960",
-        "Les forages profonds dans les fosses océaniques révélant l'âge croissant du plancher avec la distance à la dorsale",
+        "Les carottes de glace qui enregistrent l’élargissement progressif de l’Atlantique",
         "Les bandes magnétiques symétriques qui enregistrent l’expansion des fonds océaniques"
       ],
       "c": 3,
@@ -270,7 +270,7 @@ QDB[21] = {
       "uid": "fr-21-023",
       "q": "Quel principe Giovanni Arduino établit-il en 1760 ?",
       "opts": [
-        "Le principe de superposition des couches, déjà énoncé un siècle plus tôt par Sténon",
+        "Le principe de superposition des couches, illustré dans la plaine du Pô",
         "La classification des terrains en Primitifs, Secondaires, Tertiaires et Volcaniques",
         "L'actualisme géologique, selon lequel les processus actuels expliquent le passé",
         "La dérive des continents, à partir de la correspondance des côtes italiennes"
@@ -282,7 +282,7 @@ QDB[21] = {
       "uid": "fr-21-024",
       "q": "En quoi la découverte de la radioactivité par Becquerel (1896) change-t-elle la géologie ?",
       "opts": [
-        "Elle confirme la dérive des continents proposée quelques années plus tard par Wegener",
+        "Elle explique le champ magnétique terrestre et ses inversions successives",
         "Elle permet de cartographier pour la première fois le relief du fond des océans",
         "Elle valide les principes actualistes énoncés par Hutton un siècle plus tôt",
         "Elle permet la datation radiométrique et révèle une source de chaleur interne"
@@ -296,7 +296,7 @@ QDB[21] = {
       "opts": [
         "L'existence du noyau externe liquide, déduite de la zone d'ombre des ondes S",
         "La discontinuité entre croûte et manteau",
-        "La zone d'ombre des ondes S, révélant l'état liquide d'une partie du noyau",
+        "La graine solide au centre de la Terre, révélée par des ondes P réfléchies",
         "Les anomalies magnétiques des dorsales, enregistrant les inversions du champ terrestre"
       ],
       "c": 1,
@@ -429,7 +429,7 @@ QDB[21] = {
         "Marie Curie, sur la radioactivité naturelle des roches et la datation",
         "Patrick Blackett et Keith Runcorn, puis Fred Vine et Drummond Matthews",
         "Arthur Holmes, sur la datation radiométrique des roches anciennes",
-        "Harold Jeffreys, physicien qui s'opposa fermement à la dérive des continents jusqu'à la toute fin de sa carrière scientifique"
+        "Harold Jeffreys, sur les temps de trajet des ondes sismiques"
       ],
       "c": 1,
       "e": "Blackett et Runcorn mesurèrent la dérive des pôles apparents depuis l'Europe et l'Amérique du Nord : divergentes en supposant les continents fixes, elles convergeaient en les réunissant comme dans la Pangée de Wegener. Précision : Patrick Blackett et Keith Runcorn (mesures paléomagnétiques montrant la dérive des pôles), puis Fred Vine et Drummond Matthews (1963, anomalies magnétiques des dorsales symétriques)."
@@ -462,9 +462,9 @@ QDB[21] = {
       "uid": "fr-21-039",
       "q": "Inge Lehmann (1888–1993) est célèbre pour avoir découvert :",
       "opts": [
-        "La discontinuité de Mohorovičić, séparant la croûte du manteau supérieur, découverte par un autre sismologue quelques décennies plus tôt",
-        "La dérive des pôles magnétiques, mesurée par paléomagnétisme sur plusieurs continents à partir des années 1950 par d'autres équipes",
-        "Les variations de la vitesse des ondes S dans le manteau inférieur, révélées par des campagnes sismologiques ultérieures",
+        "La limite entre la croûte et le manteau, déduite de séismes de Croatie en 1909",
+        "La dérive des pôles magnétiques, déduite des laves d’Islande en 1950",
+        "La zone à faible vitesse du manteau, déduite des ondes de surface en 1926",
         "L’existence du noyau interne, déduite des trajets d’ondes sismiques en 1936"
       ],
       "c": 3,
@@ -472,9 +472,9 @@ QDB[21] = {
     },
     {
       "uid": "fr-21-040",
-      "q": "La cartographie géologique de Mars par les missions Viking, MRO et Curiosity a montré que :",
+      "q": "La cartographie géologique de Mars par les missions Viking, MRO et Curiosity a montré :",
       "opts": [
-        "Mars est géologiquement morte depuis sa formation, sans histoire notable ni évolution de sa surface au cours du temps",
+        "Des traces d’une surface restée intacte depuis sa formation, sans volcan ni dépôt",
         "Des traces de volcanisme, d’écoulements anciens et de dépôts sédimentaires stratifiés",
         "Des traces d’océans actuels, de plaques en subduction et de forêts fossiles",
         "Des traces de croûte granitique, de récifs coralliens et de charbons"
@@ -512,10 +512,10 @@ QDB[21] = {
       "uid": "fr-21-043",
       "q": "En quoi la formulation de Vine-Matthews-Morley (1963) est-elle décisive pour la tectonique des plaques ?",
       "opts": [
-        "Elle calcule les vitesses de déplacement des plaques par triangulation satellite, méthode indisponible à l'époque",
+        "Elle calcule les vitesses de déplacement des plaques par triangulation satellite",
         "Les bandes magnétiques associent expansion océanique et inversions du champ",
         "Elle date l'âge des dorsales par une méthode radiochronologique appliquée aux basaltes du plancher",
-        "Elle prouve l'existence d'un noyau interne solide au centre de la Terre, confirmée par ailleurs par Lehmann"
+        "Elle prouve l'existence d'un noyau interne solide au centre de la Terre"
       ],
       "c": 1,
       "e": "Les bandes magnétiques symétriques autour des dorsales enregistrent les inversions du champ magnétique au fur et à mesure de la création du plancher océanique, preuve physique irréfutable."
@@ -550,7 +550,7 @@ QDB[21] = {
       "opts": [
         "Les assemblages fossiles successifs permettent de reconnaître et corréler les couches",
         "Les fossiles isolés permettent de mesurer l’âge des couches en années",
-        "En cartographiant précisément les grandes extinctions de masse observées dans le Phanérozoïque",
+        "Les extinctions de masse permettent de mesurer l’épaisseur initiale des couches",
         "La couleur des couches successives permet de reconnaître les espèces"
       ],
       "c": 0,
@@ -668,10 +668,10 @@ QDB[21] = {
       "uid": "fr-21-056",
       "q": "Le développement de la géophysique d'exploration (sismique réflexion) a été déclenché par :",
       "opts": [
-        "Les besoins de la recherche sur les volcans ont fortement stimulé son développement au milieu du XIXe siècle",
-        "Les besoins de l’agriculture ont fortement stimulé son développement à la fin du XVIIIe siècle",
-        "Les besoins de l’industrie pétrolière ont fortement stimulé son développement au début du XXe siècle",
-        "Les besoins des mines de charbon ont fortement stimulé son développement au début du XIXe siècle"
+        "Les besoins de la recherche volcanologique au milieu du XIXe siècle",
+        "Les besoins de l’agriculture à la fin du XVIIIe siècle",
+        "Les besoins de l’industrie pétrolière au début du XXe siècle",
+        "Les besoins des mines de charbon au début du XIXe siècle"
       ],
       "c": 2,
       "e": "La sismique réflexion s’est développée grâce à des recherches scientifiques, techniques et industrielles. Son histoire ne se réduit pas à une naissance exclusivement industrielle."
@@ -681,7 +681,7 @@ QDB[21] = {
       "q": "L'histoire du concept d'isostasie (Airy, Pratt, 1855) montre que :",
       "opts": [
         "Les anomalies magnétiques près de l’Himalaya suggèrent une croûte amincie sous les reliefs les plus élevés",
-        "L'acceptation immédiate de l'isostasie par la communauté scientifique de l'époque, sans le moindre débat ni controverse notable entre géodésiens",
+        "L’isostasie a été admise d’emblée par les géodésiens, sans débat sur la profondeur de compensation",
         "Les anomalies thermiques près de l’Himalaya suggèrent un volcanisme actif sous la plaine du Gange",
         "Les anomalies de déviation de la verticale près de l’Himalaya suggèrent une compensation des reliefs en profondeur"
       ],
@@ -704,9 +704,9 @@ QDB[21] = {
       "uid": "fr-21-059",
       "q": "L'essor de la géoinformatique (années 1990–2000) a transformé la géologie par :",
       "opts": [
-        "L’abandon des travaux de terrain au profit d’archives papier et de maquettes en plâtre",
+        "L’abandon des travaux de terrain au profit d’archives papier et de cartes gravées",
         "L’usage conjoint des SIG, des images satellitaires et de la modélisation numérique des formations",
-        "L’usage conjoint du dessin à la main, des photographies argentiques et du télégraphe",
+        "L’usage conjoint du dessin à la main, des photographies argentiques et des cartes en relief",
         "L'automatisation complète et sans supervision de la cartographie géologique, rendant obsolète le jugement du géologue"
       ],
       "c": 1,
@@ -719,7 +719,7 @@ QDB[21] = {
         "Un conflit permanent et irréconciliable entre les deux approches disciplinaires, chacune rejetant les méthodes de l'autre",
         "Une approche qui remplace les fossiles par des isotopes stables",
         "Une approche qui confronte les fossiles aux phylogénies moléculaires",
-        "Une approche qui date les fossiles par leur couleur"
+        "Une approche qui date les fossiles par l’ADN des roches"
       ],
       "c": 2,
       "e": "Le Total Evidence Dating, la paléoprotéomique et les calibrations fossiles des horloges moléculaires illustrent la convergence des deux approches : la paléobiologie intégrative est maintenant la norme dans les grandes revues d'évolution."
@@ -780,8 +780,8 @@ QDB[21] = {
       "opts": [
         "Un inventaire de fossiles qui démontre l’ancienne union des continents",
         "Un cadre géométrique qui quantifie les mouvements de plaques sur une sphère",
-        "Elle découvre pour la première fois l'existence même des dorsales médio-océaniques sur l'ensemble du plancher marin",
-        "Elle permet de mesurer les vitesses de déplacement des plaques par GPS, technologie inexistante à l'époque"
+        "Un levé de sonar qui révèle l’existence des dorsales océaniques",
+        "Un réseau de stations GPS qui suit la vitesse actuelle des plaques"
       ],
       "c": 1,
       "e": "La cinématique sphérique (théorème d'Euler) permet de prédire les vitesses de glissement sur les failles transformantes, les taux d'expansion et les zones de convergence avec une précision vérifiable."
@@ -816,7 +816,7 @@ QDB[21] = {
       "opts": [
         "Ils cartographient le Paléozoïque de l’ensemble du continent européen",
         "Ils découvrent les premières faunes connues du Précambrien d’Écosse",
-        "Ils définissent avec précision les limites stratigraphiques de l'Ordovicien gallois, système nommé après eux quelques décennies plus tard",
+        "Ils définissent l’Ordovicien et le Dévonien à partir des roches volcaniques galloises",
         "Ils définissent le Cambrien et le Silurien à partir des faunes fossiles galloises"
       ],
       "c": 3,
@@ -852,8 +852,8 @@ QDB[21] = {
       "opts": [
         "Les points chauds, les failles transformantes et le cycle d’ouverture et de fermeture des océans",
         "Les fossiles stratigraphiques, les discordances et le cycle d’érosion des reliefs continentaux",
-        "La découverte initiale des anomalies magnétiques symétriques autour des dorsales, attribuée en réalité à Vine et Matthews",
-        "La datation radiométrique systématique des basaltes du plancher océanique, menée surtout dans les programmes de forage ultérieurs"
+        "Les anomalies magnétiques des dorsales, la magnétite et la datation des inversions du champ",
+        "La datation des basaltes, la composition du manteau et le cycle profond du carbone terrestre"
       ],
       "c": 0,
       "e": "Wilson (Canadien) fut l'un des architectes de la tectonique des plaques ; ses failles transformantes expliquèrent pourquoi les dorsales semblent décalées et confirmèrent que les plaques sont rigides."
@@ -951,7 +951,7 @@ QDB[21] = {
         "La rotation autour d’un pôle d’Euler détermine directement vitesse et direction en chaque point",
         "La rotation impose à toutes les plaques la même vitesse angulaire autour d'un pôle commun",
         "La translation le long d’une droite donne à la plaque une vitesse identique en chaque point",
-        "La géométrie sphérique rendrait la vitesse de déplacement uniforme en tout point d'une même plaque"
+        "Le pôle d’Euler désigne le point de la plaque où la vitesse est la plus grande"
       ],
       "c": 0,
       "e": "Connaissant le pôle et la vitesse angulaire relative ω, la vitesse linéaire vaut ωR sin(θ), où θ est la distance angulaire au pôle. Le mouvement est tangent aux petits cercles centrés sur ce pôle, que suivent les failles transformantes entre plaques rigides."
@@ -960,10 +960,10 @@ QDB[21] = {
       "uid": "fr-21-080",
       "q": "Pourquoi les météorites chondritiques sont-elles le matériel de référence pour l'isochrone Pb-Pb de Patterson, et pas les roches terrestres ?",
       "opts": [
-        "Les chondrites contiendraient simplement, en toute hypothèse, davantage d'uranium que les granites terrestres comparables",
+        "Elles contiennent davantage d’uranium que les granites des continents",
         "Elles conservent une archive de la formation du Système solaire, moins remaniée que les roches terrestres",
         "Elles contiennent de l’uranium de composition isotopique propre à chaque météorite",
-        "Elles contiennent des zircons bien plus jeunes que ceux des granites terrestres"
+        "Elles contiennent des zircons plus jeunes que ceux des granites, moins altérés que les minéraux terrestres"
       ],
       "c": 1,
       "e": "La différenciation silicate/métal lors de l'accrétion terrestre a fractionné U/Pb. Les chondrites non-différenciées préservent le rapport primitif nécessaire à une isochrone valide pour l'âge du Système Solaire."
@@ -1033,9 +1033,9 @@ QDB[21] = {
       "q": "La question de l'anthropogéologie (Anthropocene geology) pose le problème philosophique de :",
       "opts": [
         "Comment étudier une période très courte dont l’impact se lit déjà dans les archives géologiques",
-        "Simplement si l'espèce humaine est réellement capable de modifier durablement et globalement la géologie de la planète entière et de ses cycles",
+        "Comment mesurer une période future dont les dépôts ne sont pas encore formés",
         "Comment dater une période très ancienne dont les archives géologiques ont disparu par érosion",
-        "Si les géosciences elles-mêmes portent une part de responsabilité directe dans les dommages environnementaux actuels observés à l'échelle mondiale"
+        "Comment relier une période glaciaire à des documents historiques écrits et datés"
       ],
       "c": 0,
       "e": "L'anthropogéologie soulève des questions épistémologiques fondamentales : peut-on appliquer les méthodes géologiques à une période de 70 ans ? Comment comparer des processus anthropiques rapides à des processus géologiques lents ?"
@@ -1105,16 +1105,16 @@ QDB[21] = {
       "q": "La question de l'accès ouvert aux données géoscientifiques mondiales pose le problème de :",
       "opts": [
         "L’équilibre entre diffusion des connaissances et protection des intérêts commerciaux liés aux données",
-        "L'impossibilité technique persistante, aujourd'hui encore, de partager efficacement de très grands volumes de données géologiques numériques",
+        "L'impossibilité technique de partager de grands volumes de données numériques",
         "Le stockage des échantillons rocheux et le coût du transport vers les laboratoires publics",
-        "La supériorité systématique et prétendument incontestée des données industrielles sur celles produites en contexte académique ouvert et collaboratif"
+        "La supériorité des données industrielles sur les données universitaires en accès libre"
       ],
       "c": 0,
       "e": "Les cartographies nationales (BRGM, BGS, USGS) rendent leurs données librement accessibles, mais la majorité des données de sous-sol à haute résolution restent propriétaires dans les bases des compagnies pétrolières et minières."
     },
     {
       "uid": "fr-21-093",
-      "q": "Le futur de la géologie dans le contexte de la transition énergétique implique que :",
+      "q": "Le futur de la géologie dans le contexte de la transition énergétique implique de :",
       "opts": [
         "Réduire les compétences minières, car les énergies nouvelles se passent de métaux",
         "Réserver les géologues au pétrole et confier les stockages aux météorologues",

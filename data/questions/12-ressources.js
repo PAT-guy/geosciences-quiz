@@ -31,7 +31,7 @@ QDB[12] = {
         "La pyrite (FeS₂) et la marcassite (FeS₂), concentrées dans les filons hydrothermaux du Cénozoïque",
         "L'hématite (Fe₂O₃) et la magnétite (Fe₃O₄), concentrées dans les BIF (formations ferrifères) précambriens",
         "L’olivine (Fe₂SiO₄) et le grenat (Fe₃Al₂Si₃O₁₂), concentrés dans les péridotites du manteau supérieur",
-        "La pyrite (FeS₂), bien qu'elle soit surtout exploitée comme source de soufre et non de fer"
+        "La chalcopyrite (CuFeS₂) et la pyrrhotite (FeS), concentrées dans les porphyres cuprifères récents"
       ],
       "c": 1,
       "e": "Hématite (~70% Fe) et magnétite (~72% Fe) constituent la majorité des ressources mondiales de fer (Brésil, Australie, Chine, Ukraine)."
@@ -176,7 +176,7 @@ QDB[12] = {
       "opts": [
         "Sa production dominée par l’Islande et la demande liée au ciment",
         "Son extraction limitée au Chili et la demande liée aux engrais",
-        "Sa très faible recyclabilité actuelle, la majorité des batteries usagées n'étant pas encore collectées ni traitées par des filières dédiées",
+        "Sa production concentrée en Australie et la demande liée à la sidérurgie",
         "Sa production concentrée en RDC et la demande liée aux batteries"
       ],
       "c": 3,
@@ -210,9 +210,9 @@ QDB[12] = {
       "uid": "fr-12-017",
       "q": "Le choix entre exploitation à ciel ouvert et exploitation souterraine dépend principalement :",
       "opts": [
-        "De la couleur du minerai en surface, un critère visuel utilisé historiquement par les mineurs",
+        "De la dureté de la gangue et de la densité du minerai",
         "De la profondeur du gisement et du ratio de découverture",
-        "De la couleur du minerai et de son âge",
+        "De l’âge de la minéralisation et de l’origine des fluides",
         "De la température moyenne annuelle du site, qui conditionne le type de machinerie utilisable"
       ],
       "c": 1,
@@ -273,7 +273,7 @@ QDB[12] = {
         "H, He, C, N, O, Ne, Cl, Ar",
         "Hg, As, Tl, Cd, Ra, Po, Rn, At",
         "Li, Co, Ni, Mn, Te, Se, Nd, Dy",
-        "L'or et l'argent, principalement utilisés pour leurs propriétés de conduction dans l'électronique de pointe"
+        "Au, Ag, Pb, Hg, Fe, S, K, Na"
       ],
       "c": 2,
       "e": "L'AIE estime que les besoins en Li, Co, Ni, Cu et REE quadrupleront d'ici 2040 pour les technologies bas-carbone. Précision : Li, Co, Ni, Mn (batteries), Te, Se (photovoltaïque), Nd, Dy (aimants permanents)."
@@ -358,7 +358,7 @@ QDB[12] = {
       "opts": [
         "Épithermaux, mésothermaux et hypothermaux",
         "Alluvionnaires, éluvionnaires et latéritiques",
-        "Continentaux et océaniques, selon la nature de la croûte dans laquelle circulent les fluides minéralisateurs",
+        "Placériens, karstiques et glaciaires",
         "Orthomagmatiques, évaporitiques et houillers"
       ],
       "c": 0,
@@ -490,8 +490,8 @@ QDB[12] = {
       "opts": [
         "Cu dans la zone d'enrichissement sous le chapeau de fer",
         "K et Na dans la zone lessivée au-dessus de la nappe",
-        "L'or et l'argent en profondeur, concentrés par des fluides magmatiques tardifs indépendants",
-        "Le molybdène dans la zone d'oxydation superficielle, sous forme de molybdite jaune pâle"
+        "Au et Ag en profondeur, concentrés par des fluides magmatiques tardifs",
+        "Mo dans la zone d'oxydation superficielle, sous forme de molybdite"
       ],
       "c": 0,
       "e": "L'eau météorique lessive le cuivre de la zone d'oxydation et le précipite sous la nappe en zone d'enrichissement secondaire. Précision : Cu (chalcocite, covellite) dans la zone d'enrichissement sous le chapeau de fer (gossan)."
@@ -598,7 +598,7 @@ QDB[12] = {
       "uid": "fr-12-050",
       "q": "Les gisements épithermaux « low-sulfidation » et « high-sulfidation » se distinguent principalement par :",
       "opts": [
-        "Leur profondeur de formation, les high-sulfidation se formant plus profondément que les low-sulfidation",
+        "La température des fluides : moins de 50 °C pour LS contre plus de 600 °C pour HS",
         "L'acidité et l'état d'oxydation des fluides : adulaire-séricite pour LS contre alunite-kaolinite pour HS",
         "L’âge et la profondeur des intrusions : précambriennes pour LS contre cénozoïques pour HS",
         "La nature du métal et de la roche hôte : or dans les calcaires pour LS contre argent dans les grès pour HS"
@@ -818,7 +818,7 @@ QDB[12] = {
       "opts": [
         "Elle mesure l’âge de dépôt des roches encaissantes",
         "Elle contraint l’âge de cristallisation de la molybdénite",
-        "Elle nécessite un standard de calibration commun avec la méthode K-Ar, rendant les deux méthodes redondantes",
+        "Elle mesure la température de dépôt des sulfures",
         "Elle indique la profondeur d’érosion du gisement"
       ],
       "c": 1,
@@ -937,9 +937,9 @@ QDB[12] = {
       "q": "Le débat sur l'origine de l'or orogénique porte sur :",
       "opts": [
         "La source du fluide et de l'or (métamorphique vs magmatique) et les mécanismes de précipitation",
-        "L’âge de la planète (3,5 Ga vs 4,5 Ga) et la durée de formation de son noyau métallique",
+        "Le rôle des bactéries (soufrées vs méthanogènes) et la profondeur des anciens océans",
         "Le lien systématique avec les formations ferrifères rubanées (BIF) comme source unique de l'or",
-        "La structure cristalline de l’or (cubique vs hexagonale) et sa dureté dans les filons"
+        "Le mode de tri des paillettes (vent vs rivière) et la distance parcourue depuis le filon"
       ],
       "c": 0,
       "e": "Le débat fluides magmatiques vs métamorphiques pour les gisements orogéniques (Archéen) persiste malgré des décennies de recherche isotopique."

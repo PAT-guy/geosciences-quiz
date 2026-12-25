@@ -4,9 +4,9 @@ QDB[17] = {
       "uid": "fr-17-001",
       "q": "La résolution spatiale d'un capteur satellite est :",
       "opts": [
-        "La fréquence à laquelle le satellite repasse au-dessus d'un même site (résolution temporelle)",
+        "La fréquence à laquelle le satellite repasse au-dessus d'un même site",
         "Le nombre de bandes spectrales enregistrées simultanément par le capteur",
-        "La précision du géoréférencement de l'image après correction géométrique",
+        "La précision du géoréférencement de l'image, liée aux points de calage et à la correction",
         "La capacité à distinguer spatialement des détails au sol, liée au capteur et à son échantillonnage"
       ],
       "c": 3,
@@ -16,10 +16,10 @@ QDB[17] = {
       "uid": "fr-17-011",
       "q": "La cartographie géologique par télédétection en zone aride est facilitée par :",
       "opts": [
-        "La présence d'une végétation dense servant d'indicateur lithologique",
-        "Une faible couverture végétale expose directement les roches",
-        "Une forte humidité des sols assombrit les roches",
-        "La proximité systématique des zones côtières et de leurs sédiments"
+        "La végétation dense, qui sert d'indicateur lithologique",
+        "La faible couverture végétale, qui expose les roches",
+        "La forte humidité des sols, qui assombrit les roches",
+        "La proximité des côtes, qui apporte des sédiments"
       ],
       "c": 1,
       "e": "En zone désertique, les affleurements sont directement visibles et les signatures spectrales VNIR/SWIR permettent la cartographie lithologique."
@@ -40,7 +40,7 @@ QDB[17] = {
       "uid": "fr-17-014",
       "q": "Qu'est-ce qui distingue un capteur actif d'un capteur passif en télédétection ?",
       "opts": [
-        "Un capteur actif ne peut fonctionner que de jour, contrairement au capteur passif",
+        "L’actif fonctionne de jour, le passif fonctionne de nuit",
         "L’actif reçoit la lumière du Soleil, le passif émet une onde radar",
         "L’actif émet un signal, le passif reçoit un rayonnement préexistant",
         "L’actif se déplace avec le satellite, le passif reste fixe au sol"
@@ -66,8 +66,8 @@ QDB[17] = {
       "opts": [
         "La carte couvre une superficie de 25 000 km²",
         "1 cm sur la carte correspond à 25 000 cm sur le terrain",
-        "1 km sur la carte correspond à 25 000 m sur le terrain",
-        "La carte a été mise à jour il y a 25 000 jours"
+        "1 cm sur la carte correspond à 25 000 m sur le terrain",
+        "1 mm sur la carte correspond à 25 000 mm² sur le terrain"
       ],
       "c": 1,
       "e": "Une échelle 1:25 000 est un rapport de réduction : 1 unité sur la carte représente 25 000 unités identiques sur le terrain, soit 250 m pour 1 cm."
@@ -138,9 +138,9 @@ QDB[17] = {
       "uid": "fr-17-003",
       "q": "Dans un SIG, un shapefile (.shp) est un format de données :",
       "opts": [
-        "Raster, c'est-à-dire une grille régulière de pixels portant chacun une valeur",
+        "Image : une photographie compressée et géoréférencée",
         "Raster : des cellules régulières portant une valeur",
-        "Tableur : des lignes de données sans géométrie",
+        "Tableur : des lignes de données sans géométrie associée",
         "Vecteur : des entités géométriques associées à des attributs"
       ],
       "c": 3,
@@ -189,7 +189,7 @@ QDB[17] = {
         "La fréquence à laquelle un même lieu est réimagé, c'est-à-dire le délai de revisite",
         "La taille au sol des pixels enregistrés par le capteur",
         "Le nombre total de bandes spectrales du capteur",
-        "La taille au sol du plus petit détail visible, c’est-à-dire la dimension du pixel"
+        "La durée de transmission d'une image, c'est-à-dire son délai de réception au sol"
       ],
       "c": 0,
       "e": "Sentinel-2 revisite en ~5 jours (2 satellites), Landsat en 16 jours. Crucial pour le suivi des phénomènes temporels."
@@ -222,9 +222,9 @@ QDB[17] = {
       "uid": "fr-17-012",
       "q": "La constellation Sentinel (Programme Copernicus) est unique car :",
       "opts": [
-        "Des images commerciales vendues à la demande par des opérateurs",
+        "Elle vend des images à la demande par l'intermédiaire d'opérateurs privés",
         "Elle n'est accessible qu'aux institutions de recherche européennes",
-        "Des observations optiques et radar largement accessibles gratuitement",
+        "Elle fournit des observations optiques et radar largement accessibles gratuitement",
         "Elle remplace intégralement l'ensemble des satellites de la série Landsat"
       ],
       "c": 2,
@@ -235,9 +235,9 @@ QDB[17] = {
       "q": "Un satellite en orbite polaire héliosynchrone, comme ceux utilisés en observation de la Terre, se caractérise par :",
       "opts": [
         "Une position fixe au-dessus d'un même point de l'équateur en permanence",
-        "Une position fixe au-dessus d’un même point de l’équateur au cours de la journée",
+        "Une trajectoire calquée sur l’équateur, sans survol des hautes latitudes",
         "Des passages à une heure solaire locale approximativement constante sur les traces répétées",
-        "Une altitude fixée à 36 000 km comme les satellites météo géostationnaires"
+        "Une altitude fixée à 36 000 km, comparable à celle des satellites météo géostationnaires"
       ],
       "c": 2,
       "e": "La précession du plan orbital suit le mouvement annuel apparent du Soleil. Cela n’implique pas que chaque lieu soit observé à chaque orbite ni sous des conditions identiques."
@@ -316,12 +316,12 @@ QDB[17] = {
     },
     {
       "uid": "fr-17-028",
-      "q": "Le DEM dérivé de SRTM a une résolution de :",
+      "q": "Que fournit la mission radar SRTM ?",
       "opts": [
         "Un modèle numérique d’élévation dont le pas et la précision dépendent du produit et du terrain",
-        "1 m horizontalement, comparable à un levé LiDAR aéroporté",
+        "Une image en couleurs naturelles dont la netteté dépend de la couverture nuageuse",
         "Un modèle géologique dont l’âge et l’épaisseur des couches dépendent des forages utilisés",
-        "100 m horizontalement, avec une précision verticale annoncée de 1 m"
+        "Un nuage de points laser dont la densité dépend de la vitesse de l’avion"
       ],
       "c": 0,
       "e": "Les produits SRTM courants ont notamment un pas d’environ 30 m. Le pas horizontal ne doit pas être confondu avec la précision verticale, qui varie avec le relief et la couverture."
@@ -537,7 +537,7 @@ QDB[17] = {
       "q": "L'index SAVI est introduit car :",
       "opts": [
         "Le NDVI ne fonctionne pas correctement sur les surfaces enneigées",
-        "Une correction de l’influence du sol sur l’indice de végétation",
+        "Le NDVI est influencé par le sol sous une végétation clairsemée",
         "Le NDVI est invalide dans le domaine de l'infrarouge thermique",
         "Le NDVI confond la végétation et les surfaces d'eau"
       ],
@@ -573,9 +573,9 @@ QDB[17] = {
       "q": "La calibration absolue des capteurs satellites est critique car :",
       "opts": [
         "Elle affine la taille des pixels",
-        "Les algorithmes de correction atmosphérique compensent toute erreur radiométrique",
+        "Elle accélère la revisite",
         "Elle rend les mesures comparables",
-        "La calibration n'est nécessaire que pour les capteurs thermiques, pas pour l'optique"
+        "Elle corrige l'effet du relief"
       ],
       "c": 2,
       "e": "Les comparaisons entre capteurs (Landsat 7–8–9, Sentinel-2) nécessitent une calibration harmonisée (ex. protocole Landsat-Sentinel harmonization)."
@@ -742,10 +742,10 @@ QDB[17] = {
       "uid": "fr-17-062",
       "q": "La technique PSInSAR (Persistent Scatterers InSAR) améliore l'InSAR standard en :",
       "opts": [
-        "En augmentant sensiblement la résolution spatiale native offerte par le capteur radar utilisé",
-        "En combinant deux images optiques pour mesurer la composition minéralogique des surfaces avec une précision centimétrique",
-        "En réduisant très fortement le temps de calcul nécessaire par rapport à un traitement InSAR classique complet",
-        "En exploitant des points de cohérence permanente pour suivre la déformation sur de longues séries avec une précision millimétrique"
+        "Augmentant sensiblement la résolution spatiale native offerte par le capteur radar utilisé",
+        "Combinant deux images optiques pour mesurer la composition minéralogique des surfaces avec une précision centimétrique",
+        "Réduisant très fortement le temps de calcul nécessaire par rapport à un traitement InSAR classique complet",
+        "Exploitant des points de cohérence permanente pour suivre la déformation sur de longues séries avec une précision millimétrique"
       ],
       "c": 3,
       "e": "Les PS (coins métalliques, bâtiments, rochers) maintiennent leur signal dans le temps, permettant des vitesses de déformation millimétrique sur 10–20 ans."
@@ -764,19 +764,19 @@ QDB[17] = {
     },
     {
       "uid": "fr-17-064",
-      "q": "Le Deep Learning (CNN) appliqué à la télédétection permet :",
+      "q": "Le Deep Learning (CNN) appliqué à la télédétection permet de :",
       "opts": [
         "Apprendre des caractéristiques complexes, avec une performance dépendante des données et de la validation",
         "Mesurer la composition chimique du sol, avec une précision indépendante des données d’apprentissage",
         "Augmenter la résolution physique du capteur, avec une performance fixée par l’altitude du satellite",
-        "La suppression complète du besoin de toute donnée d'entraînement annotée par des experts"
+        "Se passer de données d'entraînement annotées par des experts du terrain"
       ],
       "c": 0,
       "e": "Un réseau profond n’est pas systématiquement meilleur qu’un autre classifieur. Il faut une évaluation indépendante adaptée aux classes, aux sites et aux données disponibles."
     },
     {
       "uid": "fr-17-065",
-      "q": "La technique de data fusion SAR-optique est avantageuse car :",
+      "q": "La technique de data fusion SAR-optique est avantageuse car elle exploite :",
       "opts": [
         "Des longueurs d’onde identiques et des géométries de visée semblables",
         "Des images radar en couleurs naturelles, lisibles sans traitement ni étalonnage préalable",
@@ -840,10 +840,10 @@ QDB[17] = {
       "uid": "fr-17-070",
       "q": "Par rapport aux réseaux convolutifs (CNN) classiques, les architectures de type Transformer (ex. Vision Transformer) appliquées à la segmentation sémantique d'images satellites présentent l'intérêt de :",
       "opts": [
-        "Les relations spatiales lointaines modélisées par l’attention",
-        "La limitation à des images en niveaux de gris, sans traitement multispectral",
-        "Les pixels voisins comparés par un filtre de taille fixe",
-        "Les images traitées sans données d’entraînement"
+        "Modéliser des relations spatiales lointaines grâce à l’attention",
+        "Se limiter à des images en niveaux de gris, sans bande spectrale",
+        "Comparer les pixels voisins au moyen d’un filtre de taille fixe",
+        "Traiter les images sans passer par des données d’entraînement"
       ],
       "c": 0,
       "e": "Le mécanisme d'auto-attention des Transformers relie chaque portion de l'image à l'ensemble du contexte global, contrairement au champ récepteur local des convolutions, ce qui améliore la segmentation de structures étendues."

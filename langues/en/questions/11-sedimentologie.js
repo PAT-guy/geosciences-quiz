@@ -7,9 +7,9 @@ QDB_EN[11] = {
       "uid": "en-11-001",
       "q": "Grain size of clastic sediments is classified according to:",
       "opts": [
-        "The Mohs scale, which actually classifies the relative hardness of minerals, not their size",
-        "The Folk classification, based on the quartz, feldspar and lithoclast composition",
-        "The Dunham classification, which describes the texture of carbonate rocks, not clastic ones",
+        "The Mohs scale: talc, gypsum, calcite, then harder minerals",
+        "The Folk classification: quartz, feldspar, then lithoclasts",
+        "The Dunham classification: mudstone, wackestone, then grainstone",
         "The Wentworth scale: clay, silt, sand, then gravel-size material"
       ],
       "c": 3,
@@ -54,8 +54,8 @@ QDB_EN[11] = {
       "opts": [
         "The delta plain, the delta front, and the prodelta",
         "The shoreface, the beach, and the coastal dune",
-        "Continental slope, slope apron, and abyssal plain",
-        "Tidal flat, lagoon, and reef, environments characteristic of a tide-dominated carbonate platform"
+        "The continental slope, the rise, and the abyssal plain",
+        "The tidal flat, the lagoon, and the reef"
       ],
       "c": 0,
       "e": "The prodelta (the most distal zone) receives the finest sediments; the delta front is active; the delta plain is subaerial."
@@ -156,10 +156,10 @@ QDB_EN[11] = {
       "uid": "en-11-006",
       "q": "Turbidites (Bouma sequences) are deposited in:",
       "opts": [
-        "Shallow-water river deltas, where traction transport dominates over turbidity",
+        "Shallow-water deltas, by alternating tidal currents",
         "Deep basins, by turbidity currents from the continental slope",
-        "Coral reefs, built by warm, shallow-water reef-building organisms",
-        "Continental alluvial plains, shaped by the lateral migration of river channels"
+        "Coral reefs, by the growth of reef-building organisms",
+        "Alluvial plains, by the lateral migration of river channels"
       ],
       "c": 1,
       "e": "The Bouma sequence (Ta–Te) describes the graded deposition of a decelerating turbidity current in deep basins."
@@ -171,10 +171,10 @@ QDB_EN[11] = {
       "uid": "en-11-007",
       "q": "Sedimentation rates in deep ocean basins are typically on the order of:",
       "opts": [
-        "About 1 m per 1,000 years (margino-littoral basin)",
-        "About 10 m per 1,000 years (active delta)",
-        "About 1 to 10 cm per 1,000 years (pelagic)",
-        "About 0.001 mm per 1,000 years (abyssal desert)"
+        "About 1 m per 1,000 years",
+        "About 10 m per 1,000 years",
+        "About 1 to 10 cm per 1,000 years",
+        "About 0.001 mm per 1,000 years"
       ],
       "c": 2,
       "e": "Pelagic sedimentation is very slow (~1–10 cm/kyr); deltas can reach 1–10 m/kyr."
@@ -219,7 +219,7 @@ QDB_EN[11] = {
         "The direct precipitation of silica of volcanic origin dissolved in basin waters",
         "The progressive compaction of clays already rich in fine detrital silica",
         "The dissolution and reprecipitation of silica from siliceous tests",
-        "The diagenetic transformation of pre-existing carbonates by silica-calcite substitution"
+        "The high-pressure metamorphic recrystallization of quartz-rich sandstones"
       ],
       "c": 2,
       "e": "The amorphous silica (opal-A) of radiolarians transforms into opal-CT and then into microcrystalline quartz during burial. Detail: The dissolution and reprecipitation of silica from siliceous tests (radiolarians, diatoms)."
@@ -246,10 +246,10 @@ QDB_EN[11] = {
       "uid": "en-11-022",
       "q": "The permeability of a clay-matrix sandstone is strongly reduced because:",
       "opts": [
-        "Late-stage silica cementation, which actually generally increases the total porosity of the sandstone",
-        "Progressive mechanical compaction, which actually increases permeability by tightening the grains",
+        "Well-sorted quartz grains hold the pore throats open and slow the fluids down in the rock",
+        "Open fractures bypass the pores and disperse fluids into the rock",
         "Intergranular clays clog the pore throats despite an apparently adequate total porosity",
-        "The drop in interstitial fluid pressure, which reduces porosity without affecting flow pathways"
+        "Dissolved feldspars widen the pore throats and lower the fluid pressure"
       ],
       "c": 2,
       "e": "Fibrous illite can reduce permeability by several orders of magnitude even with 15–20% total porosity."
@@ -273,7 +273,7 @@ QDB_EN[11] = {
         "A gentle slope on the windward side and a steep slope on the leeward side",
         "A steep slope on the windward side and a gentle slope on the leeward side",
         "Two identical, symmetrical slopes",
-        "Two gentle slopes of equal inclination"
+        "A flat windward side and a gentle slope on the leeward side"
       ],
       "c": 0,
       "e": "Wind erodes and transports sand on the gentle windward slope; sediment accumulates and then avalanches on the steep leeward slope (angle of repose ~30-34°), which progressively causes the dune to migrate."
@@ -326,9 +326,9 @@ QDB_EN[11] = {
       "uid": "en-11-010",
       "q": "Stokes' law describes the settling velocity of a spherical particle by:",
       "opts": [
-        "V = g × r × ρs, a simplified linear relation that ignores fluid viscosity",
-        "V = r × µ / ρf, an incorrect expression mixing radius and viscosity without the gravity term",
-        "V = g × (ρs−ρf) / µ, a relation that omits the dependence on the square of the particle radius",
+        "V = 2r(ρs−ρf) / 9gµ, so settling velocity is proportional to particle radius",
+        "V = 2r²µ / 9g(ρs−ρf), so settling velocity is proportional to fluid viscosity",
+        "V = 2g(ρs−ρf) / 9r²µ, so settling velocity is inversely proportional to the square of the radius",
         "V = 2r²g(ρs−ρf) / 9µ, so settling velocity is proportional to the square of the particle radius"
       ],
       "c": 3,
@@ -342,9 +342,9 @@ QDB_EN[11] = {
       "q": "Eogenetic diagenesis differs from mesogenesis in that:",
       "opts": [
         "Shallow early alteration differs from burial diagenesis",
-        "Mesogenesis is more recent in geological time than eogenesis",
+        "Late alteration that follows uplift to the surface",
         "Deep, hot diagenesis that predates near-surface diagenesis",
-        "Mesogenesis operates precisely at the water-sediment interface, within the first few centimeters"
+        "Diagenesis with partial melting above 600 °C"
       ],
       "c": 0,
       "e": "Eogenesis: 0–2 km, meteoric waters, aragonite → calcite dissolution. Mesogenesis: >2 km, advanced compaction, silica/carbonates."
@@ -431,8 +431,8 @@ QDB_EN[11] = {
       "uid": "en-11-027",
       "q": "Sedimentation in a wave-dominated delta produces:",
       "opts": [
-        "Multiple fan-shaped distributaries, typical of river-dominated deltas",
-        "Tidal deposits organized into tidal sand ridges, characteristic of tide-dominated deltas",
+        "Multiple fan-shaped distributaries bordered by levees advancing far offshore",
+        "Elongate bars perpendicular to the shore separated by flaring channels",
         "Prograding morphologies with shoreface bars and deposits parallel to the shoreline",
         "Deep-water turbidite lobes, fed by channels beyond the continental slope"
       ],
@@ -599,7 +599,7 @@ QDB_EN[11] = {
       "q": "The thermal subsidence of a post-rift passive basin follows:",
       "opts": [
         "A linear law of time, with subsidence progressing at a constant rate over the entire life of the basin",
-        "A decreasing exponential law, dominated by the rapid relaxation of tectonic stresses",
+        "A periodic law, with subsidence reversing at each global sea-level cycle",
         "A logarithmic law, reflecting a progressive slowdown unrelated to crustal cooling",
         "Thermal relaxation toward limiting subsidence, often described by exponential terms"
       ],
@@ -717,7 +717,7 @@ QDB_EN[11] = {
       "opts": [
         "In a coarsening-upward trend, from basal clays to gravel at the top",
         "In a fining-upward trend, from basal gravel to overlying clays",
-        "In a coarsening-upward trend, from basal clays to overlying coarse sand",
+        "In a uniform grain size, with fine sands from base to top",
         "In a regular alternation of sands and gravels, with the same grain size from base to top"
       ],
       "c": 1,
@@ -728,7 +728,7 @@ QDB_EN[11] = {
       "q": "A retrogradational parasequence set in sequence stratigraphy indicates that:",
       "opts": [
         "The rate of accommodation creation exceeds sediment supply, each parasequence stepping back toward the continent",
-        "The rate of sediment supply persistently exceeds the available rate of accommodation creation",
+        "Sediment supply stops and sea level falls, each parasequence stepping down the slope",
         "Accommodation and sediment supply remain rigorously equal and constant throughout time",
         "Sediment supply exceeds the rate of accommodation creation, each parasequence stepping farther into the basin"
       ],
@@ -751,9 +751,9 @@ QDB_EN[11] = {
       "uid": "en-11-064",
       "q": "An angular unconformity differs from a disconformity by:",
       "opts": [
-        "Parallel layers on either side of an erosion surface",
+        "Parallel beds with identical dips on either side of an erosion surface",
         "A clear angle between tilted underlying beds and horizontal overlying beds",
-        "A disconformity that marks an episode of local magmatism and uplift",
+        "A magmatic intrusion emplaced along the surface",
         "Identical fossils on either side of the surface"
       ],
       "c": 1,
@@ -868,10 +868,10 @@ QDB_EN[11] = {
       "lvl": 0,
       "idx": 30,
       "uid": "en-11-031",
-      "q": "The Faint Young Sun Paradox in Precambrian sedimentology states that:",
+      "q": "The Faint Young Sun Paradox in Precambrian sedimentology rests on:",
       "opts": [
-        "The early Sun was actually hotter than today, explaining the presence of liquid water",
-        "Precambrian sedimentary archives simply do not exist prior to 2.5 billion years ago",
+        "Evidence of a hotter early Sun and a dry Earth",
+        "A gap in the sedimentary record at 2.5 Ga",
         "Thick ice under a brighter Sun",
         "Evidence of liquid water under a fainter Sun"
       ],

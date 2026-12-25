@@ -40,7 +40,7 @@ QDB_EN[20] = {
         "Sunglasses",
         "Safety helmet",
         "Wool gloves",
-        "High-visibility vest"
+        "Waterproof gaiters"
       ],
       "c": 1,
       "e": "Rock fragments can fall without warning. A helmet is non-negotiable below any rock face."
@@ -157,9 +157,9 @@ QDB_EN[20] = {
       "uid": "en-20-011",
       "q": "What does the 1:50,000 geological map (BRGM, in France) show?",
       "opts": [
-        "Landforms, their elevation, their vegetation, and their paths",
+        "Landforms, their elevation, their slopes, their vegetation and their footpaths",
         "Outcropping formations, their ages, lithologies and structural relationships",
-        "The detailed topography of the terrain, including contour lines and spot heights",
+        "Cultivated soils, their acidity, moisture and agricultural use",
         "Recorded earthquakes, their date, magnitude, and depth"
       ],
       "c": 1,
@@ -175,7 +175,7 @@ QDB_EN[20] = {
         "The strike and dip of planar structures and the orientation of linear structures",
         "The distance and elevation of survey points, then the length of visible structures",
         "The height and slope of hillsides, then the displacement rate of landslides",
-        "The elevation of the observation point and atmospheric pressure, read from the altimeter dial built into some models"
+        "The elevation of the observation point and the atmospheric pressure of the day"
       ],
       "c": 0,
       "e": "Measuring a plane in geology gives: strike (azimuth of a horizontal line in the plane), dip (angle from horizontal) and dip direction, for example N045/30SE. Detail: The strike and dip of planar structures (beds, faults, veins) and the orientation of linear structures (fold axis, lineation)."
@@ -232,10 +232,10 @@ QDB_EN[20] = {
       "uid": "en-20-016",
       "q": "The macroscopic description of a detrital sedimentary rock must specify:",
       "opts": [
-        "Glassy texture, vesicles, phenocrysts, and columnar jointing",
-        "Silica content (acid/intermediate/basic), alkalis, magma temperature, viscosity and eruption style",
-        "Foliation (slaty/schistose/gneissic), metamorphic grade, index minerals, lineation and visible microfolds",
-        "Grain size (clay/silt/sand/gravel), sorting, grain roundness, cementation, color and visible sedimentary structures"
+        "Glassy texture, vesicles, phenocrysts, columnar jointing, flow banding and color index",
+        "Silica content, alkalis, magma temperature, viscosity and eruption style",
+        "Foliation, metamorphic grade, index minerals, lineation, porphyroblasts and visible microfolds",
+        "Grain size, sorting, grain roundness, cementation, color and visible sedimentary structures"
       ],
       "c": 3,
       "e": "Systematic description enables classification (arkosic sandstone, conglomerate, wacke) and interpretation of the depositional environment; it follows a standardized protocol (Folk, 1954, for sandstones)."
@@ -290,9 +290,9 @@ QDB_EN[20] = {
       "lvl": 0,
       "idx": 19,
       "uid": "en-20-020",
-      "q": "Safety during work in confined spaces (galleries, shafts, underground quarries) requires:",
+      "q": "Safety during work in confined spaces (galleries, shafts, underground quarries) requires workers to:",
       "opts": [
-        "Entering the confined space quickly to limit exposure time, without testing the atmosphere beforehand",
+        "Enter quickly to limit exposure, then test the atmosphere once inside",
         "Set up strong lighting and bring drinks, warm clothing, and a notebook before entry",
         "Check the atmosphere and arrange authorization, supervision and rescue before entry",
         "Wear a dust mask and enter quickly, leaving companions outside"
@@ -372,7 +372,7 @@ QDB_EN[20] = {
         "To prove, if needed, the authenticity of the sample's geographic location",
         "To preserve the structural context visible in place",
         "To satisfy a purely formal requirement expected in the field report",
-        "To measure the sample's exact orientation afterward, in the laboratory"
+        "To estimate the heavy-mineral content of the sample"
       ],
       "c": 1,
       "e": "Once extracted, the structural context and the relationships with neighboring layers are lost, irreplaceable information."
@@ -504,7 +504,7 @@ QDB_EN[20] = {
         "Hardness under the hammer, porosity, fossil content, and grain sorting",
         "Texture, visible minerals, colour index and rock structures",
         "Soil color, vegetation, ground slope, and reaction to dilute acid",
-        "The possible presence of fossils embedded in the matrix, a criterion relevant for sedimentary rocks but unsuited to igneous rocks"
+        "Visible fossils, ripple marks, burrows, and bedding"
       ],
       "c": 1,
       "e": "Macroscopic identification of igneous rocks follows the order: texture → ferromagnesian minerals → feldspars → quartz/feldspathoids → QAPF or TAS classification."
@@ -514,9 +514,9 @@ QDB_EN[20] = {
       "lvl": 1,
       "idx": 14,
       "uid": "en-20-035",
-      "q": "Safety rules for crossing a river in the field require:",
+      "q": "Safety rules for crossing a river in the field require you to:",
       "opts": [
-        "Crossing as quickly as possible in a straight line, without first assessing the depth or speed of the current",
+        "Cross quickly in a straight line, before the current has time to strengthen",
         "Assess current and depth, select a safe crossing and turn back if conditions are unsafe",
         "Cross in a tight group at the narrowest point, where the current is slower",
         "Cross at the outside of a bend, where the water is shallower and the bed is stable"
@@ -561,10 +561,10 @@ QDB_EN[20] = {
       "uid": "en-20-038",
       "q": "What does the hydrochloric acid test (10% HCl) in the field allow you to identify?",
       "opts": [
-        "The full set of minerals in a rock, from the color of the bubbles formed",
+        "Micas, by the color of the bubbles formed along their cleavage planes",
         "Carbonates, with calcite usually reacting more readily than cold dolomite",
-        "Sulfides, recognizable by a characteristic foul-smelling release of hydrogen sulfide gas (H₂S) on contact",
-        "Silicates, through a rapid, effervescent partial dissolution reaction on contact with the acid"
+        "Feldspars, with orthoclase usually bleaching more clearly than albite",
+        "Quartz, with rapid effervescence that is stronger on fine grains"
       ],
       "c": 1,
       "e": "The HCl test is the simplest field test for distinguishing limestone (calcite) from dolostone (dolomite) and for detecting carbonates in mixed rocks (marls, flysch)."
@@ -574,12 +574,12 @@ QDB_EN[20] = {
       "lvl": 1,
       "idx": 18,
       "uid": "en-20-039",
-      "q": "What does geological mapping in vegetated terrain (jungle, dense forest) use?",
+      "q": "How is geological mapping carried out in vegetated terrain (jungle, dense forest)?",
       "opts": [
-        "Interpret natural-color photographs taken above the canopy",
-        "Combine available outcrops with transects and remote-sensing data",
-        "Systematic boreholes drilled every 100 meters along transects, given the absence of natural outcrops",
-        "Extrapolate the geology of a neighboring desert region without ground checks"
+        "By interpreting natural-color photographs taken above the canopy",
+        "By combining available outcrops with transects and remote-sensing data",
+        "By drilling boreholes every 100 meters along transects",
+        "By extrapolating the geology of a neighboring desert region"
       ],
       "c": 1,
       "e": "In covered terrain, airborne LiDAR reveals the topography beneath the vegetation cover (e.g., the discovery of Maya sites in Guatemala); it has become indispensable for regional mapping in tropical areas."
@@ -591,7 +591,7 @@ QDB_EN[20] = {
       "uid": "en-20-040",
       "q": "What do augmented reality (AR) and virtual reality (VR), as applied to field geology, allow?",
       "opts": [
-        "Measure rock chemistry from the headset camera image",
+        "Locate groundwater beneath the outcrop using the headset sensors",
         "Measure the chemical composition of rocks from their on-screen image",
         "Overlay data on a real outcrop or explore a virtual model",
         "Date surfaces of the real outcrop from their filmed color"
@@ -608,10 +608,10 @@ QDB_EN[20] = {
       "uid": "en-20-041",
       "q": "A line crosses two parallel bed boundaries over distance L and makes angle α with the bedding plane. What is the true thickness t?",
       "opts": [
-        "e_true = e_app / cos(dip), with dip being the layer's true angle",
+        "t = L / sin(α)",
         "t = L × sin(α)",
-        "e_true = e_app × cos(α), α = angle between the section line and the true dip",
-        "e_true = e_app × tan(dip), dip being the layer's true angle"
+        "t = L × cos(α)",
+        "t = L × tan(α)"
       ],
       "c": 1,
       "e": "L is the distance between two parallel boundaries measured along the line. Its component normal to bedding is the true thickness."
@@ -625,7 +625,7 @@ QDB_EN[20] = {
       "opts": [
         "An irregular, jagged line (scalloped, saw-tooth contact)",
         "A continuous solid horizontal line (sharp, conformable contact)",
-        "A continuous wavy line (progressive, gradational contact)",
+        "A thick double line (intrusive, magmatic contact)",
         "A thin dotted line (uncertain or inferred contact)"
       ],
       "c": 0,
@@ -654,9 +654,9 @@ QDB_EN[20] = {
       "q": "What elements should be recorded when describing a hydrothermal vein?",
       "opts": [
         "Orientation, thickness, mineralogy, host-rock relationship",
-        "Soil color, vegetation, elevation, distance to the road, weather",
-        "The exact depth and absolute age of emplacement, measured in the field",
-        "Map name, scale, projection, publication date, publisher"
+        "Sorting, grain roundness, bedding, bioturbation",
+        "Plasticity, water content, compactness, cohesion, liquid limit",
+        "Map name, scale, projection, publication date"
       ],
       "c": 0,
       "e": "Veins are pathways for fluids and mineralization. Orientation, thickness and relationships help reconstruct the fluid history."
@@ -758,10 +758,10 @@ QDB_EN[20] = {
       "uid": "en-20-051",
       "q": "Multi-scale structural analysis in field geology integrates data from:",
       "opts": [
-        "Metal prices, global demand, taxation and declared reserves",
+        "Metal grades, tonnage, ore density and processing recovery",
         "Thin sections, outcrops, geological maps and regional geophysical surveys",
-        "Weather stations, rain gauges, soil maps and vegetation surveys",
-        "Herbaria, fossil collections, museum catalogs and bibliographies"
+        "Rainfall, river discharge, groundwater levels, salinity and water temperature",
+        "Pollen, foraminifera, trace fossils and carbon isotopes"
       ],
       "c": 1,
       "e": "Multi-scale consistency is the quality criterion for a structural interpretation: outcrop-scale structures must be compatible with map-scale geometry and regional kinematics."
@@ -771,12 +771,12 @@ QDB_EN[20] = {
       "lvl": 2,
       "idx": 11,
       "uid": "en-20-052",
-      "q": "The emergency protocol during a thunderstorm at altitude in the field requires:",
+      "q": "The emergency protocol during a thunderstorm at altitude in the field requires you to:",
       "opts": [
         "Seek a safe shelter, leave ridges and avoid high points and isolated trees",
-        "Continuing the field survey, since lightning is considered statistically rare in the mountains",
-        "Shelter at the entrance of a cave or under an isolated tree until the storm passes",
-        "Lying flat on the ground, feet together, to minimize the contact surface exposed to a possible direct strike"
+        "Continue the survey, since lightning is considered statistically rare in the mountains",
+        "Take shelter under a rock overhang or at a cave entrance until the storm passes",
+        "Lie flat on the ground, feet together, to reduce the height exposed to lightning"
       ],
       "c": 0,
       "e": "Anticipate thunderstorms and reach an enclosed building or hard-topped vehicle before they arrive. Ridges and isolated trees expose people to lightning. No posture guarantees safety in the open."
@@ -926,9 +926,9 @@ QDB_EN[20] = {
       "q": "How do you read the dip of a plane on a Schmidt (equal-area) stereonet?",
       "opts": [
         "The angle between the great circle and the edge of the net, read along the E-W line after rotation",
-        "Angle between the great circle and the center of the net, read on the N-S line before rotation",
-        "The angle between the plane's great circle and its pole plotted on the net",
-        "The position of the plane's pole along the E-W diameter of the net"
+        "The angle between the great circle and the center of the net, read on the N-S line before rotation",
+        "The angle between two neighboring poles, read along a small circle after rotation",
+        "The angle between the pole and north, read on the edge of the net without rotation"
       ],
       "c": 0,
       "e": "Method: rotate the overlay to align the strike with the N-S axis, then read the angle in from the edge along the E-W axis. Precision ±2–3°."
@@ -986,8 +986,8 @@ QDB_EN[20] = {
       "q": "What does the 'rake' of a fault slickenline measure, and how does it differ from plunge?",
       "opts": [
         "Rake = angle between two neighboring striae; plunge = angle between two faults",
-        "Rake = angle between the fault and north; plunge = angle within the fault plane",
-        "Rake is an angle in the plane; plunge is an inclination below horizontal",
+        "Rake = angle between the fault and north; plunge = angle between striae",
+        "Rake = angle within the fault plane; plunge = inclination below horizontal",
         "Rake = angle specific to normal faults; plunge = angle specific to strike-slip faults"
       ],
       "c": 2,
@@ -1015,10 +1015,10 @@ QDB_EN[20] = {
       "uid": "en-20-068",
       "q": "Which software packages can be used to plot stratigraphic logs?",
       "opts": [
-        "Adobe Illustrator, fitted with in-house-developed geological plugins",
-        "QGIS with a dedicated extension called StratLog for well logs",
+        "Stereonet or OpenStereo, with dip measurements",
+        "PHREEQC or Visual MINTEQ, with water analyses",
         "Strater or LogPlot, with standard LAS formats",
-        "Excel with custom macros to generate the lithology columns"
+        "MODFLOW or FEFLOW, with groundwater levels"
       ],
       "c": 2,
       "e": "Strater and LogPlot generate logs in professional formats (LAS, DLIS) compatible with well-log software. Detail: Strater (Golden Software) or LogPlot (RockWare), standard LAS formats."
@@ -1048,7 +1048,7 @@ QDB_EN[20] = {
         "Date rock surfaces and measure how long they have been exposed to sunlight",
         "Analyze rocks at depth and measure their isotopic composition",
         "Reconstruct outcrops and measure discontinuities and unstable volumes",
-        "Direct detection of aquifers located beneath the scanned outcrops, without resorting to conventional electrical geophysics or boreholes"
+        "Detect aquifers located beneath the scanned outcrops"
       ],
       "c": 2,
       "e": "TLS (Riegl, Faro, Leica) produces dense point clouds (>100 points/cm²) from which automated algorithms extract fracture sets (FACETS, ScanLine): a revolution for field structural geology."
@@ -1137,8 +1137,8 @@ QDB_EN[20] = {
       "opts": [
         "Infer shallow subsurface conditions between outcrops",
         "Date shallow ground between outcrops with isotopic measurements",
-        "Measuring the elemental chemical composition of surface-outcropping rocks, without sampling or laboratory analysis",
-        "Precisely dating the geological formations crossed, using a geophysical method dedicated to surface geochronology"
+        "Measure the chemical composition of rocks at the surface",
+        "Measure the grain size and rounding of buried sediments"
       ],
       "c": 0,
       "e": "Lightweight ERT surveys (ABEM Terrameter, AGT Syscal) are increasingly used ahead of drilling to optimize the placement of works and reduce investigation costs."
@@ -1150,10 +1150,10 @@ QDB_EN[20] = {
       "uid": "en-20-077",
       "q": "What does health management under tropical conditions during geological missions require?",
       "opts": [
-        "Bring a first-aid kit and wait for the first symptoms before consulting a professional",
+        "Bring a first-aid kit and treat symptoms without outside advice until the end of the mission",
         "Wait for the first symptoms before contacting a health professional about the mission's risks",
         "Plan vaccinations and preventive measures with a health professional according to the mission’s risks",
-        "Apply the same preventive measures to each destination, whatever the season or the mission's risks"
+        "Apply the preventive measures of the previous mission to the new destination"
       ],
       "c": 2,
       "e": "Tropical diseases (malaria, dengue, schistosomiasis) are the leading health risk for geologists working in sub-Saharan Africa, Southeast Asia and the Amazon: pre-mission medical preparation is essential."
@@ -1212,9 +1212,9 @@ QDB_EN[20] = {
       "uid": "en-20-081",
       "q": "What is the experimental variogram, and how should it be interpreted?",
       "opts": [
-        "A simple representation of a sample's grain-size distribution",
-        "The maximum depth reached as a function of the number of measurements",
-        "The mean value of the variable as a function of measurement depth",
+        "Distribution of grain sizes as a function of sieve mesh",
+        "Depth of investigation as a function of electrode spacing",
+        "Mean value of the variable as a function of depth",
         "Average variation between pairs of measurements by separation"
       ],
       "c": 3,
@@ -1287,10 +1287,10 @@ QDB_EN[20] = {
       "uid": "en-20-086",
       "q": "Which parameters support the quality of a drone-photogrammetric 3D model?",
       "opts": [
-        "An automatic flight at a fixed altitude, using the camera's default photo resolution",
-        "Overlap ≤20%, single-line flight, drone GPS, processing without control points",
+        "Irregular overlap, hovering flight, digital zoom and photo-by-photo processing",
+        "Single-line flight, compressed photos, low overlap and unchecked positions",
         "Flight height, image overlap, geometry and accurate survey control",
-        "Overlap ≤40%, flight at noon, ten control points, processing without vegetation masking"
+        "Flight against the light, blurred images and moving shadows"
       ],
       "c": 2,
       "e": "Quality also depends on flight height, camera, terrain and validation with independent checkpoints. Ground sampling distance and geometric accuracy are not identical."
@@ -1395,7 +1395,7 @@ QDB_EN[20] = {
         "Numerical simulations of the earthquake and carbon-14 dating",
         "Deep boreholes in the rock mass and triaxial tests in the laboratory",
         "Visual rock-mass classifications combined with Schmidt hammer readings",
-        "Heavy seismic surveys, which in practice cannot be deployed as quickly as simple visual field measurements"
+        "Heavy seismic surveys and heat-flow measurements"
       ],
       "c": 2,
       "e": "In the first 24–72 hours after an event, a Rapid Geotechnical Assessment is needed to prioritize the zones to be evacuated: the Schmidt hammer and visual classifications are the simplest tools; drones and ground radar help when available."

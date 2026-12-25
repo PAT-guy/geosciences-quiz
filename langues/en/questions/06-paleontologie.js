@@ -10,7 +10,7 @@ QDB_EN[6] = {
         "The hierarchical taxonomic classification of living and fossil organisms, from kingdom to species",
         "The processes of preservation of organisms from death to fossilization",
         "The absolute radiochronological dating of fossils by U-Pb on detrital zircon",
-        "Paleoecology and fossil trophic networks, without regard to preservation biases"
+        "The food chains and habitats of organisms at the time they were alive"
       ],
       "c": 1,
       "e": "Taphonomy: the processes (decay, transport, burial, diagenesis) controlling the preservation of organisms."
@@ -22,8 +22,8 @@ QDB_EN[6] = {
       "uid": "en-06-002",
       "q": "Trilobites are characteristic of:",
       "opts": [
-        "The Mesozoic (252-66 Ma), the era of dinosaurs and ammonites",
-        "The Cenozoic (66 Ma to present), the era of modern mammals",
+        "The Mesozoic (252-66 Ma), with a diversity peak in the Jurassic-Cretaceous",
+        "The Precambrian (before 539 Ma), with a diversity peak in the Ediacaran",
         "The Paleozoic (539-252 Ma), with a diversity peak in the Cambrian-Ordovician",
         "The Cenozoic (66-0 Ma), with a diversity peak in the Eocene-Oligocene"
       ],
@@ -200,7 +200,7 @@ QDB_EN[6] = {
       "q": "Mass extinctions of the Phanerozoic are conventionally numbered at:",
       "opts": [
         "3 major extinctions, including the end-Cambrian and the middle Miocene events",
-        "7 major extinctions, two of which are not recognized by the paleontological community",
+        "7 great extinctions, including the middle Eocene and the Pliocene events",
         "5 great extinctions, including the Permian-Triassic and the Cretaceous-Paleogene",
         "12 major extinctions, evenly spaced about every 45 Ma"
       ],
@@ -244,7 +244,7 @@ QDB_EN[6] = {
         "Land plants have existed since the Cambrian (~538.8 Ma), well before vascular plants",
         "Gymnosperms appeared more recently than angiosperms, at the end of the Cretaceous",
         "The first land plants were already trees with complex leaves",
-        "The successive appearance of vascular plants, forests and flowering plants"
+        "Vascular plants, forests and flowering plants appeared successively"
       ],
       "c": 3,
       "e": "Plant evolution profoundly altered Earth's atmosphere (photosynthesis → O₂, decomposition → CO₂) and global biogeochemical cycles."
@@ -375,10 +375,10 @@ QDB_EN[6] = {
       "uid": "en-06-026",
       "q": "Morphological disparity versus taxonomic diversity in paleontology:",
       "opts": [
-        "Are the same measure: both count the number of different species in a fossil assemblage",
+        "Disparity = the number of specimens collected; diversity = the number of known sites",
         "Disparity = the variety of body plans; diversity = the number of taxonomic species",
-        "Diversity measures the variety of body forms (morphospace); disparity counts species",
-        "Two radiometric dating methods based on distinct biological markers"
+        "Disparity = the number of taxonomic species; diversity = the variety of body plans",
+        "Disparity = the age gap between two faunas; diversity = the abundance of specimens"
       ],
       "c": 1,
       "e": "Morphological disparity (form space) ≠ taxonomic diversity (number of species). In the Cambrian, disparity was high but diversity was still low."
@@ -480,9 +480,9 @@ QDB_EN[6] = {
       "uid": "en-06-033",
       "q": "Ammonites are excellent stratigraphic fossils because:",
       "opts": [
-        "They actually have a very long time range, which is poorly discriminating",
+        "They have a very long time range and a stable form",
         "They evolve very rapidly and have a worldwide distribution",
-        "They are rare, which makes them easier to identify in the field",
+        "They are rare and restricted to a few well-known basins",
         "They survive identically in all marine and continental environments"
       ],
       "c": 1,
@@ -498,7 +498,7 @@ QDB_EN[6] = {
         "A combination of factors: body size, geographic range, and ecological specialization",
         "A fixed order of seniority: the groups that appeared first disappear first",
         "An internal aging of lineages: each group has a programmed lifespan",
-        "A matter of color: dark organisms better withstand solar radiation"
+        "An effect of habitat: marine organisms survive better than land organisms"
       ],
       "c": 0,
       "e": "At the K-Pg boundary: birds (theropods) survived, pterosaurs disappeared. Nocturnal mammals survived, large reptiles disappeared; selectivity depends on the nature of the disturbance."
@@ -677,9 +677,9 @@ QDB_EN[6] = {
       "uid": "en-06-046",
       "q": "Molecular paleontology of ancient biomolecules is limited by:",
       "opts": [
-        "The limited availability of fossils suited to this type of molecular analysis",
-        "The uncertain taxonomy of fossil organisms studied at the molecular level",
-        "The high cost of biomolecular analyses applied to fossil samples",
+        "The crystallization of DNA into apatite in buried bones",
+        "The production of new proteins by bone after burial",
+        "The conversion of proteins into clay minerals at death",
         "The rapid degradation of biomolecules over geological time"
       ],
       "c": 3,
@@ -707,10 +707,10 @@ QDB_EN[6] = {
       "uid": "en-06-048",
       "q": "Sclerochronology on fossil fish otoliths allows us to:",
       "opts": [
-        "Date the otolith by ¹⁴C radiochronology on its carbonate, a secondary and rare use",
+        "Reconstruct the absolute age of the bed and its compaction rate via the K/Ar ratio",
         "Reconstruct individual growth, age at death, and seasonal paleotemperature via δ¹⁸O",
         "Measure the water depth at which the fossil fish lived",
-        "Determine the diet, the color of the fish, and annual salinity via δ¹³C"
+        "Reconstruct burial depth, thermal maturity, and reservoir quality via reflectance"
       ],
       "c": 1,
       "e": "Otoliths (CaCO₃, aragonite): daily and annual growth increments → individual age. δ¹⁸O of the layers → seasonal water temperature."
@@ -746,7 +746,7 @@ QDB_EN[6] = {
       "uid": "en-06-051",
       "q": "Bayesian phylogenetics (MrBayes, BEAST) improves upon cladistic phylogenetics by:",
       "opts": [
-        "It is generally considered less accurate than the parsimony method",
+        "Reducing the data to a distance matrix and leaving out fossils",
         "Ranking species by overall similarity and average size",
         "Removing the character evolution model and computing an unrooted tree",
         "The integration of tree uncertainty and temporal calibration by dated fossils"
@@ -1015,9 +1015,9 @@ QDB_EN[6] = {
       "uid": "en-06-069",
       "q": "Molecular paleontology (paleoproteomics) extends analyses to:",
       "opts": [
-        "The DNA of all Paleozoic fossils, despite their very great age",
+        "Fragments of Paleozoic DNA, despite their very great age",
         "Complete DNA sequences, preserved for up to ~200 Ma",
-        "The lipid biomarkers of marine organisms deposited during the Jurassic",
+        "Marine lipids from the Jurassic, less durable than DNA",
         "Fossilized proteins, more durable over time than DNA"
       ],
       "c": 3,
@@ -1031,9 +1031,9 @@ QDB_EN[6] = {
       "q": "The concept of Lagerstätte preservation shows that our knowledge of past biodiversity depends on:",
       "opts": [
         "Exceptional preservation reveals organisms normally absent from the fossil record",
-        "Thousands of ordinary deposits uniformly distributed across the world",
-        "The repetition of the same common species in most coastal deposits",
-        "The size of museums and the number of active paleontologists in each country"
+        "Exceptional preservation reveals the growth rate of carbonate reefs in modern seas",
+        "The same common species are repeated in most coastal deposits",
+        "Exceptional preservation reveals the depth at which the host rock was buried"
       ],
       "c": 0,
       "e": "Without Lagerstätten (Burgess Shale, Chengjiang, Mazon Creek, Messel, Monte San Giorgio), our knowledge of Cambrian, Carboniferous, and Eocene biodiversity would be radically impoverished."
@@ -1089,7 +1089,7 @@ QDB_EN[6] = {
         "Organism size, which grows with sea level",
         "Sampling effort, linked to the available rock volume",
         "Evolutionary rate, constant from stage to stage",
-        "The present latitude of the museums holding the fossils"
+        "Species lifespan, longer in deep water"
       ],
       "c": 1,
       "e": "The more rock is accessible, the more species are found. Rarefaction or equal-coverage sampling allows fairer comparison between stages."

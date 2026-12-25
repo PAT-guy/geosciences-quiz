@@ -141,7 +141,7 @@ QDB[3] = {
         "Mesurer la résistivité électrique Rt des formations par outil d'induction ou de latérolog",
         "Déterminer la porosité totale et identifier les zones à gaz grâce à l'effet de croisement neutron-densité",
         "Mesurer la température de la formation à l'aide d'un thermomètre à mémoire descendu au câble",
-        "Identifier les failles et fractures ouvertes grâce à l'imagerie de résistivité microélectrique"
+        "Identifier les failles et les fractures ouvertes grâce à l'imagerie de résistivité des parois du puits"
       ],
       "c": 1,
       "e": "Les logs neutron et densité combinés donnent la porosité totale. En présence de gaz, la porosité neutron chute sous la porosité densité : c'est l'effet « gas crossover », signature caractéristique des réservoirs à gaz."
@@ -162,7 +162,7 @@ QDB[3] = {
       "uid": "fr-03-014",
       "q": "La complétion open hole gravel pack est utilisée pour :",
       "opts": [
-        "Les puits en roche dure et consolidée, où le risque de production de sable est négligeable",
+        "Les réservoirs très consolidés afin d’augmenter la vitesse de forage dans le puits",
         "Les réservoirs très compacts afin d’accroître la longueur des fractures hydrauliques",
         "Les réservoirs à gaz acide afin de protéger le tubage contre la corrosion",
         "Les réservoirs non-consolidés afin de prévenir la production de sable dans le puits"
@@ -225,7 +225,7 @@ QDB[3] = {
         "Le rapport du volume de gaz libre au volume d’eau, mesurés aux conditions du réservoir",
         "Le rapport de la densité de l’huile à celle de l’eau, aux conditions de surface",
         "Le rapport entre volume d’huile en réservoir et volume d’huile aux conditions de référence",
-        "Variable mais généralement < 0,9 : c'est le FVF de l'eau de formation"
+        "Le rapport entre volume de pores et volume total de roche au réservoir"
       ],
       "c": 2,
       "e": "Bo dépend de la pression, de la température et du gaz dissous. Une valeur supérieure à 1 est fréquente, mais ne constitue pas sa définition."
@@ -248,10 +248,10 @@ QDB[3] = {
       "uid": "fr-03-021",
       "q": "L'équation de Darcy radiale en régime permanent est :",
       "opts": [
-        "Q = π×r²×φ×ΔP : formule géométrique incorrecte sans viscosité ni gradient de pression radial",
-        "Q = k×A×dP/dL/μ : loi de Darcy linéaire 1D (laboratoire), non la formule radiale pour un puits",
+        "Q = (2πkh×ln(re/rw))/(μ×ΔP) : Darcy radiale, débit inversement proportionnel à ΔP",
+        "Q = (k×A×ΔP)/(μ×L) : Darcy linéaire, échantillon de laboratoire",
         "Q = (2πkh×ΔP)/(μ×ln(re/rw)) : Darcy radiale, régime permanent, puits vertical",
-        "Q = k×h×ΔP : formule dimensionnellement incorrecte (manque la viscosité μ et la longueur de flux L)"
+        "Q = (2πμh×ΔP)/(k×ln(re/rw)) : Darcy radiale, débit inverse de k"
       ],
       "c": 2,
       "e": "Darcy radial : Q = (2πkh×(Pe-Pw))/(μ×[ln(re/rw)+S]). Skin S>0 = dommage, S<0 = amélioration."
@@ -272,9 +272,9 @@ QDB[3] = {
       "uid": "fr-03-023",
       "q": "La méthode d'Arps pour le déclin de production : b=0 donne :",
       "opts": [
-        "Déclin hyperbolique (0 < b < 1), courbure variable entre l'exponentiel et l'harmonique",
-        "Déclin harmonique (b=1), le plus lent des trois régimes de déclin d'Arps",
-        "Déclin linéaire, non prévu par le modèle d'Arps qui suppose une décroissance en loi de puissance",
+        "Déclin hyperbolique (q=qi/(1+bDt)^(1/b)), le régime intermédiaire des trois cas",
+        "Déclin harmonique (q=qi/(1+Dt)), le régime le plus lent des trois cas d'Arps",
+        "Déclin linéaire (q=qi×(1-Dt)), un régime où le débit s'annule au temps 1/D",
         "Déclin exponentiel (q=qi×exp(-Dt)), le régime le plus rapide des trois cas d'Arps"
       ],
       "c": 3,
@@ -286,8 +286,8 @@ QDB[3] = {
       "opts": [
         "L’analyse de la porosité et l’application de la loi d’Archie",
         "L'analyse des contraintes in situ et l'application de critères de rupture",
-        "La viscosité de la boue, qui conditionne le transport des cuttings mais pas la stabilité mécanique",
-        "Le débit de circulation de la boue en surface, mesuré au niveau des pompes"
+        "L’analyse des déblais remontés et la mesure de leur vitesse de remontée",
+        "La mesure du débit de boue et l’application de la loi de Darcy"
       ],
       "c": 1,
       "e": "L'analyse des contraintes in situ et des critères de rupture (Mohr-Coulomb) définit la « mud weight window » : la fenêtre de densité de boue comprise entre P_min (risque d'effondrement ou de venue) et P_max (risque de fracturation induite)."
@@ -308,9 +308,9 @@ QDB[3] = {
       "uid": "fr-03-026",
       "q": "Les réserves prouvées (1P) correspondent à :",
       "opts": [
-        "P50, la valeur médiane utilisée pour les réserves probables (2P)",
-        "Toutes les ressources en place, y compris la fraction jugée non récupérable économiquement",
-        "P10, la valeur optimiste utilisée pour les réserves possibles (3P)",
+        "P50 : 50% de probabilité que les réserves soient au moins égales à cette valeur",
+        "P90 : 90% de probabilité que les réserves soient inférieures à cette valeur",
+        "P10 : 10% de probabilité que les réserves soient au moins égales à cette valeur",
         "P90 : 90% de probabilité que les réserves soient au moins égales à cette valeur"
       ],
       "c": 3,
@@ -356,10 +356,10 @@ QDB[3] = {
       "uid": "fr-03-030",
       "q": "La récupération primaire par solutiongasdrive donne typiquement :",
       "opts": [
-        "60-80% : typique d'un gisement de gaz sous expansion élastique pure avec aquifère fort",
-        "40-60% : typique d'un waterflooding très efficace dans un réservoir homogène bien balayé",
-        "1-3% : typique des huiles très lourdes (bitumes, 8-14°API) sans stimulation thermique",
-        "5-15% : récupération primaire typique par dépressurisation et gaz en solution"
+        "De 60 à 80 % de l’huile en place",
+        "De 40 à 60 % de l’huile en place",
+        "Moins de 1 % de l’huile en place",
+        "De 5 à 15 % de l’huile en place"
       ],
       "c": 3,
       "e": "Solutiongasdrive seul : FR=5-15% pour les huiles moyennement visqueuses. D'où l'importance du maintien de pression."
@@ -504,7 +504,7 @@ QDB[3] = {
       "uid": "fr-03-042",
       "q": "Le processus CBM (Coalbed Methane) diffère des réservoirs conventionnels car :",
       "opts": [
-        "Le gaz est présent sous forme libre dans les pores de la matrice, comme un réservoir conventionnel",
+        "Le méthane reste libre dans de grands pores, sous une couverture d’argile étanche",
         "Le méthane reste adsorbé sur la surface interne du charbon, plutôt que libre dans les pores",
         "Le méthane est dissous dans une huile lourde, plutôt que présent dans les pores",
         "Le méthane forme des hydrates solides, stables à la température du gisement"
@@ -519,7 +519,7 @@ QDB[3] = {
         "Produisant à débit maximal dès la première année, puis en fermant les puits",
         "Forant le plus grand nombre possible de puits dès la première année",
         "Adaptant les puits et le calendrier aux contraintes techniques et économiques",
-        "En minimisant volontairement l'estimation du STOIIP pour réduire les investissements engagés"
+        "Minimisant l'estimation du STOIIP pour réduire les investissements engagés"
       ],
       "c": 2,
       "e": "Optimisation multi-objectif : maximiser VPN sous contraintes techniques (GOR, WOR, P_réservoir) et économiques (CAPEX, OPEX, prix HC)."
@@ -600,7 +600,7 @@ QDB[3] = {
       "uid": "fr-03-050",
       "q": "Le forage à pression contrôlée (MPD, Managed Pressure Drilling) est privilégié quand :",
       "opts": [
-        "La fenêtre entre pression de pore et pression de fracturation est large, sans risque de kick ni de pertes",
+        "La pression de pore et la pression de fracturation sont très éloignées",
         "La pression de pore et la pression de fracturation sont proches",
         "Le puits est vertical et peu profond, sans contrainte de pression particulière",
         "La pression de pore et la température sont très faibles"
