@@ -1019,3 +1019,75 @@ test('Le tableau de bord regroupe les erreurs par notion et propose un quiz cibl
   assert.equal(await page.evaluate(() => state.cur.qs[0].uid), 'fr-01-088');
   assert.ok(await page.evaluate(() => state.cur.qs.length > 1));
 });
+
+describe('chargement en deux temps', () => {
+  // L'accueil sans le lot « suite » : les fichiers de questions restent en attente.
+  async function slowHome(t, saved) {
+    const context = await browser.newContext({ serviceWorkers: 'block' });
+    context.setDefaultTimeout(10000);
+    t.after(() => context.close());
+    const page = await context.newPage();
+    const crashes = [];
+    page.on('pageerror', (error) => crashes.push(error.message));
+    const held = [];
+    let answer = null;
+    await page.route('**/data/questions/*.js', (route) => (answer ? answer(route) : held.push(route)));
+    if (saved) await page.addInitScript((data) => localStorage.setItem('geo_state', data), JSON.stringify(saved));
+    await page.goto(site, { waitUntil: 'domcontentloaded' });
+    await page.getByText('10 questions', { exact: true }).waitFor();
+    const release = (action) => {
+      answer = action;
+      return Promise.all(held.splice(0).map(action));
+    };
+    return { page, crashes, release };
+  }
+
+  test('un clic avant l\'arrivée des questions est exécuté ensuite', async (t) => {
+    const { page, crashes, release } = await slowHome(t);
+    assert.equal((await page.locator('#hero-n-q').textContent()).replace(/\s/g, ''), '1810');
+    await page.locator('.hero-cta-micro').click();
+    await page.locator('#suite-wait').waitFor();
+    await release((route) => route.continue());
+    await page.locator('#opts').waitFor();
+    assert.equal(await page.locator('#suite-wait').isVisible(), false);
+    assert.deepEqual(crashes, []);
+  });
+
+  test('revenir à l\'accueil annule le clic en attente', async (t) => {
+    const { page, crashes, release } = await slowHome(t);
+    await page.evaluate(() => { startTheme(3); go('home'); });
+    await release((route) => route.continue());
+    await page.waitForFunction(() => suiteOpen);
+    await page.locator('#suite-wait').waitFor({ state: 'hidden' });
+    assert.equal(await page.locator('#s-home').isVisible(), true);
+    assert.deepEqual(crashes, []);
+  });
+
+  test('une coupure propose de réessayer', async (t) => {
+    const { page, crashes, release } = await slowHome(t);
+    await page.locator('.hero-cta-micro').click();
+    await release((route) => route.abort());
+    const retry = page.locator('#suite-wait button');
+    await retry.waitFor();
+    await release((route) => route.continue());
+    await retry.click();
+    await page.locator('#opts').waitFor();
+    assert.deepEqual(crashes, []);
+  });
+
+  test('l\'historique enregistré avant l\'arrivée des questions est conservé', async (t) => {
+    const error = (uid) => ({ uid, wrongText: 'réponse choisie', tid: 0, lvl: 0, ts: 1, n: 2 });
+    const { page, crashes, release } = await slowHome(t, { errors: [error('fr-00-001'), error('en-00-001')] });
+    const uids = () => page.evaluate(() => {
+      save();
+      return JSON.parse(localStorage.getItem('geo_state')).errors.map((e) => `${e.uid} ${e.n} ${e.wrongText}`).sort();
+    });
+    const expected = ['en-00-001 2 réponse choisie', 'fr-00-001 2 réponse choisie'];
+    assert.deepEqual(await uids(), expected);
+    await release((route) => route.continue());
+    await page.waitForFunction(() => suiteOpen);
+    assert.deepEqual(await uids(), expected);
+    assert.equal(await page.evaluate(() => state.errors.find((e) => e.uid === 'fr-00-001').opts.length), 4);
+    assert.deepEqual(crashes, []);
+  });
+});

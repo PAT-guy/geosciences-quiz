@@ -2550,7 +2550,11 @@ select, input:not([type="checkbox"], [type="radio"], [type="range"]), .gloss-sea
 .sis-steps b::before { content: counter(sis) ". "; }
 .sis-steps span { font-size: .87rem; color: var(--muted); line-height: 1.55; }
 
-#maj {
+.suite-wait[hidden] {
+  display: none;
+}
+#maj,
+.suite-wait {
   position: fixed;
   left: 50%;
   bottom: calc(16px + env(safe-area-inset-bottom));

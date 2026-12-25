@@ -219,7 +219,7 @@ export function checkProject() {
     if (!scripts.includes(file)) throw Error(`${file}: non chargé dans index.html`);
     vm.runInContext(read(file), exercises, { filename: file, timeout: 1000 });
   }
-  vm.runInContext('addExercises(EXERCICES, "en", QDB_EN)', exercises);
+  vm.runInContext('addExercises(EXERCICES, "fr", QDB); addExercises(EXERCICES, "en", QDB_EN)', exercises);
   const figures = vm.runInContext('Object.keys(FIGURES)', exercises);
   const result = validateBanks(banks, themeIds, levelIds, { minimum: MIN_PER_LEVEL, figures: Array.from(figures) });
   for (const [language, folder, suffix] of [['fr', 'data', ''], ['en', 'langues/en', '_EN']]) {
@@ -233,6 +233,12 @@ export function checkProject() {
       const count = result.cues[language][cue];
       if (count > limit) result.errors.push(`${language}: indice de forme « ${cue} » en hausse (${count}, plafond ${limit})`);
     }
+  }
+  // Nombres écrits dans la page, affichés avant l'arrivée des questions.
+  const careers = vm.runInNewContext(read('data/careers.js') + '\nCAREERS.length', {}, { timeout: 1000 });
+  for (const [id, expected] of [['hero-n-q', result.counts.fr], ['hero-n-m', careers], ['home-careers-count', careers]]) {
+    const shown = html.match(new RegExp(`id="${id}">([\\d\\s]+)<`))?.[1].replace(/\s/g, '');
+    if (shown !== String(expected)) result.errors.push(`index.html: ${id} affiche ${shown} au lieu de ${expected}`);
   }
   if (result.errors.length) throw Error(result.errors.join('\n'));
   // iOS n'affiche ni une icône SVG ni une icône transparente.

@@ -20,6 +20,7 @@ function toggleTheme() {
   applyTheme(cur === "dark" ? "light" : "dark");
 }
 document.addEventListener("DOMContentLoaded", () => {
+  gateSuite();
   load();
   try {
     var savedTheme = localStorage.getItem("theme");
@@ -44,13 +45,8 @@ document.addEventListener("DOMContentLoaded", () => {
       }, 0);
     }
   } catch (e) {}
-  try {
-    for (const id of ["home-careers-count", "careers-count", "ia-metiers-count"])
-      document.getElementById(id).textContent = CAREERS.length;
-    for (const id of ["ia-orientation-count", "orientation-count"])
-      document.getElementById(id).textContent = CAREER_QUIZ_V2.questions.length;
-  } catch (e) {}
   go("home");
+  openSuite().catch((error) => console.warn("Questions non chargées :", error));
   setTimeout(() => {
     window._navFocusEnabled = true;
   }, 0);

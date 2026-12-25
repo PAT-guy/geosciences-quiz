@@ -38,7 +38,6 @@ function addExercises(exercises, lang, bank) {
     bank[tid][lvl].push(entry);
   }
 }
-if (typeof EXERCICES !== "undefined") addExercises(EXERCICES, "fr", QDB);
 
 function exerciseKind(q) {
   return q.type || (q.fig ? "image" : "qcm");

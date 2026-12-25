@@ -260,33 +260,21 @@ function renderAbout() {
     el.textContent = counts[el.dataset.count].toLocaleString(en ? "en-US" : "fr-FR");
   document.getElementById("about-themes").textContent = THEMES.map((t) => t.name).join(" · ");
 }
+// Nombres affichés sur l'accueil. Avant le chargement du lot « suite », la page
+// garde ceux de index.html, que scripts/check.mjs compare aux données.
+function updateContentCounts() {
+  if (!packReady("suite")) return;
+  const set = (id, value) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = value;
+  };
+  set("hero-n-q", questionList(QDB).length.toLocaleString(state.lang === "en" ? "en-US" : "fr-FR"));
+  for (const id of ["hero-n-m", "home-careers-count", "careers-count", "ia-metiers-count"]) set(id, CAREERS.length);
+  for (const id of ["ia-orientation-count", "orientation-count"]) set(id, CAREER_QUIZ_V2.questions.length);
+  set("glossary-count-home", GLOSSARY.length);
+}
 function buildHome() {
-  // Mise à jour compteurs hero
-  (function () {
-    var qEl = document.getElementById("hero-n-q");
-    var mEl = document.getElementById("hero-n-m");
-    if (qEl) {
-      var total = 0;
-      if (typeof QDB !== "undefined") {
-        Object.keys(QDB).forEach(function (k) {
-          Object.keys(QDB[k]).forEach(function (l) {
-            total += QDB[k][l].length;
-          });
-        });
-      }
-      qEl.textContent =
-        total > 0
-          ? total.toLocaleString(state.lang === "en" ? "en-US" : "fr-FR")
-          : "1 810";
-    }
-    if (mEl && typeof CAREERS !== "undefined") {
-      mEl.textContent = CAREERS.length;
-    }
-    var gEl = document.getElementById("glossary-count-home");
-    if (gEl && typeof GLOSSARY !== "undefined") {
-      gEl.textContent = GLOSSARY.length;
-    }
-  })();
+  updateContentCounts();
   buildThemeGrid("themes-grid");
   renderStreakRiskBanner();
   renderGoalWidget();

@@ -3,6 +3,7 @@
 // remplace par leur contenu : le lot est alors déjà présent.
 const packLoads = {};
 const packInit = {
+  suite: () => addExercises(EXERCICES, "fr", QDB),
   en: () => addExercises(EXERCICES, "en", QDB_EN),
 };
 const packStarted = new Set();
@@ -22,6 +23,8 @@ function loadPack(name) {
         new Promise((resolve, reject) => {
           const script = document.createElement("script");
           script.src = node.dataset.src;
+          // Exécuter dans l'ordre de index.html, quel que soit l'ordre d'arrivée.
+          script.async = false;
           script.onload = () => {
             // Retirée une fois lue : une nouvelle tentative ne reprend que le reste.
             node.remove();
@@ -77,4 +80,69 @@ function withPack(name, box, show) {
       wait.append(retry);
     },
   );
+}
+
+// Lot « suite » : les questions, les données et les sections autres que l'accueil.
+// L'accueil s'affiche sans l'attendre ; il est demandé aussitôt après. Une action
+// lancée avant son arrivée est exécutée dès qu'il est prêt.
+let suiteOpen = false;
+let suiteLoad = null;
+let suiteAction = null;
+function openSuite() {
+  suiteLoad ??= loadPack("suite")
+    .then(() => {
+      suiteOpen = true;
+      if (historyPending) restoreQuestionHistory();
+      updateContentCounts();
+      renderResume();
+    })
+    .catch((error) => {
+      suiteLoad = null;
+      throw error;
+    });
+  return suiteLoad;
+}
+function whenSuite(action) {
+  suiteAction = action;
+  const bar = document.getElementById("suite-wait");
+  const text = bar.firstElementChild;
+  const retry = bar.lastElementChild;
+  // La langue enregistrée n'est appliquée qu'une fois le lot anglais chargé.
+  let en = state.lang === "en";
+  try {
+    en = en || localStorage.getItem("lang") === "en";
+  } catch (e) {}
+  retry.hidden = true;
+  text.textContent = en ? "Loading questions…" : "Chargement des questions…";
+  bar.hidden = false;
+  openSuite().then(
+    () => {
+      bar.hidden = true;
+      const run = suiteAction;
+      suiteAction = null;
+      run?.();
+    },
+    () => {
+      text.textContent = en
+        ? "The questions could not be downloaded. Check your connection."
+        : "Les questions n'ont pas pu être téléchargées. Vérifiez votre connexion.";
+      retry.textContent = en ? "Try again" : "Réessayer";
+      retry.onclick = () => whenSuite(suiteAction);
+      retry.hidden = false;
+    },
+  );
+}
+// Points d'entrée accessibles depuis l'accueil, le menu ou l'en-tête.
+function gateSuite() {
+  for (const name of ["go", "startTheme", "startSession", "resumeLast", "startSurprise", "startMicroQuiz", "setLanguage", "toggleLanguage"]) {
+    const original = window[name];
+    window[name] = (...args) => {
+      // Revenir à l'accueil annule l'action en attente.
+      if (!suiteOpen && name === "go" && args[0] === "home") {
+        suiteAction = null;
+        return original(...args);
+      }
+      return suiteOpen ? original(...args) : whenSuite(() => original(...args));
+    };
+  }
 }
