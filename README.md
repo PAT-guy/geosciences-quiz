@@ -11,7 +11,7 @@ Ouvrir index.html avec ses dossiers voisins ou lancer `python3 -m http.server 80
 - `js/figures.js` dessine les figures en SVG. Ce sont des schémas, pas des photographies.
 - `data/` et `langues/en/` regroupent les autres ressources. Conserver les identifiants de thème pour la progression existante.
 - `js/` contient les fonctionnalités. Les scripts classiques sont chargés dans l'ordre indiqué par index.html.
-- Les fichiers anglais, les cours, les fiches et la carte ne sont téléchargés qu'à la demande. index.html les déclare avec `data-pack` (nom du lot) et `data-src` ; `js/chargement.js` les lit au premier besoin. Un nouveau fichier anglais doit être déclaré de la même façon. Le service worker met tout en cache après la première visite, pour l'usage hors ligne.
+- Les fichiers anglais, les cours, les fiches et la carte ne sont téléchargés qu'à la demande. index.html les déclare avec `data-pack` (nom du lot) et `data-src` ; `js/chargement.js` les lit au premier besoin. Un nouveau fichier anglais doit être déclaré de la même façon. Le lot `suite` réunit les questions, les données et les sections autres que l'accueil : il est téléchargé juste après l'affichage de l'accueil, et `gateSuite()` met en attente les actions lancées avant son arrivée. Le service worker met tout en cache après la première visite, pour l'usage hors ligne.
 - `js/niveau.js` gère le niveau d'études choisi et regroupe les erreurs par section du cours (« Notions à revoir »).
 - `images/partage.png` est l'image d'aperçu affichée quand on partage le lien du site.
 - `icones/` contient les icônes PNG de l'application. iOS n'accepte pas le SVG.

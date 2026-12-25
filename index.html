@@ -108,6 +108,7 @@
   <button class="btn-s" id="save-notice-action"></button>
   <button class="btn-s" id="save-notice-close"></button>
 </div>
+<div id="suite-wait" class="suite-wait" role="status" hidden><span></span><button type="button" class="btn-s" hidden></button></div>
 <dialog id="course-dialog" class="course-dialog" aria-labelledby="course-title">
   <h3 id="course-title"></h3>
   <div id="course-body" class="fiche-body open" tabindex="0"></div>
@@ -170,10 +171,10 @@
       <h1 class="hero-title">Révis<em>Terre</em></h1>
       <p class="hero-sub">L'outil de révision complet pour les géosciences, à UniLaSalle Beauvais.<br>Quiz, fiches de cours, stratigraphie, métiers et plus.</p>
       <div class="hero-stats-row">
-        <div class="hero-stat"><span class="hero-stat-n" id="hero-n-q">–</span><span class="hero-stat-l">Questions</span></div>
+        <div class="hero-stat"><span class="hero-stat-n" id="hero-n-q">1 810</span><span class="hero-stat-l">Questions</span></div>
         <div class="hero-stat"><span class="hero-stat-n">22</span><span class="hero-stat-l">Thèmes</span></div>
         <div class="hero-stat"><span class="hero-stat-n">5</span><span class="hero-stat-l">Niveaux</span></div>
-        <div class="hero-stat"><span class="hero-stat-n" id="hero-n-m">–</span><span class="hero-stat-l">Métiers</span></div>
+        <div class="hero-stat"><span class="hero-stat-n" id="hero-n-m">149</span><span class="hero-stat-l">Métiers</span></div>
       </div>
       <button class="hero-cta-micro" onclick="startMicroQuiz()" title="3 questions piochées au hasard dans tous les thèmes"><svg class="ico" aria-hidden="true"><use href="#i-express"/></svg> 3 questions, 30 secondes</button>
     </div>
@@ -632,47 +633,47 @@
 </div></div><!-- /.app-shell -->
 <script src="js/icones.js"></script>
 <script src="data/themes.js"></script>
-<script src="data/questions/00-mineralogie.js"></script>
-<script src="data/questions/01-petrologie.js"></script>
-<script src="data/questions/02-geologie-petroliere.js"></script>
-<script src="data/questions/03-ingenierie-petroliere.js"></script>
-<script src="data/questions/04-stratigraphie.js"></script>
-<script src="data/questions/05-hydrogeologie.js"></script>
-<script src="data/questions/06-paleontologie.js"></script>
-<script src="data/questions/07-reservoirs.js"></script>
-<script src="data/questions/08-geophysique.js"></script>
-<script src="data/questions/09-mines.js"></script>
-<script src="data/questions/10-structures.js"></script>
-<script src="data/questions/11-sedimentologie.js"></script>
-<script src="data/questions/12-ressources.js"></script>
-<script src="data/questions/13-geotechnique.js"></script>
-<script src="data/questions/14-marine.js"></script>
-<script src="data/questions/15-risques.js"></script>
-<script src="data/questions/16-geochimie.js"></script>
-<script src="data/questions/17-sig.js"></script>
-<script src="data/questions/18-paleoclimatologie.js"></script>
-<script src="data/questions/19-planetologie.js"></script>
-<script src="data/questions/20-terrain.js"></script>
-<script src="data/questions/21-histoire.js"></script>
-<script src="data/glossary.js"></script>
-<script src="data/minerals.js"></script>
-<script src="data/strat.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/00-mineralogie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/01-petrologie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/02-geologie-petroliere.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/03-ingenierie-petroliere.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/04-stratigraphie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/05-hydrogeologie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/06-paleontologie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/07-reservoirs.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/08-geophysique.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/09-mines.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/10-structures.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/11-sedimentologie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/12-ressources.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/13-geotechnique.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/14-marine.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/15-risques.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/16-geochimie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/17-sig.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/18-paleoclimatologie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/19-planetologie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/20-terrain.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/questions/21-histoire.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/glossary.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/minerals.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/strat.js"></script>
 <script type="text/plain" data-pack="fiches-fr" data-src="data/fiches.js"></script>
 <script type="text/plain" data-pack="fiches-fr" data-src="data/fiches_v2.js"></script>
 <script type="text/plain" data-pack="fiches-fr" data-src="data/liens_cours.js"></script>
-<script src="data/careers.js"></script>
-<script src="data/metiers_liens.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/careers.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/metiers_liens.js"></script>
 <script type="text/plain" data-pack="cours-fr" data-src="data/courses.js"></script>
-<script src="data/rocks.js"></script>
-<script src="data/fossils.js"></script>
-<script src="data/history.js"></script>
-<script src="data/biblio.js"></script>
-<script src="data/links.js"></script>
-<script src="data/assoc.js"></script>
-<script src="data/terrain.js"></script>
-<script src="data/economy.js"></script>
-<script src="data/salaires.js"></script>
-<script src="data/jeux.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/rocks.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/fossils.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/history.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/biblio.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/links.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/assoc.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/terrain.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/economy.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/salaires.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/jeux.js"></script>
 <script type="text/plain" data-pack="en" data-src="langues/en/ui_dict.js"></script>
 <script type="text/plain" data-pack="en" data-src="langues/en/gisements.js"></script>
 <script type="text/plain" data-pack="en" data-src="langues/en/themes.js"></script>
@@ -717,8 +718,8 @@
 <script type="text/plain" data-pack="en" data-src="langues/en/questions/19-planetologie.js"></script>
 <script type="text/plain" data-pack="en" data-src="langues/en/questions/20-terrain.js"></script>
 <script type="text/plain" data-pack="en" data-src="langues/en/questions/21-histoire.js"></script>
-<script src="data/exercices.js"></script>
-<script src="js/figures.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/exercices.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/figures.js"></script>
 <script src="js/formats.js"></script>
 <script src="js/chargement.js"></script>
 <script src="js/questions.js"></script>
@@ -731,31 +732,31 @@
 <script src="js/defi.js"></script>
 <script src="js/reprise.js"></script>
 <script src="js/revision.js"></script>
-<script src="data/pratique.js"></script>
-<script src="js/schemas.js"></script>
-<script src="js/schemas_cours.js"></script>
-<script src="js/roches_dessins.js"></script>
-<script src="js/cours.js"></script>
-<script src="js/flashcards.js"></script>
-<script src="js/glossaire.js"></script>
+<script type="text/plain" data-pack="suite" data-src="data/pratique.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/schemas.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/schemas_cours.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/roches_dessins.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/cours.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/flashcards.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/glossaire.js"></script>
 <script src="js/niveau.js"></script>
 <script src="js/progression.js"></script>
 <script src="js/app.js"></script>
-<script src="js/mineraux.js"></script>
-<script src="js/stratigraphie.js"></script>
-<script src="js/orientation.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/mineraux.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/stratigraphie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/orientation.js"></script>
 <script src="js/modules.js"></script>
-<script src="js/jeux.js"></script>
-<script src="js/economie.js"></script>
-<script src="js/metiers.js"></script>
-<script src="js/atlas.js"></script>
-<script src="js/collections.js"></script>
-<script src="js/outils.js"></script>
-<script src="js/sismique.js"></script>
-<script src="js/bibliographie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/jeux.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/economie.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/metiers.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/atlas.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/collections.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/outils.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/sismique.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/bibliographie.js"></script>
 <script type="text/plain" data-pack="carte" data-src="js/carte.js"></script>
-<script src="js/ressources.js"></script>
-<script src="js/profil.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/ressources.js"></script>
+<script type="text/plain" data-pack="suite" data-src="js/profil.js"></script>
 <script src="js/interface.js"></script>
 <script src="js/traduction.js"></script>
 </body>

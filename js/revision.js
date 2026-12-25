@@ -130,7 +130,12 @@ function historyNeedsEnglish() {
     Object.keys(state.sm2).some((key) => !/^(fr|en)-\d/.test(key))
   );
 }
+// Vrai tant que l'historique lu dans la sauvegarde attend la banque de questions.
+let historyPending = false;
 function restoreQuestionHistory() {
+  // Sans la banque, chaque erreur passerait pour une question retirée.
+  historyPending = !packReady("suite");
+  if (historyPending) return;
   const english = packReady("en");
   if (english && state.waitingErrors?.length)
     state.errors = [...state.errors, ...state.waitingErrors].sort((a, b) => (b.ts || 0) - (a.ts || 0));

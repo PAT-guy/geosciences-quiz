@@ -96,6 +96,8 @@ function renderResume() {
     : en ? "Today's session" : "Séance du jour";
   document.getElementById("session-desc").textContent = done
     ? en ? "Do another one if you like" : "Tu peux en refaire une"
+    : !packReady("suite")
+      ? `${SESSION_SIZE} questions`
     : (en ? "Questions: " : "Questions : ") + parts.map(([n, label]) => `${n} ${label}`).join(", ");
 
   const button = document.getElementById("resume-btn");
