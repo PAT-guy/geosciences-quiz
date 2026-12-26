@@ -505,7 +505,7 @@ QDB[3] = {
       "q": "Le processus CBM (Coalbed Methane) diffère des réservoirs conventionnels car :",
       "opts": [
         "Le méthane reste libre dans de grands pores, sous une couverture d’argile étanche",
-        "Le méthane reste adsorbé sur la surface interne du charbon, plutôt que libre dans les pores",
+        "Le méthane est adsorbé sur la surface interne du charbon",
         "Le méthane est dissous dans une huile lourde, plutôt que présent dans les pores",
         "Le méthane forme des hydrates solides, stables à la température du gisement"
       ],

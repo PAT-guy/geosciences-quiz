@@ -213,7 +213,7 @@ QDB[16] = {
         "Les rapports isotopiques du strontium en fonction de ceux du néodyme dans un même échantillon",
         "Les spectres des terres rares normalisés au chondrite pour caractériser une source magmatique",
         "La solubilité des minéraux en fonction de la température, dans un système hydrothermal donné",
-        "Les variations des teneurs en oxydes majeurs en fonction de SiO₂, pour discriminer les séries magmatiques"
+        "Les teneurs en oxydes majeurs en fonction de SiO₂, pour suivre une série magmatique"
       ],
       "c": 3,
       "e": "Les diagrammes de Harker (variation diagram) révèlent les tendances de cristallisation fractionnée ou de mélange de magmas selon les séries magmatiques."
@@ -368,7 +368,7 @@ QDB[16] = {
       "uid": "fr-16-027",
       "q": "Le géothermomètre à silice dissoute, utilisé sur les eaux thermales, repose sur le principe que :",
       "opts": [
-        "La solubilité de la silice augmente avec la température de l'eau du réservoir profond",
+        "La solubilité de la silice augmente avec la température",
         "La solubilité de la silice diminue avec la température du réservoir profond",
         "La teneur en silice diminue avec la profondeur",
         "La silice dissoute provient de l’eau de pluie et trace l’altitude de recharge"
@@ -393,7 +393,7 @@ QDB[16] = {
       "q": "Dans les sédiments marins anoxiques, la pyrite sédimentaire (FeS2) diagénétique se forme principalement par :",
       "opts": [
         "Précipitation directe à partir de l'eau de mer oxygénée en surface",
-        "Réaction du fer réactif avec l'H2S issu de la réduction bactérienne des sulfates",
+        "Réaction du fer avec l'H2S issu de la réduction bactérienne des sulfates",
         "Réaction directe entre fer dissous et soufre natif à haute température",
         "Altération météorique de roches ignées riches en soufre"
       ],
@@ -816,7 +816,7 @@ QDB[16] = {
       "uid": "fr-16-064",
       "q": "La reconstruction du paléo-pH océanique par les isotopes du bore (δ11B des foraminifères) repose sur :",
       "opts": [
-        "Le rapport B(OH)4-/B(OH)3 de l'eau de mer, dont le fractionnement isotopique dépend du pH",
+        "Le rapport B(OH)4-/B(OH)3 de l'eau de mer, qui dépend du pH",
         "Le rapport Mg/Ca de la coquille, dont la valeur augmente avec la température",
         "Le rapport Cl/Br de l’eau de mer, dont la valeur dépend de la salinité",
         "La teneur totale en bore de l'eau de mer, qui augmente quand l'océan s'acidifie"
@@ -960,7 +960,7 @@ QDB[16] = {
       "uid": "fr-16-076",
       "q": "L'incertitude fondamentale en géochimie isotopique de haute précision réside dans :",
       "opts": [
-        "Le fractionnement isotopique instrumental et naturel, les blancs de procédure et les standards de référence",
+        "Le fractionnement isotopique, les blancs de procédure et les standards",
         "La granulométrie des poudres, leur couleur et leur densité apparente mesurées avant dissolution",
         "La latitude du laboratoire, la pression atmosphérique et la saison de l’échantillonnage",
         "Le nombre de minéraux de la roche, leur dureté et leur ordre de cristallisation"

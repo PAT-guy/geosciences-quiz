@@ -55,7 +55,7 @@ QDB_EN[7] = {
         "Often on the order of nanodarcys, before hydraulic stimulation",
         "Often on the order of microdarcys, before hydraulic stimulation",
         "Often above 10,000 millidarcys, including at great burial depth",
-        "Often on the order of millidarcys or higher, without a universal cutoff"
+        "Often on the order of millidarcys or higher"
       ],
       "c": 3,
       "e": "The conventional/unconventional distinction depends on geology and production conditions; it is not defined by a single permeability value."
@@ -68,7 +68,7 @@ QDB_EN[7] = {
       "q": "Dolomitization can:",
       "opts": [
         "Turn calcite into clay, which gradually clogs the pore network",
-        "Create inter-crystalline porosity, significantly improving permeability",
+        "Create inter-crystalline porosity and permeability",
         "Reduce grain density, by replacing dolomite with calcite",
         "Turn clays into quartz, strongly increasing radioactivity"
       ],
@@ -849,7 +849,7 @@ QDB_EN[7] = {
       "q": "Characterization of naturally fractured reservoirs (NFR) uses:",
       "opts": [
         "Fluid chemistry, oil density and bubble point to describe fractures",
-        "Borehole imaging, seismic data and hydraulic tests to characterize fractures",
+        "Borehole imaging, seismic data and hydraulic tests",
         "Grain size, color, and grain age to describe fractures",
         "Regional 2D seismic data and gravity surveys to describe fractures"
       ],

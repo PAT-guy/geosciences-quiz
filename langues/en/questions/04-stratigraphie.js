@@ -466,7 +466,7 @@ QDB_EN[4] = {
       "q": "Sequence stratigraphy (Vail et al., 1977) is founded on:",
       "opts": [
         "Studying layers classified by their fossil content and biozones",
-        "The study of successions bounded by unconformities and their equivalents",
+        "The study of successions bounded by unconformities",
         "Comparing the thickness of similar lithologies between basins",
         "Studying magnetic-field reversals recorded by sediments"
       ],
@@ -585,7 +585,7 @@ QDB_EN[4] = {
       "q": "Paleozoic astrochronology is difficult because:",
       "opts": [
         "Earth's orbit was circular before 250 Ma; eccentricity cycles appear in the Triassic",
-        "Laskar's orbital solution becomes chaotic beyond 50-60 Myr; only the 405-kyr cycle remains stable",
+        "The orbital solution is chaotic beyond 50-60 Myr; only the 405-kyr cycle holds",
         "Fossils are too abundant to allow fine cyclostratigraphic resolution",
         "Day length was identical to today's, which merges the precession and obliquity cycles"
       ],
@@ -839,7 +839,7 @@ QDB_EN[4] = {
       "uid": "en-04-057",
       "q": "Event stratigraphy uses:",
       "opts": [
-        "Deposits or signals from short-lived events to correlate strata of the same age",
+        "Deposits from short-lived events to correlate strata",
         "Regular orbital alternations to count the elapsed time between strata",
         "Slow facies changes to delimit formations of similar lithology",
         "Long-ranging fossil assemblages to define broad biozones"
@@ -1112,7 +1112,7 @@ QDB_EN[4] = {
       "q": "Integrating sequence stratigraphy with basin forward modeling makes it possible to:",
       "opts": [
         "Measure the numerical age of strata from their simulated geometry",
-        "Test how eustasy, subsidence and sediment supply affect the observed sequences",
+        "Test how eustasy, subsidence and supply affect sequences",
         "Identify the fossil species expected in each systems tract",
         "Determine the composition of fluids trapped in the basin's reservoirs"
       ],

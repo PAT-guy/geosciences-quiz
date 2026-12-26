@@ -128,7 +128,7 @@ QDB_EN[14] = {
       "q": "Modern scientific ocean drilling uses vessels such as the JOIDES Resolution to:",
       "opts": [
         "Measure wave height and wind speed offshore",
-        "Recover cores of sediment and rock beneath the ocean floor",
+        "Recover cores of sediment and rock beneath the sea",
         "Install telecommunication cables on the ocean floor",
         "Tow nets to study surface plankton"
       ],
@@ -901,7 +901,7 @@ QDB_EN[14] = {
       "q": "The deep biosphere in seafloor sediments and rocks represents:",
       "opts": [
         "A sterile environment outside the hydrothermal vents of mid-ocean ridges",
-        "An important microbial reservoir whose biomass and activity remain difficult to estimate",
+        "An important microbial reservoir whose biomass remains uncertain",
         "A deposit of fossil organic matter, devoid of cells and reactions",
         "A set of burrowing animals whose photosynthesis supplies oxygen to the surface"
       ],

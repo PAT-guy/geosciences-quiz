@@ -31,7 +31,7 @@ QDB[2] = {
         "L’expulsion latérale des hydrocarbures vers les flancs du pli",
         "La forte cimentation de la roche réservoir au sommet du pli",
         "L’absence habituelle de failles dans la structure",
-        "La migration ascendante des hydrocarbures sous la couverture du pli"
+        "La migration des hydrocarbures vers le sommet du pli"
       ],
       "c": 3,
       "e": "Les HC (moins denses que l'eau) migrent vers le haut et s'accumulent sous la couverture imperméable de l'anticlinal."
@@ -42,7 +42,7 @@ QDB[2] = {
       "opts": [
         "Le pétrole déjà extrait du gisement en cours de production",
         "La fraction soluble (bitume) extractible aux solvants organiques",
-        "La matière organique sédimentaire insoluble dans les solvants organiques",
+        "La matière organique insoluble dans les solvants organiques",
         "Le gaz naturel (méthane), produit final de la maturation avancée"
       ],
       "c": 2,
@@ -161,7 +161,7 @@ QDB[2] = {
       "q": "Un piège structural anticlinal retient les hydrocarbures grâce à :",
       "opts": [
         "La faille normale qui crée un compartiment structural fermé",
-        "La courbure convexe des couches, fermée latéralement, sous couverture",
+        "La courbure convexe des couches, fermée sous une couverture",
         "La discordance angulaire séparant deux formations distinctes",
         "La présence d'une eau de formation fortement salée"
       ],
@@ -271,7 +271,7 @@ QDB[2] = {
       "q": "La saturation en eau irréductible Swi représente :",
       "opts": [
         "L’eau libre des grands pores, mobilisable par simple gravité",
-        "L'eau retenue par capillarité dans les petits pores, non mobilisable",
+        "L'eau immobile, retenue par capillarité dans les pores",
         "L'eau d'injection utilisée lors d'un waterflooding EOR",
         "L'eau de formation totale, incluant l'eau mobile"
       ],
@@ -647,7 +647,7 @@ QDB[2] = {
         "Il fixe la composition chimique de l’huile, donc sa densité en surface",
         "Il mesure la vitesse de migration de l’huile depuis la roche mère",
         "Il a la même valeur pour tous les types de réservoirs",
-        "Il contrôle la déflation poro-élastique, crucial pour la subsidence de surface"
+        "Il contrôle la compaction, donc la subsidence de surface"
       ],
       "c": 3,
       "e": "La compaction du réservoir lors de la déplétion peut induire des subsidences de surface significatives (ex. Groningue, pays-bas : subsidence de plus de 35 cm liée à l'exploitation du gaz)."
@@ -781,7 +781,7 @@ QDB[2] = {
         "La maturation du kérogène, l’expulsion et la migration secondaire",
         "La composition du gaz, son pouvoir calorifique et sa teneur en CO₂",
         "L’âge des dépôts, leur milieu de formation et leur contenu fossile",
-        "La compaction sous déplétion, la subsidence et la réactivation de failles"
+        "La compaction, la subsidence et la réactivation de failles"
       ],
       "c": 3,
       "e": "Géomécanique réservoir : compaction → perméabilité stress-dépendante, subsidence (ex. Ekofisk), risque d'intégrité de la couverture."
@@ -829,7 +829,7 @@ QDB[2] = {
         "La densité de forage observée dans la région étudiée",
         "La température mesurée de l'aquifère profond ciblé",
         "La viscosité dynamique µ du fluide injecté en profondeur",
-        "La baisse de contrainte effective due à la pression des fluides"
+        "La baisse de contrainte effective due aux fluides"
       ],
       "c": 3,
       "e": "ΔPp réduit (σn-Pp) → glissement si τ >= C + σn_eff×tan(φ). Risque évalué par volume/débit injectés."
@@ -1116,7 +1116,7 @@ QDB[2] = {
       "uid": "fr-02-093",
       "q": "La géomécanique du caprock lors du stockage CO₂ évalue :",
       "opts": [
-        "L'intégrité du caprock face à la surpression et à la réactivation de failles",
+        "L'intégrité du caprock face à la surpression et aux failles",
         "La teneur en matière organique du caprock et son potentiel pétrolier",
         "La composition minéralogique précise du caprock étudié",
         "L’âge du caprock et sa corrélation avec les séries voisines"
@@ -1140,7 +1140,7 @@ QDB[2] = {
       "uid": "fr-02-095",
       "q": "Le concept de critical moment dans un système pétrolier désigne :",
       "opts": [
-        "Le temps choisi pour représenter au mieux la génération, la migration et l’accumulation des hydrocarbures",
+        "Le temps représentant le mieux génération, migration et accumulation",
         "La période de production maximale atteinte par le champ",
         "La date du premier forage ayant mis en évidence une accumulation commerciale d’hydrocarbures",
         "La date de forage du tout premier puits exploratoire"

@@ -232,7 +232,7 @@ QDB[10] = {
       "uid": "fr-10-020",
       "q": "Le mécanisme au foyer d'un séisme est représenté par :",
       "opts": [
-        "Un diagramme montrant les plans nodaux et les domaines de compression et de dilatation",
+        "Un diagramme des plans nodaux, en compression et en dilatation",
         "Un histogramme statistique des magnitudes enregistrées sur une période donnée",
         "Une carte de l'intensité sismique ressentie, établie à partir de témoignages",
         "Un profil de vitesse des ondes sismiques P et S en fonction de la profondeur"
@@ -297,7 +297,7 @@ QDB[10] = {
         "L’azimut du plan, la foliation, la linéation, la mylonite et la veine",
         "Le compartiment, le regard, la brèche, la strie et le crochon",
         "Le toit, le mur, le miroir de faille, le rejet et la zone broyée",
-        "La charnière, les flancs, l'axe du pli, le plan axial et le plongement de l'axe"
+        "La charnière, les flancs, l'axe et le plan axial"
       ],
       "c": 3,
       "e": "La géométrie d'un pli est décrite par sa forme (cylindrique, conique), son style (similaire, parallèle, en chevron), son amplitude et sa longueur d'onde, paramètres mesurés sur le terrain et en sismique. Précision : La charnière (courbure maximale), les flancs, l'axe du pli, le plan axial et le plongement de l'axe."
@@ -418,7 +418,7 @@ QDB[10] = {
       "opts": [
         "La cataclasite résulte d'un dépôt, la mylonite d'une évaporation",
         "La cataclasite se forme dans l'eau de mer, la mylonite dans un lac",
-        "La cataclasite résulte surtout d'une fracturation, la mylonite d'un fluage",
+        "La cataclasite est surtout fracturée, la mylonite étirée",
         "La cataclasite contient des fossiles, la mylonite des bulles de gaz"
       ],
       "c": 2,
@@ -428,7 +428,7 @@ QDB[10] = {
       "uid": "fr-10-036",
       "q": "La méthode de décompte par population (population counting) sur les stéréogrammes consiste à :",
       "opts": [
-        "Contouriser la densité de pôles sur le stéréogramme pour identifier les familles de discontinuités dominantes",
+        "Tracer la densité de pôles pour identifier les familles de discontinuités",
         "Compter les grains de chaque minéral en lame mince pour estimer la composition modale de la roche",
         "Mesurer la résistance mécanique de chaque fracture individuelle observée",
         "Identifier la nature des minéraux de remplissage présents dans chaque fracture"
@@ -687,7 +687,7 @@ QDB[10] = {
         "Une déformation de flexure élastique du toit de la faille inversée sans transfert de déplacement cinématique",
         "Une déformation de raccourcissement homogène du matériau entre la rampe de faille et le bloc de toit",
         "Une déformation liée au fluage du sel qui remonte vers la surface : déformation croît vers la base du diapir",
-        "Une déformation liée au déplacement de la faille qui se propage vers le haut : déformation croît vers la pointe de faille"
+        "Une déformation liée à la faille qui se propage : elle croît vers la pointe de faille"
       ],
       "c": 3,
       "e": "Fault-propagation fold (Suppe 1983) : déplacement porté par plissement croissant vers la pointe. Kinematics : conservation déplacement."

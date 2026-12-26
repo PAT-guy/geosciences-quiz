@@ -333,7 +333,7 @@ QDB[18] = {
       "q": "L'événement climatique abrupt dit « 8,2 ka » est généralement attribué à :",
       "opts": [
         "Une éruption volcanique cataclysmique en Islande, injectant des cendres dans la stratosphère",
-        "La vidange brutale du lac proglaciaire Agassiz, perturbant la circulation thermohaline nord-atlantique",
+        "La vidange brutale du lac Agassiz, qui perturbe la circulation nord-atlantique",
         "Un maximum d'insolation estivale à 65°N, accélérant fortement la fonte des calottes polaires",
         "Une collision météoritique dans l'hémisphère nord, ayant provoqué un hiver d'impact prolongé"
       ],
@@ -575,7 +575,7 @@ QDB[18] = {
       "q": "Le modèle à boîtes de Stommel (1961) appliqué à la circulation thermohaline montre que celle-ci peut présenter :",
       "opts": [
         "Un équilibre unique, revenant au même débit après chaque apport d’eau douce",
-        "Plusieurs états d'équilibre stables, pouvant basculer entre mode actif et mode arrêté",
+        "Plusieurs équilibres stables, avec bascule possible entre deux modes",
         "Une insensibilité totale aux apports d'eau douce",
         "Une oscillation régulière de 24 heures, commandée par les marées lunaires"
       ],
@@ -599,7 +599,7 @@ QDB[18] = {
       "q": "Les chironomes (larves d'insectes diptères) préservés dans les sédiments lacustres servent de paléothermomètre car :",
       "opts": [
         "Leur taille augmente régulièrement avec la profondeur moyenne du lac étudié",
-        "Leurs assemblages d'espèces sont calibrés statistiquement à la température de l'eau",
+        "Leurs assemblages d'espèces sont calibrés à la température",
         "Leur nombre de segments croît avec l’âge du lac étudié",
         "Leur couleur fossile varie avec la durée d’ensoleillement estival"
       ],
@@ -852,7 +852,7 @@ QDB[18] = {
       "uid": "fr-18-071",
       "q": "L'ETM2 (Eocene Thermal Maximum 2, ~54 Ma), survenu environ deux millions d'années après le PETM, montre que :",
       "opts": [
-        "Plusieurs hyperthermaux se sont produits au début de l'Éocène, pas seulement le PETM",
+        "Plusieurs hyperthermaux ont marqué le début de l'Éocène",
         "Le PETM a duré plus de deux millions d’années, sans retour à l’état initial",
         "L’ETM2 a été un refroidissement global, suivi d’une extension des calottes",
         "L’Éocène a débuté par une glaciation, suivie d’un réchauffement progressif"
@@ -889,7 +889,7 @@ QDB[18] = {
       "q": "L'hypothèse Snowball Earth (Hoffman et al. 1998) propose :",
       "opts": [
         "Des glaciations crétacées limitées aux hautes latitudes",
-        "Des glaciations néoprotérozoïques atteignant les basses latitudes",
+        "Des glaciations néoprotérozoïques jusqu’aux tropiques",
         "Des glaciations ordoviciennes couvrant tous les continents",
         "Des réchauffements jurassiques faisant fondre l’Antarctique"
       ],
@@ -950,7 +950,7 @@ QDB[18] = {
       "opts": [
         "Un refroidissement global durable de plusieurs millions d'années",
         "L'apparition des toutes premières calottes glaciaires terrestres",
-        "De fortes perturbations thermiques et géochimiques lors d’impacts majeurs",
+        "De fortes perturbations thermiques lors d’impacts majeurs",
         "Un climat stable et froid maintenu par la poussière lunaire"
       ],
       "c": 2,

@@ -248,7 +248,7 @@ QDB[1] = {
       "opts": [
         "Les sédiments marins se transforment en lave par simple dessiccation en surface",
         "Le manteau sec fond par décompression sous une dorsale à expansion rapide",
-        "Les magmas issus du coin mantellique hydraté évoluent par cristallisation et contamination",
+        "Les magmas du coin mantellique hydraté évoluent par cristallisation",
         "La croûte océanique remonte à l'état solide et refroidit dans le cratère"
       ],
       "c": 2,
@@ -331,7 +331,7 @@ QDB[1] = {
       "q": "La séquence de Bouma dans les turbidites décrit :",
       "opts": [
         "La composition chimique globale de la turbidite",
-        "Une succession verticale idéalement granodécroissante",
+        "Une succession verticale granodécroissante",
         "La coloration de la couche déposée",
         "Le degré de consolidation du dépôt"
       ],
@@ -961,7 +961,7 @@ QDB[1] = {
       "q": "Le métamorphisme de subduction produit une séquence zonée :",
       "opts": [
         "Hornfels, puis granulite, puis éclogite, en profondeur croissante",
-        "Préhnite-pumpellyite → schiste bleu → éclogite, avec profondeur croissante",
+        "Préhnite-pumpellyite, puis schiste bleu, puis éclogite",
         "Schiste vert, puis amphibolite, puis granulite, en séquence",
         "Schiste vert, épidote-amphibolite, puis amphibolite, en séquence"
       ],
@@ -987,7 +987,7 @@ QDB[1] = {
         "La différenciation d'un magma basaltique d'origine continentale",
         "Un métamorphisme de haute pression affectant des roches crustales",
         "L'exhumation tectonique d'un manteau lithosphérique continental ancien",
-        "L’obduction de lithosphère océanique formée au-dessus d’une zone de subduction"
+        "L’obduction de lithosphère formée au-dessus d’une subduction"
       ],
       "c": 3,
       "e": "L'ophiolite d'Oman (Sémail) représente 15 000 km² de lithosphère océanique obductée : sa composition boninitique et ses signatures SSZ indiquent une formation en contexte d'arc-avant."

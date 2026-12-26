@@ -65,7 +65,7 @@ QDB[11] = {
       "q": "Une roche sédimentaire détritique (ou clastique) se forme principalement par :",
       "opts": [
         "La précipitation chimique directe de minéraux dissous dans l'eau de mer",
-        "L'accumulation et la cimentation de fragments de roches ou minéraux préexistants",
+        "L'accumulation et la cimentation de fragments préexistants",
         "La cristallisation des minéraux d’un magma refroidi en profondeur",
         "La recristallisation sous pression et température élevées"
       ],
@@ -199,7 +199,7 @@ QDB[11] = {
       "q": "Une rivière à chenaux tressés (braided river), par opposition à une rivière méandriforme, se caractérise par :",
       "opts": [
         "Un unique chenal sinueux, à faible charge de fond et méandres bien développés",
-        "Un réseau de chenaux instables séparés par des barres, à forte charge sédimentaire grossière",
+        "Un réseau de chenaux instables séparés par des barres grossières",
         "Un chenal unique et sinueux bordé de levées, à forte charge argileuse en suspension",
         "Un réseau de chenaux stables séparés par des îles végétalisées, à faible énergie"
       ],
@@ -282,7 +282,7 @@ QDB[11] = {
       "uid": "fr-11-026",
       "q": "La loi de Walther stipule que :",
       "opts": [
-        "Dans une succession concordante sans hiatus majeur, des faciès superposés peuvent représenter des milieux initialement adjacents",
+        "Dans une succession concordante, des faciès superposés ont pu être voisins au dépôt",
         "Dans une succession marquée par une discordance, des faciès superposés représentent des milieux qui étaient voisins",
         "La compaction mécanique est proportionnelle à la profondeur d'enfouissement atteinte",
         "Les faciès présentant la même couleur partagent le même âge de dépôt"
@@ -392,7 +392,7 @@ QDB[11] = {
       "uid": "fr-11-033",
       "q": "Les stylolites observées dans les calcaires enfouis résultent de :",
       "opts": [
-        "Une dissolution sous pression aux points de contact entre grains, sous forte contrainte lithostatique",
+        "Une dissolution sous pression, aux contacts entre grains",
         "La précipitation primaire de calcite lors du dépôt du sédiment carbonaté",
         "Une altération météorique progressive de la roche carbonatée exposée en surface subaérienne",
         "Une bioturbation intense exercée par des organismes fouisseurs benthiques du fond marin"
@@ -500,7 +500,7 @@ QDB[11] = {
       "uid": "fr-11-042",
       "q": "La diagenèse éogénétique se distingue de la mésogénèse par :",
       "opts": [
-        "Une diagenèse superficielle précoce, distincte de celle d’enfouissement",
+        "Une diagenèse précoce, proche de la surface",
         "Une diagenèse tardive, après remontée vers la surface",
         "Une diagenèse profonde et chaude, antérieure à celle de surface",
         "Une diagenèse à fusion partielle, au-delà de 600 °C"
@@ -623,7 +623,7 @@ QDB[11] = {
       "q": "Une discordance angulaire (angular unconformity) se distingue d'une disconformité par :",
       "opts": [
         "Des couches parallèles de part et d’autre d’une surface d’érosion",
-        "Des orientations différentes des couches de part et d’autre de la surface",
+        "Des couches d’orientations différentes de part et d’autre",
         "Une intrusion magmatique mise en place le long de la surface",
         "Des fossiles identiques de part et d’autre de la surface"
       ],
@@ -937,7 +937,7 @@ QDB[11] = {
       "q": "Le stratigraphic forward modeling (ex. DIONISOS) simule :",
       "opts": [
         "L’évolution 2D de la vitesse du vent en réponse au relief, à la température et à l’humidité",
-        "L'évolution 3D de la stratigraphie en réponse à la subsidence, l'eustatisme et les apports sédimentaires",
+        "L'évolution 3D des dépôts selon la subsidence, l'eustatisme et les apports",
         "La migration des hydrocarbures depuis la roche mère jusqu'au réservoir à travers les failles",
         "L'altération diagénétique tardive des carbonates par les eaux météoriques et de formation"
       ],

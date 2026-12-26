@@ -35,7 +35,7 @@ QDB_EN[12] = {
       "q": "The most widely mined iron ore worldwide is:",
       "opts": [
         "Pyrite (FeS₂) and marcasite (FeS₂), concentrated in Cenozoic hydrothermal veins",
-        "Hematite (Fe₂O₃) and magnetite (Fe₃O₄), concentrated in Precambrian banded iron formations (BIFs)",
+        "Hematite (Fe₂O₃) and magnetite (Fe₃O₄), in Precambrian banded iron formations",
         "Olivine (Fe₂SiO₄) and garnet (Fe₃Al₂Si₃O₁₂), concentrated in upper-mantle peridotites",
         "Chalcopyrite (CuFeS₂) and pyrrhotite (FeS), concentrated in recent copper porphyries"
       ],
@@ -98,7 +98,7 @@ QDB_EN[12] = {
       "q": "In the field, a geologist distinguishes two visually similar minerals mainly through:",
       "opts": [
         "Properties such as isotopic age, trace-element content, and atomic structure",
-        "Properties such as hardness, cleavage, luster, and density, which can be simply tested on site",
+        "Properties testable on site: hardness, cleavage, luster, density",
         "Their exact metal content, calculated instantly without going through a laboratory",
         "Properties such as stratigraphic position, elevation, and slope orientation"
       ],
@@ -312,7 +312,7 @@ QDB_EN[12] = {
       "q": "Inferred mineral resources under the JORC code correspond to:",
       "opts": [
         "Resources estimated with high geological confidence, already converted to proven reserves",
-        "Resources estimated with low geological confidence, to be upgraded to Indicated through further drilling",
+        "Resources estimated with low geological confidence, to be upgraded by drilling",
         "Proven reserves, converted after a feasibility study demonstrating their economic viability",
         "Resources already mined and stockpiled at the surface, awaiting plant treatment"
       ],

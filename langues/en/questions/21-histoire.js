@@ -324,7 +324,7 @@ QDB_EN[21] = {
       "uid": "en-21-022",
       "q": "Georgius Agricola (1556) is the father of:",
       "opts": [
-        "Scientific mineralogy and metallurgy, presented in his treatise De Re Metallica",
+        "Scientific mineralogy, presented in De Re Metallica",
         "Modern stratigraphy, founded on the principle of faunal succession",
         "The theory of seafloor spreading from mid-ocean ridges",
         "Radiometric geochronology, based on the decay of radioactive isotopes"
@@ -443,7 +443,7 @@ QDB_EN[21] = {
       "opts": [
         "Dinosaur fossils found in layers clearly postdating the K-Pg boundary",
         "Unusual magnetic anomalies recorded precisely at the K-Pg boundary",
-        "An iridium-enriched layer at the K-Pg boundary, evidence of a meteorite impact",
+        "An iridium-enriched layer at the K-Pg boundary",
         "An abrupt change in global sea level precisely dated to 66 Ma"
       ],
       "c": 2,
@@ -1284,7 +1284,7 @@ QDB_EN[21] = {
       "uid": "en-21-086",
       "q": "The question of anthropogeology (Anthropocene geology) raises the philosophical problem of:",
       "opts": [
-        "Whether geology should study short periods whose effects are recorded in the geological archive",
+        "Whether geology should study such short periods of recorded time",
         "How to measure a future period whose deposits have not yet formed",
         "How to date a very ancient period whose geological records have been lost to erosion",
         "How to link a glacial period to dated historical documents"

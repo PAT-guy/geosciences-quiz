@@ -139,7 +139,7 @@ QDB[6] = {
         "L’âge radiométrique des laves, de l’orientation des failles et du flux de chaleur des bassins",
         "L’intensité du champ magnétique, de la densité des roches et de la vitesse des ondes sismiques",
         "La composition minéralogique de la roche encaissante",
-        "L'étude des associations fauniques et floristiques, des traces fossiles et de la géochimie des coquilles"
+        "L'étude des faunes, des flores, des traces fossiles et de la géochimie des coquilles"
       ],
       "c": 3,
       "e": "La paléoécologie combine la taxonomie des fossiles (écologie fonctionnelle), les traces fossiles (ichnologie) et les proxies géochimiques pour reconstituer les paléoenvironnements."
@@ -148,7 +148,7 @@ QDB[6] = {
       "uid": "fr-06-013",
       "q": "L'ichnologie étudie :",
       "opts": [
-        "Les traces et terriers fossiles produits par les organismes : traces de pas, galeries, pistes",
+        "Les traces fossiles laissées par les organismes : pas, galeries, pistes",
         "Les squelettes fossilisés complets des vertébrés, retrouvés en connexion anatomique",
         "Les pollens et spores fossiles produits par les plantes : grains, tétrades, kystes",
         "Les squelettes fossiles de poissons : écailles, otolithes, dents et vertèbres"
@@ -307,7 +307,7 @@ QDB[6] = {
       "q": "La disparité morphologique vs la diversité taxonomique en paléontologie :",
       "opts": [
         "La disparité = nombre d'individus récoltés ; la diversité = nombre de gisements connus",
-        "La disparité = variété des plans d'organisation corporelle ; la diversité = nombre d'espèces taxonomiques",
+        "La disparité = variété des plans d'organisation ; la diversité = nombre d'espèces",
         "La disparité = nombre d'espèces taxonomiques ; la diversité = variété des plans d'organisation",
         "La disparité = écart d'âge entre deux faunes ; la diversité = abondance des individus récoltés"
       ],
@@ -333,7 +333,7 @@ QDB[6] = {
         "La photosynthèse du phytoplancton dans la zone euphotique de surface",
         "La profondeur maximale de pénétration de la lumière dans l'eau de mer",
         "La productivité marine primaire globale",
-        "La préservation des organismes à squelettes calcaires selon la profondeur d'eau"
+        "La préservation des squelettes calcaires selon la profondeur"
       ],
       "c": 3,
       "e": "Sous la CCD, la dissolution totale de la calcite empêche toute préservation de carbonates dans les sédiments. CCD : profondeur où dissolution calcite = apport. Contrôle la distribution des sédiments carbonatés vs argiles rouges abyssales."
@@ -402,7 +402,7 @@ QDB[6] = {
       "uid": "fr-06-034",
       "q": "L'hypersélectivité des extinctions de masse (certains groupes disparaissent, d'autres survivent) est liée à :",
       "opts": [
-        "Une combinaison de facteurs : taille corporelle, aire de distribution et spécialisation écologique",
+        "Une combinaison : taille, aire de distribution, spécialisation écologique",
         "Un ordre fixe d’ancienneté : les groupes apparus en premier disparaissent en premier",
         "Une usure interne des lignées : chaque groupe possède une durée de vie programmée",
         "Un effet du milieu : les organismes marins résistent mieux que les organismes terrestres"
@@ -452,7 +452,7 @@ QDB[6] = {
       "opts": [
         "Déterminer la composition minéralogique des coquilles, leur dureté et leur système cristallin",
         "Mesurer la vitesse de compaction des sédiments, leur perméabilité et leur teneur en eau",
-        "Reconstituer les paléopositions des continents, les voies de migration et les barrières biogéographiques",
+        "Reconstituer la position des continents et les voies de migration",
         "Calculer la profondeur du Moho, le flux de chaleur et l’épaisseur de la lithosphère"
       ],
       "c": 2,
@@ -503,7 +503,7 @@ QDB[6] = {
         "Une glaciation globale type Snowball Earth (720-635 Ma), bien antérieure au Crétacé (143-66 Ma)",
         "Un refroidissement climatique lié à une baisse du CO₂ par augmentation du weathering des silicates",
         "Des périodes glaciaires liées à une forte oxygénation et à un brassage intense des eaux de fond",
-        "Des événements anoxiques océaniques (OAE) liés à une forte productivité et une stratification des eaux de fond"
+        "Des événements anoxiques océaniques (OAE) liés à une forte productivité"
       ],
       "c": 3,
       "e": "Black shales d'OAE : productivité marine élevée + stratification thermique → épuisement en O₂ des eaux de fond → préservation de la MO."
@@ -525,7 +525,7 @@ QDB[6] = {
       "q": "La règle de Bergmann prévoit que :",
       "opts": [
         "Les organismes des régions chaudes sont de plus grande taille corporelle",
-        "Dans les espèces à sang chaud, les individus des régions froides sont de plus grande taille corporelle",
+        "Dans les espèces à sang chaud, les individus des régions froides sont plus grands",
         "Tous les organismes, sans exception, augmentent en taille au cours du temps géologique",
         "Dans les espèces à sang chaud, les individus des régions froides ont des membres plus longs"
       ],
@@ -573,7 +573,7 @@ QDB[6] = {
       "q": "La sclérochronologie sur les otolithes de poissons fossiles permet de :",
       "opts": [
         "Reconstituer l’âge absolu de la couche et son taux de compaction via le rapport K/Ar",
-        "Reconstituer la croissance individuelle, l'âge à la mort et la paléotempérature saisonnière via le δ¹⁸O",
+        "Reconstituer la croissance, l'âge à la mort et la température via le δ¹⁸O",
         "Mesurer la profondeur d'eau à laquelle vivait le poisson fossile",
         "Reconstituer la profondeur d’enfouissement et la maturité thermique via la réflectance de l’os"
       ],
@@ -658,7 +658,7 @@ QDB[6] = {
       "opts": [
         "L'origine précise et unique des grandes extinctions de masse du Phanérozoïque",
         "La direction générale, progressive ou non, que suivrait l'évolution biologique",
-        "La répartition temporelle du changement évolutif entre stases et épisodes relativement rapides",
+        "Le rythme du changement évolutif, régulier ou par épisodes rapides",
         "La part respective des mutations et des recombinaisons dans la variation génétique"
       ],
       "c": 2,
@@ -745,7 +745,7 @@ QDB[6] = {
         "Leur disparition complète et rapide lors de l'extinction K-Pg, il y a 66 Ma",
         "Leur absence totale et inexpliquée dans les archives fossiles précambriennes",
         "L'absence persistante de plantes à fleurs dans les régions tropicales anciennes",
-        "L’apparition et la diversification rapides des plantes à fleurs dans le registre fossile"
+        "L’apparition et la diversification rapides des plantes à fleurs"
       ],
       "c": 3,
       "e": "Des fossiles d'angiospermes du Crétacé inférieur sont maintenant connus mais les ancêtres gymnospermes restent mal identifiés. Des études génétiques suggèrent une origine plus ancienne que le registre fossile."

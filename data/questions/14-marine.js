@@ -561,7 +561,7 @@ QDB[14] = {
       "q": "La biosphère profonde dans les sédiments et roches du fond océanique représente :",
       "opts": [
         "Un milieu stérile en dehors des sources hydrothermales des dorsales océaniques",
-        "Un réservoir microbien important dont la biomasse et les activités restent difficiles à estimer",
+        "Un réservoir microbien important, dont la biomasse reste incertaine",
         "Un dépôt de matière organique fossile, dépourvu de cellules et de réactions",
         "Un ensemble d’animaux fouisseurs dont la photosynthèse alimente la surface en oxygène"
       ],
@@ -623,7 +623,7 @@ QDB[14] = {
       "q": "L'interprétation sismique multitrace des systèmes turbiditiques profonds permet d'identifier :",
       "opts": [
         "L’âge absolu des chenaux, la composition des grains et la température de l’eau au dépôt",
-        "La géométrie des chenaux, levées et lobes qui organisent le transfert des sédiments vers le bassin",
+        "La géométrie des chenaux, des levées et des lobes sédimentaires",
         "La salinité de l'eau interstitielle des sédiments à chaque profondeur",
         "L'âge radiométrique précis des dépôts turbiditiques identifiés en sismique"
       ],
@@ -659,7 +659,7 @@ QDB[14] = {
       "q": "Le décollement basal d'un prisme d'accrétion correspond à :",
       "opts": [
         "Une faille normale limitant le plateau continental vers le large",
-        "Un horizon de glissement basal séparant matériaux accrétés et sous-charriés",
+        "Un niveau de glissement sous les sédiments accrétés",
         "Une zone de fusion partielle localisée sous l'arc volcanique associé",
         "Une surface d’érosion marine séparant deux séries carbonatées"
       ],
@@ -682,7 +682,7 @@ QDB[14] = {
       "uid": "fr-14-057",
       "q": "La magnétostratigraphie combinée à la biostratigraphie des carottes marines permet d'établir :",
       "opts": [
-        "Une chronologie fondée sur plusieurs repères indépendants",
+        "Une chronologie à plusieurs repères",
         "Une mesure de la vitesse des anciens courants",
         "Une estimation de la salinité des eaux de fond",
         "Une carte détaillée des anciens reliefs sous-marins"
@@ -828,7 +828,7 @@ QDB[14] = {
       "uid": "fr-14-069",
       "q": "Le programme de forage NanTroSEIZE (IODP), mené dans la fosse de Nankai, vise principalement à :",
       "opts": [
-        "Comprendre la zone sismogène et les processus responsables des séismes de subduction",
+        "Comprendre la zone sismogène et les séismes de subduction",
         "Exploiter commercialement les nodules polymétalliques présents dans la fosse",
         "Exploiter les hydrates de méthane et les nodules polymétalliques des fosses",
         "Étudier le volcanisme de point chaud et l’enfoncement des îles océaniques"

@@ -573,7 +573,7 @@ QDB[5] = {
       "q": "La méthode MRS (Magnetic Resonance Sounding) mesure :",
       "opts": [
         "Les variations locales du champ magnétique terrestre dans le sous-sol",
-        "La teneur en eau libre du sous-sol, via la résonance magnétique des protons de l'eau",
+        "La teneur en eau libre, via la résonance magnétique des protons",
         "La teneur en fer des roches, via la résonance magnétique des oxydes",
         "La composition minéralogique précise des formations géologiques traversées"
       ],
@@ -693,7 +693,7 @@ QDB[5] = {
       "q": "Le changement climatique impacte les ressources en eaux souterraines par :",
       "opts": [
         "La baisse du niveau marin, le recul de l’évapotranspiration et l’adoucissement des nappes côtières",
-        "La modification des précipitations, l'évapotranspiration accrue et l'intrusion saline par montée des eaux marines",
+        "La modification des précipitations, l'évapotranspiration accrue et l'intrusion saline",
         "La hausse uniforme de la recharge sur les continents et la disparition des sécheresses saisonnières",
         "L'absence totale d'impact direct sur les ressources en eaux souterraines, à toute échelle"
       ],
@@ -950,7 +950,7 @@ QDB[5] = {
       "opts": [
         "Une eau marine récente en voie de dessalinisation par mélange avec des eaux météoriques fraîches",
         "Une eau ayant traversé des evaporites (halite, gypse) donnant un faciès Na-Cl ou Na-SO₄",
-        "Une eau ayant interagi avec des formations carbonatées (calcaires, dolomies) en conditions de CO₂ pédologique",
+        "Une eau ayant interagi avec des roches carbonatées en présence de CO₂ du sol",
         "Une eau volcanique riche en CO₂ magmatique ayant lessivé des roches basaltiques vacuolaires"
       ],
       "c": 2,

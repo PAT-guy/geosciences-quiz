@@ -201,7 +201,7 @@ QDB_EN[18] = {
       "uid": "en-18-012",
       "q": "A Heinrich event corresponds to:",
       "opts": [
-        "Massive iceberg discharges into the North Atlantic, cooling surface waters and currents",
+        "Massive iceberg discharges into the North Atlantic, cooling its surface",
         "A heavy ash fall recorded in Greenland ice",
         "A major volcanic eruption that durably affected the global climate",
         "A regular Milankovitch orbital cycle with a periodicity of about 41,000 years"
@@ -282,7 +282,7 @@ QDB_EN[18] = {
       "uid": "en-18-046",
       "q": "During seawater evaporation, why is the water vapor produced depleted in the heavy isotope ¹⁸O relative to the remaining liquid water?",
       "opts": [
-        "Because water molecules containing the light isotope ¹⁶O evaporate more readily",
+        "Because molecules with light ¹⁶O evaporate more readily",
         "Because ¹⁸O is radioactive and decays during evaporation",
         "Because dissolved salt preferentially retains light isotopes",
         "Because molecules containing the heavy isotope ¹⁸O decay in the vapor"
@@ -838,7 +838,7 @@ QDB_EN[18] = {
       "uid": "en-18-069",
       "q": "In Chinese loess sequences, magnetic susceptibility is mainly interpreted as a proxy for:",
       "opts": [
-        "The intensity of pedogenesis linked to the summer monsoon, more pronounced during warm periods",
+        "The intensity of pedogenesis linked to the wetter summer monsoon",
         "The direction of Earth's magnetic field recorded at the time of sediment deposition",
         "The salinity of local groundwater that percolated through the deposit",
         "The ambient air temperature during dust storm episodes"

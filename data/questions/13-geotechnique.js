@@ -164,7 +164,7 @@ QDB[13] = {
       "opts": [
         "Sa capacité à résister à un effort de traction pure sans rupture",
         "Sa perméabilité à l'eau sous une pression donnée",
-        "La contrainte maximale supportée en compression axiale sans confinement",
+        "La contrainte maximale en compression, sans confinement",
         "La contrainte de rupture en traction sur un disque fendu"
       ],
       "c": 2,
@@ -298,7 +298,7 @@ QDB[13] = {
       "opts": [
         "Le pieu n'influence pas le sol situé au-delà de sa pointe",
         "La zone d'influence est identique pour tous les types de sol, sableux ou argileux",
-        "Le pieu modifie les contraintes dans le sol voisin, créant des interactions entre pieux proches",
+        "Le pieu modifie les contraintes du sol voisin et interagit avec les pieux proches",
         "Le pieu isole le sol voisin des charges, ce qui annule les interactions entre pieux"
       ],
       "c": 2,
@@ -322,7 +322,7 @@ QDB[13] = {
       "opts": [
         "Un sable propre, bien gradué et peu plastique",
         "Un gravier contenant des fines non plastiques",
-        "Une argile dont la limite de liquidité dépasse 50 %",
+        "Une argile de limite de liquidité > 50 %",
         "Un silt organique de faible plasticité"
       ],
       "c": 2,
@@ -562,7 +562,7 @@ QDB[13] = {
       "uid": "fr-13-047",
       "q": "L'évaluation du risque de liquéfaction par la méthode simplifiée de Seed & Idriss compare :",
       "opts": [
-        "La contrainte cyclique induite à la résistance cyclique du sol via SPT/CPT",
+        "La contrainte cyclique à la résistance cyclique du sol",
         "La résistance du béton à la charge statique du bâtiment",
         "La granulométrie du sable à sa teneur en carbonate de calcium",
         "Le module pressiométrique EM à la pression limite pL mesurés au PMT"
@@ -598,7 +598,7 @@ QDB[13] = {
       "uid": "fr-13-050",
       "q": "L'utilisation de géogrilles dans un remblai renforcé permet notamment de :",
       "opts": [
-        "Mobiliser un renforcement par frottement, augmentant la résistance à la traction du massif",
+        "Mobiliser un frottement qui aide le massif à résister à la traction",
         "Accélérer le drainage par capillarité, réduisant la densité du massif",
         "Cimenter chimiquement les grains, augmentant la perméabilité du massif",
         "Éliminer tout besoin de drainage interne au sein de l'ouvrage en terre renforcée"
@@ -709,7 +709,7 @@ QDB[13] = {
         "En négligeant toutes les forces inter-tranches, comme dans la méthode de Fellenius",
         "Par un bloc rigide glissant sur un plan incliné dont on néglige le frottement à la base",
         "Par le rapport entre la hauteur du talus et la profondeur de la nappe mesurée en forage",
-        "Par une méthode de tranches satisfaisant l’équilibre des moments avec des hypothèses intertranches"
+        "Par des tranches en équilibre des moments, avec des hypothèses intertranches"
       ],
       "c": 3,
       "e": "Bishop simplifié (1955) suppose que les forces entre tranches sont horizontales : leur composante de cisaillement, verticale, est donc négligée. La méthode vérifie l'équilibre des moments et l'équilibre vertical, mais pas l'équilibre horizontal. Son FS reste proche des méthodes plus complètes pour une rupture circulaire. Source : https://faculty.ksu.edu.sa/sites/default/files/CE%20481%20Slope%20Stability%20First%201448%20%284%29.pdf"
@@ -914,7 +914,7 @@ QDB[13] = {
       "opts": [
         "La contrainte de cisaillement en rupture",
         "Le volume de la masse instable en multipliant la magnitude du séisme par la distance à l’épicentre",
-        "Les déplacements permanents cumulés en intégrant l'accélération sismique dépassant l'accélération critique Ac",
+        "Les déplacements permanents, quand l'accélération dépasse une valeur critique",
         "La saturation en eau au moment de la rupture, sans lien avec l'accélération du séisme"
       ],
       "c": 2,

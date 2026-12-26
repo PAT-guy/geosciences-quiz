@@ -245,7 +245,9 @@ describe('exercices', { concurrency: 4 }, () => {
       await reply(page);
       assert.match(await page.locator('.expl-source').getAttribute('href'), /^https:/);
       await page.getByText(report, { exact: true }).click();
-      const link = new URL(await page.locator('.report a').getAttribute('href'));
+      const mail = await page.locator('.report a[href^="mailto:"]').getAttribute('href');
+      assert.match(mail, /^mailto:[^?]+@[^?]+\?subject=R%C3%A9visTerre%20\w\w-\d\d-\d{3}&body=\S+$/);
+      const link = new URL(await page.locator('.report a').first().getAttribute('href'));
       assert.equal(link.pathname, '/pat-guy/geosciences-quiz/issues/new');
       assert.ok(link.searchParams.get('body').includes(uid));
       await page.evaluate(() => loadPack(langPack('fiches')));
@@ -1303,6 +1305,22 @@ describe('recherche et séries partagées', { concurrency: 4 }, () => {
     const { page } = await open(t, { lang: 'en', url: `${site}#minerals` });
     await page.waitForFunction(() => suiteOpen && state.lang === 'en' && document.getElementById('s-minerals').style.display === 'block');
     assert.match(await page.textContent('#s-minerals h2'), /Geological atlas/);
+  });
+
+  test('les textes sont justifiés, sans césure ni débordement', async (t) => {
+    const { page } = await open(t);
+    await page.setViewportSize({ width: 320, height: 700 });
+    for (const section of ['about', 'games', 'economy', 'careers']) {
+      await page.evaluate((name) => go(name), section);
+      const style = await page.locator(`#s-${section} p, #s-${section} div`).first().evaluate((node) => {
+        const { textAlign, hyphens, overflowWrap } = getComputedStyle(node);
+        return { textAlign, hyphens, overflowWrap, over: document.documentElement.scrollWidth - innerWidth };
+      });
+      assert.equal(style.textAlign, 'justify', section);
+      assert.equal(style.hyphens, 'none', section);
+      assert.notEqual(style.overflowWrap, 'anywhere', section);
+      assert.ok(style.over <= 0, section);
+    }
   });
 
   test('les longues listes s\'affichent par tranches', async (t) => {
