@@ -56,7 +56,8 @@ function renderFC() {
 <button class="btn-s" onclick="fcShuffle()">${svgIcon("surprise")} Mélanger</button>
 <button class="btn-s" onclick="fcReset()">↩ Recommencer</button>
 </div>`;
-  linkifyGlossary(document.getElementById("fc-area"));
+  // Au dos seulement : une définition peut donner la réponse.
+  linkifyGlossary(document.querySelector("#fc-area .fc-back-txt"));
 }
 function flipFC() {
   state.fc.flipped = !state.fc.flipped;

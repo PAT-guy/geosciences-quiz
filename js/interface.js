@@ -35,6 +35,7 @@ function toggleSidebar() {
   var _go = go;
   window.go = function (sec) {
     _go(sec);
+    recordAddress(sec);
     document.querySelectorAll(".nb").forEach(function (b) {
       b.classList.remove("active");
     });

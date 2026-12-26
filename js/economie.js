@@ -137,7 +137,7 @@ ${s.game ? `<p class="eco-game">${gameLink(s.game)}</p>` : ""}
 ${sim.inputs
   .map(
     ([key, value, min, max, step, , fr, english]) =>
-      `<label><span>${t(fr, english)} <output></output></span><input type="range" id="eco-${sim.id}-${key}" min="${min}" max="${max}" step="${step}" value="${value}" oninput="ecoSimulate('${sim.id}')"></label>`,
+      `<div class="eco-input"><span><label for="eco-${sim.id}-${key}">${t(fr, english)}</label> <output for="eco-${sim.id}-${key}"></output></span><input type="range" id="eco-${sim.id}-${key}" min="${min}" max="${max}" step="${step}" value="${value}" oninput="ecoSimulate('${sim.id}')"></div>`,
   )
   .join("")}
 <p id="eco-${sim.id}-out" role="status"></p></section>`,

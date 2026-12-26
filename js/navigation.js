@@ -214,10 +214,6 @@ function go(sec) {
   if (sec === "about") renderAbout();
   if (sec === "geomap")
     withPack("carte", document.getElementById("geomap-content"), () => renderGeoMap());
-  if (window._origShowResults) {
-    window.showResults = window._origShowResults;
-    window._origShowResults = null;
-  }
   // L'accueil a son propre titre principal. Ailleurs, le nom du site en tient lieu.
   document.getElementById("site-title").hidden = sec === "home";
   if (el && window._navFocusEnabled) {
@@ -279,6 +275,7 @@ function buildHome() {
   renderStreakRiskBanner();
   renderGoalWidget();
   renderResume();
+  renderPending();
 }
 // Titre d'identité selon le nombre de niveaux validés sur un thème (effet
 // d'identité : "je SUIS Confirmé en X" motive plus qu'un pourcentage brut).
@@ -322,6 +319,10 @@ ${hasCourse ? `<div class="tc-course">${svgIcon("themes")} ${state.lang === "en"
   }).join("");
 }
 function startTheme(tid, level = state.study ?? 0) {
+  openThemeQuiz(tid);
+  startLevel(tid, level);
+}
+function openThemeQuiz(tid) {
   state.cur = {
     tid,
     lvl: 0,
@@ -344,7 +345,6 @@ function startTheme(tid, level = state.study ?? 0) {
   translateNode(document.getElementById("qmode-badge"));
   document.getElementById("quiz-back-btn").onclick = () => go("themes");
   buildLvlTabs(tid);
-  startLevel(tid, level);
 }
 function buildLvlTabs(tid) {
   const el = document.getElementById("lvl-tabs");

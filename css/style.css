@@ -267,8 +267,9 @@ main {
   border: none;
   background: none;
   font-family: var(--sans);
-  padding: 0;
-  margin-bottom: 14px;
+  min-height: 44px;
+  padding: 0 12px 0 0;
+  margin: -8px 0 4px;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -2687,7 +2688,7 @@ symbol .f, symbol .q { stroke: none; }
 .eco-sim h4,.eco-notions h4{font:700 1rem var(--serif);color:var(--ink)}
 .eco-sim>p{color:var(--muted);font-size:.82rem}
 .eco-sim label{font:.8rem var(--sans);text-transform:none;letter-spacing:0;color:var(--ink)}
-.eco-sim label span{display:flex;justify-content:space-between;gap:8px}
+.eco-input span{display:flex;justify-content:space-between;gap:8px}
 .eco-sim output{font-weight:700;white-space:nowrap}
 .eco-sim input{width:100%;min-height:28px;accent-color:var(--rust)}
 .eco-sim .eco-out{margin-top:auto;border-left:3px solid var(--wrong);padding:8px 12px;background:var(--cream);border-radius:0 8px 8px 0}
@@ -2730,3 +2731,25 @@ symbol .f, symbol .q { stroke: none; }
 .notion strong { color: var(--ink); }
 .notion small { display: block; margin-top: 3px; }
 .notion .course-btn { margin-top: 0; }
+
+.r-export { margin: 14px 0; padding: 12px 14px; border-left: 3px solid var(--gold); background: var(--cream); font-size: .87rem; }
+.r-export[hidden] { display: none; }
+.r-export p { margin-bottom: 8px; }
+
+@media print {
+  :root, :root[data-theme="dark"] {
+    --ink: #000; --paper: #fff; --cream: #fff; --card-bg: #fff; --muted: #333;
+    --rust: #6b3510; --brown: #333; --border: #999; --lt-border: #bbb;
+  }
+  header, .sidebar, #sb-overlay, .skip-link, .back-btn, .btn-p, .btn-s, .chip, .nb, .suite-wait, #maj, .save-notice, .gls-tip,
+  main button, main select, main input, main label { display: none !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html, body, .app-shell, .content-area { display: block; height: auto; overflow: visible; background: #fff; }
+  .content-area, main { margin: 0; padding: 0; max-width: none; }
+  .gls-link { border: 0; color: inherit; }
+  h2, h3, h4, summary { break-after: avoid; }
+  svg, img, figure { break-inside: avoid; }
+  .fiche-hdr, .fiche-hdr * { background: none !important; color: #000 !important; }
+  .fiche-hdr-badge { display: none; }
+  main details, main details > *, .fiche, .fiche-body, .card { break-inside: auto; overflow: visible; }
+}

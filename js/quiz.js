@@ -1,4 +1,4 @@
-function startLevel(tid, lvl) {
+function showLevel(lvl) {
   document.querySelectorAll(".lt").forEach((b, i) => {
     b.classList.toggle("active", i === lvl);
   });
@@ -7,6 +7,9 @@ function startLevel(tid, lvl) {
   badge.style.background = LEVELS[lvl].color;
   badge.style.color = "white";
   badge.style.padding = "2px 8px";
+}
+function startLevel(tid, lvl) {
+  showLevel(lvl);
   state.cur.lvl = lvl;
   state.cur.idx = 0;
   state.cur.score = 0;
@@ -25,7 +28,11 @@ function startLevel(tid, lvl) {
   renderQ();
 }
 function startQuizWith(qs, mode, title, badge) {
-  state.cur = { tid: -1, lvl: -1, idx: 0, qs: qs.map(shuffleOptions), score: 0, mode, done: false };
+  openQuiz({ tid: -1, lvl: -1, idx: 0, qs: qs.map(shuffleOptions), score: 0, mode, done: false }, title, badge);
+}
+function openQuiz(cur, title, badge) {
+  state.cur = cur;
+  pendingLabel = { title, badge };
   go("quiz");
   document.getElementById("q-title").innerHTML = title || "Quiz";
   document.getElementById("q-badge").textContent = "";
@@ -106,8 +113,7 @@ function renderQ() {
   document.getElementById("expl").innerHTML = "";
   document.getElementById("next-btn").style.display = "none";
   if (exam) return renderExamControls();
-  linkifyGlossary(document.getElementById("q-txt"));
-  if (!q.type) linkifyGlossary(document.getElementById("opts"));
+  savePendingQuiz();
 }
 // Entrée discrète d'un élément déjà présent dans la page ; les éléments recréés
 // à chaque affichage sont animés par la feuille de style.
@@ -176,6 +182,9 @@ function answer(chosen) {
       ? `Your answer ${letter(chosen)} · Correct answer ${letter(correct)}`
       : `Ta réponse ${letter(chosen)} · Bonne réponse ${letter(correct)}`;
   expl.replaceChildren(verdict, ...explanationNodes(q.e || q.expl));
+  // Les définitions n'arrivent qu'après la réponse, car elles peuvent la donner.
+  linkifyGlossary(document.getElementById("q-txt"));
+  linkifyGlossary(expl);
   expl.className = "expl show " + (isRight ? "success" : "review");
   if (!isRight) expl.append(courseButton(q));
   if (q.uid) expl.append(reportBlock(q));
@@ -192,6 +201,7 @@ function answer(chosen) {
   document.getElementById("live-tot").textContent = idx + 1;
   document.getElementById("prog-f").style.width = ((idx + 1) / qs.length) * 100 + "%";
   save();
+  savePendingQuiz(idx + 1);
   updateHdrStats();
 }
 function recordAnswer(q, chosen, isRight) {
@@ -218,7 +228,13 @@ function showResults() {
   if (state.cur.done) return;
   state.cur.done = true;
   stopExamTimer();
+  clearPendingQuiz();
+  protectProgress();
   if (state.cur.mode === "exam") gradeExam();
+  if (state.cur.mode === "daily") {
+    state.daily.done = true;
+    save();
+  }
   if (state.cur.mode === "session") {
     state.session = dayKey();
     save();

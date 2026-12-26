@@ -533,7 +533,10 @@ describe('reprise sur l’accueil', { concurrency: 4 }, () => {
       renderCourseModule();
       return document.getElementById('courses-module').textContent;
     });
+    // Un rechargement garde la section ouverte ; l'adresse nue ramène à l'accueil.
     await page.reload();
+    await page.waitForFunction(() => document.querySelector('#s-courses').style.display === 'block');
+    await page.goto(site);
     await page.locator('#resume-btn').click();
     await page.waitForFunction(() => document.getElementById('courses-module').textContent.length > 200);
     assert.equal(await page.locator('#courses-module').textContent(), step);
@@ -1089,5 +1092,129 @@ describe('chargement en deux temps', () => {
     assert.deepEqual(await uids(), expected);
     assert.equal(await page.evaluate(() => state.errors.find((e) => e.uid === 'fr-00-001').opts.length), 4);
     assert.deepEqual(crashes, []);
+  });
+});
+
+describe('reprise d\'un quiz et adresses', { concurrency: 4 }, () => {
+  const visible = (page) => page.evaluate(() => [...document.querySelectorAll('main > [id^="s-"]')].filter((el) => el.style.display !== 'none').map((el) => el.id));
+
+  test('aucune définition n\'est proposée avant la réponse', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => {
+      const q = questionList(QDB).find((x) => !x.type && x.q.includes('biotite'));
+      startQuizWith([q], 'express', 'Essai', 'Essai');
+    });
+    assert.equal(await page.locator('#q-area .gls-link').count(), 0);
+    await page.locator('#opts .obt').first().click();
+    assert.ok(await page.locator('#q-txt .gls-link').count() > 0);
+    await page.evaluate(() => go('flash'));
+    await page.evaluate(() => {
+      state.fc = { cards: [{ front: 'La biotite', back: 'La biotite' }], idx: 0, flipped: false };
+      renderFC();
+    });
+    assert.deepEqual(await page.evaluate(() => ['.fc-front', '.fc-back'].map((s) => document.querySelectorAll(`${s} .gls-link`).length)), [0, 1]);
+  });
+
+  test('un quiz rechargé reprend à la question suivante avec le même tirage', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => startQuizWith([...questionList(QDB).filter((q) => q.type).filter((q, i, all) => all.findIndex((x) => x.type === q.type) === i), ...QDB[1][0].slice(0, 3)], 'express', 'Essai', 'Essai'));
+    const draw = () => page.evaluate(() => state.cur.qs.map((q) => [q.uid, q.c, q.q, q.opts, q.start, q.sol]));
+    const before = await draw();
+    await page.evaluate(() => { answer(state.cur.qs[0].type === 'ordre' ? state.cur.qs[0].items.map((_, i) => i) : state.cur.qs[0].type === 'assoc' ? state.cur.qs[0].pairs.map((_, i) => i) : String(state.cur.qs[0].sol)); });
+    await page.reload();
+    await page.locator('#opts').waitFor();
+    assert.deepEqual(await draw(), before);
+    assert.deepEqual(await page.evaluate(() => [state.cur.idx, state.cur.score, state.stats.total]), [1, 1, 1]);
+    await page.goto(site);
+    await page.locator('#pending-btn').click();
+    assert.match(await page.textContent('#q-ctr'), /Question 2/);
+  });
+
+  test('un niveau repris jusqu\'au bout est validé et ne se propose plus', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => {
+      startTheme(1, 0);
+      state.cur.qs = QDB[1][0].filter((q) => !q.type).slice(0, 4);
+      renderQ();
+      for (let i = 0; i < 2; i++) { answer(state.cur.qs[i].c); nextQ(); }
+    });
+    await page.goto(site);
+    await page.locator('#pending-btn').click();
+    await page.evaluate(() => { for (let i = 2; i < 4; i++) { answer(state.cur.qs[i].c); nextQ(); } });
+    assert.equal(await page.evaluate(() => state.progress['1_0'].done), true);
+    await page.goto(site);
+    await page.waitForFunction(() => suiteOpen);
+    assert.equal(await page.locator('#pending-btn').isVisible(), false);
+  });
+
+  test('un examen rechargé garde ses réponses et son échéance', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => { go('exam'); document.getElementById('exam-t').value = '20'; startExam(); });
+    const kept = () => page.evaluate(() => [state.cur.deadline, state.cur.answers, [...state.cur.flags], state.cur.qs.map((q) => q.uid)]);
+    await page.evaluate(() => { state.cur.qs[0] = QDB[1][0].find((q) => !q.type); renderQ(); answer(2); state.cur.flags.add(0); renderExamControls(); });
+    const before = await kept();
+    await page.reload();
+    await page.locator('#exam-timer').waitFor();
+    assert.deepEqual(await kept(), before);
+    // Le temps passé hors du site compte : une échéance dépassée rend la copie.
+    await page.evaluate(() => {
+      const saved = JSON.parse(localStorage.getItem('geo_quiz'));
+      saved.deadline = Date.now() - 1000;
+      localStorage.setItem('geo_quiz', JSON.stringify(saved));
+    });
+    await page.goto(site);
+    await page.locator('#pending-btn').click();
+    await page.locator('#exam-review h3').waitFor();
+  });
+
+  test('le défi du jour repris compte comme fait', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => { startDaily(); state.cur.qs = QDB[1][0].filter((q) => !q.type).slice(0, 2); renderQ(); answer(0); });
+    await page.reload();
+    await page.locator('#opts').waitFor();
+    await page.evaluate(() => { answer(0); nextQ(); });
+    assert.equal(await page.evaluate(() => state.daily.done), true);
+  });
+
+  test('Retour revient à la section précédente et un lien ouvre une section', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => go('glossary'));
+    await page.evaluate(() => go('careers'));
+    await page.goBack();
+    assert.deepEqual(await visible(page), ['s-glossary']);
+    await page.goBack();
+    assert.deepEqual(await visible(page), ['s-home']);
+    await page.goForward();
+    assert.deepEqual(await visible(page), ['s-glossary']);
+    // Un quiz terminé ne doit pas piéger le bouton Retour.
+    await page.evaluate(() => { startQuizWith([QDB[1][0][0]], 'express', 'Essai', 'Essai'); state.cur.idx = 1; renderQ(); go('glossary'); });
+    await page.goBack();
+    assert.deepEqual(await visible(page), ['s-home']);
+    await page.goBack();
+    assert.deepEqual(await visible(page), ['s-glossary']);
+    await page.goto(`${site}?a#minerals`);
+    await page.waitForFunction(() => suiteOpen && document.getElementById('s-minerals').style.display === 'block');
+    await page.goto(`${site}?b#inconnue`);
+    assert.deepEqual(await visible(page), ['s-home']);
+  });
+
+  test('l\'export est proposé après quinze quiz, et chaque curseur a un nom', async (t) => {
+    const { page } = await open(t, { init: () => localStorage.setItem('geo_sans_export', '14') });
+    await page.evaluate(() => { startQuizWith([QDB[1][0][0]], 'express', 'Essai', 'Essai'); state.cur.idx = 1; renderQ(); });
+    assert.equal(await page.locator('#r-export button').isVisible(), true);
+    await page.evaluate(() => go('economy'));
+    assert.ok(await page.evaluate(() => [...document.querySelectorAll('#s-economy input[type=range]')].every((el) => el.labels[0]?.textContent.trim())));
+  });
+
+  test('l\'impression masque le menu et ouvre les blocs repliés', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => go('economy'));
+    await page.emulateMedia({ media: 'print' });
+    assert.deepEqual(await page.evaluate(() => {
+      dispatchEvent(new Event('beforeprint'));
+      const open = document.querySelectorAll('#s-economy details:not([open])').length;
+      dispatchEvent(new Event('afterprint'));
+      return [open, document.querySelectorAll('#s-economy details[open]').length, ...['header', '#sidebar'].map((s) => getComputedStyle(document.querySelector(s)).display)];
+    }), [0, 0, 'none', 'none']);
   });
 });
