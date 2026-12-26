@@ -133,7 +133,7 @@ function renderFormat(q, exam) {
       submit.click();
     };
     const name = document.createElement("span");
-    name.textContent = en ? "Your result" : "Votre résultat";
+    name.textContent = en ? "Your result" : "Ton résultat";
     const unit = document.createElement("span");
     unit.textContent = q.unit;
     label.append(name, input, unit);

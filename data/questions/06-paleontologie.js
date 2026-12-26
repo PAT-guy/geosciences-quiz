@@ -182,7 +182,7 @@ QDB[6] = {
     },
     {
       "uid": "fr-06-081",
-      "q": "Vous trouvez dans une même couche des coraux récifaux, des oursins et des brachiopodes. Quel milieu cela suggère-t-il ?",
+      "q": "On trouve dans une même couche des coraux récifaux, des oursins et des brachiopodes. Quel milieu cela suggère-t-il ?",
       "opts": [
         "Un lac d'eau douce en climat froid",
         "Une mer peu profonde et bien oxygénée",

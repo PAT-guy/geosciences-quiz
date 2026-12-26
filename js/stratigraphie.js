@@ -4,7 +4,7 @@ function buildStratChart() {
   el.innerHTML = `
 <button class="back-btn" onclick="go('home')">← Accueil</button>
 <h2 class="sec-hdr">${svgIcon("hourglass")} Échelle Stratigraphique Internationale</h2>
-<p class="sec-sub">Commission Internationale de Stratigraphie (ICS), juin 2026 · 170 unités · Récent en haut · Cliquez pour les détails</p>
+<p class="sec-sub">Commission Internationale de Stratigraphie (ICS), juin 2026 · 170 unités · Récent en haut · Clique pour les détails</p>
 <div style="display:flex;gap:9px;margin-bottom:12px;flex-wrap:wrap;align-items:flex-end">
 <div><label>Affichage</label>
 <select id="strat-view" aria-label="${state.lang === "en" ? "Period shown" : "Période affichée"}" onchange="renderStrat()">
@@ -21,7 +21,7 @@ function buildStratChart() {
 </select>
 </div>
 <div style="font-size:.8rem;color:var(--muted);padding-bottom:12px">
-Cliquez sur une unité pour les détails
+Clique sur une unité pour les détails
 </div>
 </div>
 <div style="display:flex;gap:12px">

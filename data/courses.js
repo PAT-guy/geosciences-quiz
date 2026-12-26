@@ -84,7 +84,7 @@ var COURSES = [
                   "10 m par siècle"
                 ],
                 "c": 1,
-                "e": "Les plaques se déplacent de 1 à 20 cm/an, comparable à la vitesse de croissance de vos ongles. En 50 Ma, l'Atlantique s'est élargi de ~1 000 km."
+                "e": "Les plaques se déplacent de 1 à 20 cm/an, comparable à la vitesse de croissance de tes ongles. En 50 Ma, l'Atlantique s'est élargi de ~1 000 km."
               }
             ]
           },

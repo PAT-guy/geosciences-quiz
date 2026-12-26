@@ -19,7 +19,7 @@ function getFicheContent(tid, lvl) {
     return FICHES[String(tid)];
   return state.lang === "en"
     ? `<p style="color:var(--muted);font-style:italic">Course sheet coming soon for this theme and level. In the meantime, practice with the quiz!</p>`
-    : `<p style="color:var(--muted);font-style:italic">Fiche de cours disponible prochainement pour ce thème et ce niveau. En attendant, pratiquez avec le quiz !</p>`;
+    : `<p style="color:var(--muted);font-style:italic">Fiche de cours disponible prochainement pour ce thème et ce niveau. En attendant, entraîne-toi avec le quiz !</p>`;
 }
 // Section de cours la plus proche d'une question : mots communs entre la question
 // corrigée et chaque section du thème, pondérés par leur rareté dans le thème.

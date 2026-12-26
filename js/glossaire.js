@@ -1,6 +1,8 @@
 function normLetter(s) {
   return (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").charAt(0).toUpperCase();
 }
+const GLOSS_PAGE = 40;
+let glossShown = GLOSS_PAGE;
 function renderGlossary(filter = "") {
   const countEl = document.getElementById("glossary-count-page");
   if (countEl) countEl.textContent = GLOSSARY.length;
@@ -30,7 +32,17 @@ function renderGlossary(filter = "") {
   )
     .slice()
     .sort((a, b) => a.t.localeCompare(b.t, "fr", { sensitivity: "base" }));
+  const more = document.getElementById("gloss-more");
+  const left = list.length - glossShown;
+  more.hidden = left <= 0;
+  more.textContent = state.lang === "en" ? `Show more terms (${left} left)` : `Afficher la suite (${left} terme${left > 1 ? "s" : ""})`;
+  if (!list.length) {
+    document.getElementById("gloss-list").textContent =
+      state.lang === "en" ? "No term found." : "Aucun terme trouvé.";
+    return;
+  }
   document.getElementById("gloss-list").innerHTML = list
+    .slice(0, glossShown)
     .map(
       (g) => `
 <div class="gloss-entry">
@@ -44,6 +56,11 @@ function setGlossLetter(l) {
   window._glossLetter = l;
   filterGloss();
 }
+function moreGlossary() {
+  glossShown += GLOSS_PAGE;
+  renderGlossary(document.getElementById("gloss-q").value);
+}
 function filterGloss() {
+  glossShown = GLOSS_PAGE;
   renderGlossary(document.getElementById("gloss-q").value);
 }

@@ -71,7 +71,7 @@ function withPack(name, box, show) {
       if (!current()) return;
       wait.textContent = en
         ? "This content could not be downloaded. Check your connection. "
-        : "Ce contenu n'a pas pu être téléchargé. Vérifiez votre connexion. ";
+        : "Ce contenu n'a pas pu être téléchargé. Vérifie ta connexion. ";
       const retry = document.createElement("button");
       retry.type = "button";
       retry.className = "btn-s";
@@ -88,12 +88,27 @@ function withPack(name, box, show) {
 let suiteOpen = false;
 let suiteLoad = null;
 let suiteAction = null;
+function savedEnglish() {
+  try {
+    return localStorage.getItem("lang") === "en";
+  } catch (e) {
+    return false;
+  }
+}
 function openSuite() {
   suiteLoad ??= loadPack("suite")
+    // Un échec est signalé plus bas par setLanguage(), qui réessaie.
+    .then(() => savedEnglish() && loadPack("en").catch(() => {}))
     .then(() => {
       suiteOpen = true;
       if (historyPending) restoreQuestionHistory();
       updateContentCounts();
+      // La langue d'abord : les actions en attente s'exécutent ensuite dedans.
+      if (savedEnglish()) {
+        addressReady = false;
+        setLanguage("en");
+        addressReady = true;
+      }
       renderResume();
       renderPending();
     })
@@ -109,10 +124,7 @@ function whenSuite(action) {
   const text = bar.firstElementChild;
   const retry = bar.lastElementChild;
   // La langue enregistrée n'est appliquée qu'une fois le lot anglais chargé.
-  let en = state.lang === "en";
-  try {
-    en = en || localStorage.getItem("lang") === "en";
-  } catch (e) {}
+  const en = state.lang === "en" || savedEnglish();
   retry.hidden = true;
   text.textContent = en ? "Loading questions…" : "Chargement des questions…";
   bar.hidden = false;
@@ -126,7 +138,7 @@ function whenSuite(action) {
     () => {
       text.textContent = en
         ? "The questions could not be downloaded. Check your connection."
-        : "Les questions n'ont pas pu être téléchargées. Vérifiez votre connexion.";
+        : "Les questions n'ont pas pu être téléchargées. Vérifie ta connexion.";
       retry.textContent = en ? "Try again" : "Réessayer";
       retry.onclick = () => whenSuite(suiteAction);
       retry.hidden = false;

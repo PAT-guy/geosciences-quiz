@@ -69,7 +69,7 @@ function buildErrors(limit = ERRORS_PAGE) {
 <div class="ei-q">
 <strong>${THEMES[e.tid] ? svgIcon(THEMES[e.tid].icon) : ""} ${THEMES[e.tid]?.name || (en ? "Topic " : "Thème ") + e.tid}</strong><br>
 ${questionHTML(e)}<br>
-<span style="color:var(--wrong);font-size:.8rem">✗ ${en ? "Your answer: " : "Votre réponse : "}${escapeText(e.wrongText || e.opts?.[e.wrong] || "?")}</span><br>
+<span style="color:var(--wrong);font-size:.8rem">✗ ${en ? "Your answer: " : "Ta réponse : "}${escapeText(e.wrongText || e.opts?.[e.wrong] || "?")}</span><br>
 <span style="color:var(--correct);font-size:.8rem">✓ ${en ? "Correct answer: " : "Bonne réponse : "}${correctText(e)}</span>
 ${e.e ? `<br><span style="font-size:.8rem;color:var(--muted);font-style:italic">${e.e}</span>` : ""}
 </div>

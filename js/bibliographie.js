@@ -1222,12 +1222,12 @@ function renderBiblio() {
         ? cat.refs
         : cat.refs.filter((r) => r.type === _biblioFilter);
     if (!refs.length) return;
-    html += `<div style="margin-bottom:24px">
-<div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;border-bottom:2px solid var(--border);padding-bottom:8px">
+    html += `<details class="biblio-cat"${_biblioFilter === "all" ? "" : " open"}>
+<summary>
 <span class="cat-icon">${svgIcon(cat.icon)}</span>
 <span style="font-family:var(--serif);font-size:1rem;font-weight:700;color:var(--ink)">${cat.cat}</span>
 <span style="font-family:var(--sans);font-size:.75rem;color:var(--muted);margin-left:auto">${refs.length} ${_EN ? "ref." : "réf."}</span>
-</div>
+</summary>
 <div style="display:flex;flex-direction:column;gap:8px">
 ${refs
   .map(
@@ -1239,14 +1239,14 @@ ${refs
 <div style="font-family:var(--serif);font-size:.88rem;font-weight:700;color:var(--ink)">${r.titre}</div>
 <div style="font-size:.8rem;color:var(--muted);margin-top:2px">${r.auteurs} · <em>${r.ed}</em></div>
 </div>
-${r.lien ? `<a href="${r.lien}" target="_blank" rel="noopener" style="flex-shrink:0;font-size:.75rem;color:var(--rust);text-decoration:none;white-space:nowrap">${svgIcon("out")} ${_EN ? "Access" : "Accès"}</a>` : ""}
+${r.lien ? `<a href="${r.lien}" target="_blank" rel="noopener" class="biblio-link">${svgIcon("out")} ${_EN ? "Access" : "Accès"}</a>` : ""}
 </div>
 <div style="font-size:.8rem;color:var(--muted);font-style:italic;padding-left:28px">${r.note}</div>
 </div>`,
   )
   .join("")}
 </div>
-</div>`;
+</details>`;
   });
 
   el.innerHTML = html;

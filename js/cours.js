@@ -14,7 +14,7 @@ function showFiche() {
   const tid = document.getElementById("fiche-tid").value;
   const lvl = document.getElementById("fiche-lvl").value;
   if (!tid) {
-    alert("Choisissez un thème.");
+    alert("Choisis un thème.");
     return;
   }
   const container = document.getElementById("fiches-list");

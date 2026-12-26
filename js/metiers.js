@@ -63,6 +63,7 @@ function resetCareerFilters() {
   Object.assign(_careerPick, { study: "", type: "", theme: "" });
   renderCareers();
 }
+const CAREER_PAGE = 18;
 function renderCareers() {
   const el = document.getElementById("careers-content");
   const en = state.lang === "en";
@@ -95,7 +96,9 @@ ${selects
 </div>
 <div id="career-filters" class="career-chips"></div>
 <p class="career-status"><span id="career-count" role="status"></span> <button type="button" id="career-reset" class="career-link" onclick="resetCareerFilters()">${T.reset}</button></p>
-<div id="career-grid"></div>`;
+<div id="career-grid"></div>
+<button type="button" class="btn-s list-more" id="career-more"></button>`;
+  let shown = CAREER_PAGE;
   const search = document.getElementById("career-search");
   search.value = _careerSearch;
   search.oninput = () => {
@@ -111,7 +114,8 @@ ${selects
     };
   }
   update();
-  function update() {
+  function update(count = CAREER_PAGE) {
+    shown = count;
     const words = _careerSearch.trim().toLowerCase();
     const { study, type, theme } = _careerPick;
     // Tout sauf le domaine : chaque pastille annonce ce qu'elle donnerait.
@@ -145,6 +149,7 @@ ${selects
     const cards = found.filter((c) => found.find((o) => careerGroup(c.id).includes(o.id)) === c);
     document.getElementById("career-grid").innerHTML = cards.length
       ? cards
+          .slice(0, shown)
           .map((c) => {
             const near = found.filter((o) => o !== c && careerGroup(c.id).includes(o.id));
             return `<div class="card career-card">
@@ -158,6 +163,11 @@ ${near.length ? `<div class="career-near">${T.near} ${near.map((o) => `<button t
           })
           .join("")
       : `<p class="career-near">${T.none}</p>`;
+    const left = cards.length - shown;
+    const more = document.getElementById("career-more");
+    more.hidden = left <= 0;
+    more.textContent = en ? `Show more careers (${left} cards left)` : `Afficher la suite (${left} carte${left > 1 ? "s" : ""})`;
+    more.onclick = () => update(shown + CAREER_PAGE);
   }
 }
 // Actions d'une fiche métier : la fenêtre se ferme, puis la page demandée s'ouvre.

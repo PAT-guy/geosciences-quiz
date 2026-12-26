@@ -165,13 +165,14 @@ function recordAddress(section) {
   }
 }
 function openAddress() {
+  if (location.hash.startsWith("#serie=")) return whenSuite(() => openSeries());
   const section = sectionOfAddress();
   if (section === "quiz") resumeQuiz();
   else if (section) go(section);
 }
 function startAddress() {
   addressReady = true;
-  if (sectionOfAddress() !== "home") openAddress();
+  if (location.hash) openAddress();
   window.addEventListener("popstate", openAddress);
 }
 

@@ -52,7 +52,7 @@ function renderCourses() {
         icon: "compass",
         label: "Fondamentaux",
         labelEN: "Fundamentals",
-        sub: "Commencez ici : le socle commun avant toute spécialisation",
+        sub: "Commence ici : le socle commun avant toute spécialisation",
         subEN: "Start here: the shared foundation before any specialization",
         ids: ["terre-couches", "roches-mineraux", "temps-geologique"],
       },
@@ -99,7 +99,7 @@ function renderCourses() {
     ];
     const renderCard = (c) => `
 <div class="card" onclick="openCourse('${c.id}')" role="button" tabindex="0" aria-label="Ouvrir le cours ${c.title}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCourse('${c.id}')}">
-${c.id === "terre-couches" ? `<div class="tag" style="float:right">${levelDot("🟢")} ${_EN ? "Start here" : "Commencez ici"}</div>` : ""}
+${c.id === "terre-couches" ? `<div class="tag" style="float:right">${levelDot("🟢")} ${_EN ? "Start here" : "Commence ici"}</div>` : ""}
 <div style="font-size:2rem;margin-bottom:8px">${svgIcon(c.icon)}</div>
 <div style="font-family:var(--serif);font-weight:700;font-size:1rem;color:var(--ink);margin-bottom:6px">${c.title}</div>
 <div style="font-size:.8rem;color:var(--muted);line-height:1.5">${c.desc}</div>

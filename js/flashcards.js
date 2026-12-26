@@ -13,7 +13,7 @@ function generateFlash() {
   const tid = +document.getElementById("fc-tid").value;
   const lvl = +document.getElementById("fc-lvl").value;
   if (!document.getElementById("fc-tid").value) {
-    alert("Choisissez un thème.");
+    alert("Choisis un thème.");
     return;
   }
   const cards = makeFlashCards(tid, lvl);
@@ -48,7 +48,7 @@ function renderFC() {
 </div>
 <div class="fc-wrap">
 <div class="fc-card${state.fc.flipped ? " flipped" : ""}" onclick="flipFC()" id="fc-card" role="button" tabindex="0" aria-label="Carte mémoire, cliquer ou appuyer sur Entrée pour révéler la réponse" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flipFC()}">
-<div class="fc-front"><div><div class="fc-front-txt">${c.front}</div><div class="fc-hint">Cliquez pour révéler</div></div></div>
+<div class="fc-front"><div><div class="fc-front-txt">${c.front}</div><div class="fc-hint">Clique pour révéler</div></div></div>
 <div class="fc-back"><div class="fc-back-txt">${c.back}</div></div>
 </div>
 </div>

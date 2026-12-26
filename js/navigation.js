@@ -108,10 +108,10 @@ function showSaveNotice(kind, raw) {
   document.getElementById("save-notice-text").textContent = refused
     ? en
       ? "Your browser is refusing to save your progress. It will be lost when you close this page: export it to keep it."
-      : "Votre navigateur refuse d'enregistrer votre progression. Elle sera perdue à la fermeture de la page : exportez-la pour la conserver."
+      : "Ton navigateur refuse d'enregistrer ta progression. Elle sera perdue à la fermeture de la page : exporte-la pour la conserver."
     : en
       ? "Your saved progress could not be read in full. Download the original data before it is replaced, or import a backup from the dashboard."
-      : "Votre progression enregistrée n'a pas pu être lue en entier. Téléchargez les données d'origine, ou importez une sauvegarde depuis le tableau de bord.";
+      : "Ta progression enregistrée n'a pas pu être lue en entier. Télécharge les données d'origine, ou importe une sauvegarde depuis le tableau de bord.";
   const action = document.getElementById("save-notice-action");
   action.textContent = refused
     ? en
@@ -136,6 +136,8 @@ function hideSaveNotice(kind) {
   saveNotice.kind = null;
   document.getElementById("save-notice").hidden = true;
 }
+// Texte cherché dans tout le site, saisi sur l'accueil ou dans la section Recherche.
+let siteQuery = "";
 function go(sec) {
   stopExamTimer();
   document
@@ -183,7 +185,9 @@ function go(sec) {
     if (_qa2) _qa2.style.display = "none";
     if (_rb2) _rb2.style.display = "none";
   }
-  if (sec === "glossary") renderGlossary();
+  if (sec === "search") renderSearch();
+  if (sec === "share") renderShare();
+  if (sec === "glossary") filterGloss();
   if (sec === "rocks") renderRocks();
   if (sec === "fossils") renderFossils();
   if (sec === "history") renderHistory();
