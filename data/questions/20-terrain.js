@@ -500,7 +500,7 @@ QDB[20] = {
       "uid": "fr-20-042",
       "q": "En log stratigraphique, quel symbole représente un contact érosif ?",
       "opts": [
-        "Trait irrégulier et dentelé (contact festonné, en dents de scie)",
+        "Trait irrégulier et dentelé (contact festonné)",
         "Trait plein horizontal continu (contact net et conforme)",
         "Trait double épais (contact intrusif, magmatique)",
         "Ligne pointillée fine (contact incertain ou supposé)"
@@ -536,7 +536,7 @@ QDB[20] = {
       "uid": "fr-20-045",
       "q": "Que révèlent les stries (slickensides) sur un plan de faille ?",
       "opts": [
-        "La direction du glissement ; son sens nécessite des indicateurs cinématiques complémentaires",
+        "La direction du glissement ; son sens demande d’autres indicateurs",
         "L’âge du glissement ; sa vitesse nécessite des mesures de rugosité complémentaires",
         "La présence d'eau souterraine ayant circulé le long du plan de faille",
         "La nature chimique précise des fluides ayant emprunté la faille"
@@ -840,7 +840,7 @@ QDB[20] = {
       "opts": [
         "Dater les surfaces rocheuses et mesurer leur durée d’exposition au soleil",
         "Analyser les roches en profondeur et mesurer leur composition isotopique",
-        "Reconstruire les affleurements en 3D et mesurer discontinuités et volumes instables",
+        "Reconstruire l’affleurement en 3D et mesurer ses discontinuités",
         "Détecter les nappes d'eau situées sous les affleurements scannés"
       ],
       "c": 2,
@@ -999,7 +999,7 @@ QDB[20] = {
         "La réflexion des ondes électromagnétiques sur les interfaces géologiques profondes",
         "La diffraction des ondes sismiques au contact des couches résistantes",
         "La résonance magnétique nucléaire des ions présents dans les fluides interstitiels",
-        "Extinction des courants de Foucault induits, profondeur croissant avec le temps après coupure"
+        "La diffusion des courants de Foucault en profondeur après coupure"
       ],
       "c": 3,
       "e": "Après coupure du courant, les courants secondaires se diffusent en profondeur. Signal à temps croissant = profondeurs croissantes."
@@ -1045,7 +1045,7 @@ QDB[20] = {
       "q": "Lors d'un levé géophysique EM (TDEM/TEM), quelle grandeur physique est effectivement mesurée ?",
       "opts": [
         "Le champ électrique primaire créé par la source avant la coupure du courant injecté",
-        "Le champ magnétique secondaire créé par les courants induits dans le sous-sol après coupure de la source",
+        "Le champ magnétique secondaire créé par les courants induits du sous-sol",
         "La résistivité des terrains traversés, lue sur l’appareil après injection d’un courant continu",
         "La susceptibilité magnétique statique intrinsèque des roches traversées"
       ],

@@ -46,3 +46,7 @@ git diff --exit-code -- assets.js
 ```
 
 Si la dernière commande signale un changement après une modification du site, inclure le nouvel `assets.js` dans le commit. Les contrôles n’imposent pas le même nombre de questions dans les deux langues et ne valident pas leur exactitude scientifique. Le workflow signale les échecs ; leur blocage obligatoire avant fusion dépend des règles de protection de branche du dépôt.
+
+## Licence
+
+Le contenu est partagé sous licence Creative Commons BY-NC 4.0 (usage non commercial, avec attribution), comme l’indique la page À propos du site.

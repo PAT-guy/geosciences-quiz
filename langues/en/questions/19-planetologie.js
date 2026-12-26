@@ -47,7 +47,7 @@ QDB_EN[19] = {
       "q": "How does a meteoritic impact crater form on the surface of a planet or moon?",
       "opts": [
         "A slow ground collapse opens a cavity at depth",
-        "A high-speed collision excavates and ejects material",
+        "A high-speed collision ejects material",
         "Groundwater gradually dissolves the rock",
         "A magma chamber withdraws, leaving a void"
       ],
@@ -829,7 +829,7 @@ QDB_EN[19] = {
         "Measure the absolute crystallization age of a meteorite",
         "Determine the atmospheric entry speed of a meteorite before it falls",
         "Measure the exposure time of meteorites to cosmic rays",
-        "Discriminate between different parent bodies or reservoirs of the solar nebula"
+        "Tell apart parent bodies or reservoirs of the solar nebula"
       ],
       "c": 3,
       "e": "Because the mass-dependent isotopic fractionation of oxygen is predictable, a deviation (Δ17O) from this law indicates a distinct chemical reservoir: each meteorite group (and thus likely each parent body) has its own Δ17O signature."
@@ -932,7 +932,7 @@ QDB_EN[19] = {
       "opts": [
         "Fragments of the lunar crust ejected during giant impacts, recognizable by their anorthositic texture",
         "Debris from ice- and organic-rich comets captured from the Kuiper belt",
-        "Samples of an enstatitic parent body whose oxygen and chromium isotopic composition is nearly identical to Earth's",
+        "Samples of a parent body whose oxygen isotopic composition is close to Earth's",
         "Fragments of Vesta's metallic core, exposed by a catastrophic impact documented by the Dawn probe"
       ],
       "c": 2,

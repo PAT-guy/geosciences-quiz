@@ -617,7 +617,7 @@ QDB_EN[10] = {
       "q": "The pressure-solution deformation mechanism occurs when:",
       "opts": [
         "T° > 450°C in quartzites: quartz grains recrystallize without dissolution at grain boundaries",
-        "P_stress > P_fluid at grain contacts: dissolution at loaded contacts, transport, and reprecipitation in pores",
+        "P_stress > P_fluid at grain contacts: dissolution there, then reprecipitation in pores",
         "P_fluid > P_stress at grain boundaries: tensile failure, opening of cracks, and gas circulation",
         "The strain rate is >10⁻⁹ s⁻¹: pressure solution is faster than crystal-plastic creep"
       ],
@@ -831,7 +831,7 @@ QDB_EN[10] = {
         "Gives a unique nodal plane; this plane is the active fault, whatever the local geology",
         "Gives the focal depth with ±1 km precision by the P-S differential travel-time method",
         "Allows direct calculation of the seismic moment Mw from first-motion P-wave amplitudes",
-        "Gives two equivalent nodal planes; the fault plane is chosen using local geology or InSAR studies"
+        "Gives two equivalent nodal planes; local geology helps choose the fault plane"
       ],
       "c": 3,
       "e": "Focal mechanism: 2 perpendicular nodal planes (ambiguity). The fault plane is identified using: geology, aftershocks, InSAR."

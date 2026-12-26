@@ -575,7 +575,7 @@ QDB_EN[2] = {
       "opts": [
         "Natural radioactivity: active shales, weakly active clean sands",
         "The travel time of a wave: fast dense rocks, slow fluids",
-        "Electrical resistance: oil/gas are resistive, saline water is conductive",
+        "Resistance: oil/gas are resistive, saline water is not",
         "The pressure prevailing in the reservoir at depth"
       ],
       "c": 2,
@@ -726,7 +726,7 @@ QDB_EN[2] = {
       "q": "CCUS in reservoirs requires evaluating:",
       "opts": [
         "Fossil content, paleobathymetry, basin age and surface relief",
-        "Injectivity, seal integrity, storage capacity, and geomechanical risks",
+        "Injectivity, seal integrity, capacity, and fault risks",
         "Source-rock maturity, kerogen type, oil quality, and migration",
         "Present sedimentation rate, bathymetry and marine productivity"
       ],
@@ -964,7 +964,7 @@ QDB_EN[2] = {
         "Kerogen maturation, expulsion, and secondary migration",
         "Gas composition, heating value, and CO₂ content",
         "Deposit age, depositional setting, and fossil content",
-        "Compaction under depletion, subsidence, and fault reactivation"
+        "Compaction, subsidence, and fault reactivation"
       ],
       "c": 3,
       "e": "Reservoir geomechanics: compaction → stress-dependent permeability, subsidence (e.g., Ekofisk), seal integrity risk."
@@ -1008,7 +1008,7 @@ QDB_EN[2] = {
       "opts": [
         "Date reservoir filling events from fluid inclusions in the cement",
         "Choose future well locations from the regional structural map",
-        "Adjust uncertain parameters to reproduce observed pressures and production",
+        "Adjust uncertain parameters to match observed production",
         "Compare the field's reserves with those of neighboring fields"
       ],
       "c": 2,
@@ -1291,7 +1291,7 @@ QDB_EN[2] = {
       "q": "The concept of continuous petroleum accumulation (tight oil/shale gas) differs from conventional accumulations in that:",
       "opts": [
         "There is a clear, well-defined structural trap",
-        "The lack of a defined oil-water contact and discrete trap",
+        "The lack of a clear oil-water contact and trap",
         "Permeability is markedly greater than 1 mD",
         "A flat oil-water contact within a closed anticline"
       ],

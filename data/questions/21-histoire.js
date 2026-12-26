@@ -113,7 +113,7 @@ QDB[21] = {
       "q": "Qui a découvert l'existence d'un noyau terrestre à partir des ondes sismiques (1906) ?",
       "opts": [
         "Andrija Mohorovičić, en identifiant la discontinuité entre la croûte et le manteau",
-        "Richard Oldham, à partir du retard des ondes sismiques qui traversent le centre de la Terre",
+        "Richard Oldham, grâce au retard des ondes traversant le centre",
         "Beno Gutenberg, en localisant précisément la limite noyau-manteau à 2900 km",
         "Charles Richter, en développant l'échelle de mesure de la magnitude des séismes"
       ],
@@ -332,7 +332,7 @@ QDB[21] = {
       "opts": [
         "Ils mesurent les déplacements des plaques grâce à un réseau mondial de GPS",
         "Ils datent précisément les anomalies magnétiques des dorsales par radiochronologie",
-        "Ils formalisent mathématiquement les déplacements de plaques comme rotations sur une sphère",
+        "Ils décrivent les mouvements de plaques par des rotations sur une sphère",
         "Ils découvrent la discontinuité sismique séparant le noyau et le manteau"
       ],
       "c": 2,
@@ -416,7 +416,7 @@ QDB[21] = {
       "opts": [
         "La première échelle de dureté des minéraux à dix degrés",
         "La découverte de l'iridium à la limite Crétacé-Paléogène",
-        "La mise en évidence d'une vallée axiale sur la dorsale médio-atlantique",
+        "La vallée axiale de la dorsale médio-atlantique",
         "La construction du premier sismographe à enregistrement continu"
       ],
       "c": 2,
@@ -563,7 +563,7 @@ QDB[21] = {
         "La dérive des continents, mesurée par variation de la salinité des océans",
         "L'expansion des fonds océaniques depuis les dorsales médio-océaniques",
         "La profondeur exacte des zones de subduction autour du Pacifique",
-        "L'existence et la cartographie quantitative du 'tapis roulant' thermohalin mondial"
+        "L'existence d’un « tapis roulant » thermohalin mondial"
       ],
       "c": 3,
       "e": "WOCE (World Ocean Circulation Experiment) cartographie systématiquement la circulation thermohaline, confirmant que les échanges eau profonde/surface régulent le climat mondial."
@@ -1104,7 +1104,7 @@ QDB[21] = {
       "uid": "fr-21-092",
       "q": "La question de l'accès ouvert aux données géoscientifiques mondiales pose le problème de :",
       "opts": [
-        "L’équilibre entre diffusion des connaissances et protection des intérêts commerciaux liés aux données",
+        "L’équilibre entre diffusion des connaissances et intérêts commerciaux",
         "L'impossibilité technique de partager de grands volumes de données numériques",
         "Le stockage des échantillons rocheux et le coût du transport vers les laboratoires publics",
         "La supériorité des données industrielles sur les données universitaires en accès libre"

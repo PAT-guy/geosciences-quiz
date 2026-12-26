@@ -718,7 +718,7 @@ QDB[19] = {
       "uid": "fr-19-060",
       "q": "La géologie comparative de Vénus et de la Terre met en évidence que :",
       "opts": [
-        "Des scénarios de resurfaçage volcanique restent discutés pour expliquer son histoire",
+        "Un resurfaçage volcanique reste discuté pour expliquer sa surface",
         "Des dorsales et des zones de subduction actives sont identifiées sur Vénus",
         "La surface de Vénus date de 4,5 milliards d’années d’après ses cratères",
         "Des plaques en subduction active expliquent la jeunesse de sa surface"

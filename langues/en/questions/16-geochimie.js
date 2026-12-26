@@ -863,7 +863,7 @@ QDB_EN[16] = {
       "q": "In multi-element geochemical exploration, principal component analysis (PCA) is used to:",
       "opts": [
         "Convert measured contents to mineralization ages using a standard",
-        "Identify associations of correlated elements revealing common mineralization",
+        "Identify associations of elements revealing mineralization",
         "Calculate the formation age of mineralization detected in the field",
         "Measure the permeability of sampled soils during the field survey"
       ],
@@ -1114,7 +1114,7 @@ QDB_EN[16] = {
       "q": "What does \"clumped isotope\" thermometry (Δ47) of carbonates provide?",
       "opts": [
         "A temperature without measuring isotope masses",
-        "A formation temperature independent of the parent water's isotopic composition",
+        "A temperature independent of the water's isotopic composition",
         "A water salinity independent of the carbonate's trace-element content",
         "An absolute age without reservoir correction"
       ],

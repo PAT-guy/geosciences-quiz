@@ -667,7 +667,7 @@ QDB_EN[5] = {
       "opts": [
         "Water potability, spring discharge, nitrate vulnerability, and annual recharge",
         "Petroleum potential, kerogen type (I, II, III), vitrinite reflectance, and migration",
-        "Storage capacity, trapping mechanisms (structural, residual, dissolution), and caprock integrity",
+        "Storage capacity, trapping mechanisms, and caprock integrity",
         "Surface temperature, land use, ground slope, and road-network density"
       ],
       "c": 2,
@@ -711,7 +711,7 @@ QDB_EN[5] = {
       "q": "The MRS (Magnetic Resonance Sounding) method measures:",
       "opts": [
         "Local variations of Earth's magnetic field within the subsurface",
-        "The free-water content of the subsurface, via the magnetic resonance of water protons",
+        "The free-water content, via the resonance of water protons",
         "The iron content of the rocks, via magnetic resonance of oxides",
         "The precise mineralogical composition of the geologic formations traversed"
       ],
@@ -858,7 +858,7 @@ QDB_EN[5] = {
       "q": "Climate change affects groundwater resources through:",
       "opts": [
         "Falling sea level, reduced evapotranspiration, and the freshening of coastal groundwater",
-        "Changes in precipitation, increased evapotranspiration, and saline intrusion driven by rising sea level",
+        "Changes in precipitation, higher evapotranspiration, and saline intrusion",
         "A uniform rise in recharge across the continents and the disappearance of seasonal droughts",
         "Changes in aquifer age, reduced water density, and uplift driven by falling sea level"
       ],

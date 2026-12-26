@@ -53,7 +53,7 @@ QDB[7] = {
       "q": "La dolomitisation peut :",
       "opts": [
         "Transformer la calcite en argile, ce qui colmate progressivement les pores",
-        "Créer de la porosité inter-cristalline, améliorant significativement la perméabilité",
+        "Créer une porosité intercristalline et améliorer la perméabilité",
         "Réduire la densité des grains, en remplaçant la dolomite par de la calcite",
         "Transformer les argiles en quartz, augmentant fortement la radioactivité"
       ],
@@ -101,7 +101,7 @@ QDB[7] = {
       "q": "La courbe Pc-Sw d'un réservoir permet de :",
       "opts": [
         "Mesurer la viscosité dynamique des fluides présents dans le réservoir",
-        "Déterminer la saturation en eau irréductible Swi et la hauteur de colonne d'HC",
+        "Déterminer la saturation irréductible Swi et la hauteur d'huile",
         "Mesurer la température de fond du réservoir à la profondeur considérée",
         "Calculer le débit de production attendu à ce puits particulier"
       ],
@@ -283,7 +283,7 @@ QDB[7] = {
       "q": "La perméabilité relative (kr) dépend principalement de :",
       "opts": [
         "La pression absolue régnant dans le réservoir",
-        "La saturation en fluides, la géométrie des pores et la mouillabilité de la roche",
+        "La saturation en fluides, la géométrie des pores et la mouillabilité",
         "L’âge du réservoir, la profondeur du puits et le gradient géothermique",
         "La densité des grains, la couleur de la roche et sa radioactivité"
       ],
@@ -429,7 +429,7 @@ QDB[7] = {
         "Dissoudre chimiquement les dépôts de paraffine obstruant les pores-gorges",
         "Augmenter durablement la porosité totale du réservoir exploité",
         "Réduire la saturation en eau résiduelle du réservoir",
-        "Maintenir la pression du réservoir et déplacer l'huile vers les puits producteurs"
+        "Maintenir la pression et pousser l'huile vers les puits"
       ],
       "c": 3,
       "e": "Le water flooding est la technique de récupération secondaire la plus utilisée : le rapport de mobilité M = (kw/µw)/(ko/µo) contrôle l'efficacité du déplacement (M < 1 = favorable)."
@@ -501,7 +501,7 @@ QDB[7] = {
       "q": "La SEM (Microscopie Électronique à Balayage) des réservoirs permet de :",
       "opts": [
         "Mesurer la porosité totale de l'échantillon par saturation en fluide",
-        "Observer la morphologie des argiles diagénétiques et leur impact sur la perméabilité à l'échelle du pore",
+        "Observer les argiles diagénétiques et leur effet sur les pores",
         "Mesurer la résistivité Rt (Ω.m) des formations par outil d'induction ou de latérolog focalisé",
         "Calculer le facteur de récupération des hydrocarbures à partir du bilan matière du réservoir"
       ],
@@ -549,7 +549,7 @@ QDB[7] = {
       "q": "La pression de surcharge effective (Biot) : σ'v = σv - αPp signifie que :",
       "opts": [
         "La pression de pore renforce mécaniquement le squelette rocheux et augmente la résistance de la roche",
-        "La pression de pore compense partiellement la contrainte verticale, réduisant la contrainte effective → maintient la porosité",
+        "La pression de pore compense une partie de la contrainte verticale et maintient la porosité",
         "La contrainte verticale totale devient nulle dès que la pression de pore atteint la pression hydrostatique",
         "La pression de pore s’ajoute à la contrainte verticale, augmentant la contrainte effective → réduit la porosité"
       ],
@@ -815,7 +815,7 @@ QDB[7] = {
       "q": "La valeur de Sor (saturation résiduelle en huile) après waterflooding est contrôlée par :",
       "opts": [
         "Les forces de gravité entraînant l’huile sous l’eau plus légère après le passage du front d’eau",
-        "Les forces capillaires (Pc = 2σcosθ/r) piégeant l'huile dans les pores fins après le passage du front d'eau",
+        "Les forces capillaires, qui piègent l'huile dans les pores fins",
         "La chaleur de l’eau injectée, qui vaporise l’huile légère et la redépose dans les gros pores",
         "La dissolution de l’huile dans l’eau injectée, proportionnelle à la salinité du front"
       ],
@@ -838,7 +838,7 @@ QDB[7] = {
       "uid": "fr-07-086",
       "q": "Un puits horizontal est foré dans une couche mince soumise à une forte venue d'eau par le bas. Quel avantage apporte-t-il ?",
       "opts": [
-        "Il réduit la dépression appliquée et retarde l'arrivée de l'eau",
+        "Il réduit la dépression et retarde l'arrivée d'eau",
         "Il augmente la saturation en huile initiale de la couche",
         "Il supprime tout contact entre l'huile et l'aquifère",
         "Il rend la roche plus perméable à grande distance"
