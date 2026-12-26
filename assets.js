@@ -1,4 +1,4 @@
-const version = "227a00f15c4be681";
+const version = "72668eaec566818d";
 const assets = [
   "index.html",
   "manifest.json",

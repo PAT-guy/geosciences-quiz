@@ -2740,6 +2740,7 @@ symbol .f, symbol .q { stroke: none; }
 main, .fiche-body, #career-modal-box, .gls-tip { text-align: justify; hyphens: none; -webkit-hyphens: none; }
 .option-text, .atlas-hint, .site-hits span { text-align: justify; }
 :is(main, .fiche-body, #career-modal-box) :is(h1, h2, h3, h4, summary, label, dt, .formula, .sec-hdr) { text-align: start; }
+main [style*="text-transform:uppercase"] { text-align: start; }
 main .res-title { text-align: center; }
 
 @media (max-width: 380px) { header { gap: 2px; padding: 0 6px; } header .brand { gap: 6px; } header .theme-toggle-btn { min-width: 42px !important; padding: 6px; } }
