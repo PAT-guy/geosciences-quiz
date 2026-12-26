@@ -47,7 +47,7 @@ function startExam() {
   const subjectName = subject.value ? subject.selectedOptions[0].textContent : "";
   const pool = examPool();
   const qs = shuf(pool).slice(0, n);
-  state.cur = {
+  const cur = {
     tid: -1,
     lvl: -1,
     idx: 0,
@@ -59,6 +59,12 @@ function startExam() {
     deadline: tMin ? Date.now() + tMin * 60000 : null,
     done: false,
   };
+  openExam(cur, subjectName);
+}
+function openExam(cur, subjectName) {
+  const en = state.lang === "en";
+  state.cur = cur;
+  pendingLabel = { title: subjectName, badge: "" };
   go("quiz");
   setLabel(document.getElementById("q-title"), "exam", `${en ? "Mock exam" : "Examen blanc"}${subjectName ? ` · ${subjectName}` : ""}`);
   document.getElementById("qlvl-area").style.display = "none";
@@ -66,14 +72,19 @@ function startExam() {
   document.getElementById("qmode-badge").innerHTML =
     `<div class="mode-badge">${en ? "Mock exam" : "Examen blanc"}</div>`;
   document.getElementById("quiz-back-btn").onclick = () => {
-    if (state.cur.done || confirm("Abandonner l'examen ?")) go("exam");
+    if (!state.cur.done) {
+      if (!confirm("Abandonner l'examen ?")) return;
+      state.cur.done = true;
+      clearPendingQuiz();
+    }
+    go("exam");
   };
   document.getElementById("q-area").style.display = "block";
   document.getElementById("res-box").style.display = "none";
-  if (tMin > 0) {
+  if (cur.deadline && !examExpired()) {
     const top = document.getElementById("exam-top");
     top.style.display = "flex";
-    state.exam.timeLeft = tMin * 60;
+    state.exam.timeLeft = Math.ceil((cur.deadline - Date.now()) / 1000);
 
     const tickExamTimer = () => {
       const m = Math.floor(state.exam.timeLeft / 60)
@@ -101,6 +112,7 @@ function startExam() {
   } else {
     document.getElementById("exam-top").style.display = "none";
   }
+  if (examExpired()) return showResults();
   renderQ();
 }
 
@@ -115,6 +127,7 @@ function examExpired() {
 function renderExamControls() {
   const { idx, qs, answers, flags } = state.cur;
   const en = state.lang === "en";
+  savePendingQuiz();
   document.getElementById("exam-prog").textContent =
     "Q " + (idx + 1) + "/" + qs.length;
   document.querySelectorAll(".obt").forEach((button, i) => {

@@ -95,6 +95,7 @@ function openSuite() {
       if (historyPending) restoreQuestionHistory();
       updateContentCounts();
       renderResume();
+      renderPending();
     })
     .catch((error) => {
       suiteLoad = null;
@@ -134,7 +135,7 @@ function whenSuite(action) {
 }
 // Points d'entrée accessibles depuis l'accueil, le menu ou l'en-tête.
 function gateSuite() {
-  for (const name of ["go", "startTheme", "startSession", "resumeLast", "startSurprise", "startMicroQuiz", "setLanguage", "toggleLanguage"]) {
+  for (const name of ["go", "startTheme", "startSession", "resumeLast", "startSurprise", "startMicroQuiz", "resumeQuiz", "setLanguage", "toggleLanguage"]) {
     const original = window[name];
     window[name] = (...args) => {
       // Revenir à l'accueil annule l'action en attente.

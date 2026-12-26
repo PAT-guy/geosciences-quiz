@@ -92,14 +92,6 @@ function startDaily(tid, date) {
   save();
   const qs2 = qs.map((q) => ({ ...q, tid: t, lvl: 0 }));
   startQuizWith(qs2, "daily", svgIcon(THEMES[t].icon) + " Défi du jour", "Défi du jour");
-  const origShow = showResults;
-  window._origShowResults = origShow;
-  window.showResults = function () {
-    state.daily.done = true;
-    save();
-    origShow();
-    window.showResults = window._origShowResults;
-  };
 }
 // Calcule si la série du Défi du jour est "en jeu" : encore intacte mais pas
 // encore rejouée aujourd'hui (donc perdue si on ne joue pas avant minuit).

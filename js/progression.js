@@ -250,6 +250,9 @@ function startWeakQuiz() {
   );
 }
 function exportData() {
+  try {
+    localStorage.removeItem("geo_sans_export");
+  } catch (e) {}
   const data = {
     app: "geosciences_quiz",
     formatVersion: 1,

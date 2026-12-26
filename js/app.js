@@ -46,6 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   } catch (e) {}
   go("home");
+  startAddress();
   openSuite().catch((error) => console.warn("Questions non chargées :", error));
   setTimeout(() => {
     window._navFocusEnabled = true;
