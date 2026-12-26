@@ -1,4 +1,4 @@
-const version = "2af8281102df5fb0";
+const version = "6de97e08a2cac903";
 const assets = [
   "index.html",
   "manifest.json",
@@ -122,6 +122,8 @@ const assets = [
   "js/niveau.js",
   "js/progression.js",
   "js/app.js",
+  "js/recherche.js",
+  "js/partage.js",
   "js/mineraux.js",
   "js/stratigraphie.js",
   "js/orientation.js",

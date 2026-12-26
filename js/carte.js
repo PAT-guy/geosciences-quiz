@@ -2269,23 +2269,18 @@ const GISEMENT_EXTRA = {
   },
   g199: { operator_fr: "De Beers", operator_en: "De Beers", since: "1992" },
 };
+function gisementList() {
+  if (state.lang !== "en") return GISEMENTS_FR;
+  const translated = window.GISEMENTS_EN || [];
+  const ids = new Set(translated.map((g) => g.id));
+  return [...translated, ...GISEMENTS_FR.filter((g) => !ids.has(g.id))];
+}
 function renderGeoMap() {
   const el = document.getElementById("geomap-content");
   if (!el) return;
   const _EN = state.lang === "en";
   const GEO_TYPES = _EN ? GEO_TYPES_EN : GEO_TYPES_FR;
-  const GISEMENTS = _EN
-    ? (function () {
-        var tr = window.GISEMENTS_EN || [];
-        var trIds = tr.map(function (g) {
-          return g.id;
-        });
-        var missing = GISEMENTS_FR.filter(function (g) {
-          return trIds.indexOf(g.id) === -1;
-        });
-        return tr.concat(missing);
-      })()
-    : GISEMENTS_FR;
+  const GISEMENTS = gisementList();
 
   const W = 900,
     H = 450;

@@ -111,7 +111,7 @@
           console.warn(error);
           alert(
             "The English version could not be downloaded. Check your connection.\n" +
-              "La version anglaise n'a pas pu être téléchargée. Vérifiez votre connexion.",
+              "La version anglaise n'a pas pu être téléchargée. Vérifie ta connexion.",
           );
         },
       )

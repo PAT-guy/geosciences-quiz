@@ -234,7 +234,7 @@ function startWeakQuiz() {
     .sort((a, b) => a.pct - b.pct)
     .slice(0, 5);
   if (!weak.length) {
-    alert("Aucun point faible identifié ! Continuez à pratiquer.");
+    alert("Aucun point faible identifié ! Continue à t'entraîner.");
     return;
   }
   let qs = [];

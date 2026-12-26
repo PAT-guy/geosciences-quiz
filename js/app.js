@@ -35,16 +35,6 @@ document.addEventListener("DOMContentLoaded", () => {
       if (sb) sb.classList.add("collapsed");
     }
   } catch (e) {}
-  try {
-    var savedLang = localStorage.getItem("lang");
-    if (savedLang === "en") {
-      setTimeout(function () {
-        try {
-          if (typeof setLanguage === "function") setLanguage("en");
-        } catch (e) {}
-      }, 0);
-    }
-  } catch (e) {}
   go("home");
   startAddress();
   openSuite().catch((error) => console.warn("Questions non chargées :", error));

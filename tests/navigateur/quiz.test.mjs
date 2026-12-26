@@ -442,7 +442,7 @@ test('chaque icône existe et le menu change de langue sans la perdre', async (t
     }
     assert.match(await page.locator('#s-exam h2').textContent(), lang === 'en' ? /Mock Exam/ : /Examen Blanc/);
     assert.match(await page.locator('#s-exam .btn-p').first().textContent(), lang === 'en' ? /Begin/ : /Commencer/);
-    assert.equal(await page.locator('.nb .ico').count(), 30);
+    assert.equal(await page.locator('.nb .ico').count(), 32);
   }
 });
 
@@ -643,7 +643,7 @@ describe('historique des erreurs', { concurrency: 4 }, () => {
     const { page } = await open(t, { saved: { errors: [old(0), old(0)] } });
     await page.evaluate(() => go('errors'));
     assert.equal(await page.locator('.err-item').count(), 1);
-    assert.match(await page.locator('.err-item').textContent(), /Votre réponse : Ancien/);
+    assert.match(await page.locator('.err-item').textContent(), /Ta réponse : Ancien/);
   });
 });
 
@@ -981,7 +981,7 @@ test('en anglais, chaque notion du glossaire est unique et les messages sont tra
   await page.evaluate(() => { state.errors = []; startErrorQuiz(); });
   assert.equal(dialogs.at(-1), 'No mistakes recorded!');
   const left = await page.evaluate(() => ['strat', 'dashboard', 'errors', 'daily'].map((s) => { go(s); return document.getElementById('s-' + s).textContent; }).join(' '));
-  assert.doesNotMatch(left, /Hadéen|Cliquez|Pas encore|Aucune erreur|Défi du jour/);
+  assert.doesNotMatch(left, /Hadéen|Clique |Pas encore|Aucune erreur|Défi du jour/);
 });
 
 test("L'examen se limite à la matière choisie et annonce le nombre de questions", async (t) => {
@@ -1216,5 +1216,110 @@ describe('reprise d\'un quiz et adresses', { concurrency: 4 }, () => {
       dispatchEvent(new Event('afterprint'));
       return [open, document.querySelectorAll('#s-economy details[open]').length, ...['header', '#sidebar'].map((s) => getComputedStyle(document.querySelector(s)).display)];
     }), [0, 0, 'none', 'none']);
+  });
+});
+
+describe('recherche et séries partagées', { concurrency: 4 }, () => {
+  const titles = (page) => page.locator('#site-results h3').allTextContents();
+
+  test('la recherche couvre tout le site et ouvre le bon contenu', async (t) => {
+    const { page } = await open(t);
+    await page.locator('.home-search input').fill('Quartz');
+    await page.locator('.home-search button').click();
+    await page.waitForFunction(() => !document.getElementById('site-count').textContent.includes('pas encore'));
+    const groups = (await titles(page)).join();
+    for (const name of ['Minéraux', 'Glossaire', 'Cours pas à pas', 'Fiches de cours', 'Roches']) assert.match(groups, new RegExp(name));
+    await page.locator('#site-results section', { hasText: 'Minéraux' }).locator('li button').first().click();
+    assert.match(await page.textContent('#s-minerals article strong'), /Quartz/);
+    await page.goBack();
+    assert.equal(await page.inputValue('#site-q'), 'Quartz');
+    // Accents, indices et plusieurs mots.
+    for (const [text, group] of [['aquifere', 'Glossaire'], ['sio2', 'Minéraux'], ['ghawar', 'Gisements'], ['hydrogeologue', 'Métiers']]) {
+      await page.fill('#site-q', text);
+      assert.match((await titles(page)).join(), new RegExp(group), text);
+    }
+    await page.fill('#site-q', 'zzzz');
+    assert.match(await page.textContent('#site-count'), /Aucun résultat/);
+    await page.fill('#site-q', 'ghawar');
+    await page.locator('.site-hits button').first().click();
+    assert.equal(await page.evaluate(() => _geoSelected), 'g01');
+  });
+
+  test('chaque résultat ouvre une section sans erreur, dans les deux langues', async (t) => {
+    for (const lang of ['fr', 'en']) {
+      const { page } = await open(t, { lang });
+      await page.waitForFunction((l) => suiteOpen && state.lang === l, lang);
+      await page.evaluate(() => go('search'));
+      await page.waitForFunction(() => searchPacks().every(packReady));
+      const opened = await page.evaluate(() => buildSearchIndex().map((g) => {
+        go('search');
+        for (const item of [g.items[0], g.items.at(-1)]) item.open();
+        const at = location.hash;
+        closeCareerModal();
+        return [g.items.length > 0, at];
+      }));
+      assert.equal(opened.length, 9);
+      assert.ok(opened.every(([filled]) => filled));
+      assert.deepEqual(opened.map(([, at]) => at), ['#quiz', '#courses', '#fiches', '#glossary', '#minerals', '#rocks', '#fossils', '#search', '#geomap']);
+    }
+  });
+
+  test('une série créée s\'ouvre par son lien, dans la langue du lecteur', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => go('share'));
+    await page.selectOption('#share-tid', '5');
+    await page.locator('#share-list input').first().check();
+    await page.click('#share-random');
+    assert.match(await page.textContent('#share-count'), /^6 questions choisies/);
+    const link = await page.evaluate(() => seriesLink([...chosenCodes]));
+    const codes = link.split('#serie=')[1].split('.');
+    for (const lang of ['fr', 'en']) {
+      const other = await open(t, { lang, url: `${site}?x#serie=${codes.join('.')}` });
+      await other.page.locator('#opts').waitFor();
+      await other.page.waitForFunction(() => state.cur?.mode === 'serie');
+      assert.deepEqual(await other.page.evaluate(() => state.cur.qs.map((q) => q.uid)), codes.map((c) => `${lang}-${c}`));
+      assert.equal(await other.page.evaluate(() => location.hash), '#quiz');
+    }
+  });
+
+  test('un lien abîmé est signalé, une série se limite à soixante questions', async (t) => {
+    const { page, dialogs } = await open(t, { url: `${site}#serie=99-999.<img>` });
+    await page.waitForFunction(() => suiteOpen && location.hash === '');
+    assert.match(dialogs.at(-1), /aucune question connue/);
+    assert.equal(await page.evaluate(() => { go('share'); for (let i = 0; i < 20; i++) { document.getElementById('share-tid').value = i; shareRandom(); } return chosenCodes.size; }), 60);
+    assert.equal(await page.locator('#share-list input:enabled:not(:checked)').count(), 0);
+  });
+
+  test('le lien d\'un quiz terminé est copié', async (t) => {
+    const { page, context } = await open(t);
+    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.evaluate(() => { startQuizWith([QDB[1][0][0]], 'express', 'Essai', 'Essai'); state.cur.idx = 1; renderQ(); });
+    await page.getByRole('button', { name: 'Partager cette série' }).click();
+    await page.waitForFunction(() => document.getElementById('r-share').textContent.includes('copié'));
+    assert.match(await page.evaluate(() => navigator.clipboard.readText()), /#serie=01-\d{3}$/);
+  });
+
+  test('une adresse de section est respectée quand le site s\'ouvre en anglais', async (t) => {
+    const { page } = await open(t, { lang: 'en', url: `${site}#minerals` });
+    await page.waitForFunction(() => suiteOpen && state.lang === 'en' && document.getElementById('s-minerals').style.display === 'block');
+    assert.match(await page.textContent('#s-minerals h2'), /Geological atlas/);
+  });
+
+  test('les longues listes s\'affichent par tranches', async (t) => {
+    const { page } = await open(t);
+    await page.evaluate(() => go('glossary'));
+    assert.equal(await page.locator('.gloss-entry').count(), 40);
+    await page.click('#gloss-more');
+    assert.equal(await page.locator('.gloss-entry').count(), 80);
+    await page.fill('#gloss-q', 'aquifère captif');
+    assert.equal(await page.locator('#gloss-more').isVisible(), false);
+    await page.evaluate(() => go('careers'));
+    const before = await page.locator('.career-card').count();
+    await page.click('#career-more');
+    assert.ok(await page.locator('.career-card').count() > before);
+    await page.evaluate(() => go('biblio'));
+    assert.equal(await page.locator('.biblio-cat[open]').count(), 0);
+    await page.locator('.biblio-cat summary').first().click();
+    assert.ok(await page.locator('.biblio-link').first().isVisible());
   });
 });

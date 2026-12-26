@@ -20,7 +20,7 @@ function startLevel(tid, lvl) {
   save();
   if (!state.cur.qs.length) {
     document.getElementById("q-area").innerHTML =
-      '<p style="color:var(--muted);font-style:italic">Pas de questions pour ce niveau. Essayez un autre niveau.</p>';
+      '<p style="color:var(--muted);font-style:italic">Pas de questions pour ce niveau. Essaie un autre niveau.</p>';
     return;
   }
   document.getElementById("res-box").style.display = "none";
@@ -399,6 +399,10 @@ function renderResultButtons(pct) {
   if (mode === "session") steps.push([en ? "Another session" : "Une autre séance", startSession, "daily"]);
   if (tid < 0 && mode === "express") steps.push([en ? "Another round" : "Une autre série", startExpress, "express"]);
   if (tid >= 0) steps.push([themeCareersLabel(tid), () => goThemeCareers(tid), "career"]);
+  const codes = state.cur.qs.filter((q) => q.uid).map(questionCode);
+  if (codes.length && codes.length <= SERIES_MAX)
+    steps.push([en ? "Share this set" : "Partager cette série", () => copySeries(codes, document.getElementById("r-share")), "link"]);
+  document.getElementById("r-share").textContent = "";
   steps.push([en ? "Home" : "Accueil", () => go("home"), "home"]);
   document.getElementById("r-btns").replaceChildren(
     ...steps.map(([label, action, icon], i) => {
@@ -428,7 +432,7 @@ function startExpress() {
   const lvl = +document.getElementById("exp-lvl").value;
   const n = +document.getElementById("exp-count").value;
   if (!checked.length) {
-    alert("Sélectionnez au moins un thème.");
+    alert("Sélectionne au moins un thème.");
     return;
   }
   let pool = [];
