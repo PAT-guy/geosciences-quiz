@@ -267,7 +267,7 @@ QDB_EN[3] = {
         "The capillary pressure governing water retention in the reservoir's fine pores",
         "The surface pressure measured at the wellhead during production tests",
         "The lithostatic pressure exerted by the weight of the overlying formations on the reservoir",
-        "The pressure at which the first gas comes out of solution from the liquid phase during depressurization"
+        "The pressure at which the first gas comes out of solution"
       ],
       "c": 3,
       "e": "Bubble point: the pressure at which the first free gas appears during isothermal depressurization."

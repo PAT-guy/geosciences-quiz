@@ -381,7 +381,7 @@ QDB[15] = {
       "q": "La subsidence anthropique par pompage excessif des eaux souterraines s'explique par :",
       "opts": [
         "La dissolution chimique progressive des roches carbonatées constituant l'aquifère pompé",
-        "L’augmentation de la contrainte effective et la compaction quand la pression interstitielle baisse",
+        "La hausse de la contrainte effective, qui compacte les sédiments",
         "Le retrait thermique du sous-sol consécutif au refroidissement de la nappe phréatique",
         "L'érosion mécanique directe des particules fines par l'écoulement de l'eau pompée"
       ],
@@ -429,7 +429,7 @@ QDB[15] = {
       "q": "En haute mer, la vitesse de propagation d'un tsunami dépend principalement de :",
       "opts": [
         "La magnitude du séisme source : plus elle est élevée, plus l'onde se propage vite",
-        "La profondeur d'eau, selon la relation des ondes longues v = √(g×h), pouvant dépasser 700 km/h en pleine mer",
+        "La profondeur d'eau, selon la relation v = √(g×h), au-delà de 700 km/h en haute mer",
         "La force du vent, selon la relation de la houle v = g×T/2π, sans dépasser 80 km/h en pleine mer",
         "La température de l'eau de surface, les eaux chaudes favorisant une propagation plus rapide"
       ],
@@ -441,7 +441,7 @@ QDB[15] = {
       "q": "La classification des vitesses de mouvements de versant (Cruden & Varnes) distingue notamment :",
       "opts": [
         "Des mouvements superficiels à profonds",
-        "Des mouvements extrêmement lents à extrêmement rapides",
+        "Des mouvements très lents à très rapides",
         "Des mouvements de très petit à très grand volume",
         "Des mouvements très récents à très anciens"
       ],

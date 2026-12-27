@@ -272,7 +272,7 @@ QDB[4] = {
       "opts": [
         "Une régression marine avec recul progressif du littoral vers le large",
         "Un abaissement rapide du niveau de base relatif du bassin",
-        "Une transgression : les strates se déposent progressivement vers le continent",
+        "Une transgression : les dépôts avancent vers le continent",
         "Une érosion fluviatile localisée en tête de vallée incisée"
       ],
       "c": 2,
@@ -563,7 +563,7 @@ QDB[4] = {
         "Des oscillations climatiques lentes, sur des cycles d'environ 100 000 ans",
         "Des tsunamis globaux déclenchés par des séismes sous-marins majeurs",
         "Des événements volcaniques explosifs enregistrés dans les carottes de glace",
-        "Des réchauffements rapides du Groenland suivis de refroidissements plus progressifs"
+        "Des réchauffements rapides, puis un refroidissement lent"
       ],
       "c": 3,
       "e": "Environ 25 événements D-O sont reconnus durant le dernier glaciaire : réchauffement abrupt du Groenland en quelques décennies, puis refroidissement plus lent, en lien avec la circulation atlantique (AMOC). La périodicité de 1 470 ans souvent citée n'est pas statistiquement établie. Source : https://cp.copernicus.org/articles/3/129/2007/"
@@ -611,7 +611,7 @@ QDB[4] = {
         "La surface d'érosion basale marquant le début d'une nouvelle séquence de dépôt",
         "La surface correspondant au dépôt maximal de sédiments détritiques dans le bassin",
         "La limite physique entre deux systèmes de dépôt de nature sédimentaire différente",
-        "Le maximum de transgression, à la transition entre cortèges transgressif et de haut niveau"
+        "Le maximum de transgression, avant le cortège de haut niveau"
       ],
       "c": 3,
       "e": "La MFS est souvent condensée (black shale riche en matière organique) car l'apport clastique est minimum : c'est un excellent repère stratigraphique corrélable à l'échelle du bassin."
@@ -841,7 +841,7 @@ QDB[4] = {
         "Une résolution proche de l’année dans l’ensemble des séries sédimentaires du Phanérozoïque",
         "Une résolution limitée à une dizaine de millions d’années dans les séquences favorables",
         "±500 ka de précision, limitée aux séries sédimentaires du Mésozoïque",
-        "Une résolution pouvant atteindre quelques dizaines de milliers d’années dans les séquences favorables"
+        "Quelques dizaines de milliers d’années dans les séquences favorables"
       ],
       "c": 3,
       "e": "L’astrochronologie identifie des cycles orbitaux dans des archives sédimentaires. Sa précision dépend de la qualité du signal, des hiatus et des solutions orbitales. Une précision uniforme de ±20 ka sur 65 Ma ne peut pas être garantie."
@@ -899,7 +899,7 @@ QDB[4] = {
       "q": "L'intégration de la stratigraphie séquentielle avec la modélisation de bassin (forward modelling) permet de :",
       "opts": [
         "Mesurer l’âge numérique des strates à partir de leur géométrie simulée",
-        "Tester les effets de l’eustatisme, de la subsidence et des apports sur les séquences",
+        "Tester l’effet de l’eustatisme, de la subsidence et des apports",
         "Identifier les espèces fossiles attendues dans chaque cortège sédimentaire",
         "Déterminer la composition des fluides piégés dans les réservoirs du bassin"
       ],
@@ -961,7 +961,7 @@ QDB[4] = {
       "q": "La cyclostratigraphie astronomique permet de calibrer les échelles de temps géologique car :",
       "opts": [
         "La vitesse de sédimentation est rigoureusement constante sur toute la colonne étudiée",
-        "Les cycles sédimentaires peuvent être raccordés aux variations calculées de l’orbite terrestre",
+        "Les cycles sédimentaires se raccordent à l’orbite terrestre calculée",
         "Les cycles sédimentaires suivent les inversions magnétiques, de période constante",
         "Les cycles sédimentaires ont la même épaisseur dans tous les bassins étudiés"
       ],
@@ -1033,7 +1033,7 @@ QDB[4] = {
       "q": "Comment peut-on séparer les effets de température et de composition de l’eau dans le δ¹⁸O benthique ?",
       "opts": [
         "Le comparer à l’intensité magnétique du sédiment, par exemple après désaimantation",
-        "Le combiner à un indicateur de température indépendant, par exemple Mg/Ca après calibration",
+        "Le combiner à un indicateur de température, par exemple Mg/Ca",
         "Est directe et triviale, sans recours à un proxy de température complémentaire",
         "Le diviser par le δ¹⁸O des foraminifères planctoniques, par exemple de même taille"
       ],

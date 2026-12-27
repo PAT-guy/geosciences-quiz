@@ -18,8 +18,8 @@ const categorical = {
 // Indices de forme encore présents dans la banque. Ces plafonds ne doivent que
 // baisser : les réduire après chaque lot de réécriture.
 export const CUE_LIMITS = {
-  fr: { absolus: 0, catégoriques: 0, parenthèses: 20, longueur: 0 },
-  en: { absolus: 0, catégoriques: 0, parenthèses: 24, longueur: 0 },
+  fr: { absolus: 0, catégoriques: 0, parenthèses: 20, longueur: 0, plusLongue: 450 },
+  en: { absolus: 0, catégoriques: 0, parenthèses: 24, longueur: 0, plusLongue: 440 },
 };
 
 // En dessous de dix questions, un quiz de niveau serait plus court ou répétitif.
@@ -63,6 +63,8 @@ export function answerCues(question, language) {
     catégoriques: others.filter((o) => categorical[language].test(o)).length,
     parenthèses: alone((o) => o.includes('(')) ? 1 : 0,
     longueur: opts[c].length > longest * 1.15 && opts[c].length - longest > 5 ? 1 : 0,
+    // Une fois sur quatre au hasard : le plafond empêche « la plus longue » de redevenir un bon pari.
+    plusLongue: opts[c].length > longest ? 1 : 0,
   };
 }
 
@@ -74,7 +76,7 @@ export function validateBanks(banks, themeIds, levelIds, { minimum = 1, figures 
   for (const language of ['fr', 'en']) {
     const bank = banks[language];
     counts[language] = 0;
-    cues[language] = { absolus: 0, catégoriques: 0, parenthèses: 0, longueur: 0 };
+    cues[language] = { absolus: 0, catégoriques: 0, parenthèses: 0, longueur: 0, plusLongue: 0 };
     const stems = new Map();
     if (!bank || typeof bank !== 'object' || Array.isArray(bank)) {
       errors.push(`${language}: banque absente ou invalide`);

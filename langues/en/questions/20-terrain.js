@@ -398,7 +398,7 @@ QDB_EN[20] = {
       "opts": [
         "The list of minerals you hope to find during the day",
         "The scale of the map and the color code of the formations",
-        "The planned route, the return time and what to do if you are late",
+        "The planned route, the return time and a late-return plan",
         "The brand of the hammer and the weight of the samples"
       ],
       "c": 2,
@@ -701,7 +701,7 @@ QDB_EN[20] = {
         "The age and altitude of the outcrop, as well as the season of sampling",
         "Rock color and hardness, as well as the depth of the outcrop",
         "Silica content and density, as well as the distance to the laboratory",
-        "Zircon abundance and grain size, together with analytical protocol requirements"
+        "Zircon abundance and grain size, plus the protocol"
       ],
       "c": 3,
       "e": "Required mass varies greatly with rock type and separation yield. A value of 1–2 kg can be a practical order of magnitude, but is not a universal minimum."
@@ -1062,7 +1062,7 @@ QDB_EN[20] = {
       "opts": [
         "Standard equipment, a road map, and a meeting point at the summit",
         "A regional mapping protocol, regular exchanges with a publisher, predefined color legends and training specific to drawing or printing software",
-        "A dynamic risk assessment protocol, permanent communication with an observatory, predefined evacuation plans and training specific to volcanic or seismic hazards",
+        "A dynamic risk assessment, contact with an observatory and predefined evacuation plans",
         "A weather check at departure, a fast vehicle, and a camera"
       ],
       "c": 2,

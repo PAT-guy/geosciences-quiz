@@ -903,7 +903,7 @@ QDB_EN[15] = {
         "Seismic silence shows that the fault has become inactive",
         "Seismic silence signals that a large earthquake is imminent",
         "Seismic silence gives the date of the next earthquake",
-        "Some gaps slip aseismically and will not produce a large earthquake"
+        "Some gaps slip without producing a large earthquake"
       ],
       "c": 3,
       "e": "At Parkfield (California), the USGS forecast in 1985 an earthquake of about magnitude 6 before 1993; it struck in September 2004. Aseismic slip and irregular cycles complicate this kind of forecast. Source: https://earthquake.usgs.gov/learn/parkfield/"

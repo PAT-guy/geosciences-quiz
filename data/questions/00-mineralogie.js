@@ -287,7 +287,7 @@ QDB[0] = {
         "α = β = γ = 90°, trois axes égaux",
         "α = β = 90°, γ = 120°, deux axes égaux",
         "Trois angles obliques, tous différents de 90°",
-        "Deux angles droits et un angle généralement oblique"
+        "Deux angles droits et un angle oblique"
       ],
       "c": 3,
       "e": "Le système monoclinique : a≠b≠c, α=γ=90° mais β≠90°. Un seul axe de symétrie d'ordre 2."
@@ -420,7 +420,7 @@ QDB[0] = {
       "opts": [
         "Mesure la taille moyenne des cristallites analysées",
         "Détermine la teneur en eau structurale du minéral",
-        "Distingue les états du fer par leurs signatures hyperfines",
+        "Distingue les états d’oxydation du fer présents",
         "Identifie les groupes hydroxyles OH présents"
       ],
       "c": 2,
@@ -443,7 +443,7 @@ QDB[0] = {
       "q": "La topotaxie (épitaxie) entre minéraux se produit quand :",
       "opts": [
         "Ils partagent exactement la même composition chimique",
-        "Des relations cristallographiques favorisent une croissance orientée",
+        "Leurs réseaux cristallins imposent l’orientation",
         "Ils partagent exactement la même couleur en lumière naturelle",
         "Ils appartiennent tous deux au même système cristallin"
       ],
@@ -505,7 +505,7 @@ QDB[0] = {
       "q": "La méthode CA-ID-TIMS sur zircon atteint une précision de :",
       "opts": [
         "Une précision relative d’environ dix pour cent",
-        "Une précision relative de quelques centièmes à un dixième de pour cent",
+        "Une précision relative de 0,05 à 0,1 % environ",
         "Une précision relative de deux à cinq pour cent",
         "Une précision relative de l’ordre d’un millionième de pour cent"
       ],

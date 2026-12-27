@@ -19,7 +19,7 @@ QDB[9] = {
         "La teneur la plus élevée observée dans l'ensemble des sondages du gisement",
         "La teneur en stérile, c'est-à-dire la roche encaissante dépourvue de minerai",
         "La teneur moyenne pondérée de l'ensemble du gisement, toutes zones confondues",
-        "La teneur minimale rentable, en dessous de laquelle l'extraction n'est plus économique"
+        "La teneur minimale pour que l'extraction reste rentable"
       ],
       "c": 3,
       "e": "Cut-off grade : calculée à partir du prix du métal, des coûts d'extraction, de traitement et de vente. Delimite ore vs waste."
@@ -28,7 +28,7 @@ QDB[9] = {
       "uid": "fr-09-003",
       "q": "L'exploitation à ciel ouvert est préférée quand :",
       "opts": [
-        "Le gisement est peu profond, large et à faible teneur, avec un stripping ratio acceptable",
+        "Le gisement est peu profond, large et à faible teneur",
         "Le gisement est très profond et étroit, nécessitant un accès par puits vertical",
         "Le gisement est à très haute teneur mais de faible extension latérale",
         "Le terrain est difficile d'accès, avec un relief montagneux accidenté en surface"
@@ -405,7 +405,7 @@ QDB[9] = {
       "q": "La méthode de sublevel stoping est utilisée pour :",
       "opts": [
         "Les gisements tabulaires peu pendants, mieux adaptés à la méthode chambres et piliers",
-        "L’exploitation de gisements fortement pentés par des chambres desservies depuis des sous-niveaux",
+        "Les gisements fortement pentés, par chambres et sous-niveaux",
         "Les gisements à très faible résistance mécanique, nécessitant un remblai systématique",
         "L'exploitation des placers alluviaux, par dragage ou lavage gravimétrique des sédiments"
       ],

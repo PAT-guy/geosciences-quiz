@@ -17,7 +17,7 @@ QDB[12] = {
       "q": "Le lithium est principalement extrait de :",
       "opts": [
         "Des gisements porphyriques, où il serait associé au cuivre et au molybdène dans les intrusions granitiques",
-        "Les saumures des salars d'Amérique du Sud (triangle du lithium) et les pegmatites à spodumène d'Australie (Greenbushes)",
+        "Les saumures des salars d'Amérique du Sud et les pegmatites à spodumène d'Australie",
         "Des formations ferrifères rubanées (BIF), par précipitation chimique dans les océans précambriens anoxiques",
         "Des nodules polymétalliques de manganèse des grands fonds océaniques, riches en Mn, Ni, Cu et Co"
       ],
@@ -89,7 +89,7 @@ QDB[12] = {
       "q": "Sur le terrain, un géologue distingue deux minéraux visuellement proches principalement grâce à :",
       "opts": [
         "Des propriétés comme l’âge isotopique, la teneur en traces et la structure atomique",
-        "Des propriétés comme la dureté, le clivage, l'éclat et la densité, testables simplement sur place",
+        "Des propriétés testables sur place : dureté, clivage, éclat, densité",
         "Leur teneur exacte en métal, calculée instantanément sans passer par un laboratoire",
         "Des propriétés comme la position stratigraphique, l’altitude et l’orientation du relief"
       ],
@@ -113,7 +113,7 @@ QDB[12] = {
       "q": "Un métal dit « natif » comme l'or natif ou le cuivre natif désigne :",
       "opts": [
         "Un métal extrait et transformé dans le pays même où se trouve le gisement, sans importation",
-        "Un métal présent dans la nature sous forme d'élément pur, non combiné chimiquement à d'autres éléments",
+        "Un métal présent dans la nature à l’état d'élément, non combiné à d'autres",
         "Un métal purifié en usine jusqu’à plus de 99,9 %, par électrolyse d’un concentré",
         "Un métal dont la teneur dépasse 90% dans la roche encaissante"
       ],
@@ -368,7 +368,7 @@ QDB[12] = {
       "uid": "fr-12-031",
       "q": "Un skarn est un gisement qui se forme par :",
       "opts": [
-        "Un métasomatisme de contact entre une intrusion magmatique chaude et une roche carbonatée encaissante",
+        "Un métasomatisme de contact entre une intrusion et une roche carbonatée",
         "Un dépôt de sulfures sur le plancher océanique autour d’un évent hydrothermal de dorsale",
         "Une sédimentation chimique directe de silicates calciques dans un bassin marin peu profond",
         "Un transport et un tri gravitaire de minéraux denses dans un cours d'eau à fort courant"
@@ -429,7 +429,7 @@ QDB[12] = {
       "q": "Une province métallogénique désigne :",
       "opts": [
         "Une région administrative définie par un État pour délivrer les permis miniers sur son territoire",
-        "Une région géologique regroupant plusieurs gisements d'un même type, liés à un contexte géodynamique commun",
+        "Une région géologique où des gisements d'un même type partagent un contexte",
         "Un gisement unique de très grande taille, considéré comme représentatif de tout un continent",
         "Une zone administrative délivrant des permis miniers selon des règles communes à plusieurs pays"
       ],
@@ -513,7 +513,7 @@ QDB[12] = {
       "q": "La lixiviation en tas (heap leach) pour les minerais d'or à faible teneur consiste à :",
       "opts": [
         "Chauffer une pile de minerai concassé dans un four rotatif volatilisant l’or, récupéré par condensation",
-        "Arroser une pile de minerai concassé avec une solution cyanurée dissolvant l'or, récupéré ensuite sur charbon actif",
+        "Arroser du minerai concassé d’une solution cyanurée qui dissout l'or",
         "Flotter les particules d'or à l'aide de tensioactifs et de collecteurs, comme pour les minerais sulfurés",
         "Laver une pile de minerai concassé avec de l’eau douce entraînant l’or, récupéré par tamisage"
       ],
@@ -695,7 +695,7 @@ QDB[12] = {
       "q": "L'« urban mining », ou récupération des métaux à partir des déchets électroniques et automobiles, est motivée par :",
       "opts": [
         "L'impossibilité totale d'extraire ces métaux depuis des gisements primaires, désormais tous épuisés",
-        "Une teneur en métaux parfois supérieure à celle de certains minerais primaires, avec un impact environnemental réduit",
+        "Une teneur parfois supérieure à celle des minerais primaires, avec un impact réduit",
         "Une composition identique d’un appareil à l’autre, qui permet une fusion sans tri ni démontage préalable",
         "Une disparition des besoins en métaux primaires, les stocks urbains couvrant déjà la demande mondiale"
       ],
@@ -817,7 +817,7 @@ QDB[12] = {
       "q": "La datation Re-Os appliquée à la molybdénite (MoS₂) est particulièrement utile en métallogénie des porphyres car :",
       "opts": [
         "Elle mesure l’âge de dépôt des roches encaissantes",
-        "Elle contraint l’âge de cristallisation de la molybdénite",
+        "Elle date la cristallisation de la molybdénite",
         "Elle mesure la température de dépôt des sulfures",
         "Elle indique la profondeur d’érosion du gisement"
       ],
@@ -828,7 +828,7 @@ QDB[12] = {
       "uid": "fr-12-069",
       "q": "Le transport de l'or dissous dans les fluides hydrothermaux s'effectue principalement sous forme de complexes :",
       "opts": [
-        "Chlorurés à haute température et forte salinité, bisulfurés à température plus basse et pH proche de la neutralité",
+        "Chlorurés à haute température, bisulfurés à température plus basse et pH presque neutre",
         "Carbonatés à haute température et faible salinité, phosphatés à température plus basse et pH très acide",
         "Nitratés, l'or formant préférentiellement des liaisons avec l'azote dissous dans les fluides profonds",
         "Silicatés à haute température et forte salinité, organiques à température plus basse et pH basique"

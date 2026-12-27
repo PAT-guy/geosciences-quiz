@@ -26,6 +26,9 @@ function reportText(q) {
   ].join("\n");
 }
 // Le site n'a pas de serveur : le signalement passe par GitHub ou par une copie.
+// Adresse affichée dans la page À propos : elle n'est écrite qu'à cet endroit.
+const contactAddress = () => document.querySelector('#s-about a[href^="mailto:"]')?.getAttribute("href") || "";
+
 function reportBlock(q) {
   const en = state.lang === "en";
   const box = document.createElement("details");
@@ -34,14 +37,19 @@ function reportBlock(q) {
   title.textContent = en ? "Report an error" : "Signaler une erreur";
   const note = document.createElement("p");
   note.textContent = en
-    ? "On GitHub, the report is public and an account is needed. Otherwise, copy the text and send it to the person who shared the quiz with you."
-    : "Sur GitHub, le signalement est public et un compte est nécessaire. Sinon, copie le texte et envoie-le à la personne qui t'a partagé le quiz.";
+    ? "On GitHub, the report is public and an account is needed. By e-mail, no account is needed, but the site author sees your address."
+    : "Sur GitHub, le signalement est public et un compte est nécessaire. Par courriel, aucun compte n'est demandé, mais l'auteur du site voit ton adresse.";
   const link = document.createElement("a");
   link.className = "btn-s";
   link.target = "_blank";
   link.rel = "noopener";
   link.textContent = en ? "Report on GitHub" : "Signaler sur GitHub";
   link.href = `${ISSUES_URL}?${new URLSearchParams({ title: `${en ? "Possible error" : "Erreur possible"} : ${q.uid}`, body: reportText(q) })}`;
+  const mail = document.createElement("a");
+  mail.className = "btn-s";
+  mail.textContent = en ? "Report by e-mail" : "Signaler par courriel";
+  // encodeURIComponent : dans un lien mailto, « + » ne vaut pas une espace.
+  mail.href = `${contactAddress()}?subject=${encodeURIComponent(`RévisTerre ${q.uid}`)}&body=${encodeURIComponent(reportText(q))}`;
   const copy = document.createElement("button");
   copy.type = "button";
   copy.className = "btn-s";
@@ -60,6 +68,6 @@ function reportBlock(q) {
       area.select();
     }
   };
-  box.append(title, note, link, copy);
+  box.append(title, note, link, mail, copy);
   return box;
 }

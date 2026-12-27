@@ -19,7 +19,7 @@ QDB[8] = {
         "Perpendiculairement à la direction de propagation, comme les ondes S (cisaillement)",
         "Perpendiculairement à la direction de vibration, par cisaillement horizontal du milieu",
         "Le long de la surface terrestre, par un mouvement elliptique rétrograde des particules",
-        "Parallèlement à la direction de propagation, par compressions et dilatations alternées du milieu"
+        "Parallèlement à la vibration, par compressions et dilatations du milieu"
       ],
       "c": 3,
       "e": "Onde P (Primaire ou compressionnelle) : déformation parallèle à la direction de propagation. Se propage dans les solides, liquides et gaz."
@@ -28,7 +28,7 @@ QDB[8] = {
       "uid": "fr-08-003",
       "q": "La gravimétrie mesure :",
       "opts": [
-        "Les anomalies de g (Δg en mGal = 10⁻⁵ m/s²) liées aux contrastes de densité (Δρ) en profondeur",
+        "Les anomalies de g (Δg en mGal) liées aux contrastes de densité",
         "Le champ magnétique terrestre B (en Tesla ou nT) : domaine de la magnétométrie",
         "La vitesse des ondes sismiques Vp et Vs : domaine de la sismique réfraction/réflexion",
         "La résistivité électrique ρ (Ω.m) des formations : domaine de l'électrique/EM"
@@ -344,7 +344,7 @@ QDB[8] = {
       "opts": [
         "Des fractures verticales ouvertes, alignées selon la contrainte horizontale maximale",
         "Des variations de température progressives avec la profondeur d'enfouissement",
-        "La fabrique préférentielle des minéraux argileux et les fines laminations horizontales du shale",
+        "L’orientation des minéraux argileux et les fines laminations",
         "Des variations de composition chimique entre les différents niveaux argileux du shale"
       ],
       "c": 2,
@@ -709,7 +709,7 @@ QDB[8] = {
         "La structure de vitesse P (Vp) et à la densité ρ de la lithosphère par inversion des temps d'arrivées directes",
         "La structure de résistivité électrique (ρ en Ω.m) par conversion des données sismiques en anomalies MT",
         "L'atténuation sismique (1/Qp) dans le manteau asthenosphérique par mesures d'amplitude spectrales",
-        "La structure de vitesse S (Vs) de la croûte et du manteau supérieur par analyse de dispersion des ondes de Rayleigh et Love"
+        "La structure de vitesse S (Vs) de la croûte et du manteau supérieur, par dispersion"
       ],
       "c": 3,
       "e": "Ambient noise tomography : fréquences 0,05-1 Hz → Rayleigh (Vr vs T) → Vs(z) croûte-manteau sup. (Shapiro 2005)."

@@ -49,6 +49,9 @@ function openQuiz(cur, title, badge) {
   document.getElementById("q-area").style.display = "block";
   renderQ();
 }
+// « 2 800 » ne doit pas être coupé en fin de ligne.
+const keepNumbers = (text) => text.replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u202f");
+
 function renderQ() {
   const { qs, idx, score } = state.cur;
   const exam = state.cur.mode === "exam";
@@ -95,7 +98,7 @@ function renderQ() {
       goalHint.style.display = "none";
     }
   }
-  document.getElementById("q-txt").textContent = q.q;
+  document.getElementById("q-txt").textContent = keepNumbers(q.q);
   animateIn(document.querySelector("#q-area .qbox"));
   document.getElementById("q-figure").innerHTML = figureHTML(q);
   document.getElementById("key-hint").hidden = !!q.type;
@@ -360,7 +363,7 @@ function renderMissed() {
   missed.forEach((q) => {
     const item = document.createElement("li");
     const question = document.createElement("p");
-    question.textContent = q.q;
+    question.textContent = keepNumbers(q.q);
     const right = document.createElement("p");
     right.className = "missed-answer";
     right.innerHTML = "✓ " + correctText(q);

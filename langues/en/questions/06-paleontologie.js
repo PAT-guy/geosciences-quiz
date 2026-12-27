@@ -40,7 +40,7 @@ QDB_EN[6] = {
         "Rare and difficult to identify, restricted to exceptional preservation sites (Lagerstätten)",
         "Of long stratigraphic range and wide geographic distribution, rare and fragile",
         "Of short stratigraphic range and limited geographic distribution, rare and endemic",
-        "Short-ranging stratigraphically and widely distributed geographically, abundant and easily recognizable"
+        "Short-ranging, widely distributed, abundant and easily recognizable"
       ],
       "c": 3,
       "e": "Index fossil: short stratigraphic range (a good time marker), wide geographic distribution, abundance, and ease of identification."
@@ -408,7 +408,7 @@ QDB_EN[6] = {
         "Phytoplankton photosynthesis in the surface euphotic zone",
         "The maximum depth of light penetration in the water",
         "Global marine primary productivity",
-        "The preservation of calcareous skeletons according to water depth"
+        "The preservation of calcareous skeletons with depth"
       ],
       "c": 3,
       "e": "Below the CCD, complete calcite dissolution prevents any carbonate preservation in the sediments. CCD: the depth at which calcite dissolution equals supply. It controls the distribution of carbonate sediments versus abyssal red clays."
@@ -495,7 +495,7 @@ QDB_EN[6] = {
       "uid": "en-06-034",
       "q": "The high selectivity of mass extinctions (some groups disappear, others survive) is linked to:",
       "opts": [
-        "A combination of factors: body size, geographic range, and ecological specialization",
+        "A combination of factors: body size, range, and specialization",
         "A fixed order of seniority: the groups that appeared first disappear first",
         "An internal aging of lineages: each group has a programmed lifespan",
         "An effect of habitat: marine organisms survive better than land organisms"
@@ -557,7 +557,7 @@ QDB_EN[6] = {
       "opts": [
         "Determine the mineralogy of shells, their hardness, and their crystal system",
         "Measure the compaction rate of sediments, their permeability, and water content",
-        "Reconstruct the paleopositions of continents, migration routes, and biogeographic barriers",
+        "Reconstruct the positions of continents and migration routes",
         "Calculate the Moho depth, heat flow, and lithospheric thickness"
       ],
       "c": 2,
@@ -648,7 +648,7 @@ QDB_EN[6] = {
       "q": "Bergmann's rule predicts that:",
       "opts": [
         "Organisms from warm regions are larger in body size",
-        "Within warm-blooded species, individuals from cold regions are larger in body size",
+        "Within warm-blooded species, individuals from cold regions are larger",
         "All organisms, without exception, increase in size over geological time",
         "In warm-blooded species, individuals from cold regions have longer limbs"
       ],

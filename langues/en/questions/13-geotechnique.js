@@ -239,7 +239,7 @@ QDB_EN[13] = {
       "opts": [
         "Its capacity to resist a pure tensile stress without failure",
         "Its permeability to water under a given pressure",
-        "The maximum stress sustained in axial compression without confinement",
+        "The maximum axial stress sustained without confinement",
         "The tensile failure stress on a split disc"
       ],
       "c": 2,
@@ -629,7 +629,7 @@ QDB_EN[13] = {
       "q": "Site seismic response amplifies waves as a function of:",
       "opts": [
         "The ratio between building height and street width in dense urban districts",
-        "The impedance contrast (ρ×Vs) between the rock substratum and the overlying loose deposits",
+        "The impedance contrast (ρ×Vs) between bedrock and overlying deposits",
         "Reducing S-wave amplitude by energy dissipation in the loose deposits",
         "The density of the surface layer, whatever the nature of the underlying bedrock"
       ],
@@ -1070,7 +1070,7 @@ QDB_EN[13] = {
       "opts": [
         "Inject conventional Portland cement at very high pressure into the soil in place",
         "Heat the soil at depth to vitrify the grains together at high temperature",
-        "Use ureolytic bacteria to precipitate calcite between grains and improve the soil's strength",
+        "Use bacteria to precipitate calcite between the grains",
         "Temporarily freeze the soil at depth to stabilize a temporary excavation"
       ],
       "c": 2,

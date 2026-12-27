@@ -10,7 +10,7 @@ QDB_EN[17] = {
         "The frequency at which the satellite passes back over the same site",
         "The number of spectral bands recorded simultaneously by the sensor",
         "The precision of image georeferencing, related to control points and correction",
-        "The ability to distinguish spatial ground detail, related to sensor response and sampling"
+        "The ability to distinguish spatial detail on the ground"
       ],
       "c": 3,
       "e": "Pixel size is a sampling interval. Effective resolution also depends on optical response, contrast, noise and processing; detecting an object differs from resolving it."
@@ -197,7 +197,7 @@ QDB_EN[17] = {
       "opts": [
         "Vegetation reflectance in the visible and near-infrared domain",
         "Soil moisture content measured by passive microwaves",
-        "Thermal radiation emitted by the land surface, yielding its temperature",
+        "Thermal radiation emitted by the land surface",
         "Absorption of atmospheric CO₂ within the air column traversed"
       ],
       "c": 2,
@@ -563,7 +563,7 @@ QDB_EN[17] = {
       "uid": "en-17-056",
       "q": "Spatial interpolation by kriging, used for example to generate a DEM from elevation points, differs from IDW (inverse distance weighting) in that it:",
       "opts": [
-        "Relies on a statistical variogram model of spatial variance to weight neighbors",
+        "Relies on a variogram model to weight neighbors",
         "Relies on a fixed inverse power of distance to weight neighbors",
         "Relies on the value of the nearest point to fill each cell",
         "Relies on a triangulated network to interpolate linearly within facets"
@@ -1010,7 +1010,7 @@ QDB_EN[17] = {
       "opts": [
         "The first and last returns of each pulse, to distinguish the top of the target from bare ground",
         "The color of the target in visible light, to produce a textured orthophotograph of the terrain",
-        "The entire backscattered signal continuously, to characterize the complete vertical structure of the target",
+        "The entire backscattered signal, to describe the target's vertical structure",
         "A single average distance measurement integrated over the entire ground footprint of the beam"
       ],
       "c": 2,

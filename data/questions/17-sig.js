@@ -7,7 +7,7 @@ QDB[17] = {
         "La fréquence à laquelle le satellite repasse au-dessus d'un même site",
         "Le nombre de bandes spectrales enregistrées simultanément par le capteur",
         "La précision du géoréférencement de l'image, liée aux points de calage et à la correction",
-        "La capacité à distinguer spatialement des détails au sol, liée au capteur et à son échantillonnage"
+        "La capacité à distinguer des détails au sol"
       ],
       "c": 3,
       "e": "La taille du pixel est un pas d’échantillonnage. La résolution effective dépend aussi de la réponse optique, du contraste, du bruit et du traitement ; détecter un objet n’est pas la même chose que le résoudre."
@@ -224,7 +224,7 @@ QDB[17] = {
       "opts": [
         "Elle vend des images à la demande par l'intermédiaire d'opérateurs privés",
         "Elle n'est accessible qu'aux institutions de recherche européennes",
-        "Elle fournit des observations optiques et radar largement accessibles gratuitement",
+        "Elle fournit des images optiques et radar gratuites",
         "Elle remplace intégralement l'ensemble des satellites de la série Landsat"
       ],
       "c": 2,
@@ -865,7 +865,7 @@ QDB[17] = {
       "q": "La tomographie SAR (TomoSAR) exploite de multiples acquisitions à baselines différentes pour :",
       "opts": [
         "Estimer la composition minéralogique du sol au sein d’une cellule de résolution radar",
-        "Reconstruire la répartition verticale des diffuseurs au sein d'une cellule de résolution radar",
+        "Reconstruire la répartition verticale des diffuseurs dans une cellule",
         "Mesurer la température de surface du sol à partir de la phase du signal radar",
         "Suivre la vitesse horizontale d’un glacier par corrélation d’images successives"
       ],
@@ -962,7 +962,7 @@ QDB[17] = {
       "opts": [
         "Des règles fixes écrites par un cartographe pour colorier les unités selon leur âge",
         "Des levés manuels numérisés puis assemblés en une carte sans étape de prédiction",
-        "Des modèles entraînés sur des observations pour classer les terrains et prédire leur potentiel",
+        "Des modèles entraînés sur des observations pour classer les terrains",
         "Des équations de propagation d’ondes pour calculer la profondeur des couches"
       ],
       "c": 2,

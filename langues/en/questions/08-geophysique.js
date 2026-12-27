@@ -171,7 +171,7 @@ QDB_EN[8] = {
       "opts": [
         "Air pressure changes the mass of the instrument",
         "Wind makes the gravimeter vibrate during readings",
-        "Gravity decreases with elevation above the reference level",
+        "Gravity decreases with elevation above sea level",
         "The temperature of the rock changes with the season"
       ],
       "c": 2,
