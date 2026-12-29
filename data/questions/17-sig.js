@@ -276,7 +276,7 @@ QDB[17] = {
         "Elle s’appuie sur un cône tangent propre à chaque pays et à chaque latitude"
       ],
       "c": 1,
-      "e": "UTM est une projection conforme en fuseaux, généralement larges de 6°. Elle ne conserve pas les surfaces."
+      "e": "UTM est une projection conforme en fuseaux, généralement larges de 6°. Elle ne conserve pas les surfaces. Source : https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system"
     },
     {
       "uid": "fr-17-025",
@@ -324,7 +324,7 @@ QDB[17] = {
         "Un nuage de points laser dont la densité dépend de la vitesse de l’avion"
       ],
       "c": 0,
-      "e": "Les produits SRTM courants ont notamment un pas d’environ 30 m. Le pas horizontal ne doit pas être confondu avec la précision verticale, qui varie avec le relief et la couverture."
+      "e": "Les produits SRTM courants ont notamment un pas d’environ 30 m. Le pas horizontal ne doit pas être confondu avec la précision verticale, qui varie avec le relief et la couverture. Source : https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission"
     },
     {
       "uid": "fr-17-029",
@@ -374,7 +374,7 @@ QDB[17] = {
         "5 m"
       ],
       "c": 2,
-      "e": "Les bandes bleu (B2), vert (B3), rouge (B4) et PIR (B8) de Sentinel-2 sont acquises à 10 m ; six bandes red-edge/SWIR sont à 20 m et trois bandes atmosphériques à 60 m."
+      "e": "Les bandes bleu (B2), vert (B3), rouge (B4) et PIR (B8) de Sentinel-2 sont acquises à 10 m ; six bandes red-edge/SWIR sont à 20 m et trois bandes atmosphériques à 60 m. Source : https://sentiwiki.copernicus.eu/web/s2-mission"
     },
     {
       "uid": "fr-17-032",
@@ -542,7 +542,7 @@ QDB[17] = {
         "Le NDVI confond la végétation et les surfaces d'eau"
       ],
       "c": 1,
-      "e": "Sur sol nu, le NDVI est biaisé par la réflectance du sol. Le SAVI (L=0,5 standard) corrige cet effet pour les zones arides."
+      "e": "Sur sol nu, le NDVI est biaisé par la réflectance du sol. Le SAVI (L=0,5 standard) corrige cet effet pour les zones arides. Source : https://en.wikipedia.org/wiki/Soil-adjusted_vegetation_index"
     },
     {
       "uid": "fr-17-046",

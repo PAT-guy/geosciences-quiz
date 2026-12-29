@@ -82,7 +82,7 @@ QDB[7] = {
         "La couleur de la roche : blanc, gris ou brun, selon la matière organique"
       ],
       "c": 2,
-      "e": "Dunham (1962) : mudstone, wackestone, packstone, grainstone, boundstone selon la texture et le support."
+      "e": "Dunham (1962) : mudstone, wackestone, packstone, grainstone, boundstone selon la texture et le support. Source : https://en.wikipedia.org/wiki/Dunham_classification"
     },
     {
       "uid": "fr-07-008",

@@ -103,7 +103,7 @@ QDB_EN[7] = {
         "The color of the rock: white, gray or brown, depending on organic matter"
       ],
       "c": 2,
-      "e": "Dunham (1962): mudstone, wackestone, packstone, grainstone, boundstone, based on texture and grain support."
+      "e": "Dunham (1962): mudstone, wackestone, packstone, grainstone, boundstone, based on texture and grain support. Source: https://en.wikipedia.org/wiki/Dunham_classification"
     },
     {
       "tid": 7,

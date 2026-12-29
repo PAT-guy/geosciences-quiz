@@ -46,7 +46,7 @@ QDB[10] = {
         "L'inclinaison maximale par rapport à l'horizontale, mesurée perpendiculairement à la direction de couche"
       ],
       "c": 3,
-      "e": "Pendage (dip) : angle d'inclinaison maximum de la surface de couche par rapport à l'horizontale (0° à 90°)."
+      "e": "Pendage (dip) : angle d'inclinaison maximum de la surface de couche par rapport à l'horizontale (0° à 90°). Source : https://en.wikipedia.org/wiki/Strike_and_dip"
     },
     {
       "uid": "fr-10-005",
@@ -348,7 +348,7 @@ QDB[10] = {
         "La recristallisation dynamique du quartz sous contrainte, sans fusion de la roche"
       ],
       "c": 2,
-      "e": "Les pseudotachylites (Sibson 1975) sont les seules preuves directes de tremblements de terre anciens dans le registre géologique : leur épaisseur et texture révèlent les conditions de la rupture sismique."
+      "e": "Les pseudotachylites (Sibson 1975) sont les seules preuves directes de tremblements de terre anciens dans le registre géologique : leur épaisseur et texture révèlent les conditions de la rupture sismique. Source : https://en.wikipedia.org/wiki/Pseudotachylyte"
     },
     {
       "uid": "fr-10-030",

@@ -103,7 +103,7 @@ QDB_EN[2] = {
         "Generally below about 20°API"
       ],
       "c": 3,
-      "e": "Thresholds depend on classification. Heavy oil does not invariably require enhanced recovery."
+      "e": "Thresholds depend on classification. Heavy oil does not invariably require enhanced recovery. Source: https://en.wikipedia.org/wiki/API_gravity"
     },
     {
       "tid": 2,
@@ -429,7 +429,7 @@ QDB_EN[2] = {
         "Deep water, cold T, high pressure"
       ],
       "c": 3,
-      "e": "Hydrates are stable at low T (0-15°C) and high P (>5-10 MPa) → deep seafloors (>300-500m) or permafrost."
+      "e": "Hydrates are stable at low T (0-15°C) and high P (>5-10 MPa) → deep seafloors (>300-500m) or permafrost. Source: https://en.wikipedia.org/wiki/Methane_clathrate"
     },
     {
       "tid": 2,
@@ -1102,7 +1102,7 @@ QDB_EN[2] = {
         "Deep mudstones distant from reservoir rocks"
       ],
       "c": 1,
-      "e": "At P > 7.4 MPa and T > 31°C (supercritical CO₂ conditions), CO₂ becomes dense (about 400 to 800 kg/m³), which reduces the volume to store. It stays lighter than brine and tends to rise, so the seal is essential. Detail: Deep saline aquifers (>800 m), with an impermeable seal."
+      "e": "At P > 7.4 MPa and T > 31°C (supercritical CO₂ conditions), CO₂ becomes dense (about 400 to 800 kg/m³), which reduces the volume to store. It stays lighter than brine and tends to rise, so the seal is essential. Detail: Deep saline aquifers (>800 m), with an impermeable seal. Source: https://netl.doe.gov/carbon-management/carbon-storage/faqs/carbon-storage-faqs"
     },
     {
       "tid": 2,
@@ -1266,7 +1266,7 @@ QDB_EN[2] = {
         "One central vertical well, cold water at the top, pumping at the base"
       ],
       "c": 1,
-      "e": "SAGD (Butler 1985): steam injected in the upper well heats the bitumen (viscosity drops from 10⁶ to 10 cP), which then drains by gravity to the lower producing well."
+      "e": "SAGD (Butler 1985): steam injected in the upper well heats the bitumen (viscosity drops from 10⁶ to 10 cP), which then drains by gravity to the lower producing well. Source: https://en.wikipedia.org/wiki/Steam-assisted_gravity_drainage"
     },
     {
       "tid": 2,

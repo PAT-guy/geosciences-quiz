@@ -46,7 +46,7 @@ QDB[9] = {
         "Dissout le minerai en place, avec pompage de la solution vers la surface"
       ],
       "c": 1,
-      "e": "Room and pillar : chambres + piliers (20-50% du volume). Simple et économique mais récupération partielle (50-80%)."
+      "e": "Room and pillar : chambres + piliers (20-50% du volume). Simple et économique mais récupération partielle (50-80%). Source : https://en.wikipedia.org/wiki/Room_and_pillar_mining"
     },
     {
       "uid": "fr-09-005",
@@ -58,7 +58,7 @@ QDB[9] = {
         "Le traitement thermique"
       ],
       "c": 2,
-      "e": "Les sulfures (notamment la pyrite) exposés à l'eau et à l'air s'oxydent : 2 FeS₂ + 7 O₂ + 2 H₂O → 2 FeSO₄ + 2 H₂SO₄, libérant acide sulfurique et métaux en solution. C'est un problème majeur de réhabilitation des mines abandonnées."
+      "e": "Les sulfures (notamment la pyrite) exposés à l'eau et à l'air s'oxydent : 2 FeS₂ + 7 O₂ + 2 H₂O → 2 FeSO₄ + 2 H₂SO₄, libérant acide sulfurique et métaux en solution. C'est un problème majeur de réhabilitation des mines abandonnées. Source : https://pubs.usgs.gov/fs/fs073-02/fs073-02.html"
     },
     {
       "uid": "fr-09-006",
@@ -386,7 +386,7 @@ QDB[9] = {
         "La couleur, la dureté Mohs, l’éclat et la minéralogie de la roche"
       ],
       "c": 2,
-      "e": "Le Q de Barton (1974) couvre 6 ordres de grandeur (0,001–1000) ; il est directement utilisé pour dimensionner le soutènement des galeries et des cavernes souterraines."
+      "e": "Le Q de Barton (1974) couvre 6 ordres de grandeur (0,001–1000) ; il est directement utilisé pour dimensionner le soutènement des galeries et des cavernes souterraines. Source : https://en.wikipedia.org/wiki/Q-system_(geotechnical_engineering)"
     },
     {
       "uid": "fr-09-033",
@@ -458,7 +458,7 @@ QDB[9] = {
         "Actualise tous les flux futurs au taux d'actualisation : VAN = Σ[FCFt/(1+r)^t] − I₀"
       ],
       "c": 3,
-      "e": "VAN = Σ[FCFt/(1+r)^t] - I₀. VAN > 0 → projet créateur de valeur. TRI = r tel que VAN = 0."
+      "e": "VAN = Σ[FCFt/(1+r)^t] - I₀. VAN > 0 → projet créateur de valeur. TRI = r tel que VAN = 0. Source : https://en.wikipedia.org/wiki/Net_present_value"
     },
     {
       "uid": "fr-09-039",
@@ -482,7 +482,7 @@ QDB[9] = {
         "Les différences de mouillabilité qui favorisent l’attachement sélectif aux bulles d’air"
       ],
       "c": 3,
-      "e": "La flottation (2/3 du traitement mondial des métaux de base) utilise des collecteurs (xanthates) qui rendent les sulfures hydrophobes et des moussants (MIBC) qui stabilisent les bulles."
+      "e": "La flottation (2/3 du traitement mondial des métaux de base) utilise des collecteurs (xanthates) qui rendent les sulfures hydrophobes et des moussants (MIBC) qui stabilisent les bulles. Source : https://en.wikipedia.org/wiki/Froth_flotation"
     },
     {
       "uid": "fr-09-041",

@@ -58,7 +58,7 @@ QDB_EN[10] = {
         "The maximum inclination relative to the horizontal, measured perpendicular to the strike of the bed"
       ],
       "c": 3,
-      "e": "Dip: the maximum angle of inclination of the bedding surface relative to the horizontal (0° to 90°)."
+      "e": "Dip: the maximum angle of inclination of the bedding surface relative to the horizontal (0° to 90°). Source: https://en.wikipedia.org/wiki/Strike_and_dip"
     },
     {
       "tid": 10,
@@ -426,7 +426,7 @@ QDB_EN[10] = {
         "Dynamic recrystallization of quartz under stress, without melting of the rock"
       ],
       "c": 2,
-      "e": "Pseudotachylytes (Sibson 1975) are the only direct evidence of ancient earthquakes in the geological record; their thickness and texture reveal the conditions of seismic rupture."
+      "e": "Pseudotachylytes (Sibson 1975) are the only direct evidence of ancient earthquakes in the geological record; their thickness and texture reveal the conditions of seismic rupture. Source: https://en.wikipedia.org/wiki/Pseudotachylyte"
     },
     {
       "tid": 10,

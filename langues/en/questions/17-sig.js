@@ -156,7 +156,7 @@ QDB_EN[17] = {
         "It preserves distances between all points and removes scale variation"
       ],
       "c": 1,
-      "e": "UTM is a conformal projection divided into zones, generally 6° wide. It does not preserve areas."
+      "e": "UTM is a conformal projection divided into zones, generally 6° wide. It does not preserve areas. Source: https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system"
     },
     {
       "tid": 17,
@@ -467,7 +467,7 @@ QDB_EN[17] = {
         "A laser point cloud whose density depends on aircraft speed"
       ],
       "c": 0,
-      "e": "Common SRTM products notably have approximately 30 m spacing. Horizontal spacing is not vertical accuracy, which varies with relief and cover."
+      "e": "Common SRTM products notably have approximately 30 m spacing. Horizontal spacing is not vertical accuracy, which varies with relief and cover. Source: https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission"
     },
     {
       "tid": 17,
@@ -509,7 +509,7 @@ QDB_EN[17] = {
         "5 m"
       ],
       "c": 2,
-      "e": "The blue (B2), green (B3), red (B4), and NIR (B8) bands of Sentinel-2 are acquired at 10 m; six red-edge/SWIR bands are at 20 m, and three atmospheric bands are at 60 m."
+      "e": "The blue (B2), green (B3), red (B4), and NIR (B8) bands of Sentinel-2 are acquired at 10 m; six red-edge/SWIR bands are at 20 m, and three atmospheric bands are at 60 m. Source: https://sentiwiki.copernicus.eu/web/s2-mission"
     },
     {
       "uid": "en-17-052",
@@ -694,7 +694,7 @@ QDB_EN[17] = {
         "NDVI confuses vegetation with water surfaces"
       ],
       "c": 1,
-      "e": "On bare soil, NDVI is biased by soil reflectance. SAVI (standard L=0.5) corrects for this effect in arid areas."
+      "e": "On bare soil, NDVI is biased by soil reflectance. SAVI (standard L=0.5) corrects for this effect in arid areas. Source: https://en.wikipedia.org/wiki/Soil-adjusted_vegetation_index"
     },
     {
       "tid": 17,
