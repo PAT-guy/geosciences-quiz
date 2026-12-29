@@ -819,6 +819,78 @@ QDB[11] = {
       ],
       "c": 1,
       "e": "La coloration, souvent couplée au ferricyanure de potassium, est un test simple et rapide."
+    },
+    {
+      "uid": "fr-11-120",
+      "q": "En quoi consiste le « problème de la dolomite » évoqué en laboratoire ?",
+      "opts": [
+        "Elle se dissout instantanément dans l’eau de mer actuelle",
+        "Elle se forme en laboratoire plus vite que la calcite",
+        "Elle précipite très difficilement aux conditions de surface",
+        "Elle ne contient pratiquement pas de magnésium dans son réseau cristallin"
+      ],
+      "c": 2,
+      "e": "L’eau de mer actuelle est sursaturée en dolomite, mais la précipitation est freinée par la cinétique. Source : https://en.wikipedia.org/wiki/Dolomite_(mineral)"
+    },
+    {
+      "uid": "fr-11-122",
+      "q": "Comment des microbes peuvent-ils favoriser la précipitation de dolomite ?",
+      "opts": [
+        "En augmentant l’alcalinité et en consommant des sulfates",
+        "En acidifiant fortement l’eau et en libérant des sulfates",
+        "En retirant tout le magnésium dissous du milieu",
+        "En chauffant le sédiment au-delà de cent degrés"
+      ],
+      "c": 0,
+      "e": "La sulfato-réduction et la méthanogenèse couplée à l’oxydation anaérobie du méthane sont citées. Source : https://en.wikipedia.org/wiki/Dolomitization"
+    },
+    {
+      "uid": "fr-11-123",
+      "q": "Dans le modèle de la sebkha, d’où vient la saumure dolomitisante riche en magnésium ?",
+      "opts": [
+        "De la pluie abondante, qui dilue l’eau et abaisse nettement la salinité du sédiment",
+        "De la fusion des glaces, qui apporte une eau froide et douce",
+        "Du magma, qui libère des fluides au contact des carbonates",
+        "De l’évaporation, qui fait précipiter du gypse et élève le rapport Mg/Ca"
+      ],
+      "c": 3,
+      "e": "Le retrait du calcium dans le gypse ou l’anhydrite enrichit relativement la saumure en magnésium."
+    },
+    {
+      "uid": "fr-11-126",
+      "q": "Qu’est-ce qui caractérise une dolomite dite hydrothermale ?",
+      "opts": [
+        "Des fluides plus chauds que l’encaissant, souvent guidés par des failles",
+        "Des fluides froids de surface, infiltrés depuis les sols à travers les fractures ouvertes",
+        "Un dépôt détritique de grains de dolomite transportés",
+        "Une précipitation dans des lacs peu profonds et évaporés"
+      ],
+      "c": 0,
+      "e": "Elle forme des corps irréguliers autour des failles, souvent avec de la dolomite en selle."
+    },
+    {
+      "uid": "fr-11-127",
+      "q": "Qu’est-ce qu’une dolomicrite ?",
+      "opts": [
+        "Une dolomie à grands cristaux à faces courbes",
+        "Un calcaire à ooïdes fortement cimenté par de la calcite",
+        "Une roche siliceuse issue de spicules d’éponges",
+        "Une dolomie à cristaux très fins, souvent précoce"
+      ],
+      "c": 3,
+      "e": "Sa finesse permet souvent de conserver les structures sédimentaires, comme dans les milieux de sebkha."
+    },
+    {
+      "uid": "fr-11-128",
+      "q": "Que désigne une dolomie à texture saccharoïde ?",
+      "opts": [
+        "Une boue très fine d’aspect lisse et porcelané",
+        "Un ensemble de fibres disposées en éventails",
+        "Une mosaïque de cristaux grenus d’aspect « sucré »",
+        "Une brèche dont les clastes flottent dans le sel"
+      ],
+      "c": 2,
+      "e": "Les pores entre les rhomboèdres peuvent en faire un bon réservoir."
     }
   ],
   "3": [
@@ -1193,6 +1265,54 @@ QDB[11] = {
       ],
       "c": 0,
       "e": "Ces fluides peuvent créer une porosité vacuolaire avant l’arrivée des hydrocarbures."
+    },
+    {
+      "uid": "fr-11-121",
+      "q": "Quel composant dissous de l’eau de mer est réputé freiner la dolomitisation ?",
+      "opts": [
+        "Le chlorure, qui forme des paires avec le calcium",
+        "Le sulfate, qui forme des paires avec le magnésium",
+        "Le potassium, qui remplace le carbone dans le réseau",
+        "La silice, qui occupe la place du magnésium"
+      ],
+      "c": 1,
+      "e": "La réduction bactérienne des sulfates lève en partie cette inhibition. Source : https://en.wikipedia.org/wiki/Dolomitization"
+    },
+    {
+      "uid": "fr-11-124",
+      "q": "Quel est le moteur de l’écoulement dans le modèle de reflux par infiltration ?",
+      "opts": [
+        "La flottabilité de l’eau douce, qui la fait remonter",
+        "La chaleur d’une intrusion, qui crée une convection",
+        "La densité élevée de la saumure, qui la fait descendre",
+        "La compaction des argiles, qui chasse l’eau vers le haut"
+      ],
+      "c": 2,
+      "e": "La saumure évaporée, plus dense, percole vers le bas à travers les sédiments carbonatés sous-jacents."
+    },
+    {
+      "uid": "fr-11-125",
+      "q": "Que suppose le modèle de dolomitisation par mélange d’eaux ?",
+      "opts": [
+        "Un mélange de pétrole et d’eau salée à la base d’un réservoir profond",
+        "Un mélange d’eau douce et d’eau de mer dans la zone côtière",
+        "Un mélange de magma et d’eau de mer sur une dorsale",
+        "Un mélange de deux saumures sous une couche de sel"
+      ],
+      "c": 1,
+      "e": "Ce modèle est aujourd’hui très discuté : peu d’exemples actuels montrent une dolomitisation massive ainsi."
+    },
+    {
+      "uid": "fr-11-130",
+      "q": "Quelle géométrie prend souvent un corps de dolomite hydrothermale lié à une faille ?",
+      "opts": [
+        "Étroit le long de la faille, puis élargi dans les couches perméables",
+        "Plat, continu et d’épaisseur régulière à l’échelle de tout le bassin sédimentaire",
+        "Sphérique et isolé, sans relation avec les fractures",
+        "Limité à une mince croûte à la surface du sol"
+      ],
+      "c": 0,
+      "e": "On parle parfois de forme en « champignon » ou en « sapin de Noël »."
     }
   ],
   "4": [
@@ -1423,6 +1543,30 @@ QDB[11] = {
       ],
       "c": 3,
       "e": "Les deux résultent de la pression-dissolution ; la teneur en argile influence la forme obtenue."
+    },
+    {
+      "uid": "fr-11-129",
+      "q": "Pourquoi le remplacement de la calcite par la dolomite, à volume de CO₃ constant, peut-il créer de la porosité ?",
+      "opts": [
+        "La dolomite occupe un volume molaire plus grand que deux calcites",
+        "La dolomite occupe un volume molaire plus petit que deux calcites",
+        "La réaction transforme une partie du calcium en gaz",
+        "La réaction fait fondre les grains les plus fins"
+      ],
+      "c": 1,
+      "e": "Le gain théorique est d’environ 12 à 13 %, mais un apport de carbonate peut ensuite combler les pores."
+    },
+    {
+      "uid": "fr-11-131",
+      "q": "Quand la température de précipitation augmente, à eau égale, comment évolue le δ¹⁸O de la dolomite ?",
+      "opts": [
+        "Il devient plus haut, c’est-à-dire plus enrichi en ¹⁸O",
+        "Il reste fixe, car la température n’agit pas",
+        "Il change de signe à chaque degré supplémentaire",
+        "Il devient plus bas, c’est-à-dire plus appauvri en ¹⁸O"
+      ],
+      "c": 3,
+      "e": "Le fractionnement minéral-eau diminue avec la température ; la composition du fluide compte aussi."
     }
   ]
 };

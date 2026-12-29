@@ -888,6 +888,96 @@ QDB_EN[11] = {
       ],
       "c": 1,
       "e": "Often combined with potassium ferricyanide, staining is a quick, simple test."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 35,
+      "uid": "en-11-120",
+      "q": "What is the \"dolomite problem\" seen in the laboratory?",
+      "opts": [
+        "It dissolves instantly when placed in present-day seawater",
+        "It forms in the laboratory faster than calcite",
+        "It precipitates with great difficulty at surface conditions",
+        "Its lattice holds hardly a trace of magnesium"
+      ],
+      "c": 2,
+      "e": "Modern seawater is supersaturated in dolomite, but kinetics hold precipitation back. Source: https://en.wikipedia.org/wiki/Dolomite_(mineral)"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 36,
+      "uid": "en-11-122",
+      "q": "How can microbes favour dolomite precipitation?",
+      "opts": [
+        "By raising alkalinity and consuming sulfate",
+        "By strongly acidifying water and releasing sulfate",
+        "By removing all dissolved magnesium from the medium",
+        "By heating the sediment above one hundred degrees"
+      ],
+      "c": 0,
+      "e": "Sulfate reduction and methanogenesis coupled with anaerobic methane oxidation are cited. Source: https://en.wikipedia.org/wiki/Dolomitization"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 37,
+      "uid": "en-11-123",
+      "q": "In the sabkha model, where does the Mg-rich dolomitizing brine come from?",
+      "opts": [
+        "Rain, which dilutes the water and lowers sediment salinity",
+        "Melting ice, which supplies cold fresh water",
+        "Magma, which releases fluids next to the carbonates",
+        "Evaporation, which precipitates gypsum and raises Mg/Ca"
+      ],
+      "c": 3,
+      "e": "Removing calcium into gypsum or anhydrite leaves the brine relatively richer in magnesium."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 38,
+      "uid": "en-11-126",
+      "q": "What characterises so-called hydrothermal dolomite?",
+      "opts": [
+        "Fluids hotter than the host rock, often guided by faults",
+        "Cold surface fluids that seeped down from soils through open fractures",
+        "A detrital deposit of transported dolomite grains",
+        "Precipitation in shallow evaporating lakes"
+      ],
+      "c": 0,
+      "e": "It forms irregular bodies around faults, often with saddle dolomite."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 39,
+      "uid": "en-11-127",
+      "q": "What is a dolomicrite?",
+      "opts": [
+        "A dolostone made of large crystals with curved faces",
+        "A fully cemented oolitic limestone",
+        "A siliceous rock made of sponge spicules",
+        "A very finely crystalline, often early, dolostone"
+      ],
+      "c": 3,
+      "e": "Its fineness often preserves sedimentary structures, as in sabkha settings."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 40,
+      "uid": "en-11-128",
+      "q": "What does a sucrosic dolostone refer to?",
+      "opts": [
+        "A very fine mud with a smooth, porcelain look",
+        "A set of fibres arranged in fans",
+        "A mosaic of granular, sugar-like crystals",
+        "A breccia with clasts floating in salt"
+      ],
+      "c": 2,
+      "e": "Pores between the rhombs can make it a good reservoir."
     }
   ],
   "3": [
@@ -1340,6 +1430,66 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "These fluids can create vuggy porosity before hydrocarbons arrive."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 32,
+      "uid": "en-11-121",
+      "q": "Which dissolved component of seawater is thought to hinder dolomitization?",
+      "opts": [
+        "Chloride, which pairs up with calcium",
+        "Sulfate, which pairs up with magnesium",
+        "Potassium, which replaces carbon in the lattice",
+        "Silica, which takes the place of magnesium"
+      ],
+      "c": 1,
+      "e": "Bacterial sulfate reduction partly lifts this inhibition. Source: https://en.wikipedia.org/wiki/Dolomitization"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 33,
+      "uid": "en-11-124",
+      "q": "What drives flow in the seepage-reflux model?",
+      "opts": [
+        "The buoyancy of fresh water, which makes it rise slowly",
+        "Heat from an intrusion, which sets up convection",
+        "The high density of the brine, which makes it sink",
+        "Compaction of shales, which drives water upward"
+      ],
+      "c": 2,
+      "e": "Evaporated brine, being denser, percolates down through the underlying carbonate sediments."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 34,
+      "uid": "en-11-125",
+      "q": "What does the mixing-zone dolomitization model assume?",
+      "opts": [
+        "A mix of oil and salt water at the base of a deep reservoir",
+        "A mix of fresh water and seawater in the coastal zone",
+        "A mix of magma and seawater on a ridge",
+        "A mix of two brines beneath a salt layer"
+      ],
+      "c": 1,
+      "e": "The model is now strongly debated: few modern examples show massive dolomitization this way."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 35,
+      "uid": "en-11-130",
+      "q": "What shape does a fault-related hydrothermal dolomite body often take?",
+      "opts": [
+        "Narrow along the fault, then spreading into permeable beds",
+        "Flat, continuous and evenly thick across the whole sedimentary basin",
+        "Spherical and isolated, unrelated to fractures",
+        "Limited to a thin crust at the ground surface"
+      ],
+      "c": 0,
+      "e": "It is sometimes described as a \"mushroom\" or \"Christmas tree\" shape."
     }
   ],
   "4": [
@@ -1654,6 +1804,36 @@ QDB_EN[11] = {
       ],
       "c": 3,
       "e": "Both result from pressure solution; clay content influences the shape obtained."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 23,
+      "uid": "en-11-129",
+      "q": "Why can replacing calcite with dolomite, conserving CO₃, create porosity?",
+      "opts": [
+        "Dolomite takes up a much larger molar volume than two calcites",
+        "Dolomite takes up a smaller molar volume than two calcites",
+        "The reaction turns part of the calcium into gas",
+        "The reaction melts the finest grains"
+      ],
+      "c": 1,
+      "e": "The theoretical gain is about 12 to 13%, but added carbonate can later fill the pores."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 24,
+      "uid": "en-11-131",
+      "q": "As precipitation temperature rises, with the same water, how does dolomite δ¹⁸O change?",
+      "opts": [
+        "It gets higher, meaning more enriched in ¹⁸O",
+        "It stays fixed, as temperature does not affect it",
+        "It changes sign with each extra degree",
+        "It gets lower, meaning more depleted in ¹⁸O"
+      ],
+      "c": 3,
+      "e": "Mineral-water fractionation decreases with temperature; fluid composition matters too."
     }
   ]
 };
