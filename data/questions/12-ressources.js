@@ -313,6 +313,54 @@ QDB[12] = {
       ],
       "c": 2,
       "e": "Les critères ESG conditionnent l'accès aux marchés financiers (EU Taxonomy, SFDR) et à la licence sociale, modifiant fondamentalement la stratégie minière."
+    },
+    {
+      "uid": "fr-12-083",
+      "q": "Pour l’Union européenne, qu’est-ce qui rend une matière première « critique » ?",
+      "opts": [
+        "Sa faible abondance dans la croûte terrestre, sans égard à son usage industriel",
+        "Son prix élevé sur les marchés, comme pour les pierres précieuses",
+        "Son poids économique allié à un risque élevé sur l’approvisionnement",
+        "Sa radioactivité, qui impose des règles de transport strictes"
+      ],
+      "c": 2,
+      "e": "La liste est révisée tous les trois ans ; elle comptait 34 matières en 2023. Source : https://en.wikipedia.org/wiki/Critical_Raw_Materials_Act"
+    },
+    {
+      "uid": "fr-12-089",
+      "q": "Qu’est-ce qu’une carbonatite ?",
+      "opts": [
+        "Une roche magmatique faite à plus de 50 % de carbonates",
+        "Un calcaire récifal fortement recristallisé au cours de son enfouissement",
+        "Une dolomie formée par évaporation dans une sebkha",
+        "Un grès à ciment calcitique d’origine continentale"
+      ],
+      "c": 0,
+      "e": "Rares, les carbonatites sont des cibles majeures pour les terres rares et le niobium. Source : https://en.wikipedia.org/wiki/Carbonatite"
+    },
+    {
+      "uid": "fr-12-093",
+      "q": "Le spodumène, principal minerai de lithium des pegmatites, appartient aux :",
+      "opts": [
+        "Pyroxènes",
+        "Feldspaths",
+        "Carbonates",
+        "Sulfures"
+      ],
+      "c": 0,
+      "e": "C’est un aluminosilicate de lithium, LiAl(SiO₃)₂. Source : https://en.wikipedia.org/wiki/Spodumene"
+    },
+    {
+      "uid": "fr-12-100",
+      "q": "De quelle alternance est faite une formation de fer rubané ?",
+      "opts": [
+        "De charbon et de grès riches en feldspaths altérés",
+        "D’oxydes de fer et de chert pauvre en fer",
+        "De sel gemme et de gypse massif",
+        "De basalte et de cendres volcaniques"
+      ],
+      "c": 1,
+      "e": "La plupart datent du Précambrien et témoignent de l’oxygénation des océans. Source : https://en.wikipedia.org/wiki/Banded_iron_formation"
     }
   ],
   "2": [
@@ -579,6 +627,138 @@ QDB[12] = {
       ],
       "c": 3,
       "e": "PERC 2017 est compatible avec le CRIRSCO international : les géologues européens peuvent reporter selon PERC pour les marchés financiers de l'UE."
+    },
+    {
+      "uid": "fr-12-084",
+      "q": "Pourquoi le recyclage ne suffit-il pas à couvrir la demande en métaux de la transition à court terme ?",
+      "opts": [
+        "Les métaux perdent leurs propriétés atomiques dès la première refonte",
+        "La demande croît vite et les objets en service ne sont pas encore en fin de vie",
+        "Le recyclage des métaux de la transition est interdit par la réglementation minière en vigueur",
+        "Les gisements primaires sont épuisés depuis la fin du siècle dernier"
+      ],
+      "c": 1,
+      "e": "Le stock recyclable reflète la consommation passée, bien plus faible que la demande actuelle pour ces usages."
+    },
+    {
+      "uid": "fr-12-086",
+      "q": "Le complexe du Bushveld est surtout connu pour :",
+      "opts": [
+        "Ses diamants remontés par des cheminées de kimberlite",
+        "Ses saumures riches en lithium au pied d’un volcan",
+        "Ses fers rubanés d’origine chimique et marine",
+        "Ses immenses réserves de platinoïdes et de chrome"
+      ],
+      "c": 3,
+      "e": "Situé en Afrique du Sud, c’est une grande intrusion litée d’environ 2 milliards d’années, avec le Merensky Reef et la couche UG2. Source : https://en.wikipedia.org/wiki/Bushveld_Igneous_Complex"
+    },
+    {
+      "uid": "fr-12-087",
+      "q": "Comment se forment les niveaux de chromite des grandes intrusions litées ?",
+      "opts": [
+        "Par altération tropicale de roches sédimentaires carbonatées",
+        "Par précipitation tardive à partir d’eaux de pluie froides",
+        "Par ségrégation précoce de cristaux dans la chambre magmatique",
+        "Par accumulation mécanique de sable lourd sur les plages actuelles"
+      ],
+      "c": 2,
+      "e": "La chromite cristallise tôt et s’accumule en couches (gisements stratiformes). Source : https://en.wikipedia.org/wiki/Chromite"
+    },
+    {
+      "uid": "fr-12-088",
+      "q": "Une komatiite est :",
+      "opts": [
+        "Une lave acide très visqueuse, typique des arcs actuels",
+        "Une lave ultramafique très riche en MgO, surtout archéenne",
+        "Une roche sédimentaire détritique riche en carbonate de magnésium",
+        "Un granite tardif riche en éléments incompatibles"
+      ],
+      "c": 1,
+      "e": "Définie par au moins 18 % de MgO, elle peut porter des sulfures de nickel. Source : https://en.wikipedia.org/wiki/Komatiite"
+    },
+    {
+      "uid": "fr-12-090",
+      "q": "Quel couple de minéraux fournit classiquement les terres rares ?",
+      "opts": [
+        "La chalcopyrite et la bornite",
+        "La galène et la sphalérite",
+        "L’hématite et la magnétite",
+        "La bastnäsite et la monazite"
+      ],
+      "c": 3,
+      "e": "La bastnäsite est un fluorocarbonate, la monazite un phosphate. Source : https://en.wikipedia.org/wiki/Rare-earth_element"
+    },
+    {
+      "uid": "fr-12-092",
+      "q": "De quoi proviennent le plus souvent les pegmatites ?",
+      "opts": [
+        "Des premiers cristaux denses accumulés au plancher d’une grande chambre magmatique",
+        "Du dernier liquide, riche en volatils, d’un magma en cours de cristallisation",
+        "De l’évaporation d’un lac salé dans un bassin fermé",
+        "Du métamorphisme à basse température d’un calcaire pur"
+      ],
+      "c": 1,
+      "e": "La faible viscosité de ce liquide favorise de très grands cristaux et des zonations minérales. Source : https://en.wikipedia.org/wiki/Pegmatite"
+    },
+    {
+      "uid": "fr-12-094",
+      "q": "La lépidolite, autre porteur de lithium, est :",
+      "opts": [
+        "Un sel, soluble dans l’eau froide",
+        "Un oxyde noir à éclat métallique",
+        "Un carbonate qui réagit à l’acide",
+        "Un mica, souvent rose à lilas"
+      ],
+      "c": 3,
+      "e": "On la trouve dans des pegmatites, des greisens et certains granites. Source : https://en.wikipedia.org/wiki/Lepidolite"
+    },
+    {
+      "uid": "fr-12-096",
+      "q": "Dans la caldeira de McDermitt (Nevada), le lithium est surtout contenu dans :",
+      "opts": [
+        "Des filons de sulfures de plomb et de zinc",
+        "Des sédiments argileux d’origine volcanique",
+        "Des nodules de manganèse du fond marin",
+        "Des placers alluviaux riches en minéraux lourds"
+      ],
+      "c": 1,
+      "e": "C’est un des grands gisements de type volcano-sédimentaire. Source : https://en.wikipedia.org/wiki/Lithium"
+    },
+    {
+      "uid": "fr-12-097",
+      "q": "Comment une saumure de salar s’enrichit-elle en lithium jusqu’à devenir exploitable ?",
+      "opts": [
+        "Par évaporation dans un bassin fermé sous climat aride",
+        "Par dilution sous de fortes pluies dans un bassin ouvert",
+        "Par refroidissement rapide au contact d’un glacier",
+        "Par compaction d’une tourbe en charbon"
+      ],
+      "c": 0,
+      "e": "Le lithium, très soluble, reste dans la saumure pendant que d’autres sels précipitent."
+    },
+    {
+      "uid": "fr-12-098",
+      "q": "Un gisement de type Mississippi Valley (MVT) correspond à :",
+      "opts": [
+        "Du cuivre et de l’or autour d’un porphyre",
+        "Du chrome en couches dans une intrusion mafique",
+        "Du nickel dans une latérite tropicale",
+        "Du plomb et du zinc dans des roches carbonatées"
+      ],
+      "c": 3,
+      "e": "Les sulfures (galène, sphalérite) sont déposés par des saumures de bassin, après la sédimentation. Source : https://en.wikipedia.org/wiki/Carbonate-hosted_lead-zinc_ore_deposits"
+    },
+    {
+      "uid": "fr-12-101",
+      "q": "En France, sur quel massif le projet EMILI prévoit-il d’extraire du lithium ?",
+      "opts": [
+        "Le granite de Beauvoir, à Échassières dans l’Allier",
+        "Le massif du Mont-Blanc, près de Chamonix",
+        "Le granite de Flamanville, près de la centrale nucléaire, dans la Manche",
+        "Le volcan du Puy de Dôme, près de Clermont"
+      ],
+      "c": 0,
+      "e": "Le lithium y est porté par un mica ; le projet est conduit par Imerys."
     }
   ],
   "3": [
@@ -785,6 +965,54 @@ QDB[12] = {
       ],
       "c": 3,
       "e": "Les performances de la XRF portable dépendent de l’élément, de la matrice, de l’humidité et de la préparation. Une précision adaptée au contrôle de teneur ne peut pas être supposée pour tout échantillon."
+    },
+    {
+      "uid": "fr-12-085",
+      "q": "Dans un magma mafique, qu’est-ce qui permet de concentrer Ni, Cu et platinoïdes par immiscibilité ?",
+      "opts": [
+        "La séparation d’un liquide sulfuré dense qui capte ces métaux",
+        "La cristallisation de quartz qui repousse ces métaux au sommet",
+        "L’évaporation du magma qui laisse les métaux en surface",
+        "La dissolution de ces métaux dans l’eau de mer froide"
+      ],
+      "c": 0,
+      "e": "La saturation en soufre, souvent favorisée par la contamination par l’encaissant, fait apparaître ce second liquide."
+    },
+    {
+      "uid": "fr-12-091",
+      "q": "Quel phosphate concentre de préférence l’yttrium et les terres rares lourdes ?",
+      "opts": [
+        "La monazite",
+        "L’apatite",
+        "Le xénotime",
+        "La turquoise"
+      ],
+      "c": 2,
+      "e": "La monazite accueille plutôt les terres rares légères, comme le cérium. Source : https://en.wikipedia.org/wiki/Rare-earth_element"
+    },
+    {
+      "uid": "fr-12-095",
+      "q": "Pourquoi chauffe-t-on le concentré de spodumène avant d’en extraire le lithium ?",
+      "opts": [
+        "Pour évaporer le lithium et le recueillir sous forme de gaz",
+        "Pour fondre le quartz et laisser le spodumène flotter dessus",
+        "Pour passer à la forme β, plus facile à attaquer chimiquement",
+        "Pour transformer le silicate en un sulfure très magnétique"
+      ],
+      "c": 2,
+      "e": "La transition α vers β se produit vers 900 °C et au-delà. Source : https://en.wikipedia.org/wiki/Spodumene"
+    },
+    {
+      "uid": "fr-12-102",
+      "q": "La Copperbelt d’Afrique centrale, gisement stratiforme dans des sédiments, est une grande source de cuivre et de :",
+      "opts": [
+        "Platine",
+        "Étain",
+        "Titane",
+        "Cobalt"
+      ],
+      "c": 3,
+      "e": "Elle s’étend entre la Zambie et la République démocratique du Congo."
     }
   ],
   "4": [
@@ -967,6 +1195,18 @@ QDB[12] = {
       ],
       "c": 2,
       "e": "Les CRD (ex. Santa Eulalia, Mexique ; Leadville, USA) résultent du remplacement de calcaires par des assemblages Pb-Zn-Ag depuis des fluides magmatiques-hydrothermaux."
+    },
+    {
+      "uid": "fr-12-099",
+      "q": "Qu’est-ce qui distingue surtout un gisement SEDEX d’un gisement MVT ?",
+      "opts": [
+        "Un dépôt lié à un granite, dans l’auréole de contact métamorphique",
+        "Une concentration mécanique de grains lourds par les rivières et les vagues marines",
+        "Un dépôt contemporain ou proche de la sédimentation, sur le fond marin",
+        "Une altération météorique en climat tropical humide"
+      ],
+      "c": 2,
+      "e": "Le SEDEX est exhalatif et stratiforme ; le MVT remplace des carbonates déjà formés."
     }
   ]
 };

@@ -1049,7 +1049,7 @@ describe('chargement en deux temps', () => {
 
   test('un clic avant l\'arrivée des questions est exécuté ensuite', async (t) => {
     const { page, crashes, release } = await slowHome(t);
-    assert.equal((await page.locator('#hero-n-q').textContent()).replace(/\s/g, ''), '1875');
+    assert.equal((await page.locator('#hero-n-q').textContent()).replace(/\s/g, ''), '1895');
     await page.locator('.hero-cta-micro').click();
     await page.locator('#suite-wait').waitFor();
     await release((route) => route.continue());

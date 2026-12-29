@@ -301,6 +301,66 @@ QDB_EN[12] = {
       ],
       "c": 1,
       "e": "Base metals, present at higher concentrations, are expressed in % (e.g., 0.5% Cu); precious metals, much more dilute, are expressed in g/t or ppm (e.g., 1.5 g/t Au)."
+    },
+    {
+      "tid": 12,
+      "lvl": 1,
+      "idx": 12,
+      "uid": "en-12-083",
+      "q": "For the European Union, what makes a raw material \"critical\"?",
+      "opts": [
+        "Scarcity in the crust, whatever its industrial use",
+        "A high market price, as for gemstones",
+        "Economic weight combined with a high supply risk",
+        "Radioactivity, which imposes strict transport rules"
+      ],
+      "c": 2,
+      "e": "The list is revised every three years; it held 34 materials in 2023. Source: https://en.wikipedia.org/wiki/Critical_Raw_Materials_Act"
+    },
+    {
+      "tid": 12,
+      "lvl": 1,
+      "idx": 13,
+      "uid": "en-12-089",
+      "q": "What is a carbonatite?",
+      "opts": [
+        "An igneous rock made of more than 50% carbonate minerals",
+        "A reef limestone strongly recrystallized during its deep burial",
+        "A dolostone formed by evaporation in a sabkha",
+        "A sandstone with continental calcite cement"
+      ],
+      "c": 0,
+      "e": "Rare rocks, carbonatites are major targets for rare earths and niobium. Source: https://en.wikipedia.org/wiki/Carbonatite"
+    },
+    {
+      "tid": 12,
+      "lvl": 1,
+      "idx": 14,
+      "uid": "en-12-093",
+      "q": "Spodumene, the main lithium ore in pegmatites, belongs to the:",
+      "opts": [
+        "Pyroxenes",
+        "Feldspars",
+        "Carbonates",
+        "Sulfides"
+      ],
+      "c": 0,
+      "e": "It is a lithium aluminium silicate, LiAl(SiO₃)₂. Source: https://en.wikipedia.org/wiki/Spodumene"
+    },
+    {
+      "tid": 12,
+      "lvl": 1,
+      "idx": 15,
+      "uid": "en-12-100",
+      "q": "What alternation makes up a banded iron formation?",
+      "opts": [
+        "Coal and altered feldspar sandstone",
+        "Iron oxides and iron-poor chert",
+        "Rock salt and massive gypsum",
+        "Basalt and volcanic ash"
+      ],
+      "c": 1,
+      "e": "Most are Precambrian and record the oxygenation of the oceans. Source: https://en.wikipedia.org/wiki/Banded_iron_formation"
     }
   ],
   "2": [
@@ -630,6 +690,171 @@ QDB_EN[12] = {
       ],
       "c": 1,
       "e": "In a tropical climate, poorly soluble elements (Al, Fe, Ti) remain in place and become relatively enriched, while the more mobile Ca, Na, Mg, K, and Si are leached out, the mechanism underlying the formation of laterites and bauxites."
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 24,
+      "uid": "en-12-084",
+      "q": "Why can recycling not cover short-term demand for energy-transition metals?",
+      "opts": [
+        "Metals lose their atomic properties at the first remelting",
+        "Demand grows fast and goods in use have not reached end of life",
+        "Recycling of transition metals is banned by the mining regulations now in force",
+        "Primary deposits have been exhausted since last century"
+      ],
+      "c": 1,
+      "e": "The recyclable stock reflects past consumption, far below current demand for these uses."
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 25,
+      "uid": "en-12-086",
+      "q": "The Bushveld Complex is best known for:",
+      "opts": [
+        "Its diamonds brought up from great depth through kimberlite pipes",
+        "Its lithium-rich brines at the foot of a volcano",
+        "Its banded iron of chemical, marine origin",
+        "Its vast reserves of platinum-group metals and chromium"
+      ],
+      "c": 3,
+      "e": "In South Africa, it is a large layered intrusion about 2 billion years old, with the Merensky Reef and UG2 layer. Source: https://en.wikipedia.org/wiki/Bushveld_Igneous_Complex"
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 26,
+      "uid": "en-12-087",
+      "q": "How do chromite layers form in large layered intrusions?",
+      "opts": [
+        "By tropical weathering of carbonate sedimentary rocks",
+        "By late precipitation from cold rainwater",
+        "By early segregation of crystals in the magma chamber",
+        "By build-up of heavy sand on modern beaches"
+      ],
+      "c": 2,
+      "e": "Chromite crystallizes early and accumulates in layers (stratiform deposits). Source: https://en.wikipedia.org/wiki/Chromite"
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 27,
+      "uid": "en-12-088",
+      "q": "A komatiite is:",
+      "opts": [
+        "A very viscous felsic lava, typical of modern arcs",
+        "A very MgO-rich ultramafic lava, mostly Archean",
+        "A sedimentary rock rich in magnesium carbonate",
+        "A late granite rich in incompatible elements"
+      ],
+      "c": 1,
+      "e": "Defined by at least 18% MgO, it can host nickel sulfides. Source: https://en.wikipedia.org/wiki/Komatiite"
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 28,
+      "uid": "en-12-090",
+      "q": "Which pair of minerals classically supplies rare earths?",
+      "opts": [
+        "Chalcopyrite and bornite",
+        "Galena and sphalerite",
+        "Hematite and magnetite",
+        "Bastnäsite and monazite"
+      ],
+      "c": 3,
+      "e": "Bastnäsite is a fluorocarbonate, monazite a phosphate. Source: https://en.wikipedia.org/wiki/Rare-earth_element"
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 29,
+      "uid": "en-12-092",
+      "q": "Where do most pegmatites come from?",
+      "opts": [
+        "The first crystals piled at the floor of a magma chamber",
+        "The last, volatile-rich melt of a crystallizing magma",
+        "Evaporation of a salt lake in a closed basin",
+        "Low-temperature metamorphism of a pure limestone"
+      ],
+      "c": 1,
+      "e": "The low viscosity of this melt favours very large crystals and mineral zoning. Source: https://en.wikipedia.org/wiki/Pegmatite"
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 30,
+      "uid": "en-12-094",
+      "q": "Lepidolite, another lithium carrier, is:",
+      "opts": [
+        "A salt, soluble in cold water",
+        "A black oxide with metallic lustre",
+        "A carbonate that reacts with acid",
+        "A mica, often pink to lilac"
+      ],
+      "c": 3,
+      "e": "It occurs in pegmatites, greisens and some granites. Source: https://en.wikipedia.org/wiki/Lepidolite"
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 31,
+      "uid": "en-12-096",
+      "q": "In the McDermitt Caldera (Nevada), lithium is mainly held in:",
+      "opts": [
+        "Veins of lead and zinc sulfides",
+        "Clay-rich sediments of volcanic origin",
+        "Manganese nodules on the sea floor",
+        "Alluvial placers rich in heavy minerals"
+      ],
+      "c": 1,
+      "e": "It is one of the large volcano-sedimentary deposits. Source: https://en.wikipedia.org/wiki/Lithium"
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 32,
+      "uid": "en-12-097",
+      "q": "How does a salar brine become rich enough in lithium to be mined?",
+      "opts": [
+        "By evaporation in a closed basin under an arid climate",
+        "By dilution under heavy seasonal rain in an open, well-drained basin",
+        "By rapid cooling in contact with a glacier",
+        "By compaction of peat into coal"
+      ],
+      "c": 0,
+      "e": "Highly soluble lithium stays in the brine while other salts precipitate."
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 33,
+      "uid": "en-12-098",
+      "q": "A Mississippi Valley-type (MVT) deposit consists of:",
+      "opts": [
+        "Copper and gold disseminated around a porphyry",
+        "Chromium layered in a mafic intrusion",
+        "Nickel in a tropical laterite",
+        "Lead and zinc hosted in carbonate rocks"
+      ],
+      "c": 3,
+      "e": "Sulfides (galena, sphalerite) are deposited by basinal brines, after sedimentation. Source: https://en.wikipedia.org/wiki/Carbonate-hosted_lead-zinc_ore_deposits"
+    },
+    {
+      "tid": 12,
+      "lvl": 2,
+      "idx": 34,
+      "uid": "en-12-101",
+      "q": "In France, from which body does the EMILI project plan to extract lithium?",
+      "opts": [
+        "The Beauvoir granite at Échassières, Allier",
+        "The Mont Blanc massif, near Chamonix",
+        "The Flamanville granite, near the nuclear plant in Manche",
+        "The Puy de Dôme volcano, near Clermont"
+      ],
+      "c": 0,
+      "e": "Lithium is carried there by a mica; the project is run by Imerys."
     }
   ],
   "3": [
@@ -917,6 +1142,66 @@ QDB_EN[12] = {
       ],
       "c": 1,
       "e": "Some electronic waste (circuit boards) exhibits Au or Cu grades higher than those of primary ores; recycling reduces pressure on primary resources but remains limited by collection rates."
+    },
+    {
+      "tid": 12,
+      "lvl": 3,
+      "idx": 21,
+      "uid": "en-12-085",
+      "q": "In a mafic magma, what lets Ni, Cu and PGE concentrate by immiscibility?",
+      "opts": [
+        "Separation of a dense sulfide liquid that captures these metals",
+        "Early quartz crystallization that pushes these metals up to the roof of the chamber",
+        "Evaporation of the magma, leaving metals at the surface",
+        "Dissolution of these metals in cold seawater"
+      ],
+      "c": 0,
+      "e": "Sulfur saturation, often helped by contamination from host rocks, produces this second liquid."
+    },
+    {
+      "tid": 12,
+      "lvl": 3,
+      "idx": 22,
+      "uid": "en-12-091",
+      "q": "Which phosphate preferentially hosts yttrium and heavy rare earths?",
+      "opts": [
+        "Monazite",
+        "Apatite",
+        "Xenotime",
+        "Turquoise"
+      ],
+      "c": 2,
+      "e": "Monazite rather takes up light rare earths such as cerium. Source: https://en.wikipedia.org/wiki/Rare-earth_element"
+    },
+    {
+      "tid": 12,
+      "lvl": 3,
+      "idx": 23,
+      "uid": "en-12-095",
+      "q": "Why is spodumene concentrate heated before lithium extraction?",
+      "opts": [
+        "To boil off the lithium and collect it as a gas",
+        "To melt all the quartz and let the solid spodumene float on top",
+        "To turn it into the β form, easier to attack chemically",
+        "To turn the silicate into a strongly magnetic sulfide"
+      ],
+      "c": 2,
+      "e": "The α to β transition occurs at about 900 °C and above. Source: https://en.wikipedia.org/wiki/Spodumene"
+    },
+    {
+      "tid": 12,
+      "lvl": 3,
+      "idx": 24,
+      "uid": "en-12-102",
+      "q": "The Central African Copperbelt, a sediment-hosted stratiform deposit, is a major source of copper and:",
+      "opts": [
+        "Platinum",
+        "Tin",
+        "Titanium",
+        "Cobalt"
+      ],
+      "c": 3,
+      "e": "It stretches across Zambia and the Democratic Republic of the Congo."
     }
   ],
   "4": [
@@ -1084,6 +1369,21 @@ QDB_EN[12] = {
       ],
       "c": 0,
       "e": "The Rayleigh number determines whether a hydrothermal system develops vigorous convection; coupled with permeability (which often feeds back with mineral precipitation clogging fractures), it structures numerical models of mineralizing fluid circulation."
+    },
+    {
+      "tid": 12,
+      "lvl": 4,
+      "idx": 13,
+      "uid": "en-12-099",
+      "q": "What mainly sets a SEDEX deposit apart from an MVT one?",
+      "opts": [
+        "Deposition linked to a granite, in its contact aureole",
+        "Mechanical concentration of heavy mineral grains by rivers and marine waves",
+        "Deposition on the sea floor, at or near the time of sedimentation",
+        "Meteoric weathering in a humid tropical climate"
+      ],
+      "c": 2,
+      "e": "SEDEX is exhalative and stratiform; MVT replaces carbonates already formed."
     }
   ]
 };
