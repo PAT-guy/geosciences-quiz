@@ -361,6 +361,36 @@ QDB_EN[11] = {
       ],
       "c": 1,
       "e": "The tropical factory depends on light and on warm, shallow water. Source: https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 16,
+      "uid": "en-11-104",
+      "q": "According to Choquette and Pray, what is eogenesis?",
+      "opts": [
+        "Burial diagenesis, far from the surface",
+        "Alteration of old rocks brought back to outcrop",
+        "Early diagenesis, close to the depositional surface",
+        "Transformation of rocks under metamorphic conditions"
+      ],
+      "c": 2,
+      "e": "The scheme separates eogenesis (early), mesogenesis (burial) and telogenesis (after uplift)."
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 17,
+      "uid": "en-11-108",
+      "q": "What is concentrated along the serrated surfaces of stylolites?",
+      "opts": [
+        "Clear calcite cements precipitated last by deep fluids",
+        "The coarsest grains, sorted by currents",
+        "Insoluble residues such as clays and organic matter",
+        "Fossils preserved in living position"
+      ],
+      "c": 2,
+      "e": "Rock dissolves under pressure and poorly soluble components stay behind. Source: https://en.wikipedia.org/wiki/Stylolite"
     }
   ],
   "2": [
@@ -753,6 +783,111 @@ QDB_EN[11] = {
       ],
       "c": 1,
       "e": "Above the water table, capillary water forms menisci between grains and the cement takes that shape."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 28,
+      "uid": "en-11-105",
+      "q": "What is meant by mesogenesis?",
+      "opts": [
+        "The stage coeval with deposition, at the water interface",
+        "The burial stage, away from surface influences",
+        "The stage of meteoric alteration after uplift",
+        "The stage of recrystallization during metamorphism"
+      ],
+      "c": 1,
+      "e": "Compaction, pressure solution and deep cements dominate it."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 29,
+      "uid": "en-11-106",
+      "q": "Telogenesis affects rocks that are:",
+      "opts": [
+        "Old and brought back near the surface by uplift",
+        "Recent and still loose on the sea floor",
+        "Deep and still undergoing burial",
+        "Partly molten where they touch a magma chamber at depth"
+      ],
+      "c": 0,
+      "e": "Meteoric water can then dissolve cements and grains, creating porosity."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 30,
+      "uid": "en-11-109",
+      "q": "During chemical compaction, where does dissolution occur first?",
+      "opts": [
+        "In the middle of pores, where stress is lowest",
+        "At grain contacts, where stress is highest",
+        "At the top of the sediment, ahead of burial",
+        "Inside open fractures filled with gas"
+      ],
+      "c": 1,
+      "e": "Dissolved material can reprecipitate in nearby pores under lower stress. Source: https://en.wikipedia.org/wiki/Pressure_solution"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 31,
+      "uid": "en-11-110",
+      "q": "What effect does abundant early cement have on compaction?",
+      "opts": [
+        "It stiffens the framework and limits settling",
+        "It lubricates the grains and speeds up their settling",
+        "It dissolves grains and removes all porosity",
+        "It leaves grain deformation unaffected"
+      ],
+      "c": 0,
+      "e": "An early-cemented sediment resists mechanical compaction better."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 32,
+      "uid": "en-11-111",
+      "q": "How does fluid overpressure affect porosity during burial?",
+      "opts": [
+        "It tends to destroy it quickly by raising the effective stress",
+        "It removes it by precipitating all the silica",
+        "It leaves sediment compaction unchanged",
+        "It tends to preserve it by lowering effective stress"
+      ],
+      "c": 3,
+      "e": "Part of the load is carried by the fluid; North Sea chalk is a classic example."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 33,
+      "uid": "en-11-112",
+      "q": "A cement cuts across a stylolite without being deformed. What follows?",
+      "opts": [
+        "The cement is older than the stylolite that it crosses",
+        "Both date from the time of deposition",
+        "The cement is younger than the stylolite",
+        "The stylolite is of sedimentary origin"
+      ],
+      "c": 2,
+      "e": "Cross-cutting relations order diagenetic phases: what cuts across is younger."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 34,
+      "uid": "en-11-113",
+      "q": "On a thin section stained with Alizarin Red S, how are calcite and dolomite told apart?",
+      "opts": [
+        "Dolomite stains red, calcite stays unstained",
+        "Calcite stains pink or red, dolomite stays unstained",
+        "Both stain black with the same intensity",
+        "Calcite stains pale yellow and dolomite bright green after rinsing"
+      ],
+      "c": 1,
+      "e": "Often combined with potassium ferricyanide, staining is a quick, simple test."
     }
   ],
   "3": [
@@ -1115,6 +1250,96 @@ QDB_EN[11] = {
       ],
       "c": 3,
       "e": "It is typical around echinoderm fragments, each plate behaving as a single calcite crystal."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 26,
+      "uid": "en-11-107",
+      "q": "What does syngenesis refer to?",
+      "opts": [
+        "The gradual return of a buried rock toward the surface by erosion",
+        "Formation of cements at very great depth",
+        "Fracturing linked to late folding",
+        "Changes that take place while the sediment is deposited"
+      ],
+      "c": 3,
+      "e": "It is the very first stage, in contact with the depositional water."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 27,
+      "uid": "en-11-114",
+      "q": "What does potassium ferricyanide reveal on a carbonate thin section?",
+      "opts": [
+        "Ferrous iron, shown by a blue tint",
+        "Magnesium, shown by a red tint",
+        "Silica, shown by a yellow tint",
+        "Organic matter, shown by a green tint"
+      ],
+      "c": 0,
+      "e": "Ferroan calcite turns purple and ferroan dolomite turquoise, signs of reducing, often deep, conditions."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 28,
+      "uid": "en-11-115",
+      "q": "In carbonate cathodoluminescence, what are the main roles of manganese and iron?",
+      "opts": [
+        "Fe²⁺ activates luminescence, Mn²⁺ quenches it",
+        "Both activate luminescence in the same way",
+        "Both quench it, and sodium takes over",
+        "Mn²⁺ activates luminescence, Fe²⁺ quenches it"
+      ],
+      "c": 3,
+      "e": "The zoning seen records changes in fluid chemistry. Source: https://en.wikipedia.org/wiki/Cathodoluminescence"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 29,
+      "uid": "en-11-116",
+      "q": "How is saddle dolomite, typical of high temperatures, recognised?",
+      "opts": [
+        "Small sharp-edged rhombs showing uniform extinction",
+        "Fibres radiating around the grains",
+        "Curved crystal faces and sweeping extinction",
+        "An isotropic mass lacking visible cleavage"
+      ],
+      "c": 2,
+      "e": "Saddle (baroque) dolomite generally forms during burial or from hydrothermal flow."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 30,
+      "uid": "en-11-117",
+      "q": "In what order does biogenic silica evolve during burial?",
+      "opts": [
+        "Quartz, then opal-CT, then opal-A",
+        "Opal-A, then opal-CT, then quartz",
+        "Opal-CT, then opal-A, then calcite",
+        "Opal-A, then anhydrite, then quartz"
+      ],
+      "c": 1,
+      "e": "Silica goes from an amorphous form to increasingly ordered ones. Source: https://en.wikipedia.org/wiki/Opal"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 31,
+      "uid": "en-11-118",
+      "q": "Which fluid source often explains late dissolution at depth?",
+      "opts": [
+        "Acids and CO₂ released as organic matter matures",
+        "Rainwater infiltrating just after deposition",
+        "Normal seawater circulating on the sea floor before burial of the sediment",
+        "Neutral brines already saturated in calcite"
+      ],
+      "c": 0,
+      "e": "These fluids can create vuggy porosity before hydrocarbons arrive."
     }
   ],
   "4": [
@@ -1414,6 +1639,21 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "It separates unimodal from polymodal textures, with planar or non-planar crystals."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 22,
+      "uid": "en-11-119",
+      "q": "What sets a solution seam apart from a stylolite?",
+      "opts": [
+        "A strongly serrated trace in clean, well-cemented limestone",
+        "An open fracture filled with mosaic calcite",
+        "An erosion surface formed ahead of burial",
+        "A barely serrated, often wavy trace in clay-bearing rocks"
+      ],
+      "c": 3,
+      "e": "Both result from pressure solution; clay content influences the shape obtained."
     }
   ]
 };

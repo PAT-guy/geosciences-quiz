@@ -385,6 +385,30 @@ QDB[11] = {
       ],
       "c": 1,
       "e": "L’usine tropicale dépend de la lumière et d’eaux chaudes peu profondes. Source : https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "uid": "fr-11-104",
+      "q": "Selon Choquette et Pray, qu’est-ce que l’éogenèse ?",
+      "opts": [
+        "La diagenèse d’enfouissement, loin de la surface",
+        "L’altération des roches anciennes remontées à l’affleurement",
+        "La diagenèse précoce, près de la surface de dépôt",
+        "La transformation des roches sous conditions métamorphiques"
+      ],
+      "c": 2,
+      "e": "Le schéma distingue éogenèse (précoce), mésogenèse (enfouissement) et télogenèse (après exhumation)."
+    },
+    {
+      "uid": "fr-11-108",
+      "q": "Que concentrent les surfaces dentelées des stylolites ?",
+      "opts": [
+        "Les ciments de calcite limpide précipités en dernier par les fluides profonds",
+        "Les grains les plus grossiers triés par le courant",
+        "Les résidus insolubles, comme les argiles et la matière organique",
+        "Les fossiles conservés dans leur position de vie"
+      ],
+      "c": 2,
+      "e": "La roche se dissout sous pression et les composants peu solubles restent sur place. Source : https://en.wikipedia.org/wiki/Stylolite"
     }
   ],
   "2": [
@@ -711,6 +735,90 @@ QDB[11] = {
       ],
       "c": 1,
       "e": "Au-dessus de la nappe, l’eau capillaire forme des ménisques entre les grains : le ciment en prend la forme."
+    },
+    {
+      "uid": "fr-11-105",
+      "q": "Qu’appelle-t-on la mésogenèse ?",
+      "opts": [
+        "Le stade contemporain du dépôt, à l’interface entre le sédiment et l’eau libre",
+        "Le stade d’enfouissement, à l’écart des influences de surface",
+        "Le stade d’altération météorique après exhumation",
+        "Le stade de recristallisation au cours du métamorphisme"
+      ],
+      "c": 1,
+      "e": "La compaction, la pression-dissolution et les ciments profonds y dominent."
+    },
+    {
+      "uid": "fr-11-106",
+      "q": "La télogenèse affecte des roches :",
+      "opts": [
+        "Anciennes, ramenées près de la surface par exhumation",
+        "Récentes, encore meubles au fond de la mer",
+        "Profondes, en cours d’enfouissement continu",
+        "Fondues en partie au contact d’une chambre magmatique en profondeur"
+      ],
+      "c": 0,
+      "e": "Des eaux météoriques peuvent alors y dissoudre ciments et grains, ce qui crée de la porosité."
+    },
+    {
+      "uid": "fr-11-109",
+      "q": "Lors de la compaction chimique, où la dissolution se produit-elle d’abord ?",
+      "opts": [
+        "Au centre des pores les plus larges, là où la contrainte est la plus faible",
+        "Aux contacts entre grains, où la contrainte est la plus forte",
+        "Au sommet du sédiment, avant tout enfouissement",
+        "Dans les fractures ouvertes remplies de gaz"
+      ],
+      "c": 1,
+      "e": "La matière dissoute peut reprécipiter dans les pores voisins, à plus faible contrainte. Source : https://en.wikipedia.org/wiki/Pressure_solution"
+    },
+    {
+      "uid": "fr-11-110",
+      "q": "Quel effet une cimentation précoce abondante a-t-elle sur la compaction ?",
+      "opts": [
+        "Elle rigidifie la charpente et limite le tassement",
+        "Elle lubrifie les grains et accélère le tassement",
+        "Elle dissout les grains et annule toute porosité",
+        "Elle reste sans effet sur la déformation des grains"
+      ],
+      "c": 0,
+      "e": "Un sédiment cimenté tôt résiste mieux à la compaction mécanique."
+    },
+    {
+      "uid": "fr-11-111",
+      "q": "Comment une surpression des fluides agit-elle sur la porosité pendant l’enfouissement ?",
+      "opts": [
+        "Elle tend à la détruire en augmentant la contrainte effective",
+        "Elle la supprime en faisant précipiter toute la silice",
+        "Elle reste sans effet sur la compaction du sédiment",
+        "Elle tend à la préserver en réduisant la contrainte effective"
+      ],
+      "c": 3,
+      "e": "Une partie de la charge est portée par le fluide ; la craie de la mer du Nord en est un exemple classique."
+    },
+    {
+      "uid": "fr-11-112",
+      "q": "Un ciment recoupe un stylolite sans être déformé. Que peut-on en déduire ?",
+      "opts": [
+        "Le ciment est antérieur au stylolite",
+        "Les deux datent du moment du dépôt",
+        "Le ciment est postérieur au stylolite",
+        "Le stylolite est d’origine sédimentaire"
+      ],
+      "c": 2,
+      "e": "Le principe de recoupement ordonne les phases diagénétiques : ce qui traverse est plus récent."
+    },
+    {
+      "uid": "fr-11-113",
+      "q": "Sur une lame colorée au rouge alizarine S, comment distinguer la calcite de la dolomite ?",
+      "opts": [
+        "La dolomite se colore en rouge, la calcite reste incolore",
+        "La calcite se colore en rose ou rouge, la dolomite reste incolore",
+        "Les deux se colorent en noir avec la même intensité",
+        "La calcite se colore en jaune pâle et la dolomite en vert vif après rinçage"
+      ],
+      "c": 1,
+      "e": "La coloration, souvent couplée au ferricyanure de potassium, est un test simple et rapide."
     }
   ],
   "3": [
@@ -1013,6 +1121,78 @@ QDB[11] = {
       ],
       "c": 3,
       "e": "Il est typique autour des fragments d’échinodermes, dont chaque plaque se comporte comme un monocristal de calcite."
+    },
+    {
+      "uid": "fr-11-107",
+      "q": "Que désigne la syngenèse ?",
+      "opts": [
+        "La remontée progressive d’une roche enfouie vers la surface par érosion",
+        "La formation de ciments à très grande profondeur",
+        "La fracturation liée à un plissement tardif",
+        "Les modifications contemporaines du dépôt du sédiment"
+      ],
+      "c": 3,
+      "e": "Il s’agit du tout premier stade, au contact de l’eau de dépôt."
+    },
+    {
+      "uid": "fr-11-114",
+      "q": "Que révèle le ferricyanure de potassium sur une lame de carbonate ?",
+      "opts": [
+        "La présence de fer ferreux, par une teinte bleue",
+        "La présence de magnésium, par une teinte rouge",
+        "La présence de silice, par une teinte jaune",
+        "La présence de matière organique, par une teinte verte"
+      ],
+      "c": 0,
+      "e": "La calcite ferreuse vire au violet et la dolomite ferreuse au turquoise, indices d’un milieu réducteur souvent profond."
+    },
+    {
+      "uid": "fr-11-115",
+      "q": "En cathodoluminescence des carbonates, quels sont les principaux rôles du manganèse et du fer ?",
+      "opts": [
+        "Le Fe²⁺ active la luminescence, le Mn²⁺ l’éteint",
+        "Les deux activent la luminescence de la même façon",
+        "Les deux l’éteignent, et le sodium prend le relais",
+        "Le Mn²⁺ active la luminescence, le Fe²⁺ l’éteint"
+      ],
+      "c": 3,
+      "e": "Les zonations observées retracent les changements de chimie des fluides. Source : https://en.wikipedia.org/wiki/Cathodoluminescence"
+    },
+    {
+      "uid": "fr-11-116",
+      "q": "Comment reconnaît-on une dolomite en selle, typique de températures élevées ?",
+      "opts": [
+        "De petits rhomboèdres nets à extinction franche",
+        "Des fibres rayonnantes autour des grains",
+        "Des faces courbes et une extinction ondulante",
+        "Une masse isotrope sans clivage visible"
+      ],
+      "c": 2,
+      "e": "La dolomite en selle (ou baroque) se forme généralement en enfouissement ou par circulation hydrothermale."
+    },
+    {
+      "uid": "fr-11-117",
+      "q": "Au cours de l’enfouissement, dans quel ordre la silice biogène évolue-t-elle ?",
+      "opts": [
+        "Quartz, puis opale-CT, puis opale-A",
+        "Opale-A, puis opale-CT, puis quartz",
+        "Opale-CT, puis opale-A, puis calcite",
+        "Opale-A, puis anhydrite, puis quartz"
+      ],
+      "c": 1,
+      "e": "La silice passe d’une forme amorphe à des formes de mieux en mieux ordonnées. Source : https://en.wikipedia.org/wiki/Opal"
+    },
+    {
+      "uid": "fr-11-118",
+      "q": "Quelle source de fluides explique souvent une dissolution tardive en profondeur ?",
+      "opts": [
+        "Les acides et le CO₂ libérés par la maturation de la matière organique",
+        "L’eau de pluie infiltrée juste après le dépôt du sédiment",
+        "L’eau de mer normale qui circule sur le fond marin avant le recouvrement du sédiment",
+        "Les saumures neutres déjà saturées en calcite"
+      ],
+      "c": 0,
+      "e": "Ces fluides peuvent créer une porosité vacuolaire avant l’arrivée des hydrocarbures."
     }
   ],
   "4": [
@@ -1231,6 +1411,18 @@ QDB[11] = {
       ],
       "c": 0,
       "e": "Elle distingue des textures unimodales ou polymodales, à cristaux planaires ou non planaires."
+    },
+    {
+      "uid": "fr-11-119",
+      "q": "Qu’est-ce qui distingue un joint de dissolution (solution seam) d’un stylolite ?",
+      "opts": [
+        "Un tracé fortement dentelé, dans des calcaires purs et bien cimentés",
+        "Une fracture ouverte remplie de calcite en mosaïque",
+        "Une surface d’érosion formée avant tout enfouissement",
+        "Un tracé peu dentelé, souvent ondulé, dans des roches argileuses"
+      ],
+      "c": 3,
+      "e": "Les deux résultent de la pression-dissolution ; la teneur en argile influence la forme obtenue."
     }
   ]
 };
