@@ -337,6 +337,78 @@ QDB[11] = {
       ],
       "c": 2,
       "e": "L’eustatisme est global ; la tectonique et la subsidence modifient régionalement le niveau relatif. Les durées et les causes des séquences varient."
+    },
+    {
+      "uid": "fr-11-082",
+      "q": "Dans un calcaire, qu’appelle-t-on la micrite ?",
+      "opts": [
+        "Un ciment de grands cristaux limpides précipité dans les pores",
+        "Une boue calcaire faite de cristaux de quelques micromètres",
+        "Un grain arrondi formé de couches concentriques de calcite",
+        "Un fragment de coquille usé par le transport"
+      ],
+      "c": 1,
+      "e": "La micrite (calcite microcristalline) forme la matrice fine de nombreux calcaires ; la limite usuelle est de l’ordre de 4 à 5 µm. Source : https://en.wikipedia.org/wiki/Micrite"
+    },
+    {
+      "uid": "fr-11-083",
+      "q": "En lame mince, comment reconnaît-on la sparite par rapport à la micrite ?",
+      "opts": [
+        "Des cristaux nettement plus grands, clairs ou translucides",
+        "Une pâte sombre dont les cristaux ne se distinguent pas",
+        "Des grains formés de couches concentriques autour d’un noyau",
+        "Des filaments organiques conservés entre les grains"
+      ],
+      "c": 0,
+      "e": "La sparite désigne une calcite à cristaux de plus de 20 µm environ, claire en lame mince. Elle peut être un ciment ou le produit d’une recristallisation. Source : https://en.wikipedia.org/wiki/Limestone"
+    },
+    {
+      "uid": "fr-11-084",
+      "q": "Qu’est-ce qu’un ooïde ?",
+      "opts": [
+        "Une boulette fécale sombre, sans structure interne",
+        "Un débris anguleux de calcaire déjà lithifié, puis remanié par le courant",
+        "Un cristal de dolomite de forme rhomboédrique",
+        "Un petit grain à couches concentriques autour d’un noyau"
+      ],
+      "c": 3,
+      "e": "Les ooïdes, généralement de moins de 2 mm, se forment surtout en eau peu profonde agitée et sursaturée en carbonate de calcium. Source : https://en.wikipedia.org/wiki/Ooid"
+    },
+    {
+      "uid": "fr-11-086",
+      "q": "Quels organismes dominent l’usine carbonatée dite tropicale ?",
+      "opts": [
+        "Des mollusques et des foraminifères vivant dans des eaux froides, profondes et sombres",
+        "Des producteurs photosynthétiques, comme les coraux et les algues vertes",
+        "Des microbes de buttes boueuses sous la zone éclairée",
+        "Des radiolaires et des diatomées à squelette siliceux"
+      ],
+      "c": 1,
+      "e": "L’usine tropicale dépend de la lumière et d’eaux chaudes peu profondes. Source : https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "uid": "fr-11-104",
+      "q": "Selon Choquette et Pray, qu’est-ce que l’éogenèse ?",
+      "opts": [
+        "La diagenèse d’enfouissement, loin de la surface",
+        "L’altération des roches anciennes remontées à l’affleurement",
+        "La diagenèse précoce, près de la surface de dépôt",
+        "La transformation des roches sous conditions métamorphiques"
+      ],
+      "c": 2,
+      "e": "Le schéma distingue éogenèse (précoce), mésogenèse (enfouissement) et télogenèse (après exhumation)."
+    },
+    {
+      "uid": "fr-11-108",
+      "q": "Que concentrent les surfaces dentelées des stylolites ?",
+      "opts": [
+        "Les ciments de calcite limpide précipités en dernier par les fluides profonds",
+        "Les grains les plus grossiers triés par le courant",
+        "Les résidus insolubles, comme les argiles et la matière organique",
+        "Les fossiles conservés dans leur position de vie"
+      ],
+      "c": 2,
+      "e": "La roche se dissout sous pression et les composants peu solubles restent sur place. Source : https://en.wikipedia.org/wiki/Stylolite"
     }
   ],
   "2": [
@@ -579,6 +651,246 @@ QDB[11] = {
       ],
       "c": 2,
       "e": "La précipitation directe de dolomite est cinétiquement inhibée à T ambiante (poison SO₄²⁻, barrière d'hydratation Mg) ; des bactéries sulfato-réductrices peuvent lever cette inhibition."
+    },
+    {
+      "uid": "fr-11-085",
+      "q": "Selon Folk, comment nomme-t-on un calcaire à ooïdes dont le liant est un ciment sparitique ?",
+      "opts": [
+        "Une oomicrite",
+        "Une biosparite",
+        "Une oosparite",
+        "Une pelmicrite"
+      ],
+      "c": 2,
+      "e": "Le préfixe indique le grain dominant (oo- pour ooïdes), le suffixe le liant : -sparite pour un ciment, -micrite pour une boue. Source : https://en.wikipedia.org/wiki/Folk_classification"
+    },
+    {
+      "uid": "fr-11-087",
+      "q": "Quelle association caractérise l’usine carbonatée d’eaux froides ?",
+      "opts": [
+        "Des foraminifères, des mollusques et des algues rouges",
+        "Des coraux à symbiotes et des algues vertes calcaires",
+        "Des stromatolites et thrombolites d’eaux profondes",
+        "Des évaporites précipitées dans des lagunes confinées et sursaturées"
+      ],
+      "c": 0,
+      "e": "Dans cette usine, les producteurs hétérotrophes dominent ; les algues rouges demandent moins de lumière que les vertes. Source : https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "uid": "fr-11-091",
+      "q": "Pourquoi l’aragonite des coquilles est-elle rarement conservée dans les calcaires anciens ?",
+      "opts": [
+        "Elle est instable en surface et se transforme en calcite",
+        "Elle fond dès les premiers mètres d’enfouissement",
+        "Elle réagit avec le quartz voisin pour donner des minéraux argileux stables",
+        "Elle est volatile et s’échappe avec les fluides"
+      ],
+      "c": 0,
+      "e": "L’aragonite est un polymorphe métastable du CaCO₃ aux conditions de surface. Source : https://en.wikipedia.org/wiki/Aragonite"
+    },
+    {
+      "uid": "fr-11-092",
+      "q": "En diagenèse carbonatée, que désigne le néomorphisme ?",
+      "opts": [
+        "Un remplissage de pores vides par un nouveau ciment",
+        "Une perforation des grains par des microorganismes",
+        "Un raccourcissement des couches sous contrainte tectonique, avec plis et fractures ouvertes",
+        "Une transformation en présence d’eau, par recristallisation ou changement de polymorphe"
+      ],
+      "c": 3,
+      "e": "Terme introduit par Folk ; il couvre l’inversion et la recristallisation. Source : https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "uid": "fr-11-095",
+      "q": "Comment se forme la micritisation d’un bioclaste ?",
+      "opts": [
+        "Des microorganismes perforent sa surface, puis les trous se remplissent de micrite",
+        "La pression d’enfouissement broie le bioclaste en une poussière fine qui reste piégée sur place",
+        "Un fluide chaud dépose de grands cristaux autour du grain",
+        "La dolomite remplace la calcite depuis le centre du grain"
+      ],
+      "c": 0,
+      "e": "Répétée, l’opération laisse un liseré sombre à la périphérie : l’enveloppe micritique. C’est un processus précoce, surtout marin peu profond."
+    },
+    {
+      "uid": "fr-11-097",
+      "q": "Un ciment isopaque entoure les grains d’une frange d’épaisseur régulière. Que suggère-t-il ?",
+      "opts": [
+        "Des pores en partie remplis d’air, au-dessus de la nappe, en zone vadose",
+        "Une croissance tardive dans des fractures tectoniques",
+        "Des pores entièrement remplis d’eau, en zone phréatique",
+        "Une précipitation avant tout dépôt des grains"
+      ],
+      "c": 2,
+      "e": "Quand l’eau baigne tout le grain, le ciment croît de manière égale sur sa surface. Cette morphologie est fréquente en milieu phréatique marin. Source : https://en.wikipedia.org/wiki/Cementation_(geology)"
+    },
+    {
+      "uid": "fr-11-098",
+      "q": "Un ciment concentré aux points de contact entre les grains (ciment ménisque) indique :",
+      "opts": [
+        "Une zone phréatique, où les pores baignent dans l’eau",
+        "Une zone vadose, où l’eau reste accrochée aux contacts",
+        "Un enfouissement profond avec pression-dissolution",
+        "Une précipitation dans la colonne d’eau avant le dépôt"
+      ],
+      "c": 1,
+      "e": "Au-dessus de la nappe, l’eau capillaire forme des ménisques entre les grains : le ciment en prend la forme."
+    },
+    {
+      "uid": "fr-11-105",
+      "q": "Qu’appelle-t-on la mésogenèse ?",
+      "opts": [
+        "Le stade contemporain du dépôt, à l’interface entre le sédiment et l’eau libre",
+        "Le stade d’enfouissement, à l’écart des influences de surface",
+        "Le stade d’altération météorique après exhumation",
+        "Le stade de recristallisation au cours du métamorphisme"
+      ],
+      "c": 1,
+      "e": "La compaction, la pression-dissolution et les ciments profonds y dominent."
+    },
+    {
+      "uid": "fr-11-106",
+      "q": "La télogenèse affecte des roches :",
+      "opts": [
+        "Anciennes, ramenées près de la surface par exhumation",
+        "Récentes, encore meubles au fond de la mer",
+        "Profondes, en cours d’enfouissement continu",
+        "Fondues en partie au contact d’une chambre magmatique en profondeur"
+      ],
+      "c": 0,
+      "e": "Des eaux météoriques peuvent alors y dissoudre ciments et grains, ce qui crée de la porosité."
+    },
+    {
+      "uid": "fr-11-109",
+      "q": "Lors de la compaction chimique, où la dissolution se produit-elle d’abord ?",
+      "opts": [
+        "Au centre des pores les plus larges, là où la contrainte est la plus faible",
+        "Aux contacts entre grains, où la contrainte est la plus forte",
+        "Au sommet du sédiment, avant tout enfouissement",
+        "Dans les fractures ouvertes remplies de gaz"
+      ],
+      "c": 1,
+      "e": "La matière dissoute peut reprécipiter dans les pores voisins, à plus faible contrainte. Source : https://en.wikipedia.org/wiki/Pressure_solution"
+    },
+    {
+      "uid": "fr-11-110",
+      "q": "Quel effet une cimentation précoce abondante a-t-elle sur la compaction ?",
+      "opts": [
+        "Elle rigidifie la charpente et limite le tassement",
+        "Elle lubrifie les grains et accélère le tassement",
+        "Elle dissout les grains et annule toute porosité",
+        "Elle reste sans effet sur la déformation des grains"
+      ],
+      "c": 0,
+      "e": "Un sédiment cimenté tôt résiste mieux à la compaction mécanique."
+    },
+    {
+      "uid": "fr-11-111",
+      "q": "Comment une surpression des fluides agit-elle sur la porosité pendant l’enfouissement ?",
+      "opts": [
+        "Elle tend à la détruire en augmentant la contrainte effective",
+        "Elle la supprime en faisant précipiter toute la silice",
+        "Elle reste sans effet sur la compaction du sédiment",
+        "Elle tend à la préserver en réduisant la contrainte effective"
+      ],
+      "c": 3,
+      "e": "Une partie de la charge est portée par le fluide ; la craie de la mer du Nord en est un exemple classique."
+    },
+    {
+      "uid": "fr-11-112",
+      "q": "Un ciment recoupe un stylolite sans être déformé. Que peut-on en déduire ?",
+      "opts": [
+        "Le ciment est antérieur au stylolite",
+        "Les deux datent du moment du dépôt",
+        "Le ciment est postérieur au stylolite",
+        "Le stylolite est d’origine sédimentaire"
+      ],
+      "c": 2,
+      "e": "Le principe de recoupement ordonne les phases diagénétiques : ce qui traverse est plus récent."
+    },
+    {
+      "uid": "fr-11-113",
+      "q": "Sur une lame colorée au rouge alizarine S, comment distinguer la calcite de la dolomite ?",
+      "opts": [
+        "La dolomite se colore en rouge, la calcite reste incolore",
+        "La calcite se colore en rose ou rouge, la dolomite reste incolore",
+        "Les deux se colorent en noir avec la même intensité",
+        "La calcite se colore en jaune pâle et la dolomite en vert vif après rinçage"
+      ],
+      "c": 1,
+      "e": "La coloration, souvent couplée au ferricyanure de potassium, est un test simple et rapide."
+    },
+    {
+      "uid": "fr-11-120",
+      "q": "En quoi consiste le « problème de la dolomite » évoqué en laboratoire ?",
+      "opts": [
+        "Elle se dissout instantanément dans l’eau de mer actuelle",
+        "Elle se forme en laboratoire plus vite que la calcite",
+        "Elle précipite très difficilement aux conditions de surface",
+        "Elle ne contient pratiquement pas de magnésium dans son réseau cristallin"
+      ],
+      "c": 2,
+      "e": "L’eau de mer actuelle est sursaturée en dolomite, mais la précipitation est freinée par la cinétique. Source : https://en.wikipedia.org/wiki/Dolomite_(mineral)"
+    },
+    {
+      "uid": "fr-11-122",
+      "q": "Comment des microbes peuvent-ils favoriser la précipitation de dolomite ?",
+      "opts": [
+        "En augmentant l’alcalinité et en consommant des sulfates",
+        "En acidifiant fortement l’eau et en libérant des sulfates",
+        "En retirant tout le magnésium dissous du milieu",
+        "En chauffant le sédiment au-delà de cent degrés"
+      ],
+      "c": 0,
+      "e": "La sulfato-réduction et la méthanogenèse couplée à l’oxydation anaérobie du méthane sont citées. Source : https://en.wikipedia.org/wiki/Dolomitization"
+    },
+    {
+      "uid": "fr-11-123",
+      "q": "Dans le modèle de la sebkha, d’où vient la saumure dolomitisante riche en magnésium ?",
+      "opts": [
+        "De la pluie abondante, qui dilue l’eau et abaisse nettement la salinité du sédiment",
+        "De la fusion des glaces, qui apporte une eau froide et douce",
+        "Du magma, qui libère des fluides au contact des carbonates",
+        "De l’évaporation, qui fait précipiter du gypse et élève le rapport Mg/Ca"
+      ],
+      "c": 3,
+      "e": "Le retrait du calcium dans le gypse ou l’anhydrite enrichit relativement la saumure en magnésium."
+    },
+    {
+      "uid": "fr-11-126",
+      "q": "Qu’est-ce qui caractérise une dolomite dite hydrothermale ?",
+      "opts": [
+        "Des fluides plus chauds que l’encaissant, souvent guidés par des failles",
+        "Des fluides froids de surface, infiltrés depuis les sols à travers les fractures ouvertes",
+        "Un dépôt détritique de grains de dolomite transportés",
+        "Une précipitation dans des lacs peu profonds et évaporés"
+      ],
+      "c": 0,
+      "e": "Elle forme des corps irréguliers autour des failles, souvent avec de la dolomite en selle."
+    },
+    {
+      "uid": "fr-11-127",
+      "q": "Qu’est-ce qu’une dolomicrite ?",
+      "opts": [
+        "Une dolomie à grands cristaux à faces courbes",
+        "Un calcaire à ooïdes fortement cimenté par de la calcite",
+        "Une roche siliceuse issue de spicules d’éponges",
+        "Une dolomie à cristaux très fins, souvent précoce"
+      ],
+      "c": 3,
+      "e": "Sa finesse permet souvent de conserver les structures sédimentaires, comme dans les milieux de sebkha."
+    },
+    {
+      "uid": "fr-11-128",
+      "q": "Que désigne une dolomie à texture saccharoïde ?",
+      "opts": [
+        "Une boue très fine d’aspect lisse et porcelané",
+        "Un ensemble de fibres disposées en éventails",
+        "Une mosaïque de cristaux grenus d’aspect « sucré »",
+        "Une brèche dont les clastes flottent dans le sel"
+      ],
+      "c": 2,
+      "e": "Les pores entre les rhomboèdres peuvent en faire un bon réservoir."
     }
   ],
   "3": [
@@ -785,6 +1097,222 @@ QDB[11] = {
       ],
       "c": 0,
       "e": "Les complexes de transport en masse regroupent des dépôts de glissements, glissements rotationnels et coulées de débris. Leurs volumes varient fortement et leur présence peut menacer des infrastructures."
+    },
+    {
+      "uid": "fr-11-088",
+      "q": "Comment précipite surtout le carbonate dans l’usine des buttes boueuses (mud mounds) ?",
+      "opts": [
+        "Par la croissance de squelettes de coraux à symbiotes",
+        "Par l’accumulation de coquilles transportées par les vagues",
+        "Par évaporation poussée de l’eau dans une sebkha",
+        "Par voie abiotique ou induite par des microbes"
+      ],
+      "c": 3,
+      "e": "Ces constructions se développent souvent en eau peu éclairée et riche en nutriments. Source : https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "uid": "fr-11-089",
+      "q": "Quel rapport Mg/Ca de l’eau de mer favorise la précipitation d’aragonite et de calcite magnésienne ?",
+      "opts": [
+        "Un rapport faible, inférieur à environ 1",
+        "Un rapport nul, dans une eau sans magnésium",
+        "Un rapport élevé, supérieur à environ 2",
+        "Un rapport proche de celui d’une eau douce de rivière"
+      ],
+      "c": 2,
+      "e": "On parle de « mers à aragonite » (comme aujourd’hui) et de « mers à calcite » quand le rapport est faible. Source : https://en.wikipedia.org/wiki/Aragonite_sea"
+    },
+    {
+      "uid": "fr-11-090",
+      "q": "Qu’est-ce qui distingue une calcite magnésienne (HMC) d’une calcite pauvre en magnésium (LMC) ?",
+      "opts": [
+        "Le système cristallin, orthorhombique pour la HMC",
+        "La teneur en magnésium, avec une limite placée vers 4 %",
+        "La présence d’un plan ordonné de cations, comme dans la dolomite",
+        "La formule chimique, sans calcium dans la HMC"
+      ],
+      "c": 1,
+      "e": "La calcite magnésienne garde la structure de la calcite, différente de celle de la dolomite. Source : https://en.wikipedia.org/wiki/Calcite"
+    },
+    {
+      "uid": "fr-11-093",
+      "q": "La transformation de l’aragonite en calcite dans une coquille est un exemple de :",
+      "opts": [
+        "Cimentation d’un pore resté vide",
+        "Micritisation par des microorganismes perforants",
+        "Inversion, un changement de polymorphe",
+        "Compaction mécanique des grains"
+      ],
+      "c": 2,
+      "e": "L’inversion est la forme de néomorphisme où un minéral passe à un autre polymorphe. Source : https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "uid": "fr-11-094",
+      "q": "Au sens strict, que change une recristallisation ?",
+      "opts": [
+        "La composition chimique des cristaux, par apport d’un nouveau cation dissous dans l’eau",
+        "La taille ou la forme des cristaux, sans changer la minéralogie",
+        "Le polymorphe, avec passage de l’aragonite à la calcite",
+        "La nature des grains, qui deviennent des silicates"
+      ],
+      "c": 1,
+      "e": "Quand le polymorphe change, on parle d’inversion ; quand la composition change, de remplacement. Source : https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "uid": "fr-11-096",
+      "q": "Après dissolution d’une coquille d’aragonite, qu’est-ce qui peut en conserver le contour ?",
+      "opts": [
+        "La porosité créée par la compaction mécanique",
+        "Les stylolites qui traversent la roche",
+        "La matière organique migrée dans les fractures",
+        "L’enveloppe micritique formée autour du grain"
+      ],
+      "c": 3,
+      "e": "L’enveloppe micritique résiste mieux que l’aragonite ; le vide intérieur forme une porosité moulique."
+    },
+    {
+      "uid": "fr-11-099",
+      "q": "Un ciment pendant, plus épais sous les grains, se forme :",
+      "opts": [
+        "En zone vadose, à partir de gouttes retenues sous les grains",
+        "En zone phréatique, par une croissance régulière et égale tout autour des grains",
+        "En profondeur, sous l’effet de la compaction chimique",
+        "Sur le fond marin, par piégeage de boue sur les grains"
+      ],
+      "c": 0,
+      "e": "La gravité rassemble l’eau sous les grains, comme une goutte suspendue."
+    },
+    {
+      "uid": "fr-11-100",
+      "q": "Qu’est-ce qu’un ciment syntaxial ?",
+      "opts": [
+        "Une frange de fibres qui pousse sans relation visible avec le réseau cristallin du grain",
+        "Un dépôt de boue micritique entre les grains",
+        "Une série d’éventails d’aragonite en forme de grappes",
+        "Une surcroissance en continuité optique avec le grain qu’elle entoure"
+      ],
+      "c": 3,
+      "e": "Il est typique autour des fragments d’échinodermes, dont chaque plaque se comporte comme un monocristal de calcite."
+    },
+    {
+      "uid": "fr-11-107",
+      "q": "Que désigne la syngenèse ?",
+      "opts": [
+        "La remontée progressive d’une roche enfouie vers la surface par érosion",
+        "La formation de ciments à très grande profondeur",
+        "La fracturation liée à un plissement tardif",
+        "Les modifications contemporaines du dépôt du sédiment"
+      ],
+      "c": 3,
+      "e": "Il s’agit du tout premier stade, au contact de l’eau de dépôt."
+    },
+    {
+      "uid": "fr-11-114",
+      "q": "Que révèle le ferricyanure de potassium sur une lame de carbonate ?",
+      "opts": [
+        "La présence de fer ferreux, par une teinte bleue",
+        "La présence de magnésium, par une teinte rouge",
+        "La présence de silice, par une teinte jaune",
+        "La présence de matière organique, par une teinte verte"
+      ],
+      "c": 0,
+      "e": "La calcite ferreuse vire au violet et la dolomite ferreuse au turquoise, indices d’un milieu réducteur souvent profond."
+    },
+    {
+      "uid": "fr-11-115",
+      "q": "En cathodoluminescence des carbonates, quels sont les principaux rôles du manganèse et du fer ?",
+      "opts": [
+        "Le Fe²⁺ active la luminescence, le Mn²⁺ l’éteint",
+        "Les deux activent la luminescence de la même façon",
+        "Les deux l’éteignent, et le sodium prend le relais",
+        "Le Mn²⁺ active la luminescence, le Fe²⁺ l’éteint"
+      ],
+      "c": 3,
+      "e": "Les zonations observées retracent les changements de chimie des fluides. Source : https://en.wikipedia.org/wiki/Cathodoluminescence"
+    },
+    {
+      "uid": "fr-11-116",
+      "q": "Comment reconnaît-on une dolomite en selle, typique de températures élevées ?",
+      "opts": [
+        "De petits rhomboèdres nets à extinction franche",
+        "Des fibres rayonnantes autour des grains",
+        "Des faces courbes et une extinction ondulante",
+        "Une masse isotrope sans clivage visible"
+      ],
+      "c": 2,
+      "e": "La dolomite en selle (ou baroque) se forme généralement en enfouissement ou par circulation hydrothermale."
+    },
+    {
+      "uid": "fr-11-117",
+      "q": "Au cours de l’enfouissement, dans quel ordre la silice biogène évolue-t-elle ?",
+      "opts": [
+        "Quartz, puis opale-CT, puis opale-A",
+        "Opale-A, puis opale-CT, puis quartz",
+        "Opale-CT, puis opale-A, puis calcite",
+        "Opale-A, puis anhydrite, puis quartz"
+      ],
+      "c": 1,
+      "e": "La silice passe d’une forme amorphe à des formes de mieux en mieux ordonnées. Source : https://en.wikipedia.org/wiki/Opal"
+    },
+    {
+      "uid": "fr-11-118",
+      "q": "Quelle source de fluides explique souvent une dissolution tardive en profondeur ?",
+      "opts": [
+        "Les acides et le CO₂ libérés par la maturation de la matière organique",
+        "L’eau de pluie infiltrée juste après le dépôt du sédiment",
+        "L’eau de mer normale qui circule sur le fond marin avant le recouvrement du sédiment",
+        "Les saumures neutres déjà saturées en calcite"
+      ],
+      "c": 0,
+      "e": "Ces fluides peuvent créer une porosité vacuolaire avant l’arrivée des hydrocarbures."
+    },
+    {
+      "uid": "fr-11-121",
+      "q": "Quel composant dissous de l’eau de mer est réputé freiner la dolomitisation ?",
+      "opts": [
+        "Le chlorure, qui forme des paires avec le calcium",
+        "Le sulfate, qui forme des paires avec le magnésium",
+        "Le potassium, qui remplace le carbone dans le réseau",
+        "La silice, qui occupe la place du magnésium"
+      ],
+      "c": 1,
+      "e": "La réduction bactérienne des sulfates lève en partie cette inhibition. Source : https://en.wikipedia.org/wiki/Dolomitization"
+    },
+    {
+      "uid": "fr-11-124",
+      "q": "Quel est le moteur de l’écoulement dans le modèle de reflux par infiltration ?",
+      "opts": [
+        "La flottabilité de l’eau douce, qui la fait remonter",
+        "La chaleur d’une intrusion, qui crée une convection",
+        "La densité élevée de la saumure, qui la fait descendre",
+        "La compaction des argiles, qui chasse l’eau vers le haut"
+      ],
+      "c": 2,
+      "e": "La saumure évaporée, plus dense, percole vers le bas à travers les sédiments carbonatés sous-jacents."
+    },
+    {
+      "uid": "fr-11-125",
+      "q": "Que suppose le modèle de dolomitisation par mélange d’eaux ?",
+      "opts": [
+        "Un mélange de pétrole et d’eau salée à la base d’un réservoir profond",
+        "Un mélange d’eau douce et d’eau de mer dans la zone côtière",
+        "Un mélange de magma et d’eau de mer sur une dorsale",
+        "Un mélange de deux saumures sous une couche de sel"
+      ],
+      "c": 1,
+      "e": "Ce modèle est aujourd’hui très discuté : peu d’exemples actuels montrent une dolomitisation massive ainsi."
+    },
+    {
+      "uid": "fr-11-130",
+      "q": "Quelle géométrie prend souvent un corps de dolomite hydrothermale lié à une faille ?",
+      "opts": [
+        "Étroit le long de la faille, puis élargi dans les couches perméables",
+        "Plat, continu et d’épaisseur régulière à l’échelle de tout le bassin sédimentaire",
+        "Sphérique et isolé, sans relation avec les fractures",
+        "Limité à une mince croûte à la surface du sol"
+      ],
+      "c": 0,
+      "e": "On parle parfois de forme en « champignon » ou en « sapin de Noël »."
     }
   ],
   "4": [
@@ -967,6 +1495,78 @@ QDB[11] = {
       ],
       "c": 0,
       "e": "Les zircons conservent les âges U-Pb des roches sources : leur spectre identifie les bassins versants et les paléodrainages."
+    },
+    {
+      "uid": "fr-11-101",
+      "q": "Un ciment pœcilitique se reconnaît à :",
+      "opts": [
+        "De minuscules cristaux tapissant chaque pore",
+        "Des fibres perpendiculaires à la surface des grains",
+        "De grands cristaux qui englobent plusieurs grains",
+        "Des concrétions pendant sous les grains"
+      ],
+      "c": 2,
+      "e": "Un seul cristal de ciment, de même extinction, entoure plusieurs grains."
+    },
+    {
+      "uid": "fr-11-102",
+      "q": "Le ciment botryoïdal se présente sous la forme :",
+      "opts": [
+        "De rhomboèdres isolés flottant dans la micrite",
+        "D’éventails de fibres groupés en masses arrondies",
+        "D’une mosaïque de cristaux équants dans les pores",
+        "De ponts étroits aux contacts entre les grains"
+      ],
+      "c": 1,
+      "e": "Souvent aragonitique à l’origine, il est connu dans les cavités récifales marines."
+    },
+    {
+      "uid": "fr-11-103",
+      "q": "Sur quoi repose la classification des textures de dolomite de Sibley et Gregg (1987) ?",
+      "opts": [
+        "La distribution des tailles et la forme des limites des cristaux",
+        "La proportion relative de grains et de boue carbonatée au moment du dépôt initial",
+        "La teneur en fer et la couleur en cathodoluminescence",
+        "Le type de porosité et la perméabilité mesurée"
+      ],
+      "c": 0,
+      "e": "Elle distingue des textures unimodales ou polymodales, à cristaux planaires ou non planaires."
+    },
+    {
+      "uid": "fr-11-119",
+      "q": "Qu’est-ce qui distingue un joint de dissolution (solution seam) d’un stylolite ?",
+      "opts": [
+        "Un tracé fortement dentelé, dans des calcaires purs et bien cimentés",
+        "Une fracture ouverte remplie de calcite en mosaïque",
+        "Une surface d’érosion formée avant tout enfouissement",
+        "Un tracé peu dentelé, souvent ondulé, dans des roches argileuses"
+      ],
+      "c": 3,
+      "e": "Les deux résultent de la pression-dissolution ; la teneur en argile influence la forme obtenue."
+    },
+    {
+      "uid": "fr-11-129",
+      "q": "Pourquoi le remplacement de la calcite par la dolomite, à volume de CO₃ constant, peut-il créer de la porosité ?",
+      "opts": [
+        "La dolomite occupe un volume molaire plus grand que deux calcites",
+        "La dolomite occupe un volume molaire plus petit que deux calcites",
+        "La réaction transforme une partie du calcium en gaz",
+        "La réaction fait fondre les grains les plus fins"
+      ],
+      "c": 1,
+      "e": "Le gain théorique est d’environ 12 à 13 %, mais un apport de carbonate peut ensuite combler les pores."
+    },
+    {
+      "uid": "fr-11-131",
+      "q": "Quand la température de précipitation augmente, à eau égale, comment évolue le δ¹⁸O de la dolomite ?",
+      "opts": [
+        "Il devient plus haut, c’est-à-dire plus enrichi en ¹⁸O",
+        "Il reste fixe, car la température n’agit pas",
+        "Il change de signe à chaque degré supplémentaire",
+        "Il devient plus bas, c’est-à-dire plus appauvri en ¹⁸O"
+      ],
+      "c": 3,
+      "e": "Le fractionnement minéral-eau diminue avec la température ; la composition du fluide compte aussi."
     }
   ]
 };

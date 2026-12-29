@@ -601,6 +601,36 @@ QDB_EN[7] = {
       ],
       "c": 0,
       "e": "Controlling pore pressure (Ppore) is fundamental to drilling mud design (mud density × g × depth > Ppore): the window between pore pressure and fracture pressure can be very narrow in HPHT wells."
+    },
+    {
+      "tid": 7,
+      "lvl": 1,
+      "idx": 20,
+      "uid": "en-07-091",
+      "q": "A water drop in oil makes a 30° contact angle with the rock. The rock is:",
+      "opts": [
+        "Rather oil-wet",
+        "Of neutral wettability",
+        "Rather water-wet",
+        "Impermeable to both fluids"
+      ],
+      "c": 2,
+      "e": "Measured through water, an angle below 90° means water preferentially spreads on the solid. Source: https://en.wikipedia.org/wiki/Wetting"
+    },
+    {
+      "tid": 7,
+      "lvl": 1,
+      "idx": 21,
+      "uid": "en-07-097",
+      "q": "What are the two main aims of water injection in an oil field?",
+      "opts": [
+        "Maintain pressure and drive oil toward the wells",
+        "Heat the oil in place and sharply lower its viscosity",
+        "Dissolve rock and widen pores near the wells",
+        "Freeze the aquifer and isolate the oil zone"
+      ],
+      "c": 0,
+      "e": "It is the most common secondary recovery method. Source: https://en.wikipedia.org/wiki/Water_injection_(oil_production)"
     }
   ],
   "2": [
@@ -900,6 +930,141 @@ QDB_EN[7] = {
       ],
       "c": 2,
       "e": "DRP (micro-CT combined with lattice-Boltzmann or FVM methods) produces petrophysical properties on volumes of a few mm³; it is especially useful for shales, whose properties are difficult to measure physically."
+    },
+    {
+      "tid": 7,
+      "lvl": 2,
+      "idx": 20,
+      "uid": "en-07-092",
+      "q": "In petrophysics, what is imbibition?",
+      "opts": [
+        "Non-wetting fluid saturation increases",
+        "Wetting-fluid saturation increases",
+        "Rock porosity decreases through compaction",
+        "The rock fractures under injection pressure"
+      ],
+      "c": 1,
+      "e": "Drainage is the reverse process: the non-wetting fluid displaces the wetting one."
+    },
+    {
+      "tid": 7,
+      "lvl": 2,
+      "idx": 21,
+      "uid": "en-07-093",
+      "q": "Oil migrating into an initially water-filled, water-wet reservoir is a process of:",
+      "opts": [
+        "Drainage",
+        "Spontaneous imbibition",
+        "Miscible flooding",
+        "Pressure depletion"
+      ],
+      "c": 0,
+      "e": "Oil, the non-wetting phase, must overcome capillary entry pressure to displace water."
+    },
+    {
+      "tid": 7,
+      "lvl": 2,
+      "idx": 22,
+      "uid": "en-07-094",
+      "q": "What is measured in special core analysis (SCAL) rather than conventional (CCA)?",
+      "opts": [
+        "Porosity and grain density",
+        "Air permeability on dry plugs",
+        "Visual description of lithology and facies with a hand lens",
+        "Capillary pressure and relative permeabilities"
+      ],
+      "c": 3,
+      "e": "CCA gives the basic measurements; SCAL, longer and costlier, studies rock-fluid interactions."
+    },
+    {
+      "tid": 7,
+      "lvl": 2,
+      "idx": 23,
+      "uid": "en-07-095",
+      "q": "How is the relative permeability of a phase defined?",
+      "opts": [
+        "Absolute permeability divided by the effective porosity of the rock",
+        "Flow rate of the phase divided by the viscosity of the second fluid",
+        "Effective permeability of the phase divided by absolute permeability",
+        "Saturation of the phase multiplied by the total porosity"
+      ],
+      "c": 2,
+      "e": "It is a dimensionless quantity that depends on saturation. Source: https://en.wikipedia.org/wiki/Relative_permeability"
+    },
+    {
+      "tid": 7,
+      "lvl": 2,
+      "idx": 24,
+      "uid": "en-07-098",
+      "q": "In gas-cap expansion drive, where does the energy pushing the oil come from?",
+      "opts": [
+        "Rise of an aquifer lying beneath the oil",
+        "Steam injected through horizontal wells",
+        "Dissolved gas still trapped in the source rock",
+        "Expansion of the free gas lying above the oil"
+      ],
+      "c": 3,
+      "e": "It is a primary recovery mechanism, with no injection."
+    },
+    {
+      "tid": 7,
+      "lvl": 2,
+      "idx": 25,
+      "uid": "en-07-099",
+      "q": "What does miscible displacement add compared with water injection?",
+      "opts": [
+        "Oil viscosity rises sharply and slows down the viscous fingering",
+        "The absolute permeability of the rock is multiplied",
+        "Interfacial tension between injectant and oil almost vanishes",
+        "Irreducible water saturation reaches its maximum"
+      ],
+      "c": 2,
+      "e": "Without a sharp interface, the capillary forces trapping oil are greatly reduced. Source: https://en.wikipedia.org/wiki/Enhanced_oil_recovery"
+    },
+    {
+      "tid": 7,
+      "lvl": 2,
+      "idx": 26,
+      "uid": "en-07-101",
+      "q": "In the \"huff and puff\" method, what is the sequence on one well?",
+      "opts": [
+        "Steam injection, soaking time, then production",
+        "Oil production, side-tracking, then fracturing",
+        "Cold water injection, acidizing, then abandonment",
+        "Gas combustion, salt injection, then pumping"
+      ],
+      "c": 0,
+      "e": "The same well serves in turn to inject and produce (cyclic steam stimulation). Source: https://en.wikipedia.org/wiki/Steam_injection_(oil_industry)"
+    },
+    {
+      "tid": 7,
+      "lvl": 2,
+      "idx": 27,
+      "uid": "en-07-102",
+      "q": "What well layout characterises SAGD?",
+      "opts": [
+        "Two stacked horizontal wells, producer on top",
+        "A central vertical well ringed by four injectors",
+        "A single well alternating injection and production",
+        "Two stacked horizontal wells, injector on top"
+      ],
+      "c": 3,
+      "e": "Steam heats the heavy oil, which drains by gravity to the lower well. Source: https://en.wikipedia.org/wiki/Steam-assisted_gravity_drainage"
+    },
+    {
+      "tid": 7,
+      "lvl": 2,
+      "idx": 28,
+      "uid": "en-07-103",
+      "q": "What effect is sought by injecting surfactants?",
+      "opts": [
+        "Raise the interfacial tension between water and oil",
+        "Increase the viscosity of the oil in place",
+        "Lower the interfacial tension between water and oil",
+        "Reduce porosity in the best-drained zones"
+      ],
+      "c": 2,
+      "e": "Lower capillary forces allow trapped oil to be mobilised. Source: https://en.wikipedia.org/wiki/Enhanced_oil_recovery"
     }
   ],
   "3": [
@@ -1070,6 +1235,66 @@ QDB_EN[7] = {
       ],
       "c": 2,
       "e": "PI (m³/d/MPa) = Q/ΔP. In Darcy form: PI = 2πkh/(μ[ln(re/rw)+S]). Vogel's IPR applies to two-phase flow."
+    },
+    {
+      "tid": 7,
+      "lvl": 3,
+      "idx": 12,
+      "uid": "en-07-096",
+      "q": "During water injection, what favours viscous fingering?",
+      "opts": [
+        "Oil that is much more mobile than the injected water",
+        "Water much more mobile than the displaced oil",
+        "Equal mobilities for water and oil",
+        "Water thickened with added polymers"
+      ],
+      "c": 1,
+      "e": "A mobility ratio above 1 lowers sweep efficiency."
+    },
+    {
+      "tid": 7,
+      "lvl": 3,
+      "idx": 13,
+      "uid": "en-07-100",
+      "q": "What is the benefit of water-alternating-gas (WAG) injection?",
+      "opts": [
+        "It raises gas mobility for earlier breakthrough",
+        "It limits gas mobility and improves sweep",
+        "It avoids mobilising oil trapped in pores",
+        "It replaces the gas with high-pressure steam"
+      ],
+      "c": 1,
+      "e": "Water slugs hold back the highly mobile gas, which would otherwise channel. Source: https://en.wikipedia.org/wiki/Enhanced_oil_recovery"
+    },
+    {
+      "tid": 7,
+      "lvl": 3,
+      "idx": 14,
+      "uid": "en-07-104",
+      "q": "Why inject a gas as foam into a reservoir?",
+      "opts": [
+        "To boost its mobility inside the permeable thief zones",
+        "To cut its mobility and divert it from thief zones",
+        "To precipitate carbonate minerals inside the pores",
+        "To heat the oil through a combustion reaction"
+      ],
+      "c": 1,
+      "e": "Foam slows gas in the most permeable zones and spreads the sweep."
+    },
+    {
+      "tid": 7,
+      "lvl": 3,
+      "idx": 15,
+      "uid": "en-07-105",
+      "q": "What is low-salinity or \"smart water\" flooding?",
+      "opts": [
+        "Tuning the water’s ionic make-up to act on wettability",
+        "Adding polymers to the water to make it very viscous",
+        "Heating the injected water to turn it into dry steam",
+        "Saturating the water with salt to plug permeable zones"
+      ],
+      "c": 0,
+      "e": "Ion exchange at mineral surfaces can release oil; the mechanisms are still debated."
     }
   ],
   "4": [

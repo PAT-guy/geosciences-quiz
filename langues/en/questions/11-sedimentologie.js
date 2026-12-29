@@ -301,6 +301,96 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "The oblique laminae that make up cross-bedding record the migration of bedforms (ripples, dunes) under the action of a unidirectional current. Detail: The migration of ripples or dunes under the action of a current (water or wind)."
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 12,
+      "uid": "en-11-082",
+      "q": "In a limestone, what is micrite?",
+      "opts": [
+        "A cement of large clear crystals precipitated in pores",
+        "A lime mud made of crystals a few micrometres across",
+        "A rounded grain built of concentric calcite layers",
+        "A shell fragment worn down during transport"
+      ],
+      "c": 1,
+      "e": "Micrite (microcrystalline calcite) forms the fine matrix of many limestones; the usual limit is about 4 to 5 µm. Source: https://en.wikipedia.org/wiki/Micrite"
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 13,
+      "uid": "en-11-083",
+      "q": "In thin section, how is sparite told apart from micrite?",
+      "opts": [
+        "Much larger crystals that look clear or translucent",
+        "A dark paste whose individual crystals cannot be resolved",
+        "Grains built of concentric layers around a nucleus",
+        "Organic filaments preserved between the grains"
+      ],
+      "c": 0,
+      "e": "Sparite is calcite with crystals larger than about 20 µm, clear in thin section. It can be a cement or the product of recrystallization. Source: https://en.wikipedia.org/wiki/Limestone"
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 14,
+      "uid": "en-11-084",
+      "q": "What is an ooid?",
+      "opts": [
+        "A dark faecal pellet without internal structure",
+        "An angular piece of already lithified limestone reworked by currents",
+        "A rhomb-shaped crystal of dolomite",
+        "A small grain with concentric layers around a nucleus"
+      ],
+      "c": 3,
+      "e": "Ooids, usually under 2 mm, form mainly in shallow, agitated water supersaturated in calcium carbonate. Source: https://en.wikipedia.org/wiki/Ooid"
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 15,
+      "uid": "en-11-086",
+      "q": "Which organisms dominate the so-called tropical carbonate factory?",
+      "opts": [
+        "Molluscs and foraminifers living in cold, deep and poorly lit waters",
+        "Photosynthesising producers such as corals and green algae",
+        "Microbes of mud mounds below the sunlit zone",
+        "Radiolarians and diatoms with siliceous skeletons"
+      ],
+      "c": 1,
+      "e": "The tropical factory depends on light and on warm, shallow water. Source: https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 16,
+      "uid": "en-11-104",
+      "q": "According to Choquette and Pray, what is eogenesis?",
+      "opts": [
+        "Burial diagenesis, far from the surface",
+        "Alteration of old rocks brought back to outcrop",
+        "Early diagenesis, close to the depositional surface",
+        "Transformation of rocks under metamorphic conditions"
+      ],
+      "c": 2,
+      "e": "The scheme separates eogenesis (early), mesogenesis (burial) and telogenesis (after uplift)."
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 17,
+      "uid": "en-11-108",
+      "q": "What is concentrated along the serrated surfaces of stylolites?",
+      "opts": [
+        "Clear calcite cements precipitated last by deep fluids",
+        "The coarsest grains, sorted by currents",
+        "Insoluble residues such as clays and organic matter",
+        "Fossils preserved in living position"
+      ],
+      "c": 2,
+      "e": "Rock dissolves under pressure and poorly soluble components stay behind. Source: https://en.wikipedia.org/wiki/Stylolite"
     }
   ],
   "2": [
@@ -588,6 +678,306 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "Each varve typically represents one year: a light layer (spring-summer input, sometimes biogenic production) and a finer dark layer rich in organic matter (winter deposition under ice cover)."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 21,
+      "uid": "en-11-085",
+      "q": "In Folk’s scheme, what is a limestone made of ooids bound by sparry cement called?",
+      "opts": [
+        "An oomicrite",
+        "A biosparite",
+        "An oosparite",
+        "A pelmicrite"
+      ],
+      "c": 2,
+      "e": "The prefix names the dominant grain (oo- for ooids), the suffix the binder: -sparite for cement, -micrite for mud. Source: https://en.wikipedia.org/wiki/Folk_classification"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 22,
+      "uid": "en-11-087",
+      "q": "Which association characterises the cool-water carbonate factory?",
+      "opts": [
+        "Foraminifers, molluscs and red algae",
+        "Symbiont-bearing corals and calcareous green algae",
+        "Stromatolites and thrombolites of deep water",
+        "Evaporites precipitated in restricted lagoons"
+      ],
+      "c": 0,
+      "e": "Heterotrophic producers dominate this factory; red algae need less light than green algae. Source: https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 23,
+      "uid": "en-11-091",
+      "q": "Why is shell aragonite rarely preserved in ancient limestones?",
+      "opts": [
+        "It is unstable at surface conditions and turns into calcite",
+        "It melts within the first metres of burial",
+        "It reacts with the neighbouring quartz to form stable clay minerals",
+        "It is volatile and escapes with the fluids"
+      ],
+      "c": 0,
+      "e": "Aragonite is a metastable polymorph of CaCO₃ at surface conditions. Source: https://en.wikipedia.org/wiki/Aragonite"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 24,
+      "uid": "en-11-092",
+      "q": "In carbonate diagenesis, what is neomorphism?",
+      "opts": [
+        "Filling of empty pores by a new cement",
+        "Boring of grains by microorganisms",
+        "Shortening of the beds under tectonic stress, with folds and open fractures",
+        "A transformation in water by recrystallization or change of polymorph"
+      ],
+      "c": 3,
+      "e": "A term coined by Folk; it covers both inversion and recrystallization. Source: https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 25,
+      "uid": "en-11-095",
+      "q": "How does micritization of a bioclast occur?",
+      "opts": [
+        "Microorganisms bore its surface and the holes fill with micrite",
+        "Burial pressure grinds the bioclast into a fine dust that stays trapped in place",
+        "A hot fluid deposits large crystals around the grain",
+        "Dolomite replaces calcite from the centre of the grain"
+      ],
+      "c": 0,
+      "e": "Repeated boring leaves a dark rim, the micrite envelope. It is an early, mostly shallow-marine process."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 26,
+      "uid": "en-11-097",
+      "q": "An isopachous cement rims the grains with an even thickness. What does it suggest?",
+      "opts": [
+        "Pores partly filled with air, above the water table, in the vadose zone",
+        "Late growth inside tectonic fractures",
+        "Pores fully filled with water, in the phreatic zone",
+        "Precipitation before the grains were deposited"
+      ],
+      "c": 2,
+      "e": "When water bathes the whole grain, cement grows evenly on its surface. This habit is common in the marine phreatic setting. Source: https://en.wikipedia.org/wiki/Cementation_(geology)"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 27,
+      "uid": "en-11-098",
+      "q": "A cement concentrated at grain contacts (meniscus cement) indicates:",
+      "opts": [
+        "The phreatic zone, where pores are water-filled",
+        "The vadose zone, where water clings to the contacts",
+        "Deep burial with pressure solution",
+        "Precipitation in the water column before deposition"
+      ],
+      "c": 1,
+      "e": "Above the water table, capillary water forms menisci between grains and the cement takes that shape."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 28,
+      "uid": "en-11-105",
+      "q": "What is meant by mesogenesis?",
+      "opts": [
+        "The stage coeval with deposition, at the water interface",
+        "The burial stage, away from surface influences",
+        "The stage of meteoric alteration after uplift",
+        "The stage of recrystallization during metamorphism"
+      ],
+      "c": 1,
+      "e": "Compaction, pressure solution and deep cements dominate it."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 29,
+      "uid": "en-11-106",
+      "q": "Telogenesis affects rocks that are:",
+      "opts": [
+        "Old and brought back near the surface by uplift",
+        "Recent and still loose on the sea floor",
+        "Deep and still undergoing burial",
+        "Partly molten where they touch a magma chamber at depth"
+      ],
+      "c": 0,
+      "e": "Meteoric water can then dissolve cements and grains, creating porosity."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 30,
+      "uid": "en-11-109",
+      "q": "During chemical compaction, where does dissolution occur first?",
+      "opts": [
+        "In the middle of pores, where stress is lowest",
+        "At grain contacts, where stress is highest",
+        "At the top of the sediment, ahead of burial",
+        "Inside open fractures filled with gas"
+      ],
+      "c": 1,
+      "e": "Dissolved material can reprecipitate in nearby pores under lower stress. Source: https://en.wikipedia.org/wiki/Pressure_solution"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 31,
+      "uid": "en-11-110",
+      "q": "What effect does abundant early cement have on compaction?",
+      "opts": [
+        "It stiffens the framework and limits settling",
+        "It lubricates the grains and speeds up their settling",
+        "It dissolves grains and removes all porosity",
+        "It leaves grain deformation unaffected"
+      ],
+      "c": 0,
+      "e": "An early-cemented sediment resists mechanical compaction better."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 32,
+      "uid": "en-11-111",
+      "q": "How does fluid overpressure affect porosity during burial?",
+      "opts": [
+        "It tends to destroy it quickly by raising the effective stress",
+        "It removes it by precipitating all the silica",
+        "It leaves sediment compaction unchanged",
+        "It tends to preserve it by lowering effective stress"
+      ],
+      "c": 3,
+      "e": "Part of the load is carried by the fluid; North Sea chalk is a classic example."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 33,
+      "uid": "en-11-112",
+      "q": "A cement cuts across a stylolite without being deformed. What follows?",
+      "opts": [
+        "The cement is older than the stylolite that it crosses",
+        "Both date from the time of deposition",
+        "The cement is younger than the stylolite",
+        "The stylolite is of sedimentary origin"
+      ],
+      "c": 2,
+      "e": "Cross-cutting relations order diagenetic phases: what cuts across is younger."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 34,
+      "uid": "en-11-113",
+      "q": "On a thin section stained with Alizarin Red S, how are calcite and dolomite told apart?",
+      "opts": [
+        "Dolomite stains red, calcite stays unstained",
+        "Calcite stains pink or red, dolomite stays unstained",
+        "Both stain black with the same intensity",
+        "Calcite stains pale yellow and dolomite bright green after rinsing"
+      ],
+      "c": 1,
+      "e": "Often combined with potassium ferricyanide, staining is a quick, simple test."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 35,
+      "uid": "en-11-120",
+      "q": "What is the \"dolomite problem\" seen in the laboratory?",
+      "opts": [
+        "It dissolves instantly when placed in present-day seawater",
+        "It forms in the laboratory faster than calcite",
+        "It precipitates with great difficulty at surface conditions",
+        "Its lattice holds hardly a trace of magnesium"
+      ],
+      "c": 2,
+      "e": "Modern seawater is supersaturated in dolomite, but kinetics hold precipitation back. Source: https://en.wikipedia.org/wiki/Dolomite_(mineral)"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 36,
+      "uid": "en-11-122",
+      "q": "How can microbes favour dolomite precipitation?",
+      "opts": [
+        "By raising alkalinity and consuming sulfate",
+        "By strongly acidifying water and releasing sulfate",
+        "By removing all dissolved magnesium from the medium",
+        "By heating the sediment above one hundred degrees"
+      ],
+      "c": 0,
+      "e": "Sulfate reduction and methanogenesis coupled with anaerobic methane oxidation are cited. Source: https://en.wikipedia.org/wiki/Dolomitization"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 37,
+      "uid": "en-11-123",
+      "q": "In the sabkha model, where does the Mg-rich dolomitizing brine come from?",
+      "opts": [
+        "Rain, which dilutes the water and lowers sediment salinity",
+        "Melting ice, which supplies cold fresh water",
+        "Magma, which releases fluids next to the carbonates",
+        "Evaporation, which precipitates gypsum and raises Mg/Ca"
+      ],
+      "c": 3,
+      "e": "Removing calcium into gypsum or anhydrite leaves the brine relatively richer in magnesium."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 38,
+      "uid": "en-11-126",
+      "q": "What characterises so-called hydrothermal dolomite?",
+      "opts": [
+        "Fluids hotter than the host rock, often guided by faults",
+        "Cold surface fluids that seeped down from soils through open fractures",
+        "A detrital deposit of transported dolomite grains",
+        "Precipitation in shallow evaporating lakes"
+      ],
+      "c": 0,
+      "e": "It forms irregular bodies around faults, often with saddle dolomite."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 39,
+      "uid": "en-11-127",
+      "q": "What is a dolomicrite?",
+      "opts": [
+        "A dolostone made of large crystals with curved faces",
+        "A fully cemented oolitic limestone",
+        "A siliceous rock made of sponge spicules",
+        "A very finely crystalline, often early, dolostone"
+      ],
+      "c": 3,
+      "e": "Its fineness often preserves sedimentary structures, as in sabkha settings."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 40,
+      "uid": "en-11-128",
+      "q": "What does a sucrosic dolostone refer to?",
+      "opts": [
+        "A very fine mud with a smooth, porcelain look",
+        "A set of fibres arranged in fans",
+        "A mosaic of granular, sugar-like crystals",
+        "A breccia with clasts floating in salt"
+      ],
+      "c": 2,
+      "e": "Pores between the rhombs can make it a good reservoir."
     }
   ],
   "3": [
@@ -830,6 +1220,276 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "The finer the pore throats (low permeability), the higher the capillary pressure, which increases the height of the transition zone between water and hydrocarbons above the free water-oil contact (Leverett J-function)."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 18,
+      "uid": "en-11-088",
+      "q": "How does carbonate mainly precipitate in the mud-mound factory?",
+      "opts": [
+        "Through growth of symbiont-bearing coral skeletons",
+        "Through piling of shells carried by waves",
+        "Through strong evaporation of water in a sabkha",
+        "Abiotically or induced by microbes"
+      ],
+      "c": 3,
+      "e": "These build-ups often grow in poorly lit, nutrient-rich water. Source: https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 19,
+      "uid": "en-11-089",
+      "q": "Which seawater Mg/Ca ratio favours precipitation of aragonite and high-Mg calcite?",
+      "opts": [
+        "A low ratio, below about 1",
+        "A zero ratio, in water lacking magnesium",
+        "A high ratio, above about 2",
+        "A ratio close to that of fresh river water"
+      ],
+      "c": 2,
+      "e": "These are \"aragonite seas\" (as today); \"calcite seas\" occur when the ratio is low. Source: https://en.wikipedia.org/wiki/Aragonite_sea"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 20,
+      "uid": "en-11-090",
+      "q": "What sets high-Mg calcite (HMC) apart from low-Mg calcite (LMC)?",
+      "opts": [
+        "Crystal system, orthorhombic for HMC",
+        "Magnesium content, with the limit set near 4%",
+        "An ordered plane of cations, as in dolomite",
+        "Chemical formula, with magnesium taking the place of all the calcium"
+      ],
+      "c": 1,
+      "e": "High-Mg calcite keeps the calcite structure, unlike dolomite. Source: https://en.wikipedia.org/wiki/Calcite"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 21,
+      "uid": "en-11-093",
+      "q": "The change of shell aragonite into calcite is an example of:",
+      "opts": [
+        "Cementation of a pore left empty",
+        "Micritization by boring microorganisms",
+        "Inversion, a change of polymorph",
+        "Mechanical compaction of the grains"
+      ],
+      "c": 2,
+      "e": "Inversion is the kind of neomorphism in which a mineral changes to another polymorph. Source: https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 22,
+      "uid": "en-11-094",
+      "q": "Strictly, what does recrystallization change?",
+      "opts": [
+        "Chemical composition of the crystals, by adding a new dissolved cation",
+        "Crystal size or shape, keeping the same mineralogy",
+        "The polymorph, from aragonite to calcite",
+        "The nature of grains, which become silicates"
+      ],
+      "c": 1,
+      "e": "A change of polymorph is inversion; a change of composition is replacement. Source: https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 23,
+      "uid": "en-11-096",
+      "q": "After an aragonite shell dissolves, what can keep its outline?",
+      "opts": [
+        "The porosity created by mechanical compaction",
+        "The stylolites that cross the rock",
+        "Organic matter that migrated into fractures",
+        "The micrite envelope formed around the grain"
+      ],
+      "c": 3,
+      "e": "The micrite envelope resists better than aragonite; the inner void forms moldic porosity."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 24,
+      "uid": "en-11-099",
+      "q": "A pendant cement, thicker beneath the grains, forms:",
+      "opts": [
+        "In the vadose zone, from drops held under the grains",
+        "In the phreatic zone, by even growth all around the grains",
+        "At depth, under chemical compaction",
+        "On the sea floor, by mud trapped on grains"
+      ],
+      "c": 0,
+      "e": "Gravity gathers water under the grains, like a hanging drop."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 25,
+      "uid": "en-11-100",
+      "q": "What is a syntaxial cement?",
+      "opts": [
+        "A fibrous rim growing without visible relation to the crystal lattice of the grain",
+        "A deposit of micritic mud between grains",
+        "A set of aragonite fans shaped like grape clusters",
+        "An overgrowth in optical continuity with the grain it surrounds"
+      ],
+      "c": 3,
+      "e": "It is typical around echinoderm fragments, each plate behaving as a single calcite crystal."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 26,
+      "uid": "en-11-107",
+      "q": "What does syngenesis refer to?",
+      "opts": [
+        "The gradual return of a buried rock toward the surface by erosion",
+        "Formation of cements at very great depth",
+        "Fracturing linked to late folding",
+        "Changes that take place while the sediment is deposited"
+      ],
+      "c": 3,
+      "e": "It is the very first stage, in contact with the depositional water."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 27,
+      "uid": "en-11-114",
+      "q": "What does potassium ferricyanide reveal on a carbonate thin section?",
+      "opts": [
+        "Ferrous iron, shown by a blue tint",
+        "Magnesium, shown by a red tint",
+        "Silica, shown by a yellow tint",
+        "Organic matter, shown by a green tint"
+      ],
+      "c": 0,
+      "e": "Ferroan calcite turns purple and ferroan dolomite turquoise, signs of reducing, often deep, conditions."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 28,
+      "uid": "en-11-115",
+      "q": "In carbonate cathodoluminescence, what are the main roles of manganese and iron?",
+      "opts": [
+        "Fe²⁺ activates luminescence, Mn²⁺ quenches it",
+        "Both activate luminescence in the same way",
+        "Both quench it, and sodium takes over",
+        "Mn²⁺ activates luminescence, Fe²⁺ quenches it"
+      ],
+      "c": 3,
+      "e": "The zoning seen records changes in fluid chemistry. Source: https://en.wikipedia.org/wiki/Cathodoluminescence"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 29,
+      "uid": "en-11-116",
+      "q": "How is saddle dolomite, typical of high temperatures, recognised?",
+      "opts": [
+        "Small sharp-edged rhombs showing uniform extinction",
+        "Fibres radiating around the grains",
+        "Curved crystal faces and sweeping extinction",
+        "An isotropic mass lacking visible cleavage"
+      ],
+      "c": 2,
+      "e": "Saddle (baroque) dolomite generally forms during burial or from hydrothermal flow."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 30,
+      "uid": "en-11-117",
+      "q": "In what order does biogenic silica evolve during burial?",
+      "opts": [
+        "Quartz, then opal-CT, then opal-A",
+        "Opal-A, then opal-CT, then quartz",
+        "Opal-CT, then opal-A, then calcite",
+        "Opal-A, then anhydrite, then quartz"
+      ],
+      "c": 1,
+      "e": "Silica goes from an amorphous form to increasingly ordered ones. Source: https://en.wikipedia.org/wiki/Opal"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 31,
+      "uid": "en-11-118",
+      "q": "Which fluid source often explains late dissolution at depth?",
+      "opts": [
+        "Acids and CO₂ released as organic matter matures",
+        "Rainwater infiltrating just after deposition",
+        "Normal seawater circulating on the sea floor before burial of the sediment",
+        "Neutral brines already saturated in calcite"
+      ],
+      "c": 0,
+      "e": "These fluids can create vuggy porosity before hydrocarbons arrive."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 32,
+      "uid": "en-11-121",
+      "q": "Which dissolved component of seawater is thought to hinder dolomitization?",
+      "opts": [
+        "Chloride, which pairs up with calcium",
+        "Sulfate, which pairs up with magnesium",
+        "Potassium, which replaces carbon in the lattice",
+        "Silica, which takes the place of magnesium"
+      ],
+      "c": 1,
+      "e": "Bacterial sulfate reduction partly lifts this inhibition. Source: https://en.wikipedia.org/wiki/Dolomitization"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 33,
+      "uid": "en-11-124",
+      "q": "What drives flow in the seepage-reflux model?",
+      "opts": [
+        "The buoyancy of fresh water, which makes it rise slowly",
+        "Heat from an intrusion, which sets up convection",
+        "The high density of the brine, which makes it sink",
+        "Compaction of shales, which drives water upward"
+      ],
+      "c": 2,
+      "e": "Evaporated brine, being denser, percolates down through the underlying carbonate sediments."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 34,
+      "uid": "en-11-125",
+      "q": "What does the mixing-zone dolomitization model assume?",
+      "opts": [
+        "A mix of oil and salt water at the base of a deep reservoir",
+        "A mix of fresh water and seawater in the coastal zone",
+        "A mix of magma and seawater on a ridge",
+        "A mix of two brines beneath a salt layer"
+      ],
+      "c": 1,
+      "e": "The model is now strongly debated: few modern examples show massive dolomitization this way."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 35,
+      "uid": "en-11-130",
+      "q": "What shape does a fault-related hydrothermal dolomite body often take?",
+      "opts": [
+        "Narrow along the fault, then spreading into permeable beds",
+        "Flat, continuous and evenly thick across the whole sedimentary basin",
+        "Spherical and isolated, unrelated to fractures",
+        "Limited to a thin crust at the ground surface"
+      ],
+      "c": 0,
+      "e": "It is sometimes described as a \"mushroom\" or \"Christmas tree\" shape."
     }
   ],
   "4": [
@@ -1084,6 +1744,96 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "OAEs typically combine high biological productivity (consuming oxygen during organic matter degradation) and/or enhanced thermohaline stratification limiting O₂ renewal in deep waters, favoring the preservation of organic matter as black shales."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 19,
+      "uid": "en-11-101",
+      "q": "A poikilotopic cement is recognised by:",
+      "opts": [
+        "Tiny crystals lining each pore",
+        "Fibres standing at right angles to the grain surfaces",
+        "Large crystals that enclose several grains",
+        "Concretions hanging beneath the grains"
+      ],
+      "c": 2,
+      "e": "A single cement crystal, with one extinction, surrounds several grains."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 20,
+      "uid": "en-11-102",
+      "q": "Botryoidal cement takes the form of:",
+      "opts": [
+        "Isolated rhomb-shaped crystals floating in a micrite matrix",
+        "Fans of fibres grouped into rounded masses",
+        "A mosaic of equant crystals in pores",
+        "Narrow bridges at grain contacts"
+      ],
+      "c": 1,
+      "e": "Often originally aragonite, it is known from marine reef cavities."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 21,
+      "uid": "en-11-103",
+      "q": "What is Sibley and Gregg’s (1987) classification of dolomite textures based on?",
+      "opts": [
+        "Crystal size distribution and shape of crystal boundaries",
+        "Relative proportion of grains and carbonate mud at the time of initial deposition",
+        "Iron content and cathodoluminescence colour",
+        "Porosity type and measured permeability"
+      ],
+      "c": 0,
+      "e": "It separates unimodal from polymodal textures, with planar or non-planar crystals."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 22,
+      "uid": "en-11-119",
+      "q": "What sets a solution seam apart from a stylolite?",
+      "opts": [
+        "A strongly serrated trace in clean, well-cemented limestone",
+        "An open fracture filled with mosaic calcite",
+        "An erosion surface formed ahead of burial",
+        "A barely serrated, often wavy trace in clay-bearing rocks"
+      ],
+      "c": 3,
+      "e": "Both result from pressure solution; clay content influences the shape obtained."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 23,
+      "uid": "en-11-129",
+      "q": "Why can replacing calcite with dolomite, conserving CO₃, create porosity?",
+      "opts": [
+        "Dolomite takes up a much larger molar volume than two calcites",
+        "Dolomite takes up a smaller molar volume than two calcites",
+        "The reaction turns part of the calcium into gas",
+        "The reaction melts the finest grains"
+      ],
+      "c": 1,
+      "e": "The theoretical gain is about 12 to 13%, but added carbonate can later fill the pores."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 24,
+      "uid": "en-11-131",
+      "q": "As precipitation temperature rises, with the same water, how does dolomite δ¹⁸O change?",
+      "opts": [
+        "It gets higher, meaning more enriched in ¹⁸O",
+        "It stays fixed, as temperature does not affect it",
+        "It changes sign with each extra degree",
+        "It gets lower, meaning more depleted in ¹⁸O"
+      ],
+      "c": 3,
+      "e": "Mineral-water fractionation decreases with temperature; fluid composition matters too."
     }
   ]
 };
