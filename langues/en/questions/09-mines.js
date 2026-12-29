@@ -58,7 +58,7 @@ QDB_EN[9] = {
         "Dissolves the ore in place, with the solution pumped to the surface"
       ],
       "c": 1,
-      "e": "Room and pillar: rooms plus pillars (20-50% of the volume). Simple and economical, but recovery is only partial (50-80%)."
+      "e": "Room and pillar: rooms plus pillars (20-50% of the volume). Simple and economical, but recovery is only partial (50-80%). Source: https://en.wikipedia.org/wiki/Room_and_pillar_mining"
     },
     {
       "tid": 9,
@@ -73,7 +73,7 @@ QDB_EN[9] = {
         "Thermal treatment"
       ],
       "c": 2,
-      "e": "Sulfides (particularly pyrite) exposed to water and air oxidize: FeS2 + O2 + H2O → FeSO4 + H2SO4, releasing sulfuric acid and dissolved metals. This is a major problem in the rehabilitation of abandoned mines."
+      "e": "Sulfides (particularly pyrite) exposed to water and air oxidize: FeS2 + O2 + H2O → FeSO4 + H2SO4, releasing sulfuric acid and dissolved metals. This is a major problem in the rehabilitation of abandoned mines. Source: https://pubs.usgs.gov/fs/fs073-02/fs073-02.html"
     },
     {
       "tid": 9,
@@ -148,7 +148,7 @@ QDB_EN[9] = {
         "Discounts all future cash flows at the discount rate: NPV = Σ[FCFt/(1+r)^t] − I0"
       ],
       "c": 3,
-      "e": "NPV = Σ[FCFt/(1+r)^t] - I0. NPV > 0 → the project creates value. IRR = the rate r at which NPV = 0."
+      "e": "NPV = Σ[FCFt/(1+r)^t] - I0. NPV > 0 → the project creates value. IRR = the rate r at which NPV = 0. Source: https://en.wikipedia.org/wiki/Net_present_value"
     },
     {
       "uid": "en-09-061",
@@ -220,7 +220,7 @@ QDB_EN[9] = {
         "Selective attachment of minerals to bubbles according to their wettability"
       ],
       "c": 3,
-      "e": "Flotation (used for two-thirds of the world's base-metal processing) relies on collectors (xanthates) that render sulfides hydrophobic and frothers (MIBC) that stabilize the bubbles."
+      "e": "Flotation (used for two-thirds of the world's base-metal processing) relies on collectors (xanthates) that render sulfides hydrophobic and frothers (MIBC) that stabilize the bubbles. Source: https://en.wikipedia.org/wiki/Froth_flotation"
     },
     {
       "uid": "en-09-062",
@@ -548,7 +548,7 @@ QDB_EN[9] = {
         "w, LL, PL, PI, D50: 5 parameters describing the plasticity of the ground"
       ],
       "c": 2,
-      "e": "Barton's Q (1974) spans 6 orders of magnitude (0.001–1000); it is used directly to design support for tunnels and underground caverns."
+      "e": "Barton's Q (1974) spans 6 orders of magnitude (0.001–1000); it is used directly to design support for tunnels and underground caverns. Source: https://en.wikipedia.org/wiki/Q-system_(geotechnical_engineering)"
     },
     {
       "tid": 9,

@@ -255,7 +255,7 @@ QDB_EN[3] = {
         "Swⁿ = (a×φᵐ)/(Rw×Rt): water saturation (Sw), resistivities, and porosity (φ)"
       ],
       "c": 2,
-      "e": "Archie (1942): Sw^n = (a×Rw)/(φ^m×Rt). Fundamental for evaluating hydrocarbon vs. water saturation."
+      "e": "Archie (1942): Sw^n = (a×Rw)/(φ^m×Rt). Fundamental for evaluating hydrocarbon vs. water saturation. Source: https://en.wikipedia.org/wiki/Archie%27s_law"
     },
     {
       "tid": 3,
@@ -377,7 +377,7 @@ QDB_EN[3] = {
         "Shale gas in tight source rocks, by multistage hydraulic fracturing of the drain"
       ],
       "c": 2,
-      "e": "SAGD (Butler 1985): upper horizontal well (steam) + lower well (production). Bitumen viscosity drops from 10^6 to 10 cP."
+      "e": "SAGD (Butler 1985): upper horizontal well (steam) + lower well (production). Bitumen viscosity drops from 10^6 to 10 cP. Source: https://en.wikipedia.org/wiki/Steam-assisted_gravity_drainage"
     },
     {
       "tid": 3,
@@ -392,7 +392,7 @@ QDB_EN[3] = {
         "P90: 90% probability that reserves are at least equal to this value"
       ],
       "c": 3,
-      "e": "SPE-PRMS: 1P=P90 (high confidence, conservative), 2P=P50 (median), 3P=P10 (optimistic)."
+      "e": "SPE-PRMS: 1P=P90 (high confidence, conservative), 2P=P50 (median), 3P=P10 (optimistic). Source: https://en.wikipedia.org/wiki/Oil_and_gas_reserves_and_resource_quantification"
     },
     {
       "tid": 3,

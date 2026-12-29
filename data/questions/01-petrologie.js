@@ -34,7 +34,7 @@ QDB[1] = {
         "Le grenat"
       ],
       "c": 2,
-      "e": "La dunite contient >90% d'olivine. C'est une péridotite extrême, constituant du manteau lithosphérique supérieur."
+      "e": "La dunite contient >90% d'olivine. C'est une péridotite extrême, constituant du manteau lithosphérique supérieur. Source : https://en.wikipedia.org/wiki/Dunite"
     },
     {
       "uid": "fr-01-004",
@@ -106,7 +106,7 @@ QDB[1] = {
         "95 % des surfaces continentales"
       ],
       "c": 2,
-      "e": "Les roches sédimentaires couvrent environ 75% de la surface terrestre émergée."
+      "e": "Les roches sédimentaires couvrent environ 75% de la surface terrestre émergée. Source : https://en.wikipedia.org/wiki/Sedimentary_rock"
     },
     {
       "uid": "fr-01-010",
@@ -214,7 +214,7 @@ QDB[1] = {
         "Des zones de dorsale médio-océanique à fort flux thermique"
       ],
       "c": 0,
-      "e": "La glaucophane (amphibole bleue sodique) se forme à P > 0,7 GPa et T < 400°C, marqueur des gradients géothermiques froids de subduction."
+      "e": "La glaucophane (amphibole bleue sodique) se forme à P > 0,7 GPa et T < 400°C, marqueur des gradients géothermiques froids de subduction. Source : https://en.wikipedia.org/wiki/Blueschist"
     },
     {
       "uid": "fr-01-019",
@@ -300,7 +300,7 @@ QDB[1] = {
         "P > 3 GPa et T < 400°C, subduction très froide"
       ],
       "c": 1,
-      "e": "Schiste vert (T≈300-450°C, P modérée) : chlorite + muscovite/phengite + albite + quartz."
+      "e": "Schiste vert (T≈300-450°C, P modérée) : chlorite + muscovite/phengite + albite + quartz. Source : https://en.wikipedia.org/wiki/Greenschist"
     },
     {
       "uid": "fr-01-026",
@@ -324,7 +324,7 @@ QDB[1] = {
         "Aplitique, à grain très fin et régulier"
       ],
       "c": 1,
-      "e": "Texture spinifex : lames squelettiques d'olivine résultant du refroidissement rapide de liquides ultrabasiques (MgO>18%)."
+      "e": "Texture spinifex : lames squelettiques d'olivine résultant du refroidissement rapide de liquides ultrabasiques (MgO>18%). Source : https://en.wikipedia.org/wiki/Komatiite"
     },
     {
       "uid": "fr-01-028",
@@ -444,7 +444,7 @@ QDB[1] = {
         "Elle peut transporter des diamants mantelliques"
       ],
       "c": 3,
-      "e": "Le diamant est stable à T > 900°C et P > 4,5-5 GPa (~150 km, base du keel cratonique). Les kimberlites remontent rapidement (~20 m/s) pour préserver les diamants métastables en surface."
+      "e": "Le diamant est stable à T > 900°C et P > 4,5-5 GPa (~150 km, base du keel cratonique). Les kimberlites remontent rapidement (~20 m/s) pour préserver les diamants métastables en surface. Source : https://en.wikipedia.org/wiki/Kimberlite"
     },
     {
       "uid": "fr-01-038",
@@ -542,7 +542,7 @@ QDB[1] = {
         "Des conditions supercritiques du fluide, sans lien avec P"
       ],
       "c": 1,
-      "e": "Coésite stable à P > 2,7-3 GPa. Sa préservation dans grenat prouve une subduction continentale à > 90 km."
+      "e": "Coésite stable à P > 2,7-3 GPa. Sa préservation dans grenat prouve une subduction continentale à > 90 km. Source : https://en.wikipedia.org/wiki/Coesite"
     },
     {
       "uid": "fr-01-046",
@@ -808,7 +808,7 @@ QDB[1] = {
         "Cendres < 2 mm, lapilli 2–64 mm, blocs et bombes > 64 mm"
       ],
       "c": 3,
-      "e": "Cette classification granulométrique des téphras (Walker 1973) est universelle en volcanologie : les cendres fines (<63 µm) peuvent voyager plusieurs fois autour de la Terre."
+      "e": "Cette classification granulométrique des téphras (Walker 1973) est universelle en volcanologie : les cendres fines (<63 µm) peuvent voyager plusieurs fois autour de la Terre. Source : https://en.wikipedia.org/wiki/Tephra"
     },
     {
       "uid": "fr-01-068",

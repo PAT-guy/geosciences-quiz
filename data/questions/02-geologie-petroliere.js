@@ -82,7 +82,7 @@ QDB[2] = {
         "Généralement inférieure à environ 20°API"
       ],
       "c": 3,
-      "e": "Les seuils dépendent de la classification. Un pétrole lourd ne nécessite pas systématiquement une technique de récupération améliorée."
+      "e": "Les seuils dépendent de la classification. Un pétrole lourd ne nécessite pas systématiquement une technique de récupération améliorée. Source : https://en.wikipedia.org/wiki/API_gravity"
     },
     {
       "uid": "fr-02-008",
@@ -348,7 +348,7 @@ QDB[2] = {
         "Eau profonde, T froide, haute pression"
       ],
       "c": 3,
-      "e": "Hydrates stables à basse T (0-15°C) et haute P (>5-10 MPa) → fonds marins profonds (>300-500m) ou pergélisol."
+      "e": "Hydrates stables à basse T (0-15°C) et haute P (>5-10 MPa) → fonds marins profonds (>300-500m) ou pergélisol. Source : https://en.wikipedia.org/wiki/Methane_clathrate"
     },
     {
       "uid": "fr-02-030",
@@ -892,7 +892,7 @@ QDB[2] = {
         "Des argiles profondes, sans roche réservoir associée"
       ],
       "c": 1,
-      "e": "À P > 7,4 MPa et T > 31°C (conditions du CO₂ supercritique), le CO₂ devient dense (environ 400 à 800 kg/m³), ce qui réduit le volume à stocker. Il reste plus léger que la saumure et tend à remonter : la couverture est indispensable. Précision : Des aquifères salins profonds (>800 m), avec couverture imperméable."
+      "e": "À P > 7,4 MPa et T > 31°C (conditions du CO₂ supercritique), le CO₂ devient dense (environ 400 à 800 kg/m³), ce qui réduit le volume à stocker. Il reste plus léger que la saumure et tend à remonter : la couverture est indispensable. Précision : Des aquifères salins profonds (>800 m), avec couverture imperméable. Source : https://netl.doe.gov/carbon-management/carbon-storage/faqs/carbon-storage-faqs"
     },
     {
       "uid": "fr-02-075",
@@ -1026,7 +1026,7 @@ QDB[2] = {
         "Un puits vertical central, eau froide en haut, pompage en bas"
       ],
       "c": 1,
-      "e": "SAGD (Butler 1985) : vapeur dans le puits supérieur → bitume chauffé (viscosité 10⁶→10 cP) → drainage gravitaire vers le puits inférieur."
+      "e": "SAGD (Butler 1985) : vapeur dans le puits supérieur → bitume chauffé (viscosité 10⁶→10 cP) → drainage gravitaire vers le puits inférieur. Source : https://en.wikipedia.org/wiki/Steam-assisted_gravity_drainage"
     },
     {
       "uid": "fr-02-086",

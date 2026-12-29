@@ -204,7 +204,7 @@ QDB[3] = {
         "Rsh = f(Vsh, Vcl) : résistivité des argiles en fonction du volume d’argile mesuré"
       ],
       "c": 2,
-      "e": "Archie (1942) : Sw^n = (a×Rw)/(φ^m×Rt). Fondamentale pour évaluer la saturation en HC vs eau."
+      "e": "Archie (1942) : Sw^n = (a×Rw)/(φ^m×Rt). Fondamentale pour évaluer la saturation en HC vs eau. Source : https://en.wikipedia.org/wiki/Archie%27s_law"
     },
     {
       "uid": "fr-03-018",
@@ -302,7 +302,7 @@ QDB[3] = {
         "Le gaz de schiste piégé dans une roche mère ultracompacte, extrait par fracturation hydraulique"
       ],
       "c": 2,
-      "e": "SAGD (Butler 1985) : puits horizontal supérieur (vapeur) + puits inférieur (production). Viscosité bitume 10⁶→10 cP."
+      "e": "SAGD (Butler 1985) : puits horizontal supérieur (vapeur) + puits inférieur (production). Viscosité bitume 10⁶→10 cP. Source : https://en.wikipedia.org/wiki/Steam-assisted_gravity_drainage"
     },
     {
       "uid": "fr-03-026",
@@ -314,7 +314,7 @@ QDB[3] = {
         "P90 : 90% de probabilité que les réserves soient au moins égales à cette valeur"
       ],
       "c": 3,
-      "e": "SPE-PRMS : 1P=P90 (haute confiance, conservateur), 2P=P50 (médiane), 3P=P10 (optimiste)."
+      "e": "SPE-PRMS : 1P=P90 (haute confiance, conservateur), 2P=P50 (médiane), 3P=P10 (optimiste). Source : https://en.wikipedia.org/wiki/Oil_and_gas_reserves_and_resource_quantification"
     },
     {
       "uid": "fr-03-027",

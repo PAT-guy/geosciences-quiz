@@ -43,7 +43,7 @@ QDB_EN[1] = {
         "Garnet"
       ],
       "c": 2,
-      "e": "Dunite contains >90% olivine. It is an extreme peridotite, a constituent of the upper lithospheric mantle."
+      "e": "Dunite contains >90% olivine. It is an extreme peridotite, a constituent of the upper lithospheric mantle. Source: https://en.wikipedia.org/wiki/Dunite"
     },
     {
       "tid": 1,
@@ -133,7 +133,7 @@ QDB_EN[1] = {
         "95% of continental surfaces"
       ],
       "c": 2,
-      "e": "Sedimentary rocks cover approximately 75% of the Earth's exposed land surface."
+      "e": "Sedimentary rocks cover approximately 75% of the Earth's exposed land surface. Source: https://en.wikipedia.org/wiki/Sedimentary_rock"
     },
     {
       "tid": 1,
@@ -268,7 +268,7 @@ QDB_EN[1] = {
         "Mid-ocean ridge zones with high heat flow"
       ],
       "c": 0,
-      "e": "Glaucophane (a sodic blue amphibole) forms at P > 0.7 GPa and T < 400°C: a marker of the cold geothermal gradients of subduction."
+      "e": "Glaucophane (a sodic blue amphibole) forms at P > 0.7 GPa and T < 400°C: a marker of the cold geothermal gradients of subduction. Source: https://en.wikipedia.org/wiki/Blueschist"
     },
     {
       "tid": 1,
@@ -372,7 +372,7 @@ QDB_EN[1] = {
         "P > 3 GPa and T < 400°C, very cold subduction"
       ],
       "c": 1,
-      "e": "Greenschist facies (T≈300-450°C, moderate P): chlorite + muscovite/phengite + albite + quartz."
+      "e": "Greenschist facies (T≈300-450°C, moderate P): chlorite + muscovite/phengite + albite + quartz. Source: https://en.wikipedia.org/wiki/Greenschist"
     },
     {
       "tid": 1,
@@ -402,7 +402,7 @@ QDB_EN[1] = {
         "Aplitic, very fine-grained and even"
       ],
       "c": 1,
-      "e": "Spinifex texture: skeletal olivine blades resulting from the rapid cooling of ultrabasic liquids (MgO>18%)."
+      "e": "Spinifex texture: skeletal olivine blades resulting from the rapid cooling of ultrabasic liquids (MgO>18%). Source: https://en.wikipedia.org/wiki/Komatiite"
     },
     {
       "tid": 1,
@@ -552,7 +552,7 @@ QDB_EN[1] = {
         "It can transport mantle diamonds"
       ],
       "c": 3,
-      "e": "Diamond is stable at T > 900°C and P > 4.5-5 GPa (~150 km, the base of the cratonic keel). Kimberlites ascend rapidly (~20 m/s), preserving metastable diamonds at the surface."
+      "e": "Diamond is stable at T > 900°C and P > 4.5-5 GPa (~150 km, the base of the cratonic keel). Kimberlites ascend rapidly (~20 m/s), preserving metastable diamonds at the surface. Source: https://en.wikipedia.org/wiki/Kimberlite"
     },
     {
       "tid": 1,
@@ -671,7 +671,7 @@ QDB_EN[1] = {
         "Supercritical fluid conditions, unrelated to P"
       ],
       "c": 1,
-      "e": "Coesite is stable at P > 2.7-3 GPa. Its preservation within garnet proves continental subduction to depths > 90 km."
+      "e": "Coesite is stable at P > 2.7-3 GPa. Its preservation within garnet proves continental subduction to depths > 90 km. Source: https://en.wikipedia.org/wiki/Coesite"
     },
     {
       "tid": 1,
@@ -1003,7 +1003,7 @@ QDB_EN[1] = {
         "Ash < 2 mm, lapilli 2–64 mm, blocks and bombs > 64 mm"
       ],
       "c": 3,
-      "e": "This grain-size classification of tephra (Walker 1973) is universal in volcanology: fine ash (<63 µm) can travel several times around the Earth."
+      "e": "This grain-size classification of tephra (Walker 1973) is universal in volcanology: fine ash (<63 µm) can travel several times around the Earth. Source: https://en.wikipedia.org/wiki/Tephra"
     },
     {
       "tid": 1,
