@@ -481,6 +481,30 @@ QDB[7] = {
       ],
       "c": 0,
       "e": "Le contrôle de la pression de pore (Ppore) est fondamental dans la conception des boues de forage (densité boue × g × profondeur > Ppore) : la fenêtre entre pression de pore et pression de fracturation peut être très étroite en HPHT."
+    },
+    {
+      "uid": "fr-07-091",
+      "q": "Une goutte d’eau dans l’huile fait avec la roche un angle de contact de 30°. La roche est :",
+      "opts": [
+        "Plutôt mouillable à l’huile",
+        "De mouillabilité neutre",
+        "Plutôt mouillable à l’eau",
+        "Imperméable aux deux fluides"
+      ],
+      "c": 2,
+      "e": "Mesuré dans la phase eau, un angle inférieur à 90° indique que l’eau s’étale préférentiellement sur le solide. Source : https://en.wikipedia.org/wiki/Wetting"
+    },
+    {
+      "uid": "fr-07-097",
+      "q": "Quels sont les deux buts principaux de l’injection d’eau dans un champ pétrolier ?",
+      "opts": [
+        "Maintenir la pression et pousser l’huile vers les puits",
+        "Chauffer l’huile et réduire fortement sa viscosité",
+        "Dissoudre la roche et agrandir les pores proches des puits",
+        "Geler l’aquifère et isoler la zone à huile"
+      ],
+      "c": 0,
+      "e": "C’est la méthode la plus courante de récupération secondaire. Source : https://en.wikipedia.org/wiki/Water_injection_(oil_production)"
     }
   ],
   "2": [
@@ -723,6 +747,114 @@ QDB[7] = {
       ],
       "c": 2,
       "e": "La DRP (micro-CT + lattice-Boltzmann ou FVM) produit des propriétés pétrophysiques sur des volumes de quelques mm³ ; elle est particulièrement utile pour les shales dont les propriétés sont difficiles à mesurer physiquement."
+    },
+    {
+      "uid": "fr-07-092",
+      "q": "En pétrophysique, qu’appelle-t-on l’imbibition ?",
+      "opts": [
+        "La saturation en fluide non mouillant augmente",
+        "La saturation en fluide mouillant augmente",
+        "La porosité de la roche diminue par compaction",
+        "La roche se fracture sous la pression d’injection"
+      ],
+      "c": 1,
+      "e": "Le drainage est le processus inverse : le fluide non mouillant chasse le fluide mouillant."
+    },
+    {
+      "uid": "fr-07-093",
+      "q": "La migration d’huile dans un réservoir mouillable à l’eau et initialement plein d’eau est un :",
+      "opts": [
+        "Drainage",
+        "Phénomène d’imbibition",
+        "Balayage miscible",
+        "Déplacement par dépression"
+      ],
+      "c": 0,
+      "e": "L’huile, non mouillante, doit vaincre la pression capillaire d’entrée pour chasser l’eau."
+    },
+    {
+      "uid": "fr-07-094",
+      "q": "Que mesure-t-on plutôt en analyse spéciale de carottes (SCAL) qu’en analyse conventionnelle (CCA) ?",
+      "opts": [
+        "La porosité et la densité des grains",
+        "La perméabilité à l’air sur plugs secs",
+        "La description visuelle des lithologies et des faciès à la loupe",
+        "La pression capillaire et les perméabilités relatives"
+      ],
+      "c": 3,
+      "e": "La CCA donne les mesures de base ; la SCAL, plus longue et coûteuse, étudie les interactions entre roche et fluides."
+    },
+    {
+      "uid": "fr-07-095",
+      "q": "Comment définit-on la perméabilité relative d’une phase ?",
+      "opts": [
+        "Perméabilité absolue divisée par la porosité utile de la roche",
+        "Débit de la phase divisé par la viscosité du second fluide",
+        "Perméabilité effective de la phase divisée par la perméabilité absolue",
+        "Saturation de la phase multipliée par la porosité totale et par la viscosité"
+      ],
+      "c": 2,
+      "e": "C’est une grandeur sans dimension, qui dépend de la saturation. Source : https://en.wikipedia.org/wiki/Relative_permeability"
+    },
+    {
+      "uid": "fr-07-098",
+      "q": "Dans le mécanisme d’expansion du chapeau de gaz, d’où vient l’énergie qui pousse l’huile ?",
+      "opts": [
+        "De la montée progressive d’un aquifère situé sous l’huile",
+        "De la vapeur injectée par des puits horizontaux",
+        "Du gaz dissous qui reste piégé dans la roche-mère",
+        "De la détente du gaz libre situé au-dessus de l’huile"
+      ],
+      "c": 3,
+      "e": "C’est un mécanisme de récupération primaire, sans injection."
+    },
+    {
+      "uid": "fr-07-099",
+      "q": "Qu’apporte un déplacement miscible par rapport à une injection d’eau ?",
+      "opts": [
+        "La viscosité de l’huile augmente fortement et freine les digitations",
+        "La perméabilité absolue de la roche est multipliée",
+        "La tension entre le fluide injecté et l’huile disparaît presque",
+        "La saturation en eau irréductible devient maximale"
+      ],
+      "c": 2,
+      "e": "Sans interface nette, les forces capillaires qui piègent l’huile sont fortement réduites. Source : https://en.wikipedia.org/wiki/Enhanced_oil_recovery"
+    },
+    {
+      "uid": "fr-07-101",
+      "q": "Dans la méthode « huff and puff », quel est l’enchaînement sur un puits ?",
+      "opts": [
+        "Injection de vapeur, temps de trempage, puis production",
+        "Production d’huile, forage latéral, puis fracturation",
+        "Injection d’eau froide, acidification, puis abandon",
+        "Combustion du gaz, injection de sel, puis pompage"
+      ],
+      "c": 0,
+      "e": "Le même puits sert successivement à injecter et à produire (stimulation cyclique à la vapeur). Source : https://en.wikipedia.org/wiki/Steam_injection_(oil_industry)"
+    },
+    {
+      "uid": "fr-07-102",
+      "q": "Quelle configuration de puits caractérise le SAGD ?",
+      "opts": [
+        "Deux puits horizontaux superposés, le producteur au-dessus",
+        "Un puits vertical central entouré de quatre injecteurs",
+        "Un puits unique alternant injection et production",
+        "Deux puits horizontaux superposés, l’injecteur au-dessus"
+      ],
+      "c": 3,
+      "e": "La vapeur chauffe l’huile lourde, qui s’écoule par gravité vers le puits inférieur. Source : https://en.wikipedia.org/wiki/Steam-assisted_gravity_drainage"
+    },
+    {
+      "uid": "fr-07-103",
+      "q": "Quel effet recherche-t-on avec l’injection de tensioactifs ?",
+      "opts": [
+        "Élever la tension interfaciale entre l’eau et l’huile",
+        "Augmenter la viscosité de l’huile en place",
+        "Abaisser la tension interfaciale entre l’eau et l’huile",
+        "Réduire la porosité des zones les plus drainées"
+      ],
+      "c": 2,
+      "e": "La baisse des forces capillaires permet de mobiliser de l’huile piégée. Source : https://en.wikipedia.org/wiki/Enhanced_oil_recovery"
     }
   ],
   "3": [
@@ -869,6 +1001,54 @@ QDB[7] = {
       ],
       "c": 1,
       "e": "La pente donne la densité du fluide, identique ici. Le décalage montre que les deux zones ne sont pas en équilibre de pression : une faille ou une argile peut les isoler."
+    },
+    {
+      "uid": "fr-07-096",
+      "q": "Lors d’une injection d’eau, qu’est-ce qui favorise la formation de digitations visqueuses ?",
+      "opts": [
+        "Une huile beaucoup plus mobile que l’eau injectée",
+        "Une eau beaucoup plus mobile que l’huile déplacée",
+        "Des mobilités égales pour l’eau et pour l’huile",
+        "Une eau rendue plus visqueuse par des polymères"
+      ],
+      "c": 1,
+      "e": "Un rapport de mobilité supérieur à 1 dégrade l’efficacité du balayage."
+    },
+    {
+      "uid": "fr-07-100",
+      "q": "Quel est l’intérêt de l’injection alternée d’eau et de gaz (WAG) ?",
+      "opts": [
+        "Elle augmente la mobilité du gaz pour percer plus tôt",
+        "Elle limite la mobilité du gaz et améliore le balayage",
+        "Elle évite de mobiliser l’huile piégée dans les pores",
+        "Elle remplace le gaz par de la vapeur à haute pression"
+      ],
+      "c": 1,
+      "e": "Les bouchons d’eau freinent le gaz, très mobile, qui sinon chenalise. Source : https://en.wikipedia.org/wiki/Enhanced_oil_recovery"
+    },
+    {
+      "uid": "fr-07-104",
+      "q": "Pourquoi injecter un gaz sous forme de mousse dans un réservoir ?",
+      "opts": [
+        "Pour accroître sa mobilité dans les drains perméables",
+        "Pour réduire sa mobilité et le détourner des drains",
+        "Pour faire précipiter des carbonates dans les pores",
+        "Pour chauffer l’huile par une réaction de combustion"
+      ],
+      "c": 1,
+      "e": "La mousse freine le gaz dans les zones les plus perméables et répartit mieux le balayage."
+    },
+    {
+      "uid": "fr-07-105",
+      "q": "Qu’appelle-t-on injection d’eau à faible salinité, ou « smart water » ?",
+      "opts": [
+        "Ajuster la composition ionique de l’eau pour agir sur la mouillabilité",
+        "Ajouter des polymères à l’eau pour la rendre très visqueuse",
+        "Chauffer l’eau injectée pour la transformer en vapeur sèche",
+        "Saturer complètement l’eau en sel pour boucher les zones les plus perméables"
+      ],
+      "c": 0,
+      "e": "Les échanges ioniques à la surface des minéraux peuvent libérer de l’huile ; les mécanismes restent débattus."
     }
   ],
   "4": [
