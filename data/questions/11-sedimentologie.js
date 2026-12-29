@@ -337,6 +337,54 @@ QDB[11] = {
       ],
       "c": 2,
       "e": "L’eustatisme est global ; la tectonique et la subsidence modifient régionalement le niveau relatif. Les durées et les causes des séquences varient."
+    },
+    {
+      "uid": "fr-11-082",
+      "q": "Dans un calcaire, qu’appelle-t-on la micrite ?",
+      "opts": [
+        "Un ciment de grands cristaux limpides précipité dans les pores",
+        "Une boue calcaire faite de cristaux de quelques micromètres",
+        "Un grain arrondi formé de couches concentriques de calcite",
+        "Un fragment de coquille usé par le transport"
+      ],
+      "c": 1,
+      "e": "La micrite (calcite microcristalline) forme la matrice fine de nombreux calcaires ; la limite usuelle est de l’ordre de 4 à 5 µm. Source : https://en.wikipedia.org/wiki/Micrite"
+    },
+    {
+      "uid": "fr-11-083",
+      "q": "En lame mince, comment reconnaît-on la sparite par rapport à la micrite ?",
+      "opts": [
+        "Des cristaux nettement plus grands, clairs ou translucides",
+        "Une pâte sombre dont les cristaux ne se distinguent pas",
+        "Des grains formés de couches concentriques autour d’un noyau",
+        "Des filaments organiques conservés entre les grains"
+      ],
+      "c": 0,
+      "e": "La sparite désigne une calcite à cristaux de plus de 20 µm environ, claire en lame mince. Elle peut être un ciment ou le produit d’une recristallisation. Source : https://en.wikipedia.org/wiki/Limestone"
+    },
+    {
+      "uid": "fr-11-084",
+      "q": "Qu’est-ce qu’un ooïde ?",
+      "opts": [
+        "Une boulette fécale sombre, sans structure interne",
+        "Un débris anguleux de calcaire déjà lithifié, puis remanié par le courant",
+        "Un cristal de dolomite de forme rhomboédrique",
+        "Un petit grain à couches concentriques autour d’un noyau"
+      ],
+      "c": 3,
+      "e": "Les ooïdes, généralement de moins de 2 mm, se forment surtout en eau peu profonde agitée et sursaturée en carbonate de calcium. Source : https://en.wikipedia.org/wiki/Ooid"
+    },
+    {
+      "uid": "fr-11-086",
+      "q": "Quels organismes dominent l’usine carbonatée dite tropicale ?",
+      "opts": [
+        "Des mollusques et des foraminifères vivant dans des eaux froides, profondes et sombres",
+        "Des producteurs photosynthétiques, comme les coraux et les algues vertes",
+        "Des microbes de buttes boueuses sous la zone éclairée",
+        "Des radiolaires et des diatomées à squelette siliceux"
+      ],
+      "c": 1,
+      "e": "L’usine tropicale dépend de la lumière et d’eaux chaudes peu profondes. Source : https://en.wikipedia.org/wiki/Carbonate_platform"
     }
   ],
   "2": [
@@ -579,6 +627,90 @@ QDB[11] = {
       ],
       "c": 2,
       "e": "La précipitation directe de dolomite est cinétiquement inhibée à T ambiante (poison SO₄²⁻, barrière d'hydratation Mg) ; des bactéries sulfato-réductrices peuvent lever cette inhibition."
+    },
+    {
+      "uid": "fr-11-085",
+      "q": "Selon Folk, comment nomme-t-on un calcaire à ooïdes dont le liant est un ciment sparitique ?",
+      "opts": [
+        "Une oomicrite",
+        "Une biosparite",
+        "Une oosparite",
+        "Une pelmicrite"
+      ],
+      "c": 2,
+      "e": "Le préfixe indique le grain dominant (oo- pour ooïdes), le suffixe le liant : -sparite pour un ciment, -micrite pour une boue. Source : https://en.wikipedia.org/wiki/Folk_classification"
+    },
+    {
+      "uid": "fr-11-087",
+      "q": "Quelle association caractérise l’usine carbonatée d’eaux froides ?",
+      "opts": [
+        "Des foraminifères, des mollusques et des algues rouges",
+        "Des coraux à symbiotes et des algues vertes calcaires",
+        "Des stromatolites et thrombolites d’eaux profondes",
+        "Des évaporites précipitées dans des lagunes confinées et sursaturées"
+      ],
+      "c": 0,
+      "e": "Dans cette usine, les producteurs hétérotrophes dominent ; les algues rouges demandent moins de lumière que les vertes. Source : https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "uid": "fr-11-091",
+      "q": "Pourquoi l’aragonite des coquilles est-elle rarement conservée dans les calcaires anciens ?",
+      "opts": [
+        "Elle est instable en surface et se transforme en calcite",
+        "Elle fond dès les premiers mètres d’enfouissement",
+        "Elle réagit avec le quartz voisin pour donner des minéraux argileux stables",
+        "Elle est volatile et s’échappe avec les fluides"
+      ],
+      "c": 0,
+      "e": "L’aragonite est un polymorphe métastable du CaCO₃ aux conditions de surface. Source : https://en.wikipedia.org/wiki/Aragonite"
+    },
+    {
+      "uid": "fr-11-092",
+      "q": "En diagenèse carbonatée, que désigne le néomorphisme ?",
+      "opts": [
+        "Un remplissage de pores vides par un nouveau ciment",
+        "Une perforation des grains par des microorganismes",
+        "Un raccourcissement des couches sous contrainte tectonique, avec plis et fractures ouvertes",
+        "Une transformation en présence d’eau, par recristallisation ou changement de polymorphe"
+      ],
+      "c": 3,
+      "e": "Terme introduit par Folk ; il couvre l’inversion et la recristallisation. Source : https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "uid": "fr-11-095",
+      "q": "Comment se forme la micritisation d’un bioclaste ?",
+      "opts": [
+        "Des microorganismes perforent sa surface, puis les trous se remplissent de micrite",
+        "La pression d’enfouissement broie le bioclaste en une poussière fine qui reste piégée sur place",
+        "Un fluide chaud dépose de grands cristaux autour du grain",
+        "La dolomite remplace la calcite depuis le centre du grain"
+      ],
+      "c": 0,
+      "e": "Répétée, l’opération laisse un liseré sombre à la périphérie : l’enveloppe micritique. C’est un processus précoce, surtout marin peu profond."
+    },
+    {
+      "uid": "fr-11-097",
+      "q": "Un ciment isopaque entoure les grains d’une frange d’épaisseur régulière. Que suggère-t-il ?",
+      "opts": [
+        "Des pores en partie remplis d’air, au-dessus de la nappe, en zone vadose",
+        "Une croissance tardive dans des fractures tectoniques",
+        "Des pores entièrement remplis d’eau, en zone phréatique",
+        "Une précipitation avant tout dépôt des grains"
+      ],
+      "c": 2,
+      "e": "Quand l’eau baigne tout le grain, le ciment croît de manière égale sur sa surface. Cette morphologie est fréquente en milieu phréatique marin. Source : https://en.wikipedia.org/wiki/Cementation_(geology)"
+    },
+    {
+      "uid": "fr-11-098",
+      "q": "Un ciment concentré aux points de contact entre les grains (ciment ménisque) indique :",
+      "opts": [
+        "Une zone phréatique, où les pores baignent dans l’eau",
+        "Une zone vadose, où l’eau reste accrochée aux contacts",
+        "Un enfouissement profond avec pression-dissolution",
+        "Une précipitation dans la colonne d’eau avant le dépôt"
+      ],
+      "c": 1,
+      "e": "Au-dessus de la nappe, l’eau capillaire forme des ménisques entre les grains : le ciment en prend la forme."
     }
   ],
   "3": [
@@ -785,6 +917,102 @@ QDB[11] = {
       ],
       "c": 0,
       "e": "Les complexes de transport en masse regroupent des dépôts de glissements, glissements rotationnels et coulées de débris. Leurs volumes varient fortement et leur présence peut menacer des infrastructures."
+    },
+    {
+      "uid": "fr-11-088",
+      "q": "Comment précipite surtout le carbonate dans l’usine des buttes boueuses (mud mounds) ?",
+      "opts": [
+        "Par la croissance de squelettes de coraux à symbiotes",
+        "Par l’accumulation de coquilles transportées par les vagues",
+        "Par évaporation poussée de l’eau dans une sebkha",
+        "Par voie abiotique ou induite par des microbes"
+      ],
+      "c": 3,
+      "e": "Ces constructions se développent souvent en eau peu éclairée et riche en nutriments. Source : https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "uid": "fr-11-089",
+      "q": "Quel rapport Mg/Ca de l’eau de mer favorise la précipitation d’aragonite et de calcite magnésienne ?",
+      "opts": [
+        "Un rapport faible, inférieur à environ 1",
+        "Un rapport nul, dans une eau sans magnésium",
+        "Un rapport élevé, supérieur à environ 2",
+        "Un rapport proche de celui d’une eau douce de rivière"
+      ],
+      "c": 2,
+      "e": "On parle de « mers à aragonite » (comme aujourd’hui) et de « mers à calcite » quand le rapport est faible. Source : https://en.wikipedia.org/wiki/Aragonite_sea"
+    },
+    {
+      "uid": "fr-11-090",
+      "q": "Qu’est-ce qui distingue une calcite magnésienne (HMC) d’une calcite pauvre en magnésium (LMC) ?",
+      "opts": [
+        "Le système cristallin, orthorhombique pour la HMC",
+        "La teneur en magnésium, avec une limite placée vers 4 %",
+        "La présence d’un plan ordonné de cations, comme dans la dolomite",
+        "La formule chimique, sans calcium dans la HMC"
+      ],
+      "c": 1,
+      "e": "La calcite magnésienne garde la structure de la calcite, différente de celle de la dolomite. Source : https://en.wikipedia.org/wiki/Calcite"
+    },
+    {
+      "uid": "fr-11-093",
+      "q": "La transformation de l’aragonite en calcite dans une coquille est un exemple de :",
+      "opts": [
+        "Cimentation d’un pore resté vide",
+        "Micritisation par des microorganismes perforants",
+        "Inversion, un changement de polymorphe",
+        "Compaction mécanique des grains"
+      ],
+      "c": 2,
+      "e": "L’inversion est la forme de néomorphisme où un minéral passe à un autre polymorphe. Source : https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "uid": "fr-11-094",
+      "q": "Au sens strict, que change une recristallisation ?",
+      "opts": [
+        "La composition chimique des cristaux, par apport d’un nouveau cation dissous dans l’eau",
+        "La taille ou la forme des cristaux, sans changer la minéralogie",
+        "Le polymorphe, avec passage de l’aragonite à la calcite",
+        "La nature des grains, qui deviennent des silicates"
+      ],
+      "c": 1,
+      "e": "Quand le polymorphe change, on parle d’inversion ; quand la composition change, de remplacement. Source : https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "uid": "fr-11-096",
+      "q": "Après dissolution d’une coquille d’aragonite, qu’est-ce qui peut en conserver le contour ?",
+      "opts": [
+        "La porosité créée par la compaction mécanique",
+        "Les stylolites qui traversent la roche",
+        "La matière organique migrée dans les fractures",
+        "L’enveloppe micritique formée autour du grain"
+      ],
+      "c": 3,
+      "e": "L’enveloppe micritique résiste mieux que l’aragonite ; le vide intérieur forme une porosité moulique."
+    },
+    {
+      "uid": "fr-11-099",
+      "q": "Un ciment pendant, plus épais sous les grains, se forme :",
+      "opts": [
+        "En zone vadose, à partir de gouttes retenues sous les grains",
+        "En zone phréatique, par une croissance régulière et égale tout autour des grains",
+        "En profondeur, sous l’effet de la compaction chimique",
+        "Sur le fond marin, par piégeage de boue sur les grains"
+      ],
+      "c": 0,
+      "e": "La gravité rassemble l’eau sous les grains, comme une goutte suspendue."
+    },
+    {
+      "uid": "fr-11-100",
+      "q": "Qu’est-ce qu’un ciment syntaxial ?",
+      "opts": [
+        "Une frange de fibres qui pousse sans relation visible avec le réseau cristallin du grain",
+        "Un dépôt de boue micritique entre les grains",
+        "Une série d’éventails d’aragonite en forme de grappes",
+        "Une surcroissance en continuité optique avec le grain qu’elle entoure"
+      ],
+      "c": 3,
+      "e": "Il est typique autour des fragments d’échinodermes, dont chaque plaque se comporte comme un monocristal de calcite."
     }
   ],
   "4": [
@@ -967,6 +1195,42 @@ QDB[11] = {
       ],
       "c": 0,
       "e": "Les zircons conservent les âges U-Pb des roches sources : leur spectre identifie les bassins versants et les paléodrainages."
+    },
+    {
+      "uid": "fr-11-101",
+      "q": "Un ciment pœcilitique se reconnaît à :",
+      "opts": [
+        "De minuscules cristaux tapissant chaque pore",
+        "Des fibres perpendiculaires à la surface des grains",
+        "De grands cristaux qui englobent plusieurs grains",
+        "Des concrétions pendant sous les grains"
+      ],
+      "c": 2,
+      "e": "Un seul cristal de ciment, de même extinction, entoure plusieurs grains."
+    },
+    {
+      "uid": "fr-11-102",
+      "q": "Le ciment botryoïdal se présente sous la forme :",
+      "opts": [
+        "De rhomboèdres isolés flottant dans la micrite",
+        "D’éventails de fibres groupés en masses arrondies",
+        "D’une mosaïque de cristaux équants dans les pores",
+        "De ponts étroits aux contacts entre les grains"
+      ],
+      "c": 1,
+      "e": "Souvent aragonitique à l’origine, il est connu dans les cavités récifales marines."
+    },
+    {
+      "uid": "fr-11-103",
+      "q": "Sur quoi repose la classification des textures de dolomite de Sibley et Gregg (1987) ?",
+      "opts": [
+        "La distribution des tailles et la forme des limites des cristaux",
+        "La proportion relative de grains et de boue carbonatée au moment du dépôt initial",
+        "La teneur en fer et la couleur en cathodoluminescence",
+        "Le type de porosité et la perméabilité mesurée"
+      ],
+      "c": 0,
+      "e": "Elle distingue des textures unimodales ou polymodales, à cristaux planaires ou non planaires."
     }
   ]
 };

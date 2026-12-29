@@ -301,6 +301,66 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "The oblique laminae that make up cross-bedding record the migration of bedforms (ripples, dunes) under the action of a unidirectional current. Detail: The migration of ripples or dunes under the action of a current (water or wind)."
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 12,
+      "uid": "en-11-082",
+      "q": "In a limestone, what is micrite?",
+      "opts": [
+        "A cement of large clear crystals precipitated in pores",
+        "A lime mud made of crystals a few micrometres across",
+        "A rounded grain built of concentric calcite layers",
+        "A shell fragment worn down during transport"
+      ],
+      "c": 1,
+      "e": "Micrite (microcrystalline calcite) forms the fine matrix of many limestones; the usual limit is about 4 to 5 µm. Source: https://en.wikipedia.org/wiki/Micrite"
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 13,
+      "uid": "en-11-083",
+      "q": "In thin section, how is sparite told apart from micrite?",
+      "opts": [
+        "Much larger crystals that look clear or translucent",
+        "A dark paste whose individual crystals cannot be resolved",
+        "Grains built of concentric layers around a nucleus",
+        "Organic filaments preserved between the grains"
+      ],
+      "c": 0,
+      "e": "Sparite is calcite with crystals larger than about 20 µm, clear in thin section. It can be a cement or the product of recrystallization. Source: https://en.wikipedia.org/wiki/Limestone"
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 14,
+      "uid": "en-11-084",
+      "q": "What is an ooid?",
+      "opts": [
+        "A dark faecal pellet without internal structure",
+        "An angular piece of already lithified limestone reworked by currents",
+        "A rhomb-shaped crystal of dolomite",
+        "A small grain with concentric layers around a nucleus"
+      ],
+      "c": 3,
+      "e": "Ooids, usually under 2 mm, form mainly in shallow, agitated water supersaturated in calcium carbonate. Source: https://en.wikipedia.org/wiki/Ooid"
+    },
+    {
+      "tid": 11,
+      "lvl": 1,
+      "idx": 15,
+      "uid": "en-11-086",
+      "q": "Which organisms dominate the so-called tropical carbonate factory?",
+      "opts": [
+        "Molluscs and foraminifers living in cold, deep and poorly lit waters",
+        "Photosynthesising producers such as corals and green algae",
+        "Microbes of mud mounds below the sunlit zone",
+        "Radiolarians and diatoms with siliceous skeletons"
+      ],
+      "c": 1,
+      "e": "The tropical factory depends on light and on warm, shallow water. Source: https://en.wikipedia.org/wiki/Carbonate_platform"
     }
   ],
   "2": [
@@ -588,6 +648,111 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "Each varve typically represents one year: a light layer (spring-summer input, sometimes biogenic production) and a finer dark layer rich in organic matter (winter deposition under ice cover)."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 21,
+      "uid": "en-11-085",
+      "q": "In Folk’s scheme, what is a limestone made of ooids bound by sparry cement called?",
+      "opts": [
+        "An oomicrite",
+        "A biosparite",
+        "An oosparite",
+        "A pelmicrite"
+      ],
+      "c": 2,
+      "e": "The prefix names the dominant grain (oo- for ooids), the suffix the binder: -sparite for cement, -micrite for mud. Source: https://en.wikipedia.org/wiki/Folk_classification"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 22,
+      "uid": "en-11-087",
+      "q": "Which association characterises the cool-water carbonate factory?",
+      "opts": [
+        "Foraminifers, molluscs and red algae",
+        "Symbiont-bearing corals and calcareous green algae",
+        "Stromatolites and thrombolites of deep water",
+        "Evaporites precipitated in restricted lagoons"
+      ],
+      "c": 0,
+      "e": "Heterotrophic producers dominate this factory; red algae need less light than green algae. Source: https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 23,
+      "uid": "en-11-091",
+      "q": "Why is shell aragonite rarely preserved in ancient limestones?",
+      "opts": [
+        "It is unstable at surface conditions and turns into calcite",
+        "It melts within the first metres of burial",
+        "It reacts with the neighbouring quartz to form stable clay minerals",
+        "It is volatile and escapes with the fluids"
+      ],
+      "c": 0,
+      "e": "Aragonite is a metastable polymorph of CaCO₃ at surface conditions. Source: https://en.wikipedia.org/wiki/Aragonite"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 24,
+      "uid": "en-11-092",
+      "q": "In carbonate diagenesis, what is neomorphism?",
+      "opts": [
+        "Filling of empty pores by a new cement",
+        "Boring of grains by microorganisms",
+        "Shortening of the beds under tectonic stress, with folds and open fractures",
+        "A transformation in water by recrystallization or change of polymorph"
+      ],
+      "c": 3,
+      "e": "A term coined by Folk; it covers both inversion and recrystallization. Source: https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 25,
+      "uid": "en-11-095",
+      "q": "How does micritization of a bioclast occur?",
+      "opts": [
+        "Microorganisms bore its surface and the holes fill with micrite",
+        "Burial pressure grinds the bioclast into a fine dust that stays trapped in place",
+        "A hot fluid deposits large crystals around the grain",
+        "Dolomite replaces calcite from the centre of the grain"
+      ],
+      "c": 0,
+      "e": "Repeated boring leaves a dark rim, the micrite envelope. It is an early, mostly shallow-marine process."
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 26,
+      "uid": "en-11-097",
+      "q": "An isopachous cement rims the grains with an even thickness. What does it suggest?",
+      "opts": [
+        "Pores partly filled with air, above the water table, in the vadose zone",
+        "Late growth inside tectonic fractures",
+        "Pores fully filled with water, in the phreatic zone",
+        "Precipitation before the grains were deposited"
+      ],
+      "c": 2,
+      "e": "When water bathes the whole grain, cement grows evenly on its surface. This habit is common in the marine phreatic setting. Source: https://en.wikipedia.org/wiki/Cementation_(geology)"
+    },
+    {
+      "tid": 11,
+      "lvl": 2,
+      "idx": 27,
+      "uid": "en-11-098",
+      "q": "A cement concentrated at grain contacts (meniscus cement) indicates:",
+      "opts": [
+        "The phreatic zone, where pores are water-filled",
+        "The vadose zone, where water clings to the contacts",
+        "Deep burial with pressure solution",
+        "Precipitation in the water column before deposition"
+      ],
+      "c": 1,
+      "e": "Above the water table, capillary water forms menisci between grains and the cement takes that shape."
     }
   ],
   "3": [
@@ -830,6 +995,126 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "The finer the pore throats (low permeability), the higher the capillary pressure, which increases the height of the transition zone between water and hydrocarbons above the free water-oil contact (Leverett J-function)."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 18,
+      "uid": "en-11-088",
+      "q": "How does carbonate mainly precipitate in the mud-mound factory?",
+      "opts": [
+        "Through growth of symbiont-bearing coral skeletons",
+        "Through piling of shells carried by waves",
+        "Through strong evaporation of water in a sabkha",
+        "Abiotically or induced by microbes"
+      ],
+      "c": 3,
+      "e": "These build-ups often grow in poorly lit, nutrient-rich water. Source: https://en.wikipedia.org/wiki/Carbonate_platform"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 19,
+      "uid": "en-11-089",
+      "q": "Which seawater Mg/Ca ratio favours precipitation of aragonite and high-Mg calcite?",
+      "opts": [
+        "A low ratio, below about 1",
+        "A zero ratio, in water lacking magnesium",
+        "A high ratio, above about 2",
+        "A ratio close to that of fresh river water"
+      ],
+      "c": 2,
+      "e": "These are \"aragonite seas\" (as today); \"calcite seas\" occur when the ratio is low. Source: https://en.wikipedia.org/wiki/Aragonite_sea"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 20,
+      "uid": "en-11-090",
+      "q": "What sets high-Mg calcite (HMC) apart from low-Mg calcite (LMC)?",
+      "opts": [
+        "Crystal system, orthorhombic for HMC",
+        "Magnesium content, with the limit set near 4%",
+        "An ordered plane of cations, as in dolomite",
+        "Chemical formula, with magnesium taking the place of all the calcium"
+      ],
+      "c": 1,
+      "e": "High-Mg calcite keeps the calcite structure, unlike dolomite. Source: https://en.wikipedia.org/wiki/Calcite"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 21,
+      "uid": "en-11-093",
+      "q": "The change of shell aragonite into calcite is an example of:",
+      "opts": [
+        "Cementation of a pore left empty",
+        "Micritization by boring microorganisms",
+        "Inversion, a change of polymorph",
+        "Mechanical compaction of the grains"
+      ],
+      "c": 2,
+      "e": "Inversion is the kind of neomorphism in which a mineral changes to another polymorph. Source: https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 22,
+      "uid": "en-11-094",
+      "q": "Strictly, what does recrystallization change?",
+      "opts": [
+        "Chemical composition of the crystals, by adding a new dissolved cation",
+        "Crystal size or shape, keeping the same mineralogy",
+        "The polymorph, from aragonite to calcite",
+        "The nature of grains, which become silicates"
+      ],
+      "c": 1,
+      "e": "A change of polymorph is inversion; a change of composition is replacement. Source: https://en.wikipedia.org/wiki/Neomorphism"
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 23,
+      "uid": "en-11-096",
+      "q": "After an aragonite shell dissolves, what can keep its outline?",
+      "opts": [
+        "The porosity created by mechanical compaction",
+        "The stylolites that cross the rock",
+        "Organic matter that migrated into fractures",
+        "The micrite envelope formed around the grain"
+      ],
+      "c": 3,
+      "e": "The micrite envelope resists better than aragonite; the inner void forms moldic porosity."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 24,
+      "uid": "en-11-099",
+      "q": "A pendant cement, thicker beneath the grains, forms:",
+      "opts": [
+        "In the vadose zone, from drops held under the grains",
+        "In the phreatic zone, by even growth all around the grains",
+        "At depth, under chemical compaction",
+        "On the sea floor, by mud trapped on grains"
+      ],
+      "c": 0,
+      "e": "Gravity gathers water under the grains, like a hanging drop."
+    },
+    {
+      "tid": 11,
+      "lvl": 3,
+      "idx": 25,
+      "uid": "en-11-100",
+      "q": "What is a syntaxial cement?",
+      "opts": [
+        "A fibrous rim growing without visible relation to the crystal lattice of the grain",
+        "A deposit of micritic mud between grains",
+        "A set of aragonite fans shaped like grape clusters",
+        "An overgrowth in optical continuity with the grain it surrounds"
+      ],
+      "c": 3,
+      "e": "It is typical around echinoderm fragments, each plate behaving as a single calcite crystal."
     }
   ],
   "4": [
@@ -1084,6 +1369,51 @@ QDB_EN[11] = {
       ],
       "c": 0,
       "e": "OAEs typically combine high biological productivity (consuming oxygen during organic matter degradation) and/or enhanced thermohaline stratification limiting O₂ renewal in deep waters, favoring the preservation of organic matter as black shales."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 19,
+      "uid": "en-11-101",
+      "q": "A poikilotopic cement is recognised by:",
+      "opts": [
+        "Tiny crystals lining each pore",
+        "Fibres standing at right angles to the grain surfaces",
+        "Large crystals that enclose several grains",
+        "Concretions hanging beneath the grains"
+      ],
+      "c": 2,
+      "e": "A single cement crystal, with one extinction, surrounds several grains."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 20,
+      "uid": "en-11-102",
+      "q": "Botryoidal cement takes the form of:",
+      "opts": [
+        "Isolated rhomb-shaped crystals floating in a micrite matrix",
+        "Fans of fibres grouped into rounded masses",
+        "A mosaic of equant crystals in pores",
+        "Narrow bridges at grain contacts"
+      ],
+      "c": 1,
+      "e": "Often originally aragonite, it is known from marine reef cavities."
+    },
+    {
+      "tid": 11,
+      "lvl": 4,
+      "idx": 21,
+      "uid": "en-11-103",
+      "q": "What is Sibley and Gregg’s (1987) classification of dolomite textures based on?",
+      "opts": [
+        "Crystal size distribution and shape of crystal boundaries",
+        "Relative proportion of grains and carbonate mud at the time of initial deposition",
+        "Iron content and cathodoluminescence colour",
+        "Porosity type and measured permeability"
+      ],
+      "c": 0,
+      "e": "It separates unimodal from polymodal textures, with planar or non-planar crystals."
     }
   ]
 };
